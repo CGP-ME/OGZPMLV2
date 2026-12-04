@@ -1,0 +1,1203 @@
+{
+  "baseHead": "16c0e100178115f0560213b8d7d92da00d76a1ea",
+  "reviewedCodeTree": "d543d2b2c5fb589b24b611ea074b63de3c2c1117",
+  "verifiedCandidateSourceFiles": 854,
+  "nativeGauntlet": {
+    "workingStatus": "execution_complete",
+    "twoYearWindows": false,
+    "cases": 6,
+    "processedCandles": 5007,
+    "completedPositions": 142,
+    "warmupCandlesPerCase": 14,
+    "policySha256": "8081a8cb7466d2f53c78132b3578abfdc18a966ec1a8ce742a84f0133a541c77",
+    "observations": {
+      "baseline-baseline-MARA": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "b778b484e6dbe535b2f445a30cb7ad5ab9bf5c553f50049e8865115affdb5424",
+        "summary": {
+          "totalTrades": 10,
+          "totalExitEvents": 10,
+          "initialBalance": 10000,
+          "finalBalance": 9990.4564925,
+          "totalPnL": -9.54350749999982,
+          "netPnlDollars": -9.54350749999982,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 535,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736380800000,
+            "endTimeMs": 1736553600000,
+            "startIso": "2025-01-09T00:00:00.000Z",
+            "endIso": "2025-01-11T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 521,
+          "entryEvaluationCount": 505,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 10,
+          "completedPositions": 10,
+          "totals": {
+            "gross": -9.54350749999982,
+            "fees": 0.0,
+            "net": -9.54350749999982
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -9.543507499999833,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "82e2d5874ee2f53d20cabd2e60ba26b6dc0c593e317c54ac8fe7582ded9e193d"
+      },
+      "before-before-MARA": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "0bee33af8090423da8c6b3196b8069a7b004e6ba3d70f7520f375fe1eaf0d691",
+        "summary": {
+          "totalTrades": 30,
+          "totalExitEvents": 30,
+          "initialBalance": 10000,
+          "finalBalance": 9991.9080675,
+          "totalPnL": -8.091932499999526,
+          "netPnlDollars": -8.091932499999526,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 972,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736208000000,
+            "endTimeMs": 1736380800000,
+            "startIso": "2025-01-07T00:00:00.000Z",
+            "endIso": "2025-01-09T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 958,
+          "entryEvaluationCount": 930,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 30,
+          "completedPositions": 30,
+          "totals": {
+            "gross": -8.091932499999526,
+            "fees": 0.0,
+            "net": -8.091932499999526
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -8.091932499999572,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "0cc2194b681fddc2aa8305761e8ce7040bcbfba33826e75331e48e22445308af"
+      },
+      "after-after-MARA": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "819c96baf5437b64ee39c5d7341f42c47441dfd764ccbb806bfaff27067b93c4",
+        "summary": {
+          "totalTrades": 28,
+          "totalExitEvents": 28,
+          "initialBalance": 10000,
+          "finalBalance": 10001.279325000001,
+          "totalPnL": 1.279325000000572,
+          "netPnlDollars": 1.279325000000572,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 975,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736553600000,
+            "endTimeMs": 1736899200000,
+            "startIso": "2025-01-11T00:00:00.000Z",
+            "endIso": "2025-01-15T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 961,
+          "entryEvaluationCount": 932,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 28,
+          "completedPositions": 28,
+          "totals": {
+            "gross": 1.279325000000572,
+            "fees": 0.0,
+            "net": 1.279325000000572
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": 1.279325000000597,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "bdcd9439f6c647197ad6fd21702e05a43b0994516c2de34aaabd98a2c73dad80"
+      },
+      "cross_ticker-baseline-RIOT": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "9c2ce0842b52e0e5b777ebd84375486553e4837e311bca875f8fc397485138e1",
+        "summary": {
+          "totalTrades": 14,
+          "totalExitEvents": 14,
+          "initialBalance": 10000,
+          "finalBalance": 9985.109725,
+          "totalPnL": -14.890274999999708,
+          "netPnlDollars": -14.890274999999708,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 525,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736380800000,
+            "endTimeMs": 1736553600000,
+            "startIso": "2025-01-09T00:00:00.000Z",
+            "endIso": "2025-01-11T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 511,
+          "entryEvaluationCount": 497,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 14,
+          "completedPositions": 14,
+          "totals": {
+            "gross": -14.890274999999708,
+            "fees": 0.0,
+            "net": -14.890274999999708
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -14.89027499999969,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "68c65a33a97d5f09830f49bf2bb1222cdce218d8c8d78dc93a426f4fa8c1e07e"
+      },
+      "cross_ticker-before-RIOT": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "6e0162d234c3ce3721d870dfc7df19c4dbf17e652a69b11ed978b961ecb5ad47",
+        "summary": {
+          "totalTrades": 31,
+          "totalExitEvents": 31,
+          "initialBalance": 10000,
+          "finalBalance": 10001.387690000001,
+          "totalPnL": 1.3876900000006307,
+          "netPnlDollars": 1.3876900000006307,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 1015,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736208000000,
+            "endTimeMs": 1736380800000,
+            "startIso": "2025-01-07T00:00:00.000Z",
+            "endIso": "2025-01-09T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 1001,
+          "entryEvaluationCount": 973,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 31,
+          "completedPositions": 31,
+          "totals": {
+            "gross": 1.3876900000006316,
+            "fees": 0.0,
+            "net": 1.3876900000006316
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": 1.3876900000006032,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "5f267368102cc514b4bd4d0542dd938edc670ed7b0fd74471f246e2d2a526e44"
+      },
+      "cross_ticker-after-RIOT": {
+        "status": "complete",
+        "failure": null,
+        "reportSha256": "03ec89ddf1385d7d4a0fd39890eb62bf566e39f5f20c96c469e8482b07996ba3",
+        "summary": {
+          "totalTrades": 29,
+          "totalExitEvents": 29,
+          "initialBalance": 10000,
+          "finalBalance": 9993.270945,
+          "totalPnL": -6.72905499999948,
+          "netPnlDollars": -6.72905499999948,
+          "totalFeesPaid": 0,
+          "candlesProcessed": 985,
+          "errors": 0,
+          "executionComplete": true
+        },
+        "coverage": {
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "evaluationWindow": {
+            "startTimeMs": 1736553600000,
+            "endTimeMs": 1736899200000,
+            "startIso": "2025-01-11T00:00:00.000Z",
+            "endIso": "2025-01-15T00:00:00.000Z",
+            "boundary": "native close availability in [startTimeMs, endTimeMs)"
+          },
+          "warmupCandles": 14,
+          "evaluationCandles": 971,
+          "entryEvaluationCount": 943,
+          "complete": true
+        },
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 29,
+          "completedPositions": 29,
+          "totals": {
+            "gross": -6.72905499999948,
+            "fees": 0.0,
+            "net": -6.72905499999948
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -6.72905499999942,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "mismatches": null,
+        "configurationFingerprint": "462a8352772564addb09bb4a4283c78c06b913594cdd9e646c39a651d8a78fe8"
+      }
+    }
+  },
+  "candidateVerification": {
+    "start_included_end_excluded": {
+      "status": "no_trades",
+      "failure": null,
+      "reportSha256": "cbe99ad01ca5452a46088b40e5e5f2530995bfe33b1f09f988748d9fc2814e75",
+      "summary": {
+        "totalTrades": 0,
+        "totalExitEvents": 0,
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalPnL": 0,
+        "netPnlDollars": 0,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 3,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1735830000000,
+          "endTimeMs": 1735830900001,
+          "startIso": "2025-01-02T15:00:00.000Z",
+          "endIso": "2025-01-02T15:15:00.001Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 1,
+        "evaluationCandles": 2,
+        "entryEvaluationCount": 2,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 0,
+        "completedPositions": 0,
+        "totals": {
+          "gross": 0.0,
+          "fees": 0.0,
+          "net": 0.0
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 0,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "4240cf1337cd249684a713121cbe7975ed16440dd4213da067880044bfbd9189"
+    },
+    "all_warmup": {
+      "status": "failed",
+      "failure": "runner_incomplete",
+      "reportSha256": "7276c7f0251670e65d9c642f293dea8f4bb116c8ece2f891416617ec03a424df",
+      "summary": {
+        "totalTrades": 0,
+        "totalExitEvents": 0,
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalPnL": 0,
+        "netPnlDollars": 0,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 0,
+        "errors": 1,
+        "executionComplete": false
+      },
+      "coverage": {
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1735830900001,
+          "endTimeMs": 1735831800000,
+          "startIso": "2025-01-02T15:15:00.001Z",
+          "endIso": "2025-01-02T15:30:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 0,
+        "evaluationCandles": 0,
+        "entryEvaluationCount": 0,
+        "complete": false
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 0,
+        "completedPositions": 0,
+        "totals": {
+          "gross": 0.0,
+          "fees": 0.0,
+          "net": 0.0
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 0,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "79b54d4d65c14938c9c4df29554a778d28fdaff0fcb8d8ec65c4ad1d94ae97e9"
+    },
+    "end_boundary_rejected": {
+      "status": "failed",
+      "failure": "runner_incomplete",
+      "reportSha256": "014720ac8d39398b79be5d7c76c58d6a54248b07dcc0e5a70c40e5fc4fd637a7",
+      "summary": {
+        "totalTrades": 0,
+        "totalExitEvents": 0,
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalPnL": 0,
+        "netPnlDollars": 0,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 0,
+        "errors": 1,
+        "executionComplete": false
+      },
+      "coverage": {
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1735829100000,
+          "endTimeMs": 1735830900000,
+          "startIso": "2025-01-02T14:45:00.000Z",
+          "endIso": "2025-01-02T15:15:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 0,
+        "evaluationCandles": 0,
+        "entryEvaluationCount": 0,
+        "complete": false
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 0,
+        "completedPositions": 0,
+        "totals": {
+          "gross": 0.0,
+          "fees": 0.0,
+          "net": 0.0
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 0,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "5613b8eaa1820e1b6f8faf3b488ab95c3a7396092562e963a0d0911d4a018ca2"
+    },
+    "legacy_single_stream": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "bca8af6702e04173f0f3327c7c2310a4b9da50fdd65e9116a03ea557e00d5e79",
+      "summary": {
+        "totalTrades": 124,
+        "totalExitEvents": 124,
+        "initialBalance": 10000,
+        "finalBalance": 9961.341362500003,
+        "totalPnL": -38.65863749999776,
+        "netPnlDollars": -38.65863749999776,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 1000,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": null,
+        "warmupCandles": 0,
+        "evaluationCandles": 1000,
+        "entryEvaluationCount": 1000,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 124,
+        "completedPositions": 124,
+        "totals": {
+          "gross": -38.658637499997766,
+          "fees": 0.0,
+          "net": -38.658637499997766
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -38.65863749999774,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "308a98b8b7c4a714d3c08f24a9cd6beb393be4971562576f9cc548b7d8df6d29"
+    },
+    "explicit_fees": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "f634ec4c3e665e748be83b82130bb94a4b7c0d6aeef0c20eb45cfc0802fc9751",
+      "summary": {
+        "totalTrades": 124,
+        "totalExitEvents": 124,
+        "initialBalance": 10000,
+        "finalBalance": 9775.762842500002,
+        "totalPnL": -224.23715749999783,
+        "netPnlDollars": -224.23715749999783,
+        "totalFeesPaid": 186,
+        "candlesProcessed": 1000,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": null,
+        "warmupCandles": 0,
+        "evaluationCandles": 1000,
+        "entryEvaluationCount": 1000,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 124,
+        "completedPositions": 124,
+        "totals": {
+          "gross": -38.237157499997785,
+          "fees": 186.0,
+          "net": -224.23715749999778
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -224.23715749999783,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "577ad9f0ee4025d85580d6c3262e5b23adbe0cc9aa78aef2704caead23df58d7"
+    },
+    "altered_fill_detected": {
+      "status": "mismatch",
+      "failure": null,
+      "reportSha256": null,
+      "summary": {
+        "totalTrades": null,
+        "totalExitEvents": null,
+        "initialBalance": null,
+        "finalBalance": null,
+        "totalPnL": null,
+        "netPnlDollars": null,
+        "totalFeesPaid": null,
+        "candlesProcessed": null,
+        "errors": null,
+        "executionComplete": null
+      },
+      "coverage": {
+        "coverageMode": null,
+        "coverageBasis": null,
+        "evaluationWindow": null,
+        "warmupCandles": null,
+        "evaluationCandles": null,
+        "entryEvaluationCount": null,
+        "complete": null
+      },
+      "accounting": null,
+      "mismatches": [
+        {
+          "row": 0,
+          "field": "netPnlDollars",
+          "expected": 9.470987500000014,
+          "recorded": 10.470987500000014
+        }
+      ],
+      "configurationFingerprint": null
+    },
+    "altered_execution_account_detected": {
+      "status": "mismatch",
+      "failure": null,
+      "reportSha256": null,
+      "summary": {
+        "totalTrades": null,
+        "totalExitEvents": null,
+        "initialBalance": null,
+        "finalBalance": null,
+        "totalPnL": null,
+        "netPnlDollars": null,
+        "totalFeesPaid": null,
+        "candlesProcessed": null,
+        "errors": null,
+        "executionComplete": null
+      },
+      "coverage": {
+        "coverageMode": null,
+        "coverageBasis": null,
+        "evaluationWindow": null,
+        "warmupCandles": null,
+        "evaluationCandles": null,
+        "entryEvaluationCount": null,
+        "complete": null
+      },
+      "accounting": null,
+      "mismatches": [
+        {
+          "reason": "execution_account_does_not_match_recorded_fills",
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -223.23715749999783,
+            "openPositions": 0
+          }
+        }
+      ],
+      "configurationFingerprint": null
+    },
+    "baseline-baseline-MARA": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "5f9f77879004f43cd25484c00b4b5eb7f518c4014fa7002dac298110dc1aed0d",
+      "summary": {
+        "totalTrades": 10,
+        "totalExitEvents": 10,
+        "initialBalance": 10000,
+        "finalBalance": 9990.4564925,
+        "totalPnL": -9.54350749999982,
+        "netPnlDollars": -9.54350749999982,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 535,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000,
+          "startIso": "2025-01-09T00:00:00.000Z",
+          "endIso": "2025-01-11T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 521,
+        "entryEvaluationCount": 505,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 10,
+        "completedPositions": 10,
+        "totals": {
+          "gross": -9.54350749999982,
+          "fees": 0.0,
+          "net": -9.54350749999982
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -9.543507499999833,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "85b3bb44c12cb3fe2a078ccc8c67818ae4422b541396b02185594e13a62376f1"
+    },
+    "before-before-MARA": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "e177c1d627a88e0d9aff88012a024e40e55a545aeb0a0d34c76d34a8b7193cfe",
+      "summary": {
+        "totalTrades": 30,
+        "totalExitEvents": 30,
+        "initialBalance": 10000,
+        "finalBalance": 9991.9080675,
+        "totalPnL": -8.091932499999526,
+        "netPnlDollars": -8.091932499999526,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 972,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000,
+          "startIso": "2025-01-07T00:00:00.000Z",
+          "endIso": "2025-01-09T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 958,
+        "entryEvaluationCount": 930,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 30,
+        "completedPositions": 30,
+        "totals": {
+          "gross": -8.091932499999526,
+          "fees": 0.0,
+          "net": -8.091932499999526
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -8.091932499999572,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "e3ee7c108a8e4269eec2869adeb96a6853e03b75f7190fc3aae47f8104553880"
+    },
+    "after-after-MARA": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "2177890021edaf1b5f0db25d6e95cc5c79c6d063b311442e6137b65e345746e6",
+      "summary": {
+        "totalTrades": 28,
+        "totalExitEvents": 28,
+        "initialBalance": 10000,
+        "finalBalance": 10001.279325000001,
+        "totalPnL": 1.279325000000572,
+        "netPnlDollars": 1.279325000000572,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 975,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000,
+          "startIso": "2025-01-11T00:00:00.000Z",
+          "endIso": "2025-01-15T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 961,
+        "entryEvaluationCount": 932,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 28,
+        "completedPositions": 28,
+        "totals": {
+          "gross": 1.279325000000572,
+          "fees": 0.0,
+          "net": 1.279325000000572
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 1.279325000000597,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "d023a1f8ba566be5d4bc18ab6606d4f4decb03bff8556f7ed49f178306717fc0"
+    },
+    "cross_ticker-baseline-RIOT": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "6496e72b65ed35f3a7be867f7daebbd3e9656fbf4ecd787902287e4868298834",
+      "summary": {
+        "totalTrades": 14,
+        "totalExitEvents": 14,
+        "initialBalance": 10000,
+        "finalBalance": 9985.109725,
+        "totalPnL": -14.890274999999708,
+        "netPnlDollars": -14.890274999999708,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 525,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000,
+          "startIso": "2025-01-09T00:00:00.000Z",
+          "endIso": "2025-01-11T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 511,
+        "entryEvaluationCount": 497,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 14,
+        "completedPositions": 14,
+        "totals": {
+          "gross": -14.890274999999708,
+          "fees": 0.0,
+          "net": -14.890274999999708
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -14.89027499999969,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "70242ff3aecdb4ca1b736352ae71582436a111e75a7f86164ca4e227f7b67880"
+    },
+    "cross_ticker-before-RIOT": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "bac9b142fc43104d942aa7ba20b81a8908687260c7b6706079180665ecd295c0",
+      "summary": {
+        "totalTrades": 31,
+        "totalExitEvents": 31,
+        "initialBalance": 10000,
+        "finalBalance": 10001.387690000001,
+        "totalPnL": 1.3876900000006307,
+        "netPnlDollars": 1.3876900000006307,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 1015,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000,
+          "startIso": "2025-01-07T00:00:00.000Z",
+          "endIso": "2025-01-09T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 1001,
+        "entryEvaluationCount": 973,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 31,
+        "completedPositions": 31,
+        "totals": {
+          "gross": 1.3876900000006316,
+          "fees": 0.0,
+          "net": 1.3876900000006316
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 1.3876900000006032,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "7bac39bcdf08ec28254f146bf823af54e61c81b9da1bf3aa37f3a94c7348a8a9"
+    },
+    "cross_ticker-after-RIOT": {
+      "status": "complete",
+      "failure": null,
+      "reportSha256": "7bb8b5f10bf2e7ae8e8e8ead571ce5bd9c7f16ed011668d0dfb84b4623b238f8",
+      "summary": {
+        "totalTrades": 29,
+        "totalExitEvents": 29,
+        "initialBalance": 10000,
+        "finalBalance": 9993.270945,
+        "totalPnL": -6.72905499999948,
+        "netPnlDollars": -6.72905499999948,
+        "totalFeesPaid": 0,
+        "candlesProcessed": 985,
+        "errors": 0,
+        "executionComplete": true
+      },
+      "coverage": {
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000,
+          "startIso": "2025-01-11T00:00:00.000Z",
+          "endIso": "2025-01-15T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 971,
+        "entryEvaluationCount": 943,
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 29,
+        "completedPositions": 29,
+        "totals": {
+          "gross": -6.72905499999948,
+          "fees": 0.0,
+          "net": -6.72905499999948
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -6.72905499999942,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "mismatches": null,
+      "configurationFingerprint": "49f74d4ceb1d11144a5c03c16abce9d2147673073ddb725e1eab825850e3b6b8"
+    }
+  },
+  "candidateVersusWorking": [
+    {
+      "case": "baseline-baseline-MARA",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    },
+    {
+      "case": "before-before-MARA",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    },
+    {
+      "case": "after-after-MARA",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    },
+    {
+      "case": "cross_ticker-baseline-RIOT",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    },
+    {
+      "case": "cross_ticker-before-RIOT",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    },
+    {
+      "case": "cross_ticker-after-RIOT",
+      "equalEconomicSummary": true,
+      "equalAccountReconciliation": true
+    }
+  ],
+  "admissionObservations": {
+    "missing_native_frame": {
+      "status": "failed",
+      "failure": "gauntlet_failed",
+      "stage": "gauntlet",
+      "detail": "Native streams must exactly cover the selected tickers and configured observation frames; no aggregation or omitted frames",
+      "report": null
+    },
+    "reused_ticker": {
+      "status": "failed",
+      "failure": "gauntlet_failed",
+      "stage": "gauntlet",
+      "detail": "Use distinct canonical baselineSymbols/crossTickers; the experiment ticker must be a baseline symbol",
+      "report": null
+    },
+    "retuned_holdout": {
+      "status": "failed",
+      "failure": "gauntlet_failed",
+      "stage": "gauntlet",
+      "detail": "Freeze one strategy and one value per parameter axis before held-out evaluation",
+      "report": null
+    },
+    "overlapping_windows": {
+      "status": "failed",
+      "failure": "gauntlet_failed",
+      "stage": "gauntlet",
+      "detail": "Before, baseline and after must be adjacent nonoverlapping windows",
+      "report": null
+    },
+    "six_year_plan_refuses_short_dataset": {
+      "status": "failed",
+      "failure": "coverage_failed",
+      "stage": "coverage",
+      "detail": "Required period/warm-up coverage is missing; no shorter period substituted",
+      "report": null,
+      "coverage": [
+        {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "sourceSha256": "d317eabe50ea8830db059d8b0773a87868728ed6796ea825a01d4ca2540a1f5d",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 3288,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "5m",
+          "sourceSha256": "80af9ac559277d3571ddb517d2eb3ee63f4cbfbf25913e80b6efc099769e8288",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 712,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "15m",
+          "sourceSha256": "0dc6ce3fbbfb3c59b20280cc085a3ae1b45ed9ef9a038a057dc86b1da10bf33b",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 242,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "30m",
+          "sourceSha256": "d1a2f6bacb5aeec0f57300e90802281e7dbcbef6b067746a0c23f6d6397f290f",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 125,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "1h",
+          "sourceSha256": "b637a0797719249504cda6debe4b5fad3fe9088ba87149879e8bc3f5c1136aee",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 67,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "4h",
+          "sourceSha256": "fbe2a0cfc2af3c2266a39a97a0a9753def6c5bf85668937e7976922b4b906d56",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 27,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "1d",
+          "sourceSha256": "2df3982d8a7a967f54902585260941b564de7f4dd4c1de48258e657d5b327b76",
+          "requestedWindow": {
+            "startTimeMs": 1640995200000,
+            "endTimeMs": 1704067200000
+          },
+          "sourceRows": 9,
+          "warmupRequested": 2,
+          "warmupAvailable": 0,
+          "evaluationRows": 0,
+          "firstAvailableMs": null,
+          "lastAvailableMs": null,
+          "sourceBracketsEnd": true,
+          "coverageBasis": "provided native rows; market-session completeness is not independently certified"
+        }
+      ]
+    },
+    "fractional_timestamp_not_rounded": {
+      "status": "failed",
+      "failure": "data_failed",
+      "stage": "data",
+      "detail": "Native timestamps require exact positive integer milliseconds",
+      "report": null
+    },
+    "unpublished_case_has_no_receipt_pointer": {
+      "case": {
+        "id": "baseline-baseline-MARA",
+        "phase": "baseline",
+        "windowName": "baseline",
+        "symbol": "MARA",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000
+        }
+      },
+      "status": "failed",
+      "failure": "publication_failed",
+      "receipt": null,
+      "summary": null,
+      "failureDetails": {
+        "stage": "publication",
+        "detail": "Cannot create gauntlet case directory",
+        "cause": "PermissionError",
+        "errno": null
+      },
+      "configurationFingerprint": null,
+      "policySha256": null,
+      "accounting": null
+    }
+  },
+  "rawEvidence": {
+    "private/candidate-verification.log": {
+      "sha256": "0170d6fde76f1320fd56865712ecd1229d4457660859b43384d2c2b389605d06",
+      "bytes": 3748390
+    },
+    "private/native-final/gauntlet.json": {
+      "sha256": "84f5f1f2bba330d38ab357ba668ffa0a792b3dc626bbaadedba326b4d49150ad",
+      "bytes": 61326
+    },
+    "private/admission-verification.log": {
+      "sha256": "9b28dfaa3cb28023914624b33f5acee5dbe818611adb4a8b2a2f3ddea6a08db8",
+      "bytes": 5223
+    },
+    "fixtures/native-input.json": {
+      "sha256": "52563a764ccb03560578f339ca4f1f8b4bf5b3b301c0a596d89d34b3440036e4",
+      "bytes": 1638770
+    },
+    "fixtures/boundary-input.json": {
+      "sha256": "9033732c358ed0aa3c8c1e188480c9634aa218ce970a2e9f90f7bfb35bfd546e",
+      "bytes": 184107
+    }
+  },
+  "limitations": [
+    "Short native mechanics verification, not six-year strategy validation.",
+    "Fresh isolated account and strategy state with indicator prehistory.",
+    "Supplied-row coverage, not full market-calendar certification.",
+    "No live bot activation, real orders, broker account reconciliation, online TRAI service parity, or profitability acceptance."
+  ],
+  "coverageReportFormatting": {
+    "change": "remove one extra blank line at EOF; content unchanged",
+    "originalSha256": "6281ebaf905f25c8e3a694e75f41974a6f4c465e104247160f8a23de297cc6fb",
+    "publishedSha256": "c2efe4a07e13cd64a7351268c17ddbec90fd9c377a0aa17e65ad6835db7a4ae7"
+  }
+}

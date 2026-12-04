@@ -3,6 +3,7 @@
 import argparse
 import copy
 import csv
+from datetime import datetime, timezone
 import hashlib
 import itertools
 import json
@@ -367,13 +368,65 @@ def position_counts_match(report):
             and ('totalExitEvents' not in summary or summary['totalExitEvents'] == len(trades)))
 
 
+def reconcile_economics(report):
+    """Compare recorded fills, allocated fees and account movement for each run."""
+    errors, positions = [], {}
+    totals = {'gross': 0.0, 'fees': 0.0, 'net': 0.0}
+    for index, trade in enumerate(report['trades']):
+        fields = ('entryPrice', 'exitPrice', 'closedOrderQuantity', 'entryOrderQuantity',
+                  'rawPnlDollars', 'entryOrderFeeDollars', 'entryFeeDollars', 'exitFeeDollars', 'feesDollars', 'netPnlDollars')
+        if (any(not finite(trade.get(key)) for key in fields) or trade.get('direction') not in ('long', 'short')
+                or not isinstance(trade.get('tradeId'), str) or trade['entryOrderQuantity'] <= 0 or trade['closedOrderQuantity'] <= 0):
+            errors.append({'row': index, 'reason': 'missing_finite_fill_economics'})
+            continue
+        gross = (trade['exitPrice'] - trade['entryPrice']) * trade['closedOrderQuantity'] * (1 if trade['direction'] == 'long' else -1)
+        fees = trade['entryFeeDollars'] + trade['exitFeeDollars']
+        allocated_entry_fee = trade['entryOrderFeeDollars'] * trade['closedOrderQuantity'] / trade['entryOrderQuantity']
+        for field, expected in [('rawPnlDollars', gross), ('entryFeeDollars', allocated_entry_fee),
+                                ('feesDollars', fees), ('netPnlDollars', gross - fees)]:
+            if not math.isclose(trade[field], expected, rel_tol=1e-9, abs_tol=1e-7):
+                errors.append({'row': index, 'field': field, 'expected': expected, 'recorded': trade[field]})
+        totals['gross'] += gross
+        totals['fees'] += fees
+        totals['net'] += gross - fees
+        position = positions.setdefault(trade['tradeId'], {'closed': 0, 'entered': trade['entryOrderQuantity'],
+            'entryOrderFee': trade['entryOrderFeeDollars'], 'allocatedEntryFees': 0, 'finalExits': 0})
+        position['closed'] += trade['closedOrderQuantity']
+        position['allocatedEntryFees'] += trade['entryFeeDollars']
+        position['finalExits'] += trade.get('isPartialClose') is False
+        if position['entered'] != trade['entryOrderQuantity']:
+            errors.append({'row': index, 'reason': 'position_entry_quantity_changed'})
+        if position['entryOrderFee'] != trade['entryOrderFeeDollars']:
+            errors.append({'row': index, 'reason': 'position_entry_fee_changed'})
+    for trade_id, position in positions.items():
+        if position['finalExits'] != 1 or not math.isclose(position['closed'], position['entered'], rel_tol=1e-9, abs_tol=1e-9):
+            errors.append({'tradeId': trade_id, 'reason': 'closed_quantity_or_final_exit_mismatch', **position})
+        if not math.isclose(position['allocatedEntryFees'], position['entryOrderFee'], rel_tol=1e-9, abs_tol=1e-7):
+            errors.append({'tradeId': trade_id, 'reason': 'allocated_entry_fees_do_not_match_order'})
+    summary = report['summary']
+    for key, expected in [('totalPnL', totals['net']), ('netPnlDollars', totals['net']), ('totalFeesPaid', totals['fees'])]:
+        if not finite(summary.get(key)) or not math.isclose(summary[key], expected, rel_tol=1e-9, abs_tol=1e-7):
+            errors.append({'field': key, 'expected': expected, 'recorded': summary.get(key)})
+    if (not finite(summary.get('initialBalance')) or not finite(summary.get('finalBalance'))
+            or not math.isclose(summary['finalBalance'] - summary['initialBalance'], totals['net'], rel_tol=1e-9, abs_tol=1e-7)):
+        errors.append({'reason': 'account_movement_does_not_match_net_fills'})
+    account = report.get('executionAccount')
+    if (not isinstance(account, dict) or account.get('owner') != 'StateManager'
+            or account.get('initialBalance') != summary.get('initialBalance') or account.get('openPositions') != 0
+            or not finite(account.get('realizedPnL'))
+            or not math.isclose(account['realizedPnL'], totals['net'], rel_tol=1e-9, abs_tol=1e-7)):
+        errors.append({'reason': 'execution_account_does_not_match_recorded_fills', 'executionAccount': account})
+    return {'status': 'reconciled' if not errors else 'mismatch', 'exitRows': len(report['trades']),
+             'completedPositions': len(positions), 'totals': totals, 'executionAccount': account, 'mismatches': errors}
+
+
 def run_cell(payload):
     """Execute the real bot in the disposable source tree, never on the host."""
     isolation = require_isolation()
     if rejected(isolation):
         return isolation
-    if not isinstance(payload, dict) or not {'plan', 'cell', 'candles'} <= payload.keys():
-        return failure('worker_input', 'Worker requires plan, cell and candles')
+    if not isinstance(payload, dict) or not {'plan', 'cell'} <= payload.keys() or ('candles' in payload) == ('streams' in payload):
+        return failure('worker_input', 'Worker requires plan, cell and exactly one of candles/streams')
     plan, cell = payload['plan'], payload['cell']
     settings_path = ROOT / 'config/settings.json'
     original = read_json(settings_path, 'settings_input')
@@ -384,13 +437,29 @@ def run_cell(payload):
         return cells
     if cell not in cells:
         return failure('worker_input', 'Cell must be an exact member of the validated grid')
-    checked = validate_candles(payload['candles'], plan['identity'])
-    if rejected(checked):
-        return checked
+    native_streams = payload.get('streams')
+    if native_streams is None:
+        checked = validate_candles(payload['candles'], plan['identity'])
+        if rejected(checked):
+            return checked
+        expected_candles = len(payload['candles'])
+    else:
+        if not isinstance(native_streams, list) or not native_streams:
+            return failure('worker_input', 'Native streams must be nonempty')
+        expected_candles = 0
+        for stream in native_streams:
+            if not isinstance(stream, dict) or not {'symbol', 'timeframe', 'provider', 'candles', 'metadata'} <= stream.keys():
+                return failure('worker_input', 'Native stream requires identity, candles and metadata')
+            checked = validate_candles(stream['candles'], {
+                'tradingPair': stream['symbol'], 'candleTimeframe': stream['timeframe']})
+            if rejected(checked):
+                return checked
+            expected_candles += len(stream['candles'])
     prepared = prepare_settings(original, plan, cell)
     if rejected(prepared):
         return prepared
     settings, receipt = prepared
+    receipt['settingsSha256'] = hashlib.sha256(json.dumps(settings, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
     llm_key = settings['trai']['llm']['apiKeyEnv']
     if not isinstance(llm_key, str) or not re.fullmatch(r'[A-Z][A-Z0-9_]*', llm_key):
         return failure('configuration', 'Invalid configured LLM credential variable name')
@@ -403,11 +472,25 @@ def run_cell(payload):
     except OSError as error:
         return failure('worker_storage', 'Cannot create cell workspace', error)
     data = work / f"{identity['tradingPair'].lower()}-{identity['candleTimeframe']}.json"
-    saved = write_json(data, payload['candles'])
-    if rejected(saved):
-        return saved
+    if native_streams is None:
+        saved = write_json(data, payload['candles'])
+        if rejected(saved):
+            return saved
+        data_descriptor = {'candleFile': str(data)}
+    else:
+        declared = []
+        for index, stream in enumerate(native_streams):
+            data = work / f'native-{index}.json'
+            saved = write_json(data, {'metadata': stream['metadata'], 'candles': stream['candles']})
+            if rejected(saved):
+                return saved
+            declared.append({'candleFile': str(data), **{k: stream[k] for k in
+                ('symbol', 'timeframe', 'provider', 'feed', 'adjustment', 'sessionProfile') if k in stream}})
+        data_descriptor = {'streams': declared}
+    if 'evaluationWindow' in payload:
+        data_descriptor['evaluationWindow'] = payload['evaluationWindow']
     descriptor = {'schemaVersion': 1, 'launchProfile': 'matrix-replay',
-        'identity': identity, 'data': {'candleFile': str(data)},
+        'identity': identity, 'data': data_descriptor,
         'report': {'tag': cell['id'], 'outputDir': str(work / 'reports')},
         'state': {'stateFile': str(work / 'state/state.json'), 'dataDir': str(work / 'state'), 'freshStart': True},
         'services': {'dashboard': False, 'notifications': False, 'sentry': False, 'webhookOrders': False},
@@ -504,14 +587,33 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
     if rejected(outcome['consumerEvidence']):
         return {**outcome, **outcome['consumerEvidence']}
     summary, coverage = report.get('summary', {}), report.get('dataCoverage', {})
+    outcome['accounting'] = reconcile_economics(report)
+    window_matches = True
+    if 'evaluationWindow' in payload:
+        expected_window = payload['evaluationWindow']
+        actual_window = coverage.get('evaluationWindow')
+        window_matches = isinstance(actual_window, dict) and all(
+            actual_window.get(key) == value for key, value in expected_window.items())
+        for trade in report['trades']:
+            for key in ('entryTime', 'exitTime'):
+                try:
+                    stamp = datetime.fromisoformat(trade[key].replace('Z', '+00:00'))
+                    window_matches = window_matches and stamp.tzinfo is not None and (
+                        expected_window['startTimeMs'] <= stamp.timestamp() * 1000 < expected_window['endTimeMs'])
+                except (KeyError, TypeError, ValueError, AttributeError):
+                    window_matches = False
     if process.returncode != 0 or summary.get('executionComplete') is not True or coverage.get('complete') is not True:
         outcome['failure'] = 'runner_incomplete'
     elif report.get('configuration', {}).get('fingerprint') != resolved['fingerprint']:
         outcome['failure'] = 'runner_configuration_identity_mismatch'
-    elif coverage.get('candlesProcessed') != len(payload['candles']) or not position_counts_match(report):
+    elif coverage.get('candlesProcessed') != expected_candles or not position_counts_match(report):
         outcome['failure'] = 'report_count_mismatch'
     elif outcome['consumerEvidence']['mismatches']:
         outcome['failure'] = 'requested_parameters_differ_from_observed_trade_policy'
+    elif outcome['accounting']['status'] != 'reconciled':
+        outcome['failure'] = 'recorded_economics_do_not_reconcile'
+    elif not window_matches:
+        outcome['failure'] = 'evaluation_window_or_trade_timestamp_mismatch'
     else:
         outcome['status'] = 'complete' if report['trades'] else 'no_trades'
     return outcome
@@ -540,6 +642,60 @@ def write_json(path, value):
         diagnostic(result)
         return result
     return {'status': 'published'}
+
+
+def dispatch_cell(payload, output, expected_candles):
+    cell = payload['cell']
+    command = ['python3', 'scripts/test-isolated.py', '--', 'python3', 'tools/backtest-matrix.py', '--cell']
+    try:
+        process = subprocess.run(command, cwd=ROOT, input=json.dumps(payload), text=True,
+                                 capture_output=True, env={'PATH': os.environ.get('PATH', '/usr/bin:/bin'),
+                                                          'TMPDIR': os.environ.get('TMPDIR', str(output))})
+    except (OSError, UnicodeError) as error:
+        return {'cell': cell, **failure('worker_execution', 'Cannot execute isolated worker', error)}
+    messages = [line[len(RESULT_PREFIX):] for line in process.stdout.splitlines() if line.startswith(RESULT_PREFIX)]
+    if len(messages) == 1:
+        result = parse_json(messages[0], 'worker_report')
+        if not isinstance(result, dict) or result.get('status') not in ('failed', 'complete', 'no_trades'):
+            result = failure('worker_report', 'Worker receipt requires an explicit outcome')
+        elif result.get('report') is not None and (not isinstance(result['report'], dict) or not isinstance(result['report'].get('summary'), dict) or not isinstance(result['report'].get('windowEndPositions'), list)):
+            result = failure('worker_report', 'Worker receipt has an unusable report')
+        elif not rejected(result) and (result.get('cell') != cell or result.get('report') is None):
+            result = failure('worker_report', 'Worker receipt does not match cell/report structure')
+        elif not rejected(result):
+            # Reconcile external success with the native run_cell contract.
+            # This is receipt admission, not another trading-policy gate.
+            report = result['report']
+            summary = report['summary']
+            coverage = report.get('dataCoverage')
+            configuration = report.get('configuration')
+            trades = report.get('trades')
+            if not isinstance(trades, list) or any(not isinstance(t, dict) or not isinstance(t.get('strategyName'), str) or not isinstance(t.get('frozenExitPolicy'), dict) or not isinstance(t['frozenExitPolicy'].get('contract'), dict) for t in trades) or not isinstance(coverage, dict) or not isinstance(configuration, dict):
+                result = failure('worker_report', 'Success requires trades, coverage and configuration')
+            elif type(result.get('runnerExitCode')) is not int or result['runnerExitCode'] != 0 or summary.get('executionComplete') is not True or coverage.get('complete') is not True:
+                result = failure('worker_report', 'Success requires completed runner execution and coverage')
+            elif not isinstance(result.get('fingerprint'), str) or not result['fingerprint'] or configuration.get('fingerprint') != result['fingerprint']:
+                result = failure('worker_report', 'Success configuration fingerprints must match')
+            elif not position_counts_match(report) or type(coverage.get('candlesProcessed')) is not int or coverage['candlesProcessed'] != expected_candles:
+                result = failure('worker_report', 'Success report counts do not reconcile')
+            elif result['status'] != ('complete' if trades else 'no_trades'):
+                result = failure('worker_report', 'Success status conflicts with trade count')
+    else:
+        result = {'status': 'failed', 'failure': 'sandbox_no_unique_receipt', 'report': None, 'log': process.stdout}
+    result['cell'] = cell
+    result['sandboxExitCode'] = process.returncode
+    if process.returncode != 0:
+        result['status'] = 'failed'
+        result.setdefault('failure', 'sandbox_nonzero_exit')
+    log = result.pop('log', '')
+    if not isinstance(log, str):
+        result = {'cell': cell, **failure('worker_report', 'Worker log must be text')}
+        log = ''
+    try:
+        (output / f"{cell['id']}.log").write_text(log + '\n' + process.stderr)
+    except (OSError, UnicodeError) as error:
+        result = {'cell': cell, **failure('publication', 'Cannot publish worker log', error)}
+    return result
 
 
 def execute_matrix(plan, candles, output, workers=1):
@@ -582,61 +738,10 @@ def execute_matrix(plan, candles, output, workers=1):
     if rejected(saved):
         return saved
 
-    def dispatch(cell):
-        payload = {'plan': plan, 'cell': cell, 'candles': candles, 'sources': manifest}
-        command = ['python3', 'scripts/test-isolated.py', '--', 'python3', 'tools/backtest-matrix.py', '--cell']
-        try:
-            process = subprocess.run(command, cwd=ROOT, input=json.dumps(payload), text=True,
-                                     capture_output=True, env={'PATH': os.environ.get('PATH', '/usr/bin:/bin'),
-                                                              'TMPDIR': os.environ.get('TMPDIR', str(output))})
-        except (OSError, UnicodeError) as error:
-            return {'cell': cell, **failure('worker_execution', 'Cannot execute isolated worker', error)}
-        messages = [line[len(RESULT_PREFIX):] for line in process.stdout.splitlines() if line.startswith(RESULT_PREFIX)]
-        if len(messages) == 1:
-            result = parse_json(messages[0], 'worker_report')
-            if not isinstance(result, dict) or result.get('status') not in ('failed', 'complete', 'no_trades'):
-                result = failure('worker_report', 'Worker receipt requires an explicit outcome')
-            elif result.get('report') is not None and (not isinstance(result['report'], dict) or not isinstance(result['report'].get('summary'), dict) or not isinstance(result['report'].get('windowEndPositions'), list)):
-                result = failure('worker_report', 'Worker receipt has an unusable report')
-            elif not rejected(result) and (result.get('cell') != cell or result.get('report') is None):
-                result = failure('worker_report', 'Worker receipt does not match cell/report structure')
-            elif not rejected(result):
-                # Reconcile external success with the native run_cell contract.
-                # This is receipt admission, not another trading-policy gate.
-                report = result['report']
-                summary = report['summary']
-                coverage = report.get('dataCoverage')
-                configuration = report.get('configuration')
-                trades = report.get('trades')
-                if not isinstance(trades, list) or any(not isinstance(t, dict) or not isinstance(t.get('strategyName'), str) or not isinstance(t.get('frozenExitPolicy'), dict) or not isinstance(t['frozenExitPolicy'].get('contract'), dict) for t in trades) or not isinstance(coverage, dict) or not isinstance(configuration, dict):
-                    result = failure('worker_report', 'Success requires trades, coverage and configuration')
-                elif type(result.get('runnerExitCode')) is not int or result['runnerExitCode'] != 0 or summary.get('executionComplete') is not True or coverage.get('complete') is not True:
-                    result = failure('worker_report', 'Success requires completed runner execution and coverage')
-                elif not isinstance(result.get('fingerprint'), str) or not result['fingerprint'] or configuration.get('fingerprint') != result['fingerprint']:
-                    result = failure('worker_report', 'Success configuration fingerprints must match')
-                elif not position_counts_match(report) or type(coverage.get('candlesProcessed')) is not int or coverage['candlesProcessed'] != len(candles):
-                    result = failure('worker_report', 'Success report counts do not reconcile')
-                elif result['status'] != ('complete' if trades else 'no_trades'):
-                    result = failure('worker_report', 'Success status conflicts with trade count')
-        else:
-            result = {'status': 'failed', 'failure': 'sandbox_no_unique_receipt', 'report': None, 'log': process.stdout}
-        result['cell'] = cell
-        result['sandboxExitCode'] = process.returncode
-        if process.returncode != 0:
-            result['status'] = 'failed'
-            result.setdefault('failure', 'sandbox_nonzero_exit')
-        log = result.pop('log', '')
-        if not isinstance(log, str):
-            result = {'cell': cell, **failure('worker_report', 'Worker log must be text')}
-            log = ''
-        try:
-            (output / f"{cell['id']}.log").write_text(log + '\n' + process.stderr)
-        except (OSError, UnicodeError) as error:
-            result = {'cell': cell, **failure('publication', 'Cannot publish worker log', error)}
-        return result
 
     with ThreadPoolExecutor(max_workers=workers) as executor:
-        futures = {executor.submit(dispatch, cell): cell for cell in cells}
+        futures = {executor.submit(dispatch_cell, {'plan': plan, 'cell': cell,
+            'candles': candles, 'sources': manifest}, output, len(candles)): cell for cell in cells}
         for future in as_completed(futures):
             cell = futures[future]
             try:
@@ -687,9 +792,290 @@ def execute_matrix(plan, candles, output, workers=1):
     return aggregate
 
 
+def utc_date(value):
+    """Experiment dates are explicit UTC calendar boundaries."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+        return None
+    try:
+        return datetime.strptime(value, '%Y-%m-%d').replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
+def candle_interval(row, timeframe):
+    """Read native availability for slicing; never manufacture an OHLC bar."""
+    interval = re.fullmatch(r'(\d+)(sec|m|h|d)', timeframe)
+    if interval is None:
+        return failure('data', 'Unsupported native timeframe')
+    duration = int(interval[1]) * {'sec': 1000, 'm': 60000, 'h': 3600000, 'd': 86400000}[interval[2]]
+    starts = [row[key] for key in ('timestamp', 't') if key in row]
+    if not starts or any(not finite(value) for value in starts):
+        return failure('data', 'Native candle requires a finite timestamp/t')
+    starts = [value * 1000 if value < 1e12 else value for value in starts]
+    if any(value <= 0 or value > 8640000000000000 or value != int(value) for value in starts):
+        return failure('data', 'Native timestamps require exact positive integer milliseconds')
+    if len(set(starts)) != 1:
+        return failure('data', 'Native candle timestamp aliases disagree')
+    ends = []
+    for key in ('etime', 'endTime', 'end'):
+        if key not in row:
+            continue
+        value = row[key]
+        if finite(value):
+            ends.append(value * 1000 if value < 1e12 else value)
+        elif isinstance(value, str):
+            try:
+                parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+                if parsed.tzinfo is None:
+                    return failure('data', 'Native end timestamp needs an explicit timezone')
+                ends.append(parsed.timestamp() * 1000)
+            except ValueError:
+                return failure('data', 'Native end timestamp is invalid')
+        else:
+            return failure('data', 'Native end timestamp is invalid')
+    end = starts[0] + duration
+    if ends and any(value != end for value in ends):
+        return failure('data', 'Native interval end conflicts with timeframe/start')
+    return starts[0], end
+
+
+def prepare_gauntlet(spec, settings, internals):
+    """Resolve one frozen parameter choice and the declared chronological checks."""
+    required = {'schemaVersion', 'experiment', 'windows', 'baselineSymbols', 'crossTickers', 'warmupBars', 'streams'}
+    if not isinstance(spec, dict) or set(spec) != required or spec['schemaVersion'] != 1:
+        return failure('gauntlet', f'Gauntlet keys must be exactly {sorted(required)}; schemaVersion is 1')
+    plan = spec['experiment']
+    cells = validate_plan(plan, settings)
+    if rejected(cells):
+        return cells
+    if len(cells) != 1 or len(plan['strategies']) != 1:
+        return failure('gauntlet', 'Freeze one strategy and one value per parameter axis before held-out evaluation')
+    baseline, cross = spec['baselineSymbols'], spec['crossTickers']
+    if (not isinstance(baseline, list) or not baseline or not isinstance(cross, list) or not cross
+            or any(not isinstance(symbol, str) or not re.fullmatch(r'[A-Z0-9]+(?:-[A-Z0-9]+)?', symbol)
+                   for symbol in baseline + cross) or len(set(baseline + cross)) != len(baseline + cross)
+            or plan['identity']['tradingPair'] not in baseline):
+        return failure('gauntlet', 'Use distinct canonical baselineSymbols/crossTickers; the experiment ticker must be a baseline symbol')
+    if type(spec['warmupBars']) is not int or spec['warmupBars'] < 0:
+        return failure('gauntlet', 'warmupBars must explicitly specify a nonnegative number of preceding bars per frame')
+    windows = spec['windows']
+    if not isinstance(windows, dict) or set(windows) != {'baseline', 'before', 'after'}:
+        return failure('gauntlet', 'windows requires baseline, before and after')
+    resolved = {}
+    for name in ('baseline', 'before', 'after'):
+        window = windows[name]
+        if not isinstance(window, dict) or set(window) != {'start', 'end'}:
+            return failure('gauntlet', f'{name} window requires start/end UTC dates')
+        start, end = utc_date(window['start']), utc_date(window['end'])
+        if start is None or end is None or start >= end or start.timestamp() <= 0:
+            return failure('gauntlet', f'{name} window must contain increasing YYYY-MM-DD UTC dates')
+        resolved[name] = {'startTimeMs': int(start.timestamp() * 1000), 'endTimeMs': int(end.timestamp() * 1000)}
+    if (resolved['before']['endTimeMs'] != resolved['baseline']['startTimeMs']
+            or resolved['baseline']['endTimeMs'] != resolved['after']['startTimeMs']):
+        return failure('gauntlet', 'Before, baseline and after must be adjacent nonoverlapping windows')
+    frames = settings['orchestrator']['mtfTimeframes']
+    declarations = spec['streams']
+    required_keys = {'candleFile', 'symbol', 'timeframe', 'provider'}
+    optional_keys = {'feed', 'adjustment', 'sessionProfile'}
+    if not isinstance(declarations, list) or not declarations:
+        return failure('gauntlet', 'streams must explicitly identify native input files')
+    stream_keys = []
+    for stream in declarations:
+        if (not isinstance(stream, dict) or not required_keys <= stream.keys()
+                or not set(stream) <= required_keys | optional_keys
+                or any(not isinstance(v, str) or not v.strip() for v in stream.values())
+                or stream['provider'] != plan['identity']['broker']):
+            return failure('gauntlet', 'Every stream needs a file/symbol/frame/native provider and optional provenance strings')
+        stream_keys.append((stream['symbol'], stream['timeframe']))
+    expected = {(symbol, frame) for symbol in baseline + cross for frame in frames}
+    if len(set(stream_keys)) != len(stream_keys) or set(stream_keys) != expected:
+        return failure('gauntlet', 'Native streams must exactly cover the selected tickers and configured observation frames; no aggregation or omitted frames')
+    policy = prepare_settings(settings, plan, cells[0])
+    if rejected(policy):
+        return policy
+    policy_hash = hashlib.sha256(json.dumps(policy[0], sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    cases = []
+    for phase in ('baseline', 'before', 'after', 'cross_ticker'):
+        for window_name in (('baseline', 'before', 'after') if phase == 'cross_ticker' else (phase,)):
+            for symbol in (cross if phase == 'cross_ticker' else baseline):
+                case_id = f'{phase}-{window_name}-{symbol}'
+                cases.append({'id': case_id, 'phase': phase, 'windowName': window_name,
+                              'symbol': symbol, 'evaluationWindow': resolved[window_name]})
+    two_year_windows = all(utc_date(w['end']).year - utc_date(w['start']).year == 2
+        and w['end'][5:] == w['start'][5:] for w in windows.values())
+    return {'cases': cases, 'cell': cells[0], 'policySha256': policy_hash,
+            'observationTimeframes': frames, 'entryTimeframes': settings['orchestrator']['entryTimeframes'],
+            'workingHistoryCapacity': internals['candleStore']['maxCandles'],
+            'twoYearWindows': two_year_windows,
+            'holdoutStatus': 'operator-declared; software cannot certify these data were never previously inspected',
+            'policySemantics': 'one frozen parameter choice; separate fresh account per ticker/window; no automatic selection or retuning'}
+
+
+def load_gauntlet_inputs(spec, prepared):
+    """Inventory exact supplied bytes before starting any trading worker."""
+    inputs = {}
+    for declaration in spec['streams']:
+        path = Path(declaration['candleFile'])
+        if not path.is_absolute():
+            path = ROOT / path
+        try:
+            raw = path.read_bytes()
+        except OSError as error:
+            return failure('data', f'Cannot read declared native file {path}', error)
+        packet = parse_json(raw, 'data')
+        if rejected(packet):
+            return packet
+        rows = packet.get('candles') if isinstance(packet, dict) else packet
+        metadata = packet.get('metadata', {}) if isinstance(packet, dict) else {}
+        if not isinstance(metadata, dict):
+            return failure('data', f'{path} has non-object metadata')
+        checked = validate_candles(rows, {'tradingPair': declaration['symbol'], 'candleTimeframe': declaration['timeframe']})
+        if rejected(checked):
+            return {**checked, 'dataFile': str(path)}
+        for field in ('symbol', 'timeframe', 'provider', 'feed', 'adjustment', 'sessionProfile'):
+            if field in metadata and field in declaration and metadata[field] != declaration[field]:
+                return failure('data', f'{path} metadata.{field} conflicts with the stream declaration')
+        ends = []
+        for index, row in enumerate(rows):
+            interval = candle_interval(row, declaration['timeframe'])
+            if rejected(interval):
+                return {**interval, 'dataFile': str(path), 'rowIndex': index}
+            ends.append(interval[1])
+        key = (declaration['symbol'], declaration['timeframe'])
+        inputs[key] = {'declaration': declaration, 'metadata': metadata, 'candles': rows, 'ends': ends,
+            'receipt': {'path': str(path), 'sha256': hashlib.sha256(raw).hexdigest(), 'bytes': len(raw),
+                        'rows': len(rows), 'firstAvailableMs': ends[0], 'lastAvailableMs': ends[-1],
+                        'declaredProvenance': declaration, 'suppliedMetadata': metadata}}
+    return inputs
+
+
+def gauntlet_case_input(spec, prepared, inputs, case):
+    from bisect import bisect_left
+    streams, coverage, failures = [], [], []
+    start, end = case['evaluationWindow']['startTimeMs'], case['evaluationWindow']['endTimeMs']
+    for frame in prepared['observationTimeframes']:
+        source = inputs[(case['symbol'], frame)]
+        first = bisect_left(source['ends'], start)
+        last = bisect_left(source['ends'], end)
+        warmup_start = max(0, first - spec['warmupBars'])
+        selected = source['candles'][warmup_start:last]
+        row = {'symbol': case['symbol'], 'timeframe': frame, 'sourceSha256': source['receipt']['sha256'],
+            'requestedWindow': case['evaluationWindow'], 'sourceRows': len(source['candles']),
+            'warmupRequested': spec['warmupBars'], 'warmupAvailable': first - warmup_start,
+            'evaluationRows': last - first, 'firstAvailableMs': source['ends'][first] if first < last else None,
+            'lastAvailableMs': source['ends'][last - 1] if first < last else None,
+            'sourceBracketsEnd': source['ends'][-1] >= end,
+            'coverageBasis': 'provided native rows; market-session completeness is not independently certified'}
+        coverage.append(row)
+        if first < spec['warmupBars'] or last == first or source['ends'][-1] < end:
+            failures.append(row)
+        streams.append({**{k: v for k, v in source['declaration'].items() if k != 'candleFile'},
+                        'metadata': source['metadata'], 'candles': selected})
+    if failures:
+        return {**failure('coverage', 'Required period/warm-up coverage is missing; no shorter period substituted'), 'coverage': coverage}
+    plan = copy.deepcopy(spec['experiment'])
+    plan['identity']['tradingPair'] = case['symbol']
+    plan['identity']['symbols'] = [case['symbol']]
+    return {'plan': plan, 'cell': prepared['cell'], 'streams': streams,
+            'evaluationWindow': case['evaluationWindow'], 'coverage': coverage}
+
+
+def execute_gauntlet(spec, output, workers=1, dry_run=False):
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    settings = read_json(ROOT / 'config/settings.json', 'settings')
+    internals = read_json(ROOT / 'config/internals.json', 'internals')
+    for value in (settings, internals):
+        if rejected(value):
+            return value
+    prepared = prepare_gauntlet(spec, settings, internals)
+    if rejected(prepared):
+        return prepared
+    inputs = load_gauntlet_inputs(spec, prepared)
+    if rejected(inputs):
+        return inputs
+    admission = []
+    for case in prepared['cases']:
+        payload = gauntlet_case_input(spec, prepared, inputs, case)
+        admission.append({'case': case, 'status': 'failed' if rejected(payload) else 'ready',
+                          'failure': payload.get('detail'), 'coverage': payload['coverage']})
+    aggregate = {'schemaVersion': 1, 'kind': 'frozen_strategy_gauntlet',
+        'status': 'input_rejected' if any(row['status'] == 'failed' for row in admission) else 'ready',
+        'prepared': prepared, 'admission': admission, 'results': [],
+        'profitabilityVerdict': 'not_assigned; execution and accounting checks do not establish a profitable strategy',
+        'data': [source['receipt'] for source in inputs.values()]}
+    if dry_run:
+        return aggregate
+    try:
+        output.mkdir(parents=True, exist_ok=False)
+    except OSError as error:
+        return failure('publication', 'Gauntlet output requires a new writable directory', error)
+    manifest = source_manifest()
+    if rejected(manifest):
+        return manifest
+    for name, value in [('gauntlet-plan.json', spec), ('sources.json', manifest), ('gauntlet.json', aggregate)]:
+        saved = write_json(output / name, value)
+        if rejected(saved):
+            return saved
+    if aggregate['status'] == 'input_rejected':
+        return aggregate
+    aggregate['sourceManifestSha256'] = hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest()
+    aggregate['status'] = 'running'
+
+    def run_case(case):
+        directory = output / case['id']
+        try:
+            directory.mkdir()
+        except OSError as error:
+            return failure('publication', 'Cannot create gauntlet case directory', error), False
+        payload = gauntlet_case_input(spec, prepared, inputs, case)
+        if rejected(payload):
+            return payload, False
+        payload['sources'] = manifest
+        expected = sum(len(stream['candles']) for stream in payload['streams'])
+        result = dispatch_cell(payload, directory, expected)
+        if result.get('status') in ('complete', 'no_trades') and result.get('policy', {}).get('settingsSha256') != prepared['policySha256']:
+            result.update(status='failed', failure='frozen_policy_changed')
+        result['gauntletCase'] = case
+        result['selectedCoverage'] = payload['coverage']
+        result['frozenPolicySha256'] = prepared['policySha256']
+        saved = write_json(directory / 'result.json', result)
+        return (saved, False) if rejected(saved) else (result, True)
+
+    for phase in ('baseline', 'before', 'after', 'cross_ticker'):
+        cases = [case for case in prepared['cases'] if case['phase'] == phase]
+        with ThreadPoolExecutor(max_workers=workers) as executor:
+            futures = {executor.submit(run_case, case): case for case in cases}
+            for future in as_completed(futures):
+                case = futures[future]
+                try:
+                    result, published = future.result()
+                except Exception as error:
+                    result = failure('worker_execution', 'Gauntlet worker failed unexpectedly', error)
+                    published = False
+                report = result.get('report') or {}
+                aggregate['results'].append({'case': case, 'status': result['status'], 'failure': result.get('failure'),
+                    'receipt': f"{case['id']}/result.json" if published else None, 'summary': report.get('summary'),
+                    'failureDetails': {key: result[key] for key in ('stage', 'detail', 'cause', 'errno') if key in result},
+                    'configurationFingerprint': result.get('fingerprint'), 'policySha256': result.get('policy', {}).get('settingsSha256'),
+                    'accounting': result.get('accounting')})
+                order = {row['id']: i for i, row in enumerate(prepared['cases'])}
+                aggregate['results'].sort(key=lambda row: order[row['case']['id']])
+                saved = write_json(output / 'gauntlet.json', aggregate)
+                if rejected(saved):
+                    return saved
+                print(f"{len(aggregate['results'])}/{len(prepared['cases'])} {case['id']} {result['status']}", flush=True)
+        if any(row['status'] == 'failed' for row in aggregate['results']):
+            break
+    aggregate['status'] = 'execution_complete' if len(aggregate['results']) == len(prepared['cases']) and all(
+        row['status'] in ('complete', 'no_trades') for row in aggregate['results']) else 'failed'
+    saved = write_json(output / 'gauntlet.json', aggregate)
+    return saved if rejected(saved) else aggregate
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--plan', type=Path, help='JSON confidence/ATR/stop-loss experiment plan')
+    parser.add_argument('--gauntlet', type=Path, help='Frozen strategy, three time windows and cross-ticker native-data plan')
     parser.add_argument('--data', type=Path, help='Raw historical REST OHLCV JSON array')
     parser.add_argument('--output', type=Path, help='New result directory (never overwrites a run)')
     parser.add_argument('--workers', type=int, default=1, help='Concurrent isolated cells; default 1')
@@ -724,6 +1110,19 @@ def main(argv=None):
                         result = run_cell(payload)
         print(RESULT_PREFIX + json.dumps(result, allow_nan=False), flush=True)
         return 1 if result['status'] == 'failed' else 0
+    if args.gauntlet is not None:
+        if args.plan is not None or args.data is not None or (args.output is None and not args.dry_run):
+            parser.error('--gauntlet replaces --plan/--data and requires --output unless --dry-run')
+        if args.workers < 1:
+            parser.error('--workers must be positive')
+        spec = read_json(args.gauntlet, 'gauntlet_input')
+        result = spec if rejected(spec) else execute_gauntlet(spec,
+            args.output.resolve() if args.output else None, args.workers, args.dry_run)
+        if args.dry_run or rejected(result):
+            print(json.dumps(result, indent=2, allow_nan=False))
+        else:
+            print(f"Gauntlet: {args.output.resolve() / 'gauntlet.json'} ({result['status']})", flush=True)
+        return 0 if result['status'] in ('ready', 'execution_complete') else 1
     if args.plan is None or args.data is None or (args.output is None and not args.dry_run):
         parser.error('--plan and --data are required, plus --output unless --dry-run')
     if args.workers < 1:

@@ -57,7 +57,7 @@ class BacktestRunner {
     return value * multiplier;
   }
 
-  _admitBacktestData(parsedData, symbol, timeframe, timeframeMs, nativeStream = null) {
+  _admitBacktestData(parsedData, symbol, timeframe, timeframeMs, nativeStream = null, evaluationWindow = null) {
     const rows = Array.isArray(parsedData) ? parsedData
       : parsedData && typeof parsedData === 'object' && Array.isArray(parsedData.candles)
         ? parsedData.candles : null;
@@ -204,6 +204,9 @@ class BacktestRunner {
       if (!rowFailure && previous && candle.t < previous.etime) {
         rowFailure = failure('overlapping_intervals', 'Candle must start at or after the previous candle end', rowIndex);
       }
+      if (!rowFailure && evaluationWindow && candle.etime >= evaluationWindow.endTimeMs) {
+        rowFailure = failure('outside_evaluation_window', 'Supplied candle becomes available at or after the evaluation end', rowIndex, 'etime');
+      }
       if (rowFailure) receipt.failures.push(rowFailure);
       else { candles.push(candle); previous = candle; receipt.validatedCandles++; }
     }
@@ -307,6 +310,7 @@ class BacktestRunner {
 
     try {
       const runtime = this.ctx.runtimeConfig;
+      const evaluationWindow = runtime.backtest.evaluationWindow;
       const isBundle = Object.hasOwn(runtime.backtest, 'candleStreams');
       const dataPath = runtime.backtest.candleDataFile;
       const symbol = isBundle ? null : this.ctx.symbol;
@@ -321,7 +325,8 @@ class BacktestRunner {
       const streams = declaredStreams.map(stream => ({
         ...stream, declaredSymbol: stream.symbol, symbol: this.ctx.normalizeSymbol(stream.symbol),
         candles: [], cursor: 0, attempted: 0, accepted: 0, processed: 0,
-        rejected: 0, lastAccepted: null, sha256: null, suppliedMetadata: null,
+        rejected: 0, warmupCandles: 0, evaluationCandles: 0,
+        lastAccepted: null, sha256: null, suppliedMetadata: null,
         admission: { status: 'rejected', expectedCandles: null, validatedCandles: 0, failures: [] },
       })).sort((left, right) => symbolOrder.indexOf(left.symbol) - symbolOrder.indexOf(right.symbol)
         || observationOrder.indexOf(left.timeframe) - observationOrder.indexOf(right.timeframe));
@@ -367,7 +372,7 @@ class BacktestRunner {
           continue;
         }
         const admitted = this._admitBacktestData(parsedData, stream.symbol, stream.timeframe,
-          this._getTimeframeMs(stream.timeframe), isBundle ? stream : null);
+          this._getTimeframeMs(stream.timeframe), isBundle ? stream : null, evaluationWindow);
         stream.candles = admitted.candles;
         stream.admission = { ...admitted.receipt, fileScopeAccepted: true };
         const metadata = !Array.isArray(parsedData) ? parsedData.metadata : null;
@@ -387,6 +392,14 @@ class BacktestRunner {
           ...failure, symbol: stream.symbol, timeframe: stream.timeframe, candleFile: stream.candleFile,
         }))),
       };
+      if (evaluationWindow && inputAdmission.status === 'accepted'
+        && !streams.some(stream => entryOrder.includes(stream.timeframe)
+          && stream.candles.some(candle => candle.etime >= evaluationWindow.startTimeMs))) {
+        inputAdmission.status = 'rejected';
+        inputAdmission.failures.push({ code: 'empty_evaluation_window',
+          message: 'No supplied entry-frame candle becomes available inside the evaluation window',
+          rowIndex: null });
+      }
       errorCount = inputAdmission.failures.length;
       const admittedCandles = streams.flatMap(stream => stream.candles.length
         ? [stream.candles[0], stream.candles.at(-1)] : []);
@@ -444,6 +457,7 @@ class BacktestRunner {
         const batchTime = Math.min(...streams.filter(stream => stream.cursor < stream.candles.length)
           .map(stream => stream.candles[stream.cursor].etime));
         const batch = streams.filter(stream => stream.candles[stream.cursor]?.etime === batchTime);
+        const isWarmup = Boolean(evaluationWindow && batchTime < evaluationWindow.startTimeMs);
         let currentStream = null;
         try {
           for (const stream of batch) {
@@ -468,6 +482,8 @@ class BacktestRunner {
               break;
             }
             acceptedCount++; stream.accepted++;
+            if (isWarmup) stream.warmupCandles++;
+            else stream.evaluationCandles++;
             lastAcceptedCandle = candle; stream.lastAccepted = candle;
             stateManager.updateLastPrice(stream.symbol, candle.c, batchTime);
             symbolMarks.set(stream.symbol, { price: candle.c, eventTimeMs: batchTime,
@@ -475,10 +491,11 @@ class BacktestRunner {
           }
           if (errorCount > 0) break;
           emitTrace(this.ctx, 'REPLAY_BATCH_READY', { eventTimeMs: batchTime,
+            phase: isWarmup ? 'warmup' : 'evaluation',
             streams: batch.map(stream => ({ symbol: stream.symbol, timeframe: stream.timeframe, rowIndex: stream.cursor })),
             marks: Object.fromEntries(symbolMarks) });
           const decisions = [];
-          for (const decisionSymbol of symbolOrder) {
+          for (const decisionSymbol of isWarmup ? [] : symbolOrder) {
             for (const decisionTimeframe of entryOrder) {
               const stream = batch.find(item => item.symbol === decisionSymbol && item.timeframe === decisionTimeframe);
               if (!stream) continue;
@@ -496,7 +513,7 @@ class BacktestRunner {
           }
           // Freeze every same-close decision input before sequential execution;
           // the normal strategy selector and shared capital/occupancy still apply.
-          for (const decisionSymbol of symbolOrder) {
+          for (const decisionSymbol of isWarmup ? [] : symbolOrder) {
             const symbolDecisions = decisions.filter(item => item.stream.symbol === decisionSymbol);
             for (const { stream, input } of symbolDecisions) {
               currentStream = stream;
@@ -676,6 +693,12 @@ class BacktestRunner {
         },
         executionFailures,
         windowEndFailures,
+        executionAccount: {
+          owner: 'StateManager',
+          initialBalance: stateManager.get('initialBalance'),
+          realizedPnL: stateManager.get('realizedPnL'),
+          openPositions: remainingTrades.length,
+        },
         patternMemory: this.ctx.patternChecker?.getMemoryStats ? this.ctx.patternChecker.getMemoryStats() : null,
         inputAdmission,
         processingFailures,
@@ -698,6 +721,14 @@ class BacktestRunner {
           finalMarks: Object.fromEntries(symbolMarks),
           coverageMode: isBundle ? 'configured_native_streams' : 'single_stream',
           coverageBasis: 'provided_rows',
+          evaluationWindow: evaluationWindow ? {
+            ...evaluationWindow,
+            startIso: new Date(evaluationWindow.startTimeMs).toISOString(),
+            endIso: new Date(evaluationWindow.endTimeMs).toISOString(),
+            boundary: 'native close availability in [startTimeMs, endTimeMs)',
+          } : null,
+          warmupCandles: streams.reduce((sum, stream) => sum + stream.warmupCandles, 0),
+          evaluationCandles: streams.reduce((sum, stream) => sum + stream.evaluationCandles, 0),
           batchCount,
           entryEvaluationCount,
           scheduling: {
@@ -716,6 +747,7 @@ class BacktestRunner {
             expectedCandles: stream.admission.expectedCandles, validatedCandles: stream.admission.validatedCandles,
             attemptedCandles: stream.attempted, acceptedCandles: stream.accepted,
             rejectedCandles: stream.rejected, candlesProcessed: stream.processed,
+            warmupCandles: stream.warmupCandles, evaluationCandles: stream.evaluationCandles,
             firstStartMs: stream.candles[0]?.t ?? null, lastStartMs: stream.candles.at(-1)?.t ?? null,
             lastEndMs: stream.candles.at(-1)?.etime ?? null, lastAcceptedStartMs: stream.lastAccepted?.t ?? null,
           })),

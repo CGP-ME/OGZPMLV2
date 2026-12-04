@@ -571,10 +571,6 @@ class BacktestRecorder {
         const positionResults = { errors: positions.errors, pending: positions.pending };
         if (positions.errors.length) return { totalTrades: null, totalExitEvents: this.trades.length,
             positionResults, message: 'Position results unavailable: exit records do not reconcile' };
-        if (this.trades.length === 0) {
-            return { totalTrades: 0, totalExitEvents: 0, positionResults, message: 'No trades recorded' };
-        }
-
         const winners = completed.filter(t => t.netPnlDollars > 0);
         const losers = completed.filter(t => t.netPnlDollars < 0);
         const breakeven = completed.filter(t => t.netPnlDollars === 0);

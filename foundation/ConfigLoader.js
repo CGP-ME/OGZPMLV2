@@ -795,7 +795,7 @@ function validateRunDescriptor(raw, descriptorPath) {
     if (!isPlainObject(raw[section])) throw new Error(`[ConfigLoader] Backtest run descriptor ${section} must be an object`);
   }
   assertExactKeys(raw.identity, 'identity', ['broker', 'assetClass', 'tradingPair', 'symbols', 'candleTimeframe']);
-  assertExactKeys(raw.data, 'data', Object.hasOwn(raw.data, 'streams') ? ['streams'] : ['candleFile']);
+  assertExactKeys(raw.data, 'data', Object.hasOwn(raw.data, 'streams') ? ['streams'] : ['candleFile'], ['evaluationWindow']);
   assertExactKeys(raw.report, 'report', ['tag', 'outputDir']);
   assertExactKeys(raw.state, 'state', ['stateFile', 'dataDir', 'freshStart']);
   assertExactKeys(raw.services, 'services', ['dashboard', 'notifications', 'sentry', 'webhookOrders']);
@@ -953,6 +953,10 @@ function applyRunDescriptor(config, sources, descriptorReceipt) {
   if (Object.hasOwn(descriptor.data, 'streams')) {
     config.backtest.candleStreams = cloneConfiguredObject(descriptor.data.streams);
     recordTreeSources(sources, 'backtest.candleStreams', config.backtest.candleStreams, `descriptor:${descriptorReceipt.path}:data.streams`);
+  }
+  if (Object.hasOwn(descriptor.data, 'evaluationWindow')) {
+    config.backtest.evaluationWindow = cloneConfiguredObject(descriptor.data.evaluationWindow);
+    recordTreeSources(sources, 'backtest.evaluationWindow', config.backtest.evaluationWindow, `descriptor:${descriptorReceipt.path}:data.evaluationWindow`);
   }
   config.backtest.reportTag = descriptor.report.tag;
   config.backtest.freshStart = descriptor.state.freshStart;
@@ -1835,6 +1839,15 @@ function validate(config, sources = {}, opts = {}) {
     errors.push('backtest mode requires a typed BACKTEST_RUN_DESCRIPTOR_PATH');
   }
   if (config.mode.backtest && activeRunDescriptor) {
+    if (Object.hasOwn(config.backtest, 'evaluationWindow')) {
+      const window = config.backtest.evaluationWindow;
+      if (!isPlainObject(window) || Object.keys(window).length !== 2
+        || !['startTimeMs', 'endTimeMs'].every(key => Number.isSafeInteger(window[key])
+          && window[key] > 0 && Number.isFinite(new Date(window[key]).getTime()))
+        || window.startTimeMs >= window.endTimeMs) {
+        errors.push('backtest.evaluationWindow requires increasing positive UTC startTimeMs/endTimeMs');
+      }
+    }
     if (!Object.hasOwn(config.backtest, 'candleStreams')) {
       requireRoleString(errors, config, 'backtest.candleDataFile');
     } else {

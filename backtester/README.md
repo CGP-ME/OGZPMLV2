@@ -1,6 +1,6 @@
 # Backtester commands and controls
 
-Checked against working source at `7d27c4c11680474201bec9028826e914920c13b8` on December 3, 2026. This is an operator reference, not a production settings change. The current checkout includes the separately recorded inherited edits.
+Updated December 4, 2026 for the frozen-strategy gauntlet. Exact source identities, execution results and review are retained in [the gauntlet receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/README.md). The earlier tool reference was checked at `7d27c4c11680474201bec9028826e914920c13b8`. The shared checkout includes separately recorded inherited edits; a run's source manifest identifies its actual build.
 
 This folder holds the operating guide and example plans. The existing runners remain in `tools/`; no second backtesting engine is introduced here. Run the commands from the repository root, `/opt/ogzprime/OGZPMLV2`.
 
@@ -11,6 +11,7 @@ The backtester supplies a way to examine entries, strategy competition, confiden
 | Question | Existing control | Important boundary |
 |---|---|---|
 | What happens at particular confidence, volatility and stop values? | `tools/backtest-matrix.py` plus an explicit JSON plan | One symbol and one native timeframe; no complete MTF input bundle |
+| Does one frozen strategy survive two years, two earlier years, two later years, and other tickers? | `tools/backtest-matrix.py --gauntlet ...` | All configured native frames; explicit windows, independent accounts and full per-case receipts; historical files must exist |
 | What happens with all native observation/entry frames? | `tools/matrix-sweep.js --dataset-descriptor ...` inside an isolated capture | Descriptor names every input stream; the preset also selects experimental settings |
 | Compare preset sizing, ATR, profit-tier or strategy cases | `tools/parallel-backtest.js` inside an isolated capture | One input file; presets are owned by canonical configuration |
 | Run one selected strategy/direction/profile on one file | `tools/single-backtest.js` inside an isolated capture | Required profile can change many settings; not a multi-stream CLI |
@@ -77,13 +78,72 @@ To compare other exact values, copy the plan and edit its arrays. A single value
 |---|---|
 | `--plan FILE` | Required JSON experiment plan |
 | `--data FILE` | Required raw native OHLCV JSON array |
+| `--gauntlet FILE` | Frozen strategy/period/ticker plan; replaces `--plan` and `--data` |
 | `--output DIR` | Required for execution; directory must be new |
 | `--workers N` | Concurrent isolated cells; default 1 |
 | `--dry-run` | Validate plan/data and print cells, without running trades |
 | `-h`, `--help` | Print help |
 | `--cell` | Internal worker mode; requires isolation and a JSON payload on stdin, not an operator experiment option |
 
-The exact plan keys are `baseProfile`, `identity`, `strategies`, `feeProfile`, `confidence`, `atrMinPercent`, and `stopLoss`. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py:26-34`. This planner has no general take-profit, trailing-stop, arbitrary-config or multi-stream flag.
+The exact experiment-plan keys are `baseProfile`, `identity`, `strategies`, `feeProfile`, `confidence`, `atrMinPercent`, and `stopLoss`. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py` under `STOP_OWNERS`. This planner has no general take-profit, trailing-stop or arbitrary-config flag. Native multi-stream inputs are available through the gauntlet plan below.
+
+## Two-year / earlier / later / cross-ticker gauntlet
+
+Use [gauntlet-example.json](gauntlet-example.json) as the complete plan template. It names one CandlePattern experiment and all seven native frames for TSLA and RIOT. Its paths are deliberately placeholders: replace them with your retained broker files. Its dates and parameter values are examples, not a recommended trading policy or a claim those periods are still unseen.
+
+The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. There is no automatic winner selection, retuning, threshold change or stopping because a result loses money. Execution/admission failures stop advancement and remain in the receipts.
+
+| Example stage | Native close availability, UTC | What stays fixed |
+|---|---|---|
+| Baseline | 2022-01-01 inclusive through 2024-01-01 exclusive | One strategy, confidence threshold, ATR minimum, stop input, fee profile and source build |
+| Earlier holdout | 2020-01-01 through 2022-01-01 | Same experiment |
+| Later holdout | 2024-01-01 through 2026-01-01 | Same experiment |
+| Cross ticker | All three windows on RIOT | Same experiment, different ticker and native data |
+
+Each ticker/window gets a fresh isolated account, fresh strategy state and empty learned stores. No positions, cash changes or learned patterns carry from another case. This evaluates a strategy across tickers; it is not a shared-capital multi-asset portfolio simulation. Multiple `baselineSymbols` and `crossTickers` are allowed, but a ticker cannot be in both groups. The `experiment.identity.tradingPair` must be one of the baseline symbols.
+
+The plan contains:
+
+- `schemaVersion: 1` and `experiment`, using the exact experiment structure above. Freeze one strategy and one value per axis; a tuning grid is refused here. Run exploratory grids separately, then choose and freeze the policy before viewing holdout results.
+- `windows.baseline`, `windows.before`, and `windows.after`, each with `start` and `end` in `YYYY-MM-DD` UTC. Windows must be adjacent and nonoverlapping. Arbitrary lengths are accepted for focused checks; the receipt explicitly records `twoYearWindows: true` only when all three are two calendar years. A shorter check is not the six-year gauntlet.
+- `baselineSymbols` and `crossTickers`, nonempty arrays of distinct canonical symbols for the same broker/asset class.
+- `warmupBars`, an explicit number of preceding native bars **per timeframe**. The example requests 250. Warm-up rows populate history and indicators before the start; no entry, exit or strategy-decision cycle runs on those rows. Sequential strategy setups from before the start are therefore not reconstructed. This models fresh strategy startup with historical indicators, not continuous pre-start strategy operation.
+- `streams`, exactly one file per selected ticker/configured observation frame. Today those frames are `1m`, `5m`, `15m`, `30m`, `1h`, `4h`, `1d`. Every declaration requires `candleFile`, `symbol`, `timeframe`, `provider`; optional provenance fields are `feed`, `adjustment`, `sessionProfile`. Provider must match the experiment broker. Paths are absolute or relative to the repository root. Files can be raw arrays or `{ "metadata": ..., "candles": [...] }`; conflicting supplied identities are refused. No bars are aggregated, filled or relabeled.
+
+After replacing the template paths and choosing the actual windows/tickers:
+
+```bash
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/gauntlet-example.json \
+  --dry-run
+
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/gauntlet-example.json \
+  --output ogz-meta/inbox/codex/2026-12-04/my-gauntlet-01 \
+  --workers 1
+```
+
+The preview runs no trades. It checks every declared file and every case before execution. Missing frames, insufficient requested warm-up, no in-window rows, or files ending short of the requested period are rejected without substituting a shorter run. Source files must extend at least to the evaluation end; rows available at/after that end are retained in the input file for coverage evidence but are excluded from the worker. Eligibility uses when the native candle closes, not its opening timestamp. The first eligible close is included; a close exactly at the end belongs to the next period. Do not trim the files exactly to the last desired trade candle.
+
+`--workers` only controls parallel isolated cases within a stage. Stages remain ordered. Each worker uses the existing `run-empire-v2.js`, strategy modules, sizing, execution, exits and recorder. Settings are copied into its disposable filesystem. The live configs, account, journals and PM2 processes are not changed. Existing five entry-trigger frames remain in effect; all seven observation frames are supplied.
+
+Results are retained in the new output directory:
+
+- `gauntlet-plan.json`: exact requested experiment, periods and data declarations.
+- `sources.json`: hashes of the actual source/configuration snapshot. Workers reject source drift before imports.
+- `gauntlet.json`: case order, full input-file hashes and provenance, per-frame coverage, frozen settings hash, progress/failures, per-case economic summary and result paths.
+- `<case>/result.json`: complete production report, configuration fingerprint, observed exit-policy evidence, selected coverage and arithmetic reconciliation.
+- `<case>/<cell-id>.log`: complete captured runner log and isolation diagnostics. These can be large; retain them rather than truncating a failing run.
+
+`execution_complete` means the scheduled cases finished with reconciled receipts. `no_trades` remains explicit; it does not demonstrate a usable strategy. A losing result remains a completed result. Each case checks gross P&L from entry/exit prices and closed quantity, proportional entry-fee allocation, closed-position quantities, summary totals, and the execution StateManager's realized P&L and final flatness. This compares execution state against recorded economics; it does not verify a real broker account in an offline simulation. These arithmetic checks and the holdout checks answer different questions: correct accounting does not establish a profitable strategy.
+
+Input acceptance establishes processing of the **provided rows**. It does not independently certify every historical market session, feed completeness, corporate-action consistency, correct trading rules or that an operator has never viewed a holdout. Choose consistent broker/feed/adjustment data and preserve acquisition receipts. The software cannot make already-inspected data unseen again. External TRAI services remain unavailable inside offline isolation; this is not proof of online model-service parity.
+
+### History length and current proof
+
+The live CandleStore's 250-bar capacity is a rolling working window, not a 250-row replay cap. The runner processes all admitted rows while retaining the configured working history. It does not automatically give strategies a six-year lookback. Requesting extra warm-up cannot enlarge that rolling capacity. The current planner and runner load JSON files into memory; a full six-year, multi-ticker run's memory/runtime capacity has not been established by the short verification.
+
+The retained data inventory found no complete two-year or six-year bundle of all seven native frames. The strongest common retained bundle is five stocks over 2025. The feature's actual proof uses bounded native MARA/RIOT periods and explicitly records `twoYearWindows: false`; it must not be presented as completed two-year holdout acceptance. [Coverage inventory](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/DATA-COVERAGE.md) records the exact available files and acquisition limitations. Obtain the missing historical bundle before claiming the full gauntlet passed.
 
 ## Matrix sweep worker flags
 
@@ -117,7 +177,7 @@ Actual native-bundle worker syntax used by the verified workflow:
 node tools/matrix-sweep.js --dataset-descriptor <sandbox-dataset.json> --solo CandlePattern --phase conf --profile current-eval --fee-profile zero --output-dir <sandbox-output>
 ```
 
-This is worker syntax, not a self-contained host command. The existing [delivered workflow](../ogz-meta/inbox/codex/2026-12-02/backtester-delivered-workflow/README.md) gives copyable preparation/capture/reconciliation commands for its frozen three-case example. That example deliberately pins its older verified source and case enumeration; it is not an arbitrary current-source experiment launcher. The flexible full-MTF workflow still requires a prepared isolated descriptor/capture. There is no single operator command today that combines arbitrary numeric flags, all native streams and exported results.
+This is worker syntax, not a self-contained host command. The existing [delivered workflow](../ogz-meta/inbox/codex/2026-12-02/backtester-delivered-workflow/README.md) gives copyable preparation/capture/reconciliation commands for its frozen three-case example. That example deliberately pins its older verified source and case enumeration; it is not an arbitrary current-source experiment launcher. The Python `--gauntlet` command above now combines all native streams, one explicit frozen parameter choice and exported results. It does not turn this older Matrix worker into an arbitrary numeric/full-MTF tuning-grid CLI.
 
 Current phase definitions live at `config/internals.json:tooling.matrixSweep.grid`. The `conf` phase has confidence values 0.25 through 0.80 in 0.05 steps **and** `orchestrator.mtfConfluenceService.minReadyTimeframes=[2,3]`. Selected strategies also add their own axes. In particular, NoWick adds entry mode and target-RR axes. Do not label such a run confidence-only without narrowing and recording those other axes inside the isolated experiment. `exits`/`full`/`quick` skip structural-exit strategies whose signals own the exit levels.
 
@@ -163,7 +223,7 @@ Current fee profiles:
 - `ttp_real`: the repository's explicit stock commission assumption, $0.005/share and $0.75 minimum per filled order; not selected in the supplied example.
 - `crypto_placeholder`: the previously authorized arbitrary 0.5% maker/0.5% taker assumption; not verified account pricing.
 
-No current CLI here accepts generic `--confidence=...`, `--stop-loss=...`, `--take-profit=...`, `--trailing-stop=...`, `--start=...` or `--end=...`. Use explicit plan arrays or the actual canonical preset/descriptor owner. Dates come from the supplied data. CLI flag names are not interchangeable across the tools.
+No current CLI here accepts generic `--confidence=...`, `--stop-loss=...`, `--take-profit=...`, `--trailing-stop=...`, `--start=...` or `--end=...`. Use explicit plan arrays or the actual canonical preset/descriptor owner. The gauntlet plan supplies explicit date windows; other commands process their supplied data without a date-window flag. CLI flag names are not interchangeable across the tools.
 
 Nothing in this reference authorizes editing the live two configuration files to run an experiment. The Python plan operates on a disposable settings copy; full-MTF changes likewise belong in the isolated experiment. The resulting report's source/configuration identity is the receipt for what actually ran.
 
