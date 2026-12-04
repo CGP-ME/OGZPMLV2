@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Confidence x ATR x stop-loss experiments around the current trading runner."""
+"""Parameter experiments and frozen-policy gauntlets through the trading runner."""
 import argparse
 import copy
 import csv
@@ -59,6 +59,22 @@ def prepare_settings(settings, plan, cell):
     checked = plan_inputs(plan, settings)
     if rejected(checked):
         return checked
+    if plan.get('mode') == 'competition':
+        result = copy.deepcopy(settings)
+        profile = copy.deepcopy(settings['launchProfiles'][plan['baseProfile']])
+        prior_filter = profile['strategies']['soloFilter']
+        profile['mode'] = 'backtest'
+        profile['confirmLive'] = False
+        profile['sessionRouter']['mode'] = 'static'
+        profile['sessionRouter']['staticSession'] = plan['identity']['assetClass']
+        profile['strategies']['soloFilter'] = []
+        result['launchProfiles']['matrix-replay'] = profile
+        return result, {'baseProfile': plan['baseProfile'], 'replayProfile': 'matrix-replay',
+            'mode': 'competition', 'priorSoloFilter': prior_filter, 'soloFilter': [],
+            'policySemantics': 'all enabled strategies compete with their existing individual settings and regime boosts',
+            'initialState': 'empty isolated account/learned stores; no live state imported',
+            'transport': 'file candles, simulated execution, static dataset session, no network',
+            'modelAvailability': 'external model services unavailable in offline sandbox; configured TrAI not disabled'}
     if not isinstance(cell, dict) or any(not finite(cell.get(k)) for k in ('confidence', 'atrMinPercent', 'stopLoss')) or not 0 <= cell['confidence'] <= 1 or cell['atrMinPercent'] < 0:
         return failure('plan', 'Cell requires valid numeric axes')
     result = copy.deepcopy(settings)
@@ -127,6 +143,8 @@ def prepare_settings(settings, plan, cell):
 
 def expand_grid(plan):
     """Stable, deduplicated Cartesian product; confidence is a 0..1 fraction."""
+    if isinstance(plan, dict) and plan.get('mode') == 'competition':
+        return [{'id': 'competition', 'mode': 'competition'}]
     if not isinstance(plan, dict) or not {'confidence', 'atrMinPercent', 'stopLoss'} <= plan.keys() or not isinstance(plan['stopLoss'], dict) or 'values' not in plan['stopLoss']:
         return failure('plan', 'Grid requires confidence, atrMinPercent and stopLoss.values')
     axes = []
@@ -156,6 +174,9 @@ def expand_grid(plan):
 
 def plan_inputs(plan, settings):
     required = {'baseProfile', 'identity', 'strategies', 'feeProfile', 'confidence', 'atrMinPercent', 'stopLoss'}
+    competition = isinstance(plan, dict) and plan.get('mode') == 'competition'
+    if competition:
+        required = {'mode', 'baseProfile', 'identity', 'feeProfile'}
     if not isinstance(plan, dict) or set(plan) != required:
         return failure('plan', f'Plan keys must be exactly {sorted(required)}')
     if not isinstance(settings, dict) or any(not isinstance(settings.get(k), dict) for k in ('launchProfiles', 'exitContracts', 'feeProfiles', 'filters', 'strategyBehavior', 'trai')):
@@ -164,12 +185,14 @@ def plan_inputs(plan, settings):
         return failure('settings', 'Settings require fee definitions, ATR policy and LLM variable name')
     if not isinstance(plan['baseProfile'], str) or plan['baseProfile'] not in settings['launchProfiles'] or not isinstance(settings['launchProfiles'][plan['baseProfile']], dict):
         return failure('plan', 'baseProfile must name an existing operational launch profile')
-    if not isinstance(plan['strategies'], list) or any(not isinstance(s, str) for s in plan['strategies']):
+    if not competition and (not isinstance(plan['strategies'], list) or any(not isinstance(s, str) for s in plan['strategies'])):
         return failure('plan', 'strategies must be an array of names')
     profile = settings['launchProfiles'][plan['baseProfile']]
     if any(not isinstance(profile.get(k), dict) for k in ('sessionRouter', 'confidence', 'strategies')):
         return failure('settings', 'Selected profile requires sessionRouter, confidence and strategies')
-    for strategy in plan['strategies']:
+    if competition and not isinstance(profile['strategies'].get('soloFilter'), list):
+        return failure('settings', 'Competition profile requires explicit strategies.soloFilter')
+    for strategy in plan.get('strategies', []):
         if strategy in settings['exitContracts']:
             contract = settings['exitContracts'][strategy]
             if not isinstance(contract, dict) or not isinstance(contract.get('timeframes', {}), dict) or any(not isinstance(v, dict) for v in contract.get('timeframes', {}).values()):
@@ -190,6 +213,8 @@ def plan_inputs(plan, settings):
     fee = settings['feeProfiles']['definitions'].get(plan['feeProfile'])
     if not isinstance(fee, dict) or not isinstance(fee.get('assetClasses'), list) or identity['assetClass'] not in fee['assetClasses']:
         return failure('plan', 'feeProfile must explicitly cover the selected asset class')
+    if competition:
+        return {'status': 'valid'}
     if not isinstance(plan['stopLoss'], dict) or set(plan['stopLoss']) != {'values', 'paths', 'unit'}:
         return failure('plan', 'stopLoss requires exactly values, paths, unit')
     if not isinstance(plan['stopLoss']['paths'], list) or any(not isinstance(p, str) for p in plan['stopLoss']['paths']):
@@ -315,6 +340,8 @@ def consumer_evidence(report, plan, cell, resolved=None):
             value = contract.get(key)
             if value not in observed[column]:
                 observed[column].append(value)
+        if plan.get('mode') == 'competition':
+            continue
         expected = {'minConfidence': cell['confidence'], 'atrMinPercent': cell['atrMinPercent']}
         for field in plan['stopLoss']['paths']:
             _, owner, key = field.split('.')
@@ -349,7 +376,9 @@ def consumer_evidence(report, plan, cell, resolved=None):
             if contract.get(key) != value:
                 evidence['mismatches'].append({'tradeId': trade.get('tradeId'), 'strategy': strategy,
                     'field': key, 'requested': value, 'observed': contract.get(key)})
-    if plan['stopLoss']['unit'] != 'percent':
+    if plan.get('mode') == 'competition':
+        evidence['policySemantics'] = 'Observed strategy-owned frozen contracts; no common parameter axes applied'
+    elif plan['stopLoss']['unit'] != 'percent':
         evidence['stopVerification'] = 'Resolved owner and observed derived distances; geometry effect requires strategy-specific comparison'
     return evidence
 
@@ -418,6 +447,91 @@ def reconcile_economics(report):
         errors.append({'reason': 'execution_account_does_not_match_recorded_fills', 'executionAccount': account})
     return {'status': 'reconciled' if not errors else 'mismatch', 'exitRows': len(report['trades']),
              'completedPositions': len(positions), 'totals': totals, 'executionAccount': account, 'mismatches': errors}
+
+
+def decision_evidence(report_root, report, active_strategies):
+    """Retain the production decision writer's records, not reconstructed votes."""
+    rows, sources = [], []
+    try:
+        paths = sorted((report_root / 'ledger').glob('autopsy_*.jsonl'))
+        for path in paths:
+            raw = path.read_bytes()
+            sources.append({'file': path.name, 'sha256': hashlib.sha256(raw).hexdigest(), 'bytes': len(raw)})
+            for line_number, line in enumerate(raw.splitlines(), 1):
+                record = parse_json(line, 'decision_receipt')
+                if rejected(record) or not isinstance(record, dict):
+                    return failure('decision_receipt', f'Malformed decision at {path.name}:{line_number}')
+                rows.append(record)
+    except OSError as error:
+        return failure('decision_receipt', 'Cannot read production decision receipts', error)
+    expected = report['dataCoverage'].get('entryEvaluationCount')
+    entries, seen = [], set()
+    summary = {'records': len(rows), 'entryEvaluations': 0, 'exitOnlyRecords': 0,
+               'selectedByStrategy': {}, 'skipReasons': {}, 'regimes': {}}
+    for row in rows:
+        if (row.get('_type') != 'decision_autopsy' or row.get('executionMode') != 'backtest'
+                or row.get('configuration', {}).get('fingerprint') != report['configuration'].get('fingerprint')
+                or not isinstance(row.get('orchestratorDecision'), dict)
+                or not isinstance(row.get('strategySignals'), list)
+                or not isinstance(row.get('decision'), dict)):
+            return failure('decision_receipt', 'Decision source, mode, configuration or structure does not match replay')
+        if row.get('source') == 'trading_loop':
+            key = (row.get('symbol'), row.get('timeframe'), row.get('candleTimestamp'))
+            if any(value is None for value in key) or key in seen:
+                return failure('decision_receipt', 'Entry decision identity is missing or duplicated')
+            seen.add(key)
+            entries.append(row)
+            winner = row['orchestratorDecision'].get('winnerStrategy')
+            if winner is not None:
+                if winner not in active_strategies:
+                    return failure('decision_receipt', 'Winner is not an active strategy in this run')
+                summary['selectedByStrategy'][winner] = summary['selectedByStrategy'].get(winner, 0) + 1
+            reason = row.get('skipReason')
+            if reason is not None:
+                summary['skipReasons'][reason] = summary['skipReasons'].get(reason, 0) + 1
+            regime = row.get('regime')
+            label = json.dumps(regime.get('currentRegime') if isinstance(regime, dict) else None)
+            summary['regimes'][label] = summary['regimes'].get(label, 0) + 1
+        elif row.get('source') == 'exit_only':
+            summary['exitOnlyRecords'] += 1
+        else:
+            return failure('decision_receipt', 'Unrecognized production decision source')
+    summary['entryEvaluations'] = len(entries)
+    if type(expected) is not int or len(entries) != expected:
+        return {**failure('decision_receipt', 'Production decision records do not cover every replay entry evaluation'),
+                'expected': expected, 'observed': len(entries), 'sourceFiles': sources}
+    return {'status': 'complete', 'source': 'TradingLoop -> DecisionAutopsyLogger',
+            'semantics': 'Decision intent before execution; selection/execute status is not proof of a fill. Actual fills are report.trades.',
+            'sourceFiles': sources, 'summary': summary, 'rows': rows}
+
+
+def strategy_regime_performance(report):
+    """Group actual completed positions; partial exits are not separate trades."""
+    positions, groups = {}, {}
+    for row in report['trades']:
+        key = (row['strategyName'], row.get('regimeAtEntry'), row.get('timeframe'))
+        if any(value is not None and not isinstance(value, str) for value in key):
+            return failure('regime_receipt', 'Trade strategy, regime and timeframe must be text or explicitly absent')
+        position = positions.setdefault(row['tradeId'], {'key': key, 'gross': 0.0, 'fees': 0.0, 'net': 0.0})
+        if position['key'] != key:
+            return failure('regime_receipt', 'Entry strategy/regime/timeframe changed between position exit rows')
+        for field, source in [('gross', 'rawPnlDollars'), ('fees', 'feesDollars'), ('net', 'netPnlDollars')]:
+            position[field] += row[source]
+    for position in positions.values():
+        key = position['key']
+        group = groups.setdefault(key, {'strategy': key[0], 'regimeAtEntry': key[1], 'timeframe': key[2],
+            'completedPositions': 0, 'wins': 0, 'losses': 0, 'breakeven': 0,
+            'grossPnl': 0.0, 'fees': 0.0, 'netPnl': 0.0})
+        group['completedPositions'] += 1
+        group['wins' if position['net'] > 0 else 'losses' if position['net'] < 0 else 'breakeven'] += 1
+        for field, source in [('grossPnl', 'gross'), ('fees', 'fees'), ('netPnl', 'net')]:
+            group[field] += position[source]
+    for group in groups.values():
+        group['averageNetPnl'] = group['netPnl'] / group['completedPositions']
+        group['winRate'] = group['wins'] / group['completedPositions']
+    return {'basis': 'Actual completed selected trades; unselected candidates have no simulated outcome in this run',
+            'regimeSource': 'BacktestRecorder.regimeAtEntry; null stays unrecorded',
+            'groups': sorted(groups.values(), key=lambda group: json.dumps([group['strategy'], group['regimeAtEntry'], group['timeframe']]))}
 
 
 def run_cell(payload):
@@ -526,15 +640,22 @@ const baseTimeframe = [...s.config.orchestrator.mtfTimeframes].sort(
 const orchestrator = new StrategyOrchestrator({mtfBaseTimeframe: baseTimeframe});
 const requested = s.config.strategies.soloFilter;
 const active = orchestrator.strategies.map(strategy => strategy.name);
+const registered = orchestrator.registeredStrategies.map(strategy => strategy.name);
 const inactive = requested.filter(name => !active.includes(name));
 console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config.fees,
-  warnings: s.warnings, strategySelection: {requested, active, inactive}}));
+  warnings: s.warnings, strategySelection: {requested, active, inactive, registered,
+    disabled: registered.filter(name => !active.includes(name))}}));
 """
+    competition = plan.get('mode') == 'competition'
     tracked_paths = ['confidence.minTradeConfidence', 'filters.atrEnabled', 'filters.atrMinPercent',
-                     'strategyBehavior.emaCrossover', 'trai.enabled', 'features.enableLearning',
-                     *plan['stopLoss']['paths']]
-    tracked_paths += [f'exitContracts.{s}.{k}' for s in plan['strategies'] for k in ('minConfidence', 'atrMinPercent')]
-    tracked_paths += [f'exitContracts.{s}.profitManagement.contractVolatilityAdjustment' for s in plan['strategies']]
+                     'strategyBehavior.emaCrossover', 'trai.enabled', 'features.enableLearning']
+    if competition:
+        tracked_paths += ['strategies', 'exitContracts', 'regimeBoosts', 'strategyBehavior',
+                          'orchestrator', 'entryLogic', 'features', 'internals.decisionRecords.autopsyEnabled']
+    else:
+        tracked_paths += plan['stopLoss']['paths']
+        tracked_paths += [f'exitContracts.{s}.{k}' for s in plan['strategies'] for k in ('minConfidence', 'atrMinPercent')]
+        tracked_paths += [f'exitContracts.{s}.profitManagement.contractVolatilityAdjustment' for s in plan['strategies']]
     try:
         probe = subprocess.run(['node', '-e', config_script, json.dumps(tracked_paths)], cwd=ROOT,
                                env=environment, text=True, capture_output=True)
@@ -552,13 +673,16 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
     if not isinstance(resolved, dict) or not isinstance(resolved.get('resolved'), dict) or not isinstance(resolved.get('fingerprint'), str) or not isinstance(resolved.get('strategySelection'), dict):
         return failure('configuration_report', 'Probe requires resolved values, fingerprint and strategy selection')
     selection = resolved['strategySelection']
-    if any(not isinstance(selection.get(k), list) or any(not isinstance(v, str) for v in selection[k]) for k in ('requested', 'active', 'inactive')) or selection['requested'] != plan['strategies'] or selection['inactive'] != [s for s in plan['strategies'] if s not in selection['active']]:
+    requested = [] if competition else plan['strategies']
+    if any(not isinstance(selection.get(k), list) or any(not isinstance(v, str) for v in selection[k]) for k in ('requested', 'active', 'inactive')) or selection['requested'] != requested or selection['inactive'] != [s for s in requested if s not in selection['active']]:
         return failure('configuration_report', 'Probe strategy selection is inconsistent')
     outcome.update(resolved)
     if resolved['strategySelection']['inactive']:
         outcome['failure'] = 'inactive_strategy_selection'
         outcome['log'] = probe.stdout + probe.stderr
         return outcome
+    if competition and (not selection['active'] or resolved['resolved'].get('internals.decisionRecords.autopsyEnabled') is not True):
+        return {**outcome, **failure('competition_configuration', 'Competition requires enabled strategies and the existing decision recorder enabled')}
     try:
         with (work / 'runner.log').open('w+') as log:
             process = subprocess.run(['node', 'run-empire-v2.js'], cwd=ROOT, env=environment,
@@ -588,6 +712,11 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
         return {**outcome, **outcome['consumerEvidence']}
     summary, coverage = report.get('summary', {}), report.get('dataCoverage', {})
     outcome['accounting'] = reconcile_economics(report)
+    if competition:
+        outcome['decisionEvidence'] = decision_evidence(work / 'reports', report, selection['active'])
+        if rejected(outcome['decisionEvidence']):
+            outcome['failure'] = 'competition_decisions_incomplete'
+            return outcome
     window_matches = True
     if 'evaluationWindow' in payload:
         expected_window = payload['evaluationWindow']
@@ -615,6 +744,11 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
     elif not window_matches:
         outcome['failure'] = 'evaluation_window_or_trade_timestamp_mismatch'
     else:
+        if competition:
+            outcome['strategyRegimePerformance'] = strategy_regime_performance(report)
+            if rejected(outcome['strategyRegimePerformance']):
+                outcome['failure'] = 'competition_regime_performance_incomplete'
+                return outcome
         outcome['status'] = 'complete' if report['trades'] else 'no_trades'
     return outcome
 
@@ -687,6 +821,20 @@ def dispatch_cell(payload, output, expected_candles):
     if process.returncode != 0:
         result['status'] = 'failed'
         result.setdefault('failure', 'sandbox_nonzero_exit')
+    decision_receipt = result.get('decisionEvidence')
+    if isinstance(decision_receipt, dict) and 'rows' in decision_receipt:
+        rows = decision_receipt.pop('rows')
+        receipt_path = output / f"{cell['id']}-decisions.jsonl"
+        try:
+            body = ''.join(json.dumps(row, allow_nan=False) + '\n' for row in rows).encode()
+            receipt_path.write_bytes(body)
+            decision_receipt['artifact'] = {'file': receipt_path.name,
+                'sha256': hashlib.sha256(body).hexdigest(), 'records': len(rows)}
+        except (OSError, UnicodeError, ValueError, TypeError) as error:
+            result['status'] = 'failed'
+            result['failure'] = 'decision_publication_failed'
+            decision_receipt['artifact'] = None
+            decision_receipt['publicationError'] = failure('publication', 'Cannot publish decision timeline', error)
     log = result.pop('log', '')
     if not isinstance(log, str):
         result = {'cell': cell, **failure('worker_report', 'Worker log must be text')}
@@ -848,8 +996,8 @@ def prepare_gauntlet(spec, settings, internals):
     cells = validate_plan(plan, settings)
     if rejected(cells):
         return cells
-    if len(cells) != 1 or len(plan['strategies']) != 1:
-        return failure('gauntlet', 'Freeze one strategy and one value per parameter axis before held-out evaluation')
+    if len(cells) != 1 or (plan.get('mode') != 'competition' and len(plan['strategies']) != 1):
+        return failure('gauntlet', 'Freeze one competition policy or one strategy/parameter choice before held-out evaluation')
     baseline, cross = spec['baselineSymbols'], spec['crossTickers']
     if (not isinstance(baseline, list) or not baseline or not isinstance(cross, list) or not cross
             or any(not isinstance(symbol, str) or not re.fullmatch(r'[A-Z0-9]+(?:-[A-Z0-9]+)?', symbol)
@@ -908,7 +1056,8 @@ def prepare_gauntlet(spec, settings, internals):
             'workingHistoryCapacity': internals['candleStore']['maxCandles'],
             'twoYearWindows': two_year_windows,
             'holdoutStatus': 'operator-declared; software cannot certify these data were never previously inspected',
-            'policySemantics': 'one frozen parameter choice; separate fresh account per ticker/window; no automatic selection or retuning'}
+            'experimentMode': 'competition' if plan.get('mode') == 'competition' else 'single_strategy',
+            'policySemantics': 'one frozen policy; separate fresh account per ticker/window; production strategy selection within each run, no parameter retuning'}
 
 
 def load_gauntlet_inputs(spec, prepared):
@@ -998,7 +1147,8 @@ def execute_gauntlet(spec, output, workers=1, dry_run=False):
         payload = gauntlet_case_input(spec, prepared, inputs, case)
         admission.append({'case': case, 'status': 'failed' if rejected(payload) else 'ready',
                           'failure': payload.get('detail'), 'coverage': payload['coverage']})
-    aggregate = {'schemaVersion': 1, 'kind': 'frozen_strategy_gauntlet',
+    aggregate = {'schemaVersion': 1,
+        'kind': 'frozen_policy_gauntlet' if prepared['experimentMode'] == 'competition' else 'frozen_strategy_gauntlet',
         'status': 'input_rejected' if any(row['status'] == 'failed' for row in admission) else 'ready',
         'prepared': prepared, 'admission': admission, 'results': [],
         'profitabilityVerdict': 'not_assigned; execution and accounting checks do not establish a profitable strategy',
@@ -1057,7 +1207,9 @@ def execute_gauntlet(spec, output, workers=1, dry_run=False):
                     'receipt': f"{case['id']}/result.json" if published else None, 'summary': report.get('summary'),
                     'failureDetails': {key: result[key] for key in ('stage', 'detail', 'cause', 'errno') if key in result},
                     'configurationFingerprint': result.get('fingerprint'), 'policySha256': result.get('policy', {}).get('settingsSha256'),
-                    'accounting': result.get('accounting')})
+                    'accounting': result.get('accounting'), 'strategySelection': result.get('strategySelection'),
+                    'decisionEvidence': result.get('decisionEvidence'),
+                    'strategyRegimePerformance': result.get('strategyRegimePerformance')})
                 order = {row['id']: i for i, row in enumerate(prepared['cases'])}
                 aggregate['results'].sort(key=lambda row: order[row['case']['id']])
                 saved = write_json(output / 'gauntlet.json', aggregate)

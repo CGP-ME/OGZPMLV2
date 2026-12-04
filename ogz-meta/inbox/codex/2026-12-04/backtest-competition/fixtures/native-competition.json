@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "experiment": {
+    "mode": "competition",
+    "baseProfile": "paper",
+    "identity": {
+      "broker": "alpaca",
+      "assetClass": "stocks",
+      "tradingPair": "MARA",
+      "symbols": [
+        "MARA"
+      ],
+      "candleTimeframe": "15m"
+    },
+    "feeProfile": "zero"
+  },
+  "windows": {
+    "baseline": {
+      "start": "2025-01-09",
+      "end": "2025-01-11"
+    },
+    "before": {
+      "start": "2025-01-07",
+      "end": "2025-01-09"
+    },
+    "after": {
+      "start": "2025-01-11",
+      "end": "2025-01-15"
+    }
+  },
+  "baselineSymbols": [
+    "MARA"
+  ],
+  "crossTickers": [
+    "RIOT"
+  ],
+  "warmupBars": 2,
+  "streams": [
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1m.json",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-5m.json",
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-15m.json",
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-30m.json",
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1h.json",
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-4h.json",
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1d.json",
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1m.json",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-5m.json",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-15m.json",
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-30m.json",
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1h.json",
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-4h.json",
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1d.json",
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    }
+  ]
+}

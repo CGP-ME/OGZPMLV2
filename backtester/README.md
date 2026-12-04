@@ -1,6 +1,6 @@
 # Backtester commands and controls
 
-Updated December 4, 2026 for the frozen-strategy gauntlet. Exact source identities, execution results and review are retained in [the gauntlet receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/README.md). The earlier tool reference was checked at `7d27c4c11680474201bec9028826e914920c13b8`. The shared checkout includes separately recorded inherited edits; a run's source manifest identifies its actual build.
+Updated December 4, 2026 for single-strategy and all-enabled-strategy competition gauntlets. Exact source identities, execution results and review are retained in [the original gauntlet receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/README.md) and [the competition receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-competition/README.md). The earlier tool reference was checked at `7d27c4c11680474201bec9028826e914920c13b8`. The shared checkout includes separately recorded inherited edits; a run's source manifest identifies its actual build.
 
 This folder holds the operating guide and example plans. The existing runners remain in `tools/`; no second backtesting engine is introduced here. Run the commands from the repository root, `/opt/ogzprime/OGZPMLV2`.
 
@@ -12,6 +12,7 @@ The backtester supplies a way to examine entries, strategy competition, confiden
 |---|---|---|
 | What happens at particular confidence, volatility and stop values? | `tools/backtest-matrix.py` plus an explicit JSON plan | One symbol and one native timeframe; no complete MTF input bundle |
 | Does one frozen strategy survive two years, two earlier years, two later years, and other tickers? | `tools/backtest-matrix.py --gauntlet ...` | All configured native frames; explicit windows, independent accounts and full per-case receipts; historical files must exist |
+| Which strategies would the bot select with all enabled strategies competing, and how did their filled trades perform by regime? | `--gauntlet` with `experiment.mode: competition` | Existing strategy-specific settings and production selector; decision timeline and actual completed-position outcomes |
 | What happens with all native observation/entry frames? | `tools/matrix-sweep.js --dataset-descriptor ...` inside an isolated capture | Descriptor names every input stream; the preset also selects experimental settings |
 | Compare preset sizing, ATR, profit-tier or strategy cases | `tools/parallel-backtest.js` inside an isolated capture | One input file; presets are owned by canonical configuration |
 | Run one selected strategy/direction/profile on one file | `tools/single-backtest.js` inside an isolated capture | Required profile can change many settings; not a multi-stream CLI |
@@ -78,20 +79,20 @@ To compare other exact values, copy the plan and edit its arrays. A single value
 |---|---|
 | `--plan FILE` | Required JSON experiment plan |
 | `--data FILE` | Required raw native OHLCV JSON array |
-| `--gauntlet FILE` | Frozen strategy/period/ticker plan; replaces `--plan` and `--data` |
+| `--gauntlet FILE` | Frozen single-strategy or competition policy, period and ticker plan; replaces `--plan` and `--data` |
 | `--output DIR` | Required for execution; directory must be new |
 | `--workers N` | Concurrent isolated cells; default 1 |
 | `--dry-run` | Validate plan/data and print cells, without running trades |
 | `-h`, `--help` | Print help |
 | `--cell` | Internal worker mode; requires isolation and a JSON payload on stdin, not an operator experiment option |
 
-The exact experiment-plan keys are `baseProfile`, `identity`, `strategies`, `feeProfile`, `confidence`, `atrMinPercent`, and `stopLoss`. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py` under `STOP_OWNERS`. This planner has no general take-profit, trailing-stop or arbitrary-config flag. Native multi-stream inputs are available through the gauntlet plan below.
+The exact numeric experiment-plan keys are `baseProfile`, `identity`, `strategies`, `feeProfile`, `confidence`, `atrMinPercent`, and `stopLoss`. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py` under `STOP_OWNERS`. This planner has no general take-profit, trailing-stop or arbitrary-config flag. Native multi-stream inputs and the separate competition-plan form are described below.
 
 ## Two-year / earlier / later / cross-ticker gauntlet
 
 Use [gauntlet-example.json](gauntlet-example.json) as the complete plan template. It names one CandlePattern experiment and all seven native frames for TSLA and RIOT. Its paths are deliberately placeholders: replace them with your retained broker files. Its dates and parameter values are examples, not a recommended trading policy or a claim those periods are still unseen.
 
-The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. There is no automatic winner selection, retuning, threshold change or stopping because a result loses money. Execution/admission failures stop advancement and remain in the receipts.
+The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. The planner never chooses or retunes a policy from the results, changes thresholds, or stops because a result loses money. The production selector still chooses among eligible strategy signals within each replay. Execution/admission failures stop advancement and remain in the receipts.
 
 | Example stage | Native close availability, UTC | What stays fixed |
 |---|---|---|
@@ -104,7 +105,7 @@ Each ticker/window gets a fresh isolated account, fresh strategy state and empty
 
 The plan contains:
 
-- `schemaVersion: 1` and `experiment`, using the exact experiment structure above. Freeze one strategy and one value per axis; a tuning grid is refused here. Run exploratory grids separately, then choose and freeze the policy before viewing holdout results.
+- `schemaVersion: 1` and `experiment`: freeze one strategy and one value per numeric axis, or use the competition form below. A tuning grid is refused here. Run exploratory grids separately, then choose and freeze the policy before viewing holdout results.
 - `windows.baseline`, `windows.before`, and `windows.after`, each with `start` and `end` in `YYYY-MM-DD` UTC. Windows must be adjacent and nonoverlapping. Arbitrary lengths are accepted for focused checks; the receipt explicitly records `twoYearWindows: true` only when all three are two calendar years. A shorter check is not the six-year gauntlet.
 - `baselineSymbols` and `crossTickers`, nonempty arrays of distinct canonical symbols for the same broker/asset class.
 - `warmupBars`, an explicit number of preceding native bars **per timeframe**. The example requests 250. Warm-up rows populate history and indicators before the start; no entry, exit or strategy-decision cycle runs on those rows. Sequential strategy setups from before the start are therefore not reconstructed. This models fresh strategy startup with historical indicators, not continuous pre-start strategy operation.
@@ -144,6 +145,52 @@ Input acceptance establishes processing of the **provided rows**. It does not in
 The live CandleStore's 250-bar capacity is a rolling working window, not a 250-row replay cap. The runner processes all admitted rows while retaining the configured working history. It does not automatically give strategies a six-year lookback. Requesting extra warm-up cannot enlarge that rolling capacity. The current planner and runner load JSON files into memory; a full six-year, multi-ticker run's memory/runtime capacity has not been established by the short verification.
 
 The retained data inventory found no complete two-year or six-year bundle of all seven native frames. The strongest common retained bundle is five stocks over 2025. The feature's actual proof uses bounded native MARA/RIOT periods and explicitly records `twoYearWindows: false`; it must not be presented as completed two-year holdout acceptance. [Coverage inventory](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/DATA-COVERAGE.md) records the exact available files and acquisition limitations. Obtain the missing historical bundle before claiming the full gauntlet passed.
+
+## All enabled strategies competing through MTF
+
+Use [competition-example.json](competition-example.json) for the same three-period/cross-ticker sequence with the bot's full enabled strategy lineup. Replace its placeholder data paths and confirm the intended periods, tickers, profile and fee assumption before execution. The `experiment` section has exactly these keys:
+
+```json
+{
+  "mode": "competition",
+  "baseProfile": "paper",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": ["TSLA"],
+    "candleTimeframe": "15m"
+  },
+  "feeProfile": "zero"
+}
+```
+
+There are no common confidence, ATR or stop axes in this mode. Each strategy retains its existing parameters, entry/exit rules, confidence settings and regime boosts. The isolated copy explicitly clears the selected profile's `soloFilter` so all **enabled** strategies can compete; disabled strategies stay disabled. The resolved receipt lists requested, registered, active and disabled names and the previous filter. The production orchestrator's existing selection/tie behavior remains in force; this feature does not implement unfinished Stop 3 policy decisions or calibrate scores.
+
+```bash
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/competition-example.json \
+  --dry-run
+
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/competition-example.json \
+  --output ogz-meta/inbox/codex/2026-12-04/my-competition-01 \
+  --workers 1
+```
+
+All seven native frames feed each ticker's replay. Production logic evaluates the configured five entry frames in their existing order; it does not invent a comparison of confidence scores across frames. One trade per asset remains enforced by the production path. Each ticker/window has its own fresh account, so this does not model simultaneous capital allocation across several assets.
+
+In addition to the standard gauntlet artifacts:
+
+- `<case>/competition-decisions.jsonl` retains the production decision-autopsy rows. They expose the candle/symbol/frame, market regime, candidate signals and scores, recorded selection reason, MTF context and gates. Empty or unavailable observations remain visible. Coverage must match every replay entry evaluation, with unique candle identities and matching configuration fingerprints. The existing autopsy recorder must already be enabled; the launcher refuses an incomplete-recording experiment instead of silently changing that setting.
+- `decisionEvidence` in each result and the aggregate counts decision records, strategy selections, skip reasons and regimes, and hashes the exported timeline. The original writer-file hashes are also retained; the exported JSONL is normalized JSON, so its byte hash differs from the original formatting.
+- `strategyRegimePerformance.groups` groups **actual completed positions** by entry strategy, recorded entry regime and timeframe. It sums partial exits into their original position and reports gross P&L, fees, net P&L, wins/losses and average net P&L. An absent entry regime remains `null`.
+
+An incomplete or unreconciled replay retains its failure and raw evidence but does not produce a completed-position performance table. Check case status before comparing results; a later artifact-publication failure is also explicit.
+
+A decision with `status: execute` records intent before the executor. It is not a fill. A selected strategy may still be blocked by an existing position or another execution condition; `report.trades` and its reconciled economics establish what actually traded. The timeline is not a separate simulation of every losing candidate.
+
+This competition run answers what the bot chose and how its filled choices performed under the **existing** regime boosts. To compare strategies that lost the selection, run their separate single-strategy gauntlets as well. Choose any proposed boost changes using development data, freeze the proposal, then evaluate untouched periods/tickers. The tool records observations; it does not automatically assign boosts or declare a profitable strategy from a short sample.
 
 ## Matrix sweep worker flags
 

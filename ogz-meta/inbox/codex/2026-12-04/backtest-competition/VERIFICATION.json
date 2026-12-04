@@ -1,0 +1,4065 @@
+{
+  "candidateTree": "0675e4020856f1b6b4f4c550f3ee9234199bddee",
+  "verifiedSourceFiles": 854,
+  "prepared": {
+    "cases": [
+      {
+        "id": "baseline-baseline-MARA",
+        "phase": "baseline",
+        "windowName": "baseline",
+        "symbol": "MARA",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000
+        }
+      },
+      {
+        "id": "before-before-MARA",
+        "phase": "before",
+        "windowName": "before",
+        "symbol": "MARA",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000
+        }
+      },
+      {
+        "id": "after-after-MARA",
+        "phase": "after",
+        "windowName": "after",
+        "symbol": "MARA",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000
+        }
+      },
+      {
+        "id": "cross_ticker-baseline-RIOT",
+        "phase": "cross_ticker",
+        "windowName": "baseline",
+        "symbol": "RIOT",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000
+        }
+      },
+      {
+        "id": "cross_ticker-before-RIOT",
+        "phase": "cross_ticker",
+        "windowName": "before",
+        "symbol": "RIOT",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000
+        }
+      },
+      {
+        "id": "cross_ticker-after-RIOT",
+        "phase": "cross_ticker",
+        "windowName": "after",
+        "symbol": "RIOT",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000
+        }
+      }
+    ],
+    "cell": {
+      "id": "competition",
+      "mode": "competition"
+    },
+    "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+    "observationTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "entryTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "workingHistoryCapacity": 250,
+    "twoYearWindows": false,
+    "holdoutStatus": "operator-declared; software cannot certify these data were never previously inspected",
+    "experimentMode": "competition",
+    "policySemantics": "one frozen policy; separate fresh account per ticker/window; production strategy selection within each run, no parameter retuning"
+  },
+  "verificationLog": {
+    "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/candidate-final-verification.log",
+    "sha256": "7ef7b4730a886de6060d26f3b8805cda3511479ede2a2d6aacea6ba0e74807b8",
+    "bytes": 36254687
+  },
+  "checks": {
+    "policy_copy_preserved": true,
+    "competition_axes_refused": {
+      "status": "failed",
+      "failure": "plan_failed",
+      "stage": "plan",
+      "detail": "Plan keys must be exactly ['baseProfile', 'feeProfile', 'identity', 'mode']"
+    },
+    "missing_decision": {
+      "status": "failed",
+      "failure": "decision_receipt_failed",
+      "stage": "decision_receipt",
+      "detail": "Production decision records do not cover every replay entry evaluation",
+      "expected": 505,
+      "observed": 504
+    },
+    "duplicate_decision": {
+      "status": "failed",
+      "failure": "decision_receipt_failed",
+      "stage": "decision_receipt",
+      "detail": "Entry decision identity is missing or duplicated"
+    },
+    "wrong_configuration": {
+      "status": "failed",
+      "failure": "decision_receipt_failed",
+      "stage": "decision_receipt",
+      "detail": "Decision source, mode, configuration or structure does not match replay"
+    },
+    "partial_exit_grouping": {
+      "strategy": "RSI",
+      "regimeAtEntry": "ranging",
+      "timeframe": "15m",
+      "completedPositions": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "grossPnl": 25.0,
+      "fees": 6.0,
+      "netPnl": 19.0,
+      "averageNetPnl": 9.5,
+      "winRate": 0.5
+    },
+    "partial_only_failed_run_initial": {
+      "status": "failed",
+      "failure": "runner_incomplete",
+      "injection": "actual runner report replaced at parse boundary with one partial-only open position",
+      "reportedCompletedPerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 1.001549999999991,
+            "fees": 0.0,
+            "netPnl": 1.001549999999991,
+            "averageNetPnl": 1.001549999999991,
+            "winRate": 1.0
+          }
+        ]
+      },
+      "accounting": {
+        "status": "mismatch",
+        "exitRows": 1,
+        "completedPositions": 1,
+        "totals": {
+          "gross": 1.001549999999991,
+          "fees": 0.0,
+          "net": 1.001549999999991
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -8.842417499999613,
+          "openPositions": 1
+        },
+        "mismatches": [
+          {
+            "tradeId": "SIM_1796381950370_xevgro",
+            "reason": "closed_quantity_or_final_exit_mismatch",
+            "closed": 5.5,
+            "entered": 11,
+            "entryOrderFee": 0,
+            "allocatedEntryFees": 0.0,
+            "finalExits": 0
+          },
+          {
+            "field": "totalPnL",
+            "expected": 1.001549999999991,
+            "recorded": -8.842417499999666
+          },
+          {
+            "field": "netPnlDollars",
+            "expected": 1.001549999999991,
+            "recorded": -8.842417499999666
+          },
+          {
+            "reason": "account_movement_does_not_match_net_fills"
+          },
+          {
+            "reason": "execution_account_does_not_match_recorded_fills",
+            "executionAccount": {
+              "owner": "StateManager",
+              "initialBalance": 10000,
+              "realizedPnL": -8.842417499999613,
+              "openPositions": 1
+            }
+          }
+        ]
+      }
+    },
+    "partial_only_failed_run_repaired": {
+      "status": "failed",
+      "failure": "runner_incomplete",
+      "injection": "actual runner report replaced at parse boundary with one partial-only open position",
+      "reportedCompletedPerformance": null,
+      "accounting": {
+        "status": "mismatch",
+        "exitRows": 1,
+        "completedPositions": 1,
+        "totals": {
+          "gross": 1.001549999999991,
+          "fees": 0.0,
+          "net": 1.001549999999991
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -8.842417499999613,
+          "openPositions": 1
+        },
+        "mismatches": [
+          {
+            "tradeId": "SIM_1796381958455_8aqphn",
+            "reason": "closed_quantity_or_final_exit_mismatch",
+            "closed": 5.5,
+            "entered": 11,
+            "entryOrderFee": 0,
+            "allocatedEntryFees": 0.0,
+            "finalExits": 0
+          },
+          {
+            "field": "totalPnL",
+            "expected": 1.001549999999991,
+            "recorded": -8.842417499999666
+          },
+          {
+            "field": "netPnlDollars",
+            "expected": 1.001549999999991,
+            "recorded": -8.842417499999666
+          },
+          {
+            "reason": "account_movement_does_not_match_net_fills"
+          },
+          {
+            "reason": "execution_account_does_not_match_recorded_fills",
+            "executionAccount": {
+              "owner": "StateManager",
+              "initialBalance": 10000,
+              "realizedPnL": -8.842417499999613,
+              "openPositions": 1
+            }
+          }
+        ]
+      }
+    },
+    "disabled_recorder_refused": {
+      "status": "failed",
+      "fees": {
+        "model": "percent",
+        "makerFee": 0,
+        "takerFee": 0,
+        "perShare": 0,
+        "minOrderFee": 0,
+        "slippage": 0.0005,
+        "totalRoundTrip": 0,
+        "safetyBuffer": 0
+      },
+      "failure": "competition_configuration_failed",
+      "stage": "competition_configuration",
+      "detail": "Competition requires enabled strategies and the existing decision recorder enabled"
+    }
+  },
+  "cases": [
+    {
+      "id": "baseline-baseline-MARA",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "e6da37ad5bb19701240eb8dabaf3ee631bfc9072069ad5abe0af68597797d5db",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 20,
+        "totalExitEvents": 20,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 6,
+        "losers": 14,
+        "breakeven": 0,
+        "winRate": "30.0",
+        "startingBalance": 10000,
+        "finalBalance": 9991.1575825,
+        "netPnlDollars": -8.842417499999666,
+        "netPnlPercent": "-0.09",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.7538670833333476,
+        "avgLoserDollars": -1.3832585714285537,
+        "avgWinnerPercent": "1.19",
+        "avgLoserPercent": "-0.71",
+        "maxDrawdownPercent": "0.12",
+        "maxDrawdownDollars": "11.95",
+        "profitFactor": "0.54",
+        "expectancy": "-0.44",
+        "maxLosingStreak": 6,
+        "maxWinningStreak": 2,
+        "bestTrade": {
+          "number": 8,
+          "strategy": "EMASMACrossover",
+          "pnl": "2.31"
+        },
+        "worstTrade": {
+          "number": 19,
+          "strategy": "CandlePattern",
+          "pnl": "-2.43"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 2,
+            "losses": 3,
+            "pnl": -1.7207649999998935,
+            "count": 5
+          },
+          "EMASMACrossover": {
+            "wins": 4,
+            "losses": 10,
+            "pnl": -4.8562774999997735,
+            "count": 14
+          },
+          "PropSafeEMAPullback": {
+            "wins": 0,
+            "losses": 1,
+            "pnl": -2.265374999999999,
+            "count": 1
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 6,
+            "pnl": 10.523202500000085
+          },
+          "stop_loss": {
+            "count": 13,
+            "pnl": -17.100244999999752
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -2.265374999999999
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.08842417500000144,
+        "totalPnL": -8.842417499999666,
+        "duration": "5.8s",
+        "candlesProcessed": 535,
+        "candlesAttempted": 535,
+        "candlesAccepted": 535,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 535,
+        "validatedCandles": 535,
+        "attemptedCandles": 535,
+        "acceptedCandles": 535,
+        "rejectedCandles": 0,
+        "candlesProcessed": 535,
+        "startTimestamp": 1736139600000,
+        "endTimestamp": 1736542740000,
+        "startIso": "2025-01-06T05:00:00.000Z",
+        "endIso": "2025-01-10T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736539200000,
+        "lastAvailableTimeMs": 1736542800000,
+        "finalMarks": {
+          "MARA": {
+            "price": 17.83,
+            "eventTimeMs": 1736542800000,
+            "timeframe": "1h",
+            "candleStartMs": 1736539200000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000,
+          "startIso": "2025-01-09T00:00:00.000Z",
+          "endIso": "2025-01-11T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 521,
+        "batchCount": 402,
+        "entryEvaluationCount": 505,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-0.json",
+            "sha256": "7c952244e0f3ac128cca1376eea2af8a8d8e525271911248bb5530ed73a0ca7f",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 387,
+              "validatedCandles": 387,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 387,
+            "validatedCandles": 387,
+            "attemptedCandles": 387,
+            "acceptedCandles": 387,
+            "rejectedCandles": 0,
+            "candlesProcessed": 387,
+            "warmupCandles": 2,
+            "evaluationCandles": 385,
+            "firstStartMs": 1736369880000,
+            "lastStartMs": 1736542740000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736542740000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-1.json",
+            "sha256": "384bb1ce5c2bf7f5657dfe1e078de3ae61ab20ea2f4b9c1b085d592c4fe7366b",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 83,
+              "validatedCandles": 83,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 83,
+            "validatedCandles": 83,
+            "attemptedCandles": 83,
+            "acceptedCandles": 83,
+            "rejectedCandles": 0,
+            "candlesProcessed": 83,
+            "warmupCandles": 2,
+            "evaluationCandles": 81,
+            "firstStartMs": 1736369400000,
+            "lastStartMs": 1736542500000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736542500000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-2.json",
+            "sha256": "1bf6aef3141da316455e632bfb6292c771a0c913e7fb52933b14a3fcd3c00498",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 30,
+              "validatedCandles": 30,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 30,
+            "validatedCandles": 30,
+            "attemptedCandles": 30,
+            "acceptedCandles": 30,
+            "rejectedCandles": 0,
+            "candlesProcessed": 30,
+            "warmupCandles": 2,
+            "evaluationCandles": 28,
+            "firstStartMs": 1736368200000,
+            "lastStartMs": 1736541900000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736541900000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-3.json",
+            "sha256": "9dcd68e50d7c41c417e51a3d7d2492fc08b3e9a9c0a0423b7204dd7b78a766f3",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 17,
+              "validatedCandles": 17,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 17,
+            "validatedCandles": 17,
+            "attemptedCandles": 17,
+            "acceptedCandles": 17,
+            "rejectedCandles": 0,
+            "candlesProcessed": 17,
+            "warmupCandles": 2,
+            "evaluationCandles": 15,
+            "firstStartMs": 1736366400000,
+            "lastStartMs": 1736541000000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736541000000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-4.json",
+            "sha256": "aac3bbe68195e608be674e3f6a0e3eb3c91b90c2908479f0d5a2f87d8bb0cbd5",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 10,
+              "validatedCandles": 10,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 10,
+            "validatedCandles": 10,
+            "attemptedCandles": 10,
+            "acceptedCandles": 10,
+            "rejectedCandles": 0,
+            "candlesProcessed": 10,
+            "warmupCandles": 2,
+            "evaluationCandles": 8,
+            "firstStartMs": 1736362800000,
+            "lastStartMs": 1736539200000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736539200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-5.json",
+            "sha256": "323878cd7ecb1985e0fb75e68a09c14e22bce3b1454d57d35d7edfc86fe66639",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 5,
+              "validatedCandles": 5,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 5,
+            "validatedCandles": 5,
+            "attemptedCandles": 5,
+            "acceptedCandles": 5,
+            "rejectedCandles": 0,
+            "candlesProcessed": 5,
+            "warmupCandles": 2,
+            "evaluationCandles": 3,
+            "firstStartMs": 1736337600000,
+            "lastStartMs": 1736524800000,
+            "lastEndMs": 1736539200000,
+            "lastAcceptedStartMs": 1736524800000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-fpvn5d7e/native-6.json",
+            "sha256": "e409a8f3be83056fc669e9640f1faa85033530fe5c177a1b32a63a52dec94f84",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 3,
+            "validatedCandles": 3,
+            "attemptedCandles": 3,
+            "acceptedCandles": 3,
+            "rejectedCandles": 0,
+            "candlesProcessed": 3,
+            "warmupCandles": 2,
+            "evaluationCandles": 1,
+            "firstStartMs": 1736139600000,
+            "lastStartMs": 1736312400000,
+            "lastEndMs": 1736398800000,
+            "lastAcceptedStartMs": 1736312400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 20,
+        "completedPositions": 20,
+        "totals": {
+          "gross": -8.842417499999666,
+          "fees": 0.0,
+          "net": -8.842417499999666
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -8.842417499999613,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 531,
+        "entryEvaluations": 505,
+        "exitOnlyRecords": 26,
+        "selectedByStrategy": {
+          "CandlePattern": 24,
+          "EMASMACrossover": 82,
+          "NoWickImbalance": 1,
+          "PropSafeEMAPullback": 4
+        },
+        "skipReasons": {
+          "warmup": 47,
+          "hold_direction": 333,
+          "below_min_confidence": 1
+        },
+        "regimes": {
+          "null": 47,
+          "\"trending_down\"": 112,
+          "\"ranging\"": 231,
+          "\"trending_up\"": 115
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 1.7648750000000462,
+            "fees": 0.0,
+            "netPnl": 1.7648750000000462,
+            "averageNetPnl": 1.7648750000000462,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 2,
+            "wins": 0,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": -3.0542699999999883,
+            "fees": 0.0,
+            "netPnl": -3.0542699999999883,
+            "averageNetPnl": -1.5271349999999941,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 2.003099999999982,
+            "fees": 0.0,
+            "netPnl": 2.003099999999982,
+            "averageNetPnl": 2.003099999999982,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.4344699999999335,
+            "fees": 0.0,
+            "netPnl": -2.4344699999999335,
+            "averageNetPnl": -2.4344699999999335,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 3,
+            "wins": 1,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": -0.6629849999999529,
+            "fees": 0.0,
+            "netPnl": -0.6629849999999529,
+            "averageNetPnl": -0.2209949999999843,
+            "winRate": 0.3333333333333333
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 6,
+            "wins": 2,
+            "losses": 4,
+            "breakeven": 0,
+            "grossPnl": -0.2665999999999542,
+            "fees": 0.0,
+            "netPnl": -0.2665999999999542,
+            "averageNetPnl": -0.0444333333333257,
+            "winRate": 0.3333333333333333
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -1.4107199999999693,
+            "fees": 0.0,
+            "netPnl": -1.4107199999999693,
+            "averageNetPnl": -1.4107199999999693,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 3,
+            "wins": 0,
+            "losses": 3,
+            "breakeven": 0,
+            "grossPnl": -3.8932124999999265,
+            "fees": 0.0,
+            "netPnl": -3.8932124999999265,
+            "averageNetPnl": -1.2977374999999756,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 1.3772400000000289,
+            "fees": 0.0,
+            "netPnl": 1.3772400000000289,
+            "averageNetPnl": 1.3772400000000289,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "PropSafeEMAPullback",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.265374999999999,
+            "fees": 0.0,
+            "netPnl": -2.265374999999999,
+            "averageNetPnl": -2.265374999999999,
+            "winRate": 0.0
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/baseline-baseline-MARA-final-decisions.jsonl",
+        "sha256": "f1f6f2a7f05bf5a7ce5224ef97e0c40f454e166f086425227738361dc7c54266",
+        "records": 531
+      }
+    },
+    {
+      "id": "before-before-MARA",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "cb5d0ad4367a98b8c43673fffcc7920fd33a8aff458ef387520e9b42db21dc0a",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 38,
+        "totalExitEvents": 38,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 19,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "50.0",
+        "startingBalance": 10000,
+        "finalBalance": 10009.724675000001,
+        "netPnlDollars": 9.724675000000925,
+        "netPnlPercent": "0.10",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 2.441919210526335,
+        "avgLoserDollars": -1.930094210526286,
+        "avgWinnerPercent": "1.04",
+        "avgLoserPercent": "-0.79",
+        "maxDrawdownPercent": "0.16",
+        "maxDrawdownDollars": "15.55",
+        "profitFactor": "1.27",
+        "expectancy": "0.26",
+        "maxLosingStreak": 7,
+        "maxWinningStreak": 4,
+        "bestTrade": {
+          "number": 6,
+          "strategy": "EMASMACrossover",
+          "pnl": "4.67"
+        },
+        "worstTrade": {
+          "number": 22,
+          "strategy": "EMATrendRetest",
+          "pnl": "-4.07"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 2,
+            "losses": 1,
+            "pnl": 1.6782250000000118,
+            "count": 3
+          },
+          "EMASMACrossover": {
+            "wins": 17,
+            "losses": 17,
+            "pnl": 12.119500000000922,
+            "count": 34
+          },
+          "EMATrendRetest": {
+            "wins": 0,
+            "losses": 1,
+            "pnl": -4.073050000000009,
+            "count": 1
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 17,
+            "pnl": 44.13012500000035
+          },
+          "stop_loss": {
+            "count": 19,
+            "pnl": -36.67178999999943
+          },
+          "max_hold_winner": {
+            "count": 1,
+            "pnl": 0.7088500000000053
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": 1.5574900000000085
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": 0.09724675000002403,
+        "totalPnL": 9.724675000000925,
+        "duration": "14.7s",
+        "candlesProcessed": 972,
+        "candlesAttempted": 972,
+        "candlesAccepted": 972,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 972,
+        "validatedCandles": 972,
+        "attemptedCandles": 972,
+        "acceptedCandles": 972,
+        "rejectedCandles": 0,
+        "candlesProcessed": 972,
+        "startTimestamp": 1735794000000,
+        "endTimestamp": 1736369940000,
+        "startIso": "2025-01-02T05:00:00.000Z",
+        "endIso": "2025-01-08T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736366400000,
+        "lastAvailableTimeMs": 1736370000000,
+        "finalMarks": {
+          "MARA": {
+            "price": 18.33,
+            "eventTimeMs": 1736370000000,
+            "timeframe": "1h",
+            "candleStartMs": 1736366400000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000,
+          "startIso": "2025-01-07T00:00:00.000Z",
+          "endIso": "2025-01-09T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 958,
+        "batchCount": 728,
+        "entryEvaluationCount": 930,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-0.json",
+            "sha256": "74366c5cf9c6517f9ff95eab8b7b7306578c379f2a8f268ed35553034946847d",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 704,
+              "validatedCandles": 704,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 704,
+            "validatedCandles": 704,
+            "attemptedCandles": 704,
+            "acceptedCandles": 704,
+            "rejectedCandles": 0,
+            "candlesProcessed": 704,
+            "warmupCandles": 2,
+            "evaluationCandles": 702,
+            "firstStartMs": 1736197080000,
+            "lastStartMs": 1736369940000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369940000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-1.json",
+            "sha256": "a9f17f1b8251a1aa4bdae21cc9a24d3bcbcc18549cbbeb0c79df0fc9cfc6aefb",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 158,
+              "validatedCandles": 158,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 158,
+            "validatedCandles": 158,
+            "attemptedCandles": 158,
+            "acceptedCandles": 158,
+            "rejectedCandles": 0,
+            "candlesProcessed": 158,
+            "warmupCandles": 2,
+            "evaluationCandles": 156,
+            "firstStartMs": 1736196600000,
+            "lastStartMs": 1736369700000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369700000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-2.json",
+            "sha256": "3dc81050b3fcc188ad654c4dbad7cdc619fa0dece30173d0ad546805b3996f9d",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 54,
+              "validatedCandles": 54,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 54,
+            "validatedCandles": 54,
+            "attemptedCandles": 54,
+            "acceptedCandles": 54,
+            "rejectedCandles": 0,
+            "candlesProcessed": 54,
+            "warmupCandles": 2,
+            "evaluationCandles": 52,
+            "firstStartMs": 1736195400000,
+            "lastStartMs": 1736369100000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-3.json",
+            "sha256": "69dc532b29831dbed81c0b5c938a55b67354aeaf6144105aa5cd941710dfbe93",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "warmupCandles": 2,
+            "evaluationCandles": 26,
+            "firstStartMs": 1736193600000,
+            "lastStartMs": 1736368200000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736368200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-4.json",
+            "sha256": "fb2a1ff44ccdf1c395e64ad2ee2657145d8469a79cb0b16a53b2b98235bd9e08",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 16,
+              "validatedCandles": 16,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 16,
+            "validatedCandles": 16,
+            "attemptedCandles": 16,
+            "acceptedCandles": 16,
+            "rejectedCandles": 0,
+            "candlesProcessed": 16,
+            "warmupCandles": 2,
+            "evaluationCandles": 14,
+            "firstStartMs": 1736190000000,
+            "lastStartMs": 1736366400000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736366400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-5.json",
+            "sha256": "b3403a88341c055dbe07776052559491023b7650897b64ae33df0b9b01fdc0ed",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 8,
+              "validatedCandles": 8,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 8,
+            "validatedCandles": 8,
+            "attemptedCandles": 8,
+            "acceptedCandles": 8,
+            "rejectedCandles": 0,
+            "candlesProcessed": 8,
+            "warmupCandles": 2,
+            "evaluationCandles": 6,
+            "firstStartMs": 1736164800000,
+            "lastStartMs": 1736352000000,
+            "lastEndMs": 1736366400000,
+            "lastAcceptedStartMs": 1736352000000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-oyjj5ekv/native-6.json",
+            "sha256": "bb138c417af608b8790582000f3cb303278ce432aaec6ae89156565c75bc04df",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 4,
+              "validatedCandles": 4,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 4,
+            "validatedCandles": 4,
+            "attemptedCandles": 4,
+            "acceptedCandles": 4,
+            "rejectedCandles": 0,
+            "candlesProcessed": 4,
+            "warmupCandles": 2,
+            "evaluationCandles": 2,
+            "firstStartMs": 1735794000000,
+            "lastStartMs": 1736226000000,
+            "lastEndMs": 1736312400000,
+            "lastAcceptedStartMs": 1736226000000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 38,
+        "completedPositions": 38,
+        "totals": {
+          "gross": 9.724675000000925,
+          "fees": 0.0,
+          "net": 9.724675000000925
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 9.724675000000843,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 969,
+        "entryEvaluations": 930,
+        "exitOnlyRecords": 39,
+        "selectedByStrategy": {
+          "CandlePattern": 26,
+          "EMASMACrossover": 252,
+          "EMATrendRetest": 1,
+          "PropSafeEMAPullback": 3
+        },
+        "skipReasons": {
+          "warmup": 54,
+          "hold_direction": 575
+        },
+        "regimes": {
+          "null": 54,
+          "\"ranging\"": 417,
+          "\"trending_down\"": 309,
+          "\"trending_up\"": 149,
+          "\"volatile\"": 1
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 2,
+            "wins": 1,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -0.047749999999986414,
+            "fees": 0.0,
+            "netPnl": -0.047749999999986414,
+            "averageNetPnl": -0.023874999999993207,
+            "winRate": 0.5
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 1.7259749999999983,
+            "fees": 0.0,
+            "netPnl": 1.7259749999999983,
+            "averageNetPnl": 1.7259749999999983,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 8,
+            "wins": 3,
+            "losses": 5,
+            "breakeven": 0,
+            "grossPnl": -1.7891949999998502,
+            "fees": 0.0,
+            "netPnl": -1.7891949999998502,
+            "averageNetPnl": -0.22364937499998128,
+            "winRate": 0.375
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 13,
+            "wins": 5,
+            "losses": 8,
+            "breakeven": 0,
+            "grossPnl": -0.9826749999994853,
+            "fees": 0.0,
+            "netPnl": -0.9826749999994853,
+            "averageNetPnl": -0.07559038461534502,
+            "winRate": 0.38461538461538464
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 8,
+            "wins": 5,
+            "losses": 3,
+            "breakeven": 0,
+            "grossPnl": 7.150405000000163,
+            "fees": 0.0,
+            "netPnl": 7.150405000000163,
+            "averageNetPnl": 0.8938006250000203,
+            "winRate": 0.625
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 2.4780300000000324,
+            "fees": 0.0,
+            "netPnl": 2.4780300000000324,
+            "averageNetPnl": 2.4780300000000324,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 4,
+            "wins": 3,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": 5.262935000000063,
+            "fees": 0.0,
+            "netPnl": 5.262935000000063,
+            "averageNetPnl": 1.3157337500000157,
+            "winRate": 0.75
+          },
+          {
+            "strategy": "EMATrendRetest",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -4.073050000000009,
+            "fees": 0.0,
+            "netPnl": -4.073050000000009,
+            "averageNetPnl": -4.073050000000009,
+            "winRate": 0.0
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/before-before-MARA-final-decisions.jsonl",
+        "sha256": "1acbea58725db046d4a8b4f303508ca3318f95529f9b881d16039388b74e3aa1",
+        "records": 969
+      }
+    },
+    {
+      "id": "after-after-MARA",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "65aa215f631e5848a646e83d6c52e66c161153a41a551d0b60973f33f0fa13cc",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 31,
+        "totalExitEvents": 31,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 11,
+        "losers": 20,
+        "breakeven": 0,
+        "winRate": "35.5",
+        "startingBalance": 10000,
+        "finalBalance": 10002.640525,
+        "netPnlDollars": 2.640525000000475,
+        "netPnlPercent": "0.03",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 3.314172500000019,
+        "avgLoserDollars": -1.6907686249999858,
+        "avgWinnerPercent": "1.28",
+        "avgLoserPercent": "-0.67",
+        "maxDrawdownPercent": "0.10",
+        "maxDrawdownDollars": "10.06",
+        "profitFactor": "1.08",
+        "expectancy": "0.09",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 16,
+          "strategy": "DonchianBreakout",
+          "pnl": "11.16"
+        },
+        "worstTrade": {
+          "number": 27,
+          "strategy": "EMASMACrossover",
+          "pnl": "-3.51"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 2,
+            "losses": 3,
+            "pnl": 0.5328875000001574,
+            "count": 5
+          },
+          "EMASMACrossover": {
+            "wins": 8,
+            "losses": 17,
+            "pnl": -9.04801249999972,
+            "count": 25
+          },
+          "DonchianBreakout": {
+            "wins": 1,
+            "losses": 0,
+            "pnl": 11.155650000000037,
+            "count": 1
+          }
+        },
+        "exitStats": {
+          "stop_loss": {
+            "count": 18,
+            "pnl": -33.685969999999784
+          },
+          "take_profit": {
+            "count": 10,
+            "pnl": 25.30024750000016
+          },
+          "channel_trail": {
+            "count": 1,
+            "pnl": 11.155650000000037
+          },
+          "trailing_stop": {
+            "count": 1,
+            "pnl": -0.026292499999986063
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -0.10310999999995119
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": 0.0264052500000167,
+        "totalPnL": 2.640525000000475,
+        "duration": "13.4s",
+        "candlesProcessed": 975,
+        "candlesAttempted": 975,
+        "candlesAccepted": 975,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 975,
+        "validatedCandles": 975,
+        "attemptedCandles": 975,
+        "acceptedCandles": 975,
+        "rejectedCandles": 0,
+        "candlesProcessed": 975,
+        "startTimestamp": 1736226000000,
+        "endTimestamp": 1736888340000,
+        "startIso": "2025-01-07T05:00:00.000Z",
+        "endIso": "2025-01-14T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736884800000,
+        "lastAvailableTimeMs": 1736888400000,
+        "finalMarks": {
+          "MARA": {
+            "price": 17.36,
+            "eventTimeMs": 1736888400000,
+            "timeframe": "1h",
+            "candleStartMs": 1736884800000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000,
+          "startIso": "2025-01-11T00:00:00.000Z",
+          "endIso": "2025-01-15T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 961,
+        "batchCount": 732,
+        "entryEvaluationCount": 932,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-0.json",
+            "sha256": "d8a0f1b5898abd95ba934629ecda3377c967484f17f110ab408bb4acc6a95859",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 704,
+              "validatedCandles": 704,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 704,
+            "validatedCandles": 704,
+            "attemptedCandles": 704,
+            "acceptedCandles": 704,
+            "rejectedCandles": 0,
+            "candlesProcessed": 704,
+            "warmupCandles": 2,
+            "evaluationCandles": 702,
+            "firstStartMs": 1736542680000,
+            "lastStartMs": 1736888340000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736888340000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-1.json",
+            "sha256": "64cb6b7b6d304b93d63014ae85de2cd46edf4949e742fbf9bb28f2414331cbbd",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 159,
+              "validatedCandles": 159,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 159,
+            "validatedCandles": 159,
+            "attemptedCandles": 159,
+            "acceptedCandles": 159,
+            "rejectedCandles": 0,
+            "candlesProcessed": 159,
+            "warmupCandles": 2,
+            "evaluationCandles": 157,
+            "firstStartMs": 1736542200000,
+            "lastStartMs": 1736888100000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736888100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-2.json",
+            "sha256": "a74a6d81860f466e7722fede18000f0d4b8a9d75a6ed5f550e5121b25686f132",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 55,
+              "validatedCandles": 55,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 55,
+            "validatedCandles": 55,
+            "attemptedCandles": 55,
+            "acceptedCandles": 55,
+            "rejectedCandles": 0,
+            "candlesProcessed": 55,
+            "warmupCandles": 2,
+            "evaluationCandles": 53,
+            "firstStartMs": 1736541000000,
+            "lastStartMs": 1736887500000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736887500000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-3.json",
+            "sha256": "3f3f379d2e08eba8d6359bae6b012683fdb941eaad4e91f3bc5719c58e900dc1",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 29,
+              "validatedCandles": 29,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 29,
+            "validatedCandles": 29,
+            "attemptedCandles": 29,
+            "acceptedCandles": 29,
+            "rejectedCandles": 0,
+            "candlesProcessed": 29,
+            "warmupCandles": 2,
+            "evaluationCandles": 27,
+            "firstStartMs": 1736539200000,
+            "lastStartMs": 1736886600000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736886600000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-4.json",
+            "sha256": "be62585a0cd67f35c389ab3b5cb7797889a111d021bbd76a6af1e6ea5c2fb61d",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 16,
+              "validatedCandles": 16,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 16,
+            "validatedCandles": 16,
+            "attemptedCandles": 16,
+            "acceptedCandles": 16,
+            "rejectedCandles": 0,
+            "candlesProcessed": 16,
+            "warmupCandles": 2,
+            "evaluationCandles": 14,
+            "firstStartMs": 1736535600000,
+            "lastStartMs": 1736884800000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736884800000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-5.json",
+            "sha256": "2209b5872072fa507b47879a94666fb46ebecb7553f79a0e94e62b2d850c1c5e",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 8,
+              "validatedCandles": 8,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 8,
+            "validatedCandles": 8,
+            "attemptedCandles": 8,
+            "acceptedCandles": 8,
+            "rejectedCandles": 0,
+            "candlesProcessed": 8,
+            "warmupCandles": 2,
+            "evaluationCandles": 6,
+            "firstStartMs": 1736510400000,
+            "lastStartMs": 1736870400000,
+            "lastEndMs": 1736884800000,
+            "lastAcceptedStartMs": 1736870400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-mzopbzri/native-6.json",
+            "sha256": "8d382dad9bab13ae07cf9565e3262c017648c7c64ad5ec9e1ff3de48e9307269",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 4,
+              "validatedCandles": 4,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 4,
+            "validatedCandles": 4,
+            "attemptedCandles": 4,
+            "acceptedCandles": 4,
+            "rejectedCandles": 0,
+            "candlesProcessed": 4,
+            "warmupCandles": 2,
+            "evaluationCandles": 2,
+            "firstStartMs": 1736226000000,
+            "lastStartMs": 1736744400000,
+            "lastEndMs": 1736830800000,
+            "lastAcceptedStartMs": 1736744400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 31,
+        "completedPositions": 31,
+        "totals": {
+          "gross": 2.6405250000004763,
+          "fees": 0.0,
+          "net": 2.6405250000004763
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": 2.6405250000003377,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 962,
+        "entryEvaluations": 932,
+        "exitOnlyRecords": 30,
+        "selectedByStrategy": {
+          "CandlePattern": 27,
+          "EMASMACrossover": 219,
+          "DonchianBreakout": 1,
+          "PropSafeEMAPullback": 5,
+          "EMATrendRetest": 1,
+          "NoWickImbalance": 1
+        },
+        "skipReasons": {
+          "warmup": 54,
+          "hold_direction": 599
+        },
+        "regimes": {
+          "null": 54,
+          "\"trending_down\"": 220,
+          "\"ranging\"": 453,
+          "\"trending_up\"": 203,
+          "\"volatile\"": 2
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -1.2049974999999478,
+            "fees": 0.0,
+            "netPnl": -1.2049974999999478,
+            "averageNetPnl": -1.2049974999999478,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 4,
+            "wins": 2,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": 1.7378850000001052,
+            "fees": 0.0,
+            "netPnl": 1.7378850000001052,
+            "averageNetPnl": 0.4344712500000263,
+            "winRate": 0.5
+          },
+          {
+            "strategy": "DonchianBreakout",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 11.155650000000037,
+            "fees": 0.0,
+            "netPnl": 11.155650000000037,
+            "averageNetPnl": 11.155650000000037,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 3,
+            "wins": 2,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": 3.2989600000000503,
+            "fees": 0.0,
+            "netPnl": 3.2989600000000503,
+            "averageNetPnl": 1.09965333333335,
+            "winRate": 0.6666666666666666
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 5,
+            "wins": 3,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": 5.842335000000052,
+            "fees": 0.0,
+            "netPnl": 5.842335000000052,
+            "averageNetPnl": 1.1684670000000104,
+            "winRate": 0.6
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 7,
+            "wins": 2,
+            "losses": 5,
+            "breakeven": 0,
+            "grossPnl": -3.5426600000000263,
+            "fees": 0.0,
+            "netPnl": -3.5426600000000263,
+            "averageNetPnl": -0.5060942857142895,
+            "winRate": 0.2857142857142857
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "1m",
+            "completedPositions": 3,
+            "wins": 0,
+            "losses": 3,
+            "breakeven": 0,
+            "grossPnl": -5.313164999999991,
+            "fees": 0.0,
+            "netPnl": -5.313164999999991,
+            "averageNetPnl": -1.771054999999997,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 7,
+            "wins": 1,
+            "losses": 6,
+            "breakeven": 0,
+            "grossPnl": -9.333482499999803,
+            "fees": 0.0,
+            "netPnl": -9.333482499999803,
+            "averageNetPnl": -1.3333546428571148,
+            "winRate": 0.14285714285714285
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/after-after-MARA-final-decisions.jsonl",
+        "sha256": "40442c3607b1d00ee5863180b5c27967aff7cf3365d6e8127777e35d92d81986",
+        "records": 962
+      }
+    },
+    {
+      "id": "cross_ticker-baseline-RIOT",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "c291b3d453dc4e31c733102bfd3cdb1fd03eeed48708a5e774ec42724ec6cf68",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 27,
+        "totalExitEvents": 27,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 8,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "29.6",
+        "startingBalance": 10000,
+        "finalBalance": 9986.270170000002,
+        "netPnlDollars": -13.729829999999284,
+        "netPnlPercent": "-0.14",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 2.310155312500018,
+        "avgLoserDollars": -1.6953196052631276,
+        "avgWinnerPercent": "1.16",
+        "avgLoserPercent": "-0.73",
+        "maxDrawdownPercent": "0.16",
+        "maxDrawdownDollars": "15.85",
+        "profitFactor": "0.57",
+        "expectancy": "-0.51",
+        "maxLosingStreak": 6,
+        "maxWinningStreak": 2,
+        "bestTrade": {
+          "number": 2,
+          "strategy": "EMASMACrossover",
+          "pnl": "3.05"
+        },
+        "worstTrade": {
+          "number": 26,
+          "strategy": "EMASMACrossover",
+          "pnl": "-3.16"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 2,
+            "losses": 2,
+            "pnl": 0.9291725000000759,
+            "count": 4
+          },
+          "EMASMACrossover": {
+            "wins": 6,
+            "losses": 17,
+            "pnl": -14.65900249999936,
+            "count": 23
+          }
+        },
+        "exitStats": {
+          "stop_loss": {
+            "count": 18,
+            "pnl": -32.09117249999945
+          },
+          "take_profit": {
+            "count": 8,
+            "pnl": 18.481242500000143
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -0.1198999999999728
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.13729829999998833,
+        "totalPnL": -13.729829999999284,
+        "duration": "5.9s",
+        "candlesProcessed": 525,
+        "candlesAttempted": 525,
+        "candlesAccepted": 525,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 525,
+        "validatedCandles": 525,
+        "attemptedCandles": 525,
+        "acceptedCandles": 525,
+        "rejectedCandles": 0,
+        "candlesProcessed": 525,
+        "startTimestamp": 1736139600000,
+        "endTimestamp": 1736542740000,
+        "startIso": "2025-01-06T05:00:00.000Z",
+        "endIso": "2025-01-10T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736539200000,
+        "lastAvailableTimeMs": 1736542800000,
+        "finalMarks": {
+          "RIOT": {
+            "price": 11.99,
+            "eventTimeMs": 1736542800000,
+            "timeframe": "1h",
+            "candleStartMs": 1736539200000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736380800000,
+          "endTimeMs": 1736553600000,
+          "startIso": "2025-01-09T00:00:00.000Z",
+          "endIso": "2025-01-11T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 511,
+        "batchCount": 395,
+        "entryEvaluationCount": 497,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "RIOT"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-0.json",
+            "sha256": "facd725fcafbcf741afb0f4f59154d6cf8173be3c01f0dfc90b1c19755eaad2d",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 385,
+              "validatedCandles": 385,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 385,
+            "validatedCandles": 385,
+            "attemptedCandles": 385,
+            "acceptedCandles": 385,
+            "rejectedCandles": 0,
+            "candlesProcessed": 385,
+            "warmupCandles": 2,
+            "evaluationCandles": 383,
+            "firstStartMs": 1736369880000,
+            "lastStartMs": 1736542740000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736542740000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-1.json",
+            "sha256": "f109ae8fc81131614e667604123640f9c02c80e5b3ad585328ea3106ae3f1a72",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 80,
+              "validatedCandles": 80,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 80,
+            "validatedCandles": 80,
+            "attemptedCandles": 80,
+            "acceptedCandles": 80,
+            "rejectedCandles": 0,
+            "candlesProcessed": 80,
+            "warmupCandles": 2,
+            "evaluationCandles": 78,
+            "firstStartMs": 1736369400000,
+            "lastStartMs": 1736542500000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736542500000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-2.json",
+            "sha256": "522bcf338adddbc947e1c470d0b0a6f6fded912c4799e174fb25cf426bbfaca1",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "warmupCandles": 2,
+            "evaluationCandles": 26,
+            "firstStartMs": 1736368200000,
+            "lastStartMs": 1736541900000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736541900000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-3.json",
+            "sha256": "30e7832c1e55432fb0f37f623e74ad6224e15dc14a0f24a465c83532c46904de",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 15,
+              "validatedCandles": 15,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 15,
+            "validatedCandles": 15,
+            "attemptedCandles": 15,
+            "acceptedCandles": 15,
+            "rejectedCandles": 0,
+            "candlesProcessed": 15,
+            "warmupCandles": 2,
+            "evaluationCandles": 13,
+            "firstStartMs": 1736366400000,
+            "lastStartMs": 1736541000000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736541000000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-4.json",
+            "sha256": "116190f25d328eab77bd4d13ba5cf5a1735c1d2c9401beb37f9df900b261395f",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 9,
+              "validatedCandles": 9,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 9,
+            "validatedCandles": 9,
+            "attemptedCandles": 9,
+            "acceptedCandles": 9,
+            "rejectedCandles": 0,
+            "candlesProcessed": 9,
+            "warmupCandles": 2,
+            "evaluationCandles": 7,
+            "firstStartMs": 1736362800000,
+            "lastStartMs": 1736539200000,
+            "lastEndMs": 1736542800000,
+            "lastAcceptedStartMs": 1736539200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-5.json",
+            "sha256": "10c659efe0e61938dd31f175fcfcd534bf2fed2ab30de15cf59a29496c539eea",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 5,
+              "validatedCandles": 5,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 5,
+            "validatedCandles": 5,
+            "attemptedCandles": 5,
+            "acceptedCandles": 5,
+            "rejectedCandles": 0,
+            "candlesProcessed": 5,
+            "warmupCandles": 2,
+            "evaluationCandles": 3,
+            "firstStartMs": 1736337600000,
+            "lastStartMs": 1736524800000,
+            "lastEndMs": 1736539200000,
+            "lastAcceptedStartMs": 1736524800000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-exvc3tod/native-6.json",
+            "sha256": "1af73a307b0b952ee3d1aeec3a941f2f81807d9b788ff8624e80de8e07aaf243",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 3,
+            "validatedCandles": 3,
+            "attemptedCandles": 3,
+            "acceptedCandles": 3,
+            "rejectedCandles": 0,
+            "candlesProcessed": 3,
+            "warmupCandles": 2,
+            "evaluationCandles": 1,
+            "firstStartMs": 1736139600000,
+            "lastStartMs": 1736312400000,
+            "lastEndMs": 1736398800000,
+            "lastAcceptedStartMs": 1736312400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 27,
+        "completedPositions": 27,
+        "totals": {
+          "gross": -13.729829999999284,
+          "fees": 0.0,
+          "net": -13.729829999999284
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -13.72982999999931,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 524,
+        "entryEvaluations": 497,
+        "exitOnlyRecords": 27,
+        "selectedByStrategy": {
+          "CandlePattern": 10,
+          "EMASMACrossover": 102,
+          "PropSafeEMAPullback": 7
+        },
+        "skipReasons": {
+          "warmup": 46,
+          "hold_direction": 316,
+          "opposite_entry_same_instant": 1
+        },
+        "regimes": {
+          "null": 46,
+          "\"trending_down\"": 97,
+          "\"ranging\"": 193,
+          "\"trending_up\"": 156,
+          "\"volatile\"": 5
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 2,
+            "wins": 1,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": 0.9060100000000317,
+            "fees": 0.0,
+            "netPnl": 0.9060100000000317,
+            "averageNetPnl": 0.45300500000001587,
+            "winRate": 0.5
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.070004999999968,
+            "fees": 0.0,
+            "netPnl": -2.070004999999968,
+            "averageNetPnl": -2.070004999999968,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 2.0931675000000123,
+            "fees": 0.0,
+            "netPnl": 2.0931675000000123,
+            "averageNetPnl": 2.0931675000000123,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 2,
+            "wins": 2,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 5.6213500000000325,
+            "fees": 0.0,
+            "netPnl": 5.6213500000000325,
+            "averageNetPnl": 2.8106750000000162,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -0.1198999999999728,
+            "fees": 0.0,
+            "netPnl": -0.1198999999999728,
+            "averageNetPnl": -0.1198999999999728,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 3,
+            "wins": 0,
+            "losses": 3,
+            "breakeven": 0,
+            "grossPnl": -7.092999999999876,
+            "fees": 0.0,
+            "netPnl": -7.092999999999876,
+            "averageNetPnl": -2.364333333333292,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 3,
+            "wins": 1,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": -0.563589999999941,
+            "fees": 0.0,
+            "netPnl": -0.563589999999941,
+            "averageNetPnl": -0.18786333333331365,
+            "winRate": 0.3333333333333333
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "1m",
+            "completedPositions": 5,
+            "wins": 1,
+            "losses": 4,
+            "breakeven": 0,
+            "grossPnl": -5.380167499999905,
+            "fees": 0.0,
+            "netPnl": -5.380167499999905,
+            "averageNetPnl": -1.076033499999981,
+            "winRate": 0.2
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 9,
+            "wins": 2,
+            "losses": 7,
+            "breakeven": 0,
+            "grossPnl": -7.123694999999698,
+            "fees": 0.0,
+            "netPnl": -7.123694999999698,
+            "averageNetPnl": -0.791521666666633,
+            "winRate": 0.2222222222222222
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/cross_ticker-baseline-RIOT-final-decisions.jsonl",
+        "sha256": "506bc12c3ef872d13eac7b6a0597039805dcf71bb33b7bd5501cb4621669901a",
+        "records": 524
+      }
+    },
+    {
+      "id": "cross_ticker-before-RIOT",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "e437df096046e75f14e053b1109401b7a04f92e9a531c269243ddb20b5d1665b",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 54,
+        "totalExitEvents": 54,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 16,
+        "losers": 38,
+        "breakeven": 0,
+        "winRate": "29.6",
+        "startingBalance": 10000,
+        "finalBalance": 9980.444260000002,
+        "netPnlDollars": -19.555739999998554,
+        "netPnlPercent": "-0.20",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 2.409289531250022,
+        "avgLoserDollars": -1.5290624342104975,
+        "avgWinnerPercent": "1.05",
+        "avgLoserPercent": "-0.68",
+        "maxDrawdownPercent": "0.21",
+        "maxDrawdownDollars": "20.78",
+        "profitFactor": "0.66",
+        "expectancy": "-0.36",
+        "maxLosingStreak": 10,
+        "maxWinningStreak": 4,
+        "bestTrade": {
+          "number": 52,
+          "strategy": "EMASMACrossover",
+          "pnl": "3.55"
+        },
+        "worstTrade": {
+          "number": 51,
+          "strategy": "EMASMACrossover",
+          "pnl": "-3.77"
+        },
+        "strategyStats": {
+          "EMASMACrossover": {
+            "wins": 14,
+            "losses": 37,
+            "pnl": -22.513889999998696,
+            "count": 51
+          },
+          "PropSafeEMAPullback": {
+            "wins": 0,
+            "losses": 1,
+            "pnl": -2.5814999999999206,
+            "count": 1
+          },
+          "CandlePattern": {
+            "wins": 2,
+            "losses": 0,
+            "pnl": 5.539650000000062,
+            "count": 2
+          }
+        },
+        "exitStats": {
+          "stop_loss": {
+            "count": 37,
+            "pnl": -57.56402249999891
+          },
+          "take_profit": {
+            "count": 15,
+            "pnl": 38.52793250000033
+          },
+          "max_hold_winner": {
+            "count": 1,
+            "pnl": 0.02070000000001926
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -0.5403499999999894
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.19555739999997934,
+        "totalPnL": -19.555739999998554,
+        "duration": "14.2s",
+        "candlesProcessed": 1015,
+        "candlesAttempted": 1015,
+        "candlesAccepted": 1015,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 1015,
+        "validatedCandles": 1015,
+        "attemptedCandles": 1015,
+        "acceptedCandles": 1015,
+        "rejectedCandles": 0,
+        "candlesProcessed": 1015,
+        "startTimestamp": 1735794000000,
+        "endTimestamp": 1736369940000,
+        "startIso": "2025-01-02T05:00:00.000Z",
+        "endIso": "2025-01-08T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736366400000,
+        "lastAvailableTimeMs": 1736370000000,
+        "finalMarks": {
+          "RIOT": {
+            "price": 12.01,
+            "eventTimeMs": 1736370000000,
+            "timeframe": "1h",
+            "candleStartMs": 1736366400000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736208000000,
+          "endTimeMs": 1736380800000,
+          "startIso": "2025-01-07T00:00:00.000Z",
+          "endIso": "2025-01-09T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 1001,
+        "batchCount": 766,
+        "entryEvaluationCount": 973,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "RIOT"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-0.json",
+            "sha256": "4752241a29e8798733b3264a451013ae8caf54de0c9803fa7740b1593b944dc5",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 747,
+              "validatedCandles": 747,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 747,
+            "validatedCandles": 747,
+            "attemptedCandles": 747,
+            "acceptedCandles": 747,
+            "rejectedCandles": 0,
+            "candlesProcessed": 747,
+            "warmupCandles": 2,
+            "evaluationCandles": 745,
+            "firstStartMs": 1736197080000,
+            "lastStartMs": 1736369940000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369940000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-1.json",
+            "sha256": "6189a834b1b0ae39fa59198e6d0301bb6f6a9be9b16d8fd979e540e90fe6ad1d",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 158,
+              "validatedCandles": 158,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 158,
+            "validatedCandles": 158,
+            "attemptedCandles": 158,
+            "acceptedCandles": 158,
+            "rejectedCandles": 0,
+            "candlesProcessed": 158,
+            "warmupCandles": 2,
+            "evaluationCandles": 156,
+            "firstStartMs": 1736196600000,
+            "lastStartMs": 1736369700000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369700000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-2.json",
+            "sha256": "3db8e86c6569f1b859ca417f8b875599f606e2539f1f4fa7c8a49fc43e5470c8",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 54,
+              "validatedCandles": 54,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 54,
+            "validatedCandles": 54,
+            "attemptedCandles": 54,
+            "acceptedCandles": 54,
+            "rejectedCandles": 0,
+            "candlesProcessed": 54,
+            "warmupCandles": 2,
+            "evaluationCandles": 52,
+            "firstStartMs": 1736195400000,
+            "lastStartMs": 1736369100000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736369100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-3.json",
+            "sha256": "934189b272c411f3300fa33c2c2aff3ad15a28c110b496eb7969c7299a3c875c",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "warmupCandles": 2,
+            "evaluationCandles": 26,
+            "firstStartMs": 1736193600000,
+            "lastStartMs": 1736368200000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736368200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-4.json",
+            "sha256": "88e1967b3759c36680cf0807ae271848b8650b811164330ed044b5074903b6d5",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 16,
+              "validatedCandles": 16,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 16,
+            "validatedCandles": 16,
+            "attemptedCandles": 16,
+            "acceptedCandles": 16,
+            "rejectedCandles": 0,
+            "candlesProcessed": 16,
+            "warmupCandles": 2,
+            "evaluationCandles": 14,
+            "firstStartMs": 1736190000000,
+            "lastStartMs": 1736366400000,
+            "lastEndMs": 1736370000000,
+            "lastAcceptedStartMs": 1736366400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-5.json",
+            "sha256": "5e8b3e83c68ce86cbd1f93ecd076cced0fe1faa74506ac61750afc21f575de50",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 8,
+              "validatedCandles": 8,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 8,
+            "validatedCandles": 8,
+            "attemptedCandles": 8,
+            "acceptedCandles": 8,
+            "rejectedCandles": 0,
+            "candlesProcessed": 8,
+            "warmupCandles": 2,
+            "evaluationCandles": 6,
+            "firstStartMs": 1736164800000,
+            "lastStartMs": 1736352000000,
+            "lastEndMs": 1736366400000,
+            "lastAcceptedStartMs": 1736352000000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-qaqa_aw8/native-6.json",
+            "sha256": "171ffef71595eb0343bc269de10325695ac287a728f6bf43d7e27f27f1e78e92",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 4,
+              "validatedCandles": 4,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 4,
+            "validatedCandles": 4,
+            "attemptedCandles": 4,
+            "acceptedCandles": 4,
+            "rejectedCandles": 0,
+            "candlesProcessed": 4,
+            "warmupCandles": 2,
+            "evaluationCandles": 2,
+            "firstStartMs": 1735794000000,
+            "lastStartMs": 1736226000000,
+            "lastEndMs": 1736312400000,
+            "lastAcceptedStartMs": 1736226000000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 54,
+        "completedPositions": 54,
+        "totals": {
+          "gross": -19.555739999998554,
+          "fees": 0.0,
+          "net": -19.555739999998554
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -19.555739999998522,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 1010,
+        "entryEvaluations": 973,
+        "exitOnlyRecords": 37,
+        "selectedByStrategy": {
+          "EMASMACrossover": 274,
+          "CandlePattern": 11,
+          "PropSafeEMAPullback": 6,
+          "EMATrendRetest": 2
+        },
+        "skipReasons": {
+          "warmup": 54,
+          "hold_direction": 596,
+          "opposite_entry_same_instant": 1
+        },
+        "regimes": {
+          "null": 54,
+          "\"ranging\"": 439,
+          "\"trending_up\"": 245,
+          "\"trending_down\"": 234,
+          "\"volatile\"": 1
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 2,
+            "wins": 2,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 5.539650000000062,
+            "fees": 0.0,
+            "netPnl": 5.539650000000062,
+            "averageNetPnl": 2.769825000000031,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 10,
+            "wins": 5,
+            "losses": 5,
+            "breakeven": 0,
+            "grossPnl": 4.653342500000122,
+            "fees": 0.0,
+            "netPnl": 4.653342500000122,
+            "averageNetPnl": 0.46533425000001216,
+            "winRate": 0.5
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 15,
+            "wins": 3,
+            "losses": 12,
+            "breakeven": 0,
+            "grossPnl": -7.976512499999709,
+            "fees": 0.0,
+            "netPnl": -7.976512499999709,
+            "averageNetPnl": -0.5317674999999806,
+            "winRate": 0.2
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 11,
+            "wins": 2,
+            "losses": 9,
+            "breakeven": 0,
+            "grossPnl": -12.931564999999623,
+            "fees": 0.0,
+            "netPnl": -12.931564999999623,
+            "averageNetPnl": -1.175596818181784,
+            "winRate": 0.18181818181818182
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 2,
+            "wins": 0,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": -3.3258224999999353,
+            "fees": 0.0,
+            "netPnl": -3.3258224999999353,
+            "averageNetPnl": -1.6629112499999676,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "1m",
+            "completedPositions": 2,
+            "wins": 2,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 5.270055000000044,
+            "fees": 0.0,
+            "netPnl": 5.270055000000044,
+            "averageNetPnl": 2.635027500000022,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 11,
+            "wins": 2,
+            "losses": 9,
+            "breakeven": 0,
+            "grossPnl": -8.203387499999598,
+            "fees": 0.0,
+            "netPnl": -8.203387499999598,
+            "averageNetPnl": -0.7457624999999635,
+            "winRate": 0.18181818181818182
+          },
+          {
+            "strategy": "PropSafeEMAPullback",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.5814999999999206,
+            "fees": 0.0,
+            "netPnl": -2.5814999999999206,
+            "averageNetPnl": -2.5814999999999206,
+            "winRate": 0.0
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/cross_ticker-before-RIOT-final-decisions.jsonl",
+        "sha256": "40647d6909e1d5da292d54e366e00cf534b372e7ffed72bd46191ba0e482195d",
+        "records": 1010
+      }
+    },
+    {
+      "id": "cross_ticker-after-RIOT",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "95a66a927f4a4c5d5e77605b985655bb5cc21a12d897418a51be936f00188d5f",
+      "policySha256": "ca028a9f942299eec2607602bec7113d2170969d92c08495343ff2fec30b4a71",
+      "strategySelection": {
+        "requested": [],
+        "active": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "inactive": [],
+        "registered": [
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "BreakRetest",
+          "RSI",
+          "CandlePattern",
+          "MarketRegime",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "SmartMoneySweep",
+          "NoWickImbalance",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "disabled": [
+          "MarketRegime"
+        ]
+      },
+      "summary": {
+        "totalTrades": 47,
+        "totalExitEvents": 47,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 15,
+        "losers": 32,
+        "breakeven": 0,
+        "winRate": "31.9",
+        "startingBalance": 10000,
+        "finalBalance": 9995.410765,
+        "netPnlDollars": -4.589234999998954,
+        "netPnlPercent": "-0.05",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 3.6030250000000277,
+        "avgLoserDollars": -1.8323315624999799,
+        "avgWinnerPercent": "1.52",
+        "avgLoserPercent": "-0.81",
+        "maxDrawdownPercent": "0.25",
+        "maxDrawdownDollars": "25.36",
+        "profitFactor": "0.92",
+        "expectancy": "-0.10",
+        "maxLosingStreak": 7,
+        "maxWinningStreak": 4,
+        "bestTrade": {
+          "number": 37,
+          "strategy": "PropSafeEMAPullback",
+          "pnl": "9.78"
+        },
+        "worstTrade": {
+          "number": 6,
+          "strategy": "EMASMACrossover",
+          "pnl": "-3.96"
+        },
+        "strategyStats": {
+          "EMASMACrossover": {
+            "wins": 12,
+            "losses": 28,
+            "pnl": -17.11488749999904,
+            "count": 40
+          },
+          "CandlePattern": {
+            "wins": 1,
+            "losses": 3,
+            "pnl": -3.5556249999999547,
+            "count": 4
+          },
+          "PropSafeEMAPullback": {
+            "wins": 1,
+            "losses": 1,
+            "pnl": 6.866407500000031,
+            "count": 2
+          },
+          "DonchianBreakout": {
+            "wins": 1,
+            "losses": 0,
+            "pnl": 9.214870000000008,
+            "count": 1
+          }
+        },
+        "exitStats": {
+          "stop_loss": {
+            "count": 32,
+            "pnl": -58.634609999999356
+          },
+          "take_profit": {
+            "count": 13,
+            "pnl": 44.72840500000038
+          },
+          "channel_trail": {
+            "count": 1,
+            "pnl": 9.214870000000008
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": 0.1021000000000214
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.04589234999999858,
+        "totalPnL": -4.589234999998954,
+        "duration": "13.8s",
+        "candlesProcessed": 985,
+        "candlesAttempted": 985,
+        "candlesAccepted": 985,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 985,
+        "validatedCandles": 985,
+        "attemptedCandles": 985,
+        "acceptedCandles": 985,
+        "rejectedCandles": 0,
+        "candlesProcessed": 985,
+        "startTimestamp": 1736226000000,
+        "endTimestamp": 1736888340000,
+        "startIso": "2025-01-07T05:00:00.000Z",
+        "endIso": "2025-01-14T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1736884800000,
+        "lastAvailableTimeMs": 1736888400000,
+        "finalMarks": {
+          "RIOT": {
+            "price": 12.25,
+            "eventTimeMs": 1736888400000,
+            "timeframe": "1h",
+            "candleStartMs": 1736884800000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": {
+          "startTimeMs": 1736553600000,
+          "endTimeMs": 1736899200000,
+          "startIso": "2025-01-11T00:00:00.000Z",
+          "endIso": "2025-01-15T00:00:00.000Z",
+          "boundary": "native close availability in [startTimeMs, endTimeMs)"
+        },
+        "warmupCandles": 14,
+        "evaluationCandles": 971,
+        "batchCount": 745,
+        "entryEvaluationCount": 943,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "RIOT"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-0.json",
+            "sha256": "7b645151e1b9d12fd887f75cfe11e91c7f10dda46fa543eb1f5ba30d3425ccc3",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 717,
+              "validatedCandles": 717,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 717,
+            "validatedCandles": 717,
+            "attemptedCandles": 717,
+            "acceptedCandles": 717,
+            "rejectedCandles": 0,
+            "candlesProcessed": 717,
+            "warmupCandles": 2,
+            "evaluationCandles": 715,
+            "firstStartMs": 1736542680000,
+            "lastStartMs": 1736888340000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736888340000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-1.json",
+            "sha256": "17cb233fe66f7412b2a903f42a12f70fcb5130d0aab99b066bed97df513d1484",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 158,
+              "validatedCandles": 158,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 158,
+            "validatedCandles": 158,
+            "attemptedCandles": 158,
+            "acceptedCandles": 158,
+            "rejectedCandles": 0,
+            "candlesProcessed": 158,
+            "warmupCandles": 2,
+            "evaluationCandles": 156,
+            "firstStartMs": 1736542200000,
+            "lastStartMs": 1736888100000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736888100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-2.json",
+            "sha256": "2f35607b0a6dbfceb8286b938282232b773786c9d00030a8444f4003ee842707",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 54,
+              "validatedCandles": 54,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 54,
+            "validatedCandles": 54,
+            "attemptedCandles": 54,
+            "acceptedCandles": 54,
+            "rejectedCandles": 0,
+            "candlesProcessed": 54,
+            "warmupCandles": 2,
+            "evaluationCandles": 52,
+            "firstStartMs": 1736541000000,
+            "lastStartMs": 1736887500000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736887500000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-3.json",
+            "sha256": "aae24872ab376e88007c88830ff4771d3dafee05ec8a7dca3b4be93dd5adae21",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "warmupCandles": 2,
+            "evaluationCandles": 26,
+            "firstStartMs": 1736539200000,
+            "lastStartMs": 1736886600000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736886600000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-4.json",
+            "sha256": "eb342e359627a09730da8f60baba68c529fe950f6b313988138a116044995e0e",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 16,
+              "validatedCandles": 16,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 16,
+            "validatedCandles": 16,
+            "attemptedCandles": 16,
+            "acceptedCandles": 16,
+            "rejectedCandles": 0,
+            "candlesProcessed": 16,
+            "warmupCandles": 2,
+            "evaluationCandles": 14,
+            "firstStartMs": 1736535600000,
+            "lastStartMs": 1736884800000,
+            "lastEndMs": 1736888400000,
+            "lastAcceptedStartMs": 1736884800000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-5.json",
+            "sha256": "2588b2c68b710065f0e8b86cd68d9a81bdf3b26cda428ebf5b4d381608111e48",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 8,
+              "validatedCandles": 8,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 8,
+            "validatedCandles": 8,
+            "attemptedCandles": 8,
+            "acceptedCandles": 8,
+            "rejectedCandles": 0,
+            "candlesProcessed": 8,
+            "warmupCandles": 2,
+            "evaluationCandles": 6,
+            "firstStartMs": 1736510400000,
+            "lastStartMs": 1736870400000,
+            "lastEndMs": 1736884800000,
+            "lastAcceptedStartMs": 1736870400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-s7862tbe/native-6.json",
+            "sha256": "36cc4c24c8b46831f775ecc12c97d09aab4f63c7fe144512bba9d9933210660a",
+            "symbol": "RIOT",
+            "declaredSymbol": "RIOT",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 4,
+              "validatedCandles": 4,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 4,
+            "validatedCandles": 4,
+            "attemptedCandles": 4,
+            "acceptedCandles": 4,
+            "rejectedCandles": 0,
+            "candlesProcessed": 4,
+            "warmupCandles": 2,
+            "evaluationCandles": 2,
+            "firstStartMs": 1736226000000,
+            "lastStartMs": 1736744400000,
+            "lastEndMs": 1736830800000,
+            "lastAcceptedStartMs": 1736744400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 47,
+        "completedPositions": 47,
+        "totals": {
+          "gross": -4.589234999998961,
+          "fees": 0.0,
+          "net": -4.589234999998961
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -4.589234999998823,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": {
+        "records": 979,
+        "entryEvaluations": 943,
+        "exitOnlyRecords": 36,
+        "selectedByStrategy": {
+          "EMASMACrossover": 265,
+          "CandlePattern": 11,
+          "PropSafeEMAPullback": 4,
+          "DonchianBreakout": 2,
+          "EMATrendRetest": 2,
+          "TimeSeriesMomentum": 2,
+          "RSI": 1,
+          "RSI2MeanReversion": 3,
+          "NoWickImbalance": 1
+        },
+        "skipReasons": {
+          "warmup": 54,
+          "hold_direction": 562
+        },
+        "regimes": {
+          "null": 54,
+          "\"ranging\"": 444,
+          "\"trending_down\"": 169,
+          "\"trending_up\"": 275,
+          "\"volatile\"": 1
+        }
+      },
+      "strategyRegimePerformance": {
+        "basis": "Actual completed selected trades; unselected candidates have no simulated outcome in this run",
+        "regimeSource": "BacktestRecorder.regimeAtEntry; null stays unrecorded",
+        "groups": [
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 3,
+            "wins": 1,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": -1.4857049999999834,
+            "fees": 0.0,
+            "netPnl": -1.4857049999999834,
+            "averageNetPnl": -0.4952349999999945,
+            "winRate": 0.3333333333333333
+          },
+          {
+            "strategy": "CandlePattern",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.0699199999999713,
+            "fees": 0.0,
+            "netPnl": -2.0699199999999713,
+            "averageNetPnl": -2.0699199999999713,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "DonchianBreakout",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 9.214870000000008,
+            "fees": 0.0,
+            "netPnl": 9.214870000000008,
+            "averageNetPnl": 9.214870000000008,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 1.8828500000000046,
+            "fees": 0.0,
+            "netPnl": 1.8828500000000046,
+            "averageNetPnl": 1.8828500000000046,
+            "winRate": 1.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 17,
+            "wins": 4,
+            "losses": 13,
+            "breakeven": 0,
+            "grossPnl": -12.921217499999626,
+            "fees": 0.0,
+            "netPnl": -12.921217499999626,
+            "averageNetPnl": -0.7600716176470368,
+            "winRate": 0.23529411764705882
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -1.543559999999987,
+            "fees": 0.0,
+            "netPnl": -1.543559999999987,
+            "averageNetPnl": -1.543559999999987,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_down",
+            "timeframe": "5m",
+            "completedPositions": 10,
+            "wins": 3,
+            "losses": 7,
+            "breakeven": 0,
+            "grossPnl": -5.684882499999704,
+            "fees": 0.0,
+            "netPnl": -5.684882499999704,
+            "averageNetPnl": -0.5684882499999704,
+            "winRate": 0.3
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "1m",
+            "completedPositions": 7,
+            "wins": 2,
+            "losses": 5,
+            "breakeven": 0,
+            "grossPnl": -3.2551824999998233,
+            "fees": 0.0,
+            "netPnl": -3.2551824999998233,
+            "averageNetPnl": -0.4650260714285462,
+            "winRate": 0.2857142857142857
+          },
+          {
+            "strategy": "EMASMACrossover",
+            "regimeAtEntry": "trending_up",
+            "timeframe": "5m",
+            "completedPositions": 4,
+            "wins": 2,
+            "losses": 2,
+            "breakeven": 0,
+            "grossPnl": 4.407105000000092,
+            "fees": 0.0,
+            "netPnl": 4.407105000000092,
+            "averageNetPnl": 1.101776250000023,
+            "winRate": 0.5
+          },
+          {
+            "strategy": "PropSafeEMAPullback",
+            "regimeAtEntry": "ranging",
+            "timeframe": "1m",
+            "completedPositions": 1,
+            "wins": 0,
+            "losses": 1,
+            "breakeven": 0,
+            "grossPnl": -2.9133524999999576,
+            "fees": 0.0,
+            "netPnl": -2.9133524999999576,
+            "averageNetPnl": -2.9133524999999576,
+            "winRate": 0.0
+          },
+          {
+            "strategy": "PropSafeEMAPullback",
+            "regimeAtEntry": "ranging",
+            "timeframe": "5m",
+            "completedPositions": 1,
+            "wins": 1,
+            "losses": 0,
+            "breakeven": 0,
+            "grossPnl": 9.779759999999989,
+            "fees": 0.0,
+            "netPnl": 9.779759999999989,
+            "averageNetPnl": 9.779759999999989,
+            "winRate": 1.0
+          }
+        ]
+      },
+      "consumerMismatches": [],
+      "decisionArtifact": {
+        "path": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/cross_ticker-after-RIOT-final-decisions.jsonl",
+        "sha256": "b5e350ab8d92103ece847882402894d7a7fdfcfb98c56ae7aa34d3a3884888f7",
+        "records": 979
+      }
+    },
+    {
+      "id": "legacy_single_strategy",
+      "status": "complete",
+      "runnerExitCode": 0,
+      "configurationFingerprint": "7fa127466bb71e6b5982f2cedf3f185a9937ed5e7a35b9b796aebd29b66c6e5d",
+      "policySha256": "f891a513158ffd6c61e71d8d1b62c011b8c4ae134bb2d19b195deb03c1d75d19",
+      "strategySelection": {
+        "requested": [
+          "CandlePattern"
+        ],
+        "active": [
+          "CandlePattern"
+        ],
+        "inactive": [],
+        "registered": [
+          "CandlePattern"
+        ],
+        "disabled": []
+      },
+      "summary": {
+        "totalTrades": 124,
+        "totalExitEvents": 124,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 52,
+        "losers": 72,
+        "breakeven": 0,
+        "winRate": "41.9",
+        "startingBalance": 10000,
+        "finalBalance": 9961.341362500003,
+        "netPnlDollars": -38.65863749999776,
+        "netPnlPercent": "-0.39",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.891269711538479,
+        "avgLoserDollars": -1.9028425347222035,
+        "avgWinnerPercent": "1.27",
+        "avgLoserPercent": "-1.32",
+        "maxDrawdownPercent": "0.53",
+        "maxDrawdownDollars": "53.20",
+        "profitFactor": "0.72",
+        "expectancy": "-0.31",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 4,
+        "bestTrade": {
+          "number": 1,
+          "strategy": "CandlePattern",
+          "pnl": "10.97"
+        },
+        "worstTrade": {
+          "number": 114,
+          "strategy": "CandlePattern",
+          "pnl": "-6.51"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 52,
+            "losses": 72,
+            "pnl": -38.65863749999776,
+            "count": 124
+          }
+        },
+        "exitStats": {
+          "max_hold_winner": {
+            "count": 10,
+            "pnl": 23.613087500000173
+          },
+          "take_profit": {
+            "count": 35,
+            "pnl": 73.49138500000063
+          },
+          "stop_loss": {
+            "count": 64,
+            "pnl": -132.83310249999886
+          },
+          "max_hold_loser": {
+            "count": 4,
+            "pnl": -1.6128749999999048
+          },
+          "trailing_stop": {
+            "count": 10,
+            "pnl": -0.24663999999985364
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -1.07049249999997
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.3865863749999754,
+        "totalPnL": -38.65863749999776,
+        "duration": "14.9s",
+        "candlesProcessed": 1000,
+        "candlesAttempted": 1000,
+        "candlesAccepted": 1000,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": "/tmp/matrix-cell-uvf4fpuf/mara-15m.json",
+        "symbol": "MARA",
+        "timeframe": "15m",
+        "expectedCandles": 1000,
+        "validatedCandles": 1000,
+        "attemptedCandles": 1000,
+        "acceptedCandles": 1000,
+        "rejectedCandles": 0,
+        "candlesProcessed": 1000,
+        "startTimestamp": 1735828200000,
+        "endTimestamp": 1740601800000,
+        "startIso": "2025-01-02T14:30:00.000Z",
+        "endIso": "2025-02-26T20:30:00.000Z",
+        "lastAcceptedTimestamp": 1740601800000,
+        "lastAvailableTimeMs": 1740602700000,
+        "finalMarks": {
+          "MARA": {
+            "price": 12.36,
+            "eventTimeMs": 1740602700000,
+            "timeframe": "15m",
+            "candleStartMs": 1740601800000
+          }
+        },
+        "coverageMode": "single_stream",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": null,
+        "warmupCandles": 0,
+        "evaluationCandles": 1000,
+        "batchCount": 1000,
+        "entryEvaluationCount": 1000,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "15m"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-uvf4fpuf/mara-15m.json",
+            "sha256": "1a27d2d00ee29ec8ece35380d79d934587a9562a890e94bb0839db0a6dde5bb0",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": null,
+            "suppliedMetadata": null,
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 1000,
+              "validatedCandles": 1000,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 1000,
+            "validatedCandles": 1000,
+            "attemptedCandles": 1000,
+            "acceptedCandles": 1000,
+            "rejectedCandles": 0,
+            "candlesProcessed": 1000,
+            "warmupCandles": 0,
+            "evaluationCandles": 1000,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1740601800000,
+            "lastEndMs": 1740602700000,
+            "lastAcceptedStartMs": 1740601800000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 124,
+        "completedPositions": 124,
+        "totals": {
+          "gross": -38.658637499997766,
+          "fees": 0.0,
+          "net": -38.658637499997766
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -38.65863749999774,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "positionsBeforeWindowEndClose": 1,
+      "decisionSummary": null,
+      "strategyRegimePerformance": null,
+      "consumerMismatches": []
+    }
+  ],
+  "totals": {
+    "cases": 6,
+    "candles": 5007,
+    "completedPositions": 217,
+    "entryEvaluations": 4780,
+    "decisionRecords": 4975,
+    "exitOnlyRecords": 195,
+    "netPnl": -34.352022499995066
+  },
+  "initialCandidateEconomicsEqual": true
+}
