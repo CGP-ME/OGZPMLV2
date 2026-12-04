@@ -1,0 +1,50 @@
+{
+  "source": {
+    "base": {
+      "ref": "24eb48af58904dc94873a555846348887c095e31",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+    },
+    "candidate": {
+      "ref": "cc046c3facb358cbb9165eb107d51bc231b0eb1e",
+      "sha256": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340"
+    }
+  },
+  "observations": [
+    {
+      "name": "native_latest_then_full_history_then_revisions",
+      "events": 256,
+      "maxCandles": 2000,
+      "snapshotSha256": "e377464175ec8f3e0084146e1eb677d6411b9a7a09b65c438bccdc9b23c56aed",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "middle_hole_with_multiple_later_bars",
+      "events": 27,
+      "maxCandles": 2000,
+      "snapshotSha256": "77020f249a303cf65e2cc77cc08041776579aa8e490e67bc61aff3ff0c8e0767",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "chunk_boundary_and_two_chunk_retention",
+      "events": 30,
+      "maxCandles": 8,
+      "snapshotSha256": "455da0d535a3255436d37a9db116a8e159cedbfe9187dac6786ccecbb85ff472",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "insertion_before_latest_at_exact_capacity",
+      "events": 19,
+      "maxCandles": 8,
+      "snapshotSha256": "57b4cff753eea8db2fa84eb6d83e617cfccfca09b03b5ecf4aa0c796cc761085",
+      "allIntermediateStatesEqual": true
+    }
+  ],
+  "dependencyIdentity": {
+    "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+  },
+  "limits": "Exact supplied engine blobs with the same isolated working dependencies. Synthetic candles, no broker, order, live activation or profitability claim.",
+  "logSha256": "e6169bd088aae2933557843cb4a3bdce2fe03529604e54e6cac95600fc4f1307",
+  "logPath": "private/parity.log"
+}

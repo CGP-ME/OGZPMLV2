@@ -1,0 +1,67 @@
+{
+  "observedAt": "2026-12-04T06:51:45.120Z",
+  "source": {
+    "run-empire-v2.js": "6ecfb5ebee85c44c16e20252c04572ebcc57435a37cb8a93d51e9977a9fbbe8b",
+    "core/CandleProcessor.js": "a815a3d1c0b5e1b755a138c555bf397ec8838d2c08c9c2ec15aaa8ea169cb7db",
+    "core/indicators/IndicatorEngine.js": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340"
+  },
+  "scenario": "Actual hydration of one 250-bar frame after the same native latest bar arrived first; instrumentation only in this isolated fixture",
+  "counts": {
+    "applied": 499,
+    "replayed": 0,
+    "checkpoints": 499
+  },
+  "durations": {
+    "checkpointMs": 227.12324100000149,
+    "indicatorMs": 606.4709460000001
+  },
+  "elapsedMs": 851.716402,
+  "snapshot": {
+    "timestamp": 1796320800000,
+    "indicators": {
+      "rsi": 27.258530548038962,
+      "ema9": null,
+      "ema20": 155.23212808470592,
+      "ema50": 153.62079883417732,
+      "ema200": 141.1970331191241,
+      "sma20": 156.075,
+      "sma50": 154.17000000000002,
+      "sma200": 139.7175,
+      "atr": 1.000000000000001,
+      "atrPercent": 0.6535947712418307,
+      "bbUpper": 158.81498175176404,
+      "bbMiddle": 156.075,
+      "bbLower": 153.33501824823594,
+      "bbWidth": 3.511109084432547,
+      "bbPercentB": -6.113512398764141,
+      "macd": -0.11640667905734858,
+      "macdSignal": 0.5098926505689201,
+      "macdHistogram": -0.6262993296262687,
+      "stochRsiK": 0,
+      "stochRsiD": 0,
+      "adx": 64.42536703481365,
+      "plusDI": 9.531980867200827,
+      "minusDI": 25.436818534521045,
+      "volume": 1299,
+      "vwap": 152.24835114101043,
+      "obv": 266685,
+      "mfi": 58.30277282296952,
+      "superTrend": 154.8,
+      "superTrendDirection": "up",
+      "price": 153
+    },
+    "candle": {
+      "open": 153.1,
+      "high": 153.5,
+      "low": 152.5,
+      "close": 153,
+      "volume": 1299,
+      "timestamp": 1796319900000
+    },
+    "overlays": {}
+  },
+  "snapshotSha256": "ae5a2b0234476cd2ab9827435bdfea27629b881fee5fb5ac5e7d998ac5193e68",
+  "logSha256": "4b23ea239380222fae77b60cca61f34b7ab40b3228d3e55751504456ffe6641b",
+  "logPath": "private/after-profile-final.log",
+  "matchesBeforeSnapshot": true
+}

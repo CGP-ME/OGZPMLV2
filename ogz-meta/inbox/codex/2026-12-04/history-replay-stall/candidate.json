@@ -1,0 +1,7 @@
+{
+  "base": "24eb48af58904dc94873a555846348887c095e31",
+  "candidate": "cc046c3facb358cbb9165eb107d51bc231b0eb1e",
+  "paths": [
+    "core/indicators/IndicatorEngine.js"
+  ]
+}

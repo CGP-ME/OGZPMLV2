@@ -237,6 +237,20 @@ class IndicatorEngine {
     }
 
     if (latest && candleTime < _t(latest) && this._canReplayMissingRetainedCandle(candleTime)) {
+      const beforeLatest = retained[retained.length - 2];
+      if ((!beforeLatest || candleTime > _t(beforeLatest))
+          && this._previousCandleChunk.length === 0
+          && this._currentCandleChunk.length < this.config.maxCandles) {
+        // Native ingress can arrive before its historical prefix. The saved
+        // pre-latest state already contains that prefix: apply the missing bar
+        // and latest bar once, preserving the earlier accumulators and history.
+        // Once history spans chunks, the full replay retains their ownership.
+        this._restoreLatestCandleCheckpoint();
+        this._currentCandleChunk.pop();
+        this._appendForwardCandle(c);
+        this._appendForwardCandle(latest);
+        return this.getSnapshot();
+      }
       retained.push(c);
       retained.sort((left, right) => _t(left) - _t(right));
       this._replayRetainedCandles(retained);
