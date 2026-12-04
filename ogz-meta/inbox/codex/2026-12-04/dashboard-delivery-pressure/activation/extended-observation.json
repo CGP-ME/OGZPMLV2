@@ -1,0 +1,12 @@
+{
+  "capturedAt": "2026-12-04T07:36:17.041767+00:00",
+  "initialWindowEnd": "2026-12-04T07:32:46.860736+00:00",
+  "dashboardHeartbeatTimeouts": 0,
+  "dashboardDataWatchdogReconnects": 0,
+  "krakenNoDataReconnects": 0,
+  "dashboardTraceBackpressureWarnings": 0,
+  "additionalAnalysisStarts": 5,
+  "additionalExitOnlyStarts": 14,
+  "botStderrBytes": 0,
+  "limits": "Contiguous append-only follow-up logs; no browser or every-message delivery proof."
+}

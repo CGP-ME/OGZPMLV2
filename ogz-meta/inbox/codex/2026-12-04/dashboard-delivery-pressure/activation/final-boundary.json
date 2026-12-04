@@ -1,0 +1,205 @@
+{
+  "capturedAt": "2026-12-04T07:36:37.700778+00:00",
+  "head": "eb6d44515c782b99e08666e921d12375215c4b8f",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 849302,
+      "status": "online",
+      "startedAt": 1796366157777,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 849292,
+      "status": "online",
+      "startedAt": 1796366157580,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 849300,
+      "status": "online",
+      "startedAt": 1796366157734,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 863699,
+      "status": "online",
+      "startedAt": 1796369303181,
+      "restarts": 6,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME",
+        "PROFILE"
+      ]
+    }
+  ],
+  "sourceHashesChecked": 854,
+  "sourceDifferences": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "core/CandleProcessor.js",
+    "core/indicators/IndicatorEngine.js",
+    "run-empire-v2.js"
+  ],
+  "configurationFiles": {
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+  },
+  "dotenv": {
+    "path": "/opt/ogzprime/OGZPMLV2/.env",
+    "mode": "0o600",
+    "mtimeNs": 1794259694000000000
+  },
+  "positions": [
+    {
+      "id": "SIM_1796367902774_s5t3m1",
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "entryPrice": 51283.645350000006,
+      "entryTime": 1796367902774,
+      "entryOrderQuantity": 0.003308943740555223,
+      "entryOrderQuantityUnit": "base",
+      "remainingOrderQuantity": 0.003308943740555223,
+      "executionMode": "paper"
+    }
+  ],
+  "closedTrades": 1498,
+  "symbolHaltCount": 0,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "BTC-USD",
+        "id": "SIM_1796367902774_s5t3m1",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "completePriorClosedRowsPreserved": true,
+    "closedRowsBefore": 1498,
+    "closedRowsAfter": 1498,
+    "journalFilesBefore": 2421,
+    "preservedJournalPrefixes": 2415,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [
+      {
+        "pathSha256": "d70e103377425ecfcb4d202fba96a07e916602efeb4d19aa3e3acab344a00fd8",
+        "filename": "SIM_1796358600633_owgn9g.json",
+        "suffix": ".json"
+      },
+      {
+        "pathSha256": "08c03ba4b8190fba2d2724c26bcb1597ca70bce60e6f5e500fd99f7d74bb1180",
+        "filename": "SIM_1796361000557_clsnpl.json",
+        "suffix": ".json"
+      },
+      {
+        "pathSha256": "224b9ae0cc18f4a7bfad55b09ca9d0d011e06f41562c13ff4c799da570412f9d",
+        "filename": "SIM_1796361900876_8uyzp0.json",
+        "suffix": ".json"
+      },
+      {
+        "pathSha256": "1d311fd34f8e7746a9777749b70dee76084284645cd05ff17711e999081b47a2",
+        "filename": "SIM_1796364901301_096l6j.json",
+        "suffix": ".json"
+      },
+      {
+        "pathSha256": "4037aa803c2c42bf375a4b746b49d3b91022d03c473462574171f0fdf47f045d",
+        "filename": "SIM_1796366400613_4jxbrc.json",
+        "suffix": ".json"
+      },
+      {
+        "pathSha256": "c3ff15370e03901320d67c7a0e6495b60e762c357673db1a62106af190a5da9d",
+        "filename": "SIM_1796367001280_bexhf7.json",
+        "suffix": ".json"
+      }
+    ],
+    "symbolHaltsUnchanged": true,
+    "dotenvUnchanged": true
+  }
+}

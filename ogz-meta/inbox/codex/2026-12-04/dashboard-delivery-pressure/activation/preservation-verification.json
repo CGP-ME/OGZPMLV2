@@ -1,0 +1,148 @@
+{
+  "checkedAt": "2026-12-04T07:37:44.552426+00:00",
+  "checks": [
+    {
+      "boundary": "after",
+      "capturedAt": "2026-12-04T07:28:23.837183+00:00",
+      "allSourceIdentitiesEqual": true,
+      "canonicalConfigFilesEqual": true,
+      "onlyBotRestartedOnce": true,
+      "preservation": {
+        "positions": [
+          {
+            "symbol": "BTC-USD",
+            "id": "SIM_1796367902774_s5t3m1",
+            "stillOpen": true,
+            "closedRecordPresent": false,
+            "changedImmutableFields": []
+          }
+        ],
+        "completePriorClosedRowsPreserved": true,
+        "closedRowsBefore": 1498,
+        "closedRowsAfter": 1498,
+        "journalFilesBefore": 2421,
+        "preservedJournalPrefixes": 2421,
+        "missingJournalPaths": [],
+        "changedJournalPrefixes": [],
+        "symbolHaltsUnchanged": true,
+        "dotenvUnchanged": true
+      }
+    },
+    {
+      "boundary": "observed",
+      "capturedAt": "2026-12-04T07:32:41.087538+00:00",
+      "allSourceIdentitiesEqual": true,
+      "canonicalConfigFilesEqual": true,
+      "onlyBotRestartedOnce": true,
+      "preservation": {
+        "positions": [
+          {
+            "symbol": "BTC-USD",
+            "id": "SIM_1796367902774_s5t3m1",
+            "stillOpen": true,
+            "closedRecordPresent": false,
+            "changedImmutableFields": []
+          }
+        ],
+        "completePriorClosedRowsPreserved": true,
+        "closedRowsBefore": 1498,
+        "closedRowsAfter": 1498,
+        "journalFilesBefore": 2421,
+        "preservedJournalPrefixes": 2415,
+        "missingJournalPaths": [],
+        "changedJournalPrefixes": [
+          {
+            "pathSha256": "d70e103377425ecfcb4d202fba96a07e916602efeb4d19aa3e3acab344a00fd8",
+            "filename": "SIM_1796358600633_owgn9g.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "08c03ba4b8190fba2d2724c26bcb1597ca70bce60e6f5e500fd99f7d74bb1180",
+            "filename": "SIM_1796361000557_clsnpl.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "224b9ae0cc18f4a7bfad55b09ca9d0d011e06f41562c13ff4c799da570412f9d",
+            "filename": "SIM_1796361900876_8uyzp0.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "1d311fd34f8e7746a9777749b70dee76084284645cd05ff17711e999081b47a2",
+            "filename": "SIM_1796364901301_096l6j.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "4037aa803c2c42bf375a4b746b49d3b91022d03c473462574171f0fdf47f045d",
+            "filename": "SIM_1796366400613_4jxbrc.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "c3ff15370e03901320d67c7a0e6495b60e762c357673db1a62106af190a5da9d",
+            "filename": "SIM_1796367001280_bexhf7.json",
+            "suffix": ".json"
+          }
+        ],
+        "symbolHaltsUnchanged": true,
+        "dotenvUnchanged": true
+      }
+    },
+    {
+      "boundary": "final",
+      "capturedAt": "2026-12-04T07:36:37.700778+00:00",
+      "allSourceIdentitiesEqual": true,
+      "canonicalConfigFilesEqual": true,
+      "onlyBotRestartedOnce": true,
+      "preservation": {
+        "positions": [
+          {
+            "symbol": "BTC-USD",
+            "id": "SIM_1796367902774_s5t3m1",
+            "stillOpen": true,
+            "closedRecordPresent": false,
+            "changedImmutableFields": []
+          }
+        ],
+        "completePriorClosedRowsPreserved": true,
+        "closedRowsBefore": 1498,
+        "closedRowsAfter": 1498,
+        "journalFilesBefore": 2421,
+        "preservedJournalPrefixes": 2415,
+        "missingJournalPaths": [],
+        "changedJournalPrefixes": [
+          {
+            "pathSha256": "d70e103377425ecfcb4d202fba96a07e916602efeb4d19aa3e3acab344a00fd8",
+            "filename": "SIM_1796358600633_owgn9g.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "08c03ba4b8190fba2d2724c26bcb1597ca70bce60e6f5e500fd99f7d74bb1180",
+            "filename": "SIM_1796361000557_clsnpl.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "224b9ae0cc18f4a7bfad55b09ca9d0d011e06f41562c13ff4c799da570412f9d",
+            "filename": "SIM_1796361900876_8uyzp0.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "1d311fd34f8e7746a9777749b70dee76084284645cd05ff17711e999081b47a2",
+            "filename": "SIM_1796364901301_096l6j.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "4037aa803c2c42bf375a4b746b49d3b91022d03c473462574171f0fdf47f045d",
+            "filename": "SIM_1796366400613_4jxbrc.json",
+            "suffix": ".json"
+          },
+          {
+            "pathSha256": "c3ff15370e03901320d67c7a0e6495b60e762c357673db1a62106af190a5da9d",
+            "filename": "SIM_1796367001280_bexhf7.json",
+            "suffix": ".json"
+          }
+        ],
+        "symbolHaltsUnchanged": true,
+        "dotenvUnchanged": true
+      }
+    }
+  ]
+}

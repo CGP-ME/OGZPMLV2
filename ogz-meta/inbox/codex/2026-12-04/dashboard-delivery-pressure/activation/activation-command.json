@@ -1,0 +1,17 @@
+{
+  "startedAt": "2026-12-04T07:28:22.279817+00:00",
+  "finishedAt": "2026-12-04T07:28:23.227598+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "returnCode": 0,
+  "sourceCommit": "eb6d44515c782b99e08666e921d12375215c4b8f",
+  "authorization": "Trey standing approval to restart and reload for verification of this repair scope; ntfy excluded.",
+  "stdoutPath": "private/activation-command.log",
+  "stdoutSha256": "79193eee393f1e9df08587e0fc6fc7af655c247b4800474bd304cda0221dc1f7"
+}

@@ -1,0 +1,156 @@
+{
+  "capturedAt": "2026-12-04T07:28:03.192371+00:00",
+  "head": "eb6d44515c782b99e08666e921d12375215c4b8f",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 849302,
+      "status": "online",
+      "startedAt": 1796366157777,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 849292,
+      "status": "online",
+      "startedAt": 1796366157580,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 849300,
+      "status": "online",
+      "startedAt": 1796366157734,
+      "restarts": 2,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 856370,
+      "status": "online",
+      "startedAt": 1796367684697,
+      "restarts": 5,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME",
+        "PROFILE"
+      ]
+    }
+  ],
+  "sourceHashesChecked": 854,
+  "sourceDifferences": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "core/CandleProcessor.js",
+    "core/indicators/IndicatorEngine.js",
+    "run-empire-v2.js"
+  ],
+  "configurationFiles": {
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+  },
+  "dotenv": {
+    "path": "/opt/ogzprime/OGZPMLV2/.env",
+    "mode": "0o600",
+    "mtimeNs": 1794259694000000000
+  },
+  "positions": [
+    {
+      "id": "SIM_1796367902774_s5t3m1",
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "entryPrice": 51283.645350000006,
+      "entryTime": 1796367902774,
+      "entryOrderQuantity": 0.003308943740555223,
+      "entryOrderQuantityUnit": "base",
+      "remainingOrderQuantity": 0.003308943740555223,
+      "executionMode": "paper"
+    }
+  ],
+  "closedTrades": 1498,
+  "symbolHaltCount": 0,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "journalFilesCaptured": 2421,
+  "journalBytesCaptured": 167469469
+}
