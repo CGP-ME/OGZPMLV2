@@ -1,0 +1,2414 @@
+{
+  "before": {
+    "identity": {
+      "variant": "before",
+      "base": "c2c687267ce8420988417770ffe4be310da1e4af",
+      "sources": {
+        "core/OrderExecutor.js": "26cd46bfcd5a40418870b660c504175c87d9364f7386aab594ace1075074357d",
+        "core/TradingLoop.js": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+        "foundation/ConfigLoader.js": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd"
+      },
+      "dependencyMode": "inherited-working",
+      "maxPositions": 3
+    },
+    "records": [
+      {
+        "variant": "before",
+        "name": "three_unfilled_BUY",
+        "fourth": {
+          "success": false,
+          "reason": "broker_order_pending",
+          "traceId": "trace_1796397049382_2ail82",
+          "signalId": "trace_1796397049382_2ail82:signal",
+          "decisionId": "dec_1796397049382_av7bvm",
+          "symbol": "MARA",
+          "action": "BUY",
+          "positionEffect": "open_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "pending": true,
+          "orderId": "synthetic-4-MARA",
+          "orderAccepted": true,
+          "stateMutationSucceeded": false
+        },
+        "dispatched": 4,
+        "state": {
+          "occupied": null,
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      },
+      {
+        "variant": "before",
+        "name": "three_unfilled_SELL_SHORT",
+        "fourth": {
+          "success": false,
+          "reason": "broker_order_pending",
+          "traceId": "trace_1796397049404_fasljw",
+          "signalId": "trace_1796397049404_fasljw:signal",
+          "decisionId": "dec_1796397049404_kormcd",
+          "symbol": "MARA",
+          "action": "SELL_SHORT",
+          "positionEffect": "open_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "pending": true,
+          "orderId": "synthetic-4-MARA",
+          "orderAccepted": true,
+          "stateMutationSucceeded": false
+        },
+        "dispatched": 4,
+        "state": {
+          "occupied": null,
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      }
+    ],
+    "completion": {
+      "variant": "before",
+      "complete": true,
+      "records": 2,
+      "limitation": "Actual executor submission, fill and reconciliation methods with synthetic transport and explicit pre-order gate; no OS restart, live broker or full TradingLoop replay."
+    },
+    "logSha256": "2ca7a031549c35230d838927a822bf8aaae60187dab98be20416117bcf461e5c"
+  },
+  "working": {
+    "identity": {
+      "variant": "working",
+      "base": "c2c687267ce8420988417770ffe4be310da1e4af",
+      "sources": {
+        "core/OrderExecutor.js": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+        "core/TradingLoop.js": "e7ff7746e28f7ec46728818993e109f3b48b7423686979f63668809024f2b515",
+        "foundation/ConfigLoader.js": "3e8264630d9e1e3b9254f6d1d3909094b163162b8ba6c8022bdb0db7b0abef8c"
+      },
+      "dependencyMode": "inherited-working",
+      "maxPositions": 3
+    },
+    "records": [
+      {
+        "variant": "working",
+        "name": "three_unfilled_BUY",
+        "fourth": {
+          "success": false,
+          "reason": "max_positions",
+          "traceId": "trace_1796397049514_fq1cei",
+          "signalId": "trace_1796397049514_fq1cei:signal",
+          "decisionId": "dec_1796397049514_b01p8l",
+          "symbol": "MARA",
+          "action": "BUY",
+          "positionEffect": "open_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "occupied": 3,
+          "occupiedSymbols": [
+            "TSLA",
+            "NVDA",
+            "COIN"
+          ],
+          "maxPositions": 3
+        },
+        "dispatched": 3,
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "fresh_executor_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "loop_capacity_receipt_BUY",
+        "gate": {
+          "gate": "max_positions",
+          "threshold": 3,
+          "value": 3,
+          "passed": false
+        }
+      },
+      {
+        "variant": "working",
+        "name": "partial_entry_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "cancel_ack_only_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": true,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "zero_fill_cancellation_releases_BUY",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "full_entry_BUY",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 21
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 21,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 3
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "partial_exit_retains_BUY",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049576_k05i0c",
+          "signalId": "trace_1796397049576_k05i0c:signal",
+          "decisionId": "dec_1796397049576_cbnsk5",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-5-TSLA",
+          "brokerOrderId": "synthetic-5-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 70,
+          "orderQuantity": 7,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [
+            {
+              "symbol": "TSLA",
+              "quantity": 14
+            }
+          ],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "full_exit_releases_despite_receipts_BUY",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049613_5a7atl",
+          "signalId": "trace_1796397049613_5a7atl:signal",
+          "decisionId": "dec_1796397049613_oxfcy2",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-6-TSLA",
+          "brokerOrderId": "synthetic-6-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 140,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 14,
+              "requestedQuantity": 14,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "three_unfilled_SELL_SHORT",
+        "fourth": {
+          "success": false,
+          "reason": "max_positions",
+          "traceId": "trace_1796397049668_qd8gp8",
+          "signalId": "trace_1796397049668_qd8gp8:signal",
+          "decisionId": "dec_1796397049668_qytha2",
+          "symbol": "MARA",
+          "action": "SELL_SHORT",
+          "positionEffect": "open_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "occupied": 3,
+          "occupiedSymbols": [
+            "TSLA",
+            "NVDA",
+            "COIN"
+          ],
+          "maxPositions": 3
+        },
+        "dispatched": 3,
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "fresh_executor_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "loop_capacity_receipt_SELL_SHORT",
+        "gate": {
+          "gate": "max_positions",
+          "threshold": 3,
+          "value": 3,
+          "passed": false
+        }
+      },
+      {
+        "variant": "working",
+        "name": "partial_entry_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "cancel_ack_only_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": true,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "zero_fill_cancellation_releases_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "full_entry_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 21
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 21,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 3
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "partial_exit_retains_SELL_SHORT",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049701_yxr5xd",
+          "signalId": "trace_1796397049701_yxr5xd:signal",
+          "decisionId": "dec_1796397049701_nm4e12",
+          "symbol": "TSLA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-5-TSLA",
+          "brokerOrderId": "synthetic-5-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 70,
+          "orderQuantity": 7,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [
+            {
+              "symbol": "TSLA",
+              "quantity": 14
+            }
+          ],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "full_exit_releases_despite_receipts_SELL_SHORT",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049728_oqby0e",
+          "signalId": "trace_1796397049728_oqby0e:signal",
+          "decisionId": "dec_1796397049728_ku3qki",
+          "symbol": "TSLA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-6-TSLA",
+          "brokerOrderId": "synthetic-6-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 140,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 14,
+              "requestedQuantity": 14,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "working",
+        "name": "terminal_partial_cancellation_keeps_position",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": true,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "rejection_releases",
+        "occupied": [
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "unavailable_evidence_retains",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "working",
+        "name": "concurrent_requests_reserve_before_await",
+        "duplicate": {
+          "success": false,
+          "reason": "asset_entry_in_progress",
+          "symbol": "TSLA",
+          "action": "SELL_SHORT",
+          "orderAccepted": false,
+          "stateMutationSucceeded": false
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "positions": [],
+          "orders": []
+        }
+      },
+      {
+        "variant": "working",
+        "name": "declined_requests_release",
+        "occupied": [],
+        "requests": [],
+        "positions": [],
+        "orders": []
+      }
+    ],
+    "completion": {
+      "variant": "working",
+      "complete": true,
+      "records": 23,
+      "limitation": "Actual executor submission, fill and reconciliation methods with synthetic transport and explicit pre-order gate; no OS restart, live broker or full TradingLoop replay."
+    },
+    "logSha256": "007b87f9211662b5d53ac2a4ad40fb693cb9935998129898dfa0b7fb4320d392"
+  },
+  "candidate": {
+    "identity": {
+      "variant": "candidate",
+      "base": "c2c687267ce8420988417770ffe4be310da1e4af",
+      "sources": {
+        "core/OrderExecutor.js": "0e53077a404db6d0d28675b526ce0c9a362678463e87e731a7f8e8e28bce32dd",
+        "core/TradingLoop.js": "889793f7c446e201ba0fab66ae879d28871f71b047ce56905573d03466852105",
+        "foundation/ConfigLoader.js": "455e9b32e0e7d9f047887e3da23c7fa5602c330505a6d66fee52f24ccf481a8f"
+      },
+      "dependencyMode": "committed",
+      "maxPositions": 3
+    },
+    "records": [
+      {
+        "variant": "candidate",
+        "name": "three_unfilled_BUY",
+        "fourth": {
+          "success": false,
+          "reason": "max_positions",
+          "traceId": "trace_1796397049545_69l1mf",
+          "signalId": "trace_1796397049545_69l1mf:signal",
+          "decisionId": "dec_1796397049545_xux5jb",
+          "symbol": "MARA",
+          "action": "BUY",
+          "positionEffect": "open_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "occupied": 3,
+          "occupiedSymbols": [
+            "TSLA",
+            "NVDA",
+            "COIN"
+          ],
+          "maxPositions": 3
+        },
+        "dispatched": 3,
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "fresh_executor_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "loop_capacity_receipt_BUY",
+        "gate": {
+          "gate": "max_positions",
+          "threshold": 3,
+          "value": 3,
+          "passed": false
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "partial_entry_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "cancel_ack_only_BUY",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": true,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "zero_fill_cancellation_releases_BUY",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "full_entry_BUY",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 21
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 21,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 3
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "partial_exit_retains_BUY",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049618_mxenhe",
+          "signalId": "trace_1796397049618_mxenhe:signal",
+          "decisionId": "dec_1796397049618_n5ykeb",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-5-TSLA",
+          "brokerOrderId": "synthetic-5-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 70,
+          "orderQuantity": 7,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [
+            {
+              "symbol": "TSLA",
+              "quantity": 14
+            }
+          ],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "full_exit_releases_despite_receipts_BUY",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049655_dcmq0s",
+          "signalId": "trace_1796397049655_dcmq0s:signal",
+          "decisionId": "dec_1796397049656_g9beoj",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-6-TSLA",
+          "brokerOrderId": "synthetic-6-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 140,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 14,
+              "requestedQuantity": 14,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "three_unfilled_SELL_SHORT",
+        "fourth": {
+          "success": false,
+          "reason": "max_positions",
+          "traceId": "trace_1796397049706_8zk7ae",
+          "signalId": "trace_1796397049706_8zk7ae:signal",
+          "decisionId": "dec_1796397049706_8mirev",
+          "symbol": "MARA",
+          "action": "SELL_SHORT",
+          "positionEffect": "open_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "occupied": 3,
+          "occupiedSymbols": [
+            "TSLA",
+            "NVDA",
+            "COIN"
+          ],
+          "maxPositions": 3
+        },
+        "dispatched": 3,
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "NVDA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "fresh_executor_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "loop_capacity_receipt_SELL_SHORT",
+        "gate": {
+          "gate": "max_positions",
+          "threshold": 3,
+          "value": 3,
+          "passed": false
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "partial_entry_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "cancel_ack_only_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": true,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "zero_fill_cancellation_releases_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 1
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "full_entry_SELL_SHORT",
+        "occupied": [
+          "COIN",
+          "MARA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 21
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 21,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 3
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "MARA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "partial_exit_retains_SELL_SHORT",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049740_8wuv3f",
+          "signalId": "trace_1796397049740_8wuv3f:signal",
+          "decisionId": "dec_1796397049740_rks8pi",
+          "symbol": "TSLA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-5-TSLA",
+          "brokerOrderId": "synthetic-5-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 70,
+          "orderQuantity": 7,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA",
+            "TSLA"
+          ],
+          "requests": [],
+          "positions": [
+            {
+              "symbol": "TSLA",
+              "quantity": 14
+            }
+          ],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "full_exit_releases_despite_receipts_SELL_SHORT",
+        "result": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796397049766_s2hfat",
+          "signalId": "trace_1796397049766_s2hfat:signal",
+          "decisionId": "dec_1796397049766_0kwp62",
+          "symbol": "TSLA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-6-TSLA",
+          "brokerOrderId": "synthetic-6-TSLA",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 140,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "MARA"
+          ],
+          "requests": [],
+          "positions": [],
+          "orders": [
+            {
+              "symbol": "TSLA",
+              "entry": true,
+              "settled": true,
+              "appliedQuantity": 21,
+              "requestedQuantity": 21,
+              "cancelRequested": false,
+              "receipts": 3
+            },
+            {
+              "symbol": "COIN",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "MARA",
+              "entry": true,
+              "settled": false,
+              "appliedQuantity": 0,
+              "requestedQuantity": 20,
+              "cancelRequested": false,
+              "receipts": 0
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 7,
+              "requestedQuantity": 7,
+              "cancelRequested": false,
+              "receipts": 1
+            },
+            {
+              "symbol": "TSLA",
+              "entry": false,
+              "settled": true,
+              "appliedQuantity": 14,
+              "requestedQuantity": 14,
+              "cancelRequested": false,
+              "receipts": 1
+            }
+          ]
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "terminal_partial_cancellation_keeps_position",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "quantity": 7
+          }
+        ],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": true,
+            "appliedQuantity": 7,
+            "requestedQuantity": 21,
+            "cancelRequested": true,
+            "receipts": 1
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "rejection_releases",
+        "occupied": [
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "unavailable_evidence_retains",
+        "occupied": [
+          "COIN",
+          "NVDA",
+          "TSLA"
+        ],
+        "requests": [],
+        "positions": [],
+        "orders": [
+          {
+            "symbol": "TSLA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 21,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "NVDA",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          },
+          {
+            "symbol": "COIN",
+            "entry": true,
+            "settled": false,
+            "appliedQuantity": 0,
+            "requestedQuantity": 20,
+            "cancelRequested": false,
+            "receipts": 0
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "name": "concurrent_requests_reserve_before_await",
+        "duplicate": {
+          "success": false,
+          "reason": "asset_entry_in_progress",
+          "symbol": "TSLA",
+          "action": "SELL_SHORT",
+          "orderAccepted": false,
+          "stateMutationSucceeded": false
+        },
+        "state": {
+          "occupied": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "requests": [
+            "COIN",
+            "NVDA",
+            "TSLA"
+          ],
+          "positions": [],
+          "orders": []
+        }
+      },
+      {
+        "variant": "candidate",
+        "name": "declined_requests_release",
+        "occupied": [],
+        "requests": [],
+        "positions": [],
+        "orders": []
+      }
+    ],
+    "completion": {
+      "variant": "candidate",
+      "complete": true,
+      "records": 23,
+      "limitation": "Actual executor submission, fill and reconciliation methods with synthetic transport and explicit pre-order gate; no OS restart, live broker or full TradingLoop replay."
+    },
+    "logSha256": "a6e14a91e46080b68cad62313141f2f0adbba21b44e7aa4153f314164bdc1837"
+  }
+}

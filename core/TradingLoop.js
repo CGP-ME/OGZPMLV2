@@ -514,7 +514,7 @@ class TradingLoop {
         rejectReason: oppositeStatus.reason,
         tradeId: oppositeStatus.tradeId,
       },
-      { gate: 'max_positions', threshold: maxPositions, value: activeTrades.length, passed: activeTrades.length < maxPositions },
+      { gate: 'max_positions', threshold: maxPositions, value: this.ctx.orderExecutor.getOccupiedEntrySymbols().size, passed: this.ctx.orderExecutor.getOccupiedEntrySymbols().size < maxPositions },
       ...riskGates,
     ];
   }
@@ -620,7 +620,9 @@ class TradingLoop {
             finalDirection,
           },
           activePositions: {
-            count: Array.isArray(activeTrades) ? activeTrades.length : null,
+            count: this.ctx.orderExecutor.getOccupiedEntrySymbols().size,
+            basis: 'distinct_assets_with_positions_or_pending_entries',
+            activeTradeCount: stateManager.get('activeTrades').size,
             maxPositions,
           },
           riskGates,
@@ -1640,14 +1642,14 @@ class TradingLoop {
           console.error(`[ENTRY] Blocked: active trade direction unknown for ${symbol}; refusing entry until state is reconciled`);
         }
         decision = { action: 'HOLD', confidence: orchResult.confidence, blockReason: oppositeStatus.reason };
-      } else if (activeTrades.length >= maxPositions) {
+      } else if (this.ctx.orderExecutor.getOccupiedEntrySymbols().size >= maxPositions) {
         this._diag('ENTRY_BLOCK', {
           symbol,
           reason: 'max_positions',
-          activeTrades: activeTrades.length,
+          occupiedAssets: [...this.ctx.orderExecutor.getOccupiedEntrySymbols()],
           maxPositions
         });
-        console.log(`[ENTRY] Blocked: at max positions (${activeTrades.length}/${maxPositions})`);
+        console.log(`[ENTRY] Blocked: at max positions (${this.ctx.orderExecutor.getOccupiedEntrySymbols().size}/${maxPositions})`);
         decision = { action: 'HOLD', confidence: orchResult.confidence, blockReason: 'max_positions' };
       } else {
         this._diag('RISK_CHECK_START', {
