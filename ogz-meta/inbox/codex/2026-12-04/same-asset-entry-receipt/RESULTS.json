@@ -1,0 +1,1308 @@
+{
+  "base": "9a1ec95e436ee382fe0b150713e5ab6c01259a95",
+  "sourceVersions": {
+    "before": "889793f7c446e201ba0fab66ae879d28871f71b047ce56905573d03466852105",
+    "inherited": "e7ff7746e28f7ec46728818993e109f3b48b7423686979f63668809024f2b515",
+    "candidate": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41"
+  },
+  "runs": {
+    "before": {
+      "logSha256": "4281aab2ee86225ad60caa27ed02acf6e71b089da9b1fbb9c8867837f759b996",
+      "observation": {
+        "variant": "before",
+        "sourceSha256": "889793f7c446e201ba0fab66ae879d28871f71b047ce56905573d03466852105",
+        "rows": [
+          {
+            "name": "long_buy",
+            "riskReached": 1,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "long_sell",
+            "riskReached": 1,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "short_buy",
+            "riskReached": 1,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "short_sell",
+            "riskReached": 1,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "flat_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "flat_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_long",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "SELL",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "SELL",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "SELL",
+                "positionEffect": "close_long",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_short",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "COVER",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "COVER",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "COVER",
+                "positionEffect": "close_short",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "same_instant_opposite",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant",
+                "skipReason": "opposite_entry_same_instant",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "opposite_entry_same_instant",
+                "direction": "sell",
+                "activeTrades": 1,
+                "tradeId": "fixture-position"
+              }
+            ]
+          },
+          {
+            "name": "other_assets_at_capacity",
+            "riskReached": 0,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "max_positions",
+                "skipReason": "max_positions",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "max_positions"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "max_positions",
+                "occupiedAssets": [
+                  "NVDA",
+                  "MARA",
+                  "COIN"
+                ],
+                "maxPositions": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "inherited": {
+      "logSha256": "e8bd87a59039aab9691d77a050e164104b219e1a75ee32ccfac3c73c40d88af0",
+      "observation": {
+        "variant": "inherited",
+        "sourceSha256": "e7ff7746e28f7ec46728818993e109f3b48b7423686979f63668809024f2b515",
+        "rows": [
+          {
+            "name": "long_buy",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "long_sell",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "short_buy",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "short_sell",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "flat_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "flat_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_long",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "SELL",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "SELL",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "SELL",
+                "positionEffect": "close_long",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_short",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "COVER",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "COVER",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "COVER",
+                "positionEffect": "close_short",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "same_instant_opposite",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant",
+                "skipReason": "opposite_entry_same_instant",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "opposite_entry_same_instant",
+                "direction": "sell",
+                "activeTrades": 1,
+                "tradeId": "fixture-position"
+              }
+            ]
+          },
+          {
+            "name": "other_assets_at_capacity",
+            "riskReached": 0,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "max_positions",
+                "skipReason": "max_positions",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "max_positions"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "max_positions",
+                "occupiedAssets": [
+                  "NVDA",
+                  "MARA",
+                  "COIN"
+                ],
+                "maxPositions": 3
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "logSha256": "f9db38d5930e221e50c92e59c7566307752873b8954af8022028a14347ac4e94",
+      "observation": {
+        "variant": "candidate",
+        "sourceSha256": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+        "rows": [
+          {
+            "name": "long_buy",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "long_sell",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "short_buy",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "short_sell",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "asset_already_open",
+                "skipReason": "asset_already_open",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "asset_already_open"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "asset_already_open",
+                "activeTrades": 1
+              }
+            ]
+          },
+          {
+            "name": "flat_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_buy",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "flat_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "other_symbol_sell",
+            "riskReached": 1,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary",
+                "skipReason": "synthetic-risk-boundary",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "synthetic-risk-boundary"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_long",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "SELL",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "SELL",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "SELL",
+                "positionEffect": "close_long",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "exit_short",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "COVER",
+                "blockReason": null,
+                "skipReason": null,
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": true,
+                    "exitReason": "synthetic-owned-exit",
+                    "exitFraction": 1,
+                    "confidence": 90,
+                    "details": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "COVER",
+                "blockReason": null
+              }
+            ],
+            "handoffs": [
+              {
+                "action": "COVER",
+                "positionEffect": "close_short",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "price": 100,
+                "tradeId": "fixture-position"
+              }
+            ],
+            "entryBlocks": []
+          },
+          {
+            "name": "same_instant_opposite",
+            "riskReached": 0,
+            "exitChecks": 1,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant",
+                "skipReason": "opposite_entry_same_instant",
+                "symbol": "TSLA",
+                "exitEvaluations": [
+                  {
+                    "checker": "exit_contract_manager",
+                    "tradeId": "fixture-position",
+                    "symbol": "TSLA",
+                    "shouldExit": false,
+                    "exitReason": null,
+                    "confidence": 90,
+                    "details": null,
+                    "profitPlannerSkipped": null,
+                    "profitPlannerMissing": null,
+                    "profitStopUpdate": null
+                  }
+                ]
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "opposite_entry_same_instant"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "opposite_entry_same_instant",
+                "direction": "sell",
+                "activeTrades": 1,
+                "tradeId": "fixture-position"
+              }
+            ]
+          },
+          {
+            "name": "other_assets_at_capacity",
+            "riskReached": 0,
+            "exitChecks": 0,
+            "receipts": [
+              {
+                "action": "HOLD",
+                "blockReason": "max_positions",
+                "skipReason": "max_positions",
+                "symbol": "TSLA",
+                "exitEvaluations": []
+              }
+            ],
+            "broadcasts": [
+              {
+                "symbol": "TSLA",
+                "action": "HOLD",
+                "blockReason": "max_positions"
+              }
+            ],
+            "handoffs": [],
+            "entryBlocks": [
+              {
+                "stage": "ENTRY_BLOCK",
+                "symbol": "TSLA",
+                "reason": "max_positions",
+                "occupiedAssets": [
+                  "NVDA",
+                  "MARA",
+                  "COIN"
+                ],
+                "maxPositions": 3
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "fixtureSha256": "5b62d544706aeb37a9796a2470cbf2f2f185b218ab51c5ac98583ebfc5cac6eb",
+  "sourcesSha256": "75769e7d99ec13999ad2d9aec54cb358a4fcd29a716c2637c842bcb5525bea4b",
+  "limits": [
+    "Actual TradingLoop._analyze and StateManager validation; controlled gather/orchestrator/risk/exit/transport collaborators.",
+    "No full strategy generation, entry sizing, order fills, broker call or real account mutation.",
+    "Receipt and broadcast arguments captured at method boundaries; actual journal transport and dashboard rendering not verified.",
+    "Twelve scenarios per source version; no arbitrary schedule coverage."
+  ],
+  "setupFailure": "First before run used a synthetic position without required quantity fields and failed StateManager validation before analysis. Corrected synthetic producer fields; original failed log retained."
+}

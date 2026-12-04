@@ -1642,6 +1642,9 @@ class TradingLoop {
           console.error(`[ENTRY] Blocked: active trade direction unknown for ${symbol}; refusing entry until state is reconciled`);
         }
         decision = { action: 'HOLD', confidence: orchResult.confidence, blockReason: oppositeStatus.reason };
+      } else if (activeTrades.length > 0) {
+        this._diag('ENTRY_BLOCK', { symbol, reason: 'asset_already_open', activeTrades: activeTrades.length });
+        decision = { action: 'HOLD', confidence: orchResult.confidence, blockReason: 'asset_already_open' };
       } else if (this.ctx.orderExecutor.getOccupiedEntrySymbols().size >= maxPositions) {
         this._diag('ENTRY_BLOCK', {
           symbol,
