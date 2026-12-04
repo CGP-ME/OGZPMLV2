@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-04T06:38:46.210228+00:00",
+  "branch": "codex/archive-legacy-env",
+  "localHead": "a8eae4de2638a53ea82cd74c03fd3ad474ef7bf8",
+  "confirmedRemoteHead": "a8eae4de2638a53ea82cd74c03fd3ad474ef7bf8",
+  "reviewedProductionTree": "cb9c984ae5bf32c7c37f4839ed246625ed56eddb",
+  "productionPaths": [
+    "run-empire-v2.js",
+    "config/internals.json"
+  ]
+}

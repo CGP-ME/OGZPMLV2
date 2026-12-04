@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-12-04T06:35:56.995338+00:00",
+  "sourceCommit": "a8eae4de2638a53ea82cd74c03fd3ad474ef7bf8",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--update-env"
+  ],
+  "launchEnvironment": {
+    "PATH": "/usr/local/bin:/usr/bin:/bin",
+    "HOME": "/home/linuxuser",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PM2_HOME": "/home/linuxuser/.pm2"
+  },
+  "approval": "Trey standing instruction in this thread: when verified, restart and reload everything needed to test the fixes.",
+  "endedAt": "2026-12-04T06:35:58.320295+00:00",
+  "returnCode": 0
+}
