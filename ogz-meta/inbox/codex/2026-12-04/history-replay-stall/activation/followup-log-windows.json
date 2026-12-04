@@ -1,0 +1,102 @@
+{
+  "capturedAt": "2026-12-04T07:05:11.786040+00:00",
+  "follows": "log-windows.json",
+  "windows": [
+    {
+      "service": "ogz-supervisor",
+      "stream": "stdout",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-supervisor-out.log",
+      "sourceInode": 4708960,
+      "startByte": 105301,
+      "endByte": 105301,
+      "discardedIncompleteBytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "capturePath": "private/followup-ogz-supervisor-stdout.log"
+    },
+    {
+      "service": "ogz-supervisor",
+      "stream": "stderr",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-supervisor-error.log",
+      "sourceInode": 4708961,
+      "startByte": 105531,
+      "endByte": 105531,
+      "discardedIncompleteBytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "capturePath": "private/followup-ogz-supervisor-stderr.log"
+    },
+    {
+      "service": "ogz-websocket",
+      "stream": "stdout",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-websocket-out.log",
+      "sourceInode": 4708956,
+      "startByte": 466970734,
+      "endByte": 467067913,
+      "discardedIncompleteBytes": 0,
+      "bytes": 97179,
+      "sha256": "987e9ece2f9db0394ec5ec2c53f07ad52bca5c8262e44801ebda2ec736806217",
+      "capturePath": "private/followup-ogz-websocket-stdout.log"
+    },
+    {
+      "service": "ogz-websocket",
+      "stream": "stderr",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-websocket-error.log",
+      "sourceInode": 4708958,
+      "startByte": 578748,
+      "endByte": 578748,
+      "discardedIncompleteBytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "capturePath": "private/followup-ogz-websocket-stderr.log"
+    },
+    {
+      "service": "ogz-stripe",
+      "stream": "stdout",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-stripe-out.log",
+      "sourceInode": 4708824,
+      "startByte": 1461,
+      "endByte": 1461,
+      "discardedIncompleteBytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "capturePath": "private/followup-ogz-stripe-stdout.log"
+    },
+    {
+      "service": "ogz-stripe",
+      "stream": "stderr",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-stripe-error.log",
+      "sourceInode": 4708825,
+      "startByte": 0,
+      "endByte": 0,
+      "discardedIncompleteBytes": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "capturePath": "private/followup-ogz-stripe-stderr.log"
+    },
+    {
+      "service": "ogz-prime-v2",
+      "stream": "stdout",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "sourceInode": 4708918,
+      "startByte": 23721604132,
+      "endByte": 23726332794,
+      "discardedIncompleteBytes": 0,
+      "bytes": 4728662,
+      "sha256": "1820719898a231dba4a75daf355a99fdae4672856a50bbf79086688622cd6dd7",
+      "capturePath": "private/followup-ogz-prime-v2-stdout.log"
+    },
+    {
+      "service": "ogz-prime-v2",
+      "stream": "stderr",
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+      "sourceInode": 4708920,
+      "startByte": 358626677,
+      "endByte": 358626836,
+      "discardedIncompleteBytes": 0,
+      "bytes": 159,
+      "sha256": "1fbc0a3f2b1eaaa998ccaae71c4f022e145e22ef13274142aad98efbd8fd0c43",
+      "capturePath": "private/followup-ogz-prime-v2-stderr.log"
+    }
+  ]
+}

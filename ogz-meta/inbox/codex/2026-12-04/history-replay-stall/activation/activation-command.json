@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-12-04T07:01:23.647272+00:00",
+  "endedAt": "2026-12-04T07:01:24.738476+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "environment": {
+    "PATH": "/usr/local/bin:/usr/bin:/bin",
+    "HOME": "/home/linuxuser",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PM2_HOME": "/home/linuxuser/.pm2"
+  },
+  "returnCode": 0,
+  "sourceCommit": "c186dc2b1e653e16fd2c593ded04fdd5bb6d0ee7",
+  "approval": "Trey standing authorization: when completed and verified, restart and reload everything required to test repairs; only the bot requires this engine change.",
+  "stdoutSha256": "a1b4fc9df207acccdc4bc4925c94e42952aac2eb48eb411265267a31a68ce2ca",
+  "stdoutPath": "private/activation-command.log"
+}

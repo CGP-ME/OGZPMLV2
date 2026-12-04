@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-04T07:08:03.101629+00:00",
+  "initialWindowCapturedAt": "2026-12-04T07:03:11.816358+00:00",
+  "followupCapturedAt": "2026-12-04T07:05:11.786040+00:00",
+  "historyPublishSpanMs": 6207,
+  "initialNaturalAnalyses": 2,
+  "initialObservedFaults": {
+    "krakenNoDataReconnects": 0,
+    "dashboardHeartbeatTimeouts": 0,
+    "dashboardTraceBackpressureWarnings": 2,
+    "gapBackfillsCompleted": 0
+  },
+  "followupObservedFaults": {
+    "dashboardHeartbeatTimeouts": 1,
+    "krakenNoDataReconnects": 0,
+    "dashboardTraceBackpressureWarnings": 0
+  },
+  "followupHeartbeatMessages": [
+    "[Heartbeat] TIMEOUT - no pong in 38s - forcing reconnect"
+  ],
+  "runtimeAcceptance": "history delivery and numeric repair verified in the bounded evidence; clean dashboard/runtime acceptance remains blocked",
+  "configurationFingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c"
+}

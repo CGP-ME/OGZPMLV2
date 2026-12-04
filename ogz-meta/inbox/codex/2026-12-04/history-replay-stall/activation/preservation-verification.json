@@ -1,0 +1,59 @@
+{
+  "beforeCapturedAt": "2026-12-04T07:01:05.354045+00:00",
+  "afterCapturedAt": "2026-12-04T07:02:00.939140+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "oldPid": 849302,
+      "newPid": 849302,
+      "restartDelta": 0
+    },
+    {
+      "name": "ogz-websocket",
+      "oldPid": 849292,
+      "newPid": 849292,
+      "restartDelta": 0
+    },
+    {
+      "name": "ogz-stripe",
+      "oldPid": 849300,
+      "newPid": 849300,
+      "restartDelta": 0
+    },
+    {
+      "name": "ogz-prime-v2",
+      "oldPid": 849330,
+      "newPid": 856370,
+      "restartDelta": 1
+    }
+  ],
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "BTC-USD",
+        "id": "SIM_1796367001280_bexhf7",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "completePriorClosedRowsPreserved": true,
+    "closedRowsBefore": 1497,
+    "closedRowsAfter": 1497,
+    "journalFilesBefore": 2419,
+    "preservedJournalPrefixes": 2419,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [],
+    "symbolHaltsUnchanged": true,
+    "dotenvUnchanged": true
+  },
+  "configurationFilesUnchanged": true,
+  "workingSourceManifestUnchangedAcrossReload": true,
+  "sourceFilesCompared": 854,
+  "differencesFromTurnInitialHashes": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "core/indicators/IndicatorEngine.js",
+    "run-empire-v2.js"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-04T07:01:04.682003+00:00",
+  "branch": "codex/archive-legacy-env",
+  "localHead": "c186dc2b1e653e16fd2c593ded04fdd5bb6d0ee7",
+  "remoteHead": "c186dc2b1e653e16fd2c593ded04fdd5bb6d0ee7",
+  "reviewedCandidate": "cc046c3facb358cbb9165eb107d51bc231b0eb1e",
+  "productionPaths": [
+    "core/indicators/IndicatorEngine.js"
+  ]
+}
