@@ -11,8 +11,7 @@
         "TSLA"
       ],
       "candleTimeframe": "15m"
-    },
-    "feeProfile": "zero"
+    }
   },
   "windows": {
     "baseline": {

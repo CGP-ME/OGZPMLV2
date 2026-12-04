@@ -173,12 +173,12 @@ def expand_grid(plan):
 
 
 def plan_inputs(plan, settings):
-    required = {'baseProfile', 'identity', 'strategies', 'feeProfile', 'confidence', 'atrMinPercent', 'stopLoss'}
+    required = {'baseProfile', 'identity', 'strategies', 'confidence', 'atrMinPercent', 'stopLoss'}
     competition = isinstance(plan, dict) and plan.get('mode') == 'competition'
     if competition:
-        required = {'mode', 'baseProfile', 'identity', 'feeProfile'}
-    if not isinstance(plan, dict) or set(plan) != required:
-        return failure('plan', f'Plan keys must be exactly {sorted(required)}')
+        required = {'mode', 'baseProfile', 'identity'}
+    if not isinstance(plan, dict) or not required <= plan.keys() or not set(plan) <= required | {'feeProfile'}:
+        return failure('plan', f'Plan requires {sorted(required)}; feeProfile is optional')
     if not isinstance(settings, dict) or any(not isinstance(settings.get(k), dict) for k in ('launchProfiles', 'exitContracts', 'feeProfiles', 'filters', 'strategyBehavior', 'trai')):
         return failure('settings', 'Settings require operational profiles and policy objects')
     if not isinstance(settings['feeProfiles'].get('definitions'), dict) or not isinstance(settings['strategyBehavior'].get('atrContracts'), dict) or not isinstance(settings['strategyBehavior']['atrContracts'].get('enabled'), bool) or not isinstance(settings['trai'].get('llm'), dict) or not isinstance(settings['trai']['llm'].get('apiKeyEnv'), str):
@@ -208,6 +208,8 @@ def plan_inputs(plan, settings):
         return failure('plan', 'Current replay accepts one symbol per dataset; symbols must match tradingPair')
     if identity['candleTimeframe'] not in ('5sec', '1m', '5m', '15m', '30m', '1h', '4h', '1d'):
         return failure('plan', 'Unsupported candleTimeframe')
+    if 'feeProfile' not in plan:
+        plan['feeProfile'] = settings['feeProfiles'].get('defaultProfile')
     if not isinstance(plan['feeProfile'], str):
         return failure('plan', 'feeProfile must name an existing profile')
     fee = settings['feeProfiles']['definitions'].get(plan['feeProfile'])
@@ -1231,6 +1233,7 @@ def main(argv=None):
     parser.add_argument('--data', type=Path, help='Raw historical REST OHLCV JSON array')
     parser.add_argument('--output', type=Path, help='New result directory (never overwrites a run)')
     parser.add_argument('--workers', type=int, default=1, help='Concurrent isolated cells; default 1')
+    parser.add_argument('--fee-profile', help='Opt-in fee schedule; omitted fees resolve to the canonical zero profile')
     parser.add_argument('--dry-run', action='store_true', help='Validate plan/data and print cells without running bot')
     parser.add_argument('--cell', action='store_true', help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
@@ -1268,6 +1271,11 @@ def main(argv=None):
         if args.workers < 1:
             parser.error('--workers must be positive')
         spec = read_json(args.gauntlet, 'gauntlet_input')
+        if args.fee_profile is not None and isinstance(spec, dict) and isinstance(spec.get('experiment'), dict):
+            plan = spec['experiment']
+            if 'feeProfile' in plan and plan['feeProfile'] != args.fee_profile:
+                parser.error('--fee-profile conflicts with experiment.feeProfile; remove or match the plan selection')
+            plan['feeProfile'] = args.fee_profile
         result = spec if rejected(spec) else execute_gauntlet(spec,
             args.output.resolve() if args.output else None, args.workers, args.dry_run)
         if args.dry_run or rejected(result):
@@ -1286,6 +1294,10 @@ def main(argv=None):
         if rejected(value):
             diagnostic(value)
             return 2
+    if args.fee_profile is not None and isinstance(plan, dict):
+        if 'feeProfile' in plan and plan['feeProfile'] != args.fee_profile:
+            parser.error('--fee-profile conflicts with feeProfile; remove or match the plan selection')
+        plan['feeProfile'] = args.fee_profile
     cells = validate_plan(plan, settings)
     if rejected(cells):
         diagnostic(cells)

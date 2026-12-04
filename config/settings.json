@@ -1523,6 +1523,7 @@
     }
   },
   "feeProfiles": {
+    "defaultProfile": "zero",
     "definitions": {
       "ttp_real": {
         "name": "ttp_real",
@@ -1543,9 +1544,10 @@
       },
       "zero": {
         "name": "zero",
-        "description": "Zero-commission stock backtest baseline. Select an explicit nonzero fee profile to model stock commissions; slippage remains separately configured.",
+        "description": "Fees omitted for stock and crypto backtests unless a fee profile is selected for the run; slippage remains separately configured.",
         "assetClasses": [
-          "stocks"
+          "stocks",
+          "crypto"
         ],
         "overrides": {
           "fees.model": "percent",

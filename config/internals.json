@@ -2509,7 +2509,7 @@
     "weekendCampaign": {
       "campaignRoot": "ogz-meta/cognition-history/weekend-campaign",
       "defaultSmokeData": "tsla-unseen",
-      "defaultFeeProfile": "ttp_real",
+      "defaultFeeProfile": "zero",
       "defaultBaselineProfile": "current-eval",
       "defaultTreyProfile": "trey-spec",
       "defaultPhase": "conf",

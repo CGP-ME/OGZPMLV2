@@ -627,7 +627,7 @@ function buildCampaignManifest(options) {
   const strategies = parseList(options.strategies, ALL_STRATEGIES);
   const profiles = parseList(options.profiles, [DEFAULT_BASELINE_PROFILE, DEFAULT_TREY_PROFILE]);
   const phase = options.phase || DEFAULT_PHASE;
-  const feeProfileName = resolveFeeProfile(options['fee-profile'] || DEFAULT_FEE_PROFILE).name;
+  const feeProfileName = resolveFeeProfile(options['fee-profile'] ?? DEFAULT_FEE_PROFILE).name;
   const planned = [];
 
   for (const profile of profiles) {

@@ -14,7 +14,6 @@
     "strategies": [
       "CandlePattern"
     ],
-    "feeProfile": "zero",
     "confidence": [
       0.5
     ],

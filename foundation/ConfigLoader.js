@@ -4576,8 +4576,9 @@ class ConfigLoader {
   }
 
   static resolveFeeProfile(profileName) {
-    const normalized = String(profileName || '').trim();
-    const profile = getFeeProfileDefinitions()[normalized];
+    const definitions = getFeeProfileDefinitions();
+    const normalized = String(profileName ?? settingsConfigFile.feeProfiles.defaultProfile).trim();
+    const profile = definitions[normalized];
     if (!profile) {
       throw new Error("[ConfigLoader] Unknown fee profile '" + normalized + "'. Available: " + this.listFeeProfileNames().join(', '));
     }

@@ -26,12 +26,13 @@
  *   (previously only 5 of 10 — stdout regex + JSON read now both emit full set)
  *
  * Usage:
- *   node tools/matrix-sweep.js --data tsla --fee-profile=ttp_real              # Full matrix, all strategies
- *   node tools/matrix-sweep.js --data tsla --solo=RSI --fee-profile=ttp_real   # RSI only
- *   node tools/matrix-sweep.js --data tsla --phase exits --fee-profile=ttp_real # Tier-target sweep, locked conf
- *   node tools/matrix-sweep.js --data tsla --phase conf --fee-profile=ttp_real  # Just confidence, locked exits
- *   # ATR dimension tuning: use `node tools/parallel-backtest.js --atr --data <ticker> --fee-profile=ttp_real`
- *   node tools/matrix-sweep.js --data tsla --quick --fee-profile=ttp_real       # Reduced grid (fast sanity check)
+ *   node tools/matrix-sweep.js --data tsla               # Full matrix, all strategies
+ *   node tools/matrix-sweep.js --data tsla --solo=RSI    # RSI only
+ *   node tools/matrix-sweep.js --data tsla --phase exits # Tier-target sweep, locked conf
+ *   node tools/matrix-sweep.js --data tsla --phase conf  # Just confidence, locked exits
+ *   # ATR dimension tuning: use `node tools/parallel-backtest.js --atr --data <ticker>`
+ *   node tools/matrix-sweep.js --data tsla --quick       # Reduced grid (fast sanity check)
+ *   Add --fee-profile=NAME to opt into fees; fees are omitted by default.
  *
  * Output:
  *   backtest-results/matrix-{timestamp}.json    Full results
@@ -1237,21 +1238,21 @@ async function main() {
       console.log('  --all-strategies    Test ALL strategies\n');
       console.log('Profiles:');
       console.log('  --profile=NAME      Tuning profile (' + listTuningProfileNames().join(', ') + ')\n');
-      console.log('  --fee-profile=NAME  Required venue fee profile (' + listFeeProfileNames().join(', ') + ')\n');
+      console.log('  --fee-profile=NAME  Optional fee profile; default: no fees (' + listFeeProfileNames().join(', ') + ')\n');
       console.log('  --output-dir=PATH   Directory for reports and per-worker artifacts\n');
       console.log('  --trai-auto-harvest Explicitly harvest a pattern pack after the sweep\n');
       console.log('Data:');
       console.log('  --data tsla    TSLA 15m 2-year (default)');
       console.log('  --data spy     SPY, --data qqq, nvda, riot, etc.');
-      console.log('  --dataset-descriptor PATH  Native identity/data/overrides projection; requires explicit --profile and --fee-profile');
+      console.log('  --dataset-descriptor PATH  Native identity/data/overrides projection; requires explicit --profile');
       console.log('                             Relative descriptor and candle paths resolve from PROJECT_ROOT');
       console.log('  --stocks       Force stock instrument validation\n');
       console.log('Examples:');
-      console.log('  node tools/matrix-sweep.js --data tsla --fee-profile=ttp_real');
-      console.log('  node tools/matrix-sweep.js --data tsla --solo=RSI --conf --fee-profile=ttp_real');
+      console.log('  node tools/matrix-sweep.js --data tsla');
+      console.log('  node tools/matrix-sweep.js --data tsla --solo=RSI --conf');
       console.log('  node tools/matrix-sweep.js --data tsla --solo=EMA --exits --profile=current-eval --fee-profile=ttp_real');
-      console.log('  node tools/matrix-sweep.js --data tsla --quick --fee-profile=ttp_real');
-      console.log('  node tools/matrix-sweep.js --data spy --stocks --fee-profile=ttp_real\n');
+      console.log('  node tools/matrix-sweep.js --data tsla --quick');
+      console.log('  node tools/matrix-sweep.js --data spy --stocks\n');
       console.log('Walk-Forward Workflow:');
       console.log('  Supply explicit train/test files with --data. This tool does not select');
       console.log('  retired train/test shortcuts or impose an unruled robustness threshold.');
@@ -1265,8 +1266,7 @@ async function main() {
 
   if (datasetDescriptorCount > 1) inputErrors.push('--dataset-descriptor may be supplied only once');
   if (datasetDescriptorCount && explicitData) inputErrors.push('--dataset-descriptor conflicts with --data or a data shortcut');
-  if (datasetDescriptorCount && (!explicitProfile || !profileName?.trim() || profileName.startsWith('--')
-      || !feeProfileName?.trim() || feeProfileName.startsWith('--'))) inputErrors.push('--dataset-descriptor requires explicit --profile and --fee-profile');
+  if (datasetDescriptorCount && (!explicitProfile || !profileName?.trim() || profileName.startsWith('--'))) inputErrors.push('--dataset-descriptor requires explicit --profile');
   if (inputErrors.length) {
     console.error(JSON.stringify({ stage: 'dataset_input', errors: inputErrors }));
     process.exitCode = 1;
@@ -1284,11 +1284,6 @@ async function main() {
     throw new Error('--stocks conflicts with ' + dataFile + ', which resolves to ' + resolvedInstrument.assetClass);
   }
   stockMode = resolvedInstrument.assetClass === 'stocks';
-
-  if (!feeProfileName) {
-    console.error('Missing required --fee-profile. Available: ' + listFeeProfileNames().join(', '));
-    process.exit(1);
-  }
 
   // Resolve solo strategy (prefix match)
   var strategies = useAllStrategies ? ALL_STRATEGIES : VALIDATED_STRATEGIES;

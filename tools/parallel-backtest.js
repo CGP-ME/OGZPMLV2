@@ -13,9 +13,10 @@
  * - Reads results from JSON report file as fallback
  * 
  * Usage:
- *   node tools/parallel-backtest.js --real --fee-profile=ttp_real     (typed overrides only - default)
- *   node tools/parallel-backtest.js --full --fee-profile=ttp_real     (all HONORED sweeps)
- *   node tools/parallel-backtest.js --atr --fee-profile=ttp_real      (ATR filter sweep)
+ *   node tools/parallel-backtest.js --real     (typed overrides only - default)
+ *   node tools/parallel-backtest.js --full     (all HONORED sweeps)
+ *   node tools/parallel-backtest.js --atr      (ATR filter sweep)
+ *   Add --fee-profile=NAME to opt into fees; fees are omitted by default.
  * 
  * @author Claude (Opus) for Trey / OGZPrime
  * @date 2026-03-16
@@ -794,7 +795,7 @@ Options:
                  Shortcuts: ${Object.keys(DATA_SHORTCUTS).join(', ')}
   --solo=NAME    Test single strategy (RSI, MADynamicSR, EMASMACrossover, SmartMoneySweep, etc)
   --profile=NAME Tuning profile (${listTuningProfileNames().join(', ')})
-  --fee-profile=NAME Required venue fee profile (${listFeeProfileNames().join(', ')})
+  --fee-profile=NAME Optional fee profile; default: no fees (${listFeeProfileNames().join(', ')})
   --stocks       Force stock instrument validation
   --help         Show this help
 
@@ -802,7 +803,7 @@ NOTE: Generic STOP_LOSS_PERCENT, TAKE_PROFIT_PERCENT, TRAILING_STOP_* are not sw
       Use --exit-geometry for strategy-owned keys that live strategies read.
 
 Examples:
-  node tools/parallel-backtest.js --real --stocks --data=tsla --profile=current-eval --fee-profile=ttp_real
+  node tools/parallel-backtest.js --real --stocks --data=tsla --profile=current-eval
   node tools/parallel-backtest.js --atr --solo=RSI --stocks --profile=legacy-wide --fee-profile=ttp_real
 
 Walk-Forward Validation:
@@ -827,11 +828,6 @@ Notes:
     throw new Error(`--stocks conflicts with ${dataFile}, which resolves to ${resolvedInstrument.assetClass}`);
   }
   stockMode = resolvedInstrument.assetClass === 'stocks';
-
-  if (!feeProfileName) {
-    console.error(`Missing required --fee-profile. Available: ${listFeeProfileNames().join(', ')}`);
-    process.exit(1);
-  }
 
   let configs;
   if (typeof SWEEP_PRESETS[sweepName] === 'function') configs = SWEEP_PRESETS[sweepName]();

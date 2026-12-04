@@ -2,11 +2,12 @@
 /**
  * Grid Search: confidence.minTradeConfidence threshold optimization
  * Tests values: 0.05, 0.10, 0.15, 0.20, 0.25, 0.30
- * Uses an explicitly selected candle file and venue fee profile.
+ * Uses an explicitly selected candle file. Fees are opt-in per run.
  *
  * Usage:
- *   node tools/grid-search-confidence.js --data=tuning/alpaca-tsla-15m-2y.json --fee-profile=ttp_real
+ *   node tools/grid-search-confidence.js --data=tuning/alpaca-tsla-15m-2y.json
  *   node tools/grid-search-confidence.js --data=tuning/alpaca-tsla-15m-2y.json --fee-profile=ttp_real --parallel
+ *   Optional: --fee-profile=NAME (default: no fees).
  */
 
 const { spawn } = require('child_process');
@@ -29,8 +30,8 @@ const THRESHOLDS = Object.freeze([...CONFIDENCE_GRID_CONFIG.thresholds]);
 const WORK_DIR = path.resolve(__dirname, '..');
 
 const PARALLEL = process.argv.includes('--parallel') || process.argv.includes('-p');
-const feeProfileArg = process.argv.find(arg => arg.startsWith('--fee-profile='));
-const FEE_PROFILE = feeProfileArg ? feeProfileArg.split('=')[1] : null;
+const feeProfileArg = process.argv.find(arg => arg === '--fee-profile' || arg.startsWith('--fee-profile='));
+const FEE_PROFILE = feeProfileArg ? feeProfileArg.slice('--fee-profile='.length) : null;
 
 function finiteNumber(value) {
   if (value == null || (typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '') return null;
@@ -173,18 +174,18 @@ async function main() {
     console.error('Missing required --data=FILE. The candle filename must identify symbol and timeframe.');
     process.exit(1);
   }
-  if (!FEE_PROFILE) {
-    console.error(`Missing required --fee-profile. Available: ${listFeeProfileNames().join(', ')}`);
+  if (feeProfileArg && (!FEE_PROFILE.trim() || FEE_PROFILE.startsWith('--'))) {
+    console.error(`--fee-profile requires a nonempty value in --fee-profile=NAME form. Available: ${listFeeProfileNames().join(', ')}`);
     process.exit(1);
   }
-  resolveFeeProfile(FEE_PROFILE);
+  const feeProfile = resolveFeeProfile(FEE_PROFILE);
 
   console.log('╔════════════════════════════════════════════════════════════╗');
   console.log('║     confidence.minTradeConfidence GRID SEARCH              ║');
   console.log(`║     Testing: ${THRESHOLDS.map(value => `${value * 100}%`).join(', ').padEnd(48)}║`);
   console.log(`║     Data: ${dataFile.slice(0, 50).padEnd(50)}║`);
   console.log(`║     Mode: ${(PARALLEL ? `PARALLEL (all ${THRESHOLDS.length} at once)` : 'Sequential').padEnd(48)}║`);
-  console.log(`║     Fee profile: ${FEE_PROFILE.padEnd(44)}║`);
+  console.log(`║     Fee profile: ${feeProfile.name.padEnd(44)}║`);
   console.log('╚════════════════════════════════════════════════════════════╝');
   console.log('');
 
@@ -251,7 +252,10 @@ async function main() {
 }
 
 if (require.main === module) {
-  main().catch(console.error);
+  main().catch(error => {
+    console.error(error);
+    process.exitCode = 1;
+  });
 }
 
 module.exports = {

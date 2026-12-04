@@ -1,0 +1,1797 @@
+{
+  "base": "5bb3dffa94626260b21813f4f15b697bbd331153",
+  "reviewedCodeTree": "988d6676e1f991d754685906e02be6005bdf0b86",
+  "runtimeActivated": false,
+  "feeContract": "Omitted selection resolves canonical zero for stocks and crypto; explicit flag or saved plan selects a schedule; conflicts and malformed selections rejected.",
+  "feeProbe": {
+    "observations": [
+      {
+        "assetClass": "stocks",
+        "supplied": null,
+        "selected": "zero",
+        "fees": {
+          "model": "percent",
+          "makerFee": 0,
+          "takerFee": 0,
+          "perShare": 0,
+          "minOrderFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0
+        },
+        "orderFees": [
+          0,
+          0
+        ],
+        "descriptorHash": "b27548c8919506fd8a1f5fc471a6e5235f77fb366911450515d175f04d65fb9a"
+      },
+      {
+        "assetClass": "crypto",
+        "supplied": null,
+        "selected": "zero",
+        "fees": {
+          "model": "percent",
+          "makerFee": 0,
+          "takerFee": 0,
+          "perShare": 0,
+          "minOrderFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0
+        },
+        "orderFees": [
+          0,
+          0
+        ],
+        "descriptorHash": "67b34a31ab7e359656dd51c18302e34485afded30ccd63e8638380175effc828"
+      },
+      {
+        "assetClass": "stocks",
+        "supplied": "ttp_real",
+        "selected": "ttp_real",
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0
+        },
+        "orderFees": [
+          0.75,
+          0.75
+        ],
+        "descriptorHash": "dbf2f9dbd4c01fdde4445b78bf7f8bcb1df966b86aa65e096992884055ab2e82"
+      },
+      {
+        "assetClass": "crypto",
+        "supplied": "crypto_placeholder",
+        "selected": "crypto_placeholder",
+        "fees": {
+          "model": "percent",
+          "makerFee": 0.005,
+          "takerFee": 0.005,
+          "perShare": 0,
+          "minOrderFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0.01,
+          "safetyBuffer": 0
+        },
+        "orderFees": [
+          5,
+          5.5
+        ],
+        "descriptorHash": "2724dd6a6c3350e66873fa4596323a7c47029d97afcbae6ed12d2c6566396364"
+      }
+    ],
+    "cliChecks": [
+      {
+        "file": "single-backtest.js",
+        "supplied": "",
+        "exit": 1,
+        "diagnostic": "[single-backtest] Unknown or incomplete argument: --fee-profile="
+      },
+      {
+        "file": "single-backtest.js",
+        "supplied": "not_a_profile",
+        "exit": 1,
+        "diagnostic": "[single-backtest] [ConfigLoader] Unknown fee profile 'not_a_profile'. Available: ttp_real, zero, crypto_placeholder"
+      },
+      {
+        "file": "matrix-sweep.js",
+        "supplied": "",
+        "exit": 1,
+        "diagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--fee-profile requires a nonempty value\"]}"
+      },
+      {
+        "file": "matrix-sweep.js",
+        "supplied": "not_a_profile",
+        "exit": 1,
+        "diagnostic": "Fatal error: Error: [ConfigLoader] Unknown fee profile 'not_a_profile'. Available: ttp_real, zero, crypto_placeholder\n    at ConfigLoader.resolveFeeProfile (/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:4583:13)\n    at resolveFeeProfile (/opt/ogzprime/OGZPMLV2/tools/fee-profiles.js:10:32)\n    at main (/opt/ogzprime/OGZPMLV2/tools/matrix-sweep.js:1329:35)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/tools/matrix-sweep.js:1342:3)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)"
+      },
+      {
+        "file": "parallel-backtest.js",
+        "supplied": "",
+        "exit": 1,
+        "diagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--fee-profile requires a nonempty value\"]}"
+      },
+      {
+        "file": "parallel-backtest.js",
+        "supplied": "not_a_profile",
+        "exit": 1,
+        "diagnostic": "Fatal error: Error: [ConfigLoader] Unknown fee profile 'not_a_profile'. Available: ttp_real, zero, crypto_placeholder\n    at ConfigLoader.resolveFeeProfile (/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:4583:13)\n    at resolveFeeProfile (/opt/ogzprime/OGZPMLV2/tools/fee-profiles.js:10:32)\n    at runParallelSweep (/opt/ogzprime/OGZPMLV2/tools/parallel-backtest.js:565:22)\n    at main (/opt/ogzprime/OGZPMLV2/tools/parallel-backtest.js:851:9)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/tools/parallel-backtest.js:855:3)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)"
+      },
+      {
+        "file": "grid-search-confidence.js",
+        "supplied": "",
+        "exit": 1,
+        "diagnostic": "--fee-profile requires a nonempty value in --fee-profile=NAME form. Available: ttp_real, zero, crypto_placeholder"
+      },
+      {
+        "file": "grid-search-confidence.js",
+        "supplied": "not_a_profile",
+        "exit": 1,
+        "diagnostic": "Error: [ConfigLoader] Unknown fee profile 'not_a_profile'. Available: ttp_real, zero, crypto_placeholder\n    at ConfigLoader.resolveFeeProfile (/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:4583:13)\n    at resolveFeeProfile (/opt/ogzprime/OGZPMLV2/tools/fee-profiles.js:10:32)\n    at main (/opt/ogzprime/OGZPMLV2/tools/grid-search-confidence.js:181:22)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/tools/grid-search-confidence.js:255:3)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)"
+      }
+    ],
+    "sharedSettingsUnchanged": true,
+    "scope": "Actual argument parsing, descriptor resolution and FeeModel arithmetic. No mocked fee outputs and no completed replay in this probe."
+  },
+  "planProbe": {
+    "observations": [
+      {
+        "assetClass": "stocks",
+        "supplied": null,
+        "resolved": "zero",
+        "cells": 3
+      },
+      {
+        "assetClass": "crypto",
+        "supplied": null,
+        "resolved": "zero",
+        "cells": 3
+      },
+      {
+        "assetClass": "stocks",
+        "supplied": "ttp_real",
+        "resolved": "ttp_real",
+        "cells": 3
+      },
+      {
+        "assetClass": "crypto",
+        "supplied": "crypto_placeholder",
+        "resolved": "crypto_placeholder",
+        "cells": 3
+      }
+    ],
+    "rejected": [
+      {
+        "supplied": "",
+        "exit": 2,
+        "diagnostic": "MATRIX_FAILURE {\"status\": \"failed\", \"failure\": \"plan_failed\", \"stage\": \"plan\", \"detail\": \"feeProfile must explicitly cover the selected asset class\", \"report\": null}\n"
+      },
+      {
+        "supplied": "not_a_profile",
+        "exit": 2,
+        "diagnostic": "MATRIX_FAILURE {\"status\": \"failed\", \"failure\": \"plan_failed\", \"stage\": \"plan\", \"detail\": \"feeProfile must explicitly cover the selected asset class\", \"report\": null}\n"
+      },
+      {
+        "supplied": "ttp_real",
+        "exit": 2,
+        "diagnostic": "MATRIX_FAILURE {\"status\": \"failed\", \"failure\": \"plan_failed\", \"stage\": \"plan\", \"detail\": \"feeProfile must explicitly cover the selected asset class\", \"report\": null}\n"
+      }
+    ],
+    "conflictRejected": true,
+    "gauntletDefaults": "zero",
+    "candidateTree": "988d6676e1f991d754685906e02be6005bdf0b86"
+  },
+  "replays": {
+    "zero-replay": {
+      "plan": {
+        "baseProfile": "paper",
+        "identity": {
+          "broker": "alpaca",
+          "assetClass": "stocks",
+          "tradingPair": "MARA",
+          "symbols": [
+            "MARA"
+          ],
+          "candleTimeframe": "15m"
+        },
+        "strategies": [
+          "CandlePattern"
+        ],
+        "confidence": [
+          0.5
+        ],
+        "atrMinPercent": [
+          0.1
+        ],
+        "stopLoss": {
+          "paths": [
+            "exitContracts.CandlePattern.stopLossPercent"
+          ],
+          "unit": "percent",
+          "values": [
+            -0.8
+          ]
+        },
+        "feeProfile": "zero"
+      },
+      "status": "complete",
+      "runnerExitCode": 0,
+      "fees": {
+        "model": "percent",
+        "makerFee": 0,
+        "takerFee": 0,
+        "perShare": 0,
+        "minOrderFee": 0,
+        "slippage": 0.0005,
+        "totalRoundTrip": 0,
+        "safetyBuffer": 0
+      },
+      "configurationFingerprint": "7d3fdbb31b9460b33734d47decbf5d81f1f27c09b05b9e21e06e4a46f3edb639",
+      "reportSha256": "a8a4c94561a972c1aedd0050dc5ca3f3ceedb1269049c52b416b69c1a4eba70d",
+      "summary": {
+        "totalTrades": 34,
+        "totalExitEvents": 34,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 14,
+        "losers": 20,
+        "breakeven": 0,
+        "winRate": "41.2",
+        "startingBalance": 10000,
+        "finalBalance": 9992.6050975,
+        "netPnlDollars": -7.394902499999329,
+        "netPnlPercent": "-0.07",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.4296880357143102,
+        "avgLoserDollars": -1.3705267499999836,
+        "avgWinnerPercent": "0.92",
+        "avgLoserPercent": "-0.91",
+        "maxDrawdownPercent": "0.13",
+        "maxDrawdownDollars": "13.02",
+        "profitFactor": "0.73",
+        "expectancy": "-0.22",
+        "maxLosingStreak": 7,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 4,
+          "strategy": "CandlePattern",
+          "pnl": "2.67"
+        },
+        "worstTrade": {
+          "number": 2,
+          "strategy": "CandlePattern",
+          "pnl": "-2.33"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 14,
+            "losses": 20,
+            "pnl": -7.394902499999329,
+            "count": 34
+          }
+        },
+        "exitStats": {
+          "trailing_stop": {
+            "count": 4,
+            "pnl": 0.4731875000000798
+          },
+          "stop_loss": {
+            "count": 18,
+            "pnl": -27.16889499999972
+          },
+          "take_profit": {
+            "count": 10,
+            "pnl": 19.10352750000026
+          },
+          "max_hold_loser": {
+            "count": 1,
+            "pnl": -0.12060999999998501
+          },
+          "max_hold_winner": {
+            "count": 1,
+            "pnl": 0.31788750000003324
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.07394902499999745,
+        "totalPnL": -7.394902499999329,
+        "duration": "17.3s",
+        "candlesProcessed": 1002,
+        "candlesAttempted": 1002,
+        "candlesAccepted": 1002,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 1002,
+        "validatedCandles": 1002,
+        "attemptedCandles": 1002,
+        "acceptedCandles": 1002,
+        "rejectedCandles": 0,
+        "candlesProcessed": 1002,
+        "startTimestamp": 1735794000000,
+        "endTimestamp": 1735937940000,
+        "startIso": "2025-01-02T05:00:00.000Z",
+        "endIso": "2025-01-03T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1735880400000,
+        "lastAvailableTimeMs": 1735966800000,
+        "finalMarks": {
+          "MARA": {
+            "price": 19.62,
+            "eventTimeMs": 1735966800000,
+            "timeframe": "1d",
+            "candleStartMs": 1735880400000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": null,
+        "warmupCandles": 0,
+        "evaluationCandles": 1002,
+        "batchCount": 755,
+        "entryEvaluationCount": 974,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-0.json",
+            "sha256": "4dfd076654ae2a2c8cfd141ce576ac59d488d72790b3e9818446061e9f586472",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 746,
+              "validatedCandles": 746,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 746,
+            "validatedCandles": 746,
+            "attemptedCandles": 746,
+            "acceptedCandles": 746,
+            "rejectedCandles": 0,
+            "candlesProcessed": 746,
+            "warmupCandles": 0,
+            "evaluationCandles": 746,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937940000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937940000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-1.json",
+            "sha256": "5bb580c2786ec5e459340cedd861049c40cf7bb1632902e385dfd6be02853675",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 156,
+              "validatedCandles": 156,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 156,
+            "validatedCandles": 156,
+            "attemptedCandles": 156,
+            "acceptedCandles": 156,
+            "rejectedCandles": 0,
+            "candlesProcessed": 156,
+            "warmupCandles": 0,
+            "evaluationCandles": 156,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937700000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937700000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-2.json",
+            "sha256": "1945c959d12ce2c7e0697c208cfa3b18a2e7afda91683b9f36573a843a3a1c4f",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 52,
+              "validatedCandles": 52,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 52,
+            "validatedCandles": 52,
+            "attemptedCandles": 52,
+            "acceptedCandles": 52,
+            "rejectedCandles": 0,
+            "candlesProcessed": 52,
+            "warmupCandles": 0,
+            "evaluationCandles": 52,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937100000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-3.json",
+            "sha256": "c24a565344a7531b888f7a2c54b2ce4b7666b9f0f3adf55b68c2d3f2728696e4",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 26,
+              "validatedCandles": 26,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 26,
+            "validatedCandles": 26,
+            "attemptedCandles": 26,
+            "acceptedCandles": 26,
+            "rejectedCandles": 0,
+            "candlesProcessed": 26,
+            "warmupCandles": 0,
+            "evaluationCandles": 26,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735936200000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735936200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-4.json",
+            "sha256": "2806b0d8c681ba473b46459a420256ee4d5b1ab601b195a32a02b4040cffcf2e",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 14,
+              "validatedCandles": 14,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 14,
+            "validatedCandles": 14,
+            "attemptedCandles": 14,
+            "acceptedCandles": 14,
+            "rejectedCandles": 0,
+            "candlesProcessed": 14,
+            "warmupCandles": 0,
+            "evaluationCandles": 14,
+            "firstStartMs": 1735826400000,
+            "lastStartMs": 1735934400000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735934400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-5.json",
+            "sha256": "f4fd8e1a31865724d0894e21f5a95791a1de9468ca69d2ef94e066500e396277",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 6,
+              "validatedCandles": 6,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 6,
+            "validatedCandles": 6,
+            "attemptedCandles": 6,
+            "acceptedCandles": 6,
+            "rejectedCandles": 0,
+            "candlesProcessed": 6,
+            "warmupCandles": 0,
+            "evaluationCandles": 6,
+            "firstStartMs": 1735819200000,
+            "lastStartMs": 1735934400000,
+            "lastEndMs": 1735948800000,
+            "lastAcceptedStartMs": 1735934400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-8roinkok/native-6.json",
+            "sha256": "5c174392410e401d4893dda14af0b0bcbe1f80bd61b7a6e9cf62b71d06c9a449",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 2,
+            "validatedCandles": 2,
+            "attemptedCandles": 2,
+            "acceptedCandles": 2,
+            "rejectedCandles": 0,
+            "candlesProcessed": 2,
+            "warmupCandles": 0,
+            "evaluationCandles": 2,
+            "firstStartMs": 1735794000000,
+            "lastStartMs": 1735880400000,
+            "lastEndMs": 1735966800000,
+            "lastAcceptedStartMs": 1735880400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 34,
+        "completedPositions": 34,
+        "totals": {
+          "gross": -7.394902499999329,
+          "fees": 0.0,
+          "net": -7.394902499999329
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -7.394902499999304,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "recomputedTotals": {
+        "rawPnlDollars": -7.394902499999328,
+        "feesDollars": 0.0,
+        "netPnlDollars": -7.394902499999328
+      },
+      "tradeRows": [
+        {
+          "tradeId": "SIM_1796406306174_a4v1iw",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T14:47:00.000Z",
+          "exitTime": "2025-01-02T14:53:00.000Z",
+          "rawPnlDollars": 0.25596000000001595,
+          "feesDollars": 0,
+          "netPnlDollars": 0.25596000000001595
+        },
+        {
+          "tradeId": "SIM_1796406306396_zhmkab",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T14:55:00.000Z",
+          "exitTime": "2025-01-02T14:57:00.000Z",
+          "rawPnlDollars": -2.330724999999987,
+          "feesDollars": 0,
+          "netPnlDollars": -2.330724999999987
+        },
+        {
+          "tradeId": "SIM_1796406306522_s8t1n3",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:05:00.000Z",
+          "exitTime": "2025-01-02T15:07:00.000Z",
+          "rawPnlDollars": -1.4678324999999788,
+          "feesDollars": 0,
+          "netPnlDollars": -1.4678324999999788
+        },
+        {
+          "tradeId": "SIM_1796406306649_ycfz25",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:12:00.000Z",
+          "exitTime": "2025-01-02T15:20:00.000Z",
+          "rawPnlDollars": 2.6650800000000494,
+          "feesDollars": 0,
+          "netPnlDollars": 2.6650800000000494
+        },
+        {
+          "tradeId": "SIM_1796406306898_mpzsan",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:34:00.000Z",
+          "exitTime": "2025-01-02T15:49:00.000Z",
+          "rawPnlDollars": 0.33433750000003215,
+          "feesDollars": 0,
+          "netPnlDollars": 0.33433750000003215
+        },
+        {
+          "tradeId": "SIM_1796406307131_upq5f2",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:50:00.000Z",
+          "exitTime": "2025-01-02T15:55:00.000Z",
+          "rawPnlDollars": -0.12102999999996909,
+          "feesDollars": 0,
+          "netPnlDollars": -0.12102999999996909
+        },
+        {
+          "tradeId": "SIM_1796406307212_jhxyyu",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:55:00.000Z",
+          "exitTime": "2025-01-02T16:00:00.000Z",
+          "rawPnlDollars": -1.1777999999999622,
+          "feesDollars": 0,
+          "netPnlDollars": -1.1777999999999622
+        },
+        {
+          "tradeId": "SIM_1796406307295_ccu4wt",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:00:00.000Z",
+          "exitTime": "2025-01-02T16:24:00.000Z",
+          "rawPnlDollars": -1.2978599999999858,
+          "feesDollars": 0,
+          "netPnlDollars": -1.2978599999999858
+        },
+        {
+          "tradeId": "SIM_1796406307682_k3vg1b",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:25:00.000Z",
+          "exitTime": "2025-01-02T16:41:00.000Z",
+          "rawPnlDollars": -1.5746999999999645,
+          "feesDollars": 0,
+          "netPnlDollars": -1.5746999999999645
+        },
+        {
+          "tradeId": "SIM_1796406308006_lq7s18",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:44:00.000Z",
+          "exitTime": "2025-01-02T17:17:00.000Z",
+          "rawPnlDollars": 1.1718875000000075,
+          "feesDollars": 0,
+          "netPnlDollars": 1.1718875000000075
+        },
+        {
+          "tradeId": "SIM_1796406308564_qkujb9",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:20:00.000Z",
+          "exitTime": "2025-01-02T17:28:00.000Z",
+          "rawPnlDollars": -1.7403999999999655,
+          "feesDollars": 0,
+          "netPnlDollars": -1.7403999999999655
+        },
+        {
+          "tradeId": "SIM_1796406308730_h19tox",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:30:00.000Z",
+          "exitTime": "2025-01-02T17:36:00.000Z",
+          "rawPnlDollars": -1.3380399999999781,
+          "feesDollars": 0,
+          "netPnlDollars": -1.3380399999999781
+        },
+        {
+          "tradeId": "SIM_1796406308878_a49iw5",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:39:00.000Z",
+          "exitTime": "2025-01-02T18:35:00.000Z",
+          "rawPnlDollars": -1.368472499999999,
+          "feesDollars": 0,
+          "netPnlDollars": -1.368472499999999
+        },
+        {
+          "tradeId": "SIM_1796406309985_dl2p34",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T18:35:00.000Z",
+          "exitTime": "2025-01-02T18:45:00.000Z",
+          "rawPnlDollars": -1.4585174999999957,
+          "feesDollars": 0,
+          "netPnlDollars": -1.4585174999999957
+        },
+        {
+          "tradeId": "SIM_1796406310173_igm2ux",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T18:45:00.000Z",
+          "exitTime": "2025-01-02T20:54:00.000Z",
+          "rawPnlDollars": -1.5498675000000224,
+          "feesDollars": 0,
+          "netPnlDollars": -1.5498675000000224
+        },
+        {
+          "tradeId": "SIM_1796406312743_7m7hs3",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T21:00:00.000Z",
+          "exitTime": "2025-01-03T00:00:00.000Z",
+          "rawPnlDollars": -0.12060999999998501,
+          "feesDollars": 0,
+          "netPnlDollars": -0.12060999999998501
+        },
+        {
+          "tradeId": "SIM_1796406312889_beubv8",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:35:00.000Z",
+          "exitTime": "2025-01-03T14:39:00.000Z",
+          "rawPnlDollars": -1.6445925000000017,
+          "feesDollars": 0,
+          "netPnlDollars": -1.6445925000000017
+        },
+        {
+          "tradeId": "SIM_1796406313091_00n7bi",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:45:00.000Z",
+          "exitTime": "2025-01-03T14:48:00.000Z",
+          "rawPnlDollars": 2.184140000000003,
+          "feesDollars": 0,
+          "netPnlDollars": 2.184140000000003
+        },
+        {
+          "tradeId": "SIM_1796406313328_rcwmod",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:55:00.000Z",
+          "exitTime": "2025-01-03T14:59:00.000Z",
+          "rawPnlDollars": -1.2631199999999865,
+          "feesDollars": 0,
+          "netPnlDollars": -1.2631199999999865
+        },
+        {
+          "tradeId": "SIM_1796406313478_2fshzo",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:00:00.000Z",
+          "exitTime": "2025-01-03T15:06:00.000Z",
+          "rawPnlDollars": 1.2729500000000302,
+          "feesDollars": 0,
+          "netPnlDollars": 1.2729500000000302
+        },
+        {
+          "tradeId": "SIM_1796406313641_1021uo",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:07:00.000Z",
+          "exitTime": "2025-01-03T15:18:00.000Z",
+          "rawPnlDollars": -1.212032499999992,
+          "feesDollars": 0,
+          "netPnlDollars": -1.212032499999992
+        },
+        {
+          "tradeId": "SIM_1796406314008_68k6kz",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:23:00.000Z",
+          "exitTime": "2025-01-03T15:25:00.000Z",
+          "rawPnlDollars": 2.6259300000000607,
+          "feesDollars": 0,
+          "netPnlDollars": 2.6259300000000607
+        },
+        {
+          "tradeId": "SIM_1796406314248_ae1kqh",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:33:00.000Z",
+          "exitTime": "2025-01-03T15:39:00.000Z",
+          "rawPnlDollars": 2.110950000000038,
+          "feesDollars": 0,
+          "netPnlDollars": 2.110950000000038
+        },
+        {
+          "tradeId": "SIM_1796406314419_asan6e",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:40:00.000Z",
+          "exitTime": "2025-01-03T15:53:00.000Z",
+          "rawPnlDollars": -1.6572374999999546,
+          "feesDollars": 0,
+          "netPnlDollars": -1.6572374999999546
+        },
+        {
+          "tradeId": "SIM_1796406314794_hf3hsc",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:54:00.000Z",
+          "exitTime": "2025-01-03T15:58:00.000Z",
+          "rawPnlDollars": 1.7255400000000236,
+          "feesDollars": 0,
+          "netPnlDollars": 1.7255400000000236
+        },
+        {
+          "tradeId": "SIM_1796406315116_gxjj47",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:06:00.000Z",
+          "exitTime": "2025-01-03T16:11:00.000Z",
+          "rawPnlDollars": 1.8964350000000036,
+          "feesDollars": 0,
+          "netPnlDollars": 1.8964350000000036
+        },
+        {
+          "tradeId": "SIM_1796406315243_3y103o",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:12:00.000Z",
+          "exitTime": "2025-01-03T16:15:00.000Z",
+          "rawPnlDollars": 1.5448650000000193,
+          "feesDollars": 0,
+          "netPnlDollars": 1.5448650000000193
+        },
+        {
+          "tradeId": "SIM_1796406315413_lho6cr",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:19:00.000Z",
+          "exitTime": "2025-01-03T16:25:00.000Z",
+          "rawPnlDollars": -1.4067449999999866,
+          "feesDollars": 0,
+          "netPnlDollars": -1.4067449999999866
+        },
+        {
+          "tradeId": "SIM_1796406315619_jv77z8",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:27:00.000Z",
+          "exitTime": "2025-01-03T17:16:00.000Z",
+          "rawPnlDollars": 0.003920000000000813,
+          "feesDollars": 0,
+          "netPnlDollars": 0.003920000000000813
+        },
+        {
+          "tradeId": "SIM_1796406317072_uqpw1i",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T17:20:00.000Z",
+          "exitTime": "2025-01-03T17:54:00.000Z",
+          "rawPnlDollars": -1.7045549999999776,
+          "feesDollars": 0,
+          "netPnlDollars": -1.7045549999999776
+        },
+        {
+          "tradeId": "SIM_1796406318079_tl2fgp",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T18:00:00.000Z",
+          "exitTime": "2025-01-03T19:12:00.000Z",
+          "rawPnlDollars": -1.1365499999999997,
+          "feesDollars": 0,
+          "netPnlDollars": -1.1365499999999997
+        },
+        {
+          "tradeId": "SIM_1796406319919_i5g9ag",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T19:15:00.000Z",
+          "exitTime": "2025-01-03T19:33:00.000Z",
+          "rawPnlDollars": -1.8398474999999799,
+          "feesDollars": 0,
+          "netPnlDollars": -1.8398474999999799
+        },
+        {
+          "tradeId": "SIM_1796406320582_czndpf",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T19:41:00.000Z",
+          "exitTime": "2025-01-03T20:54:00.000Z",
+          "rawPnlDollars": 1.9057500000000263,
+          "feesDollars": 0,
+          "netPnlDollars": 1.9057500000000263
+        },
+        {
+          "tradeId": "SIM_1796406322943_5u7shp",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T20:55:00.000Z",
+          "exitTime": "2025-01-04T00:00:00.000Z",
+          "rawPnlDollars": 0.31788750000003324,
+          "feesDollars": 0,
+          "netPnlDollars": 0.31788750000003324
+        }
+      ],
+      "logDiagnostics": {
+        "EAI_AGAIN api.inceptionlabs.ai": 918,
+        "PATTERN_FEATURES_UNAVAILABLE": 15
+      }
+    },
+    "fee-replay": {
+      "plan": {
+        "baseProfile": "paper",
+        "identity": {
+          "broker": "alpaca",
+          "assetClass": "stocks",
+          "tradingPair": "MARA",
+          "symbols": [
+            "MARA"
+          ],
+          "candleTimeframe": "15m"
+        },
+        "strategies": [
+          "CandlePattern"
+        ],
+        "confidence": [
+          0.5
+        ],
+        "atrMinPercent": [
+          0.1
+        ],
+        "stopLoss": {
+          "paths": [
+            "exitContracts.CandlePattern.stopLossPercent"
+          ],
+          "unit": "percent",
+          "values": [
+            -0.8
+          ]
+        },
+        "feeProfile": "ttp_real"
+      },
+      "status": "complete",
+      "runnerExitCode": 0,
+      "fees": {
+        "model": "per_share_minimum",
+        "makerFee": 0,
+        "takerFee": 0,
+        "perShare": 0.005,
+        "minOrderFee": 0.75,
+        "slippage": 0.0005,
+        "totalRoundTrip": 0,
+        "safetyBuffer": 0
+      },
+      "configurationFingerprint": "477b88e62362c0e8276eb9e9567f8d7f92b03436841ea037f206d0064241a641",
+      "reportSha256": "2957dfb960c0c525aa9d0e6c3f5cbf03ede1ec0b5fab4e578dfb9c5bc9d3415c",
+      "summary": {
+        "totalTrades": 34,
+        "totalExitEvents": 34,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 8,
+        "losers": 26,
+        "breakeven": 0,
+        "winRate": "23.5",
+        "startingBalance": 10000,
+        "finalBalance": 9941.6050975,
+        "netPnlDollars": -58.394902499999326,
+        "netPnlPercent": "-0.58",
+        "totalFeesPaid": 51,
+        "avgWinnerDollars": 0.582336250000028,
+        "avgLoserDollars": -2.4251381730769057,
+        "avgWinnerPercent": "0.35",
+        "avgLoserPercent": "-1.66",
+        "maxDrawdownPercent": "0.58",
+        "maxDrawdownDollars": "58.39",
+        "profitFactor": "0.07",
+        "expectancy": "-1.72",
+        "maxLosingStreak": 13,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 4,
+          "strategy": "CandlePattern",
+          "pnl": "1.17"
+        },
+        "worstTrade": {
+          "number": 2,
+          "strategy": "CandlePattern",
+          "pnl": "-3.83"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 8,
+            "losses": 26,
+            "pnl": -58.394902499999326,
+            "count": 34
+          }
+        },
+        "exitStats": {
+          "trailing_stop": {
+            "count": 4,
+            "pnl": -5.52681249999992
+          },
+          "stop_loss": {
+            "count": 18,
+            "pnl": -54.16889499999972
+          },
+          "take_profit": {
+            "count": 10,
+            "pnl": 4.103527500000261
+          },
+          "max_hold_loser": {
+            "count": 2,
+            "pnl": -2.802722499999952
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.5839490249999968,
+        "totalPnL": -58.394902499999326,
+        "duration": "17.1s",
+        "candlesProcessed": 1002,
+        "candlesAttempted": 1002,
+        "candlesAccepted": 1002,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 1002,
+        "validatedCandles": 1002,
+        "attemptedCandles": 1002,
+        "acceptedCandles": 1002,
+        "rejectedCandles": 0,
+        "candlesProcessed": 1002,
+        "startTimestamp": 1735794000000,
+        "endTimestamp": 1735937940000,
+        "startIso": "2025-01-02T05:00:00.000Z",
+        "endIso": "2025-01-03T20:59:00.000Z",
+        "lastAcceptedTimestamp": 1735880400000,
+        "lastAvailableTimeMs": 1735966800000,
+        "finalMarks": {
+          "MARA": {
+            "price": 19.62,
+            "eventTimeMs": 1735966800000,
+            "timeframe": "1d",
+            "candleStartMs": 1735880400000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "evaluationWindow": null,
+        "warmupCandles": 0,
+        "evaluationCandles": 1002,
+        "batchCount": 755,
+        "entryEvaluationCount": 974,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "MARA"
+          ],
+          "observationOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "30m",
+            "1h",
+            "4h",
+            "1d"
+          ],
+          "entryOrder": [
+            "1m",
+            "5m",
+            "15m",
+            "1h",
+            "4h"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-0.json",
+            "sha256": "4dfd076654ae2a2c8cfd141ce576ac59d488d72790b3e9818446061e9f586472",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 746,
+              "validatedCandles": 746,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 746,
+            "validatedCandles": 746,
+            "attemptedCandles": 746,
+            "acceptedCandles": 746,
+            "rejectedCandles": 0,
+            "candlesProcessed": 746,
+            "warmupCandles": 0,
+            "evaluationCandles": 746,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937940000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937940000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-1.json",
+            "sha256": "5bb580c2786ec5e459340cedd861049c40cf7bb1632902e385dfd6be02853675",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "5m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 156,
+              "validatedCandles": 156,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 156,
+            "validatedCandles": 156,
+            "attemptedCandles": 156,
+            "acceptedCandles": 156,
+            "rejectedCandles": 0,
+            "candlesProcessed": 156,
+            "warmupCandles": 0,
+            "evaluationCandles": 156,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937700000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937700000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-2.json",
+            "sha256": "1945c959d12ce2c7e0697c208cfa3b18a2e7afda91683b9f36573a843a3a1c4f",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 52,
+              "validatedCandles": 52,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 52,
+            "validatedCandles": 52,
+            "attemptedCandles": 52,
+            "acceptedCandles": 52,
+            "rejectedCandles": 0,
+            "candlesProcessed": 52,
+            "warmupCandles": 0,
+            "evaluationCandles": 52,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735937100000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735937100000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-3.json",
+            "sha256": "c24a565344a7531b888f7a2c54b2ce4b7666b9f0f3adf55b68c2d3f2728696e4",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "30m",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 26,
+              "validatedCandles": 26,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 26,
+            "validatedCandles": 26,
+            "attemptedCandles": 26,
+            "acceptedCandles": 26,
+            "rejectedCandles": 0,
+            "candlesProcessed": 26,
+            "warmupCandles": 0,
+            "evaluationCandles": 26,
+            "firstStartMs": 1735828200000,
+            "lastStartMs": 1735936200000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735936200000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-4.json",
+            "sha256": "2806b0d8c681ba473b46459a420256ee4d5b1ab601b195a32a02b4040cffcf2e",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 14,
+              "validatedCandles": 14,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 14,
+            "validatedCandles": 14,
+            "attemptedCandles": 14,
+            "acceptedCandles": 14,
+            "rejectedCandles": 0,
+            "candlesProcessed": 14,
+            "warmupCandles": 0,
+            "evaluationCandles": 14,
+            "firstStartMs": 1735826400000,
+            "lastStartMs": 1735934400000,
+            "lastEndMs": 1735938000000,
+            "lastAcceptedStartMs": 1735934400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-5.json",
+            "sha256": "f4fd8e1a31865724d0894e21f5a95791a1de9468ca69d2ef94e066500e396277",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "4h",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 6,
+              "validatedCandles": 6,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 6,
+            "validatedCandles": 6,
+            "attemptedCandles": 6,
+            "acceptedCandles": 6,
+            "rejectedCandles": 0,
+            "candlesProcessed": 6,
+            "warmupCandles": 0,
+            "evaluationCandles": 6,
+            "firstStartMs": 1735819200000,
+            "lastStartMs": 1735934400000,
+            "lastEndMs": 1735948800000,
+            "lastAcceptedStartMs": 1735934400000
+          },
+          {
+            "dataFile": "/tmp/matrix-cell-4syqfuh_/native-6.json",
+            "sha256": "5c174392410e401d4893dda14af0b0bcbe1f80bd61b7a6e9cf62b71d06c9a449",
+            "symbol": "MARA",
+            "declaredSymbol": "MARA",
+            "timeframe": "1d",
+            "declaredProvenance": {
+              "provider": "alpaca"
+            },
+            "suppliedMetadata": {},
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 2,
+            "validatedCandles": 2,
+            "attemptedCandles": 2,
+            "acceptedCandles": 2,
+            "rejectedCandles": 0,
+            "candlesProcessed": 2,
+            "warmupCandles": 0,
+            "evaluationCandles": 2,
+            "firstStartMs": 1735794000000,
+            "lastStartMs": 1735880400000,
+            "lastEndMs": 1735966800000,
+            "lastAcceptedStartMs": 1735880400000
+          }
+        ],
+        "complete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 34,
+        "completedPositions": 34,
+        "totals": {
+          "gross": -7.394902499999329,
+          "fees": 51.0,
+          "net": -58.394902499999326
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -58.394902499999304,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "recomputedTotals": {
+        "rawPnlDollars": -7.394902499999328,
+        "feesDollars": 51.0,
+        "netPnlDollars": -58.394902499999326
+      },
+      "tradeRows": [
+        {
+          "tradeId": "SIM_1796406306236_ig17ib",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T14:47:00.000Z",
+          "exitTime": "2025-01-02T14:53:00.000Z",
+          "rawPnlDollars": 0.25596000000001595,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.244039999999984
+        },
+        {
+          "tradeId": "SIM_1796406306452_d54l6i",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T14:55:00.000Z",
+          "exitTime": "2025-01-02T14:57:00.000Z",
+          "rawPnlDollars": -2.330724999999987,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.830724999999987
+        },
+        {
+          "tradeId": "SIM_1796406306608_5mqm7o",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:05:00.000Z",
+          "exitTime": "2025-01-02T15:07:00.000Z",
+          "rawPnlDollars": -1.4678324999999788,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.967832499999979
+        },
+        {
+          "tradeId": "SIM_1796406306727_x5y1k7",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:12:00.000Z",
+          "exitTime": "2025-01-02T15:20:00.000Z",
+          "rawPnlDollars": 2.6650800000000494,
+          "feesDollars": 1.5,
+          "netPnlDollars": 1.1650800000000494
+        },
+        {
+          "tradeId": "SIM_1796406307015_nhwcnr",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:34:00.000Z",
+          "exitTime": "2025-01-02T15:49:00.000Z",
+          "rawPnlDollars": 0.33433750000003215,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.1656624999999678
+        },
+        {
+          "tradeId": "SIM_1796406307276_59m5rr",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:50:00.000Z",
+          "exitTime": "2025-01-02T15:55:00.000Z",
+          "rawPnlDollars": -0.12102999999996909,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.621029999999969
+        },
+        {
+          "tradeId": "SIM_1796406307360_st8uwz",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T15:55:00.000Z",
+          "exitTime": "2025-01-02T16:00:00.000Z",
+          "rawPnlDollars": -1.1777999999999622,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.677799999999962
+        },
+        {
+          "tradeId": "SIM_1796406307479_3ws5jz",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:00:00.000Z",
+          "exitTime": "2025-01-02T16:24:00.000Z",
+          "rawPnlDollars": -1.2978599999999858,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.797859999999986
+        },
+        {
+          "tradeId": "SIM_1796406307825_jih63j",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:25:00.000Z",
+          "exitTime": "2025-01-02T16:41:00.000Z",
+          "rawPnlDollars": -1.5746999999999645,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.0746999999999645
+        },
+        {
+          "tradeId": "SIM_1796406308093_dv8ke3",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T16:44:00.000Z",
+          "exitTime": "2025-01-02T17:17:00.000Z",
+          "rawPnlDollars": 1.1718875000000075,
+          "feesDollars": 1.5,
+          "netPnlDollars": -0.3281124999999925
+        },
+        {
+          "tradeId": "SIM_1796406308648_sgxx0q",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:20:00.000Z",
+          "exitTime": "2025-01-02T17:28:00.000Z",
+          "rawPnlDollars": -1.7403999999999655,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.2403999999999655
+        },
+        {
+          "tradeId": "SIM_1796406308828_n8hayh",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:30:00.000Z",
+          "exitTime": "2025-01-02T17:36:00.000Z",
+          "rawPnlDollars": -1.3380399999999781,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.838039999999978
+        },
+        {
+          "tradeId": "SIM_1796406308969_z3hxxf",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T17:39:00.000Z",
+          "exitTime": "2025-01-02T18:35:00.000Z",
+          "rawPnlDollars": -1.368472499999999,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.8684724999999993
+        },
+        {
+          "tradeId": "SIM_1796406310123_46frhq",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T18:35:00.000Z",
+          "exitTime": "2025-01-02T18:45:00.000Z",
+          "rawPnlDollars": -1.4585174999999957,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.9585174999999957
+        },
+        {
+          "tradeId": "SIM_1796406310338_tmhxq1",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T18:45:00.000Z",
+          "exitTime": "2025-01-02T20:54:00.000Z",
+          "rawPnlDollars": -1.5498675000000224,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.0498675000000226
+        },
+        {
+          "tradeId": "SIM_1796406312972_gury04",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-02T21:00:00.000Z",
+          "exitTime": "2025-01-03T00:00:00.000Z",
+          "rawPnlDollars": -0.12060999999998501,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.620609999999985
+        },
+        {
+          "tradeId": "SIM_1796406313089_yeggyc",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:35:00.000Z",
+          "exitTime": "2025-01-03T14:39:00.000Z",
+          "rawPnlDollars": -1.6445925000000017,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.1445925000000017
+        },
+        {
+          "tradeId": "SIM_1796406313309_hn4rx4",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:45:00.000Z",
+          "exitTime": "2025-01-03T14:48:00.000Z",
+          "rawPnlDollars": 2.184140000000003,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.6841400000000029
+        },
+        {
+          "tradeId": "SIM_1796406313535_5972jf",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T14:55:00.000Z",
+          "exitTime": "2025-01-03T14:59:00.000Z",
+          "rawPnlDollars": -1.2631199999999865,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.7631199999999865
+        },
+        {
+          "tradeId": "SIM_1796406313689_7pxbsz",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:00:00.000Z",
+          "exitTime": "2025-01-03T15:06:00.000Z",
+          "rawPnlDollars": 1.2729500000000302,
+          "feesDollars": 1.5,
+          "netPnlDollars": -0.22704999999996978
+        },
+        {
+          "tradeId": "SIM_1796406313874_8cjt86",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:07:00.000Z",
+          "exitTime": "2025-01-03T15:18:00.000Z",
+          "rawPnlDollars": -1.212032499999992,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.7120324999999923
+        },
+        {
+          "tradeId": "SIM_1796406314266_724s2g",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:23:00.000Z",
+          "exitTime": "2025-01-03T15:25:00.000Z",
+          "rawPnlDollars": 2.6259300000000607,
+          "feesDollars": 1.5,
+          "netPnlDollars": 1.1259300000000607
+        },
+        {
+          "tradeId": "SIM_1796406314496_baxdk8",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:33:00.000Z",
+          "exitTime": "2025-01-03T15:39:00.000Z",
+          "rawPnlDollars": 2.110950000000038,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.6109500000000381
+        },
+        {
+          "tradeId": "SIM_1796406314662_f9leu9",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:40:00.000Z",
+          "exitTime": "2025-01-03T15:53:00.000Z",
+          "rawPnlDollars": -1.6572374999999546,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.1572374999999546
+        },
+        {
+          "tradeId": "SIM_1796406315014_wn8a9f",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T15:54:00.000Z",
+          "exitTime": "2025-01-03T15:58:00.000Z",
+          "rawPnlDollars": 1.7255400000000236,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.2255400000000236
+        },
+        {
+          "tradeId": "SIM_1796406315328_vud8b3",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:06:00.000Z",
+          "exitTime": "2025-01-03T16:11:00.000Z",
+          "rawPnlDollars": 1.8964350000000036,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.39643500000000365
+        },
+        {
+          "tradeId": "SIM_1796406315459_1ko9xa",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:12:00.000Z",
+          "exitTime": "2025-01-03T16:15:00.000Z",
+          "rawPnlDollars": 1.5448650000000193,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.04486500000001925
+        },
+        {
+          "tradeId": "SIM_1796406315631_kc7a4p",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:19:00.000Z",
+          "exitTime": "2025-01-03T16:25:00.000Z",
+          "rawPnlDollars": -1.4067449999999866,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.9067449999999866
+        },
+        {
+          "tradeId": "SIM_1796406315818_oh9q73",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T16:27:00.000Z",
+          "exitTime": "2025-01-03T17:16:00.000Z",
+          "rawPnlDollars": 0.003920000000000813,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.4960799999999992
+        },
+        {
+          "tradeId": "SIM_1796406316981_vw8jxv",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T17:20:00.000Z",
+          "exitTime": "2025-01-03T17:54:00.000Z",
+          "rawPnlDollars": -1.7045549999999776,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.204554999999978
+        },
+        {
+          "tradeId": "SIM_1796406317926_6ilwle",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T18:00:00.000Z",
+          "exitTime": "2025-01-03T19:12:00.000Z",
+          "rawPnlDollars": -1.1365499999999997,
+          "feesDollars": 1.5,
+          "netPnlDollars": -2.6365499999999997
+        },
+        {
+          "tradeId": "SIM_1796406319771_6c8vix",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T19:15:00.000Z",
+          "exitTime": "2025-01-03T19:33:00.000Z",
+          "rawPnlDollars": -1.8398474999999799,
+          "feesDollars": 1.5,
+          "netPnlDollars": -3.33984749999998
+        },
+        {
+          "tradeId": "SIM_1796406320499_w233la",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T19:41:00.000Z",
+          "exitTime": "2025-01-03T20:54:00.000Z",
+          "rawPnlDollars": 1.9057500000000263,
+          "feesDollars": 1.5,
+          "netPnlDollars": 0.40575000000002626
+        },
+        {
+          "tradeId": "SIM_1796406322794_8zhvyd",
+          "strategyName": "CandlePattern",
+          "entryTime": "2025-01-03T20:55:00.000Z",
+          "exitTime": "2025-01-04T00:00:00.000Z",
+          "rawPnlDollars": 0.31788750000003324,
+          "feesDollars": 1.5,
+          "netPnlDollars": -1.1821124999999668
+        }
+      ],
+      "logDiagnostics": {
+        "EAI_AGAIN api.inceptionlabs.ai": 918,
+        "PATTERN_FEATURES_UNAVAILABLE": 15
+      }
+    }
+  },
+  "initialReplayLimit": {
+    "zero-replay": {
+      "status": "no_trades",
+      "candlesProcessed": 1045,
+      "completedPositions": 0,
+      "reason": "No fills; stock_share_range_impossible:min=2:max=1 in this TSLA window under the existing configuration. Not accepted as fee-execution proof.",
+      "shareRangeRefusals": 284
+    },
+    "fee-replay": {
+      "status": "no_trades",
+      "candlesProcessed": 1045,
+      "completedPositions": 0,
+      "reason": "No fills; stock_share_range_impossible:min=2:max=1 in this TSLA window under the existing configuration. Not accepted as fee-execution proof.",
+      "shareRangeRefusals": 284
+    }
+  },
+  "inputFiles": {
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-1m.json": {
+      "sha256": "c70ded96ed4138fbc53c347b7eedb1e900ee09c97cdff652d3aedcf0aafed6a6",
+      "candles": 746
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-5m.json": {
+      "sha256": "883ed39b3c9beab066ad8982745107539f099f2369927fcad34b8f771fab0102",
+      "candles": 156
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-15m.json": {
+      "sha256": "fcabf6f12124f69729b05a4aa4ce90a3d2636594fb5d59226dba61af40465ab9",
+      "candles": 52
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-30m.json": {
+      "sha256": "77d437ec3e48ed6e7b62fada76f502763ba37d180dbce8c492a6b8431b0dca08",
+      "candles": 26
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-1h.json": {
+      "sha256": "aafc27bfdfea7d6df88a3591f51c8eb943ba1250ee90271db72b459a49a0bef1",
+      "candles": 14
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-4h.json": {
+      "sha256": "241bade19ab50a73f9eb19572a343d5a05f6cdbb15051cb2c911d6cc339091c2",
+      "candles": 6
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/MARA-1d.json": {
+      "sha256": "6655522c2d2077c609e185754c0a40ed0f9f27a8141190f7c8c228422b729790",
+      "candles": 2
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-1m.json": {
+      "sha256": "e6332df186ea9c3ebaa1705843cb1ad804ab4cd878ccb26d6fb1e8906d5586f4",
+      "candles": 777
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-5m.json": {
+      "sha256": "bdd43151b2b33487fc9a6e256bd54f56d70cc624519ad51be2016a00f92e0a56",
+      "candles": 162
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-15m.json": {
+      "sha256": "194ccb57be8b55d1aa8f7d38fe8acdec6af45f91ca72e99b19e270c008322a45",
+      "candles": 55
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-30m.json": {
+      "sha256": "0e7bd5b0caf23be95977653c267c73d7d459cde55dfbb8239d16a208da2865dd",
+      "candles": 28
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-1h.json": {
+      "sha256": "3ba3667d4a777329528d60f2b48ef8d7b16af2b308f4d71a34b35f4656de4b67",
+      "candles": 15
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-4h.json": {
+      "sha256": "fbafe2372faa43ab4cd1fca39057d629ab2a04a9f09cd46a19702e0960206d61",
+      "candles": 6
+    },
+    "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/fixtures/history/TSLA-1d.json": {
+      "sha256": "dea981e5d5917964c65ba2528152316eba3fa13af0e64bbbe9d0a699452a957d",
+      "candles": 2
+    }
+  },
+  "sourceHashes": {
+    "backtester/README.md": "8d416b7d05db427e1ad164aafcb1b4bdc3e43ab6f4f99235ddfb15ee4aa613c8",
+    "backtester/competition-example.json": "460024d9f0fd5713c70ce4b52a44a8e30f323d189fa3d6d2e9ade26efe7900c1",
+    "backtester/confidence-example.json": "74d7f4ee9b863694cb5cfb90b50fc42785047384ba628082a2d9dc6680ace773",
+    "backtester/gauntlet-example.json": "ea42401ba23552053c96da91b54f7ad0796e3756a5ca84de51bf3e1536f20c99",
+    "config/internals.json": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+    "config/settings.json": "0b62284fd305bd3df673924200d12a95bc125dec5fd9c955b595080f54afb3bd",
+    "foundation/ConfigLoader.js": "a0aaee7a821fbf8e4ec9efb6c814bf26e6cdf92cb0aaa4be110d4f8afecfe306",
+    "tools/backtest-matrix.example.json": "e54daf5ca4802505bdbe775bc15c9517299e2200eb1b6f311cf4f9bd0dcf1738",
+    "tools/backtest-matrix.py": "3d367598d17dd43b1bdcf6e0d6d30556670c5a124967327bd2134e374c71d1e3",
+    "tools/grid-search-confidence.js": "fb130715b4d9d56e0e35593222c958c89ced191b6b7d3a23cd151c21ad4be78a",
+    "tools/matrix-sweep.js": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+    "tools/parallel-backtest.js": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5",
+    "tools/single-backtest.js": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167",
+    "tools/weekend-campaign-gauntlet.js": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a"
+  },
+  "privateArtifacts": {
+    "private/fee-replay-tsla.log": {
+      "sha256": "2e5bd417feb3f03d08de3d693f1e2cac2ce5dfbe6436377386c725d3cbc3d782",
+      "bytes": 111773
+    },
+    "private/fee-replay.log": {
+      "sha256": "a2bf130a7f582f42925c82adfd44dbe1f6dfe916b118c7c48d3587a4acf7fe67",
+      "bytes": 341254
+    },
+    "private/probe-attempt-01.log": {
+      "sha256": "7199ac4d3985d3d21a27a4e8394b987342f3c4db845f52ebb7de67d59ab3ae30",
+      "bytes": 6092
+    },
+    "private/probe.log": {
+      "sha256": "962ec187e1362eba0f7d6af71f7510986a38b3d221a1ff5070982fa4e4502ee6",
+      "bytes": 6440
+    },
+    "private/zero-replay-tsla.log": {
+      "sha256": "14754a4126303aa026a4c5e1a93906d1db6c371603be2fd455915e5738838b52",
+      "bytes": 111617
+    },
+    "private/zero-replay.log": {
+      "sha256": "86dc531d33c1901a73a91f81fce7b2868ad1b45c4eec772f456542c90c503b8a",
+      "bytes": 340206
+    },
+    "fixtures/verify.py": {
+      "sha256": "ed6adc4029b39602ad0ee3e89ac760b2a541a5ed94c61eb6a8bc5d0b1d1fd082",
+      "bytes": 5381
+    },
+    "fixtures/verify-fees.cjs": {
+      "sha256": "430672f1d582406c984528e5ddb12aedccfb985bcedccaf2a35068ba96b4bbc0",
+      "bytes": 3923
+    },
+    "fixtures/private/candidate-source.json": {
+      "sha256": "1086d2eefcd9467a6732c3707e3f0b4eb8a73c93e370e4156b03669f06a6e88d",
+      "bytes": 1150495
+    },
+    "private/verify-first.py": {
+      "sha256": "a4b9e91fe503016ffb6a96dbb661db3ab6660f5950995784830ae42bfee05291",
+      "bytes": 5244
+    },
+    "private/verify-tsla.py": {
+      "sha256": "01b8a590f752b205e0fd41ab9d5dcf9cbb4c12aeb9060f8f1051c26978cbb95f",
+      "bytes": 5381
+    }
+  },
+  "limits": [
+    "MARA replay uses the actual production runner and seven native frames with a single CandlePattern experiment; no full gauntlet, broker execution, profitability or whole-bot claim.",
+    "Crypto has actual parser/descriptor/FeeModel arithmetic proof, not a completed crypto trading replay in this change.",
+    "First probe completed JS checks then failed because the helper excludes the backtester directory; retained attempt, transported exact staged example plans explicitly and reran successfully.",
+    "TSLA replays completed with no fills and failed the fixture acceptance assertion; retained as non-acceptance evidence. MARA then produced completed positions without altering sizing rules.",
+    "Offline TrAI network requests were unavailable and pattern-feature diagnostics remain visible in the retained logs. No paid provider calls crossed the network-isolated helper.",
+    "Reproduction uses mandatory helper, pinned candidate-source carrier and historical input fixtures. Full local raw logs are hashed here; only synthetic/dataset evidence is published.",
+    "Other inherited working edits were restored to the staged versions only inside disposable namespaces; shared live/paper fee values were not edited or staged."
+  ]
+}

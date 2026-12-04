@@ -44,7 +44,7 @@ function parseArgs(argv = process.argv.slice(2)) {
           if (profile !== null) options.profileName = profile;
           else {
             const feeProfile = readValue('--fee-profile');
-            if (feeProfile !== null) options.feeProfileName = feeProfile;
+            if (feeProfile !== null && feeProfile.trim() && !feeProfile.startsWith('--')) options.feeProfileName = feeProfile;
             else {
               const name = readValue('--name');
               if (name !== null) options.name = name;
@@ -77,7 +77,7 @@ Options:
   --solo A,B              Canonical strategy soloFilter (required)
   --direction VALUE       both, long_only, or short_only (required)
   --profile NAME          Canonical tuning profile (required)
-  --fee-profile NAME      Canonical verified fee profile (required)
+  --fee-profile NAME      Optional canonical fee profile (default: no fees)
   --output-dir PATH       Report directory (required)
 
 The child process receives only BACKTEST_RUN_DESCRIPTOR_PATH plus operating-
@@ -102,7 +102,6 @@ function runSingleBacktest(options) {
   if (options.soloFilter === null) throw new Error('--solo is required');
   if (!options.directionFilter) throw new Error('--direction is required');
   if (!options.profileName) throw new Error('--profile is required');
-  if (!options.feeProfileName) throw new Error('--fee-profile is required');
   if (!options.outputDir) throw new Error('--output-dir is required');
   if (!['both', 'long_only', 'short_only'].includes(options.directionFilter)) {
     throw new Error('--direction must be both, long_only, or short_only');

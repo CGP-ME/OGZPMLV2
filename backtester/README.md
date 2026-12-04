@@ -4,6 +4,8 @@ Updated December 4, 2026 for single-strategy and all-enabled-strategy competitio
 
 This folder holds the operating guide and example plans. The existing runners remain in `tools/`; no second backtesting engine is introduced here. Run the commands from the repository root, `/opt/ogzprime/OGZPMLV2`.
 
+**Fees are omitted by default for both stocks and crypto.** Add `--fee-profile NAME` to select a fee schedule for one run. The normalized plan or worker descriptor records that selection; retain those companion receipts with the result. Worker configuration receipts resolve the rates, and completed reports record actual simulated fees. A standalone report fingerprint does not contain the full schedule. This does not change the running paper/live configuration. Simulation slippage is separate from fees and remains recorded.
+
 The backtester supplies a way to examine entries, strategy competition, confidence thresholds, sizing and exits through production code. Replaying the code does not establish that its trading rules are correct. Keep the source, dataset and configuration attached to each result.
 
 ## Choose the experiment
@@ -82,11 +84,12 @@ To compare other exact values, copy the plan and edit its arrays. A single value
 | `--gauntlet FILE` | Frozen single-strategy or competition policy, period and ticker plan; replaces `--plan` and `--data` |
 | `--output DIR` | Required for execution; directory must be new |
 | `--workers N` | Concurrent isolated cells; default 1 |
+| `--fee-profile NAME` | Optional fee schedule for this experiment or gauntlet; omitted selection resolves to `zero` |
 | `--dry-run` | Validate plan/data and print cells, without running trades |
 | `-h`, `--help` | Print help |
 | `--cell` | Internal worker mode; requires isolation and a JSON payload on stdin, not an operator experiment option |
 
-The exact numeric experiment-plan keys are `baseProfile`, `identity`, `strategies`, `feeProfile`, `confidence`, `atrMinPercent`, and `stopLoss`. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py` under `STOP_OWNERS`. This planner has no general take-profit, trailing-stop or arbitrary-config flag. Native multi-stream inputs and the separate competition-plan form are described below.
+The required numeric experiment-plan keys are `baseProfile`, `identity`, `strategies`, `confidence`, `atrMinPercent`, and `stopLoss`. An optional `feeProfile` records an explicit fee selection in a saved plan; otherwise use the flag or omit fees. If both plan and flag specify a profile, they must match; conflicting selections are rejected. Identity requires broker, asset class, trading pair, one-element symbols list and native timeframe. Stop configuration requires `paths`, `unit`, and `values`. A percentage stop uses a negative value such as `-0.5`; ATR multiples and percent buffers use positive values. Supported stop owners are listed in `tools/backtest-matrix.py` under `STOP_OWNERS`. This planner has no general take-profit, trailing-stop or arbitrary-config flag. Native multi-stream inputs and the separate competition-plan form are described below.
 
 ## Two-year / earlier / later / cross-ticker gauntlet
 
@@ -160,8 +163,7 @@ Use [competition-example.json](competition-example.json) for the same three-peri
     "tradingPair": "TSLA",
     "symbols": ["TSLA"],
     "candleTimeframe": "15m"
-  },
-  "feeProfile": "zero"
+  }
 }
 ```
 
@@ -198,7 +200,7 @@ These are the existing JavaScript worker options. Run trading commands inside th
 
 | Flag | Actual current meaning |
 |---|---|
-| `--dataset-descriptor FILE` | Multi-stream identity/data/overrides JSON; requires explicit profile and fee profile; conflicts with `--data` and bare data shortcuts |
+| `--dataset-descriptor FILE` | Multi-stream identity/data/overrides JSON; requires explicit tuning profile; conflicts with `--data` and bare data shortcuts |
 | `--data FILE_OR_SHORTCUT` | One supplied candle file |
 | `--solo NAME` | One strategy; implementation accepts the first case-insensitive prefix match, so use the complete canonical name |
 | `--all-strategies` | Uses all 15 names in this tool's configured strategy lists; does not mean all 16 orchestrator registrations |
@@ -207,7 +209,7 @@ These are the existing JavaScript worker options. Run trading commands inside th
 | `--phase exits` or `--exits` | Stop geometry and strictly increasing tier-target combinations; confidence fixed by the preset |
 | `--phase conf` or `--conf` | Configured confidence grid plus configured global/strategy parameter axes; not necessarily confidence-only |
 | `--profile NAME` | Named tuning profile, potentially with many overrides |
-| `--fee-profile NAME` | Required named fee assumption |
+| `--fee-profile NAME` | Optional named fee schedule; omitted selection means no fees |
 | `--output-dir DIR` | Sandbox report/artifact directory |
 | `--stocks` | Validates that the selected dataset is stocks; does not convert crypto data |
 | `--trai-auto-harvest` | Explicitly enables pattern-pack harvesting after the sweep; this is an additional action |
@@ -221,7 +223,7 @@ The value options above accept space or equals forms except the three harvest va
 Actual native-bundle worker syntax used by the verified workflow:
 
 ```text
-node tools/matrix-sweep.js --dataset-descriptor <sandbox-dataset.json> --solo CandlePattern --phase conf --profile current-eval --fee-profile zero --output-dir <sandbox-output>
+node tools/matrix-sweep.js --dataset-descriptor <sandbox-dataset.json> --solo CandlePattern --phase conf --profile current-eval --output-dir <sandbox-output>
 ```
 
 This is worker syntax, not a self-contained host command. The existing [delivered workflow](../ogz-meta/inbox/codex/2026-12-02/backtester-delivered-workflow/README.md) gives copyable preparation/capture/reconciliation commands for its frozen three-case example. That example deliberately pins its older verified source and case enumeration; it is not an arbitrary current-source experiment launcher. The Python `--gauntlet` command above now combines all native streams, one explicit frozen parameter choice and exported results. It does not turn this older Matrix worker into an arbitrary numeric/full-MTF tuning-grid CLI.
@@ -248,7 +250,7 @@ Current phase definitions live at `config/internals.json:tooling.matrixSweep.gri
 | `--match TEXT`, `--config-match TEXT` | Keep generated cases matching text/regex; equals forms also accepted |
 | `--data FILE_OR_SHORTCUT` | One candle file; equals form also accepted |
 | `--profile NAME` | Named tuning profile; equals form also accepted |
-| `--fee-profile NAME` | Required named fee profile; equals form also accepted |
+| `--fee-profile NAME` | Optional named fee schedule; omitted selection means no fees; equals form also accepted |
 | `--stocks` | Stock instrument validation |
 | `--help` | Print help |
 
@@ -256,7 +258,7 @@ Parallel shortcuts are `tsla`, `tsla-unseen`, `spy`, `qqq`; bare names are accep
 
 ## Single-run worker flags
 
-`tools/single-backtest.js` accepts `--data FILE`, `--solo A,B`, `--direction both|long_only|short_only`, `--profile NAME`, `--fee-profile NAME`, `--output-dir DIR`, `--name LABEL`, and `--help`. Value options accept space or equals forms. Every value except `--name` is required. It accepts an explicit data filename, not the shortcut mapping used by the sweep tools. It has no dataset descriptor, dates, confidence, stop, trailing or worker-count flag. Treat it as worker syntax inside the same isolation/capture boundary.
+`tools/single-backtest.js` accepts `--data FILE`, `--solo A,B`, `--direction both|long_only|short_only`, `--profile NAME`, `--fee-profile NAME`, `--output-dir DIR`, `--name LABEL`, and `--help`. Value options accept space or equals forms. Every value except `--name` and `--fee-profile` is required. It accepts an explicit data filename, not the shortcut mapping used by the sweep tools. It has no dataset descriptor, dates, confidence, stop, trailing or worker-count flag. Treat it as worker syntax inside the same isolation/capture boundary.
 
 ## Names, fees and settings ownership
 
@@ -264,11 +266,17 @@ Canonical strategy names: `RSI`, `EMASMACrossover`, `MADynamicSR`, `LiquiditySwe
 
 Current tuning profile names: `current-eval`, `backtest-masr`, `backtest-rsi`, `ttp-5k-max`, `trey-spec`, `legacy-wide`. These are tuning profiles, distinct from an operational launch profile such as the Python plan's `baseProfile: paper`. `current-eval` presently carries 119 overrides, so it does not mean the unchanged running paper configuration.
 
+Fees are an experiment input, not a universal broker rate. The zero-fee choice is owned by `config/settings.json:feeProfiles.defaultProfile`. Existing optional schedules remain available by name; none of their nonzero rates is automatically selected. Unknown, empty and incompatible selections are rejected. The saved normalized plan/run descriptor and resolved fee configuration show the actual selection.
+
+To add a schedule to the earlier Python example, append `--fee-profile ttp_real` to its command. To compare without fees, omit that flag. The supplied plans omit `feeProfile`; older plans that explicitly name a schedule continue to opt into that schedule. A gauntlet uses the same selected schedule for every ticker/window.
+
 Current fee profiles:
 
-- `zero`: zero stock commissions; existing 0.0005 simulation slippage remains separate.
+- `zero`: default with fees omitted, for stocks and crypto; existing 0.0005 simulation slippage remains separate.
 - `ttp_real`: the repository's explicit stock commission assumption, $0.005/share and $0.75 minimum per filled order; not selected in the supplied example.
-- `crypto_placeholder`: the previously authorized arbitrary 0.5% maker/0.5% taker assumption; not verified account pricing.
+- `crypto_placeholder`: optional, previously authorized arbitrary 0.5% maker/0.5% taker assumption; not verified account pricing and never selected by omission.
+
+The older confidence-grid worker uses `--fee-profile=NAME` (equals form). The weekend campaign also defaults to zero fees. Named schedules live in the canonical configuration rather than being hardwired into the backtest calculation; a broker-specific schedule must explicitly cover the experiment's asset class.
 
 No current CLI here accepts generic `--confidence=...`, `--stop-loss=...`, `--take-profit=...`, `--trailing-stop=...`, `--start=...` or `--end=...`. Use explicit plan arrays or the actual canonical preset/descriptor owner. The gauntlet plan supplies explicit date windows; other commands process their supplied data without a date-window flag. CLI flag names are not interchangeable across the tools.
 
