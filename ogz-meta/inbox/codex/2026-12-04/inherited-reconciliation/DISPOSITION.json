@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "assessment": "All 20 inherited files accounted for; preservation verified; no cleanup or production-delivery approval.",
+  "observedUtc": "2026-12-04T10:54:50.365705+00:00",
+  "branch": "codex/archive-legacy-env",
+  "baselineHead": "479c9fe6718785e15fc28069b51c1d3d601263ee",
+  "observedHead": "479c9fe6718785e15fc28069b51c1d3d601263ee",
+  "baseline": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/before.json",
+  "changelogInheritedCarrier": "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/before-CHANGELOG.md",
+  "changelogInheritedCarrierSha256": "e511fe611d7b51162e0e16508d2aaaad8288f110b6a411136f56fee3c984ad1a",
+  "changelogParentPrefixBytesAtObservation": 0,
+  "scope": {
+    "sourceEdits": 0,
+    "tests": 0,
+    "tradingModuleImports": 0,
+    "providerCalls": 0,
+    "runtimeActions": 0,
+    "stagingActions": 0,
+    "commits": 0,
+    "subagents": 0,
+    "authorizedWrites": [
+      "REPORT.md",
+      "DISPOSITION.json"
+    ],
+    "excludedParentOwned": [
+      "tools/backtest-matrix.py",
+      "backtester/README.md",
+      "backtester/competition-example.json",
+      "new CHANGELOG entry",
+      "backtest-competition packet"
+    ]
+  },
+  "preservation": {
+    "files": 20,
+    "unchangedAtObservation": 20,
+    "inheritedContentPreserved": 20,
+    "observedIndex": [
+      "M\ttools/backtest-matrix.py"
+    ],
+    "indexOwner": "parent competition lane",
+    "trackedStatus": [
+      "## codex/archive-legacy-env...origin/codex/archive-legacy-env",
+      " M CHANGELOG.md",
+      " M backtester/README.md",
+      " M config/internals.json",
+      " M config/settings.json",
+      " M core/ExitContractManager.js",
+      " M core/OrderExecutor.js",
+      " M core/StateManager.js",
+      " M core/StrategyOrchestrator.js",
+      " M core/TradingLoop.js",
+      " M core/dto/DecisionLedgerSchema.js",
+      " M foundation/ConfigLoader.js",
+      " M modules/DonchianBreakout.js",
+      " M modules/EMATrendRetest.js",
+      " M modules/PropSafeEMAPullback.js",
+      " M modules/RSI2MeanReversion.js",
+      " M modules/TimeSeriesMomentum.js",
+      " M ogzprime-ssl-server.js",
+      " M test/mercury-astra-challenger.test.js",
+      " M test/session-router-fail-safe.test.js",
+      " M test/trade-replay-capture-contract.test.js",
+      "M  tools/backtest-matrix.py",
+      " M trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "coverage": {
+    "allNineteenSourceConfigTestDiffsRead": true,
+    "changelog": "Classified across all 16 Git unified-diff hunks. The earlier mapping used 27 Python SequenceMatcher edit opcodes; those were incorrectly left unlabelled beside the Git diff identity. Governing disposition and relevant original/current worklog entries were read. This is not a renewed audit of every historical claim.",
+    "changelogDiff": {
+      "hunks": 16,
+      "addedLines": 1164,
+      "deletedLines": 296,
+      "matchedAddedDeletedLineOccurrences": 293,
+      "unmatchedAddedLines": 871,
+      "unmatchedDeletedLines": 3
+    },
+    "trackedReferenceCensus": "git grep across tracked js/cjs/mjs/html/py excluding ogz-meta and archive/archives/backups: only the five validateConfig definitions and StateManager strategyStopLossPercent producer.",
+    "nov7ExactWorkingMatches": 10,
+    "dec3ReplayManifestExactWorkingMatches": 15,
+    "manifestPresenceIsNotExecution": true,
+    "rawDirtyHunkAuthorship": "Git does not establish the individual author or operator approval of an uncommitted hunk. November 7 Codex disposition and named original receipts establish recorded provenance/holds; later committed owners are identified separately."
+  },
+  "groups": [
+    {
+      "id": "entry_budget",
+      "disposition": "Held combined entry ownership, sizing and aggregate exposure proposal",
+      "files": [
+        "config/settings.json",
+        "core/OrderExecutor.js",
+        "core/TradingLoop.js",
+        "foundation/ConfigLoader.js"
+      ]
+    },
+    {
+      "id": "launch_policy",
+      "disposition": "Separate held startup-mode/TTP policy change",
+      "files": [
+        "foundation/ConfigLoader.js"
+      ]
+    },
+    {
+      "id": "fees",
+      "disposition": "Separate global fee-policy scope unresolved; stock zero-fee evidence does not establish other account schedules",
+      "files": [
+        "config/settings.json"
+      ]
+    },
+    {
+      "id": "exit_labels",
+      "disposition": "Nine formerly inert advertised conditions; old narrow dispatcher proof exists, but current-policy acceptance not established",
+      "files": [
+        "config/settings.json"
+      ]
+    },
+    {
+      "id": "unused_validators",
+      "disposition": "Five new static APIs have no identified caller",
+      "files": [
+        "modules/DonchianBreakout.js",
+        "modules/EMATrendRetest.js",
+        "modules/PropSafeEMAPullback.js",
+        "modules/RSI2MeanReversion.js",
+        "modules/TimeSeriesMomentum.js"
+      ]
+    },
+    {
+      "id": "unused_projection",
+      "disposition": "Projection field has no identified consumer",
+      "files": [
+        "core/StateManager.js"
+      ]
+    },
+    {
+      "id": "relay_identity",
+      "disposition": "Separate authentication boundary proposal; happy-path activation is insufficient",
+      "files": [
+        "ogzprime-ssl-server.js"
+      ]
+    },
+    {
+      "id": "review_gate",
+      "disposition": "Previously excluded literal review receipt gate",
+      "files": [
+        "trai_brain/mercury-bridge/react-loop.js"
+      ]
+    },
+    {
+      "id": "test_subscription",
+      "disposition": "Separate excluded test for delivered reviewer environment behavior",
+      "files": [
+        "test/mercury-astra-challenger.test.js"
+      ]
+    },
+    {
+      "id": "test_session",
+      "disposition": "Separate excluded test for delivered session identity behavior",
+      "files": [
+        "test/session-router-fail-safe.test.js"
+      ]
+    },
+    {
+      "id": "test_replay",
+      "disposition": "Separate excluded tests, two cases stale against current return contract",
+      "files": [
+        "test/trade-replay-capture-contract.test.js"
+      ]
+    },
+    {
+      "id": "nonbehavioral",
+      "disposition": "Ready to characterize/dispose as source-only edits; this is not an instruction to combine four files into one unrelated cleanup commit",
+      "files": [
+        "config/internals.json",
+        "core/ExitContractManager.js",
+        "core/StrategyOrchestrator.js",
+        "core/dto/DecisionLedgerSchema.js"
+      ]
+    },
+    {
+      "id": "history",
+      "disposition": "Parent-owned mixed historical worklog; no bulk-stage authorization",
+      "files": [
+        "CHANGELOG.md"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "gitDiffCounts": {
+        "hunks": 16,
+        "addedLines": 1164,
+        "deletedLines": 296
+      },
+      "sha256": {
+        "baseline": "e511fe611d7b51162e0e16508d2aaaad8288f110b6a411136f56fee3c984ad1a",
+        "head": "5403282f1559177af5ecc70f346f065e0c15769c84bbf4e1ed39616acf295ae4",
+        "working": "e511fe611d7b51162e0e16508d2aaaad8288f110b6a411136f56fee3c984ad1a",
+        "diff": "b96d2ae96823ff1f57eecd4a84c78c6fae94638fcb840687ecd7d71f04a7a355"
+      },
+      "groupIds": [
+        "history"
+      ],
+      "status": "parent_curation_required",
+      "kind": "historical prose moves, additions and three unmatched deleted lines",
+      "evidence": [
+        "before-CHANGELOG.md:1453-1464,3333-3349,4166-4604,6176-6750,13521-14062"
+      ],
+      "next": "Parent owns the new entry. Preserve the inherited carrier; curate historical claims separately rather than staging this whole residual.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": false,
+        "dec3ReplayManifestSha256": "8c964de8d7aedbc49b48b8ffadd8745ac8683ed6adfc329d03997b5876cd0470"
+      }
+    },
+    {
+      "path": "config/internals.json",
+      "gitDiffCounts": {
+        "hunks": 15,
+        "addedLines": 256,
+        "deletedLines": 266
+      },
+      "sha256": {
+        "baseline": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad",
+        "head": "f29bf863fb12eb190e8749daa0655ea94a571d3448fa85e1cd59ffbb7ba301be",
+        "working": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad",
+        "diff": "ea5eea971a7c0cb548c3cd23b3d801b0999e2e64eee583d7b7f9371874ebea15"
+      },
+      "groupIds": [
+        "nonbehavioral"
+      ],
+      "status": "ready_for_source_only_disposition",
+      "kind": "JSON key ordering, array layout, number spelling and string escaping; parsed values and types equal HEAD",
+      "evidence": [
+        "recursive JSON comparison to 479c9fe6; full 697-line diff"
+      ],
+      "next": "No remaining internal policy repair. Parent may select a separately authorized formatting disposition; no automatic restoration or runtime claim.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": false,
+        "dec3ReplayManifestSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      }
+    },
+    {
+      "path": "config/settings.json",
+      "gitDiffCounts": {
+        "hunks": 12,
+        "addedLines": 17,
+        "deletedLines": 33
+      },
+      "sha256": {
+        "baseline": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "head": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+        "working": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "diff": "56afb549f48f06babfad4b0c9b1cf272999e33489437973508c37ed206d7b078"
+      },
+      "groupIds": [
+        "entry_budget",
+        "fees",
+        "exit_labels"
+      ],
+      "status": "held_policy_and_behavior",
+      "kind": "15% to 7.5% absolute cap; new 25% aggregate exposure; global zero-fee model; nine invalidation labels removed across eight strategies; one key moved unchanged",
+      "evidence": [
+        "config/settings.json:1609,3176,3650-3657",
+        "Nov7 groups configuration-and-entry-ownership",
+        "Oct19 exit-label-reconciliation.json"
+      ],
+      "next": "Separate independent policy groups. Resolve scope/ownership holds, build coherent producer/consumer candidates and verify/review the selected behavior before delivery.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 1,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "head": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "working": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "diff": "7833b92e6811c59e4db0b05fc80fadc61f443774ec5d8d2b64f90955970ff827"
+      },
+      "groupIds": [
+        "nonbehavioral"
+      ],
+      "status": "ready_for_source_only_disposition",
+      "kind": "comment only",
+      "evidence": [
+        "core/ExitContractManager.js:744",
+        "Nov7 exact file hash match"
+      ],
+      "next": "No runtime repair remains; parent may select comment retention or separately authorized cleanup.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitDiffCounts": {
+        "hunks": 23,
+        "addedLines": 94,
+        "deletedLines": 31
+      },
+      "sha256": {
+        "baseline": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+        "head": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+        "working": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+        "diff": "bf00db2dc09f65e09739df9669570856875934ae56b304cf272f062aba679b19"
+      },
+      "groupIds": [
+        "entry_budget"
+      ],
+      "status": "held_policy_and_behavior",
+      "kind": "pending-entry ownership; whole-book slot/exposure counting; equity sizing; budget-limited stock shares; slippage budgeting; receipt fields; incidental blank lines",
+      "evidence": [
+        "core/OrderExecutor.js:47,2426-2458,2600-2676,3019-3037,3204-3213,3320,3425,4086-4104,4359-4377",
+        "Dec3 exact working replay and REVIEW-ACTIVATION.md"
+      ],
+      "next": "Current bytes have bounded replay evidence, not no-evidence status. Still resolve the held combined ownership/policy proposal and verify asynchronous reservations, pending broker ownership and budget boundaries on a pinned candidate.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "core/StateManager.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 2,
+        "deletedLines": 1
+      },
+      "sha256": {
+        "baseline": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+        "head": "3dfa449c965baa5cd16f59d1891a72ff8565e77260aacac922a3b2b5ac823e92",
+        "working": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+        "diff": "a3c256e42ca0aec60ca0835739b2890609d278b0d8d902a974ffe1a34cca8f38"
+      },
+      "groupIds": [
+        "unused_projection"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "adds nullable strategyStopLossPercent to dashboard position projection",
+      "evidence": [
+        "core/StateManager.js:5013",
+        "tracked-source reference census found this producer only",
+        "Nov7 unused-dashboard-field group"
+      ],
+      "next": "No demonstrated consumer or completed requested feature. Preserve; select an intended consumer contract or explicitly authorize removal before changing it.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "gitDiffCounts": {
+        "hunks": 2,
+        "addedLines": 2,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+        "head": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+        "working": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+        "diff": "e55f5096bbff0741308ea662015d9edd421c87600364c0da0fb8de0884873c53"
+      },
+      "groupIds": [
+        "nonbehavioral"
+      ],
+      "status": "ready_for_source_only_disposition",
+      "kind": "two blank-line additions only",
+      "evidence": [
+        "git diff --ignore-all-space --ignore-blank-lines is empty; complete current diff"
+      ],
+      "next": "No behavioral change to verify or ship; parent may select separately authorized whitespace disposition.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": false,
+        "dec3ReplayManifestSha256": "a826e8d87a2503665c83ea1eeb85a8d51c42cd61fa8f6be555e1cc84d2071dbb"
+      }
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitDiffCounts": {
+        "hunks": 3,
+        "addedLines": 7,
+        "deletedLines": 5
+      },
+      "sha256": {
+        "baseline": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+        "head": "5d0ea471490a4b49b0fcb6ff51e16d6044f5685f785768c7168df76479245a7f",
+        "working": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+        "diff": "eda7dc3ea24033f980983a44c22d18d7367f98d9cdcd0a60cf4c1b56a517d89d"
+      },
+      "groupIds": [
+        "entry_budget"
+      ],
+      "status": "held_policy_and_behavior",
+      "kind": "same-asset entry refusal and whole-map position cap; autopsy property order; blank line",
+      "evidence": [
+        "core/TradingLoop.js:1641-1653",
+        "foundation/ConfigLoader.js:3340-3342",
+        "commit 88721f1778770cf1972ed76efa9d507826727f7c already delivered lower execution occupancy guard"
+      ],
+      "next": "Keep with the selected entry-ownership change. Resolve whole-book versus per-symbol maxPositions meaning; do not redeliver the already committed occupancy guard as this residual's proof.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": false,
+        "dec3ReplayManifestSha256": "f6fd1c6b6a1e68a0a16f126f71805fd137b41abfc13cac803b85ee0e3544c924"
+      }
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "gitDiffCounts": {
+        "hunks": 2,
+        "addedLines": 2,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "head": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "working": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "diff": "2ce4c8992e7a8dad8b7651927930aeabaff00d019bc40bbc8a78e3ccc04feaf6"
+      },
+      "groupIds": [
+        "nonbehavioral"
+      ],
+      "status": "ready_for_source_only_disposition",
+      "kind": "two explanatory comments only",
+      "evidence": [
+        "core/dto/DecisionLedgerSchema.js:80-100",
+        "Nov7 exact file hash match"
+      ],
+      "next": "No schema/runtime change remains; parent may select comment retention or separately authorized cleanup.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "gitDiffCounts": {
+        "hunks": 12,
+        "addedLines": 32,
+        "deletedLines": 42
+      },
+      "sha256": {
+        "baseline": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd",
+        "head": "108cfa7a56de16b84cf89c4fe02a11261edc3c3322945f7659e214ff264a9aff",
+        "working": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd",
+        "diff": "9efcd601ceb72c064e87ca8a14d90b9d296b5bcc5e8f2d278e4c63b11cb77217"
+      },
+      "groupIds": [
+        "entry_budget",
+        "launch_policy"
+      ],
+      "status": "held_policy_and_behavior",
+      "kind": "paper/backtest-only launch modes; removal of live TTP requirements and boot-only 25% sizing check; slippage upper bound; reorders unchanged setting descriptors",
+      "evidence": [
+        "foundation/ConfigLoader.js:413-415,1837-1838,1900,1931-1932,3340-3350",
+        "complete 210-line residual diff",
+        "Nov7 configuration-and-entry-ownership group"
+      ],
+      "next": "Separate launch/TTP policy from sizing ownership. Removing one boot check is not complete ownership migration while editor max remains 0.25. Preserve descriptor reordering as nonsemantic content, not a new feature.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": false,
+        "dec3ReplayManifestSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd"
+      }
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 2,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "head": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "working": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "diff": "476a493db145e5505264eb0ae353b49353b35e4c9f85e73dd0189c9a9cfe8714"
+      },
+      "groupIds": [
+        "unused_validators"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "static validateConfig wrapper",
+      "evidence": [
+        "modules/DonchianBreakout.js:77",
+        "Nov7 exact HEAD and working hashes"
+      ],
+      "next": "No caller found; preserve until a selected configuration owner actually needs the API or cleanup is authorized.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 4,
+        "deletedLines": 2
+      },
+      "sha256": {
+        "baseline": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "head": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "working": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "diff": "bfc80f73d8b419d8ea8899e3880ebe39bca9d464299d831bb8c1d14c7db784cc"
+      },
+      "groupIds": [
+        "unused_validators"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "static validateConfig wrapper and movement of input assignments before minHistory",
+      "evidence": [
+        "modules/EMATrendRetest.js:184",
+        "Nov7 exact HEAD and working hashes"
+      ],
+      "next": "No caller found; assignment movement alone is not an established repair. Preserve pending explicit disposition.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 4,
+        "deletedLines": 2
+      },
+      "sha256": {
+        "baseline": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "head": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "working": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "diff": "086d7241517c579baf0fae56d6500ffa72314f7419e2ecb3d30fe10c3cef8123"
+      },
+      "groupIds": [
+        "unused_validators"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "static validateConfig wrapper and input assignment movement",
+      "evidence": [
+        "modules/PropSafeEMAPullback.js:168",
+        "Nov7 exact HEAD and working hashes"
+      ],
+      "next": "No caller found; preserve pending an actual configuration-owner use or authorized cleanup.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 3,
+        "deletedLines": 1
+      },
+      "sha256": {
+        "baseline": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "head": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "working": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "diff": "652993389ed562733f5b893d62a666540651d8a65d19082021f1dcf64e7c723a"
+      },
+      "groupIds": [
+        "unused_validators"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "static validateConfig wrapper and minHistory assignment movement",
+      "evidence": [
+        "modules/RSI2MeanReversion.js:103",
+        "Nov7 exact HEAD and working hashes"
+      ],
+      "next": "No caller found; preserve pending an actual configuration-owner use or authorized cleanup.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 2,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "head": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "working": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "diff": "49258c2e9660ca261db4f0fbc6493385629f326bfc4e6ca44a680a640097c201"
+      },
+      "groupIds": [
+        "unused_validators"
+      ],
+      "status": "not_selected_no_consumer",
+      "kind": "static validateConfig wrapper",
+      "evidence": [
+        "modules/TimeSeriesMomentum.js:87",
+        "Nov7 exact HEAD and working hashes"
+      ],
+      "next": "No caller found; preserve pending an actual configuration-owner use or authorized cleanup.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "gitDiffCounts": {
+        "hunks": 3,
+        "addedLines": 6,
+        "deletedLines": 2
+      },
+      "sha256": {
+        "baseline": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "head": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "working": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "diff": "03d4c2e88d9c46085bd906871c64cba1c23b161ba17609cb06fc25f51707501c"
+      },
+      "groupIds": [
+        "relay_identity"
+      ],
+      "status": "unverified_authentication_boundary",
+      "kind": "requires raw-token botAuthenticated before identify/trading_bot; indentation and moved comment",
+      "evidence": [
+        "ogzprime-ssl-server.js:1915-1924,1958-1972",
+        "Nov7 dashboard-bot-identity group",
+        "Dec3 activation receipts show successful natural bot identification only"
+      ],
+      "next": "Actual unauthorized session/client rejection and legitimate reconnection need focused behavior proof and independent review. A successful existing bot connection does not prove rejection boundaries.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 10,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "head": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "working": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "diff": "6b3c96fae7eb6f4cb400dcd54d99c1e2f40e07e3688b48d01f0ce1f39595569f"
+      },
+      "groupIds": [
+        "test_subscription"
+      ],
+      "status": "not_selected_unverified_test",
+      "kind": "one added whitelist/environment case",
+      "evidence": [
+        "test/mercury-astra-challenger.test.js:186-195",
+        "trai_brain/mercury-bridge/codex-challenger.js:12-27",
+        "commit 14576c0f656de5a26f49d7ac33375ec1a5b1624b delivered production owner separately",
+        "Nov7 exact file hash match and new-test-cases exclusion"
+      ],
+      "next": "Production environment isolation is delivered. This extra test remains separately excluded/unexecuted; do not stage merely because its owner passed an earlier native fixture.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 31,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "head": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "working": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "diff": "755ad51fd4c2faff88c1d0ba9c3cb2ce2e4c9170e6cb5a2e67135ad317318189"
+      },
+      "groupIds": [
+        "test_session"
+      ],
+      "status": "not_selected_unverified_test",
+      "kind": "one added two-direction broker identity-before-hydration case",
+      "evidence": [
+        "test/session-router-fail-safe.test.js:415-447",
+        "core/SessionRouter.js:1662,1790",
+        "Nov7 exact file hash match and new-test-cases exclusion"
+      ],
+      "next": "Production identity propagation and prior fixture repairs are already delivered. Added case still needs selection and current execution/review; no test run authorized here.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "gitDiffCounts": {
+        "hunks": 1,
+        "addedLines": 75,
+        "deletedLines": 0
+      },
+      "sha256": {
+        "baseline": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "head": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "working": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "diff": "895b866fc6d9f6a4e0dcc85149ac62709a2ba57a997959f03930b22e634fd47b"
+      },
+      "groupIds": [
+        "test_replay"
+      ],
+      "status": "blocked_stale_fixture",
+      "kind": "three added post-exit/boundary/scoped-bridge cases, including obsolete direct return expectations and mock",
+      "evidence": [
+        "test/trade-replay-capture-contract.test.js:182-195,218-229",
+        "core/TradeReplayCapture.js:355,393",
+        "core/TradeJournalBridge.js:706-724",
+        "Nov7 exact file hash match and new-test-cases exclusion"
+      ],
+      "next": "Do not deliver as written. If selected later, align direct expectations and bridge mock with {captured,failures}, then execute in isolation. No production regression inferred from this stale test.",
+      "history": {
+        "nov7ExactWorkingBytes": true,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "gitDiffCounts": {
+        "hunks": 2,
+        "addedLines": 14,
+        "deletedLines": 3
+      },
+      "sha256": {
+        "baseline": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "head": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+        "working": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "diff": "c07111042f7bdce087a8c308661d05fe5f6196922b8f6dd501375676c318a719"
+      },
+      "groupIds": [
+        "review_gate"
+      ],
+      "status": "held_explicit_prior_exclusion",
+      "kind": "literal review-field instruction plus regex receipt rejection for bounded reviews",
+      "evidence": [
+        "trai_brain/mercury-bridge/react-loop.js:903,958,1128-1141",
+        "Nov7 literal-reviewer-verdict-gate exclusion",
+        "before-CHANGELOG.md:14026 reports bold/list fields rejected on older run"
+      ],
+      "next": "Keep held under the recorded no-new-gates disposition. Any retained current parsing/format policy needs explicit selection plus deterministic compatibility proof and independent review; no paid call or gate weakening is authorized.",
+      "history": {
+        "nov7ExactWorkingBytes": false,
+        "dec3ReplayManifestExactWorkingBytes": true
+      }
+    }
+  ],
+  "receiptHashes": {
+    "ogz-meta/inbox/codex/2026-12-04/backtest-competition/private/before.json": "c93682e5bd768b53bceb95fb8fe997358d4d6c60d3fd8ca6124c2867255d8ebb",
+    "ogz-meta/inbox/codex/2026-11-07/delivery-reconciliation/remaining-work-disposition.json": "25af67ef51560dc4c7ba53e36ead121f3cc7adcb8924be315286725f5b1a6788",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/working-build/attempt-01/generated/run/source-verification.json": "70ff12fcfdf9b9ec9775200262812d6ab36ef0cca1b70edbe5bd5850b5ba86a0",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/REVIEW-ACTIVATION.md": "fee4aa66ce379853e2e9705f6cab45e530314c8f010ef1d60b8938c04c5e8183",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/RECEIPTS.md": "e62455d62673492482e195953359db405efcbf2f56b1564e2df36771a9f4925f",
+    "ogz-meta/inbox/codex/2026-10-19/stop1-resume/exit-label-reconciliation.json": "24710645a32b26231a381d5c37198f981cdeaf2b5ca9f8e34eb9045d7a914948",
+    "ogz-meta/inbox/codex/2026-10-19/stop1-resume/review-protocol-and-exit-labels.log": "5557eaa07efeaa147ef2e8600823fd97e05b2306e042bfa7efa47fe5dda7a99b",
+    "ogz-meta/inbox/codex/2026-11-07/delivery-reconciliation/reviewer-environment-delivery.json": "b8480fc720eaf5fbbece56eadf005d649fb8e14ecf7e65f7616ce17f83f344eb"
+  },
+  "laterDeliveredChangesSinceDec3Replay": {
+    "config/internals.json": "a8eae4de startup candle history supply",
+    "core/StrategyOrchestrator.js": "f6a5552f RSI policy ownership",
+    "core/TradingLoop.js": "7233d13b evaluation timeframe notifications",
+    "foundation/ConfigLoader.js": "479c9fe6 gauntlet evaluation window"
+  },
+  "finalPreservation": {
+    "observedUtc": "2026-12-04T10:58:35.224706+00:00",
+    "head": "479c9fe6718785e15fc28069b51c1d3d601263ee",
+    "branch": "codex/archive-legacy-env",
+    "inheritedFiles": 20,
+    "exactBaselineHashes": 20,
+    "inheritedContentPreserved": 20,
+    "changesByParent": [],
+    "indexNameStatus": [
+      "M\ttools/backtest-matrix.py"
+    ],
+    "reportPresent": true,
+    "dispositionRows": 20,
+    "uniqueDispositionPaths": 20,
+    "filesInPacket": [
+      "DISPOSITION.json",
+      "REPORT.md"
+    ]
+  },
+  "knownLimits": [
+    "No new behavior execution or independent precommit verdict produced by this reconciliation.",
+    "Exact current executor has a bounded 38-position native working replay and source-boundary review; neither establishes every reservation interleaving, pending broker branch, policy intent or future selected candidate.",
+    "December 3 activation proves that fixed paper window, configuration and saved-state preservation; it is not fresh December 4 process identity or current full-source certification.",
+    "November 29 executor loaded-source attribution was historically unresolved. Later exact working replay and authorized activation are retained; no archival reconstruction was repeated.",
+    "No broker/account schedule queried. Global zero fees outside the proved stock cases remain unestablished.",
+    "No conclusion that ready-for-source-only-disposition files should be deleted, restored, or bundled with behavior changes."
+  ],
+  "countMethodCorrection": {
+    "observedUtc": "2026-12-04T11:01:06.629839+00:00",
+    "cause": "Mixed reporting methods: hashes were always from the stated Git -U5 diff, but CHANGELOG counts came from Python difflib.SequenceMatcher(..., autojunk=False).get_opcodes(). Its 27 non-equal opcodes and different line alignment were incorrectly presented without a method label. No source drift caused the discrepancy.",
+    "previousSequenceMatcherCounts": {
+      "nonEqualOpcodes": 27,
+      "addedLines": 1181,
+      "deletedLines": 313
+    },
+    "correctedGitChangelogCounts": {
+      "hunks": 16,
+      "addedLines": 1164,
+      "deletedLines": 296,
+      "matchedAddedDeletedLineOccurrences": 293,
+      "unmatchedAddedLines": 871,
+      "unmatchedDeletedLines": 3
+    },
+    "all20BaselineHashesMatch": true,
+    "all20RecordedGitDiffHashesMatch": true,
+    "gitDiffCounting": "Hunks are lines starting @@ ; added/deleted source lines are +/- lines excluding +++/--- headers. Counts and SHA-256 use the same exact command's output.",
+    "gitDiffAlgorithmConfig": "(unset; Git default)",
+    "head": "479c9fe6718785e15fc28069b51c1d3d601263ee",
+    "branch": "codex/archive-legacy-env",
+    "indexNameStatus": [
+      "M\ttools/backtest-matrix.py"
+    ],
+    "sourceChanges": 0,
+    "dispositionChanges": 0
+  },
+  "diffIdentity": {
+    "base": "479c9fe6718785e15fc28069b51c1d3d601263ee",
+    "command": "git diff --no-ext-diff --no-color --unified=5 479c9fe6718785e15fc28069b51c1d3d601263ee -- <path>",
+    "all20InitialDiffHashesRechecked": true
+  }
+}
