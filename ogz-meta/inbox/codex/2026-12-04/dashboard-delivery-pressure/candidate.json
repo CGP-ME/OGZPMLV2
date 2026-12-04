@@ -1,0 +1,7 @@
+{
+  "base": "706bbf856a6aae32d86f3900afd513addc32e22f",
+  "candidate": "4d5b9dbea3b73341e24fb5fc93cc79ed4f6323bc",
+  "paths": [
+    "core/CandleProcessor.js"
+  ]
+}

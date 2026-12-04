@@ -1,0 +1,126 @@
+{
+  "source": {
+    "core/CandleProcessor.js": "832f8d96c37faf5b39c48c2b86f2a2b0febb1ff564de5a7f2a211c066c8b37ff",
+    "core/indicators/IndicatorEngine.js": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340",
+    "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+  },
+  "results": [
+    {
+      "depth": 60,
+      "nativeUpdates": 10,
+      "elapsedMs": 68.34394499999996,
+      "messages": 11,
+      "totalBytes": 340870,
+      "priceBytes": 340696,
+      "firstPrice": {
+        "type": "price",
+        "bytes": 34043,
+        "consumedFieldsSha256": "1d04236b59ad23e7e21c6fc7e7f70eafc32df87206969e3691d767390b04ff04",
+        "fieldBytes": {
+          "type": 7,
+          "symbol": 6,
+          "asset": 6,
+          "price": 3,
+          "close": 3,
+          "volume": 4,
+          "timestamp": 13,
+          "timeframe": 5,
+          "candle": 147,
+          "indicators": 145,
+          "candles": 16497,
+          "equity": 5,
+          "position": 1,
+          "totalTrades": 1,
+          "totalPnL": 1,
+          "winRate": 4,
+          "data": 17010
+        },
+        "historyCount": 50,
+        "renderCandleCount": null,
+        "hasTopLevelOverlays": false,
+        "hasNestedOverlays": false,
+        "duplicateNestedOverlays": false,
+        "duplicateNestedCandles": true
+      },
+      "priceConsumedFieldsHashes": [
+        "1d04236b59ad23e7e21c6fc7e7f70eafc32df87206969e3691d767390b04ff04",
+        "a08c03ca77b2c0731e9d4687f6ad3378dbb280252dbc5885f2aa3f427fe9e2ae",
+        "5c43c41cb8d323ba504c5b493ca7a8048ae5f6e3b9859b900789d26555788e0d",
+        "4473905864bf334b0356ad1f0067f3a88cf0a497611852798c1b9dadc30be07d",
+        "b883b547a114da17bc5fa0037f8e45744681554fe87c37c9438d8ff882bd5c7b",
+        "69b744ca9ebe65c88a058e38e5f3f96b2a4d60ad5c13061a2b9c1c2ddea3401a",
+        "2dddb106ed797aed3a95c43f8e4490d1bcba6dec615fe11281c6cc03b66f83a6",
+        "023190978e9a612f80e3b350c3dfe113a5f47e1e22c218d73cbe042ccf0a91fc",
+        "2ee75ce4c6bca5756bfa7058d61deaf334b06797550234515784de6da417a3ce",
+        "2fbc2184f96942afc417f061e461e41ad8bca24bfc08b1dc7b5cdf350485b97d"
+      ],
+      "types": {
+        "price": 10,
+        "broker_status": 1
+      }
+    },
+    {
+      "depth": 250,
+      "nativeUpdates": 10,
+      "elapsedMs": 48.21693600000003,
+      "messages": 11,
+      "totalBytes": 341202,
+      "priceBytes": 341028,
+      "firstPrice": {
+        "type": "price",
+        "bytes": 34075,
+        "consumedFieldsSha256": "7a6d5714e20e1de8bf28d5dcf7e76a1749192903d0c6c9351b7d7a8d0091d53c",
+        "fieldBytes": {
+          "type": 7,
+          "symbol": 6,
+          "asset": 6,
+          "price": 3,
+          "close": 3,
+          "volume": 4,
+          "timestamp": 13,
+          "timeframe": 5,
+          "candle": 147,
+          "indicators": 160,
+          "candles": 16498,
+          "equity": 5,
+          "position": 1,
+          "totalTrades": 1,
+          "totalPnL": 1,
+          "winRate": 4,
+          "data": 17026
+        },
+        "historyCount": 50,
+        "renderCandleCount": null,
+        "hasTopLevelOverlays": false,
+        "hasNestedOverlays": false,
+        "duplicateNestedOverlays": false,
+        "duplicateNestedCandles": true
+      },
+      "priceConsumedFieldsHashes": [
+        "7a6d5714e20e1de8bf28d5dcf7e76a1749192903d0c6c9351b7d7a8d0091d53c",
+        "e2d2d763c059a2fe4496d03a99887d5d485e6b938023da84653c98f41b1518fe",
+        "d07f79dfd8b4bfcbfcaf8658be7099e181069693c36021b380c2472c318599b7",
+        "9dca6f5a9777394fcba27fa9d62aa6176e24ec9da0fc962f5ece48db62a078fa",
+        "36a65be784f49d9de6e175de4a762b81a5b9e9235ace0ab2552c4786b852dabc",
+        "f3e1b4c176e882b173b6a73dcda0b2b04ac05ab8c6042abbec3f5aa6877a7216",
+        "1648760b3834555b90eabc7d86070d1c092c0f98083fc1cc00e2fc13fadadb51",
+        "f6efd870dfd26422da28dd4ae79f92974ebf63b8a4eaeee4bc0e538b543f9f82",
+        "c9e12f4d23f4718265c68c199a6c7a4d9f937981bec863a21fc3ca18a4655eb3",
+        "926a093016050529b0490dfe9b1e0965d9903f1744cbd2da2a69132fa9bf83a1"
+      ],
+      "types": {
+        "price": 10,
+        "broker_status": 1
+      }
+    }
+  ],
+  "limits": "Actual CandleProcessor.handleMarketData and indicator rendering with synthetic history and a recording-only socket. Broker, network throughput, actual backlog ownership and browser rendering are not established.",
+  "custody": {
+    "rawLog": "private/after-final.log",
+    "rawLogSha256": "f30d35bd312fbd3b80e1bf994213d0be118ad3e5aad4911831e0d59326f77621",
+    "fixture": "fixtures/measure-payload.cjs",
+    "fixtureSha256": "fb30c5d33051f493c516efaff07e7420f1499c296bb0c26dfa003351ec58a76c"
+  }
+}

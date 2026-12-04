@@ -1,0 +1,35 @@
+{
+  "source": {
+    "base": "706bbf856a6aae32d86f3900afd513addc32e22f",
+    "candidate": "4d5b9dbea3b73341e24fb5fc93cc79ed4f6323bc",
+    "paths": [
+      "core/CandleProcessor.js"
+    ]
+  },
+  "fixtureSha256": "fb30c5d33051f493c516efaff07e7420f1499c296bb0c26dfa003351ec58a76c",
+  "cases": [
+    {
+      "depth": 60,
+      "updates": 10,
+      "beforePriceBytes": 1638414,
+      "afterPriceBytes": 340696,
+      "reductionPercent": 79.20574409154219,
+      "beforeFirstMessageBytes": 163801,
+      "afterFirstMessageBytes": 34043,
+      "allRetainedPayloadHashesEqual": true,
+      "messageCountsEqual": true
+    },
+    {
+      "depth": 250,
+      "updates": 10,
+      "beforePriceBytes": 5985168,
+      "afterPriceBytes": 341028,
+      "reductionPercent": 94.30211482785445,
+      "beforeFirstMessageBytes": 598477,
+      "afterFirstMessageBytes": 34075,
+      "allRetainedPayloadHashesEqual": true,
+      "messageCountsEqual": true
+    }
+  ],
+  "limits": "Actual production publisher with synthetic input and recording-only socket; no network, browser, full trading cycle or live latency claim."
+}

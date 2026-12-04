@@ -1190,7 +1190,6 @@ class CandleProcessor {
           candle: dashboardCandle,
           indicators: dashboardIndicators,
           candles: dashboardCandles,
-          overlays: renderPacket.overlays,
           equity: currentEquity,
           position: stateManager.get('position'),
           totalTrades: stateManager.get('totalTrades') || closedTrades.length,
@@ -1208,7 +1207,6 @@ class CandleProcessor {
             // History and indicators belong to the incoming native candle's frame.
             candles: dashboardCandles,
             timeframe: dashboardTimeframe,
-            overlays: renderPacket.overlays,  // FIX: Should be 'overlays' not 'series'!
             equity: currentEquity,
             position: stateManager.get('position'),
             totalTrades: stateManager.get('totalTrades') || closedTrades.length,
