@@ -1,0 +1,725 @@
+{
+  "verifiedAtUtc": "2026-12-05T05:00:48.480658+00:00",
+  "source": {
+    "head": "9eb4a5f0efbcb5dad5add7cd1cf6edb01b4376c1",
+    "branch": "codex/archive-legacy-env",
+    "sourceKind": "working source with inherited changes preserved",
+    "paths": {
+      "core/OrderExecutor.js": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+      "core/EnhancedPatternRecognition.js": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "core/UnifiedPatternMemory.js": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "core/StrategyOrchestrator.js": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+      "core/TradingLoop.js": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+      "core/trai_core.js": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "foundation/ConfigLoader.js": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b",
+      "config/settings.json": "56a197bbf5009e3ed9d3be48b6917c6b3b4aa53b0c15fbfe179de3e616eeaa1f",
+      "config/internals.json": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+      "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    }
+  },
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-05/sizing-pattern-qualification/fixtures/learned-direction.cjs --fixture ogz-meta/inbox/codex/2026-12-05/sizing-pattern-qualification/fixtures/source-identity.json -- node ogz-meta/inbox/codex/2026-12-05/sizing-pattern-qualification/fixtures/learned-direction.cjs",
+  "exitCode": 0,
+  "observations": [
+    {
+      "kind": "identity",
+      "source": {
+        "head": "9eb4a5f0efbcb5dad5add7cd1cf6edb01b4376c1",
+        "branch": "codex/archive-legacy-env",
+        "sourceKind": "working source with inherited changes preserved",
+        "paths": {
+          "core/OrderExecutor.js": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+          "core/EnhancedPatternRecognition.js": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+          "core/UnifiedPatternMemory.js": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+          "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+          "core/StrategyOrchestrator.js": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+          "core/TradingLoop.js": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+          "core/trai_core.js": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+          "foundation/ConfigLoader.js": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b",
+          "config/settings.json": "56a197bbf5009e3ed9d3be48b6917c6b3b4aa53b0c15fbfe179de3e616eeaa1f",
+          "config/internals.json": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+          "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+        }
+      },
+      "features": [
+        0.45,
+        -0.1,
+        -1,
+        2.5901319696060225,
+        0.00013799748075751813,
+        0.11111111111112866,
+        -0.11337868480725381,
+        0.0008944543828264262,
+        0
+      ],
+      "configuredMinimum": 10,
+      "configuredDirectionThresholds": {
+        "dtwWindow": 20,
+        "dtwMinimumTrades": 3,
+        "distanceScale": 1.8,
+        "compatBuyConfidence": 0.6,
+        "compatSellConfidence": 0.4,
+        "compatQualitySamples": 10,
+        "similarityLimitDefault": 5
+      },
+      "checkerOptions": {
+        "confidenceThreshold": 0.45,
+        "useOptimizedIndicators": true,
+        "flatCandleWickRatio": 0.5,
+        "optimizedVolatilityCeiling": 0.05,
+        "defaultPatternQuality": 0.3,
+        "historySimilarityThreshold": 0.9,
+        "decayRate": 0.01,
+        "minimumDecayMultiplier": 0.1,
+        "fastPathMinTradeHistory": 2,
+        "fastPathNewPatternConfidence": 0.1
+      },
+      "observedScope": {
+        "symbol": "MARA",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-direction-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "1m"
+      }
+    },
+    {
+      "kind": "completed-trade-writer",
+      "suppliedDirection": "long",
+      "suppliedPnlPercent": 1,
+      "acceptedOutcomes": 10,
+      "unknown": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "direction": "hold",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "output": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "direction": "buy",
+            "confidence": 1,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": {
+          "direction": "buy",
+          "confidence": 1,
+          "reason": "Pattern: DTW_MATCH (100%)"
+        }
+      },
+      "stored": {
+        "wins": 10,
+        "losses": 0,
+        "status": "promoted",
+        "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+        "firstOutcome": {
+          "timestamp": 1796410800000,
+          "pnl": 1,
+          "pnlPercent": 1,
+          "holdTimeMs": 60000,
+          "exitReason": "take_profit",
+          "strategy": "CandlePattern",
+          "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-direction-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "isWin": true
+        }
+      }
+    },
+    {
+      "kind": "completed-trade-writer",
+      "suppliedDirection": "long",
+      "suppliedPnlPercent": -1,
+      "acceptedOutcomes": 10,
+      "unknown": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "direction": "hold",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "output": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "direction": "sell",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "stored": {
+        "wins": 0,
+        "losses": 10,
+        "status": "quarantined",
+        "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+        "firstOutcome": {
+          "timestamp": 1796410800000,
+          "pnl": -1,
+          "pnlPercent": -1,
+          "holdTimeMs": 60000,
+          "exitReason": "stop_loss",
+          "strategy": "CandlePattern",
+          "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-direction-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "isWin": false
+        }
+      }
+    },
+    {
+      "kind": "completed-trade-writer",
+      "suppliedDirection": "short",
+      "suppliedPnlPercent": 1,
+      "acceptedOutcomes": 10,
+      "unknown": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "direction": "hold",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "output": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "direction": "buy",
+            "confidence": 1,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": {
+          "direction": "buy",
+          "confidence": 1,
+          "reason": "Pattern: DTW_MATCH (100%)"
+        }
+      },
+      "stored": {
+        "wins": 10,
+        "losses": 0,
+        "status": "promoted",
+        "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+        "firstOutcome": {
+          "timestamp": 1796410800000,
+          "pnl": 1,
+          "pnlPercent": 1,
+          "holdTimeMs": 60000,
+          "exitReason": "take_profit",
+          "strategy": "CandlePattern",
+          "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-direction-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "isWin": true
+        }
+      }
+    },
+    {
+      "kind": "completed-trade-writer",
+      "suppliedDirection": "short",
+      "suppliedPnlPercent": -1,
+      "acceptedOutcomes": 10,
+      "unknown": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "direction": "hold",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "output": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "direction": "sell",
+            "confidence": 0,
+            "features": [
+              0.45,
+              -0.1,
+              -1,
+              2.5901319696060225,
+              0.00013799748075751813,
+              0.11111111111112866,
+              -0.11337868480725381,
+              0.0008944543828264262,
+              0
+            ]
+          }
+        ],
+        "candidate": null
+      },
+      "stored": {
+        "wins": 0,
+        "losses": 10,
+        "status": "quarantined",
+        "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+        "firstOutcome": {
+          "timestamp": 1796410800000,
+          "pnl": -1,
+          "pnlPercent": -1,
+          "holdTimeMs": 60000,
+          "exitReason": "stop_loss",
+          "strategy": "CandlePattern",
+          "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-direction-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "isWin": false
+        }
+      }
+    },
+    {
+      "kind": "pooled-direction-strategy",
+      "patternCount": 1,
+      "wins": 10,
+      "losses": 10,
+      "retainedStrategies": [
+        "RSI",
+        "CandlePattern"
+      ],
+      "queries": [
+        {
+          "requestedDirection": "long",
+          "result": {
+            "confidence": 0.5,
+            "source": "neutral",
+            "status": "neutral",
+            "stats": {
+              "symbol": "MARA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-direction-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "1m",
+              "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+              "totalTrades": 20,
+              "wins": 10,
+              "losses": 10,
+              "winRate": 0.5,
+              "avgPnL": 0,
+              "timesSeen": 0,
+              "status": "neutral",
+              "firstSeen": 1796410800000,
+              "lastSeen": 1796410800000,
+              "age": 0
+            }
+          }
+        },
+        {
+          "requestedDirection": "short",
+          "result": {
+            "confidence": 0.5,
+            "source": "neutral",
+            "status": "neutral",
+            "stats": {
+              "symbol": "MARA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-direction-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "1m",
+              "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+              "totalTrades": 20,
+              "wins": 10,
+              "losses": 10,
+              "winRate": 0.5,
+              "avgPnL": 0,
+              "timesSeen": 0,
+              "status": "neutral",
+              "firstSeen": 1796410800000,
+              "lastSeen": 1796410800000,
+              "age": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "kind": "direct-writer-control",
+      "suppliedDirection": "short",
+      "output": {
+        "confidence": 1,
+        "direction": "buy",
+        "reason": "learned_success",
+        "quality": 1,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-direction-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+          "totalTrades": 10,
+          "wins": 10,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 0,
+          "status": "promoted",
+          "firstSeen": 1796410800000,
+          "lastSeen": 1796410800000,
+          "age": 0
+        },
+        "timesSeen": 0,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "storedOutcome": {
+        "timestamp": 1796410800000,
+        "pnl": 1,
+        "pnlPercent": 1,
+        "holdTimeMs": 60000,
+        "exitReason": "take_profit",
+        "strategy": "CandlePattern",
+        "scopeKey": "paper:alpaca:synthetic-direction-account:stocks:MARA:1m",
+        "symbol": "MARA",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-direction-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "1m",
+        "isWin": true
+      }
+    }
+  ],
+  "completion": {
+    "observationCount": 7,
+    "actualOrdersPlaced": 0,
+    "actualFills": 0,
+    "loaded": [
+      {
+        "path": "brokers/BrokerRegistry.js",
+        "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2"
+      },
+      {
+        "path": "core/AtomicWrite.js",
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+      },
+      {
+        "path": "core/CandleHelper.js",
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+      },
+      {
+        "path": "core/EnhancedPatternRecognition.js",
+        "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+      },
+      {
+        "path": "core/FeatureFlagManager.js",
+        "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd"
+      },
+      {
+        "path": "core/FeeModel.js",
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+      },
+      {
+        "path": "core/IndicatorCalculator.js",
+        "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155"
+      },
+      {
+        "path": "core/OgzTpoIntegration.js",
+        "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35"
+      },
+      {
+        "path": "core/OptimizedIndicators.js",
+        "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "sha256": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95"
+      },
+      {
+        "path": "core/PatternMaturity.js",
+        "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878"
+      },
+      {
+        "path": "core/PatternScope.js",
+        "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce"
+      },
+      {
+        "path": "core/PolicyBuilder.js",
+        "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+      },
+      {
+        "path": "core/PositionEffect.js",
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      },
+      {
+        "path": "core/ProfitExitPlanner.js",
+        "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      },
+      {
+        "path": "core/StateManager.js",
+        "sha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a"
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "sha256": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da"
+      },
+      {
+        "path": "core/TimeframeEngine.js",
+        "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af"
+      },
+      {
+        "path": "core/TraceSpine.js",
+        "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+      },
+      {
+        "path": "core/TradeNarrator.js",
+        "sha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0"
+      },
+      {
+        "path": "core/TwoPoleOscillator.js",
+        "sha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1"
+      },
+      {
+        "path": "core/UnifiedPatternMemory.js",
+        "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+      },
+      {
+        "path": "core/dto/ExitContractOwnership.js",
+        "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa"
+      },
+      {
+        "path": "core/dto/FrozenExitPolicy.js",
+        "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4"
+      },
+      {
+        "path": "core/exit/BreakEvenManager.js",
+        "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7"
+      },
+      {
+        "path": "core/exit/MaxHoldChecker.js",
+        "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+      },
+      {
+        "path": "core/exit/StopLossChecker.js",
+        "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+      },
+      {
+        "path": "core/exit/TakeProfitChecker.js",
+        "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b"
+      },
+      {
+        "path": "core/indicators/TwoPoleOscillator.js",
+        "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e"
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b"
+      },
+      {
+        "path": "modules/BreakAndRetest.js",
+        "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0"
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+      },
+      {
+        "path": "modules/EMASMACrossoverSignal.js",
+        "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0"
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+      },
+      {
+        "path": "modules/FairValueGapDetector.js",
+        "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd"
+      },
+      {
+        "path": "modules/LiquiditySweepDetector.js",
+        "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40"
+      },
+      {
+        "path": "modules/MADynamicSR.js",
+        "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a"
+      },
+      {
+        "path": "modules/MultiTimeframeAdapter.js",
+        "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+      },
+      {
+        "path": "modules/NoWickImbalance.js",
+        "sha256": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39"
+      },
+      {
+        "path": "modules/OpeningRangeBreakout.js",
+        "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+      },
+      {
+        "path": "modules/RSIStrategy.js",
+        "sha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0"
+      },
+      {
+        "path": "modules/SmartMoneySweep.js",
+        "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e"
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+      },
+      {
+        "path": "ogz-meta/claudito-logger.js",
+        "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-05/sizing-pattern-qualification/fixtures/learned-direction.cjs",
+        "sha256": "5143bd1699bd312477d18ade97fe9bca2831bb751179276dca0f1cf7df0fe845"
+      },
+      {
+        "path": "src/indicators/ogzTwoPoleOscillator.js",
+        "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906"
+      },
+      {
+        "path": "test/helpers/require-isolation.cjs",
+        "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      }
+    ]
+  },
+  "fixtureSha256": "5143bd1699bd312477d18ade97fe9bca2831bb751179276dca0f1cf7df0fe845",
+  "sourceIdentitySha256": "30b8908d94d469bdb009eb5c3953ad9dd7d84fc42f73a924af55e2916adfa32c",
+  "rawLogSha256": "78a824a565b8ba78a2b6807e6a5fa080e2460f69919a67f674fedc5ed4476fd7",
+  "preservation": {
+    "inheritedTrackedFiles": {
+      "CHANGELOG.md": "214ced0357897b1dfd2e8c2d618dc5106ef5845782f0e57854c6f3254d0c6ae0",
+      "config/settings.json": "56a197bbf5009e3ed9d3be48b6917c6b3b4aa53b0c15fbfe179de3e616eeaa1f",
+      "core/OrderExecutor.js": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+      "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+      "foundation/ConfigLoader.js": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b",
+      "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    },
+    "allUnchanged": true,
+    "indexEmpty": true
+  },
+  "scopeLimits": [
+    "Synthetic supplied completed-trade outcomes, not generated or filled trades.",
+    "Actual writer, memory, feature extraction and CandlePattern candidate method exercised.",
+    "Full orchestrator selection, entry sizing and order dispatch not exercised.",
+    "Real pattern banks, PM2 runtime and broker state not accessed.",
+    "Loss cases produced null candidates at the current candidate confidence floor.",
+    "Only main normal checker path executed; optional fast path remains source-reviewed."
+  ]
+}
