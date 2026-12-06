@@ -1,0 +1,295 @@
+{
+  "baseCommit": "85ca4589234ad8a2b5cdaa51202c5db156acfe5b",
+  "candidateTree": "aa172bfd591deb2c680c5136a6cf0037d0b004fd",
+  "scope": "CandlePattern actionable candidate selection",
+  "observationsPerRun": 20,
+  "runs": [
+    "working-before",
+    "working-after",
+    "committed-base",
+    "staged-candidate"
+  ],
+  "loadedProductionAndConfigIdentitiesVerified": 46,
+  "inheritedFilesUnchanged": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "observations": [
+    {
+      "case": "empty",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": null
+    },
+    {
+      "case": "neutral-only",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": null
+    },
+    {
+      "case": "hold-only",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 0.9,
+        "reason": "Pattern: non-entry-hold (90%)"
+      },
+      "after": null
+    },
+    {
+      "case": "higher-hold-lower-buy",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 0.9,
+        "reason": "Pattern: non-entry-hold (90%)"
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "reason": "Pattern: valid-buy (70%)"
+      }
+    },
+    {
+      "case": "higher-neutral-lower-sell",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      }
+    },
+    {
+      "case": "valid-before-higher-hold",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 0.9,
+        "reason": "Pattern: non-entry-hold (90%)"
+      },
+      "after": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      }
+    },
+    {
+      "case": "hold-and-neutral-only",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": null
+    },
+    {
+      "case": "highest-actionable",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      },
+      "after": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      }
+    },
+    {
+      "case": "actionable-tie-preserves-order",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "buy",
+        "confidence": 0.8,
+        "reason": "Pattern: tie-first (80%)"
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 0.8,
+        "reason": "Pattern: tie-first (80%)"
+      }
+    },
+    {
+      "case": "bullish-alias",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "reason": "Pattern: bullish (70%)"
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "reason": "Pattern: bullish (70%)"
+      }
+    },
+    {
+      "case": "bearish-alias",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "reason": "Pattern: bearish (70%)"
+      },
+      "after": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "reason": "Pattern: bearish (70%)"
+      }
+    },
+    {
+      "case": "below-configured-threshold",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": null
+    },
+    {
+      "case": "at-configured-threshold",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "buy",
+        "confidence": 0.35,
+        "reason": "Pattern: at (35%)"
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 0.35,
+        "reason": "Pattern: at (35%)"
+      }
+    },
+    {
+      "case": "actual-memory-insufficient-data",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 0.5,
+        "reason": "Pattern: DTW_MATCH (50%)"
+      },
+      "after": null
+    },
+    {
+      "case": "selector-actual-memory-hold-only",
+      "method": "StrategyOrchestrator.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 50,
+        "action": "HOLD",
+        "winnerStrategy": "CandlePattern"
+      },
+      "after": {
+        "direction": "hold",
+        "confidence": 0,
+        "action": "HOLD",
+        "winnerStrategy": null
+      }
+    },
+    {
+      "case": "selector-neutral-above-buy",
+      "method": "StrategyOrchestrator.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 0,
+        "action": "HOLD",
+        "winnerStrategy": null
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 70,
+        "action": "BUY",
+        "winnerStrategy": "CandlePattern"
+      }
+    },
+    {
+      "case": "selector-actual-memory-vs-directional-competitor",
+      "method": "StrategyOrchestrator.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 50,
+        "action": "HOLD",
+        "winnerStrategy": "CandlePattern"
+      },
+      "after": {
+        "direction": "sell",
+        "confidence": 45,
+        "action": "SELL",
+        "winnerStrategy": "FixtureDirectional"
+      }
+    },
+    {
+      "case": "selector-neutral-history-vs-entry-confidence-eligible-direction",
+      "method": "StrategyOrchestrator.evaluate",
+      "before": {
+        "direction": "hold",
+        "confidence": 55.00000000000001,
+        "action": "HOLD",
+        "winnerStrategy": "CandlePattern"
+      },
+      "after": {
+        "direction": "buy",
+        "confidence": 52,
+        "action": "BUY",
+        "winnerStrategy": "FixtureDirectional"
+      }
+    },
+    {
+      "case": "hot-threshold-excludes-0.8",
+      "method": "CandlePattern.evaluate",
+      "before": null,
+      "after": null
+    },
+    {
+      "case": "hot-threshold-allows-0.8",
+      "method": "CandlePattern.evaluate",
+      "before": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      },
+      "after": {
+        "direction": "sell",
+        "confidence": 0.8,
+        "reason": "Pattern: valid-sell (80%)"
+      }
+    }
+  ],
+  "thresholdProof": {
+    "initial": 0.35,
+    "higher": 0.85,
+    "lower": 0.65,
+    "sameInstance": true,
+    "hostConfigEdited": false
+  },
+  "limitations": [
+    "Synthetic isolated inputs and a declared controlled competing strategy; no orders or fills.",
+    "No profitability or calibrated probability claim.",
+    "Learned direction and feature identity defects remain open.",
+    "Runtime not activated at this verification stage."
+  ],
+  "artifacts": {
+    "before-v2.log": "7cff5338cfce85bf4e82ec4c634db4a921b4949d9a5a68bfcbb6044765d84b59",
+    "after-v2.log": "d32dfa2c1d7378e866ceafc5a562d4494dfa5dfe4a0c62ceccd0fa5b0dafdb70",
+    "base-v2.log": "6fe7edb3485ac178886bcbb02d634b56014d3b9703b6f0d15e45334788a73cd8",
+    "candidate-v2.log": "d8ae4a3753007d59266df9f9fce3bed16d2fb8dcde4740453b5003f24606c3e9"
+  },
+  "workingAndDeliverySelectionSummariesAgree": true,
+  "confidenceComparisonTolerance": 1e-12,
+  "completeRawReceiptsIdentical": false,
+  "inheritedReceiptDifferences": {
+    "CandlePattern.exitContract.invalidationConditions": {
+      "working": [],
+      "delivery": [
+        "pattern_invalidated"
+      ]
+    },
+    "createdAt": "per-run timestamps differ"
+  },
+  "competitionLimits": "45% example is selector-only; separate 52% competitor exceeds configured 50% paper confidence minimum, but neither case executes TradingLoop orders or fills."
+}

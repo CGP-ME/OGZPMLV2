@@ -1634,14 +1634,16 @@ class StrategyOrchestrator {
     if (shouldRegister('CandlePattern')) this.strategies.push({
       name: 'CandlePattern',
       evaluate: (ctx) => {
-        const patterns = ctx.patterns || [];
+        // Rank entry directions only; non-entry observations remain in ctx.patterns.
+        const patterns = (ctx.patterns || []).filter(pattern =>
+          pattern.direction === 'buy' || pattern.direction === 'sell'
+          || pattern.direction === 'bullish' || pattern.direction === 'bearish');
         if (patterns.length === 0) return null;
 
         // Use the highest-confidence pattern
         const best = patterns.reduce((a, b) =>
           (b.confidence || 0) > (a.confidence || 0) ? b : a, patterns[0]);
 
-        if (!best || !best.direction || best.direction === 'neutral') return null;
         const conf = best.confidence || 0;
         if (conf < this.minStrategyConfidence) return null;
 
