@@ -1,0 +1,21 @@
+{
+  "head": "8fc1172c873e926ce79c9f0bb03053d2a9b2911e",
+  "source": "WORKTREE: inherited source preserved; diagnostic does not change production",
+  "paths": {
+    "core/OrderExecutor.js": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+    "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+    "core/EnhancedPatternRecognition.js": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+    "core/UnifiedPatternMemory.js": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+    "core/FeatureExtractor.js": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/StrategyOrchestrator.js": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+    "core/TradingLoop.js": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+    "core/PerformanceAnalyzer.js": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "foundation/ConfigLoader.js": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b",
+    "config/settings.json": "56a197bbf5009e3ed9d3be48b6917c6b3b4aa53b0c15fbfe179de3e616eeaa1f",
+    "config/internals.json": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  }
+}
