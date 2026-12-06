@@ -322,6 +322,13 @@ class UnifiedPatternMemory {
         !Number.isFinite(outcome.holdTimeMs) || !outcome.exitReason || !outcome.strategy) {
       return false;
     }
+    const completedPosition = outcome.outcomeStatus === 'complete';
+    if (completedPosition && (typeof outcome.tradeId !== 'string' || !outcome.tradeId.trim() ||
+        !['long', 'short'].includes(outcome.direction) || !Number.isFinite(outcome.timestamp) ||
+        !Number.isFinite(outcome.netPnlDollars))) return false;
+    // Legacy callers retain their existing observation-time convention. A
+    // completed-position record always carries the execution event timestamp.
+    const outcomeTimestamp = completedPosition ? outcome.timestamp : Date.now();
 
     const scope = this._normalizeScope(outcome, 'UnifiedPatternMemory.recordOutcome');
     if (!scope) return false;
@@ -350,11 +357,13 @@ class UnifiedPatternMemory {
     const totalTrades = p.wins + p.losses;
     p.winRate = totalTrades > 0 ? p.wins / totalTrades : 0;
     p.avgPnL = totalTrades > 0 ? p.totalPnL / totalTrades : 0;
-    p.lastOutcome = Date.now();
+    p.lastOutcome = outcomeTimestamp;
 
     // Retain the configured completed-outcome window for learned confidence.
     p.outcomes.push({
-      timestamp: Date.now(),
+      timestamp: outcomeTimestamp,
+      ...(completedPosition ? { outcomeStatus: 'complete', tradeId: outcome.tradeId,
+        direction: outcome.direction, netPnlDollars: outcome.netPnlDollars } : {}),
       pnl: outcome.pnl,
       pnlPercent: outcome.pnlPercent,
       holdTimeMs: outcome.holdTimeMs,
@@ -1058,6 +1067,11 @@ class UnifiedPatternMemory {
         return false;
       }
       return this.recordOutcome(features, {
+        outcomeStatus: result.outcomeStatus,
+        tradeId: result.tradeId,
+        direction: result.direction,
+        netPnlDollars: result.netPnlDollars,
+        timestamp: result.timestamp,
         pnl: result.pnl,
         pnlPercent: result.pnl, // Old API uses pnl as percentage
         holdTimeMs: result.holdTimeMs,

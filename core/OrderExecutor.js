@@ -2086,12 +2086,16 @@ class OrderExecutor {
     return this.ctx.config.tradingMode === 'TEST' || this.ctx.testMode === true;
   }
 
-  _recordClosedTradePatternOutcome(trade, completeTradeResult, pnl, holdDuration) {
+  _recordClosedTradePatternOutcome(trade, completedTrade) {
+    // StateManager produces this record only after the whole position closes.
+    // A fill's price return is not the completed position's net result.
+    if (!completedTrade) return false;
     const pattern = this._firstPatternWithOutcomeFeatures(trade);
     const patternName = this._firstNonEmptyString(pattern?.name, trade?.entryStrategy, trade?.strategy);
 
     if (!pattern) {
-      console.log(`Pattern learning skipped: ${patternName || 'missing-pattern-name'} -> ${pnl.toFixed(2)}% (no entry features)`);
+      console.error(`[PATTERN][OUTCOME] skipped tradeId=${completedTrade.tradeId} reason=no_entry_features`);
+      this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
       return false;
     }
 
@@ -2100,11 +2104,16 @@ class OrderExecutor {
       return false;
     }
 
-    const outcomePnl = this._firstFiniteNumber(pnl);
-    const outcomeHoldTimeMs = this._firstFiniteNumber(holdDuration);
-    const outcomeExitReason = this._firstNonEmptyString(completeTradeResult.exitReason);
-    const outcomeStrategy = this._firstNonEmptyString(trade.entryStrategy, trade.strategy);
+    const outcomePnl = this._firstFiniteNumber(completedTrade.netPnlPercent);
+    const outcomeHoldTimeMs = this._firstFiniteNumber(completedTrade.holdMs);
+    const outcomeExitReason = this._firstNonEmptyString(completedTrade.exitReason);
+    const outcomeStrategy = this._firstNonEmptyString(completedTrade.strategy);
     const missing = [];
+    if (completedTrade.outcomeStatus !== 'complete') missing.push('completed_position_economics');
+    if (!Number.isFinite(completedTrade.netPnlDollars)) missing.push('netPnlDollars');
+    if (completedTrade.tradeId !== trade.orderId) missing.push('matching_trade_identity');
+    if (completedTrade.direction !== 'long' && completedTrade.direction !== 'short') missing.push('direction');
+    if (!Number.isFinite(completedTrade.closedAt)) missing.push('closedAt');
     if (outcomePnl === null) missing.push('pnl');
     if (outcomeHoldTimeMs === null || outcomeHoldTimeMs < 0) missing.push('holdTimeMs');
     if (!outcomeExitReason) missing.push('exitReason');
@@ -2117,11 +2126,15 @@ class OrderExecutor {
     }
 
     const recorded = this.ctx.patternChecker.recordPatternResult(pattern.features, {
+      outcomeStatus: 'complete',
+      tradeId: completedTrade.tradeId,
+      direction: completedTrade.direction,
+      netPnlDollars: completedTrade.netPnlDollars,
       pnl: outcomePnl,
       holdTimeMs: outcomeHoldTimeMs,
       exitReason: outcomeExitReason,
       strategy: outcomeStrategy,
-      timestamp: this.ctx.backtestMode ? completeTradeResult.exitTime : Date.now(),
+      timestamp: completedTrade.closedAt,
       symbol: trade.symbol,
       brokerId: trade.brokerId,
       accountId: trade.accountId,
@@ -2137,7 +2150,7 @@ class OrderExecutor {
       console.error(`[PATTERN][OUTCOME] recordPatternResult rejected pattern=${patternName || 'missing-pattern-name'} tradeId=${trade.orderId || trade.id} scopeKey=${trade.scopeKey}`);
       return false;
     }
-    console.log(`Pattern learning: ${patternName || 'missing-pattern-name'} -> ${outcomePnl.toFixed(2)}%`);
+    console.log(`[PATTERN][OUTCOME] tradeId=${completedTrade.tradeId} direction=${completedTrade.direction} netUsd=${completedTrade.netPnlDollars} netPercent=${outcomePnl} closedAt=${completedTrade.closedAt}`);
     return true;
   }
 
@@ -5027,15 +5040,11 @@ class OrderExecutor {
             // 1. SafetyNet DISABLED - too restrictive
             // this.ctx.safetyNet.updateTradeResult(completeTradeResult);
 
-            // 2. Record pattern outcome for learning.
-            // Outcome recording uses the first clean feature vector captured at
-            // entry, not necessarily patterns[0]. Candlestick labels often lack
-            // features while the same entry-time pattern array can carry a
-            // later array element with the learning feature vector.
-            this._recordClosedTradePatternOutcome(buyTrade, completeTradeResult, pnl, holdDuration);
-
-            // FIX 2026-02-26: Run health check every 10 trade exits to detect broken pattern recording
-            this._checkPatternOutcomeHealth();
+            // Learn once from the accounting owner's completed-position result.
+            if (closeResult.completedTrade) {
+              this._recordClosedTradePatternOutcome(buyTrade, closeResult.completedTrade);
+              this._checkPatternOutcomeHealth();
+            }
 
             // 3. Update PerformanceAnalyzer (using processTrade, not recordTrade)
             this.ctx.performanceAnalyzer.processTrade(completeTradeResult);
@@ -5657,9 +5666,10 @@ class OrderExecutor {
             exitReason: completeTradeResult.exitReason
           });
 
-          // Risk manager update
-          this._recordClosedTradePatternOutcome(shortTrade, completeTradeResult, pnl, holdDuration);
-          this._checkPatternOutcomeHealth();
+          if (closeResult.completedTrade) {
+            this._recordClosedTradePatternOutcome(shortTrade, closeResult.completedTrade);
+            this._checkPatternOutcomeHealth();
+          }
 
           if (this.ctx.riskManager && shortResultPnlDollars !== null) {
 	            this.ctx.riskManager.recordTradeResult({

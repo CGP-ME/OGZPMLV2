@@ -3857,6 +3857,7 @@ class StateManager {
           strategy: firstNonEmptyString(trade.entryStrategy, trade.strategy),
           holdMs: holdTimeMsOrNull(trade, eventTimeMs),
           closedAt: eventTimeMs,
+          exitReason,
           fillId,
           brokerOrderId,
           intentId,
@@ -3988,6 +3989,7 @@ class StateManager {
         positionEffect,
         pnl,
         netRealizedResult,
+        completedTrade: result.success === true && closedTradeRecord ? clonePlain(closedTradeRecord) : null,
       };
     } finally {
       this.releaseLock();
