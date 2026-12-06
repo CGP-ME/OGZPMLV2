@@ -1,0 +1,17 @@
+{
+  "startedAt": "2026-12-06T09:00:12.093673+00:00",
+  "finishedAt": "2026-12-06T09:00:14.563024+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "returnCode": 0,
+  "sourceCommit": "e7c14e9fe9428cbe394dada2149f997470365292",
+  "authorization": "Trey: you can restart the bot if you need to; earlier standing permission to restart necessary services and reload the canonical environment. Four services refreshed because both canonical configuration catalogs changed since prior activation.",
+  "stdoutPath": "private/activation-command.log",
+  "stdoutSha256": "fc5f564d7b947fce30720a75762bf76e07978fa5da70d5cfff6449fdf41e6821"
+}

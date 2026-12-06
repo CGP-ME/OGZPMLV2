@@ -1,0 +1,307 @@
+{
+  "checkedAt": "2026-12-06T09:10:22.574431+00:00",
+  "previousActivationCommit": "eb6d44515c782b99e08666e921d12375215c4b8f",
+  "activatedHead": "e7c14e9fe9428cbe394dada2149f997470365292",
+  "manifestPathCount": 854,
+  "manifestSha256": "cb1c34cee94499508640c01617e77b9a7a7666845b66a5fe445ca6f3a7b8e7ab",
+  "changedPaths": [
+    {
+      "path": "CHANGELOG.md",
+      "previousActivatedSha256": "044676b9eb7659d796c2efc124e51c37eb887d3651119ea04eaef8272d358b94",
+      "activationSha256": "f01596da05f7855c0e47c4a43712ceceab9c6a8fe1a3998bf9676f2921877561",
+      "deliveredSourceCommits": [
+        "e7c14e9fe9428cbe394dada2149f997470365292 fix(learning): record completed-position net outcomes",
+        "315d403aea791834057ffec92b936ab59c7e62e4 docs(learning): isolate completed-position outcome corruption",
+        "8fc1172c873e926ce79c9f0bb03053d2a9b2911e docs(learning): verify learned-direction sizing dependency",
+        "9eb4a5f0efbcb5dad5add7cd1cf6edb01b4376c1 docs(sizing): reconcile retained research with current entry receipts",
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run",
+        "5bb3dffa94626260b21813f4f15b697bbd331153 fix(trading): report occupied-asset refusal before entry sizing",
+        "341ff7cca72cd10ab3f043daca7c7b92d217df5d docs(reconciliation): close inherited representation-only changes",
+        "9a1ec95e436ee382fe0b150713e5ab6c01259a95 docs(reconciliation): close unused strategy validation additions",
+        "d7756ee3ba91716cc7ac9994f9def389a24f0fe1 fix(execution): retain capacity for unresolved entry orders",
+        "c2c687267ce8420988417770ffe4be310da1e4af fix(execution): retain entry-plan equity for saved-order receipts",
+        "9c607a2e26a1380e62910ed2781959a66f06bd2e docs(audit): verify inherited sizing and broker-order ownership",
+        "fabe7f5a02605e00ddfa467430f28b5c29854316 docs(reconciliation): account for inherited changes and delivery holds",
+        "aabbfad6ca49a47f1c548cd480a563ce67196b6c feat(backtester): replay strategy competition with regime receipts",
+        "479c9fe6718785e15fc28069b51c1d3d601263ee feat(backtest): run frozen native-history gauntlets with reconciled receipts",
+        "16c0e100178115f0560213b8d7d92da00d76a1ea Recorded paper dashboard delivery and state preservation receipts"
+      ]
+    },
+    {
+      "path": "config/internals.json",
+      "previousActivatedSha256": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad",
+      "activationSha256": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "config/settings.json",
+      "previousActivatedSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+      "activationSha256": "56a197bbf5009e3ed9d3be48b6917c6b3b4aa53b0c15fbfe179de3e616eeaa1f",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "previousActivatedSha256": "4dd0b30709e877ddd50b39b7019afaa48b90243139900f03ad2d0744f749cab9",
+      "activationSha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "deliveredSourceCommits": [
+        "479c9fe6718785e15fc28069b51c1d3d601263ee feat(backtest): run frozen native-history gauntlets with reconciled receipts"
+      ]
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "previousActivatedSha256": "28e8ffdac968bb723e4f2506ac15916140cde3cd4f7dcddadf94e81eb013a96d",
+      "activationSha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "deliveredSourceCommits": [
+        "479c9fe6718785e15fc28069b51c1d3d601263ee feat(backtest): run frozen native-history gauntlets with reconciled receipts"
+      ]
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "previousActivatedSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "activationSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "341ff7cc"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "previousActivatedSha256": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+      "activationSha256": "8a391495ac8b87a769e3b76bde9c644b822c7ef37f536190479084d42d99731e",
+      "deliveredSourceCommits": [
+        "e7c14e9fe9428cbe394dada2149f997470365292 fix(learning): record completed-position net outcomes",
+        "d7756ee3ba91716cc7ac9994f9def389a24f0fe1 fix(execution): retain capacity for unresolved entry orders",
+        "c2c687267ce8420988417770ffe4be310da1e4af fix(execution): retain entry-plan equity for saved-order receipts"
+      ]
+    },
+    {
+      "path": "core/StateManager.js",
+      "previousActivatedSha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+      "activationSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "deliveredSourceCommits": [
+        "e7c14e9fe9428cbe394dada2149f997470365292 fix(learning): record completed-position net outcomes"
+      ]
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "previousActivatedSha256": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+      "activationSha256": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "341ff7cc"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "previousActivatedSha256": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+      "activationSha256": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+      "deliveredSourceCommits": [
+        "5bb3dffa94626260b21813f4f15b697bbd331153 fix(trading): report occupied-asset refusal before entry sizing",
+        "d7756ee3ba91716cc7ac9994f9def389a24f0fe1 fix(execution): retain capacity for unresolved entry orders"
+      ]
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "previousActivatedSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "activationSha256": "2d43b0edb4af894f7b3c02162d28218387787d5740782f21ee2a2d75aec92fc3",
+      "deliveredSourceCommits": [
+        "e7c14e9fe9428cbe394dada2149f997470365292 fix(learning): record completed-position net outcomes"
+      ]
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "previousActivatedSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "activationSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "341ff7cc"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "previousActivatedSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+      "activationSha256": "e70d668fe71b514ea557741c0dc25166fc4277c510d85f31ca9f1b22fa30ca7b",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run",
+        "d7756ee3ba91716cc7ac9994f9def389a24f0fe1 fix(execution): retain capacity for unresolved entry orders",
+        "479c9fe6718785e15fc28069b51c1d3d601263ee feat(backtest): run frozen native-history gauntlets with reconciled receipts"
+      ]
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "previousActivatedSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "activationSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "9a1ec95e"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "previousActivatedSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "activationSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "9a1ec95e"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "previousActivatedSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "activationSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "9a1ec95e"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "previousActivatedSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "activationSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "9a1ec95e"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "previousActivatedSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "activationSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "deliveredSourceCommits": [],
+      "inheritedRestorationReceiptCommit": "9a1ec95e"
+    },
+    {
+      "path": "tools/backtest-matrix.example.json",
+      "previousActivatedSha256": "d0d72adcf8ebfb4fa22c5b14df7501b685e6b5a81bcd399c2de1909558c04d7f",
+      "activationSha256": "e54daf5ca4802505bdbe775bc15c9517299e2200eb1b6f311cf4f9bd0dcf1738",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "previousActivatedSha256": "f35a791bfae7dd9e667c32da0a98e9304f28579cefe1fd0f915acae157b2f5a8",
+      "activationSha256": "3d367598d17dd43b1bdcf6e0d6d30556670c5a124967327bd2134e374c71d1e3",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run",
+        "aabbfad6ca49a47f1c548cd480a563ce67196b6c feat(backtester): replay strategy competition with regime receipts",
+        "479c9fe6718785e15fc28069b51c1d3d601263ee feat(backtest): run frozen native-history gauntlets with reconciled receipts"
+      ]
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "previousActivatedSha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "activationSha256": "fb130715b4d9d56e0e35593222c958c89ced191b6b7d3a23cd151c21ad4be78a",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "previousActivatedSha256": "a3a2b0db8f2791851a8322a61587865708c6c3c7bcc2f7a1bc017336517e91a9",
+      "activationSha256": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "previousActivatedSha256": "5a5562b31402da052699515575ecdae0f2b65f17be90231fa6e26cc3b8cd965b",
+      "activationSha256": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "previousActivatedSha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "activationSha256": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "previousActivatedSha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "activationSha256": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a",
+      "deliveredSourceCommits": [
+        "dcc08c2a67767d8c3b8293975666e18042881b09 fix(backtest): make broker fees opt-in per run"
+      ]
+    }
+  ],
+  "inheritedReconstruction": {
+    "capturedAt": "2026-12-06T08:56:32.802297+00:00",
+    "method": "apply current inherited delta to prior activation commit in a separate temporary Git index; no working source or main index mutation",
+    "baseCommit": "eb6d44515c782b99e08666e921d12375215c4b8f",
+    "head": "e7c14e9fe9428cbe394dada2149f997470365292",
+    "applyExitCode": 1,
+    "rows": [
+      {
+        "path": "config/settings.json",
+        "reconstructedPriorSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "recordedActivationSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "reconstructedPriorSha256": null,
+        "recordedActivationSha256": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+        "matchesActivatedInheritedSource": false
+      },
+      {
+        "path": "core/StateManager.js",
+        "reconstructedPriorSha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+        "recordedActivationSha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "reconstructedPriorSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+        "recordedActivationSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "reconstructedPriorSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "recordedActivationSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "reconstructedPriorSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "recordedActivationSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "reconstructedPriorSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "recordedActivationSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "reconstructedPriorSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "recordedActivationSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "matchesActivatedInheritedSource": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "reconstructedPriorSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "recordedActivationSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "matchesActivatedInheritedSource": true
+      }
+    ],
+    "sourceChangesMade": false,
+    "restartPerformed": false
+  },
+  "executorSourceChain": {
+    "checks": {
+      "equity_working_equals_capacity_before": true,
+      "capacity_working_equals_learning_before": true,
+      "retained_source_hashes_valid": true
+    },
+    "priorActivatedExecutor": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+    "afterEquityRepair": "26cd46bfcd5a40418870b660c504175c87d9364f7386aab594ace1075074357d",
+    "afterCapacityRepair": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+    "beforeLearningRepair": "3beb8e00ee1585055642df2990681755f9cb52bd9854809585cb11e7f1decd95",
+    "current": "8a391495ac8b87a769e3b76bde9c644b822c7ef37f536190479084d42d99731e"
+  },
+  "limits": "The source manifest records actual working files, including previously activated inherited edits. It is not a clean-HEAD claim or approval of inherited edits. CHANGELOG is included in the historical 854-path inventory; the new activation entry is added after final runtime capture.",
+  "previousActivationManifest": {
+    "path": "ogz-meta/inbox/codex/2026-12-04/dashboard-delivery-pressure/activation/private/final-source.json",
+    "sha256": "77759e86f0fb79587fb5e062acc49d269eace448a0a4e434b2c854c351dbfe3c",
+    "observedHashField": "currentSha256",
+    "retainedEarlierBaselineField": "sha256",
+    "collectorEvidence": "ogz-meta/inbox/codex/2026-12-04/dashboard-delivery-pressure/activation/fixtures/capture-boundary.py:61-71"
+  }
+}

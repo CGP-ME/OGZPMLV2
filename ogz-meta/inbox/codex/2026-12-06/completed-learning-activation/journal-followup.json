@@ -1,0 +1,26 @@
+{
+  "capturedAt": "2026-12-06T09:12:58.316349+00:00",
+  "rows": [
+    {
+      "filename": "SIM_1796533500607_d7ftpg.json",
+      "sourcePathSha256": "85a66e242cc496fa5ac15e493f32152e3f61e5a6eadfbf6428ee5cb3cde8e4a7",
+      "currentSha256": "81646ce2fdd9a3d7f0b4dcab25a9117c94a65c38ed322c6ef9a5ab012f39f3e5",
+      "currentBytes": 68743,
+      "mtimeUtc": "2026-12-06T09:10:00.199573+00:00",
+      "savedAt": 1796548200199,
+      "postExitCandles": 29,
+      "mtimePrecedesRestart": false
+    },
+    {
+      "filename": "SIM_1796539501369_ljpo6g.json",
+      "sourcePathSha256": "5e7237db807ab357094c93912dd20899ff71b596a25ca7f9ce45793273b09e91",
+      "currentSha256": "ce3d171afc85b87ca27aca2c0e078a330f9a127117420edb8aab682965d81742",
+      "currentBytes": 79486,
+      "mtimeUtc": "2026-12-06T09:00:00.349329+00:00",
+      "savedAt": 1796547600348,
+      "postExitCandles": 7,
+      "mtimePrecedesRestart": true
+    }
+  ],
+  "limits": "Read-only follow-up captured after the fixed runtime window. One replay file has since been saved at09:10 UTC; the other still has a09:00 UTC mtime. Both prefixes already differed from the original inventory at the first after-boundary capture. Original bodies were not retained, so exact old-to-new field changes and their timing cannot be reconstructed from this packet."
+}

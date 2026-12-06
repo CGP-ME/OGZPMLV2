@@ -1,0 +1,41 @@
+{
+  "capturedAt": "2026-12-06T09:07:40.877371+00:00",
+  "rows": [
+    {
+      "bank": "unified-patterns.paper.crypto.json",
+      "beforeSha256": "5ee4fa301dbb0aa969cfa87b495461bd683177c9a6f7926f98bc983ae0243a3e",
+      "observedSha256": "5ea79735f9e5f7b6457e559951b86d350ef3e306bb67a830f91fed106d168f51",
+      "beforePatterns": 10000,
+      "observedPatterns": 10000,
+      "missingPatternCount": 22,
+      "addedPatternCount": 22,
+      "changedFieldsCounts": {},
+      "allPatternRecordsEqual": false,
+      "beforeSavedAt": "2026-12-06T08:54:30.394Z",
+      "observedSavedAt": "2026-12-06T09:05:17.628Z",
+      "removedPatternsWithOutcomes": 0,
+      "priorOutcomeBearingPatterns": 282,
+      "priorOutcomeBearingPatternsEqual": true,
+      "beforeOutcomeCounter": 478,
+      "observedOutcomeCounter": 478
+    },
+    {
+      "bank": "unified-patterns.paper.stocks.json",
+      "beforeSha256": "2fe386310d21f0024534558ed137ab133f0aea86bc8ae686a601be16c8d88ff4",
+      "observedSha256": "1adbbf79cd98d1fd6f5f7d44885c89e158cf5a543ab68af355f4afcc815f4d71",
+      "beforePatterns": 10000,
+      "observedPatterns": 10000,
+      "missingPatternCount": 0,
+      "addedPatternCount": 0,
+      "changedFieldsCounts": {},
+      "allPatternRecordsEqual": true,
+      "beforeSavedAt": "2026-12-04T21:00:37.318Z",
+      "observedSavedAt": "2026-12-06T09:00:18.695Z",
+      "removedPatternsWithOutcomes": 0,
+      "priorOutcomeBearingPatterns": 151,
+      "priorOutcomeBearingPatternsEqual": true,
+      "beforeOutcomeCounter": 1177,
+      "observedOutcomeCounter": 1177
+    }
+  ]
+}

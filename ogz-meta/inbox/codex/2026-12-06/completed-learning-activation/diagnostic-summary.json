@@ -1,0 +1,13 @@
+{
+  "fixedWindowEnd": "2026-12-06T09:06:04.031671+00:00",
+  "supervisorHealth502Transitions": 1,
+  "supervisorRecoveredTransitions": 1,
+  "stderrBytesAddedAfterFirstPostRestartCapture": {
+    "ogz-supervisor": 0,
+    "ogz-websocket": 0,
+    "ogz-stripe": 0,
+    "ogz-prime-v2": 0
+  },
+  "botStderrLine": "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped",
+  "botStderrLineTiming": "Present somewhere between preflight and first post-restart capture; line lacks a timestamp/PID, so exact process/time attribution is not established."
+}
