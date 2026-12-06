@@ -1,0 +1,259 @@
+{
+  "checkedAt": "2026-12-06T19:06:02.246321+00:00",
+  "windowCapturedAt": "2026-12-06T19:05:33.065179+00:00",
+  "mode": {
+    "timestamp": "2026-12-06T19:04:40.704Z",
+    "configFingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+    "mode": {
+      "execution": {
+        "value": "paper",
+        "source": "config:settings.json:launchProfiles.paper.mode"
+      },
+      "liveTrading": {
+        "value": false,
+        "source": "derived:mode.liveTrading"
+      },
+      "paperTrading": {
+        "value": true,
+        "source": "derived:mode.paperTrading"
+      },
+      "backtest": {
+        "value": false,
+        "source": "derived:mode.backtest"
+      }
+    }
+  },
+  "canonicalConfiguration": {
+    "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+    "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+  },
+  "relayConfigurations": [
+    {
+      "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+      "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+    }
+  ],
+  "hydration": [
+    {
+      "traceId": "rest_hydration_1796583895984_ce7ssm",
+      "source": "boot_rest_hydration",
+      "hydrated": [
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796584500000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796583900000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796583900000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796585400000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796587200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796587200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796601600000
+        }
+      ],
+      "unavailable": [],
+      "recovered": [],
+      "recoveryPending": [],
+      "status": "ready",
+      "brokerId": "kraken",
+      "executionMode": "paper"
+    }
+  ],
+  "traceCounts": {
+    "CANDLE_INGRESS": 308,
+    "CANDLE_NORMALIZED": 308,
+    "LAST_PRICE_INFLUENCE": 315,
+    "CANDLE_PROCESSOR_RECEIVED": 308,
+    "CANDLE_ACCEPTED": 2058,
+    "CANDLE_OBSERVATION_ONLY": 88,
+    "BOOT_REST_HYDRATION_CANDLE": 1750,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 2,
+    "ANALYSIS_START": 2,
+    "STRATEGY_DECISION": 2,
+    "DECISION_SKIP": 2,
+    "DECISION_AUTOPSY": 4,
+    "EXIT_ONLY_START": 2
+  },
+  "nativeIngressByTimeframe": {
+    "1m": 44,
+    "5m": 44,
+    "15m": 44,
+    "30m": 44,
+    "1h": 44,
+    "4h": 44,
+    "1d": 44
+  },
+  "completeNaturalAnalyses": 2,
+  "incompleteAnalyses": [],
+  "checks": [
+    {
+      "traceId": "candle_1796583901674_by0aoz",
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "priceHistory": 250,
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null,
+          "configuration": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "priceHistory": null,
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null,
+          "configuration": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "priceHistory": null,
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true,
+          "configuration": {
+            "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+            "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+          }
+        }
+      },
+      "savedDecision": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "configuration": {
+          "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+          "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+        },
+        "lineSha256": "f32672d591b286bef002508123450e5ef2288fc6f06c28aeabfd1b8f47dc1697"
+      }
+    },
+    {
+      "traceId": "candle_1796583901706_mptpnp",
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "priceHistory": 250,
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null,
+          "configuration": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "priceHistory": null,
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null,
+          "configuration": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "priceHistory": null,
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true,
+          "configuration": {
+            "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+            "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+          }
+        }
+      },
+      "savedDecision": {
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "executionMode": "paper",
+        "configuration": {
+          "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+          "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013"
+        },
+        "lineSha256": "d5201d562362207bb20db8cff08fa1aa8e76269f27949f5e781ba116b43b5041"
+      }
+    }
+  ],
+  "observedFaults": {
+    "krakenNoDataReconnects": 0,
+    "dashboardHeartbeatTimeouts": 0,
+    "dashboardTraceBackpressureWarnings": 0,
+    "gapBackfillsCompleted": 0
+  },
+  "hydrationPublishSpanMs": 6015,
+  "runtimeAcceptance": "history_and_dashboard_transport_window_only",
+  "savedAutopsyCustody": {
+    "path": "private/matched-autopsy-rows.jsonl",
+    "rows": 4,
+    "sha256": "9ed4f6ecaf8cf748087763fffaa6cebf8a09701bc4dbedb8d55b16b648fc1e97"
+  },
+  "limits": "Fixed natural paper window. Counts prove requested history delivery and observed decision-input depth, not unique contiguous history, every strategy readiness, all timeframes entering, fills or profitability. No SMA200 value is emitted by the natural trace."
+}

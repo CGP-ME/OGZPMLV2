@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-06T19:07:28.059113+00:00",
+  "banks": [
+    {
+      "assetBank": "unified-patterns.paper.crypto.backup.json",
+      "priorPatternRecords": 10000,
+      "currentPatternRecords": 10000,
+      "priorOutcomeRecords": 303,
+      "priorOutcomeRecordsEqual": true,
+      "removedObservationOnlyRecords": 14,
+      "newRecords": 14,
+      "currentSha256": "754447bc1c5c3e75e30b0f392f2bb76b69141084b7c6e0ac03c6486b73bd8d28"
+    },
+    {
+      "assetBank": "unified-patterns.paper.stocks.backup.json",
+      "priorPatternRecords": 10000,
+      "currentPatternRecords": 10000,
+      "priorOutcomeRecords": 151,
+      "priorOutcomeRecordsEqual": true,
+      "removedObservationOnlyRecords": 0,
+      "newRecords": 0,
+      "currentSha256": "1adbbf79cd98d1fd6f5f7d44885c89e158cf5a543ab68af355f4afcc815f4d71"
+    },
+    {
+      "assetBank": "unified-patterns.paper.stocks.json",
+      "priorPatternRecords": 10000,
+      "currentPatternRecords": 10000,
+      "priorOutcomeRecords": 151,
+      "priorOutcomeRecordsEqual": true,
+      "removedObservationOnlyRecords": 0,
+      "newRecords": 0,
+      "currentSha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb"
+    },
+    {
+      "assetBank": "unified-patterns.paper.crypto.json",
+      "priorPatternRecords": 10000,
+      "currentPatternRecords": 10000,
+      "priorOutcomeRecords": 303,
+      "priorOutcomeRecordsEqual": true,
+      "removedObservationOnlyRecords": 4,
+      "newRecords": 4,
+      "currentSha256": "341a14e07c7b0cd2cfb18b760b6a54ce3003000159ffb7aca0f8893a788cf3dc"
+    }
+  ],
+  "limits": "Existing retention can rotate outcome-free observations. This is not a guarantee that every pattern record or every byte is unchanged."
+}

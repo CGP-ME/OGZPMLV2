@@ -1,0 +1,248 @@
+{
+  "sourceCommit": "fdfe7dcf8a1fb92187db310ec678c0b35bc64bba",
+  "activation": {
+    "authority": "Trey: you can restart the bot if you need to; repairs verified and pushed before activation",
+    "command": [
+      "pm2",
+      "restart",
+      "ecosystem.config.js",
+      "--only",
+      "ogz-prime-v2",
+      "--update-env"
+    ],
+    "startedAt": "2026-12-06T19:04:36.608899+00:00",
+    "completedAt": "2026-12-06T19:04:37.993111+00:00",
+    "returncode": 0,
+    "sourceCommit": "fdfe7dcf8a1fb92187db310ec678c0b35bc64bba",
+    "restartedServices": [
+      "ogz-prime-v2"
+    ],
+    "retainedPreflightPositions": 1,
+    "stdoutSha256": "2ecabcbb66d05d6c0d034f1e66ce0c3104710d8c59aa5f5657047fa6a0f95dd9"
+  },
+  "processChanges": [
+    {
+      "name": "ogz-supervisor",
+      "pidChanged": false,
+      "restartCountDelta": 0,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-websocket",
+      "pidChanged": false,
+      "restartCountDelta": 0,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-stripe",
+      "pidChanged": false,
+      "restartCountDelta": 0,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pidChanged": true,
+      "restartCountDelta": 1,
+      "canonicalLaunchEnvironmentMatches": true
+    }
+  ],
+  "capturedWindowEnd": "2026-12-06T19:05:33.065179+00:00",
+  "finalHealthCapture": "2026-12-06T19:07:26.094920+00:00",
+  "paperMode": "paper",
+  "sourceManifestCount": 854,
+  "sourceUnchangedAcrossActivation": true,
+  "configuration": {
+    "fingerprint": "06a0802f47ec58af72e0c75018823d6a682925cefc9a46a08fec872b440f485c",
+    "settingsHash": "30a6d0a7bc7ce92e9a68d1605e5aa155cafd774e9869c7facc3d2b7ed38e286d",
+    "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013",
+    "botPersistedDecisionAndRelayAgree": true
+  },
+  "savedPositions": 1,
+  "savedPositionImmutableFieldsUnchanged": true,
+  "priorCompletedPositionsUnchanged": 1764,
+  "sessionState": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "symbolHaltCount": 0,
+  "nativeIngressPerFrame": {
+    "1m": 44,
+    "5m": 44,
+    "15m": 44,
+    "30m": 44,
+    "1h": 44,
+    "4h": 44,
+    "1d": 44
+  },
+  "hydration": [
+    {
+      "traceId": "rest_hydration_1796583895984_ce7ssm",
+      "source": "boot_rest_hydration",
+      "hydrated": [
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796584500000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796583900000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796583900000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796585400000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796587200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796587200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796601600000
+        }
+      ],
+      "unavailable": [],
+      "recovered": [],
+      "recoveryPending": [],
+      "status": "ready",
+      "brokerId": "kraken",
+      "executionMode": "paper"
+    }
+  ],
+  "completeNaturalAnalyses": 2,
+  "incompleteNaturalAnalyses": [],
+  "traceCounts": {
+    "CANDLE_INGRESS": 308,
+    "CANDLE_NORMALIZED": 308,
+    "LAST_PRICE_INFLUENCE": 315,
+    "CANDLE_PROCESSOR_RECEIVED": 308,
+    "CANDLE_ACCEPTED": 2058,
+    "CANDLE_OBSERVATION_ONLY": 88,
+    "BOOT_REST_HYDRATION_CANDLE": 1750,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 2,
+    "ANALYSIS_START": 2,
+    "STRATEGY_DECISION": 2,
+    "DECISION_SKIP": 2,
+    "DECISION_AUTOPSY": 4,
+    "EXIT_ONLY_START": 2
+  },
+  "capturedAutopsyRows": 4,
+  "naturalCandlePatternCandidates": 0,
+  "diagnostics": {
+    "closureMessageInRestartWindow": "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped",
+    "newBotDashboardConnectionLogged": true,
+    "stderrBytesAddedAfterFirstCapture": {
+      "ogz-supervisor": 0,
+      "ogz-websocket": 0,
+      "ogz-stripe": 0,
+      "ogz-prime-v2": 0
+    },
+    "krakenNoDataReconnects": 0,
+    "dashboardHeartbeatTimeouts": 0,
+    "dashboardTraceBackpressureWarnings": 0,
+    "gapBackfillsCompleted": 0
+  },
+  "journal": {
+    "pathsRetained": 2953,
+    "missingPaths": 0,
+    "mutableReplayPrefixesChanged": 3,
+    "originalBodiesRetained": false
+  },
+  "bankPreservation": {
+    "checkedAt": "2026-12-06T19:07:28.059113+00:00",
+    "banks": [
+      {
+        "assetBank": "unified-patterns.paper.crypto.backup.json",
+        "priorPatternRecords": 10000,
+        "currentPatternRecords": 10000,
+        "priorOutcomeRecords": 303,
+        "priorOutcomeRecordsEqual": true,
+        "removedObservationOnlyRecords": 14,
+        "newRecords": 14,
+        "currentSha256": "754447bc1c5c3e75e30b0f392f2bb76b69141084b7c6e0ac03c6486b73bd8d28"
+      },
+      {
+        "assetBank": "unified-patterns.paper.stocks.backup.json",
+        "priorPatternRecords": 10000,
+        "currentPatternRecords": 10000,
+        "priorOutcomeRecords": 151,
+        "priorOutcomeRecordsEqual": true,
+        "removedObservationOnlyRecords": 0,
+        "newRecords": 0,
+        "currentSha256": "1adbbf79cd98d1fd6f5f7d44885c89e158cf5a543ab68af355f4afcc815f4d71"
+      },
+      {
+        "assetBank": "unified-patterns.paper.stocks.json",
+        "priorPatternRecords": 10000,
+        "currentPatternRecords": 10000,
+        "priorOutcomeRecords": 151,
+        "priorOutcomeRecordsEqual": true,
+        "removedObservationOnlyRecords": 0,
+        "newRecords": 0,
+        "currentSha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb"
+      },
+      {
+        "assetBank": "unified-patterns.paper.crypto.json",
+        "priorPatternRecords": 10000,
+        "currentPatternRecords": 10000,
+        "priorOutcomeRecords": 303,
+        "priorOutcomeRecordsEqual": true,
+        "removedObservationOnlyRecords": 4,
+        "newRecords": 4,
+        "currentSha256": "341a14e07c7b0cd2cfb18b760b6a54ce3003000159ffb7aca0f8893a788cf3dc"
+      }
+    ],
+    "limits": "Existing retention can rotate outcome-free observations. This is not a guarantee that every pattern record or every byte is unchanged."
+  },
+  "limits": [
+    "Fixed paper window; no forced entry, fill, profitability or browser-rendering proof.",
+    "No CandlePattern candidate occurred in the captured natural decisions; the defect reproduction and correction are proved by the independent-reviewed isolated production-method runs.",
+    "No claim of byte-for-byte preservation for mutable replay files or every pattern observation.",
+    "Learned-direction and feature-layout defects remain open."
+  ],
+  "artifactSha256": {
+    "before-boundary.json": "137f86f1218cde1f259c8060d5abc65310de07de0346053bf2fccf52fbcb3b06",
+    "after-boundary.json": "127f3080d12e47201f1143dbd12e92c17a23765373f7da22fe46d6e6a3fa1c49",
+    "final-boundary.json": "95839bb3f566d5c1b7893e71f5caf7bca1327898d7fc29d82ad363ae4c0ae107",
+    "runtime-verification.json": "44b2511464eb068593dd1ccaca8955fcf7f61874fc1c604998e1f79780a4d60f",
+    "log-windows.json": "4f82f8264ff1cfe0b53ae3b8963eb020e9ceeeba6ef52b8da7a35aad1b537213",
+    "bank-preservation.json": "05e19509b8044be2d15de1b4236a3b26f688fed4be95284917448daeb68f3e0d"
+  }
+}

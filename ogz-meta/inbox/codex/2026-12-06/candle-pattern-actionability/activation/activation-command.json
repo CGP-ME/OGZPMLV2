@@ -1,0 +1,20 @@
+{
+  "authority": "Trey: you can restart the bot if you need to; repairs verified and pushed before activation",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-06T19:04:36.608899+00:00",
+  "completedAt": "2026-12-06T19:04:37.993111+00:00",
+  "returncode": 0,
+  "sourceCommit": "fdfe7dcf8a1fb92187db310ec678c0b35bc64bba",
+  "restartedServices": [
+    "ogz-prime-v2"
+  ],
+  "retainedPreflightPositions": 1,
+  "stdoutSha256": "2ecabcbb66d05d6c0d034f1e66ce0c3104710d8c59aa5f5657047fa6a0f95dd9"
+}
