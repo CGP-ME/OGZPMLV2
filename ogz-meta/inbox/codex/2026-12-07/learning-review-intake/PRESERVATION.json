@@ -1,0 +1,11 @@
+{
+  "head": "b404be29886f6eac435555253b6d4b2f89f834bf",
+  "eligibleSourceFiles": 854,
+  "sourceFilesChanged": [],
+  "inheritedFilesChanged": [],
+  "receivedReportSha256": "26df1969171ceecd9d28b6095687d76b0cfb81978c14406fc1006fc8809eb44f",
+  "receivedReportSource": "User attachment 2d5a7ed9-25c5-423d-a943-ac8006e60638; original privately retained",
+  "diagnosticLogSha256": "20a54f0e76ce408530f08e57d4d097d062366b0e78fad27d1b08bd2127526c87",
+  "diagnosticExitCode": 0,
+  "scope": "Before evidence/changelog delivery; no production/config/runtime/bank/position changes by this investigation."
+}
