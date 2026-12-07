@@ -431,19 +431,19 @@ function firstFiniteNumber(...values) {
 
 function firstFeatureVector(result, ctx) {
   const candidates = [
-    { source: 'signalData.features', value: result?.signalData?.features },
-    { source: 'result.features', value: result?.features },
+    { source: 'signalData.features', value: result?.signalData?.features, featureSchema: result?.signalData?.featureSchema },
+    { source: 'result.features', value: result?.features, featureSchema: result?.featureSchema },
   ];
 
   if (Array.isArray(ctx?.patterns)) {
     ctx.patterns.forEach((pattern, index) => {
-      candidates.push({ source: `patterns[${index}].features`, value: pattern?.features });
+      candidates.push({ source: `patterns[${index}].features`, value: pattern?.features, featureSchema: pattern?.featureSchema });
     });
   }
 
   for (const candidate of candidates) {
     if (Array.isArray(candidate.value) && candidate.value.length > 0) {
-      return { source: candidate.source, features: candidate.value };
+      return { source: candidate.source, features: candidate.value, featureSchema: candidate.featureSchema };
     }
   }
 
@@ -474,7 +474,9 @@ function buildLearningSnapshot(result, ctx) {
   }
 
   try {
-    const learned = memory.getConfidence(featureVector.features, ctx.extras?.patternScope || {});
+    const learned = memory.getConfidence(featureVector.features, {
+      ...ctx.extras?.patternScope, featureSchema: featureVector.featureSchema,
+    });
     const stats = learned?.stats || null;
     const wins = firstFiniteNumber(stats?.wins, stats?.successCount);
     const losses = firstFiniteNumber(stats?.losses, stats?.failureCount);
@@ -487,6 +489,7 @@ function buildLearningSnapshot(result, ctx) {
       applied: false,
       decisionImpact: 'none_shadow_only',
       featureSource: featureVector.source,
+      featureSchema: featureVector.featureSchema ?? null,
       source: learned?.source || 'unknown',
       status: learned?.status || stats?.status || 'unknown',
       confidence: firstFiniteNumber(learned?.confidence),

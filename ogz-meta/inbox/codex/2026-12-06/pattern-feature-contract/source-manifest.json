@@ -1,0 +1,76 @@
+{
+  "base": "70132342f696316874e1b9d3be94558d140703ef",
+  "reviewTree": "6b45f34016bf4404c103b5311e0b75e2710bea52",
+  "verifiedSourceFilesPerIsolatedRun": 854,
+  "changedSources": [
+    {
+      "path": "config/settings.json",
+      "baseSha256": "0b62284fd305bd3df673924200d12a95bc125dec5fd9c955b595080f54afb3bd",
+      "candidateSha256": "4b40ea6d7eaf7d1516dd74d37b94cd083b677b6ff5bffc777725757d25008351",
+      "workingSha256": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "baseSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "candidateSha256": "7c578eb3ff27885eb29eeb1044a58477465bf7eee393415c1553f873ec422533",
+      "workingSha256": "7c578eb3ff27885eb29eeb1044a58477465bf7eee393415c1553f873ec422533"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "baseSha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "candidateSha256": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8",
+      "workingSha256": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseSha256": "c76c8235ebfae4c2699afbc568a5b1a0534fafc3963179f751f5e22315a4ea6a",
+      "candidateSha256": "d7e31436266a0ebaea9d0ef4cf695eaf0f45c773153d2339423bf7fe2944709b",
+      "workingSha256": "30552dc41873527f38b5aa0e6f2346f3886e9b528e00b6ecab8afe75df93c66e"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "baseSha256": "3afc9998b4a4cc167598b87f94b879361d4b5f12d992d8a8d2a56a1121f53e0c",
+      "candidateSha256": "66499c4140b7bb9d8f03e8c41c449db32351e728312ea6f2077859e9aa56f5fd",
+      "workingSha256": "66499c4140b7bb9d8f03e8c41c449db32351e728312ea6f2077859e9aa56f5fd"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "baseSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "candidateSha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "workingSha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "baseSha256": "33d0f63e8e606eff2f49c36d11fc9773ec2ba5f4bfd12c3b1d1dbac31cd18e41",
+      "candidateSha256": "f8014ec8e895670454d5287f42b947c9eb9d1e032526014d373390cebe6e4166",
+      "workingSha256": "f8014ec8e895670454d5287f42b947c9eb9d1e032526014d373390cebe6e4166"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "baseSha256": "2d43b0edb4af894f7b3c02162d28218387787d5740782f21ee2a2d75aec92fc3",
+      "candidateSha256": "8b2b44cd3386f3ea06c466a31a8d6220f8e8f50e9e1ffa901ea8207549b42ffe",
+      "workingSha256": "8b2b44cd3386f3ea06c466a31a8d6220f8e8f50e9e1ffa901ea8207549b42ffe"
+    },
+    {
+      "path": "core/trai_core.js",
+      "baseSha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "candidateSha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "workingSha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseSha256": "a0aaee7a821fbf8e4ec9efb6c814bf26e6cdf92cb0aaa4be110d4f8afecfe306",
+      "candidateSha256": "4d3a9890c40010d9561bff499c1c0ea6e0cd11fb628ac078c29d9c7374bab7e6",
+      "workingSha256": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "baseSha256": "6ecfb5ebee85c44c16e20252c04572ebcc57435a37cb8a93d51e9977a9fbbe8b",
+      "candidateSha256": "084c7609e688b661a6e3b4b9e7868bb7ad3cf4cb896e71910d6d40e20f3e9758",
+      "workingSha256": "084c7609e688b661a6e3b4b9e7868bb7ad3cf4cb896e71910d6d40e20f3e9758"
+    }
+  ],
+  "authorFixtureSha256": "594da0e575c2f05ee4b503afb4f6912704d07cc2e537f39db87abd123e577cbe",
+  "reproductionFixtureSha256": "f3dc73f70ede63250fd66c603814884725b18f037656f45bacd304a098dc40cb",
+  "privatePayloads": "Local source overlays under fixtures/base-source.cjs and fixtures/candidate-source.cjs are not publication artifacts."
+}

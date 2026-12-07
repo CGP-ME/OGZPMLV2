@@ -475,44 +475,6 @@ class TRAIDecisionModule extends EventEmitter {
     return analysis;
   }
 
-  _firstFiniteNumber(...values) {
-    for (const value of values) {
-      if (Number.isFinite(value)) {
-        return value;
-      }
-    }
-    return null;
-  }
-
-  _extractPatternMemoryFeatures(context = {}) {
-    const ind = context.indicators || {};
-    const rsi = this._firstFiniteNumber(ind.rsi);
-    const macd = this._firstFiniteNumber(
-      ind.macd?.macd,
-      ind.macd?.value,
-      typeof ind.macd === 'number' ? ind.macd : null
-    );
-    const macdSignal = this._firstFiniteNumber(
-      ind.macd?.signal,
-      ind.macd?.signalLine,
-      ind.macdSignal,
-      ind.signal
-    );
-    const bbWidth = this._firstFiniteNumber(
-      ind.bbWidth,
-      ind.bb?.bandwidth,
-      ind.bb?.width,
-      ind.bollinger?.bandwidth
-    );
-    const volatility = this._firstFiniteNumber(context.volatility);
-    if (!Number.isFinite(rsi) || !Number.isFinite(macd) || !Number.isFinite(macdSignal) ||
-        !Number.isFinite(bbWidth) || !Number.isFinite(volatility) || context.trend == null) {
-      return null;
-    }
-    const trendNum = ['up', 'uptrend'].includes(context.trend) ? 1 : ['down', 'downtrend'].includes(context.trend) ? -1 : 0;
-    return [rsi / 100, macd - macdSignal, trendNum, bbWidth, volatility, 0.5, 0, 0, 0];
-  }
-  
   /**
    * Calculate TRAI's independent confidence score
    */
@@ -527,12 +489,14 @@ class TRAIDecisionModule extends EventEmitter {
     // CHANGE 2026-03-18: Direct call to UnifiedPatternMemory instead of traiCore
     console.log('[TRAI-CALC-3] Checking UnifiedPatternMemory');
     try {
-      const features = this._extractPatternMemoryFeatures(context);
-      if (!features) {
-        console.warn('[TRAI-CALC-4] Pattern memory lookup skipped: incomplete indicator context');
+      const featureRecord = context.featureRecord;
+      if (!featureRecord?.available) {
+        console.warn(`[TRAI-CALC-4] Pattern memory lookup skipped: ${featureRecord?.reason || 'missing_feature_record'}`);
       } else {
         console.log('[TRAI-CALC-4] Extracted features, calling getConfidence');
-        const learnedPattern = getUnifiedPatternMemory().getConfidence(features, context);
+        const learnedPattern = getUnifiedPatternMemory().getConfidence(featureRecord.features, {
+          ...context, featureSchema: featureRecord.featureSchema,
+        });
         console.log(`[TRAI-CALC-5] learnedPattern result: ${learnedPattern ? JSON.stringify(learnedPattern) : 'null'}`);
 
         if (learnedPattern) {

@@ -1356,7 +1356,7 @@ class TradingLoop {
     }
 
     // ─── GATHER DATA ───
-    const { indicators, patterns, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure } = this._gatherData(price, symCtx, symbol, marketData, analysisTimeframe, decisionInput);
+    const { indicators, patterns, featureRecord, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure } = this._gatherData(price, symCtx, symbol, marketData, analysisTimeframe, decisionInput);
     const patternScope = this._patternScope(symbol, analysisTimeframe);
 
     // ─── RUN ORCHESTRATOR ───
@@ -1473,7 +1473,7 @@ class TradingLoop {
     }
 
     // ─── TRAI (async observer, non-blocking) ───
-    this._runTRAI(finalDirection, orchResult, indicators, patterns, regime, price, symbol, marketData, analysisTimeframe);
+    this._runTRAI(finalDirection, orchResult, indicators, patterns, regime, price, symbol, marketData, analysisTimeframe, featureRecord);
 
     // ═══════════════════════════════════════════════════════════════
     // DECISION ENGINE — Direction agnostic
@@ -1974,13 +1974,9 @@ class TradingLoop {
 
     // Patterns
     const patternScope = this._patternScope(symbol, timeframe);
+    const featureRecord = FeatureExtractor.extract({ indicators, candles: priceHistory });
     const memoryPatterns = this.ctx.patternChecker.analyzePatterns({
-      candles: priceHistory,
-      trend: indicators.trend,
-      macd: indicators.macd,
-      macdSignal: indicators.macdSignal,
-      rsi: indicators.rsi,
-      volume: marketData?.volume ?? null,
+      featureRecord,
       ...patternScope
     });
     // 2026-05-04: Re-enabled per Wolf strategy-resurrection spec.
@@ -1995,7 +1991,14 @@ class TradingLoop {
       volume: marketData?.volume ?? null
     });
     const minPatternConf = ConfigLoader.get('confidence.candlePatternMinConfidence');
-    const candlePatterns = rawCandlePatterns.filter(p => (p.confidence ?? 0) >= minPatternConf);
+    const candlePatterns = rawCandlePatterns
+      .filter(p => (p.confidence ?? 0) >= minPatternConf)
+      .map(pattern => ({
+        ...pattern,
+        features: featureRecord.features,
+        featureSchema: featureRecord.featureSchema,
+        featureDefinition: featureRecord.featureDefinition,
+      }));
     const patterns = [...candlePatterns, ...memoryPatterns];
 
     // Record patterns for learning (skip in backtest/replay modes)
@@ -2023,9 +2026,6 @@ class TradingLoop {
         if (!signature) {
           return;
         }
-        if (!Array.isArray(pattern.features)) {
-          pattern.features = FeatureExtractor.extractArray({ indicators, candles: priceHistory });
-        }
         let observed = null;
         if (canRecordPatternObservations && Array.isArray(pattern.features) && pattern.features.length > 0) {
           observed = this.ctx.patternChecker.memory.recordObservation(pattern.features, {
@@ -2033,12 +2033,14 @@ class TradingLoop {
             strategy: pattern.name || pattern.type,
             price,
             ...patternScope,
+            featureSchema: pattern.featureSchema,
+            featureDefinition: pattern.featureDefinition,
           });
           if (observed) recordedObservations++;
         }
         if (Array.isArray(pattern.features) && pattern.features.length > 0) {
           const stats = canReadPatternStats
-            ? this.ctx.patternChecker.memory.getPatternStats(pattern.features, patternScope)
+            ? this.ctx.patternChecker.memory.getPatternStats(pattern.features, { ...patternScope, featureSchema: pattern.featureSchema })
             : null;
           if (canReadPatternStats && observed && !stats) {
             throw new Error(`[PATTERN][OBSERVE] memory recorded ${observed} but getPatternStats returned no stats`);
@@ -2096,7 +2098,7 @@ class TradingLoop {
       }
     }
 
-    return { indicators, patterns, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure };
+    return { indicators, patterns, featureRecord, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure };
   }
 
   _nearestStructure(price, nearestFibLevel = null, sr = null) {
@@ -2137,7 +2139,7 @@ class TradingLoop {
   // TRAI — async observer, non-blocking
   // ═══════════════════════════════════════════════════════════════
 
-  _runTRAI(direction, orchResult, indicators, patterns, regime, price, symbol, marketData = null, timeframe) {
+  _runTRAI(direction, orchResult, indicators, patterns, regime, price, symbol, marketData = null, timeframe, featureRecord) {
     if (!this.ctx.trai) return;
 
     try {
@@ -2145,7 +2147,7 @@ class TradingLoop {
       const traiPositionSize = stateManager.get('balance') * ConfigLoader.get('positionSizing.basePositionSize');
       this.ctx.trai.processDecision(
         { action: direction.toUpperCase(), confidence: orchResult.confidence, patterns, indicators, price, timestamp: Date.now(), ...patternScope },
-        { volatility: indicators.volatility, trend: indicators.trend, volume: marketData?.volume ?? null, regime: regime.currentRegime ?? 'unknown', indicators, positionSize: traiPositionSize, currentPosition: stateManager.get('position'), ...patternScope }
+        { volatility: indicators.volatility, trend: indicators.trend, volume: marketData?.volume ?? null, regime: regime.currentRegime ?? 'unknown', indicators, featureRecord, positionSize: traiPositionSize, currentPosition: stateManager.get('position'), ...patternScope }
       ).then(d => { if (d?.id) this.ctx._lastTraiDecision = d; })
        .catch(err => console.warn('[TRAI] Error:', err.message));
     } catch (e) {

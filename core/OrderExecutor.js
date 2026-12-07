@@ -522,9 +522,13 @@ class OrderExecutor {
     return [...features];
   }
 
-  _entryPatternFeaturesForTrai(trade) {
+  _entryPatternRecordForTrai(trade) {
     const pattern = this._firstPatternWithOutcomeFeatures(trade);
-    return pattern ? [...pattern.features] : null;
+    return {
+      features: pattern ? [...pattern.features] : null,
+      featureSchema: pattern?.featureSchema ?? null,
+      featureDefinition: pattern?.featureDefinition ?? null,
+    };
   }
 
   _resolveStoredSizeUsd(trade, label) {
@@ -2126,6 +2130,8 @@ class OrderExecutor {
     }
 
     const recorded = this.ctx.patternChecker.recordPatternResult(pattern.features, {
+      featureSchema: pattern.featureSchema,
+      featureDefinition: pattern.featureDefinition,
       outcomeStatus: 'complete',
       tradeId: completedTrade.tradeId,
       direction: completedTrade.direction,
@@ -4001,6 +4007,8 @@ class OrderExecutor {
             name: p.name || p.type,
             signature: p.signature || p.id || `${p.name || p.type}_${Date.now()}`,
             confidence: p.confidence || 0,
+            featureSchema: p.featureSchema,
+            featureDefinition: p.featureDefinition,
             features: this._normalizePatternFeatureVector(p.features) || []  // CRITICAL: Required for pattern learning!
           })) || [],
           indicators: {
@@ -5174,7 +5182,7 @@ class OrderExecutor {
             // recordTradeOutcome() takes ONE arg. extractPattern() needs .indicators and .trend
             if (this.ctx.trai && this.pendingTraiDecisions?.has(buyTrade.orderId)) {
               const traiDecisionData = this.pendingTraiDecisions.get(buyTrade.orderId);
-              const traiEntryFeatures = this._entryPatternFeaturesForTrai(buyTrade);
+              const traiEntryRecord = this._entryPatternRecordForTrai(buyTrade);
               const traiRecorded = this.ctx.trai.recordTradeOutcome({
                 tradeId: buyTrade.orderId,
                 decisionId: traiDecisionData.decisionId,
@@ -5191,11 +5199,11 @@ class OrderExecutor {
                 profitLoss: profitLoss,
                 profitLossPercent: pnl,
                 holdDuration: holdDuration,
-                features: traiEntryFeatures,
+                ...traiEntryRecord,
                 entry: {
                   price: buyTrade.entryPrice || buyTrade.price,
                   timestamp: buyTrade.entryTime,
-                  features: traiEntryFeatures,
+                  ...traiEntryRecord,
                   indicators: traiLearningIndicators,
                   trend: traiLearningTrend,
                   volatility: traiLearningVolatility
@@ -5705,7 +5713,7 @@ class OrderExecutor {
               shortTrade.entryIndicators?.volatility,
               shortTrade.indicators?.volatility
             );
-            const traiEntryFeatures = this._entryPatternFeaturesForTrai(shortTrade);
+            const traiEntryRecord = this._entryPatternRecordForTrai(shortTrade);
             const traiRecorded = this.ctx.trai.recordTradeOutcome({
               tradeId: shortTrade.orderId,
               decisionId: traiDecisionData.decisionId,
@@ -5722,11 +5730,11 @@ class OrderExecutor {
               profitLoss: profitLoss,
               profitLossPercent: pnl,
               holdDuration: holdDuration,
-              features: traiEntryFeatures,
+              ...traiEntryRecord,
               entry: {
                 price: shortTrade.entryPrice || shortTrade.price,
                 timestamp: shortTrade.entryTime,
-                features: traiEntryFeatures,
+                ...traiEntryRecord,
                 indicators: traiLearningIndicators,
                 trend: traiLearningTrend,
                 volatility: traiLearningVolatility

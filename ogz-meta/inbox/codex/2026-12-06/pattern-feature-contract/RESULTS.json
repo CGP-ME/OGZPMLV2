@@ -1,0 +1,961 @@
+{
+  "sourceIdentity": {
+    "tree": "6b45f34016bf4404c103b5311e0b75e2710bea52",
+    "verifiedPaths": 854
+  },
+  "observations": [
+    {
+      "name": "unclassified-history-preserved-and-excluded",
+      "records": 1,
+      "outcomes": 20
+    },
+    {
+      "name": "different-definition-cannot-match-identical-numbers",
+      "outcomes": 20
+    },
+    {
+      "name": "production-intake-shares-one-measurement",
+      "patterns": [
+        {
+          "name": "hammer",
+          "confidence": 0.853846153846153,
+          "direction": "buy",
+          "description": "Hammer at $97.60 \u2014 lower wick 4.0x body",
+          "features": [
+            0.35,
+            0.15,
+            0.20491803278688528,
+            0.25,
+            0.5042812077512393,
+            0.19230769230767758,
+            0.4959033183121665,
+            0.4999,
+            0.5
+          ],
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "featureDefinition": {
+            "version": "ogz-normalized-features-v1",
+            "labels": [
+              "rsiNormalized",
+              "trendStrength",
+              "volatilityLevel",
+              "bbPosition",
+              "volumeProfile",
+              "priceAction",
+              "structureType",
+              "momentumScore",
+              "directionBias"
+            ],
+            "normalization": {
+              "volumeMinimumCandles": 10,
+              "volumeLookback": 20,
+              "volumeRatioCeiling": 2,
+              "volatilityPercentCeiling": 5,
+              "changeMultiplier": 10,
+              "macdDeltaRange": 1000,
+              "trendBullishValue": 0.85,
+              "trendBearishValue": 0.15,
+              "neutralValue": 0.5,
+              "longDirectionValue": 0.75,
+              "shortDirectionValue": 0.25
+            }
+          },
+          "sampleCount": 1,
+          "samples": 1,
+          "maturity": "New",
+          "isNew": true
+        },
+        {
+          "name": "Learning Pattern",
+          "confidence": 0,
+          "direction": "hold",
+          "signature": "[0.35,0.15,0.2,0.25,0.5,0.2,0.5,0.5,0.5]",
+          "features": [
+            0.35,
+            0.15,
+            0.20491803278688528,
+            0.25,
+            0.5042812077512393,
+            0.19230769230767758,
+            0.4959033183121665,
+            0.4999,
+            0.5
+          ],
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "featureDefinition": {
+            "version": "ogz-normalized-features-v1",
+            "labels": [
+              "rsiNormalized",
+              "trendStrength",
+              "volatilityLevel",
+              "bbPosition",
+              "volumeProfile",
+              "priceAction",
+              "structureType",
+              "momentumScore",
+              "directionBias"
+            ],
+            "normalization": {
+              "volumeMinimumCandles": 10,
+              "volumeLookback": 20,
+              "volumeRatioCeiling": 2,
+              "volatilityPercentCeiling": 5,
+              "changeMultiplier": 10,
+              "macdDeltaRange": 1000,
+              "trendBullishValue": 0.85,
+              "trendBearishValue": 0.15,
+              "neutralValue": 0.5,
+              "longDirectionValue": 0.75,
+              "shortDirectionValue": 0.25
+            }
+          },
+          "quality": 0.3,
+          "isNew": false,
+          "reason": "Unknown pattern",
+          "sampleCount": 2,
+          "samples": 2,
+          "maturity": "Forming"
+        }
+      ],
+      "readback": {
+        "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+        "timesSeen": 2,
+        "wins": 0,
+        "losses": 0,
+        "totalPnL": 0,
+        "results": [],
+        "firstSeen": 1796603953990,
+        "lastSeen": 1796603953992
+      }
+    },
+    {
+      "name": "completed-position-exact-fuzzy-and-scope",
+      "exact": {
+        "confidence": 1,
+        "source": "learned_success",
+        "status": "promoted",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-feature-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-feature-account:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 2,
+          "status": "promoted",
+          "firstSeen": 1796603953990,
+          "lastSeen": 1796603953992,
+          "age": 13
+        }
+      },
+      "fuzzy": {
+        "confidence": 0.997386466158329,
+        "source": "dtw_success",
+        "status": "promoted",
+        "similarity": 0.9947729323166581,
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-feature-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-feature-account:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 2,
+          "status": "promoted",
+          "firstSeen": 1796603953990,
+          "lastSeen": 1796603953992,
+          "age": 14
+        }
+      }
+    },
+    {
+      "name": "trai-query-and-outcome-retain-definition",
+      "learnedConfidence": 1,
+      "traiRecord": {
+        "features": [
+          0.35,
+          0.15,
+          0.20491803278688528,
+          0.25,
+          0.5042812077512393,
+          0.19230769230767758,
+          0.4959033183121665,
+          0.4999,
+          0.5
+        ],
+        "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+        "featureDefinition": {
+          "version": "ogz-normalized-features-v1",
+          "labels": [
+            "rsiNormalized",
+            "trendStrength",
+            "volatilityLevel",
+            "bbPosition",
+            "volumeProfile",
+            "priceAction",
+            "structureType",
+            "momentumScore",
+            "directionBias"
+          ],
+          "normalization": {
+            "volumeMinimumCandles": 10,
+            "volumeLookback": 20,
+            "volumeRatioCeiling": 2,
+            "volatilityPercentCeiling": 5,
+            "changeMultiplier": 10,
+            "macdDeltaRange": 1000,
+            "trendBullishValue": 0.85,
+            "trendBearishValue": 0.15,
+            "neutralValue": 0.5,
+            "longDirectionValue": 0.75,
+            "shortDirectionValue": 0.25
+          }
+        }
+      }
+    },
+    {
+      "name": "orchestrator-shadow-receipt",
+      "selection": {
+        "action": "BUY",
+        "direction": "buy",
+        "confidence": 85.3846153846153,
+        "winnerStrategy": "CandlePattern",
+        "timeframe": "1m",
+        "marketCondition": "unknown",
+        "exitContract": {
+          "stopLossPercent": -0.8,
+          "takeProfitPercent": 1,
+          "trailingStopPercent": 0.5,
+          "trailingActivation": 0.7,
+          "maxHoldTimeMinutes": 150,
+          "useStructuralExits": false,
+          "minConfidence": null,
+          "atrMinPercent": null,
+          "stopType": "percent",
+          "trailType": "percent",
+          "tpMode": "percent",
+          "maxHoldMode": "minutes",
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "invalidationConditions": [
+            "pattern_invalidated"
+          ],
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": false,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.007,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          },
+          "strategyName": "CandlePattern",
+          "atrStopMult": null,
+          "tpAtrMultiple": null,
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "timeframe": "1m",
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": null,
+          "maxConcurrentEntries": 1,
+          "scaleIn": {
+            "enabled": false,
+            "maxAdds": 0,
+            "addTriggerClass": "none",
+            "requireProfitConfirmation": true,
+            "aggregateRiskCap": 1,
+            "addSizingLadder": []
+          },
+          "createdAt": 1796603954037,
+          "signalConfidence": 0.853846153846153
+        },
+        "sizingMultiplier": 1,
+        "confluence": {
+          "count": 1,
+          "strategies": [
+            "CandlePattern"
+          ],
+          "opposing": []
+        },
+        "mtfConfluenceSnapshot": {
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "available": false,
+          "unavailableReason": "unavailable",
+          "direction": "neutral",
+          "confluenceScore": null,
+          "confidence": null,
+          "readyTimeframes": [],
+          "totalTimeframes": null,
+          "shouldTrade": null,
+          "overallBias": null
+        },
+        "entryTriggerClass": null,
+        "allResults": [
+          {
+            "direction": "buy",
+            "confidence": 0.853846153846153,
+            "reason": "Pattern: hammer (85%)",
+            "signalData": {
+              "name": "hammer",
+              "confidence": 0.853846153846153,
+              "direction": "buy",
+              "description": "Hammer at $97.60 \u2014 lower wick 4.0x body",
+              "features": [
+                0.35,
+                0.15,
+                0.20491803278688528,
+                0.25,
+                0.5042812077512393,
+                0.19230769230767758,
+                0.4959033183121665,
+                0.4999,
+                0.5
+              ],
+              "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "featureDefinition": {
+                "version": "ogz-normalized-features-v1",
+                "labels": [
+                  "rsiNormalized",
+                  "trendStrength",
+                  "volatilityLevel",
+                  "bbPosition",
+                  "volumeProfile",
+                  "priceAction",
+                  "structureType",
+                  "momentumScore",
+                  "directionBias"
+                ],
+                "normalization": {
+                  "volumeMinimumCandles": 10,
+                  "volumeLookback": 20,
+                  "volumeRatioCeiling": 2,
+                  "volatilityPercentCeiling": 5,
+                  "changeMultiplier": 10,
+                  "macdDeltaRange": 1000,
+                  "trendBullishValue": 0.85,
+                  "trendBearishValue": 0.15,
+                  "neutralValue": 0.5,
+                  "longDirectionValue": 0.75,
+                  "shortDirectionValue": 0.25
+                }
+              },
+              "sampleCount": 1,
+              "samples": 1,
+              "maturity": "New",
+              "isNew": true
+            },
+            "strategyName": "CandlePattern",
+            "timeframe": "1m",
+            "decisionAttribution": {
+              "strategyName": "CandlePattern",
+              "baseConfidence": 0.853846153846153,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.853846153846153,
+                "final": 0.853846153846153
+              },
+              "finalConfidence": 0.853846153846153,
+              "publicConfidence": 0.853846153846153,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.853846153846153,
+                  "score": 0.853846153846153
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.0245901639344264,
+                  "threshold": 0.4,
+                  "thresholdSource": "global",
+                  "timeframe": "1m",
+                  "passed": true
+                }
+              ]
+            },
+            "learningSnapshot": {
+              "mode": "shadow",
+              "applied": false,
+              "decisionImpact": "none_shadow_only",
+              "featureSource": "signalData.features",
+              "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "source": "learned_success",
+              "status": "promoted",
+              "confidence": 1,
+              "wins": 21,
+              "losses": 0,
+              "sampleCount": 21,
+              "modifier": null
+            },
+            "rejected": false,
+            "rejectReason": null
+          }
+        ],
+        "filteredResults": [],
+        "unavailableStrategies": [],
+        "reasons": [
+          "Winner: CandlePattern 1m (85%) \u2014 Pattern: hammer (85%)",
+          "Confluence: 1 strategies agree on BUY",
+          "Sizing: 1x base position"
+        ],
+        "signalBreakdown": {
+          "winnerStrategy": "CandlePattern",
+          "timeframe": "1m",
+          "winnerConfidence": 0.853846153846153,
+          "confluenceCount": 1,
+          "sizingMultiplier": 1,
+          "unavailableStrategies": [],
+          "signals": [
+            {
+              "name": "CandlePattern",
+              "direction": "buy",
+              "timeframe": "1m",
+              "confidence": 0.853846153846153,
+              "reason": "Pattern: hammer (85%)",
+              "decisionAttribution": {
+                "strategyName": "CandlePattern",
+                "baseConfidence": 0.853846153846153,
+                "confidenceScale": "0..1",
+                "selectionScore": {
+                  "scale": "nonnegative_selector",
+                  "initial": 0.853846153846153,
+                  "final": 0.853846153846153
+                },
+                "finalConfidence": 0.853846153846153,
+                "publicConfidence": 0.853846153846153,
+                "contributors": [
+                  {
+                    "name": "strategy_signal",
+                    "type": "base",
+                    "confidence": 0.853846153846153,
+                    "score": 0.853846153846153
+                  },
+                  {
+                    "name": "atr_pre_entry_filter",
+                    "type": "gate",
+                    "atrPercent": 1.0245901639344264,
+                    "threshold": 0.4,
+                    "thresholdSource": "global",
+                    "timeframe": "1m",
+                    "passed": true
+                  }
+                ]
+              },
+              "signalBasis": null,
+              "crossoverCount": null
+            }
+          ]
+        }
+      },
+      "selected": {
+        "action": "BUY",
+        "direction": "buy",
+        "confidence": 100,
+        "winnerStrategy": "CandlePattern",
+        "timeframe": "1m",
+        "marketCondition": "unknown",
+        "exitContract": {
+          "stopLossPercent": -0.8,
+          "takeProfitPercent": 1,
+          "trailingStopPercent": 0.5,
+          "trailingActivation": 0.7,
+          "maxHoldTimeMinutes": 150,
+          "useStructuralExits": false,
+          "minConfidence": null,
+          "atrMinPercent": null,
+          "stopType": "percent",
+          "trailType": "percent",
+          "tpMode": "percent",
+          "maxHoldMode": "minutes",
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "invalidationConditions": [
+            "pattern_invalidated"
+          ],
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": false,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.007,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          },
+          "strategyName": "CandlePattern",
+          "atrStopMult": null,
+          "tpAtrMultiple": null,
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "timeframe": "1m",
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": null,
+          "maxConcurrentEntries": 1,
+          "scaleIn": {
+            "enabled": false,
+            "maxAdds": 0,
+            "addTriggerClass": "none",
+            "requireProfitConfirmation": true,
+            "aggregateRiskCap": 1,
+            "addSizingLadder": []
+          },
+          "createdAt": 1796603954041,
+          "signalConfidence": 1
+        },
+        "sizingMultiplier": 1,
+        "confluence": {
+          "count": 1,
+          "strategies": [
+            "CandlePattern"
+          ],
+          "opposing": []
+        },
+        "mtfConfluenceSnapshot": {
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "available": false,
+          "unavailableReason": "unavailable",
+          "direction": "neutral",
+          "confluenceScore": null,
+          "confidence": null,
+          "readyTimeframes": [],
+          "totalTimeframes": null,
+          "shouldTrade": null,
+          "overallBias": null
+        },
+        "entryTriggerClass": null,
+        "allResults": [
+          {
+            "direction": "buy",
+            "confidence": 1,
+            "reason": "Pattern: DTW_MATCH (100%)",
+            "signalData": {
+              "name": "DTW_MATCH",
+              "confidence": 1,
+              "direction": "buy",
+              "signature": "[0.35,0.15,0.2,0.25,0.5,0.2,0.5,0.5,0.5]",
+              "features": [
+                0.35,
+                0.15,
+                0.20491803278688528,
+                0.25,
+                0.5042812077512393,
+                0.19230769230767758,
+                0.4959033183121665,
+                0.4999,
+                0.5
+              ],
+              "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "featureDefinition": {
+                "version": "ogz-normalized-features-v1",
+                "labels": [
+                  "rsiNormalized",
+                  "trendStrength",
+                  "volatilityLevel",
+                  "bbPosition",
+                  "volumeProfile",
+                  "priceAction",
+                  "structureType",
+                  "momentumScore",
+                  "directionBias"
+                ],
+                "normalization": {
+                  "volumeMinimumCandles": 10,
+                  "volumeLookback": 20,
+                  "volumeRatioCeiling": 2,
+                  "volatilityPercentCeiling": 5,
+                  "changeMultiplier": 10,
+                  "macdDeltaRange": 1000,
+                  "trendBullishValue": 0.85,
+                  "trendBearishValue": 0.15,
+                  "neutralValue": 0.5,
+                  "longDirectionValue": 0.75,
+                  "shortDirectionValue": 0.25
+                }
+              },
+              "quality": 2.1,
+              "isNew": true,
+              "reason": "learned_success"
+            },
+            "strategyName": "CandlePattern",
+            "timeframe": "1m",
+            "decisionAttribution": {
+              "strategyName": "CandlePattern",
+              "baseConfidence": 1,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 1,
+                "final": 1
+              },
+              "finalConfidence": 1,
+              "publicConfidence": 1,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 1,
+                  "score": 1
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.0245901639344264,
+                  "threshold": 0.4,
+                  "thresholdSource": "global",
+                  "timeframe": "1m",
+                  "passed": true
+                }
+              ]
+            },
+            "learningSnapshot": {
+              "mode": "shadow",
+              "applied": false,
+              "decisionImpact": "none_shadow_only",
+              "featureSource": "signalData.features",
+              "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "source": "learned_success",
+              "status": "promoted",
+              "confidence": 1,
+              "wins": 21,
+              "losses": 0,
+              "sampleCount": 21,
+              "modifier": null
+            },
+            "rejected": false,
+            "rejectReason": null
+          }
+        ],
+        "filteredResults": [],
+        "unavailableStrategies": [],
+        "reasons": [
+          "Winner: CandlePattern 1m (100%) \u2014 Pattern: DTW_MATCH (100%)",
+          "Confluence: 1 strategies agree on BUY",
+          "Sizing: 1x base position"
+        ],
+        "signalBreakdown": {
+          "winnerStrategy": "CandlePattern",
+          "timeframe": "1m",
+          "winnerConfidence": 1,
+          "confluenceCount": 1,
+          "sizingMultiplier": 1,
+          "unavailableStrategies": [],
+          "signals": [
+            {
+              "name": "CandlePattern",
+              "direction": "buy",
+              "timeframe": "1m",
+              "confidence": 1,
+              "reason": "Pattern: DTW_MATCH (100%)",
+              "decisionAttribution": {
+                "strategyName": "CandlePattern",
+                "baseConfidence": 1,
+                "confidenceScale": "0..1",
+                "selectionScore": {
+                  "scale": "nonnegative_selector",
+                  "initial": 1,
+                  "final": 1
+                },
+                "finalConfidence": 1,
+                "publicConfidence": 1,
+                "contributors": [
+                  {
+                    "name": "strategy_signal",
+                    "type": "base",
+                    "confidence": 1,
+                    "score": 1
+                  },
+                  {
+                    "name": "atr_pre_entry_filter",
+                    "type": "gate",
+                    "atrPercent": 1.0245901639344264,
+                    "threshold": 0.4,
+                    "thresholdSource": "global",
+                    "timeframe": "1m",
+                    "passed": true
+                  }
+                ]
+              },
+              "signalBasis": null,
+              "crossoverCount": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "open-trade-retains-entry-definition-after-setting-change",
+      "oldSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+      "newSchema": "8d6d873a37a1652b888530d0477f751d6356bb2eaf53874d15bfff98ed2b3dd8"
+    },
+    {
+      "name": "unavailable-measurement-not-fabricated",
+      "unavailable": {
+        "available": false,
+        "status": "unavailable",
+        "code": "feature_vector_unavailable",
+        "reason": "feature_input_unavailable",
+        "features": null,
+        "labels": [
+          "rsiNormalized",
+          "trendStrength",
+          "volatilityLevel",
+          "bbPosition",
+          "volumeProfile",
+          "priceAction",
+          "structureType",
+          "momentumScore",
+          "directionBias"
+        ],
+        "raw": {
+          "rsi": 35,
+          "trend": "downtrend",
+          "atr": 1,
+          "atrPercent": 1.0245901639344264,
+          "bb": {
+            "percentB": 25
+          },
+          "macd": -0.2,
+          "macdSignal": -0.1
+        },
+        "unavailableFields": [
+          "priceAction"
+        ]
+      }
+    },
+    {
+      "name": "disk-roundtrip-preserves-classified-and-historical-records",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 3,
+        "unclassifiedFeatures": 1,
+        "featureSchemas": [
+          "fixture-incompatible-layout-v0",
+          "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f"
+        ],
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 3,
+        "quarantined": 0,
+        "totalObservations": 2,
+        "totalOutcomes": 62,
+        "exactMatches": 8,
+        "dtwMatches": 2
+      }
+    },
+    {
+      "name": "backtest-harvest-retains-definition-and-decision-reads-remain-disabled",
+      "switched": {
+        "switched": true,
+        "reason": "fixture_harvest_only",
+        "previousPath": "data/unified-patterns.paper.stocks.json",
+        "storagePath": "data/unified-patterns.backtest.MARA.json",
+        "mode": "backtest",
+        "assetBucket": "MARA",
+        "patternCount": 0,
+        "loaded": false,
+        "targetExists": null
+      }
+    }
+  ],
+  "loadedSource": {
+    "brokers/BrokerRegistry.js": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/CandlePatternDetector.js": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+    "core/ContractValidator.js": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+    "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+    "core/EnhancedPatternRecognition.js": "7c578eb3ff27885eb29eeb1044a58477465bf7eee393415c1553f873ec422533",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/FeatureExtractor.js": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8",
+    "core/FeatureFlagManager.js": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+    "core/OgzTpoIntegration.js": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+    "core/OrderExecutor.js": "d7e31436266a0ebaea9d0ef4cf695eaf0f45c773153d2339423bf7fe2944709b",
+    "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "core/PositionEffect.js": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+    "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+    "core/RegimeDetector.js": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+    "core/StateManager.js": "7c0b1281fa21a0a54535a7dc281480a0dd27405bf490d1c6678ef21cf5cc4953",
+    "core/StrategyOrchestrator.js": "66499c4140b7bb9d8f03e8c41c449db32351e728312ea6f2077859e9aa56f5fd",
+    "core/TRAIDecisionModule.js": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+    "core/TRAIPatternIntegration.js": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "core/Telemetry.js": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+    "core/TimeframeEngine.js": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+    "core/TraceSpine.js": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+    "core/TradeNarrator.js": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+    "core/TradingLoop.js": "f8014ec8e895670454d5287f42b947c9eb9d1e032526014d373390cebe6e4166",
+    "core/UnifiedPatternMemory.js": "8b2b44cd3386f3ea06c466a31a8d6220f8e8f50e9e1ffa901ea8207549b42ffe",
+    "core/dto/ExitContractOwnership.js": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+    "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+    "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+    "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+    "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+    "core/exit/TakeProfitChecker.js": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+    "core/indicators/TwoPoleOscillator.js": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+    "core/persistent_llm_client.js": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+    "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+    "foundation/ConfigLoader.js": "4d3a9890c40010d9561bff499c1c0ea6e0cd11fb628ac078c29d9c7374bab7e6",
+    "modules/BreakAndRetest.js": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+    "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "modules/EMASMACrossoverSignal.js": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+    "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+    "modules/LiquiditySweepDetector.js": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+    "modules/MADynamicSR.js": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+    "modules/MultiTimeframeAdapter.js": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+    "modules/NoWickImbalance.js": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+    "modules/OpeningRangeBreakout.js": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+    "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+    "modules/SmartMoneySweep.js": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+    "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "ogz-meta/claudito-logger.js": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+    "ogz-meta/inbox/codex/2026-12-06/pattern-feature-contract/fixtures/behavior.cjs": "594da0e575c2f05ee4b503afb4f6912704d07cc2e537f39db87abd123e577cbe",
+    "ogz-meta/inbox/codex/2026-12-06/pattern-feature-contract/fixtures/candidate-source.cjs": "52396614b9dd8357b8175f2a73027249bb3e246593befb56337f30e42eb2c4af",
+    "src/indicators/ogzTwoPoleOscillator.js": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "trai_brain/memory_store.js": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+    "trai_brain/prompt_schemas.js": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619"
+  },
+  "orders": 0,
+  "fills": 0,
+  "synthetic": true,
+  "limits": "Actual production methods; synthetic candles, scopes and completion records. No broker calls, full replay, browser proof, or profitable-parameter claim."
+}

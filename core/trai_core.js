@@ -28,7 +28,6 @@
  * KEY METHODS:
  *   - processQuery(query, context): Natural language chat response
  *   - generateTradeAdvice(marketData): Analysis with market context
- *   - checkPatternMemory(marketData): Pattern confidence lookup
  *   - recordTradeResult(trade): Pattern learning from outcomes
  *   - runReadOnlyTool(name, args): Repo search, log tail, bot status
  *
@@ -735,77 +734,33 @@ BOT STATUS:
   // PATTERN MEMORY (UnifiedPatternMemory)
   // ═══════════════════════════════════════════════════════════════
 
-  // TRAI-HIGH-01: build a 9-element feature vector ONLY from clean inputs.
-  // Returns null if any required indicator is missing/non-finite or trend is unset.
-  // Both checkPatternMemory and recordTradeResult share this — they write to the
-  // same PatternMemoryBank store, so partial fabrication on either side poisons
-  // the same hash. Per spec Rule #5 these paths must be cleaned together.
-  _hasExplicitFeatureVector(trade) {
-    return Boolean(
-      Object.prototype.hasOwnProperty.call(trade || {}, 'features') ||
-      Object.prototype.hasOwnProperty.call(trade || {}, 'entryFeatures') ||
-      Object.prototype.hasOwnProperty.call(trade?.entry || {}, 'features')
-    );
-  }
-
-  _extractProvidedFeatures(trade) {
-    const candidates = [
-      trade?.entry?.features,
-      trade?.features,
-      trade?.entryFeatures,
-    ];
-    for (const features of candidates) {
-      if (!Array.isArray(features)) continue;
+  // Keep the entry measurement and its definition together through the outcome.
+  // Never reconstruct an entry from exit-time indicators or invented constants.
+  _entryFeatureRecord(trade) {
+    const candidates = [trade?.entry, trade, {
+      features: trade?.entryFeatures,
+      featureSchema: trade?.featureSchema,
+      featureDefinition: trade?.featureDefinition,
+    }];
+    for (const candidate of candidates) {
+      if (!Array.isArray(candidate?.features)) continue;
+      const { features, featureSchema, featureDefinition } = candidate;
       if (features.length === 0 || features.length > 50) return null;
       if (!features.every(value => Number.isFinite(value))) return null;
-      return [...features];
+      return { features: [...features], featureSchema, featureDefinition };
     }
     return null;
-  }
-
-  _extractFeatures(rawIndicators, trend, volatility) {
-    const ind = rawIndicators || {};
-    const rsi = ind.rsi;
-    const macd = ind.macd;
-    const macdSig = ind.macdSignal != null ? ind.macdSignal : ind.signal;
-    const bbWidth = ind.bbWidth;
-    if (!Number.isFinite(rsi) || !Number.isFinite(macd) || !Number.isFinite(macdSig) ||
-        !Number.isFinite(bbWidth) || !Number.isFinite(volatility) || trend == null) {
-      return null;
-    }
-    const trendNum = ['up', 'uptrend'].includes(trend) ? 1 : ['down', 'downtrend'].includes(trend) ? -1 : 0;
-    return [rsi / 100, macd - macdSig, trendNum, bbWidth, volatility, 0.5, 0, 0, 0];
-  }
-
-  checkPatternMemory(marketData) {
-    if (!this.patternMemory) return null;
-    try {
-      const features = this._extractFeatures(
-        marketData.indicators,
-        marketData.trend,
-        marketData.volatility
-      );
-      if (!features) return null;
-      return this.patternMemory.getConfidence(features, marketData);
-    } catch (error) {
-      console.error('[TRAI-HIGH-01] checkPatternMemory failed:', error.message);
-      return null;
-    }
   }
 
   recordTradeResult(trade) {
     if (!this.patternMemory) return false;
     try {
-      let features = this._extractProvidedFeatures(trade);
-      if (!features && this._hasExplicitFeatureVector(trade)) return false;
-      if (!features) {
-        features = this._extractFeatures(
-          trade.entry?.indicators || trade.indicators,
-          trade.entry?.trend || trade.trend,
-          trade.entry?.volatility != null ? trade.entry.volatility : trade.volatility
-        );
+      const featureRecord = this._entryFeatureRecord(trade);
+      if (!featureRecord) {
+        console.error('[TRAI] Pattern outcome unavailable: no valid entry feature record');
+        return false;
       }
-      if (!features) return false;
+      const { features, featureSchema, featureDefinition } = featureRecord;
       const pnl = trade.pnl != null ? trade.pnl : (trade.pnlDollars != null ? trade.pnlDollars : trade.profitLoss);
       const pnlPercent = trade.pnlPercent != null ? trade.pnlPercent : trade.profitLossPercent;
       const holdTimeMs = trade.holdTimeMs != null ? trade.holdTimeMs : (trade.holdTime != null ? trade.holdTime : trade.holdDuration);
@@ -819,6 +774,8 @@ BOT STATUS:
       // of trade outcome, not as feature inputs. The features array is what gets
       // hashed into PatternMemoryBank — those upstream fields don't pollute it.
       return this.patternMemory.recordOutcome(features, {
+        featureSchema,
+        featureDefinition,
         pnl,
         pnlPercent,
         holdTimeMs,

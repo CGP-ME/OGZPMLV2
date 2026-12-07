@@ -11,12 +11,12 @@
  * reduce it or block trades entirely.
  *
  * KEY COMPONENTS:
- * - FeatureExtractor: Normalizes market data into a 9-element feature vector
+ * - FeatureExtractor.js: One shared feature definition supplied by TradingLoop
  * - PatternMemory: Stores pattern performance (wins, losses, avg P&L)
  * - PatternMatcher: Compares current features against known patterns
  *
  * FEATURE VECTOR FORMAT (9 elements):
- * [rsi, macdDelta, trend, bodySize, wickRatio, bbWidth, vol, momentum, pricePos]
+ * See FeatureExtractor.labels(); featureSchema identifies the layout and normalization.
  *
  * LEARNING FLOW:
  * 1. Trade entry: Extract features â†’ recordPatternResult(features, { pnl: 0 })
@@ -25,13 +25,11 @@
  * 4. Future trades consult pattern history for confidence adjustment
  *
  * @module core/EnhancedPatternRecognition
- * @requires ./OptimizedIndicators
+ * @requires ./UnifiedPatternMemory
  */
 
 const fs = require('fs');
 const path = require('path');
-const indicators = require('./OptimizedIndicators'); // Fixed: Import singleton directly
-const { c, o, h, l, v } = require('./CandleHelper');
 const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');
 const { createTraceId, emitTrace } = require('./TraceSpine');
 const ConfigLoader = require('../foundation/ConfigLoader');
@@ -135,236 +133,6 @@ function findBestDTWMatch(newFeatures, storedPatterns) {
 
 // =============================================================================
 
-/**
- * Pattern feature extraction with optimized signal processing
- */
-class FeatureExtractor {
-  static unavailable(reason, details = {}) {
-    return {
-      available: false,
-      status: 'unavailable',
-      code: 'pattern_features_unavailable',
-      reason,
-      features: null,
-      ...details,
-    };
-  }
-
-  static isUnavailable(value) {
-    return Boolean(value && (value.available === false || value.status === 'unavailable'));
-  }
-
-  static isFiniteNumber(value) {
-    return typeof value === 'number' && Number.isFinite(value);
-  }
-
-  /**
-   * Extract normalized feature vector from market data
-   * @param {Object} params - Input parameters
-   * @returns {Array} Feature vector for pattern matching
-   */
-  static extract({
-    candles,
-    trend,
-    macd,
-    signal,
-    rsi,
-    lastTrade = null,
-    useOptimizedIndicators,
-    flatCandleWickRatio,
-    optimizedVolatilityCeiling
-  }) {
-    const patternConfig = ConfigLoader.get('patternRecognition');
-    useOptimizedIndicators ??= patternConfig.useOptimizedIndicators;
-    flatCandleWickRatio ??= patternConfig.flatCandleWickRatio;
-    optimizedVolatilityCeiling ??= patternConfig.optimizedVolatilityCeiling;
-    if (!candles || candles.length === 0) {
-      return FeatureExtractor.unavailable('missing_pattern_candles', {
-        candleCount: 0,
-      });
-    }
-
-    const latestCandle = candles[candles.length - 1];
-    const previousCandle = candles.length > 1 ? candles[candles.length - 2] : latestCandle;
-
-    // Use optimized indicators if available
-    if (useOptimizedIndicators && typeof indicators !== 'undefined') {
-      // Technical indicators (use provided values or calculate)
-      const macdPacket = (typeof macd === 'number' && typeof signal === 'number')
-        ? null
-        : indicators.calculateMACD(candles);
-      const calculatedRsi = typeof rsi === 'number' ? rsi : indicators.calculateRSI(candles);
-      const calculatedMacd = typeof macd === 'number' ? macd : macdPacket?.macdLine;
-      const calculatedSignal = typeof signal === 'number' ? signal : macdPacket?.signalLine;
-      const calculatedTrend = typeof trend === 'string' && trend.trim()
-        ? trend
-        : indicators.determineTrend(candles);
-
-      // Bollinger data for volatility context
-      const bb = indicators.calculateBollingerBands(candles);
-      const bbWidth = bb?.width;
-
-      // Volatility measure - FIX 2026-02-26 P1: Normalize to 0-1 scale
-      // Raw stddev ~0.02 for normal, ~0.05 for high vol. Cap at 1.0
-      const rawVol = indicators.calculateVolatility(candles);
-      const unavailableFields = [];
-      if (!FeatureExtractor.isFiniteNumber(calculatedRsi)) unavailableFields.push('rsi');
-      if (!FeatureExtractor.isFiniteNumber(calculatedMacd)) unavailableFields.push('macd');
-      if (!FeatureExtractor.isFiniteNumber(calculatedSignal)) unavailableFields.push('macdSignal');
-      if (typeof calculatedTrend !== 'string' || !calculatedTrend.trim()) unavailableFields.push('trend');
-      if (!FeatureExtractor.isFiniteNumber(bbWidth)) unavailableFields.push('bollingerWidth');
-      if (!FeatureExtractor.isFiniteNumber(rawVol)) unavailableFields.push('volatility');
-
-      if (unavailableFields.length > 0) {
-        return FeatureExtractor.unavailable('indicator_feature_unavailable', {
-          unavailableFields,
-          candleCount: candles.length,
-        });
-      }
-
-      const vol = Math.min(rawVol / optimizedVolatilityCeiling, 1.0);
-
-      // Normalize and encode features
-      const rsiNormalized = calculatedRsi / 100;  // Scale to 0-1
-      const macdDelta = calculatedMacd - calculatedSignal;
-      // CHANGE 614: Fix case-sensitivity
-      const trendName = calculatedTrend.toLowerCase();
-      const trendEncoded = ['up', 'uptrend'].includes(trendName) ? 1 : ['down', 'downtrend'].includes(trendName) ? -1 : 0;
-
-      // Candle pattern features
-      const bodySize = Math.abs(c(latestCandle) - o(latestCandle)) / c(latestCandle);
-      const wickRatio = h(latestCandle) !== l(latestCandle)
-        ? (Math.abs(c(latestCandle) - o(latestCandle)) / (h(latestCandle) - l(latestCandle)))
-        : flatCandleWickRatio;
-
-      // Price momentum
-      const priceChange = previousCandle && c(previousCandle) > 0
-        ? (c(latestCandle) - c(previousCandle)) / c(previousCandle)
-        : 0;
-
-      // Position context
-      // CHANGE 614: Fix case-sensitivity
-      const lastDirection = lastTrade?.direction?.toLowerCase?.() === 'buy' ? 1 : lastTrade?.direction?.toLowerCase?.() === 'sell' ? -1 : 0;
-
-      // Volume features if available
-      const volumeChange = v(latestCandle) && v(previousCandle) && v(previousCandle) > 0
-        ? v(latestCandle) / v(previousCandle) - 1
-        : 0;
-
-      // Return comprehensive feature vector
-      return [
-        rsiNormalized,           // Normalized RSI (0-1)
-        macdDelta,               // MACD line - Signal line
-        trendEncoded,            // -1, 0, 1 for down/side/up
-        bbWidth,                 // Bollinger band width (relative)
-        vol,                     // Market volatility
-        wickRatio,               // Candle body to range ratio
-        priceChange * 100,       // Price change percentage
-        volumeChange,            // Volume momentum
-        lastDirection            // Position context
-      ];
-    }
-    // Fallback to basic calculation if optimized indicators not available
-    else {
-      const unavailableFields = [];
-      if (!FeatureExtractor.isFiniteNumber(rsi)) unavailableFields.push('rsi');
-      if (!FeatureExtractor.isFiniteNumber(macd)) unavailableFields.push('macd');
-      if (!FeatureExtractor.isFiniteNumber(signal)) unavailableFields.push('macdSignal');
-      if (typeof trend !== 'string' || !trend.trim()) unavailableFields.push('trend');
-
-      if (unavailableFields.length > 0) {
-        return FeatureExtractor.unavailable('provided_feature_unavailable', {
-          unavailableFields,
-          candleCount: candles.length,
-        });
-      }
-
-      // Simple feature vector with provided data
-      return [
-        rsi / 100,                                                   // Normalized RSI
-        macd - signal,                                               // MACD delta
-        // CHANGE 614: Fix case-sensitivity
-        ['up', 'uptrend'].includes(trend.toLowerCase()) ? 1 : ['down', 'downtrend'].includes(trend.toLowerCase()) ? -1 : 0,  // Trend
-        0,                                                           // BB width unavailable outside optimized path
-        0,                                                           // Volatility unavailable outside optimized path
-        flatCandleWickRatio,
-        0,                                                           // No price change
-        0,                                                           // No volume change
-        // CHANGE 614: Fix case-sensitivity
-        lastTrade?.direction?.toLowerCase?.() === 'buy' ? 1 : lastTrade?.direction?.toLowerCase?.() === 'sell' ? -1 : 0  // Position
-      ];
-    }
-  }
-
-  /**
-   * Extract multi-timeframe features
-   * @param {Object} params - Multi-timeframe parameters
-   * @returns {Array} Combined feature vector
-   */
-  static extractMultiTimeframe({
-    candles1m,
-    candles5m,
-    candles15m,
-    trend,
-    macd,
-    signal,
-    rsi,
-    lastTrade
-  }) {
-    // Extract features from each timeframe
-    const features1m = this.extract({
-      candles: candles1m,
-      trend,
-      macd,
-      signal,
-      rsi,
-      lastTrade
-    });
-    if (FeatureExtractor.isUnavailable(features1m)) {
-      return features1m;
-    }
-
-    const features5m = candles5m?.length >= 30 ? this.extract({
-      candles: candles5m,
-      trend,
-      macd,
-      signal,
-      rsi,
-      lastTrade
-    }) : [];
-    if (FeatureExtractor.isUnavailable(features5m)) {
-      return features5m;
-    }
-
-    const features15m = candles15m?.length >= 30 ? this.extract({
-      candles: candles15m,
-      trend,
-      macd,
-      signal,
-      rsi,
-      lastTrade
-    }) : [];
-    if (FeatureExtractor.isUnavailable(features15m)) {
-      return features15m;
-    }
-
-    // Combine features with precedence to higher timeframes for trend/context
-    const combinedFeatures = [...features1m];
-
-    // Add multi-timeframe alignment features if available
-    if (features5m.length > 0 && features15m.length > 0) {
-      // Calculate trend alignment across timeframes
-      const trendAlign = Math.sign(features1m[2]) + Math.sign(features5m[2]) + Math.sign(features15m[2]);
-
-      // Add alignment feature to vector
-      combinedFeatures.push(trendAlign / 3); // Normalized to -1 to 1
-    }
-
-    return combinedFeatures;
-  }
-}
-
-
 // CHANGE 2026-03-18: PatternMemorySystem class removed - replaced by UnifiedPatternMemory
 
 
@@ -412,29 +180,20 @@ class EnhancedPatternChecker {
 
     const patterns = [];
 
-    // Extract features from market data
-    const features = FeatureExtractor.extract({
-      candles: marketData.candles || [],
-      trend: marketData.trend,
-      macd: marketData.macd,
-      signal: marketData.macdSignal,
-      rsi: marketData.rsi,
-    });
-
-    if (FeatureExtractor.isUnavailable(features)) {
-      console.error(`[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: ${features.reason}`);
+    const featureRecord = marketData.featureRecord;
+    if (!featureRecord?.available) {
+      console.error(`[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: ${featureRecord?.reason || 'missing_feature_record'}`);
       emitTrace({}, 'PATTERN_FEATURES_UNAVAILABLE', {
         traceId: createTraceId('pattern_features_unavailable'),
-        reason: features.reason,
-        code: features.code,
-        unavailableFields: features.unavailableFields || [],
-        candleCount: features.candleCount ?? (marketData.candles || []).length,
+        reason: featureRecord?.reason || 'missing_feature_record',
+        unavailableFields: featureRecord?.unavailableFields || [],
       });
       return [];
     }
+    const { features, featureSchema, featureDefinition } = featureRecord;
 
     // Evaluate the pattern
-    const result = this.evaluatePattern(features, marketData);
+    const result = this.evaluatePattern(features, { ...marketData, featureSchema, featureDefinition });
 
     // CRITICAL FIX: Always create pattern for learning, even with 0 confidence
     // The bot needs to see patterns to learn from them!
@@ -446,7 +205,9 @@ class EnhancedPatternChecker {
         features,
         this.options.signatureQuantizationSteps
       ),
-      features: features,
+      features,
+      featureSchema,
+      featureDefinition,
       quality: result?.quality ?? this.options.defaultPatternQuality,
       isNew: true,  // Always flag as new for learning
       reason: result?.reason || 'New pattern being learned'
@@ -780,7 +541,6 @@ function trackPatternResult(patternId, entryTime, exitTime, pnl, confidence) {
 // CHANGE 2026-03-18: PatternMemorySystem removed - replaced by UnifiedPatternMemory
 module.exports = {
   EnhancedPatternChecker,
-  FeatureExtractor,
   pattern_performance,
   trackPatternResult
 };

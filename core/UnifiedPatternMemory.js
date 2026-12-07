@@ -410,7 +410,7 @@ class UnifiedPatternMemory {
     if (!this._validateFeatures(features)) return null;
 
     const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getConfidence');
-    if (!scope) return null;
+    if (!scope || !scope.featureSchema) return null;
 
     // Try exact match first (fast)
     const sig = this._computeScopedSignature(features, scope);
@@ -576,6 +576,7 @@ class UnifiedPatternMemory {
     // Only search patterns with enough data
     for (const [sig, pattern] of Object.entries(this.#patterns)) {
       if (pattern.scopeKey !== scope.scopeKey) continue;
+      if (pattern.featureSchema !== scope.featureSchema) continue;
       const totalTrades = pattern.wins + pattern.losses;
       if (totalTrades < ConfigLoader.get('internals.patternMemory.matching.dtwMinimumTrades')) continue; // Skip very sparse patterns
       if (!pattern.features || pattern.features.length !== features.length) continue;
@@ -929,7 +930,12 @@ class UnifiedPatternMemory {
 
   _normalizeScope(input, caller) {
     const scope = normalizePatternScope(input, caller);
-    return scope.ok ? scope : null;
+    return scope.ok ? {
+      ...scope,
+      featureSchema: typeof input.featureSchema === 'string' && input.featureSchema.length > 0
+        ? input.featureSchema : null,
+      featureDefinition: input.featureDefinition ?? null,
+    } : null;
   }
 
   _requireScope(input, caller) {
@@ -945,13 +951,18 @@ class UnifiedPatternMemory {
 
   _computeScopedSignature(features, scope) {
     const signature = computeSignature(features);
-    return signature ? `${scope.scopeKey}:${signature}` : null;
+    // Untagged historical outcomes retain their existing storage identity. They
+    // are never inferred to be compatible with a classified decision query.
+    const schema = scope.featureSchema ? `${scope.featureSchema}:` : '';
+    return signature ? `${scope.scopeKey}:${schema}${signature}` : null;
   }
 
   _createPattern(signature, features, scope) {
     return {
       signature,
       features: [...features],
+      featureSchema: scope.featureSchema,
+      featureDefinition: scope.featureDefinition == null ? null : structuredClone(scope.featureDefinition),
       symbol: scope.symbol,
       brokerId: scope.brokerId,
       accountId: scope.accountId,
@@ -987,6 +998,7 @@ class UnifiedPatternMemory {
 
   _getPatternStats(pattern) {
     return {
+      featureSchema: pattern.featureSchema ?? null,
       symbol: pattern.symbol || null,
       brokerId: pattern.brokerId || null,
       accountId: pattern.accountId || null,
@@ -1017,6 +1029,8 @@ class UnifiedPatternMemory {
       decisionReadsEnabled: this.decisionReadsEnabled,
       policy: this.decisionReadsEnabled ? 'learned_decisions' : 'backtest_harvest_only',
       total: patterns.length,
+      unclassifiedFeatures: patterns.filter(p => !p.featureSchema).length,
+      featureSchemas: [...new Set(patterns.map(p => p.featureSchema).filter(Boolean))],
       learning: patterns.filter(p => p.status === 'learning').length,
       neutral: patterns.filter(p => p.status === 'neutral').length,
       promoted: patterns.filter(p => p.status === 'promoted').length,
@@ -1067,6 +1081,8 @@ class UnifiedPatternMemory {
         return false;
       }
       return this.recordOutcome(features, {
+        featureSchema: result.featureSchema,
+        featureDefinition: result.featureDefinition,
         outcomeStatus: result.outcomeStatus,
         tradeId: result.tradeId,
         direction: result.direction,
@@ -1089,6 +1105,8 @@ class UnifiedPatternMemory {
     } else {
       // Just observation (pattern detected, no outcome yet)
       return Boolean(this.recordObservation(features, {
+        featureSchema: result.featureSchema,
+        featureDefinition: result.featureDefinition,
         timestamp: result.timestamp || Date.now(),
         strategy: result.strategy,
         symbol: result.symbol,
@@ -1112,11 +1130,12 @@ class UnifiedPatternMemory {
     if (!this.decisionReadsEnabled) return null;
     if (!this._validateFeatures(features)) return null;
     const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getPatternStats');
-    if (!scope) return null;
+    if (!scope || !scope.featureSchema) return null;
     const sig = this._computeScopedSignature(features, scope);
     const p = this.#patterns[sig];
     if (!p) return null;
     return {
+      featureSchema: p.featureSchema,
       timesSeen: p.timesSeen,
       wins: p.wins,
       losses: p.losses,
@@ -1179,13 +1198,14 @@ class UnifiedPatternMemory {
 
     if (!this._validateFeatures(features)) return [];
     const scope = this._normalizeScope(featuresOrQuery, 'UnifiedPatternMemory.findSimilarPatterns');
-    if (!scope) return [];
+    if (!scope || !scope.featureSchema) return [];
 
     const matches = [];
     const normFeatures = normalize(features);
 
     for (const [sig, pattern] of Object.entries(this.#patterns)) {
       if (pattern.scopeKey !== scope.scopeKey) continue;
+      if (pattern.featureSchema !== scope.featureSchema) continue;
       if (!pattern.features || pattern.features.length !== features.length) continue;
 
       const normStored = normalize(pattern.features);

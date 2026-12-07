@@ -342,7 +342,6 @@ const { RegimeDetector } = require('./core/RegimeDetector');
 const { getInstance: getMarketCalendar } = require('./foundation/MarketCalendar');
 
 // REFACTOR Phase 4: FeatureExtractor + PatternMemoryStore
-const FeatureExtractor = require('./core/FeatureExtractor');
 // CHANGE 2026-03-18: PatternMemoryStore deleted - replaced by UnifiedPatternMemory
 
 // REFACTOR Phase 5: OrderRouter for multi-broker order routing

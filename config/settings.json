@@ -116,9 +116,6 @@
   },
   "patternRecognition": {
     "confidenceThreshold": 0.45,
-    "useOptimizedIndicators": true,
-    "flatCandleWickRatio": 0.5,
-    "optimizedVolatilityCeiling": 0.05,
     "defaultPatternQuality": 0.3,
     "historySimilarityThreshold": 0.9,
     "decayRate": 0.01,

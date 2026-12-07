@@ -15,6 +15,7 @@ const { c, o, h, l, v } = require('./CandleHelper');
 const { ContractValidator } = require('./ContractValidator');
 const { createTraceId, emitTrace } = require('./TraceSpine');
 const ConfigLoader = require('../foundation/ConfigLoader');
+const crypto = require('crypto');
 
 const validator = new ContractValidator({ throwOnViolation: false, logViolations: true });
 const FEATURE_VECTOR_UNAVAILABLE = 'feature_vector_unavailable';
@@ -53,6 +54,27 @@ class FeatureExtractor {
       'momentumScore',
       'directionBias'
     ];
+  }
+
+  static definition() {
+    const config = ConfigLoader.get('featureExtraction');
+    return {
+      version: 'ogz-normalized-features-v1',
+      labels: this.labels(),
+      normalization: {
+        volumeMinimumCandles: config.volumeMinimumCandles,
+        volumeLookback: config.volumeLookback,
+        volumeRatioCeiling: config.volumeRatioCeiling,
+        volatilityPercentCeiling: config.volatilityPercentCeiling,
+        changeMultiplier: config.changeMultiplier,
+        macdDeltaRange: config.macdDeltaRange,
+        trendBullishValue: config.trendBullishValue,
+        trendBearishValue: config.trendBearishValue,
+        neutralValue: config.neutralValue,
+        longDirectionValue: config.longDirectionValue,
+        shortDirectionValue: config.shortDirectionValue,
+      },
+    };
   }
 
   /**
@@ -153,10 +175,14 @@ class FeatureExtractor {
       });
     }
 
+    const featureDefinition = this.definition();
+    const featureSchema = crypto.createHash('sha256').update(JSON.stringify(featureDefinition)).digest('hex');
     return {
       available: true,
       status: 'trusted',
       features: clampedFeatures,
+      featureSchema,
+      featureDefinition,
       labels: FeatureExtractor.labels(),
       raw: {
         rsi: indicators.rsi,
@@ -168,18 +194,6 @@ class FeatureExtractor {
         macdSignal: indicators.macdSignal,
       }
     };
-  }
-
-  /**
-   * Extract features for pattern matching (backwards compatible)
-   * Returns just the array for existing code compatibility
-   */
-  static extractArray({ indicators, candles, lastTrade = null }) {
-    const result = this.extract({ indicators, candles, lastTrade });
-    if (result && result.status === 'unavailable') {
-      return null;
-    }
-    return result.features;
   }
 
   // ═══════════════════════════════════════════════════════════════════════════
