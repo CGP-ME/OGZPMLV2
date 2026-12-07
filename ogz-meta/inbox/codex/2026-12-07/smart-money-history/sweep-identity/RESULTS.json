@@ -1,0 +1,242 @@
+{
+  "status": "verified",
+  "results": [
+    {
+      "name": "different_native_sweeps_same_rolling_index",
+      "before": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        },
+        {
+          "candle": 1796659260000,
+          "historyLength": 250,
+          "direction": "sell",
+          "sweepTime": 1796659200000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 101.303,
+            "takeProfit": 99
+          }
+        },
+        {
+          "candle": 1796659320000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        }
+      ],
+      "after": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        },
+        {
+          "candle": 1796659260000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659200000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        },
+        {
+          "candle": 1796659320000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659260000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        }
+      ]
+    },
+    {
+      "name": "same_native_sweep_changes_offset",
+      "before": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 100.94625,
+            "takeProfit": 104.99285714285715
+          }
+        },
+        {
+          "candle": 1796659260000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 100.94625,
+            "takeProfit": 102.98928571428571
+          }
+        },
+        {
+          "candle": 1796659320000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 100.94625,
+            "takeProfit": 102.85714285714286
+          }
+        }
+      ],
+      "after": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 100.94625,
+            "takeProfit": 104.99285714285715
+          }
+        },
+        {
+          "candle": 1796659260000,
+          "historyLength": 250,
+          "direction": "sell",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 101.55375,
+            "takeProfit": 99.51071428571429
+          }
+        },
+        {
+          "candle": 1796659320000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        }
+      ]
+    },
+    {
+      "name": "same_candle_repeated",
+      "before": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "sell",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 101.303,
+            "takeProfit": 99
+          }
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        }
+      ],
+      "after": [
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "buy",
+          "sweepTime": 1796659140000,
+          "confidence": 0.775,
+          "levels": {
+            "stopLoss": 100.697,
+            "takeProfit": 101.12
+          }
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": "sell",
+          "sweepTime": 1796659140000,
+          "confidence": 0.625,
+          "levels": {
+            "stopLoss": 101.303,
+            "takeProfit": 99
+          }
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        },
+        {
+          "candle": 1796659200000,
+          "historyLength": 250,
+          "direction": null,
+          "sweepTime": null,
+          "confidence": null,
+          "levels": null
+        }
+      ]
+    }
+  ],
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "limitations": [
+    "Actual strategy calculations on synthetic candles; no broker execution or natural trading.",
+    "This does not repair profile retention, cash-clock timing or reconstruct consumed sweeps across process restart."
+  ],
+  "base": "7311b12ce8f3a7d1fa464377307588ea5cf85064",
+  "reviewedCandidate": "9f6f78a6d5ca82020fcc5d4c424bbcef57db7a4f",
+  "artifacts": {
+    "modules/SmartMoneySweep.js": "3e06640e6e05540b8c81aea244d7eee532729a2aa9ed084ba122def02a21c74f",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/sweep-identity/fixtures/sweep-identity.cjs": "92330f1e444fa900254afbd45566c620f17c27c60a865c7174a6279c27fdfb52",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/sweep-identity/fixtures/source.json": "fa45710e1ce0bebe8dff686272e54844c6448076f56d56164d75878216eef8b1",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/sweep-identity/fixtures/SmartMoneySweep.before.cjs": "bfc0d73a35f488bdd4b1f5b40d9038871f9821c83d6d2f7f6a1958be44e36377",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/sweep-identity/private/verification.log": "54d7f05b4d7f3fef272dabd95793340b91928f41d26c6953ddc8b1e2a462d1fa"
+  }
+}

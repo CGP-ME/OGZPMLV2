@@ -60,11 +60,8 @@ class SmartMoneySweep {
 
     this.cvd = 0;
 
-    this.lastLongSweepBar = -1;
-    this.lastShortSweepBar = -1;
-
-    // Candle index counter (since we don't have bar_index)
-    this.barIndex = 0;
+    this.consumedLongSweeps = new Set();
+    this.consumedShortSweeps = new Set();
 
   }
 
@@ -154,7 +151,6 @@ class SmartMoneySweep {
   _update(candle, priceHistory, emitEntries) {
     this._applyConfig(this.configProvider());
     if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return null;
-    this.barIndex = priceHistory.length - 1;
 
     const tfMinutes = this._timeframeMinutes(candle.timeframe);
     if (tfMinutes == null || tfMinutes <= 0) return null;
@@ -218,7 +214,7 @@ class SmartMoneySweep {
 
     // ─── DEBUG: Sweep Detection Stats ───
     if (this.DEBUG && (rawL > 0 || rawS > 0)) {
-      console.log(`[SMS-SWEEP] Bar ${this.barIndex} | ${rawL}L/${rawS}S raw | inCash=${inCash} inValid=${inValid} | VAL=${vp.val.toFixed(2)} VAH=${vp.vah.toFixed(2)}`);
+      console.log(`[SMS-SWEEP] candle=${t(candle)} | ${rawL}L/${rawS}S raw | inCash=${inCash} inValid=${inValid} | VAL=${vp.val.toFixed(2)} VAH=${vp.vah.toFixed(2)}`);
     }
 
     // ─── Step 5: Confidence Scoring ───
@@ -236,12 +232,17 @@ class SmartMoneySweep {
     }
 
     // ─── Step 6: Entry Validation ───
-    // Freshness check: don't re-trigger same sweep bar
-    const currentLongSweepBar = sweepBarIdxL === -1 ? -1 : this.barIndex - sweepBarIdxL;
-    const currentShortSweepBar = sweepBarIdxS === -1 ? -1 : this.barIndex - sweepBarIdxS;
+    // Native candle identity survives a rolling working window. Keep consumed
+    // identities only while those candles remain eligible sweep offsets.
+    const earliestSweepTime = t(priceHistory[Math.max(0, priceHistory.length - 1 - this.sweepMaxOffset)]);
+    for (const consumed of [this.consumedLongSweeps, this.consumedShortSweeps]) {
+      for (const time of consumed) if (time < earliestSweepTime) consumed.delete(time);
+    }
+    const currentLongSweepTime = sweepBarIdxL === -1 ? null : t(priceHistory[priceHistory.length - 1 - sweepBarIdxL]);
+    const currentShortSweepTime = sweepBarIdxS === -1 ? null : t(priceHistory[priceHistory.length - 1 - sweepBarIdxS]);
 
-    const longFresh = sweepLongAny && currentLongSweepBar !== this.lastLongSweepBar;
-    const shortFresh = sweepShortAny && currentShortSweepBar !== this.lastShortSweepBar;
+    const longFresh = sweepLongAny && !this.consumedLongSweeps.has(currentLongSweepTime);
+    const shortFresh = sweepShortAny && !this.consumedShortSweeps.has(currentShortSweepTime);
 
     // NO BINARY GATES: sweep detected + fresh = signal flows through
     // Confidence score reflects progress toward conditions, position sizer handles allocation
@@ -278,8 +279,8 @@ class SmartMoneySweep {
     if (!emitEntries) return null;
 
     // Mark sweep as consumed (only after exit levels validated)
-    if (winner === 'long') this.lastLongSweepBar = currentLongSweepBar;
-    if (winner === 'short') this.lastShortSweepBar = currentShortSweepBar;
+    if (winner === 'long') this.consumedLongSweeps.add(currentLongSweepTime);
+    if (winner === 'short') this.consumedShortSweeps.add(currentShortSweepTime);
 
     // DEBUG: Log computed exit levels
     console.log(`[SMS-LEVELS] price=$${price?.toFixed(2)} SL=$${levels?.stopLoss?.toFixed(2)} TP=$${levels?.takeProfit?.toFixed(2)}`);
