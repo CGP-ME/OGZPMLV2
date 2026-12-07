@@ -1,0 +1,152 @@
+{
+  "status": "verified",
+  "comparisons": [
+    {
+      "frame": "1m",
+      "minutes": 1,
+      "separation": 1,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "frame": "1m",
+      "minutes": 1,
+      "separation": 2,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "frame": "5m",
+      "minutes": 5,
+      "separation": 1,
+      "before": 5,
+      "after": 5
+    },
+    {
+      "frame": "5m",
+      "minutes": 5,
+      "separation": 2,
+      "before": 15,
+      "after": 5
+    },
+    {
+      "frame": "15m",
+      "minutes": 15,
+      "separation": 1,
+      "before": 15,
+      "after": 15
+    },
+    {
+      "frame": "15m",
+      "minutes": 15,
+      "separation": 2,
+      "before": 30,
+      "after": 15
+    },
+    {
+      "frame": "30m",
+      "minutes": 30,
+      "separation": 1,
+      "before": 30,
+      "after": 30
+    },
+    {
+      "frame": "30m",
+      "minutes": 30,
+      "separation": 2,
+      "before": 60,
+      "after": 30
+    },
+    {
+      "frame": "1h",
+      "minutes": 60,
+      "separation": 1,
+      "before": 60,
+      "after": 60
+    },
+    {
+      "frame": "1h",
+      "minutes": 60,
+      "separation": 2,
+      "before": 240,
+      "after": 60
+    },
+    {
+      "frame": "4h",
+      "minutes": 240,
+      "separation": 1,
+      "before": 240,
+      "after": 240
+    },
+    {
+      "frame": "4h",
+      "minutes": 240,
+      "separation": 2,
+      "before": 15,
+      "after": 240
+    },
+    {
+      "frame": "1d",
+      "minutes": 1440,
+      "separation": 1,
+      "before": 15,
+      "after": 1440
+    },
+    {
+      "frame": "1d",
+      "minutes": 1440,
+      "separation": 2,
+      "before": 15,
+      "after": 1440
+    },
+    {
+      "frame": "1m",
+      "minutes": 1,
+      "separation": "weekend",
+      "before": 15,
+      "after": 1
+    }
+  ],
+  "cliCases": [
+    {
+      "label": "unlabelled_without_declaration",
+      "status": 1,
+      "outcome": "invalid_declaration_rejected"
+    },
+    {
+      "label": "conflicting_declaration",
+      "status": 1,
+      "outcome": "invalid_declaration_rejected"
+    },
+    {
+      "label": "mixed_frames",
+      "status": 1,
+      "outcome": "invalid_declaration_rejected"
+    },
+    {
+      "label": "explicit_native_declaration",
+      "status": 1,
+      "outcome": "input_admitted_existing_pine_blocker_reproduced"
+    },
+    {
+      "label": "native_metadata",
+      "status": 1,
+      "outcome": "input_admitted_existing_pine_blocker_reproduced"
+    }
+  ],
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "beforeSource": "73ca4f24032f993893344a6f02987ec13d515a2b",
+  "limitations": [
+    "Synthetic declared native candles; no natural signal, broker call, order or runtime activation.",
+    "Explicit 30-bar all-hours profile keeps this diagnostic specific to native interval consumption.",
+    "The parity command cannot complete: its unchanged Pine module returns PINE_LOAD_REFUSED before and after.",
+    "Profile retention, session filtering and sweep freshness remain separate work."
+  ],
+  "receiptHashes": {
+    "private/verification.log": "23106ae73b421afe3fa0362d21a687295798a27ebbf415a32dd521ebc37e1dc9",
+    "fixtures/SmartMoneySweep.before.cjs": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+    "fixtures/native-timeframe.cjs": "5853e77265f97090726815094966a8b54e9bfcba18f114f6b83dbc8620cbcba6",
+    "fixtures/source.json": "7f2e9c5bcfb59921e1f9c3164cc319c46f618a8f07c7c279800aa367ba38518e",
+    "fixtures/strategy-parity.before.cjs": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a"
+  }
+}

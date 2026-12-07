@@ -24,6 +24,7 @@ function parseArgs(argv) {
   const out = {
     preset: null,
     candles: 'tuning/full-45k.json',
+    timeframe: null,
     end: null,
     all: false,
     minBar: null,
@@ -38,6 +39,8 @@ function parseArgs(argv) {
     else if (a.startsWith('--preset=')) out.preset = a.split('=')[1];
     else if (a === '--candles' && argv[i + 1]) out.candles = argv[++i];
     else if (a.startsWith('--candles=')) out.candles = a.split('=')[1];
+    else if (a === '--timeframe' && argv[i + 1]) out.timeframe = argv[++i];
+    else if (a.startsWith('--timeframe=')) out.timeframe = a.split('=')[1];
     else if (a === '--end' && argv[i + 1]) out.end = parseInt(argv[++i], 10);
     else if (a.startsWith('--end=')) out.end = parseInt(a.split('=')[1], 10);
     else if (a === '--all') out.all = true;
@@ -191,6 +194,7 @@ function main() {
 
 Options:
   --candles <path>     Relative to project root (default: tuning/full-45k.json)
+  --timeframe <frame>  Declared native interval for a file without frame metadata
   --end <n>            Use first n candles only
   --all                Use entire candle file (can be very slow)
   --min-bar <n>        First bar index to compare (default: 200)
@@ -203,6 +207,15 @@ Options:
   }
 
   const candles = loadCandles(args.candles);
+  const declaredFrames = new Set(candles.map(candle => candle.timeframe).filter(Boolean));
+  const timeframe = args.timeframe || (declaredFrames.size === 1 ? [...declaredFrames][0] : null);
+  if (!timeframe || !/^[1-9]\d*(m|h|d)$/.test(timeframe)
+      || [...declaredFrames].some(frame => frame !== timeframe)
+      || (!args.timeframe && candles.some(candle => candle.timeframe !== timeframe))) {
+    console.error('[strategy-parity] Supply one native timeframe in every candle or with --timeframe; conflicting frames are not relabeled.');
+    process.exit(1);
+  }
+  for (const candle of candles) candle.timeframe = timeframe;
   let end = args.all ? candles.length : args.end;
   if (end == null || end > candles.length) {
     const cap = 8000;

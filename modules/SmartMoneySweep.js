@@ -156,7 +156,7 @@ class SmartMoneySweep {
     if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return null;
     this.barIndex = priceHistory.length - 1;
 
-    const tfMinutes = this._detectTimeframe(priceHistory);
+    const tfMinutes = this._timeframeMinutes(candle.timeframe);
     if (tfMinutes == null || tfMinutes <= 0) return null;
 
     const barsPerDay = Math.round(390 / tfMinutes);
@@ -956,24 +956,12 @@ class SmartMoneySweep {
   // UTILITY FUNCTIONS
   // ═══════════════════════════════════════════════════════════════════
 
-  _detectTimeframe(priceHistory) {
-    // MOD-MED-02: return null when detection fails (warmup or missing
-    // timestamps) instead of phantom 15. Caller must handle null and skip
-    // signal evaluation if timeframe-dependent logic depends on it.
-    if (priceHistory.length < 2) return null;
-    const t1 = t(priceHistory[priceHistory.length - 1]);
-    const t2 = t(priceHistory[priceHistory.length - 2]);
-    if (!t1 || !t2) return null;
-    const diffMs = Math.abs(t1 - t2);
-    const diffMin = diffMs / 60000;
-    // Snap to common timeframes
-    if (diffMin <= 1.5) return 1;
-    if (diffMin <= 5.5) return 5;
-    if (diffMin <= 16) return 15;
-    if (diffMin <= 35) return 30;
-    if (diffMin <= 65) return 60;
-    if (diffMin <= 250) return 240;
-    return 15;
+  _timeframeMinutes(timeframe) {
+    // Interval identity comes from native ingress. Missing bars and closed
+    // market sessions change spacing, never the timeframe of a candle.
+    const match = typeof timeframe === 'string' && /^(\d+)(m|h|d)$/.exec(timeframe);
+    if (!match || Number(match[1]) <= 0) return null;
+    return Number(match[1]) * ({ m: 1, h: 60, d: 1440 })[match[2]];
   }
 
   _smaVolume(priceHistory, period) {
