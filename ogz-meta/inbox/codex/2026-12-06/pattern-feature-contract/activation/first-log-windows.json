@@ -1,0 +1,77 @@
+{
+  "capturedAt": "2026-12-07T00:50:20.050112+00:00",
+  "windows": [
+    {
+      "service": "ogz-supervisor",
+      "stream": "stdout",
+      "capturePath": "private/first-ogz-supervisor-stdout.log",
+      "startByte": 105979,
+      "endByte": 106657,
+      "bytes": 678,
+      "sha256": "1aa671725014a1d7e74066579fa4cc68879717d03f92e22f6fb4471847456bd4"
+    },
+    {
+      "service": "ogz-supervisor",
+      "stream": "stderr",
+      "capturePath": "private/first-ogz-supervisor-stderr.log",
+      "startByte": 105531,
+      "endByte": 105531,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "service": "ogz-websocket",
+      "stream": "stdout",
+      "capturePath": "private/first-ogz-websocket-stdout.log",
+      "startByte": 589448748,
+      "endByte": 589462111,
+      "bytes": 13363,
+      "sha256": "7aef80c14036b2e30efdcddb1d9af75295f0cf3373a988def7275d65bc108c8f"
+    },
+    {
+      "service": "ogz-websocket",
+      "stream": "stderr",
+      "capturePath": "private/first-ogz-websocket-stderr.log",
+      "startByte": 581588,
+      "endByte": 581588,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "service": "ogz-stripe",
+      "stream": "stdout",
+      "capturePath": "private/first-ogz-stripe-stdout.log",
+      "startByte": 1505,
+      "endByte": 1549,
+      "bytes": 44,
+      "sha256": "b20440c1b822db543780f32fc5f35d55d33ae140bfb2f64c7c7228e761d65931"
+    },
+    {
+      "service": "ogz-stripe",
+      "stream": "stderr",
+      "capturePath": "private/first-ogz-stripe-stderr.log",
+      "startByte": 0,
+      "endByte": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "service": "ogz-prime-v2",
+      "stream": "stdout",
+      "capturePath": "private/first-ogz-prime-v2-stdout.log",
+      "startByte": 29947531975,
+      "endByte": 29949641464,
+      "bytes": 2109489,
+      "sha256": "c90a527f101504e3de891b12e9826fef84163f820c71f8b0ed0ba15af5827301"
+    },
+    {
+      "service": "ogz-prime-v2",
+      "stream": "stderr",
+      "capturePath": "private/first-ogz-prime-v2-stderr.log",
+      "startByte": 358733706,
+      "endByte": 358733781,
+      "bytes": 75,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e"
+    }
+  ]
+}

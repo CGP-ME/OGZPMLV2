@@ -1,0 +1,81 @@
+{
+  "capturedAt": "2026-12-07T00:55:24.845Z",
+  "banks": [
+    {
+      "file": "unified-patterns.paper.crypto.backup.json",
+      "capturedSha256": "1240b798007ba075db9496ebaa4a1bedf1399adf0713ea1f54f6616617282d79",
+      "beforeCount": 10000,
+      "afterCount": 10000,
+      "beforeClassified": 0,
+      "classifiedCount": 0,
+      "featureSchemas": [],
+      "timeframes": [],
+      "classifiedWithOutcomes": 0,
+      "preservedOutcomeRecords": 304,
+      "missingOutcomeRecords": [],
+      "changedOutcomeRecords": [],
+      "removedOutcomeFreeObservations": 15
+    },
+    {
+      "file": "unified-patterns.paper.crypto.json",
+      "capturedSha256": "c930069d3d8eedd2be57e514988bf3b8904b8c14f7e0e597d95f3baab33e86a6",
+      "beforeCount": 10000,
+      "afterCount": 10000,
+      "beforeClassified": 0,
+      "classifiedCount": 6,
+      "featureSchemas": [
+        "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f"
+      ],
+      "timeframes": [
+        "1m",
+        "5m"
+      ],
+      "classifiedWithOutcomes": 0,
+      "preservedOutcomeRecords": 304,
+      "missingOutcomeRecords": [],
+      "changedOutcomeRecords": [],
+      "removedOutcomeFreeObservations": 14
+    },
+    {
+      "file": "unified-patterns.paper.stocks.backup.json",
+      "capturedSha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb",
+      "beforeCount": 10000,
+      "afterCount": 10000,
+      "beforeClassified": 0,
+      "classifiedCount": 0,
+      "featureSchemas": [],
+      "timeframes": [],
+      "classifiedWithOutcomes": 0,
+      "preservedOutcomeRecords": 151,
+      "missingOutcomeRecords": [],
+      "changedOutcomeRecords": [],
+      "removedOutcomeFreeObservations": 0
+    },
+    {
+      "file": "unified-patterns.paper.stocks.json",
+      "capturedSha256": "a3c5fb62706bbb4b183bef59f9cf2eeeb1e2ec728eb0ec601cd51f1766c79b55",
+      "beforeCount": 10000,
+      "afterCount": 10000,
+      "beforeClassified": 0,
+      "classifiedCount": 0,
+      "featureSchemas": [],
+      "timeframes": [],
+      "classifiedWithOutcomes": 0,
+      "preservedOutcomeRecords": 151,
+      "missingOutcomeRecords": [],
+      "changedOutcomeRecords": [],
+      "removedOutcomeFreeObservations": 0
+    }
+  ],
+  "activePositions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "patternCount": 1,
+      "classifiedPatterns": 0,
+      "featureSchemas": []
+    }
+  ],
+  "limits": "Read-only natural paper artifacts. Schema checks cover captured classified records. Counts do not establish a new completed trade, exactly-once delivery, browser rendering or profitability. Outcome-free records can rotate under the existing retention policy."
+}

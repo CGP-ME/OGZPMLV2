@@ -1,0 +1,309 @@
+{
+  "sourceCommit": "15f5786fcf5bc181a2392d14efcfc1b1aa88d53a",
+  "activation": {
+    "authority": "Trey authorized necessary restarts and environment reloads after verified repairs; no new trading settings or forced trades.",
+    "command": [
+      "pm2",
+      "restart",
+      "ecosystem.config.js",
+      "--only",
+      "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+      "--update-env"
+    ],
+    "startedAt": "2026-12-07T00:49:37.862228+00:00",
+    "completedAt": "2026-12-07T00:49:39.450262+00:00",
+    "returncode": 0,
+    "sourceCommit": "15f5786fcf5bc181a2392d14efcfc1b1aa88d53a",
+    "confirmedRemote": "15f5786fcf5bc181a2392d14efcfc1b1aa88d53a",
+    "restartedServices": [
+      "ogz-supervisor",
+      "ogz-websocket",
+      "ogz-stripe",
+      "ogz-prime-v2"
+    ],
+    "retainedPreflightPositions": 1,
+    "stdoutSha256": "68dc82b70a16a6be2408305d163476c7e1ea615025d2415687c9d16fe4a864a9"
+  },
+  "processChanges": [
+    {
+      "name": "ogz-supervisor",
+      "pidChanged": true,
+      "restartCountDelta": 1,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-websocket",
+      "pidChanged": true,
+      "restartCountDelta": 1,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-stripe",
+      "pidChanged": true,
+      "restartCountDelta": 1,
+      "canonicalLaunchEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pidChanged": true,
+      "restartCountDelta": 1,
+      "canonicalLaunchEnvironmentMatches": true
+    }
+  ],
+  "capturedWindowEnd": "2026-12-07T00:54:46.674870+00:00",
+  "healthCapture": "2026-12-07T00:54:52.642758+00:00",
+  "learningCapture": "2026-12-07T00:55:24.845Z",
+  "sourceManifestCount": 854,
+  "sourceUnchangedAcrossActivation": true,
+  "loadedTreeQualification": "Runtime loads the recorded working source, including the ten preserved inherited differences; it is not a clean committed tree. The eleven production repair paths match the reviewed source plus their separately recorded inherited deltas.",
+  "configuration": {
+    "fingerprint": "b82f8aff745cc39dd867f53497f9cfeedb61c237c36f3b9dfb8606eb1c548437",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+    "internalsHash": "150d1e885727737f13cc0135e4a5974641c2e847d625cb444f4d7a6280d83013",
+    "botPersistedDecisionAndRelayAgree": true
+  },
+  "paperMode": "paper",
+  "savedPositions": 1,
+  "savedPositionImmutableFieldsUnchanged": true,
+  "priorCompletedPositionsUnchanged": 1769,
+  "sessionState": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "symbolHaltCount": 0,
+  "nativeIngressPerFrame": {
+    "1m": 266,
+    "5m": 266,
+    "15m": 266,
+    "30m": 266,
+    "1h": 266,
+    "4h": 266,
+    "1d": 266
+  },
+  "completeNaturalAnalyses": 6,
+  "incompleteAnalyses": [],
+  "hydration": [
+    {
+      "traceId": "rest_hydration_1796604596202_k0smnm",
+      "source": "boot_rest_hydration",
+      "hydrated": [
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796605200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796604600000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796604600000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796605200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796605200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796616000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "candles": 250,
+          "requestedCandles": 250,
+          "historyComplete": true,
+          "latestEndTime": 1796688000000
+        }
+      ],
+      "unavailable": [],
+      "recovered": [],
+      "recoveryPending": [],
+      "status": "ready",
+      "brokerId": "kraken",
+      "executionMode": "paper"
+    }
+  ],
+  "featureLearning": {
+    "capturedAt": "2026-12-07T00:55:24.845Z",
+    "banks": [
+      {
+        "file": "unified-patterns.paper.crypto.backup.json",
+        "capturedSha256": "1240b798007ba075db9496ebaa4a1bedf1399adf0713ea1f54f6616617282d79",
+        "beforeCount": 10000,
+        "afterCount": 10000,
+        "beforeClassified": 0,
+        "classifiedCount": 0,
+        "featureSchemas": [],
+        "timeframes": [],
+        "classifiedWithOutcomes": 0,
+        "preservedOutcomeRecords": 304,
+        "missingOutcomeRecords": [],
+        "changedOutcomeRecords": [],
+        "removedOutcomeFreeObservations": 15
+      },
+      {
+        "file": "unified-patterns.paper.crypto.json",
+        "capturedSha256": "c930069d3d8eedd2be57e514988bf3b8904b8c14f7e0e597d95f3baab33e86a6",
+        "beforeCount": 10000,
+        "afterCount": 10000,
+        "beforeClassified": 0,
+        "classifiedCount": 6,
+        "featureSchemas": [
+          "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f"
+        ],
+        "timeframes": [
+          "1m",
+          "5m"
+        ],
+        "classifiedWithOutcomes": 0,
+        "preservedOutcomeRecords": 304,
+        "missingOutcomeRecords": [],
+        "changedOutcomeRecords": [],
+        "removedOutcomeFreeObservations": 14
+      },
+      {
+        "file": "unified-patterns.paper.stocks.backup.json",
+        "capturedSha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb",
+        "beforeCount": 10000,
+        "afterCount": 10000,
+        "beforeClassified": 0,
+        "classifiedCount": 0,
+        "featureSchemas": [],
+        "timeframes": [],
+        "classifiedWithOutcomes": 0,
+        "preservedOutcomeRecords": 151,
+        "missingOutcomeRecords": [],
+        "changedOutcomeRecords": [],
+        "removedOutcomeFreeObservations": 0
+      },
+      {
+        "file": "unified-patterns.paper.stocks.json",
+        "capturedSha256": "a3c5fb62706bbb4b183bef59f9cf2eeeb1e2ec728eb0ec601cd51f1766c79b55",
+        "beforeCount": 10000,
+        "afterCount": 10000,
+        "beforeClassified": 0,
+        "classifiedCount": 0,
+        "featureSchemas": [],
+        "timeframes": [],
+        "classifiedWithOutcomes": 0,
+        "preservedOutcomeRecords": 151,
+        "missingOutcomeRecords": [],
+        "changedOutcomeRecords": [],
+        "removedOutcomeFreeObservations": 0
+      }
+    ],
+    "activePositions": [
+      {
+        "symbol": "BTC-USD",
+        "direction": "long",
+        "executionMode": "paper",
+        "patternCount": 1,
+        "classifiedPatterns": 0,
+        "featureSchemas": []
+      }
+    ],
+    "limits": "Read-only natural paper artifacts. Schema checks cover captured classified records. Counts do not establish a new completed trade, exactly-once delivery, browser rendering or profitability. Outcome-free records can rotate under the existing retention policy."
+  },
+  "pipelineLearning": {
+    "snapshotTimestamp": 1796604603558,
+    "snapshotIso": "2026-12-07T00:50:03.558Z",
+    "patternStats": {
+      "decisionReadsEnabled": true,
+      "policy": "learned_decisions",
+      "total": 10000,
+      "unclassifiedFeatures": 9998,
+      "featureSchemas": [
+        "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f"
+      ],
+      "learning": 10000,
+      "neutral": 0,
+      "promoted": 0,
+      "quarantined": 0,
+      "totalObservations": 52566,
+      "totalOutcomes": 507,
+      "exactMatches": 79527,
+      "dtwMatches": 1076,
+      "evaluations": 2,
+      "highConfidenceSignals": 0,
+      "tradeResults": 0,
+      "signalRatio": 0
+    },
+    "source": "data/pipeline-snapshots.jsonl, emitted by the new process during ordinary startup",
+    "rawCaptureSha256": "e80c462b95ea8df1dbd9efc4ca4f956f0da7ab942efdbd69697d45049ca699bc",
+    "limits": "This snapshot reports live memory classification; old cumulative counters do not mean unclassified outcomes influenced a new decision. No new completed trade is established."
+  },
+  "diagnostics": {
+    "krakenNoDataReconnects": 0,
+    "dashboardHeartbeatTimeouts": 0,
+    "dashboardTraceBackpressureWarnings": 0,
+    "gapBackfillsCompleted": 0,
+    "supervisor": "One HTTP 502 health transition followed by recovery during service restart.",
+    "untimestampedBotStderr": "One 75-byte StateManager dashboard WebSocket closure in the preflight-to-first capture; precise process/time attribution unavailable. New process subsequently connects.",
+    "stderrBytesAddedAfterFirstCapture": {
+      "ogz-supervisor": 0,
+      "ogz-websocket": 0,
+      "ogz-stripe": 0,
+      "ogz-prime-v2": 0
+    }
+  },
+  "journal": {
+    "pathsRetained": 2963,
+    "missingPaths": 0,
+    "mutableReplayPrefixesChanged": 2,
+    "originalBodiesRetained": false
+  },
+  "verificationCorrection": "Artifact checker initially omitted the internals.json feature-definition owner. Corrected only the checker to ConfigLoader.js:1126 exact merge; see learning-checker-correction.json.",
+  "limits": [
+    "Natural paper window and recorded source/state only; no forced order, filled-trade cycle, browser rendering or profitability claim.",
+    "No natural completed-position learning event occurred in this window. The existing position retains its original unclassified entry record.",
+    "Existing observation retention rotated outcome-free records; all prior outcome-bearing records compare equal. Mutable replay bodies were not copied before activation, so byte-for-byte preservation is not claimed.",
+    "Pooled outcome confidence still implying direction, conditional TRAI duplicate/attribution and broader learning acceptance remain open.",
+    "GitHub reported the existing 112 default-branch dependency alerts (one critical); this activation did not investigate or resolve them."
+  ],
+  "artifactSha256": {
+    "before-boundary.json": "3b17b0e708e340ca182196414e4cadcc1af46bcb4baf4c2a74d11992ba2b9a47",
+    "after-boundary.json": "ff36ba43470610a9ce4fb0caa51a166ce85872acd89c14321dcfa1da08f8f276",
+    "final-boundary.json": "3482debfa2b5ab704b130bc60365f7a3e8cb4f5984572c2e6495167b5ccc1c89",
+    "source-preflight.json": "89502d6c721abc7e60cdef4098ed830a3847636a70b14f8ac2ed36e2dbd370b1",
+    "activation-command.json": "fdebddb1443e0417b51da6737fb4a0a1335e5e28474abdc8db17d6898961b21b",
+    "runtime-verification.json": "77942dd079eaa00d6eb6ee004e67ab678b88d5f78d3befce68198bdb519c0f53",
+    "learning-verification.json": "5690c23b6e2c1cb848fcaf194b81e444dbdb1e50eecb3cc66270ea8a3d447ee7",
+    "pipeline-learning-receipt.json": "970e3806e003c0e597e7e2370f06cd6beccfa59e0dcf5947aa17f271fc3e0aa3",
+    "learning-checker-correction.json": "6329c879331a7bdf714ec55856434783267b4824a6b07da4386b4644e4082696",
+    "first-log-windows.json": "06cf55f31fb87cd0838ae854402840570916192b5c0196e62f98349550a20c3c",
+    "log-windows.json": "98133776779e46385a30769cc3f8325a30525e038abd468ae99f380b1c30aa76"
+  }
+}

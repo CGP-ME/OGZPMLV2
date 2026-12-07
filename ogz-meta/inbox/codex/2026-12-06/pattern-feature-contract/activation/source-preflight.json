@@ -1,0 +1,23 @@
+{
+  "priorActivation": "ogz-meta/inbox/codex/2026-12-06/candle-pattern-actionability/activation",
+  "reviewTree": "6b45f34016bf4404c103b5311e0b75e2710bea52",
+  "sourceCount": 854,
+  "changedSincePriorActivation": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/EnhancedPatternRecognition.js",
+    "core/FeatureExtractor.js",
+    "core/OrderExecutor.js",
+    "core/StrategyOrchestrator.js",
+    "core/TRAIDecisionModule.js",
+    "core/TradingLoop.js",
+    "core/UnifiedPatternMemory.js",
+    "core/trai_core.js",
+    "foundation/ConfigLoader.js",
+    "run-empire-v2.js"
+  ],
+  "unexplainedSourceChanges": [],
+  "candidateAndWorkingHashes": "../source-manifest.json",
+  "nonCodeDifference": "CHANGELOG.md contains the already-pushed 70132342 activation entry; all 11 prior production bytes equal this repair starting copies.",
+  "initialCheck": "An initial expectation of exactly 11 changed paths also observed CHANGELOG.md. Classified the previous activation documentation separately; no unexplained executable change."
+}

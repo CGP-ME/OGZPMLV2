@@ -1,0 +1,6 @@
+{
+  "initialResult": "Artifact checker failed on trendBullishValue: saved definition 0.85 versus undefined in settings.json.",
+  "cause": "The checker initially read normalization only from settings.json. ConfigLoader.js:1126 explicitly merges settings.featureExtraction followed by internals.featureExtraction; five definition values belong to internals.json.",
+  "correction": "Read both canonical JSON owners using that exact merge. No production source or configuration changed.",
+  "originalChecker": "private/learning-checker-initial.cjs"
+}

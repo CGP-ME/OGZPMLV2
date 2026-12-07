@@ -1,0 +1,24 @@
+{
+  "authority": "Trey authorized necessary restarts and environment reloads after verified repairs; no new trading settings or forced trades.",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-07T00:49:37.862228+00:00",
+  "completedAt": "2026-12-07T00:49:39.450262+00:00",
+  "returncode": 0,
+  "sourceCommit": "15f5786fcf5bc181a2392d14efcfc1b1aa88d53a",
+  "confirmedRemote": "15f5786fcf5bc181a2392d14efcfc1b1aa88d53a",
+  "restartedServices": [
+    "ogz-supervisor",
+    "ogz-websocket",
+    "ogz-stripe",
+    "ogz-prime-v2"
+  ],
+  "retainedPreflightPositions": 1,
+  "stdoutSha256": "68dc82b70a16a6be2408305d163476c7e1ea615025d2415687c9d16fe4a864a9"
+}
