@@ -2,7 +2,35 @@
 
 **Author:** Trey Buhidar (The Architect)
 **Status:** North star document. This is the vision OGZPrime is being built toward.
-**Last updated:** 2026-04-07
+**Last updated:** 2026-12-07 — Trey's customer-configuration and learned-pattern sizing clarification. The dated April status below remains historical.
+
+## Customer control and truthful configuration — Trey, 2026-12-07
+
+Customers must be able to configure the supported strategy, entry, exit, confidence, pattern-learning, sizing and risk settings. Customers who do not want to configure everything themselves receive a complete recommended baseline with its settings filled in. Onboarding for that supplied baseline includes the customer signing a waiver. This records the product requirement; it does not supply the waiver text or claim the onboarding flow is implemented.
+
+The recommended baseline and customer adjustments use the same canonical configuration owners. The selected baseline is explicit and versioned. Its values and customer changes remain visible, and receipts identify what the bot actually used and where it came from. A recommendation is a starting configuration whose behavior must be verified, not an assertion that its numbers are optimally profitable.
+
+**No hidden overrides, silent substitutions or surprise behavior are allowed.** Selecting a baseline does not authorize another configuration path, undocumented setting changes, invented values for missing trading data or undisclosed changes to customer choices. If a configured limit changes the final order size, the receipt must name that limit and show the resulting amount. Missing required inputs must be surfaced through the applicable doctrine rather than concealed behind plausible replacements.
+
+### Learned patterns inform sizing; they do not invent direction
+
+A market pattern remains the same pattern regardless of which strategy recognizes it. Keep shared pattern recognition separate from the outcome of a particular trade: executed direction, strategy, entry, exit, costs and net result describe what was done with that pattern. This ruling does not create separate long/short banks or require automatic partitioning by strategy.
+
+A favorable historical result means investigate whether the evidence is relevant to the proposed trade. It does not mean buy, sell or automatically increase the strategy's ranking confidence. The strategy owns its proposed direction and entry/exit rules. Suitable learned-pattern evidence may justify a **position-sizing boost**, using customer-configurable qualifications and multipliers.
+
+Trey's illustrative tiers are:
+
+| Historical success rate example | Position-size multiplier example |
+| --- | --- |
+| 70% | 1.2x |
+| 80% | 1.6x |
+| 90% | 2.0x |
+
+These examples are configurable, not hardwired profitability promises. A historical success rate must identify its population and sample count; it is not automatically a probability that price will rise or that the next trade will win. Eligibility, required history and tier settings must be explicit. No supporting history means no invented supporting evidence.
+
+The existing sizing owner applies any qualified boost once, accounts explicitly for other sizing factors, and enforces the configured per-trade and aggregate limits. Receipts must show the matched evidence, whether and why a boost qualified, the selected tier, requested size and final size after limits. The same evidence must not silently increase both a strategy score and its position multiplier.
+
+This dated clarification governs learned-pattern-history influence over the older pattern-modulator wording below. It records intended behavior; implementation and runtime acceptance require their own receipts.
 
 ---
 
