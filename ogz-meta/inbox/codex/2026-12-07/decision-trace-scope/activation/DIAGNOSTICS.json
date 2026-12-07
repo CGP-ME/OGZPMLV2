@@ -1,0 +1,37 @@
+{
+  "botStderrLines": [
+    "[SMS] VP RTH filter: only 64/130 RTH bars, falling back",
+    "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+  ],
+  "timestamped": false,
+  "postBootConnectionLines": [
+    "[WebSocketManager] Dashboard WebSocket connected",
+    "[WebSocketManager] Sent authentication to dashboard",
+    "[WebSocketManager] Dashboard authentication successful",
+    "[StateManager] Dashboard WebSocket connected",
+    "[TRAI] Dashboard WebSocket connected",
+    "[TRAI] Dashboard WebSocket connected",
+    "[Kraken] WebSocket connected",
+    "[Kraken] WebSocket auth token obtained"
+  ],
+  "smsSource": {
+    "file": "modules/SmartMoneySweep.js",
+    "startLine": 339,
+    "conditionLine": 348,
+    "warningLine": 350,
+    "substitutionLine": 353,
+    "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+    "unchangedFromBase": true,
+    "behavior": "When requested cash-session candles are too few, return the recent unfiltered candle slice; warn once per instance.",
+    "status": "Existing Stop 3 strategy behavior recorded, not repaired by the timeframe patch."
+  },
+  "deliveryDiagnostic": {
+    "source": "GitHub push output",
+    "defaultBranchDependencyAlerts": 112,
+    "critical": 1,
+    "high": 38,
+    "moderate": 63,
+    "low": 10,
+    "status": "Remote default-branch alert summary, not independently assessed in this bounded repair."
+  }
+}

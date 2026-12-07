@@ -1,0 +1,16 @@
+{
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-07T08:30:31.764832+00:00",
+  "completedAt": "2026-12-07T08:30:32.966103+00:00",
+  "exitCode": 0,
+  "environmentSource": "config/internals.json deployment.pm2.launchEnvironment plus services.supervisor.pm2Home",
+  "profile": "paper",
+  "onlyRestart": "ogz-prime-v2"
+}

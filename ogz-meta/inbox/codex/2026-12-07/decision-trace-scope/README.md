@@ -65,6 +65,8 @@ Independent Astra source and artifact reviews completed under Trey's explicit
 Mercury exception with no introduced blocker for this bounded repair. The source
 conclusion was frozen before disclosure of author results; `REVIEW.md` records
 the independent comparisons and the corrected runtime-checker admission issue.
-Runtime activation remains pending until the atomic push.
-Activation receipts will be recorded separately in this packet's `activation/`
-directory. This repair does not close Stop 3 or configure learning sizing boosts.
+Source repair `c44336c5` was pushed, then activated under Trey's existing approval.
+The independently checked natural paper receipt now identifies 1m at analysis,
+strategy, skip and persisted autopsy. See `activation/README.md` for the process,
+source/configuration, preservation and diagnostic boundaries. This repair does
+not close Stop 3 or configure learning sizing boosts.

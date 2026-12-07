@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "c44336c5a07faeb38d59ade7f618e11bc3de4d81",
+  "confirmedRemote": "c44336c5a07faeb38d59ade7f618e11bc3de4d81",
+  "branch": "codex/archive-legacy-env",
+  "sourceCount": 854,
+  "changedSincePriorActivation": [
+    "CHANGELOG.md",
+    "core/TradingLoop.js"
+  ],
+  "inheritedTrackedBodiesPreserved": 10,
+  "paperActivationAuthority": "Existing explicit Trey restart/reload authorization after verified repair",
+  "onlyRestart": "ogz-prime-v2",
+  "sourceSha256": "a7a52e52b400301aefec5c57c4cc70f36b4d71f63cfc6abb9e11ba2140d7c1bb"
+}

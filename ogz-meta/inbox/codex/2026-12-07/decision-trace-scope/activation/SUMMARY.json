@@ -1,0 +1,77 @@
+{
+  "sourceCommit": "c44336c5a07faeb38d59ade7f618e11bc3de4d81",
+  "activation": {
+    "command": [
+      "pm2",
+      "restart",
+      "ecosystem.config.js",
+      "--only",
+      "ogz-prime-v2",
+      "--update-env"
+    ],
+    "startedAt": "2026-12-07T08:30:31.764832+00:00",
+    "completedAt": "2026-12-07T08:30:32.966103+00:00",
+    "exitCode": 0,
+    "environmentSource": "config/internals.json deployment.pm2.launchEnvironment plus services.supervisor.pm2Home",
+    "profile": "paper",
+    "onlyRestart": "ogz-prime-v2"
+  },
+  "naturalTrace": "candle_1796632260267_5w1pfk",
+  "timeframes": {
+    "ANALYSIS_START": "1m",
+    "STRATEGY_DECISION": "1m",
+    "DECISION_SKIP": "1m",
+    "DECISION_AUTOPSY": "1m"
+  },
+  "savedTimeframe": "1m",
+  "paper": true,
+  "onlineProcesses": 4,
+  "restartIncrements": {
+    "ogz-supervisor": 0,
+    "ogz-websocket": 0,
+    "ogz-stripe": 0,
+    "ogz-prime-v2": 1
+  },
+  "beforePositions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 0.004983062182349253
+    }
+  ],
+  "afterPositions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 0.004983062182349253
+    }
+  ],
+  "closedPositionsBefore": 1783,
+  "closedPositionsAfter": 1783,
+  "priorClosedRowsEqual": true,
+  "journalCollector": {
+    "journalFilesBefore": 2991,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": []
+  },
+  "sourceUnchangedDuringCapture": true,
+  "dotenvUnchanged": true,
+  "canonicalEnvironmentMatches": true,
+  "windowCapturedAt": "2026-12-07T08:31:25.414565+00:00",
+  "stderrLines": [
+    "[SMS] VP RTH filter: only 64/130 RTH bars, falling back",
+    "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+  ],
+  "postBootFaultCounts": {
+    "nativeDataWatchdogFailures": 0,
+    "heartbeatTimeouts": 0,
+    "traceBackpressureWarnings": 0
+  },
+  "otherServicesStderrEmpty": true,
+  "limits": "Natural 1m HOLD receipt; all-frame proof is isolated. No browser, new fills, completed learning or whole-bot acceptance. Raw stderr lines are untimestamped. Complete post-window journal bodies are not retained for an independent byte comparison. Immutable position fields and retained remaining quantity are checked separately.",
+  "finalCapturedAt": "2026-12-07T08:33:37.265867+00:00",
+  "noAdditionalRestartsThroughFinalCapture": true,
+  "finalPositionMatches": true
+}

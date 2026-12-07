@@ -1,0 +1,130 @@
+{
+  "checkedAt": "2026-12-07T08:31:26.183935+00:00",
+  "windowCapturedAt": "2026-12-07T08:31:25.414565+00:00",
+  "sourceCommit": "c44336c5a07faeb38d59ade7f618e11bc3de4d81",
+  "mode": "paper",
+  "canonicalConfiguration": {
+    "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+    "internalsHash": "ff75f96bdb4dfcbc47751df56a465146fb3758d584ccad93b5816a1738512b1f"
+  },
+  "configFingerprint": "b9b78dde75807240b7898bea5f1a0d07304cc718ec851b040c0a585f8663f78f",
+  "naturalAnalyses": 1,
+  "checks": [
+    {
+      "traceId": "candle_1796632260267_5w1pfk",
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "action": null,
+          "reason": null,
+          "skipReason": null,
+          "persisted": null,
+          "configuration": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "action": null,
+          "reason": null,
+          "skipReason": null,
+          "persisted": null,
+          "configuration": null
+        },
+        "DECISION_SKIP": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "action": null,
+          "reason": "hold_direction|below_min_confidence",
+          "skipReason": null,
+          "persisted": null,
+          "configuration": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "reason": null,
+          "skipReason": "hold_direction",
+          "persisted": true,
+          "configuration": {
+            "fingerprint": "b9b78dde75807240b7898bea5f1a0d07304cc718ec851b040c0a585f8663f78f",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+            "internalsHash": "ff75f96bdb4dfcbc47751df56a465146fb3758d584ccad93b5816a1738512b1f"
+          }
+        }
+      },
+      "savedDecision": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "configuration": {
+          "fingerprint": "b9b78dde75807240b7898bea5f1a0d07304cc718ec851b040c0a585f8663f78f",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+          "internalsHash": "ff75f96bdb4dfcbc47751df56a465146fb3758d584ccad93b5816a1738512b1f"
+        },
+        "decision": {
+          "action": "HOLD",
+          "direction": null,
+          "confidence": 0,
+          "blockReason": null,
+          "exitReason": null,
+          "tradeId": null
+        },
+        "skipReason": "hold_direction",
+        "lineSha256": "5569be0eba49a1f8dae850ac656f00eb9d71d6e76fcb3a1ae2e23925ba68b812"
+      }
+    }
+  ],
+  "traceCounts": {
+    "CANDLE_INGRESS": 651,
+    "CANDLE_NORMALIZED": 651,
+    "LAST_PRICE_INFLUENCE": 658,
+    "CANDLE_PROCESSOR_RECEIVED": 651,
+    "CANDLE_ACCEPTED": 2401,
+    "CANDLE_OBSERVATION_ONLY": 186,
+    "BOOT_REST_HYDRATION_CANDLE": 1750,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 1,
+    "ANALYSIS_START": 1,
+    "STRATEGY_DECISION": 1,
+    "DECISION_SKIP": 1,
+    "DECISION_AUTOPSY": 3,
+    "EXIT_ONLY_START": 2
+  },
+  "otherTraceStages": {
+    "trace_1796632269609_tkky9z": [
+      "DECISION_AUTOPSY"
+    ],
+    "trace_1796632285007_zwlf73": [
+      "DECISION_AUTOPSY"
+    ]
+  },
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "BTC-USD",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "priorClosedRowsEqual": true,
+    "journalFilesBefore": 2991,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [],
+    "sourceUnchanged": true,
+    "dotenvUnchanged": true
+  },
+  "savedAutopsyCustody": {
+    "rows": 1,
+    "sha256": "f9b1b2726266db30be05d62cd09127bb72e1d45d37632d692283d1717a493053"
+  },
+  "limits": "Natural paper-log and persisted-autopsy window only. All-frame skip-path coverage is isolated; browser rendering, every strategy, fills and whole-bot acceptance are not established here."
+}
