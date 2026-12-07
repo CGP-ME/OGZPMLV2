@@ -1391,6 +1391,12 @@ class TradingLoop {
       }
     );
 
+    for (const history of orchResult.historyReadiness) {
+      emitTrace(this.ctx, 'STRATEGY_HISTORY', {
+        ...history, traceId, symbol, timeframe: analysisTimeframe,
+      });
+    }
+
     const tradingDirection = orchResult.direction; // 'buy', 'sell', or 'hold'
     // HIGH-25: throw on non-finite orchestrator confidence. `undefined/100` and
     // `NaN/100` both produce NaN; `NaN < minConfidence` is false, so all entries

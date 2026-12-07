@@ -1,0 +1,186 @@
+{
+  "reviewedTree": "94d52da4c393360fc5ef03517845bd7623d84609",
+  "base": "c7edec8ab603b2967ca4ba0b3060185b2f896853",
+  "runs": {
+    "before": {
+      "result": {
+        "phase": "before",
+        "sourceFilesVerified": 854,
+        "results": [
+          {
+            "mode": "shortage",
+            "action": "HOLD",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "unavailable",
+              "reason": "profile_history_incomplete",
+              "required": 130,
+              "available": 250,
+              "qualified": 70,
+              "selected": 0
+            },
+            "stdoutEvents": 0,
+            "websocketEvents": 0,
+            "rendered": null,
+            "analysisTraceId": "sms_history_before_shortage",
+            "savedDecision": "HOLD",
+            "capturedHandoffs": [],
+            "actualFills": 0
+          },
+          {
+            "mode": "ready_signal",
+            "action": "BUY",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "ready",
+              "reason": null,
+              "required": 130,
+              "available": 700,
+              "qualified": 200,
+              "selected": 130
+            },
+            "stdoutEvents": 0,
+            "websocketEvents": 0,
+            "rendered": null,
+            "analysisTraceId": "sms_history_before_ready_signal",
+            "savedDecision": "BUY",
+            "capturedHandoffs": [
+              "BUY"
+            ],
+            "actualFills": 0
+          },
+          {
+            "mode": "winner",
+            "action": "BUY",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "ready",
+              "reason": null,
+              "required": 130,
+              "available": 700,
+              "qualified": 200,
+              "selected": 130
+            },
+            "stdoutEvents": 0,
+            "websocketEvents": 0,
+            "rendered": null,
+            "analysisTraceId": "sms_history_before_winner",
+            "savedDecision": "BUY",
+            "capturedHandoffs": [
+              "BUY"
+            ],
+            "actualFills": 0
+          }
+        ],
+        "limits": "Actual orchestrator, SMS, TradingLoop, TraceSpine and live-report handlers; controlled candles, competing signal, DOM and execution boundary. No host orders, broker or visual browser proof."
+      },
+      "logSha256": "62221bffa987b32803a96a9f84b40a1f0c2e5be03cac9895812d28fbb5d7a5d0"
+    },
+    "after": {
+      "result": {
+        "phase": "after",
+        "sourceFilesVerified": 854,
+        "results": [
+          {
+            "mode": "shortage",
+            "action": "HOLD",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "unavailable",
+              "reason": "profile_history_incomplete",
+              "required": 130,
+              "available": 250,
+              "qualified": 70,
+              "selected": 0
+            },
+            "stdoutEvents": 1,
+            "websocketEvents": 1,
+            "rendered": "STRATEGY_HISTORY | reason profile_history_incomplete | status unavailable | strategy SmartMoneySweep | required 130 | available 250 | qualified 70 | selected 0",
+            "analysisTraceId": "sms_history_after_shortage",
+            "savedDecision": "HOLD",
+            "capturedHandoffs": [],
+            "actualFills": 0
+          },
+          {
+            "mode": "ready_signal",
+            "action": "BUY",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "ready",
+              "reason": null,
+              "required": 130,
+              "available": 700,
+              "qualified": 200,
+              "selected": 130
+            },
+            "stdoutEvents": 1,
+            "websocketEvents": 1,
+            "rendered": "STRATEGY_HISTORY | status ready | strategy SmartMoneySweep | required 130 | available 700 | qualified 200 | selected 130",
+            "analysisTraceId": "sms_history_after_ready_signal",
+            "savedDecision": "BUY",
+            "capturedHandoffs": [
+              "BUY"
+            ],
+            "actualFills": 0
+          },
+          {
+            "mode": "winner",
+            "action": "BUY",
+            "readiness": {
+              "strategyName": "SmartMoneySweep",
+              "source": "CandleStore",
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "cutoff": 1796410800000,
+              "status": "ready",
+              "reason": null,
+              "required": 130,
+              "available": 700,
+              "qualified": 200,
+              "selected": 130
+            },
+            "stdoutEvents": 1,
+            "websocketEvents": 1,
+            "rendered": "STRATEGY_HISTORY | status ready | strategy SmartMoneySweep | required 130 | available 700 | qualified 200 | selected 130",
+            "analysisTraceId": "sms_history_after_winner",
+            "savedDecision": "BUY",
+            "capturedHandoffs": [
+              "BUY"
+            ],
+            "actualFills": 0
+          }
+        ],
+        "limits": "Actual orchestrator, SMS, TradingLoop, TraceSpine and live-report handlers; controlled candles, competing signal, DOM and execution boundary. No host orders, broker or visual browser proof."
+      },
+      "logSha256": "194816fec2c8577dd178134c89b9f819331124799ebfd7d69ae294ce9bd0ebbe"
+    }
+  },
+  "fixtureSha256": "9a7c2dfa3ec963d4558113def7b29e71869bb5161ddffbb58c1ffbaae2035819",
+  "manifestSha256": "4d5dd5bcabb343c33921d19cf0a453ba342bb764c2791faef204f76d9f023a0e"
+}

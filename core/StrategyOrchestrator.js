@@ -1852,7 +1852,7 @@ class StrategyOrchestrator {
           ? scopedSmartMoneySweep.observe(latestCandle, candles, history)
           : scopedSmartMoneySweep.update(latestCandle, candles, history);
         const readiness = scopedSmartMoneySweep.historyStatus;
-        emitTrace({}, 'STRATEGY_HISTORY', { traceId: createTraceId('strategy_history'), ...readiness });
+        ctx.historyReadiness.push({ ...readiness });
         if (readiness.status !== 'ready') return this._recordStrategyUnavailable({
           strategyName: 'SmartMoneySweep', source: 'native_profile_history',
           reason: readiness.reason, ctx, history: readiness,
@@ -2089,7 +2089,8 @@ class StrategyOrchestrator {
     this.evalCount++;
 
     const entrySizingInput = ConfigLoader.getEntrySizingInput();
-    const ctx = { indicators, patterns, regime, priceHistory, extras, entriesEnabled: true };
+    const historyReadiness = [];
+    const ctx = { indicators, patterns, regime, priceHistory, extras, entriesEnabled: true, historyReadiness };
     const unavailableStrategies = [];
     this.currentEvaluationUnavailableStrategies = unavailableStrategies;
     if (entrySizingInput.issues.length > 0) {
@@ -2639,6 +2640,7 @@ class StrategyOrchestrator {
         action: 'HOLD',
         results: publicResults,
         qualified: [],
+        historyReadiness,
         unavailableStrategies: publicUnavailableStrategies,
       };
       return {
@@ -2652,6 +2654,7 @@ class StrategyOrchestrator {
         mtfConfluenceSnapshot,
         allResults: publicResults,
         filteredResults: publicFilteredResults,
+        historyReadiness,
         unavailableStrategies: publicUnavailableStrategies,
         reasons
       };
@@ -2782,6 +2785,7 @@ class StrategyOrchestrator {
       entryTriggerClass: winner.entryTriggerClass || winner.signalData?.triggerClass || null,
       allResults: results.map(publicResult),
       filteredResults: publicFilteredResults,
+      historyReadiness,
       unavailableStrategies: publicUnavailableStrategies,
       reasons,
       // Signal breakdown for trade logging (compatible with existing signalBreakdown format)

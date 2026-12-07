@@ -80,6 +80,7 @@
         'REST_RECOVERY_SCOPE_REJECTED',
         'STATE_MUTATION',
         'STRATEGY_DECISION',
+        'STRATEGY_HISTORY',
         'TTP_STALE_DATA_QUARANTINE',
         'WEBHOOK_ACCEPTED_WITHOUT_ORDER_ID',
         'LIVENESS_REST_BACKFILL_CANDLE',
@@ -1069,6 +1070,12 @@
         if (reason != null) bits.push('reason ' + eventText(reason));
         if (winner != null) bits.push('winner ' + eventText(winner));
         if (status != null) bits.push('status ' + eventText(status));
+        if (normalizedName === 'STRATEGY_HISTORY') {
+            if (fields.strategyName != null) bits.push('strategy ' + eventText(fields.strategyName));
+            for (const key of ['required', 'available', 'qualified', 'selected']) {
+                if (fields[key] != null) bits.push(key + ' ' + eventText(fields[key]));
+            }
+        }
         if (skipReason != null) bits.push('skip ' + eventText(skipReason));
         if (confidencePct != null) bits.push('confidence ' + (confidencePctText || eventText(confidencePct)));
         else if (confidenceRaw != null) bits.push('confidence ' + (confidenceRawText || eventText(confidenceRaw)));

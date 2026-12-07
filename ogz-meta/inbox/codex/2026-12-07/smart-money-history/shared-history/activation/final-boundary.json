@@ -1,0 +1,164 @@
+{
+  "capturedAt": "2026-12-07T15:39:44.610952+00:00",
+  "head": "c7edec8ab603b2967ca4ba0b3060185b2f896853",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1653487,
+      "status": "online",
+      "startedAt": 1796657705591,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1653479,
+      "status": "online",
+      "startedAt": 1796657705413,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1653488,
+      "status": "online",
+      "startedAt": 1796657705615,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1653536,
+      "status": "online",
+      "startedAt": 1796657707516,
+      "restartCount": 12,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceCount": 854,
+  "sourceManifestSha256": "7d4a9bd8c6a66ed19065c95c8a913e087eec72c607b491246e8102a4d84073a7",
+  "configFiles": {
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "positions": [
+    {
+      "symbol": "RIOT",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 10
+    }
+  ],
+  "closedPositions": 1816,
+  "pauseReason": null,
+  "symbolHaltCount": 1,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "stocks"
+  },
+  "banks": [
+    {
+      "path": "data/unified-patterns.paper.crypto.backup.json",
+      "size": 8721421,
+      "sha256": "0e14793f817f6fd61d6e6e7b4622bda9d19048091bfe2d5c0d6c40b5809e50cb"
+    },
+    {
+      "path": "data/unified-patterns.paper.crypto.json",
+      "size": 8721421,
+      "sha256": "de10a60b9d93d7694750ffd2918bc9327c4b3752dd108d4bf0ec40c8f6a0a2b3"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.backup.json",
+      "size": 8671040,
+      "sha256": "50ee63964240a5c42598fd8a900a4062e020467e284972b126a32a4bf663585f"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.json",
+      "size": 8692898,
+      "sha256": "d99c2e73b7243539a54973505e1c7c9dd424849243646da78f5742abd02bcb1b"
+    }
+  ],
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "RIOT",
+        "stillOpen": false,
+        "closedRecordPresent": true,
+        "changedImmutableFields": []
+      }
+    ],
+    "priorClosedRowsEqual": true,
+    "journalFilesBefore": 3053,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [
+      {
+        "pathSha256": "1ccebf2d57bfd56410d2de0244be322d4280a79a96a8aca42821df534e241512",
+        "filename": "SIM_1796655300538_hm97ie.json"
+      },
+      {
+        "pathSha256": "4bf6c1d354b6dc2cea03fa59af5007773f3eab7a1bba1b2188dbacbe75ad39b5",
+        "filename": "SIM_1796655603657_og8hb8.json"
+      },
+      {
+        "pathSha256": "10a36435049b8cae6c31abf8e70d6426d9c0ab0ccc1fbfafd40f6efef601dc0c",
+        "filename": "SIM_1796657220676_a4hhcq.json"
+      },
+      {
+        "pathSha256": "c25ad1b1d08807387fbb249fa074a673911ffa2090dcbc538fe51b074bfc35ca",
+        "filename": "SIM_1796654103636_cvk5y7.json"
+      },
+      {
+        "pathSha256": "1270e8cc7a6cce422d4382c82dbed86f16d7dffae980cf45d21b01b2e4ac5da5",
+        "filename": "SIM_1796655780887_k76tnl.json"
+      },
+      {
+        "pathSha256": "5ae5ed244af0b291a24102ba0da35ca83d009a0231c6fd95f1df6cb442f7fc26",
+        "filename": "SIM_1796656080492_dgwxbr.json"
+      },
+      {
+        "pathSha256": "77c98992e0cf3297e4b404a1a74fef1333936ef0e5f220979a8bce4e9965aaff",
+        "filename": "SIM_1796408702392_a9hxd8.json"
+      }
+    ],
+    "sourceUnchanged": true,
+    "dotenvUnchanged": true
+  }
+}
