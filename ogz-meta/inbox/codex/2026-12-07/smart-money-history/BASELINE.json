@@ -1,0 +1,422 @@
+{
+  "status": "baseline_defects_reproduced",
+  "sourceHead": "7aba424c2e3a535d279e8ca743f008702ba46064",
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "effectiveConfig": {
+    "maxCandles": 250,
+    "minimumVpRthFraction": 0.5,
+    "strategy": {
+      "minimumHistoryBars": 30,
+      "vpDays": 5,
+      "vpBins": 50,
+      "valueAreaPct": 70,
+      "bodyWeightPct": 70,
+      "lvnPctile": 20,
+      "ivbMinutes": 30,
+      "cashSessionStartHour": 9,
+      "cashSessionStartMinute": 30,
+      "cashSessionEndHour": 16,
+      "cashSessionEndMinute": 0,
+      "volAvgLen": 20,
+      "absorbBodyPct": 35,
+      "absorbWickPct": 60,
+      "absorbVolMult": 1.2,
+      "initBodyPct": 60,
+      "absorbBodyProgPct": 50,
+      "absorbWickProgPct": 40,
+      "absorbVolProgMult": 0.9,
+      "initBodyProgPct": 45,
+      "cvdDivLen": 10,
+      "atrLen": 14,
+      "lowConvATRMult": 0.5,
+      "midConvATRMult": 1,
+      "highConvATRMult": 1.5,
+      "slBufferPct": 0.15,
+      "maxLossPct": 0.3,
+      "maxHoldBars": 60,
+      "useSessionFilter": true,
+      "validSessionStartHour": 9,
+      "validSessionStartMinute": 45,
+      "validSessionEndHour": 15,
+      "validSessionEndMinute": 45,
+      "vpRthOnly": true,
+      "vpLookbackBars": 0,
+      "sweepMaxOffset": 3,
+      "minConditionsGate": 0,
+      "tierHigh": 0.975,
+      "tierMid": 0.775,
+      "tierFloor": 0.625,
+      "breakHigh": 5,
+      "breakMid": 3,
+      "confidenceMode": "tiered",
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "label": "canonical_store_1m",
+      "inputCandles": 250,
+      "detectedMinutes": 1,
+      "requiredVpBars": 1950,
+      "input": {
+        "candles": 250,
+        "matchingCashClock": 0,
+        "first": 1796616360000,
+        "last": 1796631300000
+      },
+      "profileCalls": [],
+      "warnings": [],
+      "signal": null
+    },
+    {
+      "label": "adequate_regular_session_input_1m",
+      "inputCandles": 1950,
+      "detectedMinutes": 1,
+      "requiredVpBars": 1950,
+      "input": {
+        "candles": 1950,
+        "matchingCashClock": 1950,
+        "first": 1796135400000,
+        "last": 1796677140000
+      },
+      "profileCalls": [
+        {
+          "candles": 1950,
+          "matchingCashClock": 1950,
+          "first": 1796135400000,
+          "last": 1796677140000,
+          "profile": {
+            "vah": 101.04,
+            "val": 100,
+            "poc": 100.04,
+            "profileBias": 1,
+            "lvnLevels": [
+              98.04,
+              98.12,
+              98.2,
+              98.28,
+              98.36,
+              98.44,
+              98.52,
+              98.6,
+              98.68,
+              98.76
+            ],
+            "vpHigh": 102,
+            "vpLow": 98
+          }
+        }
+      ],
+      "warnings": [],
+      "signal": null
+    },
+    {
+      "label": "canonical_store_5m",
+      "inputCandles": 250,
+      "detectedMinutes": 5,
+      "requiredVpBars": 390,
+      "input": {
+        "candles": 250,
+        "matchingCashClock": 78,
+        "first": 1796556600000,
+        "last": 1796631300000
+      },
+      "profileCalls": [],
+      "warnings": [],
+      "signal": null
+    },
+    {
+      "label": "adequate_regular_session_input_5m",
+      "inputCandles": 390,
+      "detectedMinutes": 5,
+      "requiredVpBars": 390,
+      "input": {
+        "candles": 390,
+        "matchingCashClock": 390,
+        "first": 1796135400000,
+        "last": 1796676900000
+      },
+      "profileCalls": [
+        {
+          "candles": 390,
+          "matchingCashClock": 390,
+          "first": 1796135400000,
+          "last": 1796676900000,
+          "profile": {
+            "vah": 101.04,
+            "val": 100,
+            "poc": 100.04,
+            "profileBias": 1,
+            "lvnLevels": [
+              98.04,
+              98.12,
+              98.2,
+              98.28,
+              98.36,
+              98.44,
+              98.52,
+              98.6,
+              98.68,
+              98.76
+            ],
+            "vpHigh": 102,
+            "vpLow": 98
+          }
+        }
+      ],
+      "warnings": [],
+      "signal": null
+    },
+    {
+      "label": "canonical_store_15m",
+      "inputCandles": 250,
+      "detectedMinutes": 15,
+      "requiredVpBars": 130,
+      "input": {
+        "candles": 250,
+        "matchingCashClock": 64,
+        "first": 1796407200000,
+        "last": 1796631300000
+      },
+      "profileCalls": [
+        {
+          "candles": 130,
+          "matchingCashClock": 26,
+          "first": 1796515200000,
+          "last": 1796631300000,
+          "profile": {
+            "vah": 202,
+            "val": 197.84,
+            "poc": 200.96,
+            "profileBias": 1,
+            "lvnLevels": [],
+            "vpHigh": 202,
+            "vpLow": 98
+          }
+        }
+      ],
+      "warnings": [
+        "[SMS] VP RTH filter: only 64/130 RTH bars, falling back"
+      ],
+      "signal": null
+    },
+    {
+      "label": "adequate_regular_session_input_15m",
+      "inputCandles": 130,
+      "detectedMinutes": 15,
+      "requiredVpBars": 130,
+      "input": {
+        "candles": 130,
+        "matchingCashClock": 130,
+        "first": 1796135400000,
+        "last": 1796676300000
+      },
+      "profileCalls": [
+        {
+          "candles": 130,
+          "matchingCashClock": 130,
+          "first": 1796135400000,
+          "last": 1796676300000,
+          "profile": {
+            "vah": 101.04,
+            "val": 100,
+            "poc": 100.04,
+            "profileBias": 1,
+            "lvnLevels": [
+              98.04,
+              98.12,
+              98.2,
+              98.28,
+              98.36,
+              98.44,
+              98.52,
+              98.6,
+              98.68,
+              98.76
+            ],
+            "vpHigh": 102,
+            "vpLow": 98
+          }
+        }
+      ],
+      "warnings": [],
+      "signal": null
+    },
+    {
+      "label": "explicit_all_hours_control",
+      "inputCandles": 250,
+      "detectedMinutes": 15,
+      "requiredVpBars": 130,
+      "input": {
+        "candles": 250,
+        "matchingCashClock": 64,
+        "first": 1796407200000,
+        "last": 1796631300000
+      },
+      "profileCalls": [
+        {
+          "candles": 130,
+          "matchingCashClock": 26,
+          "first": 1796515200000,
+          "last": 1796631300000,
+          "profile": {
+            "vah": 202,
+            "val": 197.84,
+            "poc": 200.96,
+            "profileBias": 1,
+            "lvnLevels": [],
+            "vpHigh": 202,
+            "vpLow": 98
+          }
+        }
+      ],
+      "warnings": [],
+      "signal": null
+    }
+  ],
+  "contrast": {
+    "availableMatchingCashClock": 64,
+    "selected": {
+      "candles": 130,
+      "matchingCashClock": 26,
+      "first": 1796515200000,
+      "last": 1796631300000
+    },
+    "substitutedProfile": {
+      "vah": 202,
+      "val": 197.84,
+      "poc": 200.96,
+      "profileBias": 1,
+      "lvnLevels": [],
+      "vpHigh": 202,
+      "vpLow": 98
+    },
+    "matchingClockOnlyProfile": {
+      "vah": 101.12,
+      "val": 100,
+      "poc": 100.04,
+      "profileBias": 1,
+      "lvnLevels": [
+        98.04,
+        98.12,
+        98.2,
+        98.28,
+        98.36,
+        98.44,
+        98.52,
+        98.6,
+        98.68,
+        98.76
+      ],
+      "vpHigh": 102,
+      "vpLow": 98
+    }
+  },
+  "nativeIntervalIdentity": [
+    {
+      "timeframe": "1m",
+      "nativeMinutes": 1,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 1
+    },
+    {
+      "timeframe": "1m",
+      "nativeMinutes": 1,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 5
+    },
+    {
+      "timeframe": "5m",
+      "nativeMinutes": 5,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 5
+    },
+    {
+      "timeframe": "5m",
+      "nativeMinutes": 5,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 15
+    },
+    {
+      "timeframe": "15m",
+      "nativeMinutes": 15,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 15
+    },
+    {
+      "timeframe": "15m",
+      "nativeMinutes": 15,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 30
+    },
+    {
+      "timeframe": "30m",
+      "nativeMinutes": 30,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 30
+    },
+    {
+      "timeframe": "30m",
+      "nativeMinutes": 30,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 60
+    },
+    {
+      "timeframe": "1h",
+      "nativeMinutes": 60,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 60
+    },
+    {
+      "timeframe": "1h",
+      "nativeMinutes": 60,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 240
+    },
+    {
+      "timeframe": "4h",
+      "nativeMinutes": 240,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 240
+    },
+    {
+      "timeframe": "4h",
+      "nativeMinutes": 240,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 15
+    },
+    {
+      "timeframe": "1d",
+      "nativeMinutes": 1440,
+      "separationInNativeIntervals": 1,
+      "inferredMinutes": 15
+    },
+    {
+      "timeframe": "1d",
+      "nativeMinutes": 1440,
+      "separationInNativeIntervals": 2,
+      "inferredMinutes": 15
+    },
+    {
+      "timeframe": "1m",
+      "nativeMinutes": 1,
+      "separation": "stock_weekend",
+      "inferredMinutes": 15
+    }
+  ],
+  "cacheRoundTrip": {
+    "beforeSave": 250,
+    "diskMaxCandles": 200,
+    "diskMaxAgeMs": 14400000,
+    "savedCandles": 200,
+    "restoredCandles": 15
+  },
+  "limitations": [
+    "Synthetic candles, not broker history or natural trade signals.",
+    "Regular-session membership uses the current production clock implementation, including its existing limitations.",
+    "Profile methods are observed without substituting their calculation; full trading loop and broker execution are not exercised."
+  ]
+}

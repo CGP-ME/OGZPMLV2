@@ -1,0 +1,49 @@
+{
+  "status": "baseline_defects_reproduced_not_repaired",
+  "sourceHead": "7aba424c2e3a535d279e8ca743f008702ba46064",
+  "branch": "codex/archive-legacy-env",
+  "sourceBoundary": "working tree plus ten inherited modified bodies recorded in fixtures/base-identity.json",
+  "isolatedCommandExitCode": 0,
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "smsEvaluations": 7,
+  "profileCalculations": 5,
+  "nonNullSignals": 0,
+  "nativeTimeframeObservations": 15,
+  "cacheRoundTrips": 1,
+  "productionEdits": false,
+  "runtimeActivation": false,
+  "paidProviderCalls": false,
+  "artifacts": {
+    "BASELINE.json": {
+      "sha256": "4faf313a117af7a2e18cb4a258601e65ebbc6327ab90bb1b92ce3a17e49782a3",
+      "bytes": 9933
+    },
+    "fixtures/base-identity.json": {
+      "sha256": "9cee6b96eb57f4f171e5ea376f97e635c108291b6b8102ac2f53fb94fcec9e3d",
+      "bytes": 95084
+    },
+    "fixtures/history.cjs": {
+      "sha256": "8ad3aed39757dfaae73f2f5760a27affba0774e6806e420683424e054f006b63",
+      "bytes": 7872
+    },
+    "private/baseline-expanded.log": {
+      "sha256": "f557061f861157860ecc5b791e7c612f7bad31a742a12b61695fbfab50ace5e8",
+      "bytes": 6445
+    }
+  },
+  "limitations": [
+    "Synthetic candles, not broker history or natural trade signals.",
+    "Regular-session membership uses the current production clock implementation, including its existing limitations.",
+    "Profile methods are observed without substituting their calculation; full trading loop and broker execution are not exercised.",
+    "Adequate supplied-input controls have a later cutoff and bypass CandleStore; they do not establish hydration coverage at the earlier baseline cutoff.",
+    "The 64-row profile is an incomplete-data contrast, not a valid replacement for the 130-row requested profile.",
+    "Timeframe-gap method cases do not prove every synthetic gap passes the upstream live feed controls."
+  ],
+  "providerDocumentation": {
+    "url": "https://docs.kraken.com/api-reference/market-data/get-ohlc-data",
+    "accessedDateUtc": "2026-12-07",
+    "verifiedBy": "parent web read; not independent reviewer or live broker request",
+    "excerpt": "up to 720 of the most recent committed entries, plus the current entry",
+    "boundary": "Older history cannot be retrieved through the since parameter."
+  }
+}
