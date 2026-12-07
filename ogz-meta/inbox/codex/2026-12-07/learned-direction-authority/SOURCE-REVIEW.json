@@ -1,0 +1,23 @@
+{
+  "base": "d59ca2b199d786c3b65d9d051ab3f42e7ffbf68d",
+  "tree": "b76ca71282f2fa1874cc5610dc1afe0cff71a0d1",
+  "paths": {
+    "core/UnifiedPatternMemory.js": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "config/internals.json": "4620482c110ede8d78f802486ce074f42aa66f595b5f858ec102b27790710d19"
+  },
+  "sourceManifest": "fixtures/candidate-identity.json",
+  "workingManifest": "fixtures/working-identity.json",
+  "inheritedModified": {
+    "CHANGELOG.md": "c34b1b5f63a14b7fb91995e25024e1169878b8cc6f4c8f37170a0d63e644fa70",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "core/OrderExecutor.js": "30552dc41873527f38b5aa0e6f2346f3886e9b528e00b6ecab8afe75df93c66e",
+    "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  }
+}

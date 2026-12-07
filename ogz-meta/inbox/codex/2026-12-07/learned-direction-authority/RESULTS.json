@@ -1,0 +1,22 @@
+{
+  "histories": 18,
+  "routes_per_history": 3,
+  "total_evaluations_per_run": 54,
+  "source_files_verified_each_run": 854,
+  "historical_scores_and_counts_preserved": true,
+  "working_and_staged_behavior_equivalent": true,
+  "comparison_exclusions": [
+    "age",
+    "firstSeen",
+    "lastSeen"
+  ],
+  "numeric_tolerance": 1e-12,
+  "largest_numeric_difference": 3.885780586188048e-16,
+  "named_candidate_comparisons_per_after_run": 108,
+  "history_only_candidates_before": 12,
+  "history_only_candidates_after": 0,
+  "stored_history_unchanged_during_queries": true,
+  "limits": "Synthetic completed histories and named signals; actual extractor, memory, checker and registered CandlePattern candidate methods. No full strategy competition, sizing, execution, fills, broker transport, live banks, persistence reload or profitability proof.",
+  "fixture_correction": "First baseline attempt omitted required exitReason on the one-outcome fixture. Corrected synthetic input and included real observation writes to reach the optional shortcut; no production policy changed. Initial log retained privately.",
+  "comparison_correction": "Exact equality initially included observation clock fields and float roundoff from age weighting. Comparison excludes named clock metadata and allows at most 1e-12 numeric difference; raw outputs are preserved."
+}

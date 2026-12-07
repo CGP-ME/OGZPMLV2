@@ -1,0 +1,3011 @@
+{
+  "phase": "before",
+  "capturedAt": "2026-12-07T06:31:10.344Z",
+  "head": "d59ca2b199d786c3b65d9d051ab3f42e7ffbf68d",
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "loadedSources": {
+    "ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs": "a706657bdc5c82b9de1124d68d098a59b9744b28a1e5dcb883bf87c3edc4fcaa",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/base-identity.json": "872ad2f6b90595809c5a57462eccbd7eaa33a5275a5a6e458ebd49895eb4cf12",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/FeatureExtractor.js": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/ContractValidator.js": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+    "core/TraceSpine.js": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+    "core/EnhancedPatternRecognition.js": "7c578eb3ff27885eb29eeb1044a58477465bf7eee393415c1553f873ec422533",
+    "core/UnifiedPatternMemory.js": "8b2b44cd3386f3ea06c466a31a8d6220f8e8f50e9e1ffa901ea8207549b42ffe",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/StrategyOrchestrator.js": "66499c4140b7bb9d8f03e8c41c449db32351e728312ea6f2077859e9aa56f5fd",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/dto/ExitContractOwnership.js": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+    "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+    "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+    "core/exit/TakeProfitChecker.js": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+    "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+    "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+    "core/TradeNarrator.js": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+    "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "core/TimeframeEngine.js": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+    "modules/OpeningRangeBreakout.js": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+    "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+    "modules/BreakAndRetest.js": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+    "modules/EMASMACrossoverSignal.js": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+    "modules/MADynamicSR.js": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+    "modules/LiquiditySweepDetector.js": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+    "modules/MultiTimeframeAdapter.js": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+    "core/OgzTpoIntegration.js": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+    "core/FeatureFlagManager.js": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+    "src/indicators/ogzTwoPoleOscillator.js": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+    "core/indicators/TwoPoleOscillator.js": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+    "modules/SmartMoneySweep.js": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+    "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+    "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "modules/NoWickImbalance.js": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39"
+  },
+  "candidateMinimumConfidence": 0.35,
+  "configuredMinimumSamples": 10,
+  "observations": [
+    {
+      "caseName": "unknown",
+      "history": {
+        "samples": 0
+      },
+      "pooled": null,
+      "normalEvaluation": {
+        "confidence": 0,
+        "direction": "hold",
+        "reason": "Unknown pattern",
+        "bestMatch": null
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "Unknown pattern"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: No exact pattern match, minimal confidence for speed"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: No exact pattern match, minimal confidence for speed"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-long-wins",
+      "history": {
+        "strategy": "RSI",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "wins"
+      },
+      "pooled": {
+        "confidence": 1,
+        "source": "learned_success",
+        "status": "promoted",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070151,
+          "lastSeen": 1796625070154,
+          "age": 4
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 1,
+        "direction": "buy",
+        "reason": "learned_success",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070151,
+          "lastSeen": 1796625070154,
+          "age": 4
+        },
+        "timesSeen": 20,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_success"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-long-losses",
+      "history": {
+        "strategy": "RSI",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "losses"
+      },
+      "pooled": {
+        "confidence": 0,
+        "source": "learned_failure",
+        "status": "quarantined",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070156,
+          "lastSeen": 1796625070157,
+          "age": 2
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0,
+        "direction": "sell",
+        "reason": "learned_failure",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070156,
+          "lastSeen": 1796625070157,
+          "age": 2
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": -1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_failure"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-long-mixed",
+      "history": {
+        "strategy": "RSI",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "mixed"
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "neutral",
+        "status": "neutral",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070159,
+          "lastSeen": 1796625070160,
+          "age": 1
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "neutral",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070159,
+          "lastSeen": 1796625070160,
+          "age": 1
+        },
+        "timesSeen": 20,
+        "winRate": 0.5,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "neutral"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-long-flat",
+      "history": {
+        "strategy": "RSI",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "flat"
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "insufficient_data",
+        "status": "learning",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070161,
+          "lastSeen": 1796625070162,
+          "age": 2
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "insufficient_data",
+        "quality": 0,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-long-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-long-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070161,
+          "lastSeen": 1796625070162,
+          "age": 2
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "insufficient_data"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-short-wins",
+      "history": {
+        "strategy": "RSI",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "wins"
+      },
+      "pooled": {
+        "confidence": 1,
+        "source": "learned_success",
+        "status": "promoted",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070164,
+          "lastSeen": 1796625070164,
+          "age": 2
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 1,
+        "direction": "buy",
+        "reason": "learned_success",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070164,
+          "lastSeen": 1796625070164,
+          "age": 2
+        },
+        "timesSeen": 20,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_success"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-short-losses",
+      "history": {
+        "strategy": "RSI",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "losses"
+      },
+      "pooled": {
+        "confidence": 0,
+        "source": "learned_failure",
+        "status": "quarantined",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070168,
+          "lastSeen": 1796625070172,
+          "age": 6
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0,
+        "direction": "sell",
+        "reason": "learned_failure",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070168,
+          "lastSeen": 1796625070172,
+          "age": 6
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": -1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_failure"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-short-mixed",
+      "history": {
+        "strategy": "RSI",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "mixed"
+      },
+      "pooled": {
+        "confidence": 0.5000000000000001,
+        "source": "neutral",
+        "status": "neutral",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070176,
+          "lastSeen": 1796625070177,
+          "age": 3
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5000000000000001,
+        "direction": "hold",
+        "reason": "neutral",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070176,
+          "lastSeen": 1796625070177,
+          "age": 3
+        },
+        "timesSeen": 20,
+        "winRate": 0.5,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5000000000000001,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "neutral"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "RSI-short-flat",
+      "history": {
+        "strategy": "RSI",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "flat"
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "insufficient_data",
+        "status": "learning",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070181,
+          "lastSeen": 1796625070183,
+          "age": 4
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "insufficient_data",
+        "quality": 0,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-RSI-short-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-RSI-short-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070181,
+          "lastSeen": 1796625070183,
+          "age": 4
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "insufficient_data"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-long-wins",
+      "history": {
+        "strategy": "EMA",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "wins"
+      },
+      "pooled": {
+        "confidence": 1,
+        "source": "learned_success",
+        "status": "promoted",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070187,
+          "lastSeen": 1796625070188,
+          "age": 3
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 1,
+        "direction": "buy",
+        "reason": "learned_success",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070187,
+          "lastSeen": 1796625070188,
+          "age": 3
+        },
+        "timesSeen": 20,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_success"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-long-losses",
+      "history": {
+        "strategy": "EMA",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "losses"
+      },
+      "pooled": {
+        "confidence": 0,
+        "source": "learned_failure",
+        "status": "quarantined",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070192,
+          "lastSeen": 1796625070194,
+          "age": 4
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0,
+        "direction": "sell",
+        "reason": "learned_failure",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070192,
+          "lastSeen": 1796625070194,
+          "age": 4
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": -1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_failure"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-long-mixed",
+      "history": {
+        "strategy": "EMA",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "mixed"
+      },
+      "pooled": {
+        "confidence": 0.5000000000000002,
+        "source": "neutral",
+        "status": "neutral",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070199,
+          "lastSeen": 1796625070200,
+          "age": 3
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5000000000000002,
+        "direction": "hold",
+        "reason": "neutral",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070199,
+          "lastSeen": 1796625070200,
+          "age": 3
+        },
+        "timesSeen": 20,
+        "winRate": 0.5,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.49999999999999983,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "neutral"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-long-flat",
+      "history": {
+        "strategy": "EMA",
+        "direction": "long",
+        "samples": 20,
+        "outcomeSet": "flat"
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "insufficient_data",
+        "status": "learning",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070206,
+          "lastSeen": 1796625070207,
+          "age": 4
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "insufficient_data",
+        "quality": 0,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-long-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-long-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070206,
+          "lastSeen": 1796625070207,
+          "age": 4
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "insufficient_data"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-short-wins",
+      "history": {
+        "strategy": "EMA",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "wins"
+      },
+      "pooled": {
+        "confidence": 1,
+        "source": "learned_success",
+        "status": "promoted",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070213,
+          "lastSeen": 1796625070215,
+          "age": 6
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 1,
+        "direction": "buy",
+        "reason": "learned_success",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-wins",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-wins:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 20,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 20,
+          "status": "promoted",
+          "firstSeen": 1796625070213,
+          "lastSeen": 1796625070215,
+          "age": 6
+        },
+        "timesSeen": 20,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_success"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "buy",
+            "confidence": 1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 100.0% WR"
+          },
+          "learnedOnly": {
+            "direction": "buy",
+            "confidence": 1
+          },
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-short-losses",
+      "history": {
+        "strategy": "EMA",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "losses"
+      },
+      "pooled": {
+        "confidence": 0,
+        "source": "learned_failure",
+        "status": "quarantined",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070222,
+          "lastSeen": 1796625070224,
+          "age": 6
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0,
+        "direction": "sell",
+        "reason": "learned_failure",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-losses",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-losses:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 0,
+          "losses": 20,
+          "winRate": 0,
+          "avgPnL": -1,
+          "timesSeen": 20,
+          "status": "quarantined",
+          "firstSeen": 1796625070222,
+          "lastSeen": 1796625070224,
+          "age": 6
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": -1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "learned_failure"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "sell",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-short-mixed",
+      "history": {
+        "strategy": "EMA",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "mixed"
+      },
+      "pooled": {
+        "confidence": 0.49999999999999983,
+        "source": "neutral",
+        "status": "neutral",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070232,
+          "lastSeen": 1796625070234,
+          "age": 7
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.49999999999999983,
+        "direction": "hold",
+        "reason": "neutral",
+        "quality": 2,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-mixed",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-mixed:stocks:MARA:1m",
+          "totalTrades": 20,
+          "wins": 10,
+          "losses": 10,
+          "winRate": 0.5,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "neutral",
+          "firstSeen": 1796625070232,
+          "lastSeen": 1796625070234,
+          "age": 7
+        },
+        "timesSeen": 20,
+        "winRate": 0.5,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.49999999999999983,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "neutral"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 50.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "EMA-short-flat",
+      "history": {
+        "strategy": "EMA",
+        "direction": "short",
+        "samples": 20,
+        "outcomeSet": "flat"
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "insufficient_data",
+        "status": "learning",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070243,
+          "lastSeen": 1796625070245,
+          "age": 7
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "insufficient_data",
+        "quality": 0,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-EMA-short-flat",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-EMA-short-flat:stocks:MARA:1m",
+          "totalTrades": 0,
+          "wins": 0,
+          "losses": 0,
+          "winRate": 0,
+          "avgPnL": 0,
+          "timesSeen": 20,
+          "status": "learning",
+          "firstSeen": 1796625070243,
+          "lastSeen": 1796625070245,
+          "age": 7
+        },
+        "timesSeen": 20,
+        "winRate": 0,
+        "avgPnL": 0
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "insufficient_data"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: Exact match, 20 trades, 0.0% WR"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "caseName": "insufficient",
+      "history": {
+        "samples": 1
+      },
+      "pooled": {
+        "confidence": 0.5,
+        "source": "insufficient_data",
+        "status": "learning",
+        "stats": {
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-insufficient",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-insufficient:stocks:MARA:1m",
+          "totalTrades": 1,
+          "wins": 1,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 0,
+          "status": "learning",
+          "firstSeen": 1796625070256,
+          "lastSeen": 1796625070256,
+          "age": 4
+        }
+      },
+      "normalEvaluation": {
+        "confidence": 0.5,
+        "direction": "hold",
+        "reason": "insufficient_data",
+        "quality": 0.1,
+        "bestMatch": {
+          "pattern": "DTW_MATCH",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "symbol": "MARA",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-insufficient",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "1m",
+          "scopeKey": "paper:alpaca:synthetic-insufficient:stocks:MARA:1m",
+          "totalTrades": 1,
+          "wins": 1,
+          "losses": 0,
+          "winRate": 1,
+          "avgPnL": 1,
+          "timesSeen": 0,
+          "status": "learning",
+          "firstSeen": 1796625070256,
+          "lastSeen": 1796625070256,
+          "age": 4
+        },
+        "timesSeen": 0,
+        "winRate": 1,
+        "avgPnL": 1
+      },
+      "routes": [
+        {
+          "route": "normal",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.5,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "insufficient_data"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "fastPath",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: No exact pattern match, minimal confidence for speed"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        },
+        {
+          "route": "scalperMode",
+          "observation": {
+            "direction": "hold",
+            "confidence": 0.1,
+            "directionAuthority": null,
+            "confidenceMeaning": null,
+            "reason": "FAST: No exact pattern match, minimal confidence for speed"
+          },
+          "learnedOnly": null,
+          "withNamed": {
+            "bullish": {
+              "original": {
+                "direction": "buy",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "buy",
+                "confidence": 0.55
+              }
+            },
+            "bearish": {
+              "original": {
+                "direction": "sell",
+                "confidence": 0.55
+              },
+              "withHistory": {
+                "direction": "sell",
+                "confidence": 0.55
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic completed histories and named signals; actual extractor, memory, checker and registered CandlePattern candidate methods. No full strategy competition, sizing, execution, fills, broker transport, live banks, persistence reload or profitability proof."
+}

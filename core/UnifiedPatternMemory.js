@@ -1147,32 +1147,36 @@ class UnifiedPatternMemory {
   }
 
   /**
-   * Evaluate a pattern (compatibility with PatternMemorySystem)
+   * Describe historical pattern evidence without proposing a trade direction.
+   * Confidence is an outcome-history score, not directional conviction.
    * @param {number[]} features
    * @param {Object} options
    * @returns {Object}
    */
   evaluatePattern(features, options = {}) {
     if (!this.decisionReadsEnabled) {
-      return { confidence: 0, direction: 'hold', reason: 'Backtest harvest-only: learned pattern decisions disabled', bestMatch: null };
+      return { confidence: 0, direction: 'neutral', directionAuthority: 'none',
+        confidenceMeaning: 'historical_outcome_score',
+        reason: 'Backtest harvest-only: learned pattern decisions disabled', bestMatch: null };
     }
     const result = this.getConfidence(features, options);
 
     if (!result) {
       return {
         confidence: 0,
-        direction: 'hold',
+        direction: 'neutral',
+        directionAuthority: 'none',
+        confidenceMeaning: 'historical_outcome_score',
         reason: 'Unknown pattern',
         bestMatch: null,
       };
     }
 
-    const direction = result.confidence >= ConfigLoader.get('internals.patternMemory.matching.compatBuyConfidence') ? 'buy' :
-                      result.confidence <= ConfigLoader.get('internals.patternMemory.matching.compatSellConfidence') ? 'sell' : 'hold';
-
     return {
       confidence: result.confidence,
-      direction,
+      direction: 'neutral',
+      directionAuthority: 'none',
+      confidenceMeaning: 'historical_outcome_score',
       reason: result.source,
       quality: result.stats ? result.stats.totalTrades / ConfigLoader.get('internals.patternMemory.matching.compatQualitySamples') : 0,
       bestMatch: result.stats ? { pattern: 'DTW_MATCH', ...result.stats } : null,

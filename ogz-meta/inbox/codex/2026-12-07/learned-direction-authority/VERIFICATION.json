@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-12-07T06:43:15.567311+00:00",
+  "reviewedTree": "b76ca71282f2fa1874cc5610dc1afe0cff71a0d1",
+  "runs": [
+    {
+      "phase": "before",
+      "source": "base-identity.json",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/base-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs -- node ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/base-identity.json before",
+      "result": "BEFORE.json",
+      "resultSha256": "318324c16ece1432db5e85316f8756e9745ab5e0d7461ec058a5c6f89a8f490e",
+      "log": "private/before.log",
+      "logSha256": "8df10195b159307580f45fb82463edffe934c041586b289d53a138bbe3044ebc",
+      "capturedAt": "2026-12-07T06:31:10.344Z",
+      "sourceFilesChecked": 854,
+      "loadedFiles": 46
+    },
+    {
+      "phase": "after",
+      "source": "working-identity.json",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/working-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs -- node ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/working-identity.json after",
+      "result": "AFTER-WORKING.json",
+      "resultSha256": "9e13e23d98bc2223504bca901ad6359ada9f15b839b6a2c3e12a26e59cb81607",
+      "log": "private/after-working.log",
+      "logSha256": "21409ef736bd3d11ad3834a9e81140e75686beea5e2a32159646cdaa314f8ce7",
+      "capturedAt": "2026-12-07T06:33:17.807Z",
+      "sourceFilesChecked": 854,
+      "loadedFiles": 46
+    },
+    {
+      "phase": "after",
+      "source": "candidate-identity.json",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/candidate-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/candidate-files.json --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/candidate.cjs --fixture ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/authority.cjs -- node ogz-meta/inbox/codex/2026-12-07/learned-direction-authority/fixtures/candidate.cjs",
+      "result": "AFTER-CANDIDATE.json",
+      "resultSha256": "35a7ffd5f9f905b44cdcd7e47753896cd813e6985641b7bb7008960c0389cf76",
+      "log": "private/after-candidate.log",
+      "logSha256": "657c70c5aaf41bf8d4aa13f7146451c0d83e368a7f576285cd9ba77a027961d2",
+      "capturedAt": "2026-12-07T06:34:34.260Z",
+      "sourceFilesChecked": 854,
+      "loadedFiles": 48
+    }
+  ],
+  "fixtures": {
+    "authority.cjs": "a706657bdc5c82b9de1124d68d098a59b9744b28a1e5dcb883bf87c3edc4fcaa",
+    "base-identity.json": "872ad2f6b90595809c5a57462eccbd7eaa33a5275a5a6e458ebd49895eb4cf12",
+    "candidate-files.json": "cb0f3bafac5cc84b0b5250304d991f38ba68fa4ea0e55cdc406ddf50d79d2f20",
+    "candidate-identity.json": "01bd9afdfc25ebf3b5371075f8a15e98826059ed15101978b278186249583cb2",
+    "candidate.cjs": "0ed9a96056432940f60aa7f901ab3b64bfabb907b3e38b73e2eba1f1a12aa96c",
+    "working-identity.json": "b20b5538a5677facd36b1c2e55f8c835041de6adf681e6c23dc56bc7bcd2c886"
+  },
+  "localOnly": [
+    "fixtures/candidate-files.json",
+    "private/"
+  ],
+  "priorFailedBaseline": {
+    "log": "private/before-attempt-1.log",
+    "sha256": "1e777781dbd20d4e8fe5beacf43c8074807be940fe683142c562caf696721453",
+    "reason": "Single-outcome fixture omitted exitReason; corrected fixture, not production."
+  },
+  "runtimeActivation": false
+}

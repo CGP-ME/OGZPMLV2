@@ -6,9 +6,9 @@
  *
  * @description
  * ARCHITECTURE ROLE:
- * Pattern recognition feeds into the trading decision pipeline. Detected patterns
- * with high historical win rates boost trade confidence, while weak patterns
- * reduce it or block trades entirely.
+ * Shared feature measurements and historical outcomes are evidence for the
+ * trading pipeline. This checker does not derive buy/sell authority from trade
+ * profitability. Strategies own direction; sizing qualification is separate.
  *
  * KEY COMPONENTS:
  * - FeatureExtractor.js: One shared feature definition supplied by TradingLoop
@@ -19,10 +19,10 @@
  * See FeatureExtractor.labels(); featureSchema identifies the layout and normalization.
  *
  * LEARNING FLOW:
- * 1. Trade entry: Extract features â†’ recordPatternResult(features, { pnl: 0 })
- * 2. Trade exit: recordPatternResult(features, { pnl: actualPnL })
- * 3. Pattern memory updates win/loss counts and average P&L
- * 4. Future trades consult pattern history for confidence adjustment
+ * 1. Closed-candle analysis supplies one shared feature record for observation.
+ * 2. Saved entry measurements accompany completed-position net outcomes.
+ * 3. Pattern memory updates outcome counts and historical scores.
+ * 4. Queries return historical evidence without originating directional trades.
  *
  * @module core/EnhancedPatternRecognition
  * @requires ./UnifiedPatternMemory
@@ -201,6 +201,8 @@ class EnhancedPatternChecker {
       name: result?.bestMatch?.pattern || 'Learning Pattern',
       confidence: result?.confidence ?? 0,
       direction: result?.direction || 'neutral',
+      directionAuthority: result.directionAuthority,
+      confidenceMeaning: result.confidenceMeaning,
       signature: EnhancedPatternChecker._signatureFromFeatures(
         features,
         this.options.signatureQuantizationSteps
@@ -347,10 +349,10 @@ class EnhancedPatternChecker {
   }
 
   /**
-   * Evaluate a pattern for trading decision
+   * Evaluate historical pattern evidence without selecting a trade direction
    * @param {Array} features - Feature vector
    * @param {Object} options - Evaluation options
-   * @returns {Object} Evaluation result with confidence and direction
+   * @returns {Object} Historical score with explicit absence of direction authority
    */
   evaluatePattern(features, options = {}) {
     this.stats.evaluations++;
@@ -393,9 +395,6 @@ class EnhancedPatternChecker {
       const winRate = exactStats.wins / exactStats.timesSeen;
       const avgPnL = exactStats.totalPnL / exactStats.timesSeen;
 
-      // CHANGE 614: Fix case-sensitivity
-      const direction = (avgPnL > 0 ? 'buy' : avgPnL < 0 ? 'sell' : 'hold').toLowerCase();
-
       // Fast confidence calculation
       let confidence = winRate;
 
@@ -414,7 +413,9 @@ class EnhancedPatternChecker {
 
       return {
         confidence: confidence >= options.confidenceThreshold ? confidence : 0,
-        direction,
+        direction: 'neutral',
+        directionAuthority: 'none',
+        confidenceMeaning: 'historical_outcome_score',
         exactMatch: true,
         timesSeen: exactStats.timesSeen,
         winRate,
@@ -427,8 +428,9 @@ class EnhancedPatternChecker {
     // No exact match - return minimal confidence for speed
     return {
       confidence: this.options.fastPathNewPatternConfidence,
-      // CHANGE 614: Fix case-sensitivity
-      direction: 'hold'.toLowerCase(),
+      direction: 'neutral',
+      directionAuthority: 'none',
+      confidenceMeaning: 'historical_outcome_score',
       exactMatch: false,
       timesSeen: 0,
       reason: "FAST: No exact pattern match, minimal confidence for speed",
