@@ -1,0 +1,53 @@
+{
+  "patternsAndCounts": {
+    "ogz-stripe-stdout.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-prime-v2-stdout.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-websocket-stdout.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-supervisor-stdout.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-supervisor-stderr.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-prime-v2-stderr.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-stripe-stderr.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    },
+    "ogz-websocket-stderr.log": {
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "uncaught": 0,
+      "UnhandledPromiseRejection": 0
+    }
+  },
+  "scope": "Fixed activation log windows only; not a proof of absence of all failures."
+}

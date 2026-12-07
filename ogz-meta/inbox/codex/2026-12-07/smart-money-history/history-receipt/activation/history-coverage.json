@@ -1,0 +1,10 @@
+{
+  "analysisCount": 33,
+  "historyCount": 23,
+  "withoutHistory": 10,
+  "withoutHistoryReasons": {
+    "warmup": 10
+  },
+  "oneHistoryPerEvaluatedDecision": true,
+  "allWarmupDecisionsRecorded": true
+}

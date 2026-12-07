@@ -1,0 +1,11 @@
+{
+  "received": 3,
+  "matchingBotTraceFields": true,
+  "traceIds": [
+    "candle_1796658960139_wwme89",
+    "candle_1796658960234_ghgvaq",
+    "candle_1796658960307_k7pvji"
+  ],
+  "servedPanelSha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+  "scope": "Actual authenticated session/ticket dashboard client over local HTTP/WebSocket relay; browser painting and external public route are separate."
+}

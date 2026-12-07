@@ -1,0 +1,1161 @@
+{
+  "capturedThrough": "2026-12-07T15:56:27.829369+00:00",
+  "sourceCommit": "9d64bed54f95ab82dad0419c4c83f6c98e59c17b",
+  "mode": "paper",
+  "canonicalConfiguration": {
+    "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+    "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+  },
+  "fingerprint": "874048e41477200c43c4cfc875e3b0bc02959b1919e47ef8e1c3a22518b21fab",
+  "restarted": [
+    "ogz-prime-v2"
+  ],
+  "naturalAnalyses": 33,
+  "persistedAnalyses": 33,
+  "notYetMatchedAnalyses": [],
+  "historyReceiptJoins": [
+    {
+      "traceId": "candle_1796658789112_vudzmc",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658780000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1966,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658789400_q0xcl2",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658780000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1952,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658789637_zzlx9w",
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658780000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1980,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658841133_b18gn2",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658840000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1966,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658841331_n2drar",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658840000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1952,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658841417_8lh0bz",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658840000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1951,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658842022_l27ki9",
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658840000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1980,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658842198_rkkqrf",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658840000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1975,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658900275_rc8we8",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1951,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658902495_7itmpf",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1975,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658904436_qjqxsl",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1952,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658904908_8pwlah",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1966,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658904972_6r0ys1",
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1980,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658905488_kvm6um",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 390,
+      "available": 393,
+      "qualified": 391,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796658905845_e768w9",
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 390,
+      "available": 412,
+      "qualified": 391,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796658906152_dryjiy",
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 390,
+      "available": 419,
+      "qualified": 391,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796658906285_5panxi",
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 390,
+      "available": 401,
+      "qualified": 391,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796658906408_f330hl",
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658900000,
+      "status": "ready",
+      "required": 390,
+      "available": 433,
+      "qualified": 391,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796658960139_wwme89",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658960000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1952,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658960234_ghgvaq",
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658960000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1980,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658960307_k7pvji",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658960000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1966,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658960942_f41ydz",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658960000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1975,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796658961076_uyfi6r",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "cutoff": 1796658960000,
+      "status": "ready",
+      "required": 1950,
+      "available": 1951,
+      "qualified": 1951,
+      "selected": 1950
+    }
+  ],
+  "hydration": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658734603,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 249,
+          "qualified": 202,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "candles": 8640,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658734762,
+          "status": "ready",
+          "reason": null,
+          "required": 1950,
+          "available": 1966,
+          "qualified": 1951,
+          "selected": 1950
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "candles": 1728,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "5m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658734968,
+          "status": "ready",
+          "reason": null,
+          "required": 390,
+          "available": 418,
+          "qualified": 390,
+          "selected": 390
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "30m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658735056,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 249,
+          "qualified": 194,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "1h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658735127,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 173,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "4h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658735258,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 100,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "TSLA",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "cutoff": 1796658735709,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658754568,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 249,
+          "qualified": 194,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "candles": 8640,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658754625,
+          "status": "ready",
+          "reason": null,
+          "required": 1950,
+          "available": 1980,
+          "qualified": 1951,
+          "selected": 1950
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "candles": 1728,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "5m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658754798,
+          "status": "ready",
+          "reason": null,
+          "required": 390,
+          "available": 432,
+          "qualified": 390,
+          "selected": 390
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "30m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658754887,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 249,
+          "qualified": 183,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "1h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658754976,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 170,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "4h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658755135,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 101,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "NVDA",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "cutoff": 1796658755480,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658771673,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 249,
+          "qualified": 220,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "candles": 8640,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658771721,
+          "status": "ready",
+          "reason": null,
+          "required": 1950,
+          "available": 1952,
+          "qualified": 1951,
+          "selected": 1950
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "candles": 1728,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "5m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658771866,
+          "status": "ready",
+          "reason": null,
+          "required": 390,
+          "available": 400,
+          "qualified": 390,
+          "selected": 390
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "30m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658771972,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 249,
+          "qualified": 209,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "1h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658772036,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 196,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "4h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658772124,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 115,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "COIN",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "cutoff": 1796658772314,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658789099,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 249,
+          "qualified": 213,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "candles": 8640,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658791055,
+          "status": "ready",
+          "reason": null,
+          "required": 1950,
+          "available": 1975,
+          "qualified": 1951,
+          "selected": 1950
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "candles": 1728,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "5m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658791200,
+          "status": "ready",
+          "reason": null,
+          "required": 390,
+          "available": 411,
+          "qualified": 390,
+          "selected": 390
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "30m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658791298,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 249,
+          "qualified": 208,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "1h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658791379,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 193,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "4h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658791520,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 115,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "MARA",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "cutoff": 1796658792035,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814170,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 249,
+          "qualified": 226,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "candles": 8640,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814259,
+          "status": "ready",
+          "reason": null,
+          "required": 1950,
+          "available": 1951,
+          "qualified": 1951,
+          "selected": 1950
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "candles": 1728,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "5m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814430,
+          "status": "ready",
+          "reason": null,
+          "required": 390,
+          "available": 392,
+          "qualified": 390,
+          "selected": 390
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "30m",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814488,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 249,
+          "qualified": 217,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "1h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814542,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 207,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "4h",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814660,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 114,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "RIOT",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "cutoff": 1796658814980,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    }
+  ],
+  "transportStatus": "degraded",
+  "pendingRecovery": [
+    {
+      "symbol": "COIN",
+      "status": "pending",
+      "reason": "completed_history_not_current"
+    }
+  ],
+  "cacheSaves": 9,
+  "traceCounts": {
+    "NATIVE_HISTORY_RESTORE": 49,
+    "CANDLE_ACCEPTED": 12305,
+    "LAST_PRICE_INFLUENCE": 104,
+    "NATIVE_FEED_SYMBOL_ALARM": 3,
+    "CANDLE_INGRESS": 55,
+    "CANDLE_NORMALIZED": 55,
+    "CANDLE_PROCESSOR_RECEIVED": 55,
+    "TRADING_CYCLE_TRIGGER": 33,
+    "ANALYSIS_START": 33,
+    "STRATEGY_HISTORY": 23,
+    "STRATEGY_DECISION": 23,
+    "DECISION_SKIP": 17,
+    "DECISION_AUTOPSY": 58,
+    "ANALYSIS_SKIP": 10,
+    "EXIT_ONLY_START": 25,
+    "NATIVE_HISTORY_SAVE": 9,
+    "CANDLE_OBSERVATION_ONLY": 10,
+    "REST_HYDRATION_COMPLETE": 3,
+    "EXECUTE_HANDOFF": 6,
+    "ORDER_EXECUTE_START": 6,
+    "STATE_MUTATION": 4,
+    "EXECUTE_RETURN": 6,
+    "ORDER_PLAN": 2,
+    "EVAL_RULE_CHECK": 2,
+    "ORDER_BLOCKED": 2
+  },
+  "priorClosedRowsPreserved": 1820,
+  "newClosedPositions": 2,
+  "allJournalPathsRetained": 3066,
+  "changedReplayArtifacts": 11,
+  "stateMutations": [
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "operation": "applyFill",
+      "action": "SELL",
+      "positionEffect": "close_long",
+      "success": true,
+      "closed": true,
+      "filledQuantity": 3,
+      "remainingOrderQuantity": 0,
+      "pnlDollars": 0.5157450000000062,
+      "exitReason": "take_profit"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "operation": "applyFill",
+      "action": "SELL",
+      "positionEffect": "close_long",
+      "success": true,
+      "closed": true,
+      "filledQuantity": 28,
+      "remainingOrderQuantity": 0,
+      "pnlDollars": 1.40538999999999,
+      "exitReason": "take_profit"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "operation": "openPosition",
+      "action": "SELL_SHORT",
+      "positionEffect": "open_short",
+      "success": true,
+      "closed": null,
+      "filledQuantity": null,
+      "remainingOrderQuantity": null,
+      "pnlDollars": null,
+      "exitReason": null
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "operation": "openPosition",
+      "action": "BUY",
+      "positionEffect": "open_long",
+      "success": true,
+      "closed": null,
+      "filledQuantity": null,
+      "remainingOrderQuantity": null,
+      "pnlDollars": null,
+      "exitReason": null
+    }
+  ],
+  "limits": "Fixed natural paper window. Mutable post-exit replay artifacts changed; pre-window bodies were not copied, so only path retention and unchanged non-replay prefixes are established. Readiness is not selection, feed health or profitability. Actual browser rendering is separate."
+}

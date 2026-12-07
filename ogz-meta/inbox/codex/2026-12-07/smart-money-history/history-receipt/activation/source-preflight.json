@@ -1,0 +1,11 @@
+{
+  "comparedSources": 854,
+  "changed": [
+    "CHANGELOG.md",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "public/js/panels/live-report.js"
+  ],
+  "onlyDocumentedChanges": true,
+  "priorActivation": "shared-history/activation/final-boundary.json"
+}

@@ -1,0 +1,223 @@
+{
+  "rawSha256": "38b2a146b6c5731789151772b37fae799a8f7239829fc2edcc737e3f3010cf91",
+  "savedAt": 1796658841622,
+  "slots": [
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "completedNativeRows": 250
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "completedNativeRows": 1966
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "completedNativeRows": 419
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "completedNativeRows": 250
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "completedNativeRows": 1980
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "completedNativeRows": 433
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "completedNativeRows": 250
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "completedNativeRows": 1952
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "completedNativeRows": 401
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "completedNativeRows": 1975
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "completedNativeRows": 1951
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "completedNativeRows": 250
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "completedNativeRows": 412
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "completedNativeRows": 250
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "completedNativeRows": 393
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "completedNativeRows": 249
+    },
+    {
+      "broker": "alpaca",
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "completedNativeRows": 249
+    }
+  ],
+  "totalRows": 18112,
+  "origins": {
+    "broker_rest": 18087,
+    "broker_native": 25
+  },
+  "priorLegacyBodyEqual": true,
+  "allRowsCompletedNativeValid": true
+}

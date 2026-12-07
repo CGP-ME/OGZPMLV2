@@ -1,0 +1,6 @@
+{
+  "source": "logs/decisions/autopsy_2026-12-07.jsonl",
+  "matchedRows": 33,
+  "capturedSha256": "fc9ac7071d328ba908ee149f5df6bc4bbddc521a2f1a6c239ce900a0199eba6e",
+  "allNaturalAnalysisIdsMatched": true
+}

@@ -1,0 +1,192 @@
+{
+  "capturedAt": "2026-12-07T15:56:17.082290+00:00",
+  "head": "9d64bed54f95ab82dad0419c4c83f6c98e59c17b",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1653487,
+      "status": "online",
+      "startedAt": 1796657705591,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1653479,
+      "status": "online",
+      "startedAt": 1796657705413,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1653488,
+      "status": "online",
+      "startedAt": 1796657705615,
+      "restartCount": 6,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1659937,
+      "status": "online",
+      "startedAt": 1796658725059,
+      "restartCount": 13,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceCount": 854,
+  "sourceManifestSha256": "b3d3622bd834c6600b3ade7269e7a298da8ff46f2e662c7331f0e6da4e725dee",
+  "configFiles": {
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "positions": [
+    {
+      "symbol": "RIOT",
+      "direction": "short",
+      "executionMode": "paper",
+      "remainingQuantity": 8
+    },
+    {
+      "symbol": "MARA",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 51
+    }
+  ],
+  "closedPositions": 1822,
+  "pauseReason": null,
+  "symbolHaltCount": 1,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "stocks"
+  },
+  "banks": [
+    {
+      "path": "data/unified-patterns.paper.crypto.backup.json",
+      "size": 8721421,
+      "sha256": "0e14793f817f6fd61d6e6e7b4622bda9d19048091bfe2d5c0d6c40b5809e50cb"
+    },
+    {
+      "path": "data/unified-patterns.paper.crypto.json",
+      "size": 8721421,
+      "sha256": "de10a60b9d93d7694750ffd2918bc9327c4b3752dd108d4bf0ec40c8f6a0a2b3"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.backup.json",
+      "size": 8760562,
+      "sha256": "68d3903e93c96a530067434b086538c8ba63e235c9186d13c506631a7facd4c5"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.json",
+      "size": 8766462,
+      "sha256": "43001d9c1972037357a30240b6ec4ac4e5d6a5d35fedba63ffb163cd2d43df9e"
+    }
+  ],
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "RIOT",
+        "stillOpen": false,
+        "closedRecordPresent": true,
+        "changedImmutableFields": []
+      },
+      {
+        "symbol": "MARA",
+        "stillOpen": false,
+        "closedRecordPresent": true,
+        "changedImmutableFields": []
+      }
+    ],
+    "priorClosedRowsEqual": true,
+    "journalFilesBefore": 3066,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [
+      {
+        "pathSha256": "4bf6c1d354b6dc2cea03fa59af5007773f3eab7a1bba1b2188dbacbe75ad39b5",
+        "filename": "SIM_1796655603657_og8hb8.json"
+      },
+      {
+        "pathSha256": "10a36435049b8cae6c31abf8e70d6426d9c0ab0ccc1fbfafd40f6efef601dc0c",
+        "filename": "SIM_1796657220676_a4hhcq.json"
+      },
+      {
+        "pathSha256": "c3bea2facf55f35315a552a2bd62e6d75dab03acb4ff57037a2e28f02223f6ce",
+        "filename": "SIM_1796657700805_emscfi.json"
+      },
+      {
+        "pathSha256": "69bc0f0a27905d13efcf539777189681edba4fcbf4f7a1cf41b6d7bacc7c7de5",
+        "filename": "SIM_1796658001569_p99f59.json"
+      },
+      {
+        "pathSha256": "8b06c20594c542b40ad516b4345fd98594a921e6eb2c6769623af144bde8bdc4",
+        "filename": "SIM_1796658121182_vabi3y.json"
+      },
+      {
+        "pathSha256": "a792cad6fe80dbd017055250c503b372883991e64af08a2ca326d07c143fc766",
+        "filename": "SIM_1796658301243_flvhr1.json"
+      },
+      {
+        "pathSha256": "c25ad1b1d08807387fbb249fa074a673911ffa2090dcbc538fe51b074bfc35ca",
+        "filename": "SIM_1796654103636_cvk5y7.json"
+      },
+      {
+        "pathSha256": "5ae5ed244af0b291a24102ba0da35ca83d009a0231c6fd95f1df6cb442f7fc26",
+        "filename": "SIM_1796656080492_dgwxbr.json"
+      },
+      {
+        "pathSha256": "dd91ae6c4b404d6ad80785fde83f90fea9d415e0fbddfbba018890779307c509",
+        "filename": "SIM_1796657040573_g86e63.json"
+      },
+      {
+        "pathSha256": "58005a2bd82b4504d9aab8002a2b00377d36ced975ecb3cf6e02fb5fba83fb0e",
+        "filename": "SIM_1796657829892_zinn5w.json"
+      },
+      {
+        "pathSha256": "77c98992e0cf3297e4b404a1a74fef1333936ef0e5f220979a8bce4e9965aaff",
+        "filename": "SIM_1796408702392_a9hxd8.json"
+      }
+    ],
+    "sourceUnchanged": true,
+    "dotenvUnchanged": true
+  }
+}

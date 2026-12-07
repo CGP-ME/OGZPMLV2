@@ -1,0 +1,401 @@
+{
+  "startupSlots": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1716,
+      "available": 1966
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 170,
+      "available": 419
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1730,
+      "available": 1980
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 184,
+      "available": 433
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1702,
+      "available": 1952
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 152,
+      "available": 401
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1725,
+      "available": 1975
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 163,
+      "available": 412
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1701,
+      "available": 1951
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 144,
+      "available": 393
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    }
+  ],
+  "loadedStartupSlots": 35,
+  "restoredStartupRows": 9392,
+  "subsequentCoinRecoveryLoads": [
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 1952
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 401
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 1952
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 401
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "brokerId": "alpaca",
+      "status": "loaded",
+      "restored": 0,
+      "available": 249
+    }
+  ],
+  "sourceLogSha256": "46b31ff70251838febb97a0a0149f8d75a2203127e92593da3b394c54b846726"
+}
