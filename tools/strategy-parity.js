@@ -132,7 +132,10 @@ function runSmartMoneyPair(work, opts) {
   for (let i = 0; i < work.length; i++) {
     const slice = work.slice(0, i + 1);
     const candle = work[i];
-    const nSig = native.update(candle, slice);
+    const nSig = native.update(candle, slice, {
+      source: 'parity_native_input', symbol: candle.symbol, timeframe: candle.timeframe,
+      cutoff: candle.etime ?? candle.timestamp, candles: slice,
+    });
     const pSig = PineMod.evaluate({ priceHistory: slice });
 
     if (i < minBar) continue;

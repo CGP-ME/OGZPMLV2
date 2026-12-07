@@ -108,12 +108,15 @@ class SymbolTradingContext {
 
     // SINGLE SOURCE OF TRUTH (Trey 2026-05-08 directive #1):
     // priceHistory is a GETTER onto CandleStore. No separate stored array.
-    // Returns the array reference held inside CandleStore — same array that
-    // CandleStore mutates on addCandle, so this view is always live. Empty
-    // array fallback when CandleStore has no candles for this symbol/tf yet.
+    // The ordinary working view remains bounded independently of requested
+    // strategy history. Both views read the same native candle owner.
     get priceHistory() {
         if (!this.candleStore) return EMPTY_PRICE_HISTORY;
         return this.candleStore.getCandles(this.symbol, this.timeframe) || EMPTY_PRICE_HISTORY;
+    }
+
+    get retainedHistory() {
+        return this.candleStore.getRetainedCandles(this.symbol, this.timeframe);
     }
 
     // Folded from MultiAssetManager.formatPrice — per-asset display decimals.

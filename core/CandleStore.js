@@ -19,6 +19,7 @@ class CandleStore {
       maxCandles: config.maxCandles,
       validator: config.validator ?? null
     };
+    this.historyRequirements = config.historyRequirements || (() => []);
 
     // Primary storage: Map<symbol, Map<timeframe, candle[]>>
     this.store = new Map();
@@ -64,10 +65,43 @@ class CandleStore {
       candles[index - 1] = candle;
     } else {
       candles.splice(index, 0, candle);
-      if (candles.length > this.config.maxCandles) {
-        candles.shift();
+    }
+    this._retainRequestedHistory(symbol, timeframe);
+  }
+
+  _retainRequestedHistory(symbol, timeframe) {
+    const candles = this._getCandles(symbol, timeframe);
+    this.store.get(symbol)?.set(timeframe, this._selectRetained(candles, timeframe));
+  }
+
+  _selectRetained(candles, timeframe) {
+    const keep = new Set();
+    let working = this.config.maxCandles;
+    for (let i = candles.length - 1; i >= 0 && working > 0; i--) {
+      if (candles[i].historyOnly === true) continue;
+      keep.add(i);
+      working--;
+    }
+    for (const request of this.historyRequirements(timeframe)) {
+      // Keep one in-flight interval beside the requested completed history.
+      let remaining = request.requiredBars > 0 ? request.requiredBars + 1 : 0;
+      for (let i = candles.length - 1; i >= 0 && remaining > 0; i--) {
+        if (!request.accepts(candles[i])) continue;
+        keep.add(i);
+        remaining--;
       }
     }
+    return candles.filter((_, i) => keep.has(i));
+  }
+
+  getHydrationLimit(timeframe) {
+    return Math.max(this.config.maxCandles,
+      ...this.historyRequirements(timeframe).map(request => request.fetchBars));
+  }
+
+  getRetainedCandles(symbol, timeframe) {
+    this._retainRequestedHistory(symbol, timeframe);
+    return [...this._getCandles(symbol, timeframe)];
   }
 
   /**
@@ -93,12 +127,12 @@ class CandleStore {
    * @param {number} limit - Optional limit on number of candles (most recent)
    * @returns {Array} Array of OHLCV candles
    */
-  getCandles(symbol, timeframe, limit = null) {
-    const candles = this._getCandles(symbol, timeframe);
+  getCandles(symbol, timeframe, limit = this.config.maxCandles) {
+    const candles = this._getCandles(symbol, timeframe).filter(candle => candle.historyOnly !== true);
     if (limit && limit > 0) {
       return candles.slice(-limit);
     }
-    return [...candles]; // Return copy to prevent external mutation
+    return candles.slice(-this.config.maxCandles);
   }
 
   /**
@@ -254,110 +288,89 @@ class CandleStore {
   // PERSISTENCE (load/save to disk)
   // ═══════════════════════════════════════════════════════════════════════════
 
-  /**
-   * Load candle history from disk (symbol-keyed v2 schema).
-   *
-   * File shape:
-   *   { schemaVersion: 2, savedAt, unit: "ms",
-   *     candles: { "TSLA__1m": [...], "BTC-USD__1m": [...] } }
-   *
-   * Only hydrates candles for the requested symbol+timeframe slot.
-   * Rejects v1 (flat array) and any other unrecognised shape with a warning;
-   * data is not migrated — the bot starts fresh and the file gets rewritten
-   * as v2 on the next save. Filters stale candles older than maxAge (default 4h).
-   */
-  loadFromDisk(filePath, symbol, timeframe, maxAgeMs = 4 * 60 * 60 * 1000) {
+  // Cache only completed native observations with a known acquisition path.
+  // Market history is keyed by venue, symbol and frame, independently of account.
+  _isCompletedNative(candle, brokerId, symbol, timeframe) {
+    const match = /^(\d+)(m|h|d)$/.exec(timeframe);
+    const interval = match ? Number(match[1]) * { m: 60000, h: 3600000, d: 86400000 }[match[2]] : 0;
+    return interval > 0 && candle?.brokerId === brokerId && candle.symbol === symbol
+      && candle.timeframe === timeframe && candle.historyComplete === true
+      && ['broker_native', 'broker_rest'].includes(candle.historyOrigin)
+      && Number.isInteger(candle.t) && candle.t > 1000000000000
+      && Number.isInteger(candle.etime) && candle.etime === candle.t + interval
+      && Number.isInteger(candle.historyObservedAt) && candle.historyObservedAt >= candle.etime
+      && [candle.o, candle.h, candle.l, candle.c].every(value => Number.isFinite(value) && value > 0)
+      && Number.isFinite(candle.v) && candle.v >= 0
+      && candle.h >= Math.max(candle.o, candle.l, candle.c)
+      && candle.l <= Math.min(candle.o, candle.h, candle.c);
+  }
+
+  loadFromDisk(filePath, brokerId, symbol, timeframe) {
+    const fs = require('fs');
+    const receipt = { brokerId, symbol, timeframe, source: 'native_history_cache', candles: [] };
+    try {
+      if (!fs.existsSync(filePath)) return { ...receipt, status: 'absent' };
+      const saved = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      if (saved?.schemaVersion !== 3 || saved.unit !== 'ms' || !saved.histories
+          || typeof saved.histories !== 'object' || Array.isArray(saved.histories)) {
+        return { ...receipt, status: 'unverified_legacy_cache' };
+      }
+      const slot = saved.histories[JSON.stringify([brokerId, symbol, timeframe])];
+      if (!slot) return { ...receipt, status: 'absent' };
+      if (!Array.isArray(slot) || slot.some(c => !this._isCompletedNative(c, brokerId, symbol, timeframe))) {
+        return { ...receipt, status: 'invalid_native_history' };
+      }
+      return { ...receipt, status: 'loaded', candles: slot };
+    } catch (error) {
+      return { ...receipt, status: 'read_failed', error: error.message };
+    }
+  }
+
+  saveToDisk(filePath) {
     const fs = require('fs');
     try {
-      if (!fs.existsSync(filePath)) {
-        console.log('[CandleStore] No saved history found - starting fresh');
-        return 0;
-      }
-      const saved = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-
-      // Reject v1 (flat array) — data is suspect by definition (mixed-symbol
-      // contamination is the failure mode this v2 rewrite addresses).
-      if (Array.isArray(saved)) {
-        console.warn('[CandleStore] Rejecting v1 (flat array) candle file — starting fresh, will rewrite as v2 on next save');
-        return 0;
-      }
-
-      // Reject any non-v2 object shape.
-      if (!saved || typeof saved !== 'object' || saved.schemaVersion !== 2 || !saved.candles || typeof saved.candles !== 'object') {
-        console.warn(`[CandleStore] Rejecting candle file — unrecognised shape (schemaVersion=${saved?.schemaVersion}); starting fresh`);
-        return 0;
-      }
-
-      const slotKey = `${symbol}__${timeframe}`;
-      const slotCandles = saved.candles[slotKey];
-      if (!Array.isArray(slotCandles) || slotCandles.length === 0) {
-        // File is valid v2 but has no data for THIS slot. Other slots remain
-        // intact on disk and untouched by this load.
-        return 0;
-      }
-
-      const cutoff = Date.now() - maxAgeMs;
-      const fresh = slotCandles.filter(c => _t(c) > cutoff);
-      this.addCandles(symbol, timeframe, fresh);
-      console.log(`[CandleStore] Loaded ${fresh.length} candles for ${slotKey} (filtered from ${slotCandles.length})`);
-      return fresh.length;
-    } catch (error) {
-      console.error('[CandleStore] Failed to load:', error.message);
-      return 0;
-    }
-  }
-
-  /**
-   * Save candle history to disk (symbol-keyed v2 schema).
-   *
-   * Read-modify-write: read existing file, replace ONLY the active
-   * symbol+timeframe slot, write back atomically. Other symbols' slots are
-   * preserved verbatim — supports SessionRouter / multi-asset hand-offs
-   * without clobbering off-venue caches.
-   *
-   * Saves the most recent N candles (default 200) for the active slot.
-   * Sync I/O + writeJsonCompactAtomic = the entire read-modify-write
-   * sequence is serialised by Node's single-threaded execution and
-   * survives crashes via tmp+rename atomicity.
-   */
-  saveToDisk(filePath, symbol, timeframe, maxCandles = 200) {
-    try {
-      const fs = require('fs');
-      const candles = this.getCandles(symbol, timeframe, maxCandles);
-      const slotKey = `${symbol}__${timeframe}`;
-
-      // Read existing v2 container if present; otherwise start a fresh one.
-      // Anything that's not a valid v2 object (missing, corrupt, v1 array)
-      // gets replaced — the v2 rewrite is allowed to clobber suspect files.
-      let container = null;
+      let container = { schemaVersion: 3, savedAt: 0, unit: 'ms', histories: {} };
       if (fs.existsSync(filePath)) {
-        try {
-          const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
-          if (parsed && typeof parsed === 'object' && !Array.isArray(parsed) && parsed.schemaVersion === 2 && parsed.candles && typeof parsed.candles === 'object') {
-            container = parsed;
+        const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+        if (parsed?.schemaVersion === 3 && parsed.unit === 'ms'
+            && parsed.histories && typeof parsed.histories === 'object' && !Array.isArray(parsed.histories)) {
+          container = parsed;
+        } else {
+          // Preserve old evidence without assigning native provenance to it.
+          container.legacy = parsed;
+        }
+      }
+      const slots = [];
+      for (const [symbol, byFrame] of this.store) {
+        for (const timeframe of byFrame.keys()) {
+          const retained = this.getRetainedCandles(symbol, timeframe);
+          for (const brokerId of new Set(retained.map(c => c.brokerId))) {
+            const candles = retained.filter(c => this._isCompletedNative(c, brokerId, symbol, timeframe));
+            if (!candles.length) continue;
+            const key = JSON.stringify([brokerId, symbol, timeframe]);
+            const prior = container.histories[key];
+            if (prior && (!Array.isArray(prior) || prior.some(c => !this._isCompletedNative(c, brokerId, symbol, timeframe)))) {
+              return { success: false, source: 'native_history_cache', error: 'invalid_existing_slot', brokerId, symbol, timeframe };
+            }
+            const merged = new Map((prior || []).map(c => [c.t, c]));
+            for (const candle of candles) {
+              if (!merged.has(candle.t) || merged.get(candle.t).historyObservedAt <= candle.historyObservedAt) merged.set(candle.t, candle);
+            }
+            container.histories[key] = this._selectRetained([...merged.values()].sort((a, b) => a.t - b.t), timeframe);
+            slots.push({ brokerId, symbol, timeframe, candles: container.histories[key].length });
           }
-        } catch (_e) { /* fall through to fresh container */ }
-      }
-      if (!container) {
-        container = { schemaVersion: 2, savedAt: 0, unit: 'ms', candles: {} };
-      }
-
-      // Replace the active slot ONLY when we have candles to write. If the
-      // in-memory store is empty (cold start before any candle arrives, or
-      // post-clear) we'd otherwise erase prior persisted data for this slot.
-      // Mercury attack 2026-05-07 Finding 3.
-      if (candles.length > 0) {
-        container.candles[slotKey] = candles;
+        }
       }
       container.savedAt = Date.now();
-      container.unit = 'ms';
-
       const { writeJsonCompactAtomic } = require('./AtomicWrite');
       writeJsonCompactAtomic(filePath, container);
+      return { success: true, source: 'native_history_cache', slots, legacyPreserved: 'legacy' in container };
     } catch (error) {
-      console.error('[CandleStore] Failed to save:', error.message);
+      // A failed read/write leaves the published cache intact; caller records it.
+      return { success: false, source: 'native_history_cache', error: error.message };
     }
   }
+
 }
 
 module.exports = { CandleStore };

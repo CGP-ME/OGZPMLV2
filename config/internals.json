@@ -1054,9 +1054,7 @@
     }
   },
   "candleStore": {
-    "maxCandles": 250,
-    "diskMaxAgeMs": 14400000,
-    "diskMaxCandles": 200
+    "maxCandles": 250
   },
   "multiTimeframe": {
     "maxCandlesByTimeframe": {
@@ -2717,7 +2715,6 @@
       "strongBodyStrengthScale": 0.8
     },
     "SmartMoneySweep": {
-      "minimumVpRthFraction": 0.5,
       "initiativeProgressVolumeRatio": 0.8,
       "cvdProgressSlopeRatio": 0.3,
       "partialIvbScore": 10,

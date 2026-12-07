@@ -904,6 +904,16 @@ class StrategyOrchestrator {
     return this._getMtfConfluenceAdapter(symbol).captureDecisionSnapshot(closedCandle);
   }
 
+  getHistoryRequirements(timeframe) {
+    return this.strategies.some(strategy => strategy.name === 'SmartMoneySweep')
+      ? [this.smartMoneySweepModule.getHistoryRequirement(timeframe)] : [];
+  }
+
+  describeStrategyHistory(candle, history) {
+    return this.strategies.some(strategy => strategy.name === 'SmartMoneySweep')
+      ? [this.smartMoneySweepModule.describeHistory(candle, history)] : [];
+  }
+
   _getMtfConfluenceForEvaluation(ctx) {
     if (this.mtfEvaluationCache && this.mtfEvaluationCache.evalCount === this.evalCount) {
       return this.mtfEvaluationCache.confluence;
@@ -1017,6 +1027,7 @@ class StrategyOrchestrator {
     ctx = null,
     timeframe = null,
     configurationIssues = null,
+    history = null,
   }) {
     const message = error ? errorMessage(error) : null;
     const record = {
@@ -1030,6 +1041,7 @@ class StrategyOrchestrator {
       timeframe: timeframe || ctx?.extras?.timeframe || null,
       evalCount: this.evalCount,
       ...(configurationIssues ? { configurationIssues, manualReconciliationRequired: true } : {}),
+      ...(history ? { history } : {}),
     };
     const sink = Array.isArray(this.currentEvaluationUnavailableStrategies)
       ? this.currentEvaluationUnavailableStrategies
@@ -1835,11 +1847,16 @@ class StrategyOrchestrator {
           smartMoneySweepModule,
           () => new SmartMoneySweep(this.smartMoneySweepConfigProvider)
         );
-        if (ctx.entriesEnabled === false) {
-          scopedSmartMoneySweep.observe(latestCandle, candles);
-          return null;
-        }
-        const sig = scopedSmartMoneySweep.update(latestCandle, candles);
+        const history = ctx.extras.strategyHistory;
+        const sig = ctx.entriesEnabled === false
+          ? scopedSmartMoneySweep.observe(latestCandle, candles, history)
+          : scopedSmartMoneySweep.update(latestCandle, candles, history);
+        const readiness = scopedSmartMoneySweep.historyStatus;
+        emitTrace({}, 'STRATEGY_HISTORY', { traceId: createTraceId('strategy_history'), ...readiness });
+        if (readiness.status !== 'ready') return this._recordStrategyUnavailable({
+          strategyName: 'SmartMoneySweep', source: 'native_profile_history',
+          reason: readiness.reason, ctx, history: readiness,
+        });
 
         if (sig) diagSMS.moduleNonNull++;
 

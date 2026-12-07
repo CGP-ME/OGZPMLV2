@@ -1,0 +1,549 @@
+{
+  "status": "verified",
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "results": [
+    {
+      "case": "native_profile",
+      "frame": "1m",
+      "received": 8640,
+      "retained": 2131,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 1950,
+        "available": 2131,
+        "qualified": 1951,
+        "selected": 1950
+      },
+      "profile": {
+        "vah": 101.5599986131752,
+        "val": 99.28000058983291,
+        "poc": 100.0599999136079,
+        "profileBias": 1,
+        "lvnLevels": [
+          97.0600025144733,
+          97.18000241043869,
+          97.30000230640407,
+          97.42000220236945,
+          97.54000209833484,
+          97.66000199430022,
+          102.45999783291558,
+          102.57999772888097,
+          102.69999762484635,
+          102.81999752081173
+        ],
+        "vpHigh": 102.9999973647598,
+        "vpLow": 97.00000256649061
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "5m",
+      "received": 1728,
+      "retained": 563,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 563,
+        "qualified": 391,
+        "selected": 390
+      },
+      "profile": {
+        "vah": 101.56000041954475,
+        "val": 99.28000504001929,
+        "poc": 100.06000345933063,
+        "profileBias": 1,
+        "lvnLevels": [
+          97.06000953890239,
+          97.18000929571953,
+          97.30000905253665,
+          97.42000880935379,
+          97.54000856617091,
+          97.66000832298805,
+          102.45999859567323,
+          102.57999835249035,
+          102.69999810930749,
+          102.81999786612461
+        ],
+        "vpHigh": 102.99999750135031,
+        "vpLow": 97.00000966049383
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "15m",
+      "received": 576,
+      "retained": 303,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "15m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 130,
+        "available": 303,
+        "qualified": 131,
+        "selected": 130
+      },
+      "profile": {
+        "vah": 101.55993391213892,
+        "val": 99.28014302805121,
+        "poc": 100.060071488397,
+        "profileBias": 1,
+        "lvnLevels": [
+          97.06034664091318,
+          97.18033563481254,
+          97.30032462871189,
+          97.42031362261125,
+          97.5403026165106,
+          102.3398623724847,
+          102.45985136638406,
+          102.57984036028341,
+          102.69982935418277,
+          102.81981834808212
+        ],
+        "vpHigh": 102.99980183893115,
+        "vpLow": 97.00035214396351
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "30m",
+      "received": 288,
+      "retained": 250,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "30m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 65,
+        "available": 250,
+        "qualified": 69,
+        "selected": 65
+      },
+      "profile": {
+        "vah": 101.92010385888172,
+        "val": 99.76048785643064,
+        "poc": 101.02026385786044,
+        "profileBias": 1,
+        "lvnLevels": [
+          97.06096785336679,
+          97.18094652016963,
+          97.30092518697246,
+          97.4209038537753,
+          97.54088252057814,
+          97.66086118738097,
+          97.78083985418382,
+          97.90081852098666,
+          98.0207971877895,
+          102.819943859903
+        ],
+        "vpHigh": 102.99991186010726,
+        "vpLow": 97.00097851996537
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "1h",
+      "received": 250,
+      "retained": 250,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "1h",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 35,
+        "available": 250,
+        "qualified": 66,
+        "selected": 35
+      },
+      "profile": {
+        "vah": 100.45712218992871,
+        "val": 98.93194819077588,
+        "poc": 99.79621345696249,
+        "profileBias": 1,
+        "lvnLevels": [
+          97.05090025848737,
+          97.15257852509757,
+          101.21970918950514,
+          101.32138745611533,
+          101.42306572272551,
+          101.5247439893357,
+          101.6264222559459,
+          101.72810052255608,
+          101.82977878916627,
+          101.93145705577646
+        ],
+        "vpHigh": 102.08397445569175,
+        "vpLow": 97.00006112518228
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "4h",
+      "received": 250,
+      "retained": 250,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "4h",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 10,
+        "available": 250,
+        "qualified": 48,
+        "selected": 10
+      },
+      "profile": {
+        "vah": 101.4232862265436,
+        "val": 99.21748155102307,
+        "poc": 99.73990897417266,
+        "profileBias": -1,
+        "lvnLevels": [
+          97.18581934988575,
+          97.30191433280788,
+          97.41800931573002,
+          102.06180863261532,
+          102.17790361553746,
+          102.2939985984596,
+          102.41009358138173,
+          102.52618856430387,
+          102.64228354722599,
+          102.75837853014812
+        ],
+        "vpHigh": 102.93252100453132,
+        "vpLow": 97.12777185842468
+      }
+    },
+    {
+      "case": "native_profile",
+      "frame": "1d",
+      "received": 250,
+      "retained": 250,
+      "working": 250,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "1d",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "unavailable",
+        "reason": "profile_count_unavailable",
+        "required": 0,
+        "available": 250,
+        "qualified": 0,
+        "selected": 0
+      },
+      "profile": null
+    },
+    {
+      "case": "registered_shortage",
+      "receipt": {
+        "strategyName": "SmartMoneySweep",
+        "status": "unavailable",
+        "code": "strategy_unavailable",
+        "reason": "profile_history_incomplete",
+        "source": "native_profile_history",
+        "errorMessage": null,
+        "symbol": "BTC-USD",
+        "timeframe": "15m",
+        "evalCount": 0,
+        "history": {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "cutoff": 1796601600000,
+          "status": "unavailable",
+          "reason": "profile_history_incomplete",
+          "required": 130,
+          "available": 250,
+          "qualified": 78,
+          "selected": 0
+        }
+      }
+    },
+    {
+      "case": "recovered_without_reset",
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "15m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 130,
+        "available": 303,
+        "qualified": 131,
+        "selected": 130
+      }
+    },
+    {
+      "case": "same_production_capture_and_working_consumers",
+      "workingRows": 250,
+      "comparedAfterEveryRow": [
+        "OHLC",
+        "IndicatorEngine",
+        "EMA",
+        "MA_SR",
+        "VolumeProfile"
+      ],
+      "retainedRows": 2131,
+      "frozenDigest": "2e41c28e185a74d84b86c14eb50371685d071d21ab6d4b706f824c3cb3c9b66b",
+      "nativeWatermark": null
+    },
+    {
+      "case": "cache_restart",
+      "saved": {
+        "success": true,
+        "source": "native_history_cache",
+        "slots": [
+          {
+            "brokerId": "kraken",
+            "symbol": "BTC-USD",
+            "timeframe": "1m",
+            "candles": 2131
+          }
+        ],
+        "legacyPreserved": true
+      },
+      "restored": 2131,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "CandleStore",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1796601600000,
+        "status": "ready",
+        "reason": null,
+        "required": 1950,
+        "available": 2131,
+        "qualified": 1951,
+        "selected": 1950
+      },
+      "inactiveSlotPreserved": true,
+      "wrongBrokerExcluded": true,
+      "legacyPreserved": true,
+      "formingExcluded": true,
+      "corruptFilePreserved": true
+    },
+    {
+      "case": "actual_runner_hydration_and_restart_restore",
+      "first": {
+        "receipt": {
+          "source": "boot_rest_hydration",
+          "hydrated": [
+            {
+              "symbol": "BTC-USD",
+              "timeframe": "1m",
+              "candles": 8640,
+              "requestedCandles": 8640,
+              "historyComplete": true,
+              "strategyHistory": [
+                {
+                  "strategyName": "SmartMoneySweep",
+                  "source": "CandleStore",
+                  "symbol": "BTC-USD",
+                  "timeframe": "1m",
+                  "brokerId": "kraken",
+                  "cutoff": 1796657386688,
+                  "status": "ready",
+                  "reason": null,
+                  "required": 1950,
+                  "available": 2131,
+                  "qualified": 1951,
+                  "selected": 1950
+                }
+              ],
+              "latestEndTime": 1796601600000
+            }
+          ],
+          "unavailable": [],
+          "recovered": [],
+          "recoveryPending": [],
+          "status": "ready",
+          "persistence": {
+            "success": true,
+            "source": "native_history_cache",
+            "slots": [
+              {
+                "brokerId": "kraken",
+                "symbol": "BTC-USD",
+                "timeframe": "1m",
+                "candles": 2131
+              }
+            ],
+            "legacyPreserved": true
+          }
+        },
+        "calls": [
+          {
+            "symbol": "BTC-USD",
+            "frame": "1m",
+            "limit": 8640
+          }
+        ]
+      },
+      "second": {
+        "receipt": {
+          "source": "boot_rest_hydration",
+          "hydrated": [
+            {
+              "symbol": "BTC-USD",
+              "timeframe": "1m",
+              "candles": 721,
+              "requestedCandles": 8640,
+              "historyComplete": false,
+              "strategyHistory": [
+                {
+                  "strategyName": "SmartMoneySweep",
+                  "source": "CandleStore",
+                  "symbol": "BTC-USD",
+                  "timeframe": "1m",
+                  "brokerId": "kraken",
+                  "cutoff": 1796657391001,
+                  "status": "ready",
+                  "reason": null,
+                  "required": 1950,
+                  "available": 2131,
+                  "qualified": 1951,
+                  "selected": 1950
+                }
+              ],
+              "latestEndTime": 1796601600000
+            }
+          ],
+          "unavailable": [],
+          "recovered": [],
+          "recoveryPending": [],
+          "status": "ready",
+          "persistence": {
+            "success": true,
+            "source": "native_history_cache",
+            "slots": [
+              {
+                "brokerId": "kraken",
+                "symbol": "BTC-USD",
+                "timeframe": "1m",
+                "candles": 2131
+              }
+            ],
+            "legacyPreserved": true
+          }
+        },
+        "calls": [
+          {
+            "symbol": "BTC-USD",
+            "frame": "1m",
+            "limit": 8640
+          }
+        ]
+      },
+      "coldLimited": {
+        "receipt": {
+          "source": "boot_rest_hydration",
+          "hydrated": [
+            {
+              "symbol": "BTC-USD",
+              "timeframe": "1m",
+              "candles": 721,
+              "requestedCandles": 8640,
+              "historyComplete": false,
+              "strategyHistory": [
+                {
+                  "strategyName": "SmartMoneySweep",
+                  "source": "CandleStore",
+                  "symbol": "BTC-USD",
+                  "timeframe": "1m",
+                  "brokerId": "kraken",
+                  "cutoff": 1796657392776,
+                  "status": "unavailable",
+                  "reason": "profile_history_incomplete",
+                  "required": 1950,
+                  "available": 570,
+                  "qualified": 390,
+                  "selected": 0
+                }
+              ],
+              "latestEndTime": 1796601600000
+            }
+          ],
+          "unavailable": [],
+          "recovered": [],
+          "recoveryPending": [],
+          "status": "ready",
+          "persistence": {
+            "success": true,
+            "source": "native_history_cache",
+            "slots": [
+              {
+                "brokerId": "kraken",
+                "symbol": "BTC-USD",
+                "timeframe": "1m",
+                "candles": 570
+              }
+            ],
+            "legacyPreserved": false
+          }
+        },
+        "calls": [
+          {
+            "symbol": "BTC-USD",
+            "frame": "1m",
+            "limit": 8640
+          }
+        ]
+      },
+      "legacyPreserved": true
+    }
+  ],
+  "limitations": [
+    "Synthetic native history and isolated production method execution; no broker network, order, natural fill or profitability claim.",
+    "Cash-clock selection semantics and IVB reconstruction are unchanged. Native daily auto-lookback remains unavailable."
+  ],
+  "reviewCandidate": "a7c3304cef7a9611df38f75cbab6ca7c1724e199",
+  "base": "b9ee35cb6d46e22a2ed9995d6cdbdfab64c4e9be",
+  "artifacts": {
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/shared-history/fixtures/history-contract.cjs": "2dc3deea9e2c2b2d768cb5a69d3ec1c9ebc81d55c7a4af035983c3e32d60cc71",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/shared-history/fixtures/source.json": "2d5812465891a340d10392eed6ccfef18fb8e137e7e936217171abe8c84513b1",
+    "ogz-meta/inbox/codex/2026-12-07/smart-money-history/shared-history/private/contract.log": "ba76bc731529b5f523d72d531c67478313ef7930b8627b25d35dfd95a9edfec0"
+  }
+}

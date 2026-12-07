@@ -144,25 +144,54 @@ class SmartMoneySweep {
    * @param {Array} priceHistory - Full candle array, newest LAST
    * @returns {Object|null} { direction, confidence, reason, conditionsMet, overrideLevels } or null
    */
-  update(candle, priceHistory) { return this._update(candle, priceHistory, true); }
-
-  observe(candle, priceHistory) { return this._update(candle, priceHistory, false); }
-
-  _update(candle, priceHistory, emitEntries) {
+  getHistoryRequirement(timeframe) {
     this._applyConfig(this.configProvider());
+    const minutes = this._timeframeMinutes(timeframe);
+    const requiredBars = this.vpLookbackBars > 0 ? this.vpLookbackBars
+      : minutes > 0 ? this.vpDays * Math.round(390 / minutes) : 0;
+    const cashMinutes = (this.cashSessionEndHour - this.cashSessionStart) * 60
+      + this.cashSessionEndMin - this.cashSessionStartMin;
+    return {
+      strategyName: 'SmartMoneySweep', requiredBars,
+      // This is a request size, not a claim that the provider can supply it.
+      fetchBars: this.vpRthOnly && requiredBars > 0 && cashMinutes > 0
+        ? Math.ceil(requiredBars * 1440 / cashMinutes) + Math.ceil(1440 / minutes)
+        : requiredBars,
+      accepts: candle => !this.vpRthOnly || this._inCashSession(this._getCandleDate(candle)),
+    };
+  }
+
+  describeHistory(candle, history) {
+    const request = this.getHistoryRequirement(candle.timeframe);
+    const rows = history?.candles || [];
+    const qualified = rows.filter(request.accepts);
+    const reason = !history ? 'native_history_unavailable'
+      : request.requiredBars <= 0 ? 'profile_count_unavailable'
+      : qualified.length < request.requiredBars ? 'profile_history_incomplete' : null;
+    return {
+      strategyName: 'SmartMoneySweep', source: history?.source ?? null,
+      symbol: candle.symbol, timeframe: candle.timeframe, brokerId: candle.brokerId,
+      cutoff: history?.cutoff ?? null, status: reason ? 'unavailable' : 'ready', reason,
+      required: request.requiredBars, available: rows.length, qualified: qualified.length,
+      selected: reason ? 0 : request.requiredBars,
+    };
+  }
+
+  update(candle, priceHistory, history) { return this._update(candle, priceHistory, true, history); }
+
+  observe(candle, priceHistory, history) { return this._update(candle, priceHistory, false, history); }
+
+  _update(candle, priceHistory, emitEntries, history) {
+    this._applyConfig(this.configProvider());
+    this.historyStatus = this.describeHistory(candle, history);
+    if (this.historyStatus.status !== 'ready') return null;
     if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return null;
 
     const tfMinutes = this._timeframeMinutes(candle.timeframe);
     if (tfMinutes == null || tfMinutes <= 0) return null;
 
-    const barsPerDay = Math.round(390 / tfMinutes);
-    const vpLookback = this.vpLookbackBars > 0 ? this.vpLookbackBars : this.vpDays * barsPerDay;
-
-    // Need enough history for VP
-    if (priceHistory.length < vpLookback) return null;
-
     // ─── Step 1: Volume Profile ───
-    const vpSlice = this._buildVpSlice(priceHistory, vpLookback);
+    const vpSlice = this._buildVpSlice(history.candles, this.historyStatus.required);
     const vp = this._computeVolumeProfile(vpSlice);
     if (!vp) return null;
 
@@ -346,13 +375,6 @@ class SmartMoneySweep {
       }
     }
     rthCandles.reverse();
-    if (rthCandles.length < lookbackBars * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.minimumVpRthFraction')) {
-      if (!this._vpRthFallbackWarned) {
-        console.warn(`[SMS] VP RTH filter: only ${rthCandles.length}/${lookbackBars} RTH bars, falling back`);
-        this._vpRthFallbackWarned = true;
-      }
-      return priceHistory.slice(-lookbackBars);
-    }
     return rthCandles;
   }
 

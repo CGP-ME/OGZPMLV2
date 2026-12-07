@@ -795,6 +795,7 @@ class OGZPrimeV14Bot {
     }
     this._candleStore = new CandleStore({
       maxCandles: resolvedConfig.config.internals.candleStore.maxCandles,
+      historyRequirements: timeframe => this.strategyOrchestrator.getHistoryRequirements(timeframe),
     });
     this.symbolContexts = new Map();
     this.symbolTimeframeContexts = new Map();
@@ -983,6 +984,10 @@ class OGZPrimeV14Bot {
           }) : null;
           // Snapshot Kraken's completed bar before ingesting its next forming
           // bar. Alpaca's completed payload is captured after ingestion below.
+          if (closedCandle && eventData.candleClosed === false) {
+            closedCandle.historyComplete = true;
+            closedCandle.historyObservedAt = Date.now();
+          }
           let decisionInput = closedCandle && eventData.candleClosed === false
             ? this.tradingLoop.captureDecisionInput(sym, tf)
             : null;
@@ -991,6 +996,7 @@ class OGZPrimeV14Bot {
             data: ohlcData,
             sourceEventTime: eventData.sourceEventTime,
             sourceEventKind: eventData.sourceEventKind,
+            candleClosed: eventData.candleClosed,
             symbol: sym,
             timeframe: tf,
             traceId,
@@ -1157,41 +1163,8 @@ class OGZPrimeV14Bot {
     console.log(`[VIS][BOOT][SymbolContexts] broker=${resolvedConfig.config.execution.broker} sessionRouterMode=${sessionRouterMode || '(missing)'} staticSession=${staticSession || '(none)'} tradingPair=${this.tradingPair} registered=${describeSymbolContexts(this.symbolContexts)} quarantined=${Array.from(this.symbolContextQuarantine.keys()).join(',') || '(none)'}`);
 
     this.candleSaveCounter = 0; // CHANGE 2026-01-28: Track candles for periodic save
-    // CHANGE 2026-01-28: Load saved candles on startup
-    // FIX 2026-04-06: Skip in backtest mode - backtest provides its own candles
-    // Bug: Was loading cached BTC live data into TSLA backtests, corrupting VP calculations
-    if (!resolvedConfig.config.mode.backtest &&
-        resolvedConfig.config.mode.execution !== 'backtest' &&
-        resolvedConfig.config.mode.candleSource !== 'file') {
-      this.loadCandleHistory();
-    }
-
-    // FIX 2026-03-06: Replay saved candles through IndicatorEngine on startup
-    // Bug: priceHistory loaded from disk but IndicatorEngine started empty
-    // Result: RSI was null because IndicatorEngine had 0 candles while priceHistory had 16
-    // Fix: Use computeBatch() to replay all saved candles through indicator calculations
-    if (this.priceHistory.length > 0) {
-      console.log(`Replaying ${this.priceHistory.length} saved candles through IndicatorEngine...`);
-      indicatorEngine.computeBatch(this.priceHistory);
-      console.log(`IndicatorEngine synced with priceHistory (RSI: ${indicatorEngine.getSnapshot().indicators?.rsi?.toFixed(1) || 'warming up'})`);
-    }
-
-    // FIX 2026-03-06: Replay saved candles through signal modules on startup
-    // Same bug as IndicatorEngine - these modules are stateful and need history replayed
-    // EMASMACrossoverSignal: crossoverState, prevSpreads, divergenceHistory
-    // MADynamicSR: swings, srLevels, pattern123, barCount
-    if (this.priceHistory.length > 0 && this.emaCrossover && this.maDynamicSR) {
-      console.log(`Replaying ${this.priceHistory.length} saved candles through signal modules...`);
-      for (let i = 0; i < this.priceHistory.length; i++) {
-        const candle = this.priceHistory[i];
-        const historyUpToNow = this.priceHistory.slice(0, i + 1);
-        this.emaCrossover.update(candle, historyUpToNow);
-        this.maDynamicSR.update(candle, historyUpToNow);
-      }
-      const emaSnap = this.emaCrossover.getSnapshot();
-      const srSnap = this.maDynamicSR.getSnapshot();
-      console.log(`Signal modules synced (EMA states: ${Object.values(emaSnap.crossoverState).filter(s => s.side !== 'none').length}, SR swings: ${srSnap.swings?.length || 0})`);
-    }
+    // Native history is restored after the active broker is known, inside the
+    // existing fenced REST hydration. It never warms unrelated strategy state.
 
     // Native liveness is stored on each symbol/timeframe context. The epoch
     // gives a newly activated broker its own subscription startup interval.
@@ -1572,56 +1545,32 @@ class OGZPrimeV14Bot {
     this.webSocketManager.startHeartbeatPing();
   }
 
-  /**
-   * Load candle history from disk on startup
-   * Delegates to CandleStore.loadFromDisk
-   */
-  loadCandleHistory() {
-    const path = require('path');
-    const candleFile = path.join(__dirname, 'data', 'candle-history.json');
-    // CRIT-05-followup-C: refuse BTC-USD phantom default when loading
-    // saved candles. Original `|| 'BTC-USD'` would silently load the
-    // wrong asset's candle history into priceHistory if resolvedConfig
-    // resolution broke. ConfigLoader.js currently guarantees a value
-    // (broker-conditional default), so the throw is defensive.
-    const symbol = this.tradingPair || (() => {
-      throw new Error('loadCandleHistory: resolvedConfig.config.execution.tradingPair missing — refusing to load candles under BTC-USD default');
-    })();
-    // Clear in-memory priceHistory before hydrating. Defends against
-    // cross-symbol contamination if loadCandleHistory is invoked more than
-    // once in a process lifetime (e.g. venue swap reload). Belt-and-suspenders
-    // alongside the v2 symbol-keyed file format.
-    this.priceHistory = [];
-    const timeframe = this.candleTimeframe;
-    if (typeof timeframe !== 'string' || !timeframe.trim()) {
-      throw new Error('loadCandleHistory: candleTimeframe missing — refusing to load candles under implicit timeframe');
+  loadCandleHistory(symbol, timeframe, scopeEnvelope, workingStart) {
+    const candleFile = require('path').join(__dirname, 'data', 'candle-history.json');
+    const result = this._candleStore.loadFromDisk(candleFile, scopeEnvelope.brokerId, symbol, timeframe);
+    const existing = new Set(this._candleStore.getRetainedCandles(symbol, timeframe).map(c => c.t));
+    const restored = result.candles.filter(c => c.t < workingStart && !existing.has(c.t));
+    for (const candle of restored) {
+      this.candleProcessor.processNewCandle({ ...candle, ...scopeEnvelope, symbol, timeframe }, {
+        persist: false, retainOnly: true, source: 'native_history_cache',
+      });
     }
-    this._candleStore.loadFromDisk(candleFile, symbol, timeframe, resolvedConfig.config.internals.candleStore.diskMaxAgeMs);
-    this.priceHistory = this._candleStore.getCandles(symbol, timeframe);
+    const { candles, ...receipt } = result;
+    emitTrace(this, 'NATIVE_HISTORY_RESTORE', { ...receipt, restored: restored.length, available: candles.length });
+    console.log(`[NATIVE-HISTORY] restore ${JSON.stringify({ ...receipt, restored: restored.length, available: candles.length })}`);
+    return receipt;
   }
 
-  /**
-   * Save candle history to disk
-   * Delegates to CandleStore.saveToDisk
-   */
   saveCandleHistory() {
-    if (resolvedConfig.config.backtest.fast || resolvedConfig.config.mode.backtest) return;
-    const path = require('path');
-    const candleFile = path.join(__dirname, 'data', 'candle-history.json');
-    // CRIT-05-followup-D: refuse BTC-USD phantom default in saveCandleHistory.
-    // Same fail-loud pattern as the load companion. Saving under wrong asset
-    // would persist mismatched candles to disk and propagate the error to
-    // the next session's loadCandleHistory.
-    const symbol = this.tradingPair || (() => {
-      throw new Error('saveCandleHistory: resolvedConfig.config.execution.tradingPair missing — refusing to persist candles under BTC-USD default');
-    })();
-    const timeframe = this.candleTimeframe;
-    if (typeof timeframe !== 'string' || !timeframe.trim()) {
-      throw new Error('saveCandleHistory: candleTimeframe missing — refusing to persist candles under implicit timeframe');
+    if (resolvedConfig.config.backtest.fast || resolvedConfig.config.mode.backtest
+        || resolvedConfig.config.mode.execution === 'backtest' || resolvedConfig.config.mode.candleSource === 'file') {
+      return { success: true, skipped: 'historical_replay' };
     }
-    // Sync priceHistory to CandleStore before saving
-    this._candleStore.addCandles(symbol, timeframe, this.priceHistory);
-    this._candleStore.saveToDisk(candleFile, symbol, timeframe, resolvedConfig.config.internals.candleStore.diskMaxCandles);
+    const candleFile = require('path').join(__dirname, 'data', 'candle-history.json');
+    const receipt = this._candleStore.saveToDisk(candleFile);
+    emitTrace(this, 'NATIVE_HISTORY_SAVE', receipt);
+    if (!receipt.success) console.error(`[NATIVE-HISTORY] save failed ${receipt.error}`);
+    return receipt;
   }
 
   _getBootHydrationSymbols() {
@@ -1852,7 +1801,6 @@ class OGZPrimeV14Bot {
 
     // Seed the history that strategy inputs actually retain. A separate boot
     // limit can leave configured long-period indicators unavailable on every restart.
-    const hydrationLimit = this._candleStore.config.maxCandles;
     const receipt = { source: 'boot_rest_hydration', hydrated: [], unavailable: [], recovered: [], recoveryPending: [] };
     const session = this.sessionRouter.activeSession;
     const epoch = this.sessionRouter.activeCallbackEpoch;
@@ -1864,6 +1812,7 @@ class OGZPrimeV14Bot {
       const frames = [];
       let unavailable = null;
       for (const timeframe of new Set([this.candleTimeframe, ...this.observationTimeframes])) {
+        const hydrationLimit = this._candleStore.getHydrationLimit(timeframe);
         const timeframeMs = this.candleAggregator.getIntervalMs(timeframe);
         const scopeEnvelope = this._getRestRecoveryScopeEnvelope('boot_rest_hydration', symbol, timeframe, {
           brokerId: broker.getBrokerName(),
@@ -1889,7 +1838,7 @@ class OGZPrimeV14Bot {
           break;
         }
         candles.sort((a, b) => a.etime - b.etime);
-        frames.push({ timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, candles: candles.slice(-hydrationLimit) });
+        frames.push({ timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, hydrationLimit, candles: candles.slice(-hydrationLimit) });
       }
       if (unavailable) {
         receipt.unavailable.push(unavailable);
@@ -1897,16 +1846,21 @@ class OGZPrimeV14Bot {
       }
 
       // Publish a symbol's histories only after all requested frames arrive.
-      for (const { timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, candles } of frames) {
+      for (const { timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, hydrationLimit, candles } of frames) {
+        this.loadCandleHistory(symbol, timeframe, scopeEnvelope,
+          candles[Math.max(0, candles.length - this._candleStore.config.maxCandles)].t);
         for (let index = 0; index < candles.length; index += 1) {
           const traceId = createTraceId('boot_rest');
           const candle = {
             ...candles[index],
             ...scopeEnvelope,
+            historyOrigin: 'broker_rest', historyObservedAt: restRequestStartedAt,
+            historyComplete: candles[index].etime <= restRequestStartedAt,
             traceId,
           };
           const acceptedAsNew = this.candleProcessor.processNewCandle(candle, {
             persist: false,
+            retainOnly: index < candles.length - this._candleStore.config.maxCandles,
             traceId,
             source: 'boot_rest_hydration',
           });
@@ -1961,6 +1915,12 @@ class OGZPrimeV14Bot {
         }
         receipt.hydrated.push({ symbol, timeframe, candles: candles.length,
           requestedCandles: hydrationLimit, historyComplete: candles.length >= hydrationLimit,
+          strategyHistory: this.strategyOrchestrator.describeStrategyHistory({ ...latest, ...scopeEnvelope, symbol, timeframe }, {
+            source: 'CandleStore', cutoff: restRequestStartedAt,
+            candles: this._candleStore.getRetainedCandles(symbol, timeframe).filter(candle =>
+              candle.brokerId === scopeEnvelope.brokerId && candle.historyComplete === true
+              && candle.etime <= restRequestStartedAt),
+          }),
           latestEndTime: latest.etime });
         console.log(`[BOOT][REST-HYDRATE] symbol=${symbol} timeframe=${timeframe} candles=${candles.length} latest=${new Date(latest.etime).toISOString()} close=${latest.c}`);
       }
@@ -1974,6 +1934,7 @@ class OGZPrimeV14Bot {
       }
     }
     receipt.status = receipt.unavailable.length || receipt.recoveryPending.length ? 'degraded' : 'ready';
+    receipt.persistence = this.saveCandleHistory();
     emitTrace(this, 'REST_HYDRATION_COMPLETE', { traceId: createTraceId('rest_hydration'), ...receipt });
     return receipt;
   }
@@ -3041,6 +3002,8 @@ class OGZPrimeV14Bot {
       const candle = {
         ...candles[index],
         ...scopeEnvelope,
+        historyOrigin: 'broker_rest', historyObservedAt: restRequestStartedAt,
+        historyComplete: candles[index].etime <= restRequestStartedAt,
         traceId,
       };
       const acceptedAsNew = this.candleProcessor.processNewCandle(candle, {
@@ -3928,6 +3891,7 @@ class OGZPrimeV14Bot {
     });
     await cleanup('session_router_stop', async () => this.sessionRouter?.stop?.());
     await cleanup('runtime_operations', async () => this._settleRuntimeOperations());
+    await cleanup('native_history_persistence', async () => this.saveCandleHistory());
 
     await cleanup('legacy_market_socket', async () => {
       const socket = this.ws;

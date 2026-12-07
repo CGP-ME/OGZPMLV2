@@ -1023,6 +1023,12 @@ class TradingLoop {
     const candle = priceHistory.at(-1);
     return {
       priceHistory,
+      strategyHistory: {
+        source: 'CandleStore', symbol, timeframe, cutoff: candle.etime,
+        candles: structuredClone(frame.retainedHistory.filter(row => row.t <= candle.t
+          && row.etime <= candle.etime && row.brokerId === candle.brokerId
+          && row.historyComplete === true)),
+      },
       marketData: {
         ...structuredClone(frame.marketData),
         ...candle,
@@ -1375,6 +1381,7 @@ class TradingLoop {
         nearestFibLevel,
         volumeProfile: decisionInput.volumeProfile,
         mtf: decisionInput.mtf,
+        strategyHistory: decisionInput.strategyHistory,
         symbol,
         // HIGH-16: pass timeframe so orchestrator can validate + scale SL/TP
         // per timeframe instead of falling back to '15m' silently.

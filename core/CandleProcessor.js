@@ -448,6 +448,11 @@ class CandleProcessor {
     }
 
     const candleStoreSymbol = candle.symbol;
+    if (options.retainOnly === true) {
+      this.ctx._candleStore.addCandle(candleStoreSymbol, candleTimeframe, { ...candle, historyOnly: true });
+      return false;
+    }
+    candle = { ...candle, historyOnly: false };
     const frameCtx = this.ctx.getSymbolTimeframeContext(candleStoreSymbol, candleTimeframe);
     const primarySymbol = normalizeCandleSymbol(this.ctx.tradingPair);
     const candleSymbol = normalizeCandleSymbol(candleStoreSymbol);
@@ -601,7 +606,7 @@ class CandleProcessor {
     }
 
     // Save counter
-    if (isLegacyRootMirrorCandle && persist) {
+    if (persist) {
       this.ctx.candleSaveCounter++;
       if (this.ctx.candleSaveCounter >= ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.saveEveryCandles')) {
         this.ctx.saveCandleHistory();
@@ -816,12 +821,13 @@ class CandleProcessor {
 
   async _runBackfill(job) {
     if (this.backfillJobs.get(job.key) !== job) return;
+    const historyObservedAt = Date.now();
     const { candles, coverage } = await this.attemptBackfill(job);
     // Handoff/stop retires the producer before a late response can be replayed.
     if (this.backfillJobs.get(job.key) !== job) return;
     if (coverage.complete === true) {
       if (candles.length > 0) this.handleBackfillSuccess(candles, {
-        ...job.traceContext, gapStart: job.gapStart, gapEnd: job.gapEnd,
+        ...job.traceContext, gapStart: job.gapStart, gapEnd: job.gapEnd, historyObservedAt,
       });
       this._finishBackfill(job, 'completed', { coverage, recoveredCandles: candles.length });
       return;
@@ -911,6 +917,8 @@ class CandleProcessor {
         accountIdSource: replayScope.accountIdSource,
         assetClass: replayScope.assetClass,
         executionMode: replayScope.executionMode,
+        historyOrigin: 'broker_rest', historyObservedAt: traceOptions.historyObservedAt,
+        historyComplete: arr[1] <= traceOptions.historyObservedAt,
         traceId,
       };
       this.processNewCandle(this._stampRuntimeScopeFields(candle), {
@@ -1033,6 +1041,9 @@ class CandleProcessor {
       accountIdSource: wrappedInput?.accountIdSource,
       assetClass: wrappedInput?.assetClass,
       executionMode: wrappedInput?.executionMode,
+      historyOrigin: isBacktesting ? 'historical_replay' : 'broker_native',
+      historyObservedAt: now,
+      historyComplete: isBacktesting || wrappedInput?.candleClosed === true,
       traceId,
     });
 
@@ -1041,6 +1052,11 @@ class CandleProcessor {
     const frameCtx = this.ctx.getSymbolTimeframeContext(candle.symbol, candle.timeframe);
     const gapHistory = frameCtx.priceHistory;
     const lastCandle = gapHistory[gapHistory.length - 1];
+    if (!isBacktesting && wrappedInput?.candleClosed === false && lastCandle
+        && lastCandle.etime === candle.t && lastCandle.brokerId === candle.brokerId) {
+      lastCandle.historyComplete = true;
+      lastCandle.historyObservedAt = now;
+    }
     const isNewCandle = !lastCandle || lastCandle.etime !== candle.etime;
     const candleIntervalMs = timeframeToMs(candle.timeframe);
 
