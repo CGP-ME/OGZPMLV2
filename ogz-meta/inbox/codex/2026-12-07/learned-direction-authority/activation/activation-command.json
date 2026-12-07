@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-12-07T06:46:38.293939+00:00",
+  "finishedAt": "2026-12-07T06:46:39.802909+00:00",
+  "durationSeconds": 1.509,
+  "head": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "remote": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "environmentOwner": "config/internals.json deployment.pm2.launchEnvironment and services.supervisor.pm2Home",
+  "authority": "Trey standing approval to restart and reload after repairs are verified; clean independent Astra review under Mercury exception.",
+  "exitCode": 0,
+  "outputSha256": "f7dc671533f8b128bd8865a738a17ffe6becc96a668b31512991888ec65fd0b0",
+  "output": "private/restart-output.log"
+}

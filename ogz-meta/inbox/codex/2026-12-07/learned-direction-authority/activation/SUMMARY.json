@@ -1,0 +1,115 @@
+{
+  "sourceCommit": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "confirmedRemoteAtActivation": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "runtimeWindowEnd": "2026-12-07T06:47:53.314742+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "newPid": 1556044,
+      "restartIncrement": 1,
+      "stableAfterRestart": true,
+      "canonicalEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-websocket",
+      "newPid": 1556034,
+      "restartIncrement": 1,
+      "stableAfterRestart": true,
+      "canonicalEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-stripe",
+      "newPid": 1556042,
+      "restartIncrement": 1,
+      "stableAfterRestart": true,
+      "canonicalEnvironmentMatches": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "newPid": 1556081,
+      "restartIncrement": 1,
+      "stableAfterRestart": true,
+      "canonicalEnvironmentMatches": true
+    }
+  ],
+  "paperMode": {
+    "execution": {
+      "value": "paper",
+      "source": "config:settings.json:launchProfiles.paper.mode"
+    },
+    "liveTrading": {
+      "value": false,
+      "source": "derived:mode.liveTrading"
+    },
+    "paperTrading": {
+      "value": true,
+      "source": "derived:mode.paperTrading"
+    },
+    "backtest": {
+      "value": false,
+      "source": "derived:mode.backtest"
+    }
+  },
+  "configurationFingerprint": "b9b78dde75807240b7898bea5f1a0d07304cc718ec851b040c0a585f8663f78f",
+  "naturalAnalyses": 1,
+  "nativeFrames": [
+    "15m",
+    "1d",
+    "1h",
+    "1m",
+    "30m",
+    "4h",
+    "5m"
+  ],
+  "hydrationStatus": "ready",
+  "positionsPreserved": [
+    {
+      "symbol": "BTC-USD",
+      "stillOpen": true,
+      "closedRecordPresent": false,
+      "changedImmutableFields": []
+    }
+  ],
+  "priorClosedRowsPreserved": 1780,
+  "journalPathsPreserved": 2985,
+  "sourceAndDotenvUnchanged": true,
+  "savedPause": null,
+  "symbolHaltCount": 0,
+  "entryFreeze": false,
+  "restartDiagnostic": "One untimestamped dashboard socket-closure stderr line; post-boot connection and authentication recorded. Other three stderr windows empty.",
+  "observedFaults": {
+    "krakenNoDataReconnects": 0,
+    "dashboardHeartbeatTimeouts": 0,
+    "dashboardTraceBackpressureWarnings": 0,
+    "gapBackfillsCompleted": 0
+  },
+  "scope": "Identified source loaded with natural paper analysis and preserved state in this fixed window. Adverse direction behavior established by separate isolated receipts, not a naturally triggered order.",
+  "limits": [
+    "No new order/fill or completed learning event proved",
+    "No every-strategy, browser or profitability acceptance",
+    "Sizing integration and Stop 3 remain open"
+  ],
+  "recoveredHealthDiagnostic": {
+    "service": "ssl-server",
+    "failure": "HTTP 502",
+    "transitions": [
+      "HEALTHY -> UNHEALTHY",
+      "UNHEALTHY -> HEALTHY"
+    ],
+    "source": "private/ogz-supervisor-stdout.log",
+    "publicationCorrection": "Independent artifact review found this recovered health failure was omitted from the initial summary; now disclosed."
+  },
+  "openAttributionDefect": {
+    "traceId": "candle_1796626020612_zafiap",
+    "analysisTimeframe": "1m",
+    "strategyDecisionTimeframe": "1m",
+    "autopsyTimeframe": "1m",
+    "decisionSkipTimeframe": "15m",
+    "decision": "HOLD",
+    "status": "Open; cause not established by activation review"
+  },
+  "collectorOnlyChecks": [
+    "Journal paths and prefix hashes against retained before manifest; no complete post-window journal bodies retained",
+    "Unchanged .env digest"
+  ]
+}

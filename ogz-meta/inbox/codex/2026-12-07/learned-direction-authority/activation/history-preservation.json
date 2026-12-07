@@ -1,0 +1,46 @@
+{
+  "banks": [
+    {
+      "bank": "data/unified-patterns.paper.crypto.backup.json",
+      "beforeSha256": "f999fd6f794a9c41bb905a1adeb3be91790f439e8c620fbb6c2f3d2c5cf2ad58",
+      "afterSha256": "c88bbd7297a73c0806c1c55d14a3f18ec66790277a289a57d7e0f9b5ca556dc0",
+      "outcomeBearingRecordsBefore": 314,
+      "missingOutcomeBearingRecords": 0,
+      "changedOutcomeBearingRecords": 0,
+      "removedOutcomeFreeRecords": 6,
+      "addedRecords": 6
+    },
+    {
+      "bank": "data/unified-patterns.paper.crypto.json",
+      "beforeSha256": "c88bbd7297a73c0806c1c55d14a3f18ec66790277a289a57d7e0f9b5ca556dc0",
+      "afterSha256": "3b9a6d5997da184f928976140fdad1a7b114fd993421cb6907209f8eb9e7168f",
+      "outcomeBearingRecordsBefore": 314,
+      "missingOutcomeBearingRecords": 0,
+      "changedOutcomeBearingRecords": 0,
+      "removedOutcomeFreeRecords": 4,
+      "addedRecords": 4
+    },
+    {
+      "bank": "data/unified-patterns.paper.stocks.backup.json",
+      "beforeSha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb",
+      "afterSha256": "a3c5fb62706bbb4b183bef59f9cf2eeeb1e2ec728eb0ec601cd51f1766c79b55",
+      "outcomeBearingRecordsBefore": 151,
+      "missingOutcomeBearingRecords": 0,
+      "changedOutcomeBearingRecords": 0,
+      "removedOutcomeFreeRecords": 0,
+      "addedRecords": 0
+    },
+    {
+      "bank": "data/unified-patterns.paper.stocks.json",
+      "beforeSha256": "a3c5fb62706bbb4b183bef59f9cf2eeeb1e2ec728eb0ec601cd51f1766c79b55",
+      "afterSha256": "c8153ce6ef68ac97b5b8614eda04541840390d53ddb7ce57d9c39b391425864d",
+      "outcomeBearingRecordsBefore": 151,
+      "missingOutcomeBearingRecords": 0,
+      "changedOutcomeBearingRecords": 0,
+      "removedOutcomeFreeRecords": 0,
+      "addedRecords": 0
+    }
+  ],
+  "scope": "Exact before/final saved artifacts across this activation window only.",
+  "limits": "No new completed-position learning or exactly-once persistence claim."
+}

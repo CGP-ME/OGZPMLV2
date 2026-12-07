@@ -1,0 +1,28 @@
+{
+  "capturedAt": "2026-12-07T06:45:56.642856+00:00",
+  "head": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "confirmedRemote": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "priorActivationManifest": "ogz-meta/inbox/codex/2026-12-06/pattern-feature-contract/activation/private/final-source.json",
+  "sourceFiles": 854,
+  "changesSinceActivation": {
+    "CHANGELOG.md": {
+      "before": "80c6c143251452a0038bd643f43509d5cbc847fc585a7525db190a4dd7da4290",
+      "current": "f82df33dc322d13486a65911e47533ce172e94d5a9ab776533f50c47c7cb005f"
+    },
+    "config/internals.json": {
+      "before": "4170be4f844597c36197cc04c648d6dca1da6fb5542a786024d7d6a2a048f637",
+      "current": "4620482c110ede8d78f802486ce074f42aa66f595b5f858ec102b27790710d19"
+    },
+    "core/EnhancedPatternRecognition.js": {
+      "before": "7c578eb3ff27885eb29eeb1044a58477465bf7eee393415c1553f873ec422533",
+      "current": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635"
+    },
+    "core/UnifiedPatternMemory.js": {
+      "before": "8b2b44cd3386f3ea06c466a31a8d6220f8e8f50e9e1ffa901ea8207549b42ffe",
+      "current": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f"
+    }
+  },
+  "runtimeChangesMatchReviewedSource": true,
+  "inheritedWorkingSource": "Preserved; the three reviewed production paths are the only runtime changes since prior activation. CHANGELOG.md has documented updates.",
+  "checkCorrection": "The preliminary comparison first expected three changed paths and stopped on documented CHANGELOG.md updates; corrected the artifact comparison only."
+}

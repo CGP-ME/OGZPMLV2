@@ -1,0 +1,120 @@
+{
+  "capturedAt": "2026-12-07T06:45:56.642856+00:00",
+  "head": "3e572a277a8346e3d4d1c7c0884b581ba38cd573",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1488248,
+      "status": "online",
+      "startedAt": 1796604578763,
+      "restartCount": 4,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1488240,
+      "status": "online",
+      "startedAt": 1796604578669,
+      "restartCount": 4,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1488250,
+      "status": "online",
+      "startedAt": 1796604578823,
+      "restartCount": 4,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1488277,
+      "status": "online",
+      "startedAt": 1796604579413,
+      "restartCount": 9,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceCount": 854,
+  "sourceManifestSha256": "6139fbbb890f16e8f84afc896d76179134de69c59b4dda8e63e6e9c7a51e86a6",
+  "configFiles": {
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "4620482c110ede8d78f802486ce074f42aa66f595b5f858ec102b27790710d19"
+  },
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 0.006627780625795589
+    }
+  ],
+  "closedPositions": 1780,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "banks": [
+    {
+      "path": "data/unified-patterns.paper.crypto.backup.json",
+      "size": 8313043,
+      "sha256": "f999fd6f794a9c41bb905a1adeb3be91790f439e8c620fbb6c2f3d2c5cf2ad58"
+    },
+    {
+      "path": "data/unified-patterns.paper.crypto.json",
+      "size": 8317273,
+      "sha256": "c88bbd7297a73c0806c1c55d14a3f18ec66790277a289a57d7e0f9b5ca556dc0"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.backup.json",
+      "size": 8421131,
+      "sha256": "ea0ccaca9b3ea555633a1156c2a972e02e7e8d010e9cc9171d08c6bbeeae7ccb"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.json",
+      "size": 8421131,
+      "sha256": "a3c5fb62706bbb4b183bef59f9cf2eeeb1e2ec728eb0ec601cd51f1766c79b55"
+    }
+  ],
+  "journalFilesCaptured": 2985
+}
