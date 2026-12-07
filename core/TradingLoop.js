@@ -1302,6 +1302,7 @@ class TradingLoop {
       emitTrace(this.ctx, 'ANALYSIS_SKIP', {
         traceId,
         symbol,
+        timeframe: analysisTimeframe,
         reason: 'no_scoped_price',
         route: symCtx ? 'symbolContext' : 'global',
         marketSymbol: this.ctx.marketData?.symbol || null,
@@ -1331,6 +1332,7 @@ class TradingLoop {
       emitTrace(this.ctx, 'ANALYSIS_SKIP', {
         traceId,
         symbol,
+        timeframe: analysisTimeframe,
         reason: 'warmup',
         priceHistory: priceHistory.length,
         required: warmupCandles,
@@ -1440,6 +1442,7 @@ class TradingLoop {
       emitTrace(this.ctx, 'DECISION_SKIP', {
         traceId,
         symbol,
+        timeframe: analysisTimeframe,
         reason: directionGate.reason,
         filter: directionFilter,
         direction: finalDirection,
@@ -1710,6 +1713,7 @@ class TradingLoop {
       emitTrace(this.ctx, 'DECISION_SKIP', {
         traceId,
         symbol,
+        timeframe: analysisTimeframe,
         reason: reasons.length > 0 ? reasons.join('|') : (decision.blockReason || 'not_entry_candidate'),
         finalDirection,
         confidencePct: orchResult.confidence,

@@ -1,0 +1,23 @@
+{
+  "requiredInventoryCount": 40,
+  "unchangedInventoryCount": 39,
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f628f1bda4229ca023b4bba6a3b54594e97bfb8f9c60924b8133ae6d39d726fe"
+    }
+  ],
+  "reviewer": "/root/astra_backtest_commands",
+  "reviewerReadChangedChangelogLines": [
+    1,
+    19
+  ],
+  "parentVerified": true,
+  "priorFullReadRecord": "/home/linuxuser/.codex/sessions/2026/12/03/rollout-2026-12-03T09-57-41-01a23b56-9a7a-7a13-b98f-78e19f1698f1.jsonl:2355",
+  "priorFullReadCoverage": {
+    "archiveMembers": 51,
+    "missingText": 0
+  },
+  "governingFileDrift": false,
+  "paidReviewCalls": 0
+}

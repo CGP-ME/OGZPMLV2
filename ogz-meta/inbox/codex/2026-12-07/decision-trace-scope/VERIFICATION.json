@@ -1,0 +1,13 @@
+{
+  "commands": {
+    "before": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/base-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/trace.cjs -- node ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/trace.cjs ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/base-identity.json before > ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/private/before.log 2>&1",
+    "after": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/after-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/trace.cjs -- node ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/trace.cjs ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/after-identity.json after > ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/private/after.log 2>&1",
+    "candidate": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/candidate.cjs --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/candidate-files.json --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/candidate-identity.json --fixture ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/trace.cjs -- node ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/fixtures/candidate.cjs > ogz-meta/inbox/codex/2026-12-07/decision-trace-scope/private/candidate.log 2>&1"
+  },
+  "fixtureSha256": "1134e4e1a06b736c71d53615a798be34e707756ad8cb5d4ce30acb63699d56ea",
+  "candidateBootstrapSha256": "0d137fc36ad3e5e7e7486dadd7029d0d583912656c75e9a23e7b6b2d250c6d8a",
+  "scope": "Actual analysis/skip/trace/autopsy methods; synthetic dependencies; no orders",
+  "afterExitCode": 0,
+  "candidateExitCode": 0,
+  "beforeCompletion": "All assertions passed and completion result retained; original shell return was lost to context compaction. No claim of a separately retained shell exit status."
+}
