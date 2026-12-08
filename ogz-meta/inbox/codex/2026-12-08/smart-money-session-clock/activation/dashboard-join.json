@@ -1,0 +1,30 @@
+{
+  "dashboardReceiptSha256": "c6701b35a02f378a1a9cd96e9040441f589cbcc5c0942c345a6abcc149f9a49e",
+  "runtimeVerificationSha256": "f6aa5f9b10ab4e5d44fa51aa94faf96b9534b5ee3dff02b0292ba1d969060951",
+  "matchedHistory": [
+    {
+      "traceId": "candle_1796756117834_skl94r",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "status": "ready",
+      "required": 1950,
+      "available": 1951,
+      "qualified": 1951,
+      "selected": 1950
+    },
+    {
+      "traceId": "candle_1796756119194_carj9f",
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "status": "ready",
+      "required": 390,
+      "available": 415,
+      "qualified": 391,
+      "selected": 390
+    }
+  ],
+  "savedDecisionConfigurationMatches": true,
+  "naturalAnalyses": 26,
+  "persistedAnalyses": 26,
+  "qualification": "Authenticated WebSocket payloads and served panel byte identity; no visual browser rendering claim. Decision custody is checked by fixtures/verify.py against actual retained autopsy rows and canonical configuration hashes."
+}

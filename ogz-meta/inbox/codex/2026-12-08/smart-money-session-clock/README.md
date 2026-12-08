@@ -106,8 +106,10 @@ The review distinguishes the first candidate from the revised candidate and
 does not claim runtime acceptance. Artifact reconciliation is recorded in
 [the review receipt](REVIEW.md). Mercury was not called.
 
-Production activation has not occurred in this source-delivery entry. The
-[separate pre-activation observation](PREACTIVATION-RUNTIME.json) retained a fixed
+Production commit `6edd04c5` was subsequently activated under Trey's restart
+approval. [The separate live receipt](activation/README.md) records source/config
+preservation, natural decision/dashboard joins and the still-degraded feed state.
+The [separate pre-activation observation](PREACTIVATION-RUNTIME.json) retained a fixed
 18:47:38–18:49:02 UTC window: paper positions were empty, five stock symbols had
 native-feed halts, and a stream-silence reconnect occurred. These conditions
 predate this unloaded clock repair. The warning count does not prove the cause

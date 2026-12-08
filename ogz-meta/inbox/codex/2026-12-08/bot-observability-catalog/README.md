@@ -101,7 +101,10 @@ documentation change performs no new replay, runtime activation or browser test.
   The [session-clock reproduction and repair](../smart-money-session-clock/README.md)
   check which candle timestamps were selected, not just their count. Its isolated
   results distinguish correct configured hours from an equal-sized wrong window;
-  runtime activation is recorded separately in that evidence.
+  its [December 8 paper activation](../smart-money-session-clock/activation/README.md)
+  joins 26 analyses to saved decisions and two dashboard history payloads to
+  backend facts. It also records three remaining feed halts: profile readiness
+  does not establish transport health or permission to trade.
 - **Limit:** This readiness record currently describes SMS, not every strategy.
   It proves input qualification, not a winning signal, permission to trade or
   current transport health. Daily automatic counts and short-frame Kraken history

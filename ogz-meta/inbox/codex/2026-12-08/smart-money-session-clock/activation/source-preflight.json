@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "6edd04c556a08755ddd3c86e26b618f9e7ad5b43",
+  "confirmedRemote": "6edd04c556a08755ddd3c86e26b618f9e7ad5b43",
+  "reviewedSourceTree": "47dc678765f0b9c4dd8db3a4eb8c1ff4d9bae374",
+  "knownBaselineSource": "ogz-meta/inbox/codex/2026-12-07/smart-money-history/history-receipt/activation/private/before-source.json",
+  "sourceCount": 854,
+  "changedFromBaseline": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "foundation/MarketCalendar.js",
+    "modules/SmartMoneySweep.js"
+  ],
+  "unexpectedChanges": [],
+  "paperPositions": 0,
+  "nativeFeedHaltCount": 5,
+  "knownFeedIssue": "PREACTIVATION-RUNTIME.json and FEED-FOLLOWUP.md; not repaired by this activation",
+  "canonicalEnvironmentsMatch": true,
+  "productionHashes": {
+    "modules/SmartMoneySweep.js": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+    "foundation/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386"
+  },
+  "authorization": "Trey standing explicit approval for restarts needed to verify repairs; only ogz-prime-v2 will restart."
+}

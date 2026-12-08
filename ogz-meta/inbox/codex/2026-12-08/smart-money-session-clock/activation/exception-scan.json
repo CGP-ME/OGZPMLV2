@@ -1,0 +1,46 @@
+{
+  "logSha256": "784d93c5d13356f8b3d92a4e77b213271fdbfbf25206c80707ea7f360919edeb",
+  "counts": [
+    {
+      "pattern": "TypeError",
+      "occurrences": 0
+    },
+    {
+      "pattern": "ReferenceError",
+      "occurrences": 0
+    },
+    {
+      "pattern": "RangeError",
+      "occurrences": 0
+    },
+    {
+      "pattern": "SyntaxError",
+      "occurrences": 0
+    },
+    {
+      "pattern": "UnhandledPromiseRejection",
+      "occurrences": 0
+    },
+    {
+      "pattern": "uncaughtException",
+      "occurrences": 0
+    },
+    {
+      "pattern": "Data stream went silent",
+      "occurrences": 1
+    },
+    {
+      "pattern": "feature_input_unavailable",
+      "occurrences": 6
+    },
+    {
+      "pattern": "ntfy status 429",
+      "occurrences": 5
+    },
+    {
+      "pattern": "SYMBOL ENTRY HALT RESET",
+      "occurrences": 2
+    }
+  ],
+  "qualification": "Fixed bot stderr window spans pre-restart capture through recorded log-window end; stdout is separately checked for startup and trace evidence. Counts do not establish absence of all failure modes."
+}
