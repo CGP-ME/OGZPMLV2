@@ -24,6 +24,14 @@ does not match current doctrine.
 ## Operating Rules
 
 - Verify before claiming. Cite file:line evidence for code behavior.
+- Maintain Trey's running observability catalog as the bot walk progresses:
+  `ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md`.
+  Read its maintenance instructions at startup. When an authorized task establishes,
+  changes or disproves an observable capability, update its operator question,
+  producer/consumer path, inspection surface, dated evidence and remaining limits.
+  Distinguish source, isolated/replay, paper-runtime and customer-visible proof.
+  This catalogs what a customer can know from observing the bot; it does not
+  authorize new instrumentation, a fresh whole-repo audit or website publication.
 - One logical change, one atomic commit, then push that commit. Keep the
   producer/consumer edits required for that single change together; separate
   independent changes in dependency order. Splitting by filename does not prove

@@ -20,6 +20,27 @@ Trey selected `codex/archive-legacy-env` for the current recovery on 2026-11-09,
 superseding the older `astra-era` branch reference. Verify the checkout before
 delivery; do not switch branches or include unrelated work implicitly.
 
+## Running observability catalog — Trey, 2026-12-08
+
+Read the maintenance instructions in the [bot observability catalog](../inbox/codex/2026-12-08/bot-observability-catalog/README.md)
+when starting work. Trey requested a running list of what the bot lets someone
+know by observing it, including the paths we use to establish the truth during
+the walk. The list is intended to support a future customer docsheet or website.
+
+Keep that same catalog current within each relevant authorized task: what question
+can be answered, which producer and consumer supply the answer, where it can be
+inspected, what dated/source-scoped evidence proves it, and what remains unknown.
+Add newly verified capabilities and correct or retire disproven claims without
+erasing their evidence. Preserve the distinction between source inspection,
+isolated/replay behavior, natural paper operation and actual customer-visible
+delivery. Missing evidence is not a zero or a passing result. Existing evidence
+does not automatically certify a newer build.
+
+Do not turn this maintenance instruction into a separate whole-repo audit,
+instrumentation project or public publication. The detailed changelog remains the
+primary change record; the catalog links to supporting receipts rather than
+duplicating raw logs, private account data or entire verification packets.
+
 ## Cold-Start Order
 
 Mercury usage correction from Trey, 2026-11-10: retire the generic

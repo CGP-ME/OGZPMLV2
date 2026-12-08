@@ -1,0 +1,255 @@
+# What you can know by observing OGZPrime
+
+Living observability catalog requested by Trey on December 8, 2026 (Pacific).
+Its purpose is to keep an inspectable list of the bot's explanations, provenance
+and receipts as the walk progresses, ready to inform a future customer docsheet.
+This is an internal evidence index, not published marketing or whole-bot acceptance.
+
+## Maintenance instructions
+
+- Keep this one catalog current during relevant authorized work. Add a capability
+  when evidence establishes it; update an existing entry when its behavior,
+  visibility or limitations change. Do not start an unrelated audit at every boot.
+- Preserve stable `OBS-` identifiers. Each entry names the question a person can
+  answer, the actual producer/consumer, the inspection surface, a dated evidence
+  link and the practical limits. Keep relevant source/commit identity in the linked
+  receipt; do not present an old run as verification of a new build.
+- Use precise evidence levels: **source inspected**, **isolated behavior**,
+  **completed replay**, **natural paper runtime**, and **customer-visible delivery**.
+  These are separate observations, not interchangeable completion badges.
+- Record unknown, unavailable, contradictory and superseded evidence explicitly.
+  An event's existence does not prove its numbers are correct; reconcile it with
+  its producer and downstream result. A decision is not a fill, a broker connection
+  is not valid data, and a filled history buffer is not strategy readiness.
+- Link detailed changes and verification from `CHANGELOG.md`. Keep raw account
+  data, credentials, tokens, private journals and bank contents out of this catalog.
+  A customer docsheet will need curated examples and proof of the actual surface
+  customers receive. This request does not itself publish anything.
+
+## Coverage and freshness
+
+The initial inventory has **13 entries** covering paths already inspected or
+exercised during the walk. It is a starting inventory, not an assertion that all
+observable behavior in the repository has been cataloged. The remaining inventory
+areas below stay visible as we reach them.
+
+Source locations were checked on December 8 against `aefe78b7` and its qualified
+working tree on `codex/archive-legacy-env`. The tree retains unrelated edits,
+including ConfigLoader, StateManager and OrderExecutor; source references alone
+do not bless those edits. Runtime and replay claims below belong to the exact
+builds, dates and finite observation windows in their linked receipts. This
+documentation change performs no new replay, runtime activation or browser test.
+
+## Configuration and running-build identity
+
+### OBS-001 — Where did this setting or number come from?
+
+- **Answer available:** The resolved configuration can identify the owning source,
+  revision and fingerprints of `config/settings.json` and `config/internals.json`,
+  plus the applicable process role. Decision receipts can be joined to that identity.
+- **Path and inspection:** [ConfigLoader](../../../../../foundation/ConfigLoader.js)
+  `snapshot` / `getReceipt` -> startup configuration output and TradingLoop's
+  persisted `configuration` field -> relay configuration responses.
+- **Evidence:** [November 17 configuration ownership and live round trip](../../2026-11-17/stop1-closeout/RECEIPTS.md)
+  and [December 7 natural decision/configuration agreement](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
+- **Limit:** Matching fingerprints establish configuration identity, not good
+  parameter choices, profitability or absence of every possible future override.
+  Historical editable-field counts are not a current configuration census.
+
+### OBS-002 — Did this process actually load the delivered repair?
+
+- **Answer available:** A retained activation comparison identifies the source
+  files, intended process, mode, launch environment, PID/start change and subsequent
+  natural operation. It separates pushed code from code loaded by a process.
+- **Path and inspection:** Canonical `ecosystem.config.js` -> PM2/process metadata
+  -> startup logs -> source/configuration manifests and joined paper receipts.
+- **Evidence:** [December 7 activation and source custody](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
+- **Limit:** This is an engineering verification procedure with retained evidence,
+  not a claimed always-on customer deployment-attestation feature. PM2 `online`
+  alone proves neither repair activation nor correct trading.
+
+## Market input and strategy readiness
+
+### OBS-003 — Which asset, broker and native timeframe did this decision use?
+
+- **Answer available:** A trace can connect analysis, strategy decision, skip and
+  saved decision by analysis ID, symbol, timeframe and execution scope. Completed
+  history also carries its cutoff and broker origin.
+- **Path and inspection:** [CandleProcessor](../../../../../core/CandleProcessor.js)
+  / [CandleStore](../../../../../core/CandleStore.js) ->
+  [TradingLoop](../../../../../core/TradingLoop.js) captured input ->
+  `ANALYSIS_START`, `STRATEGY_DECISION`, `DECISION_SKIP`, `DECISION_AUTOPSY` and
+  persisted autopsy rows.
+- **Evidence:** [December 7 natural 1m trace join](../../2026-12-07/decision-trace-scope/activation/README.md)
+  and [native-history custody](../../2026-12-07/smart-money-history/shared-history/README.md).
+- **Limit:** A joined trace proves the named decision's identity. It does not
+  establish uninterrupted feed coverage or correct attribution of every other event.
+
+### OBS-004 — Why is SmartMoneySweep unable to evaluate this frame?
+
+- **Answer available:** Required, available, qualifying and selected history counts,
+  together with strategy, broker, symbol, timeframe, source, cutoff, status and reason.
+  A shortage is distinguishable from a valid evaluation that found no entry.
+- **Path and inspection:** [SmartMoneySweep](../../../../../modules/SmartMoneySweep.js)
+  `describeHistory` -> StrategyOrchestrator's evaluation-owned `historyReadiness`
+  -> TradingLoop `STRATEGY_HISTORY` -> stdout and the dashboard live-report event.
+- **Evidence:** [December 7 actual profile counts and authenticated delivery](../../2026-12-07/smart-money-history/history-receipt/activation/README.md),
+  backed by [isolated shortage/recovery behavior](../../2026-12-07/smart-money-history/shared-history/README.md).
+- **Limit:** This readiness record currently describes SMS, not every strategy.
+  It proves input qualification, not a winning signal, permission to trade or
+  current transport health. Daily automatic counts and short-frame Kraken history
+  shortages remain explicit. The panel shows its latest event, not a persistent
+  all-strategy readiness table.
+
+### OBS-005 — Was older native history really retained and restored?
+
+- **Answer available:** Restore/save receipts and the persisted native cache expose
+  the number and scope of retained rows, origin/completion metadata and write status.
+- **Path and inspection:** [Runner](../../../../../run-empire-v2.js)
+  `loadCandleHistory` / `saveCandleHistory` and CandleStore ->
+  `NATIVE_HISTORY_RESTORE`, `NATIVE_HISTORY_SAVE` and the version-3 candle cache.
+- **Evidence:** [December 7 cache restoration and row verification](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
+- **Limit:** A requested count is not provider coverage. Historical rows are not
+  fresh-feed evidence. Atomic file publication does not prove power-loss durability
+  or preservation of candles received since the last successful save.
+
+## Decisions and money
+
+### OBS-006 — Which strategy won, and what did its competitors report?
+
+- **Answer available:** The saved decision contains the winner, attribution,
+  candidate and filtered-strategy details, original/adjusted confidence data,
+  reasons, regime, confluence, MTF snapshot and named gates when supplied by the
+  evaluated producers.
+- **Path and inspection:** [StrategyOrchestrator](../../../../../core/StrategyOrchestrator.js)
+  results -> TradingLoop `_ledgerStrategySignal`, `_autopsyCompetingStrategies`
+  and `_writeDecisionAutopsy` -> decision/ledger files and trace notifications.
+- **Evidence:** Current TradingLoop source plus [December 4 production-path competition replay](../../2026-12-04/backtest-competition/README.md)
+  and [December 7 natural decision persistence](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
+- **Limit:** A confidence score is not automatically a calibrated win probability.
+  Recorded reasoning is not proof that every strategy or tie-break is correct.
+  The replay does not compute hypothetical profits for unselected candidates.
+
+### OBS-007 — Why did the bot hold or refuse an entry?
+
+- **Answer available:** Decision status, action, skip/block reason, minimum-confidence
+  comparison, direction filter, failed gates and occupied-asset counts can be
+  inspected beside the candidate decision and its persistence status.
+- **Path and inspection:** TradingLoop's decision/autopsy producers and
+  [DecisionAutopsyLogger](../../../../../core/DecisionAutopsyLogger.js) ->
+  `DECISION_SKIP`, `DECISION_AUTOPSY`, its write-failure events and persisted rows.
+- **Evidence:** [Natural HOLD and saved reason](../../2026-12-07/decision-trace-scope/activation/README.md);
+  [isolated same-asset refusal receipt](../../2026-12-04/same-asset-entry-receipt/RESULTS.json).
+- **Limit:** The skip event may list several reasons while the saved autopsy records
+  its primary reason. Missing receipts are unknown, not successful evaluation.
+  Entry refusals, executor outcomes and actual fills remain different stages.
+
+### OBS-008 — Why is an existing trade still open, or being exited?
+
+- **Answer available:** Exit-only decision records can carry trade ID, evaluation
+  result, exit/hold reason and the trade's entry configuration and frozen policy hash.
+- **Path and inspection:** TradingLoop exit evaluation -> autopsy `exitEvaluations`,
+  `decision.exitReason`, `skipReason` -> persisted decision records. The
+  `no_exit_condition` record identifies a hold by the exit path.
+- **Evidence:** Current TradingLoop source and [December 6 paper window with separate exit-only passes](../../2026-12-06/completed-learning-activation/README.md).
+- **Limit:** The initial catalog has not verified every exit branch or the full
+  customer presentation. An exit intention does not establish broker execution,
+  successful flattening after a crash or complete crash protection.
+
+### OBS-009 — Does the reported result include every partial exit and fee?
+
+- **Answer available:** Completed-position records can be reconciled against each
+  exit leg, recorded entry/exit fees, net outcome and execution-account totals.
+  Unavailable legacy economics remain distinguishable from a genuine zero.
+- **Path and inspection:** [StateManager](../../../../../core/StateManager.js)
+  position/exit accumulation -> journal and completed-position/decision outcomes
+  -> recorder/report consumers. Inspect the actual trade rows and totals together.
+- **Evidence:** [December 2 long/short partial-exit reproduction and repair](../../2026-12-02/backtester-position-outcomes/README.md)
+  and [completed replay/account reconciliation](../../2026-12-04/backtest-gauntlet/README.md).
+- **Limit:** The evidence is synthetic execution and historical replay for the
+  identified builds, not all live-broker fills. Old ambiguous outcomes are not
+  silently repaired. Correct arithmetic is not profitability.
+
+## Learning, experiments and delivery
+
+### OBS-010 — What did learning measure, and can these histories be compared?
+
+- **Answer available:** Feature values travel with a readable measurement definition
+  and schema hash; recorded observation/outcome scopes identify the relevant bank
+  and context. Classified and unclassified history can be distinguished.
+- **Path and inspection:** [FeatureExtractor](../../../../../core/FeatureExtractor.js)
+  -> analysis/entry/outcome custody ->
+  [UnifiedPatternMemory](../../../../../core/UnifiedPatternMemory.js) and TRAI
+  handoffs; inspect schema-bearing receipts, bank summaries and pipeline snapshots.
+- **Evidence:** [Measurement contract and isolated custody checks](../../2026-12-06/pattern-feature-contract/README.md)
+  and [natural classified-observation persistence](../../2026-12-06/pattern-feature-contract/activation/README.md).
+- **Limit:** Natural saved observations are not proof of a naturally completed
+  learning cycle or exactly-once delivery. A schema identifies the declared
+  measurement layout/settings, not the entire trading configuration or predictive skill.
+
+### OBS-011 — Did historical success originate a new buy or sell?
+
+- **Answer available:** Historical pattern evidence and strategy direction can be
+  inspected separately. The repaired producer no longer turns a pooled historical
+  success rate into an originating trade direction.
+- **Path and inspection:** Pattern-memory/checker observations ->
+  StrategyOrchestrator candidate selection and its learning/decision attribution.
+- **Evidence:** [December 7 before/after direction-authority repair](../../2026-12-07/learned-direction-authority/README.md)
+  and [qualified activation evidence](../../2026-12-07/learned-direction-authority/activation/README.md).
+- **Limit:** The decisive adverse cases are isolated behavior evidence; activation
+  did not reproduce that exact setup naturally. Configurable history-based sizing
+  is a separate unfinished mechanism, not a feature promised by this entry.
+
+### OBS-012 — Can a historical experiment explain selection and reconcile results?
+
+- **Answer available:** Backtester/Matrix/gauntlet receipts identify supplied native
+  history, source/configuration, strategy selection, time windows, explicit fee
+  assumptions, decisions, completed positions and execution-account reconciliation.
+- **Path and inspection:** Existing experiment planner -> isolated production
+  `run-empire-v2.js` -> decision rows / BacktestRecorder -> reports, timelines and
+  reconciliation results. Operator commands: [backtester guide](../../../../../backtester/README.md).
+- **Evidence:** [Frozen-strategy gauntlet](../../2026-12-04/backtest-gauntlet/README.md),
+  [enabled-strategy competition](../../2026-12-04/backtest-competition/README.md),
+  and [explicit fee-option verification](../../2026-12-04/backtest-opt-in-fees/RESULTS.json).
+- **Limit:** Completed short windows prove those mechanics. The full two-year,
+  earlier-two-year, later-two-year and cross-ticker campaign remains unperformed
+  in the linked evidence. Supplied history, genuinely withheld data, adequate
+  warmup, large-run capacity and profitability require their own proof. Separate
+  per-ticker accounts do not simulate a shared-capital portfolio.
+
+### OBS-013 — Did the backend explanation actually reach the dashboard?
+
+- **Answer available:** Event fields received by an authenticated dashboard client
+  can be compared with the originating trace and the JavaScript actually served.
+- **Path and inspection:** [TraceSpine](../../../../../core/TraceSpine.js) /
+  runtime trace owner -> WebSocket relay ->
+  [live-report panel](../../../../../public/js/panels/live-report.js).
+- **Evidence:** [December 7 authenticated SMS history delivery](../../2026-12-07/smart-money-history/history-receipt/activation/README.md)
+  and [panel-handler behavior](../../2026-12-07/smart-money-history/history-receipt/README.md).
+- **Limit:** The retained live proof is local authenticated delivery plus served-file
+  identity; formatting was exercised separately. It is not a fresh external-browser
+  screenshot or proof that every customer sees every event. Trace settings,
+  disconnections and backpressure still affect delivery.
+
+## Remaining inventory as the walk proceeds
+
+These areas need their own source-to-observation entries; listing them here does
+not assert that the entire capability is absent or defective:
+
+- Every strategy's setup evidence, entry conditions and rejection vocabulary;
+  confidence/confluence attribution and customer-adjustable controls.
+- Proposed size -> risk/cap adjustments -> submitted quantity -> actual fill;
+  order, cancellation, broker-truth reconciliation and duplicate-entry custody.
+- Full strategy-owned exits, per-trade recovery, watchdog sampling and failure
+  handling, automatic session switching and actual recovery/flatten results.
+- The complete journal/state/fee lifecycle, outcome-learning delivery and bank
+  qualification/retention beyond the specific verified branches above.
+- TRAI's input, tool/RAG evidence, advisories versus execution authority, failures,
+  model response provenance and actual customer-visible explanation.
+- Pine transpilation/parity, imported historical-data provenance and CSV display
+  correctness; broader website/dashboard visibility and access permissions.
+
+For a future public docsheet, derive each statement from a supported entry and
+show a curated example on the actual customer surface. Keep engineering-only
+inspection procedures distinct from features customers can directly access.
+Recheck the evidence against the release being sold and retain unresolved limits.
