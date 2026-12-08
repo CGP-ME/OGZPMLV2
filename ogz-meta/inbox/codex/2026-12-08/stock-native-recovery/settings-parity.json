@@ -1,0 +1,15 @@
+{
+  "source": {
+    "base": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340",
+    "candidate": "6ff2d08ce9d3a693a132a8cdb802f0429bdafef688abd8dbd2ce193d39d8eb29"
+  },
+  "priorSettingsSha256": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+  "comparedEvents": 47,
+  "allOriginalFieldsEqualAfterEveryEvent": true,
+  "changedSettingsReloadApplied": true,
+  "unchangedSettingsReloadApplied": true,
+  "prefixClearedBySettingsRebuild": true,
+  "prefixClearedByLatestRevision": true,
+  "snapshotSha256": "bce5cd98ff68a4c35107a0ef22dad2d6ed902740fb243f4d617e0380d376880f",
+  "limits": "Actual ConfigLoader and engine methods in disposable isolation. Only the sandbox settings copy changed; no host configuration, broker, order or live process changed."
+}

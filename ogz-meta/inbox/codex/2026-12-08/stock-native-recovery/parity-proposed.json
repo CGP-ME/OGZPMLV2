@@ -1,0 +1,68 @@
+{
+  "source": {
+    "base": {
+      "ref": "813168880c3f2c82014ebad0af992e4fe545049f",
+      "sha256": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340"
+    },
+    "candidate": {
+      "ref": "proposed-unapplied",
+      "sha256": "6ff2d08ce9d3a693a132a8cdb802f0429bdafef688abd8dbd2ce193d39d8eb29"
+    }
+  },
+  "observations": [
+    {
+      "name": "two_native_bars_then_250_history",
+      "events": 257,
+      "maxCandles": 2000,
+      "snapshotSha256": "637da274bda8b7ac99554769fec263dfb6a7c734bd68ac578857830490580bac",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "four_native_bars_and_revised_replay_prefix",
+      "events": 69,
+      "maxCandles": 2000,
+      "snapshotSha256": "1b664e619351bf5be4a98ba55014c9f6a2c33021ce4b6ef8459e2b7b0e70a38b",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "single_native_existing_fast_path",
+      "events": 63,
+      "maxCandles": 2000,
+      "snapshotSha256": "d8fa959cbec37ed6ea4995ae001e1ddb0ca2b214d3ce56339862dd1cc4ade701",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "mixed_order_earlier_and_later_insertions",
+      "events": 22,
+      "maxCandles": 2000,
+      "snapshotSha256": "1b5879acea22393574f4f30247a935ea66832a8270a1b73e35966e37fae41029",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "chunk_boundary_and_two_chunk_retention",
+      "events": 31,
+      "maxCandles": 8,
+      "snapshotSha256": "c28e122791ad3805d6bc5e4f805415e912164eefea93a3c4c79d315006726d3b",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "prefix_reaches_exact_capacity",
+      "events": 19,
+      "maxCandles": 8,
+      "snapshotSha256": "d1f8a496ec632e69f1340db719b615b2d2a486273c28add42ccb95cc9560442b",
+      "allIntermediateStatesEqual": true
+    },
+    {
+      "name": "batch_reset_clears_prefix",
+      "events": 54,
+      "allIntermediateStatesEqual": false,
+      "finalCompleteStateEqual": true
+    }
+  ],
+  "dependencyIdentity": {
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "limits": "Exact supplied engine blobs with the same isolated working dependencies. Synthetic candles, no broker, order, live activation or profitability claim."
+}

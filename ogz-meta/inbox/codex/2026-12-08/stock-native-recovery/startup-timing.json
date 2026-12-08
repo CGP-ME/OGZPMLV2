@@ -1,0 +1,321 @@
+{
+  "source": "../smart-money-session-clock/activation/log-windows.json",
+  "segments": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "count": 576,
+      "ms": 2000,
+      "from": "2026-12-08T18:55:00.174000+00:00",
+      "to": "2026-12-08T18:55:02.174000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "count": 8640,
+      "ms": 9778,
+      "from": "2026-12-08T18:55:02.945000+00:00",
+      "to": "2026-12-08T18:55:12.723000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "count": 1728,
+      "ms": 1399,
+      "from": "2026-12-08T18:55:12.890000+00:00",
+      "to": "2026-12-08T18:55:14.289000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "count": 288,
+      "ms": 705,
+      "from": "2026-12-08T18:55:14.393000+00:00",
+      "to": "2026-12-08T18:55:15.098000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "count": 250,
+      "ms": 817,
+      "from": "2026-12-08T18:55:15.202000+00:00",
+      "to": "2026-12-08T18:55:16.019000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "count": 250,
+      "ms": 730,
+      "from": "2026-12-08T18:55:16.121000+00:00",
+      "to": "2026-12-08T18:55:16.851000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "count": 250,
+      "ms": 793,
+      "from": "2026-12-08T18:55:16.954000+00:00",
+      "to": "2026-12-08T18:55:17.747000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "count": 576,
+      "ms": 1419,
+      "from": "2026-12-08T18:55:22.980000+00:00",
+      "to": "2026-12-08T18:55:24.399000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "count": 8640,
+      "ms": 9936,
+      "from": "2026-12-08T18:55:25.059000+00:00",
+      "to": "2026-12-08T18:55:34.995000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "count": 1728,
+      "ms": 21508,
+      "from": "2026-12-08T18:55:35.103000+00:00",
+      "to": "2026-12-08T18:55:56.611000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "count": 288,
+      "ms": 1212,
+      "from": "2026-12-08T18:55:56.717000+00:00",
+      "to": "2026-12-08T18:55:57.929000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "count": 250,
+      "ms": 901,
+      "from": "2026-12-08T18:55:58.022000+00:00",
+      "to": "2026-12-08T18:55:58.923000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "count": 250,
+      "ms": 1018,
+      "from": "2026-12-08T18:55:59.002000+00:00",
+      "to": "2026-12-08T18:56:00.020000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "count": 250,
+      "ms": 1543,
+      "from": "2026-12-08T18:56:00.121000+00:00",
+      "to": "2026-12-08T18:56:01.664000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "count": 576,
+      "ms": 1065,
+      "from": "2026-12-08T18:56:02.991000+00:00",
+      "to": "2026-12-08T18:56:04.056000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "count": 8640,
+      "ms": 9811,
+      "from": "2026-12-08T18:56:04.668000+00:00",
+      "to": "2026-12-08T18:56:14.479000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "count": 1728,
+      "ms": 20431,
+      "from": "2026-12-08T18:56:14.608000+00:00",
+      "to": "2026-12-08T18:56:35.039000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "count": 288,
+      "ms": 898,
+      "from": "2026-12-08T18:56:35.110000+00:00",
+      "to": "2026-12-08T18:56:36.008000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "count": 250,
+      "ms": 963,
+      "from": "2026-12-08T18:56:36.100000+00:00",
+      "to": "2026-12-08T18:56:37.063000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "count": 250,
+      "ms": 895,
+      "from": "2026-12-08T18:56:37.143000+00:00",
+      "to": "2026-12-08T18:56:38.038000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "count": 250,
+      "ms": 809,
+      "from": "2026-12-08T18:56:38.105000+00:00",
+      "to": "2026-12-08T18:56:38.914000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "count": 576,
+      "ms": 693,
+      "from": "2026-12-08T18:56:40.036000+00:00",
+      "to": "2026-12-08T18:56:40.729000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "count": 8640,
+      "ms": 10570,
+      "from": "2026-12-08T18:56:41.267000+00:00",
+      "to": "2026-12-08T18:56:51.837000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "count": 1728,
+      "ms": 1086,
+      "from": "2026-12-08T18:56:51.944000+00:00",
+      "to": "2026-12-08T18:56:53.030000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "count": 288,
+      "ms": 453,
+      "from": "2026-12-08T18:56:53.107000+00:00",
+      "to": "2026-12-08T18:56:53.560000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "count": 250,
+      "ms": 461,
+      "from": "2026-12-08T18:56:53.633000+00:00",
+      "to": "2026-12-08T18:56:54.094000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "count": 250,
+      "ms": 609,
+      "from": "2026-12-08T18:56:54.175000+00:00",
+      "to": "2026-12-08T18:56:54.784000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "count": 250,
+      "ms": 901,
+      "from": "2026-12-08T18:56:54.963000+00:00",
+      "to": "2026-12-08T18:56:55.864000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "count": 576,
+      "ms": 1098,
+      "from": "2026-12-08T18:56:56.823000+00:00",
+      "to": "2026-12-08T18:56:57.921000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "count": 8640,
+      "ms": 13905,
+      "from": "2026-12-08T18:56:58.609000+00:00",
+      "to": "2026-12-08T18:57:12.514000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "count": 1728,
+      "ms": 22718,
+      "from": "2026-12-08T18:57:12.610000+00:00",
+      "to": "2026-12-08T18:57:35.328000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "count": 288,
+      "ms": 1335,
+      "from": "2026-12-08T18:57:35.417000+00:00",
+      "to": "2026-12-08T18:57:36.752000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "count": 250,
+      "ms": 1402,
+      "from": "2026-12-08T18:57:36.861000+00:00",
+      "to": "2026-12-08T18:57:38.263000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "count": 250,
+      "ms": 1513,
+      "from": "2026-12-08T18:57:38.363000+00:00",
+      "to": "2026-12-08T18:57:39.876000+00:00",
+      "nativeInterleaved": 0
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "count": 250,
+      "ms": 1217,
+      "from": "2026-12-08T18:57:40.028000+00:00",
+      "to": "2026-12-08T18:57:41.245000+00:00",
+      "nativeInterleaved": 0
+    }
+  ],
+  "nativeCount": 43
+}

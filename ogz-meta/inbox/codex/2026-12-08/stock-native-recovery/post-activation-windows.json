@@ -1,0 +1,22 @@
+{
+  "captureBoundary": "2026-12-08T20:51:06.812170+00:00",
+  "priorWindows": "../smart-money-session-clock/activation/log-windows.json",
+  "windows": [
+    {
+      "stream": "stdout",
+      "capturePath": "private/post-activation-stdout.log",
+      "startByte": 35942670568,
+      "endByte": 35964976475,
+      "bytes": 22305907,
+      "sha256": "7ad0f53cc3fc2fc8086d3eca0531ad140e5da6a88c39d5259eefe5569804b686"
+    },
+    {
+      "stream": "stderr",
+      "capturePath": "private/post-activation-stderr.log",
+      "startByte": 359172733,
+      "endByte": 359221847,
+      "bytes": 49114,
+      "sha256": "c11c65bf22d1c95fc584b8008495b5d5253cd74b17e7323168e0f24b627e0d59"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "events": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "status": "recovered",
+      "reason": "history_and_symbol_reconciled",
+      "source": "candle_data_recovery",
+      "type": "NATIVE_FEED_RECOVERED"
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "status": "ready",
+      "traceId": "rest_hydration_1796756338454_djqz9a",
+      "source": "boot_rest_hydration",
+      "type": "REST_HYDRATION_COMPLETE",
+      "recovered": [
+        {
+          "symbol": "TSLA",
+          "status": "recovered",
+          "reason": "history_and_symbol_reconciled"
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "status": "recovered",
+      "reason": "history_and_symbol_reconciled",
+      "source": "candle_data_recovery",
+      "type": "NATIVE_FEED_RECOVERED"
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "status": "ready",
+      "traceId": "rest_hydration_1796756355211_ra9kw5",
+      "source": "boot_rest_hydration",
+      "type": "REST_HYDRATION_COMPLETE",
+      "recovered": [
+        {
+          "symbol": "MARA",
+          "status": "recovered",
+          "reason": "history_and_symbol_reconciled"
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "status": "recovered",
+      "reason": "history_and_symbol_reconciled",
+      "source": "candle_data_recovery",
+      "type": "NATIVE_FEED_RECOVERED"
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "status": "ready",
+      "traceId": "rest_hydration_1796756369435_j7n5vx",
+      "source": "boot_rest_hydration",
+      "type": "REST_HYDRATION_COMPLETE",
+      "recovered": [
+        {
+          "symbol": "RIOT",
+          "status": "recovered",
+          "reason": "history_and_symbol_reconciled"
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796756820000,
+        "end": 1796756925301
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796756880000,
+        "end": 1796756985299
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796757240000,
+        "end": 1796757345304
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796757360000,
+        "end": 1796757465302
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796757660000,
+        "end": 1796757765306
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796757900000,
+        "end": 1796758005312
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796758500000,
+        "end": 1796758605315
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796759040000,
+        "end": 1796759145319
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796759040000,
+        "end": 1796759205320
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796759040000,
+        "end": 1796759265321
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796759520000,
+        "end": 1796759625323
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "status": "verified_quiet",
+      "confirmed": false,
+      "transportStatus": "HEALTHY",
+      "range": {
+        "start": 1796760120000,
+        "end": 1796760225329
+      },
+      "type": "NATIVE_FEED_EVIDENCE"
+    }
+  ],
+  "counts": {
+    "NATIVE_HISTORY_RESTORE": 21,
+    "BOOT_REST_HYDRATION_CANDLE": 35946,
+    "CANDLE_ACCEPTED": 5951,
+    "LAST_PRICE_INFLUENCE": 722,
+    "NATIVE_FEED_RECOVERED": 3,
+    "NATIVE_HISTORY_SAVE": 139,
+    "REST_HYDRATION_COMPLETE": 3,
+    "CANDLE_INGRESS": 701,
+    "CANDLE_NORMALIZED": 701,
+    "CANDLE_PROCESSOR_RECEIVED": 701,
+    "TRADING_CYCLE_TRIGGER": 556,
+    "ANALYSIS_START": 556,
+    "STRATEGY_HISTORY": 556,
+    "STRATEGY_DECISION": 556,
+    "DECISION_SKIP": 540,
+    "DECISION_AUTOPSY": 1728,
+    "EXECUTE_HANDOFF": 16,
+    "ORDER_EXECUTE_START": 16,
+    "ORDER_BLOCKED": 10,
+    "EXECUTE_RETURN": 16,
+    "CANDLE_OBSERVATION_ONLY": 20,
+    "ORDER_PLAN": 4,
+    "EVAL_RULE_CHECK": 4,
+    "STATE_MUTATION": 6,
+    "EXIT_ONLY_START": 1172,
+    "GAP_BACKFILL_COMPLETED": 42,
+    "NATIVE_FEED_EVIDENCE": 12,
+    "SESSION_WIND_DOWN_SOFT_STOP": 1,
+    "SESSION_ROUTER_ENTRY_HALT": 125,
+    "SESSION_WIND_DOWN_WARN": 1
+  },
+  "staleStreamWarnings": 0
+}

@@ -1,0 +1,67 @@
+{
+  "capturedAt": "2026-12-08T20:51:06.812170+00:00",
+  "head": "813168880c3f2c82014ebad0af992e4fe545049f",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1790767,
+      "status": "online",
+      "startedAt": 1796710423171,
+      "restartCount": 0
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1790768,
+      "status": "online",
+      "startedAt": 1796710423182,
+      "restartCount": 0
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1790769,
+      "status": "online",
+      "startedAt": 1796710423212,
+      "restartCount": 0
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1909156,
+      "status": "online",
+      "startedAt": 1796756089864,
+      "restartCount": 1
+    }
+  ],
+  "windows": [
+    {
+      "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "capturePath": "private/initial-pm_out_log_path.log",
+      "start": 35956588067,
+      "end": 35964976475,
+      "bytes": 8388408,
+      "sha256": "d260c7e9e43de4a674a20c8fdf583fef66739f5b64bd82fb7952d11015cd7363"
+    },
+    {
+      "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+      "capturePath": "private/initial-pm_err_log_path.log",
+      "start": 358173398,
+      "end": 359221847,
+      "bytes": 1048449,
+      "sha256": "5ba43e776d3dd1df5601d288616bc4f9c369687b918e1fa51e5aef17700d70e0"
+    }
+  ],
+  "state": {
+    "activeTradeCount": 2,
+    "closedCount": 1892,
+    "haltShape": "dict",
+    "stateSha256": "134bf85e42aa20e1d08a8b8bfba40187723060f4e15776b44c5f15000c0ca6be"
+  },
+  "source": {
+    "foundation/ResilientWebSocket.js": "aa3ceb00c034dd43496f6c62d3aa541cc7058459eae6f70bb5ff6d1751612d72",
+    "brokers/AlpacaAdapter.js": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+    "run-empire-v2.js": "a99c5ba6640289995c8a5d6a3baf526381095a89a08b36d94ff7fdb4135a70ab",
+    "core/CandleProcessor.js": "e36586b016e7b06e1f74c0a4bd2d785d6def800e3390ae538cbaa8cd44c4a664",
+    "core/SessionRouter.js": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  }
+}

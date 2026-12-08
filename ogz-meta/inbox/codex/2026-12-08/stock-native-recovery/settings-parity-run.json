@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-08/stock-native-recovery/fixtures/indicator-settings-parity.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-08/stock-native-recovery/fixtures/indicator-settings-parity.cjs"
+  ],
+  "exitCode": 0,
+  "finishedAt": "2026-12-08T21:08:41.574851+00:00"
+}

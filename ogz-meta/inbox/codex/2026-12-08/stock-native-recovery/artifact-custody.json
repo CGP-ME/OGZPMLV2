@@ -1,0 +1,176 @@
+{
+  "recordedAt": "2026-12-08T21:06:44.783025+00:00",
+  "head": "813168880c3f2c82014ebad0af992e4fe545049f",
+  "artifacts": [
+    {
+      "path": "private/initial-state.json",
+      "bytes": 1739094,
+      "sha256": "134bf85e42aa20e1d08a8b8bfba40187723060f4e15776b44c5f15000c0ca6be",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/initial-transition.json",
+      "bytes": 1000,
+      "sha256": "afbbdb11a05d23b6794e36d0f25a48e54791b86688472061d06e581839157a02",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/initial-pm_out_log_path.log",
+      "bytes": 8388408,
+      "sha256": "d260c7e9e43de4a674a20c8fdf583fef66739f5b64bd82fb7952d11015cd7363",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/initial-pm_err_log_path.log",
+      "bytes": 1048449,
+      "sha256": "5ba43e776d3dd1df5601d288616bc4f9c369687b918e1fa51e5aef17700d70e0",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/post-activation-stdout.log",
+      "bytes": 22305907,
+      "sha256": "7ad0f53cc3fc2fc8086d3eca0531ad140e5da6a88c39d5259eefe5569804b686",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/post-activation-stderr.log",
+      "bytes": 49114,
+      "sha256": "c11c65bf22d1c95fc584b8008495b5d5253cd74b17e7323168e0f24b627e0d59",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/indicator-before.log",
+      "bytes": 1505,
+      "sha256": "767f11c8aab672ac5be3235396fef6859bc51362470c24cf772d766df9d3ce13",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/parity-proposed.log",
+      "bytes": 2250,
+      "sha256": "97e41f17968589d4613ff6553e0b7b75d2bd095947ad8e6dd10aae147077153f",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/indicator-proposed.log",
+      "bytes": 1491,
+      "sha256": "31eb665f1779be8a7ab76e6217b88935e7a4342fefc04b2d93996c3cceda30e4",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/proposed-source.json",
+      "bytes": 122260,
+      "sha256": "240a269ea1de085b625c3817cf162260aaf32948bb9c0140970eb83c2ef282a4",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/inherited-before.json",
+      "bytes": 1177,
+      "sha256": "246ea504d0b3ba19c5192f4f5e49cd4bf415d3e6dc362f94d716e498197ca5fb",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "private/changelog-before.md",
+      "bytes": 2584663,
+      "sha256": "08f0216ecfe7075d6e6060d63441fc1d750196f73860aff6d382df9a4b4d2e37",
+      "disposition": "private local retention, not committed"
+    },
+    {
+      "path": "initial-observation.json",
+      "bytes": 2232,
+      "sha256": "51ff15c2a1a2188b3f6b50bf6124cc87431647e9bf1153a5aa6b1336776b04b6",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "post-activation-windows.json",
+      "bytes": 686,
+      "sha256": "18f4f60bd0442f868c58db58d0e34ab8bc118ba1202eff87d4c14ba87bcc5b72",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "post-activation-events.json",
+      "bytes": 6192,
+      "sha256": "02fa64e0309f19d421583037ae4706c9989684d30f5d257633fd8968962ab90c",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "recovery-observation.json",
+      "bytes": 1222,
+      "sha256": "3080e6f513fe85e71354714a3750944f3d475bce49e76df598eb2c0bd4dea591",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "startup-timing.json",
+      "bytes": 8072,
+      "sha256": "662491c8127e3feb9a60d85ae23f30778707da6e78c8aac3df67b9bddfb272fd",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "indicator-before.json",
+      "bytes": 1669,
+      "sha256": "b72c8476bd1de912acd11b7717be43d53f4ee72c83fc563110c74617030fa5f5",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "indicator-proposed.json",
+      "bytes": 1655,
+      "sha256": "602a6fc81134be5231f01da328677d34d72a391cb34a71a40c7e021ed549684a",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "parity-proposed.json",
+      "bytes": 2465,
+      "sha256": "db632c8d2ca032af71356a9fcf243e72ceb1e46dd094606031bb650f4fc9894c",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 4004,
+      "sha256": "59594b339b5bf6a84ff4475dc020ab9d7055cf0e345c3eb11dfca74d7899d48e",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "fixtures/indicator-history.cjs",
+      "bytes": 3547,
+      "sha256": "b3e292ff26ef53e356f7f5945600c11930159c24e4a335cc2aaa05962ce45d06",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "fixtures/indicator-parity.cjs",
+      "bytes": 4875,
+      "sha256": "e84c3505d7086c58fe264072ed0f7743d2a8c092ebb81136cd12a15d2f14d304",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "fixtures/indicator-proposed.cjs",
+      "bytes": 3805,
+      "sha256": "4b7a6e384c86d863f753b768d18d814070b3ff68c0bc6dc24cec7522d76f7c9b",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "fixtures/indicator-settings-parity.cjs",
+      "bytes": 3712,
+      "sha256": "dda07706ee2bf2bb8773056c12710c6d27f99db5fc631a4e3dbb3a99ac481a92",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "settings-parity.json",
+      "bytes": 786,
+      "sha256": "5f8c8c4f96399d2504852c88192bfcb58ef33057cb42aa74b79f7510e2a53061",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "settings-parity-run.json",
+      "bytes": 377,
+      "sha256": "55efead4aa0ff24d16e4e38301de9a2199cd8f4760bf0ae22a7678f0b8659b0a",
+      "disposition": "curated receipt or offline fixture"
+    },
+    {
+      "path": "private/indicator-settings-parity.log",
+      "bytes": 956,
+      "sha256": "7a48989489f39b1e301a04cbe0382cd0dfb1804db322f28d8637e47dac804d27",
+      "disposition": "private local retention, not committed"
+    }
+  ],
+  "sourceBoundaries": "post-activation-windows.json; prior startup capture boundaries in ../smart-money-session-clock/activation/log-windows.json",
+  "limits": "Hashes identify retained artifacts. They do not establish unrecorded exit statuses, complete packet timing or whole-bot acceptance."
+}

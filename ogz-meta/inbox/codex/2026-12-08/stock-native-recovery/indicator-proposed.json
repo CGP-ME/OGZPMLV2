@@ -1,0 +1,49 @@
+{
+  "scope": "Actual IndicatorEngine, synthetic 250-bar history after zero, one or two native bars; event-loop callback scheduled before synchronous insertion",
+  "source": {
+    "core/indicators/IndicatorEngine.js": "6ff2d08ce9d3a693a132a8cdb802f0429bdafef688abd8dbd2ce193d39d8eb29",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "configMaxCandles": 2000,
+  "results": [
+    {
+      "nativeBarsBeforeHistory": 0,
+      "suppliedHistory": 250,
+      "counts": {
+        "applications": 250,
+        "fullReplays": 0,
+        "checkpoints": 251
+      },
+      "insertionMs": 202.33089199999995,
+      "callbackDelayMs": 204.648015,
+      "finalSnapshotAndRenderEqual": true
+    },
+    {
+      "nativeBarsBeforeHistory": 1,
+      "suppliedHistory": 250,
+      "counts": {
+        "applications": 499,
+        "fullReplays": 0,
+        "checkpoints": 499
+      },
+      "insertionMs": 464.06743599999993,
+      "callbackDelayMs": 464.242697,
+      "finalSnapshotAndRenderEqual": true
+    },
+    {
+      "nativeBarsBeforeHistory": 2,
+      "suppliedHistory": 250,
+      "counts": {
+        "applications": 745,
+        "fullReplays": 248,
+        "checkpoints": 993
+      },
+      "insertionMs": 852.290264,
+      "callbackDelayMs": 852.419948,
+      "finalSnapshotAndRenderEqual": true
+    }
+  ],
+  "limits": "No broker/network/disk hydration, strategy evaluation, trade or live-process measurement."
+}

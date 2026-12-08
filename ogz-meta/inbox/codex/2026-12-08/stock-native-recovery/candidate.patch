@@ -1,0 +1,95 @@
+--- a/core/indicators/IndicatorEngine.js
++++ b/core/indicators/IndicatorEngine.js
+@@ -141,6 +141,7 @@
+     // A revision with that candle's timestamp restores this state, then applies
+     // the revised candle through the existing incremental calculation path.
+     this._latestCandleCheckpoint = null;
++    this._historyReplayPrefix = null;
+ 
+     this._previousCandleChunk = [];
+     this._previousCandleCheckpoint = null;
+@@ -214,6 +215,7 @@
+     const currentLatest = this._currentCandleChunk[this._currentCandleChunk.length - 1];
+ 
+     if (latest && currentLatest && _t(latest) === candleTime && _t(currentLatest) === candleTime) {
++      this._historyReplayPrefix = null;
+       this._restoreLatestCandleCheckpoint();
+       this._currentCandleChunk[this._currentCandleChunk.length - 1] = c;
+       this._latestCandleCheckpoint = this._captureLatestCandleCheckpoint();
+@@ -232,7 +234,7 @@
+         return this.getSnapshot();
+       }
+       retained[retainedIndex] = c;
+-      this._replayRetainedCandles(retained);
++      this._replayRetainedCandles(retained, candleTime);
+       return this.getSnapshot();
+     }
+ 
+@@ -253,7 +255,7 @@
+       }
+       retained.push(c);
+       retained.sort((left, right) => _t(left) - _t(right));
+-      this._replayRetainedCandles(retained);
++      this._replayRetainedCandles(retained, candleTime);
+       return this.getSnapshot();
+     }
+ 
+@@ -262,6 +264,7 @@
+   }
+ 
+   _appendForwardCandle(c) {
++    this._historyReplayPrefix = null;
+     if (this._currentCandleChunk.length >= this.config.maxCandles) {
+       this._previousCandleChunk = this._currentCandleChunk;
+       this._previousCandleCheckpoint = this._currentCandleCheckpoint;
+@@ -287,7 +290,33 @@
+     return prefixLatestTime == null || candleTime > prefixLatestTime;
+   }
+ 
+-  _replayRetainedCandles(retained) {
++  _replayRetainedCandles(retained, changedTime) {
++    // While history fits its first chunk, successive historical insertions share
++    // an unchanged prefix. Reuse that exact prefix and recalculate its suffix.
++    // Identity comparison rejects a revision anywhere in the reused prefix.
++    if (this._previousCandleChunk.length === 0 && retained.length <= this.config.maxCandles) {
++      const changedIndex = retained.findIndex(candle => _t(candle) === changedTime);
++      const prefix = this._historyReplayPrefix;
++      const start = prefix && prefix.candles.length <= changedIndex
++        && prefix.candles.every((candle, index) => candle === retained[index])
++        ? prefix.candles.length : 0;
++      const checkpoint = this._currentCandleCheckpoint;
++      this._restoreEngineCheckpoint(start ? prefix.checkpoint : checkpoint);
++      for (let index = start; index < retained.length; index++) {
++        this._latestCandleCheckpoint = this._captureLatestCandleCheckpoint();
++        this._applyCandle(retained[index]);
++        if (index === changedIndex) {
++          this._historyReplayPrefix = {
++            candles: retained.slice(0, index + 1),
++            checkpoint: this._captureLatestCandleCheckpoint(),
++          };
++        }
++      }
++      this._currentCandleChunk = retained;
++      this._currentCandleCheckpoint = checkpoint;
++      return;
++    }
++    this._historyReplayPrefix = null;
+     const checkpoint = this._previousCandleChunk.length > 0
+       ? this._previousCandleCheckpoint
+       : this._currentCandleCheckpoint;
+@@ -1565,6 +1594,7 @@
+     this.trends = { up: null, down: null };
+     this.series = this._blankSeries();
+     this._latestCandleCheckpoint = null;
++    this._historyReplayPrefix = null;
+     this._previousCandleChunk = [];
+     this._previousCandleCheckpoint = null;
+     this._currentCandleChunk = [];
+@@ -1578,6 +1608,7 @@
+         key === 'config' ||
+         key === '_indicatorSettings' ||
+         key === '_latestCandleCheckpoint' ||
++        key === '_historyReplayPrefix' ||
+         key === '_previousCandleChunk' ||
+         key === '_previousCandleCheckpoint' ||
+         key === '_currentCandleChunk' ||

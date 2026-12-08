@@ -1,0 +1,42 @@
+{
+  "capturedAt": "2026-12-08T20:51:06.812170+00:00",
+  "sourceOfTimes": "run-empire-v2.js:1938 creates the completion trace ID at emit time, after recovery; these are completion-event times, not exchange bar times.",
+  "recoveries": [
+    {
+      "symbol": "TSLA",
+      "recoveryLine": 13763,
+      "reason": "history_and_symbol_reconciled",
+      "completionLine": 13765,
+      "completionTimeUtc": "2026-12-08T18:58:58.454000+00:00"
+    },
+    {
+      "symbol": "MARA",
+      "recoveryLine": 27748,
+      "reason": "history_and_symbol_reconciled",
+      "completionLine": 27750,
+      "completionTimeUtc": "2026-12-08T18:59:15.211000+00:00"
+    },
+    {
+      "symbol": "RIOT",
+      "recoveryLine": 41512,
+      "reason": "history_and_symbol_reconciled",
+      "completionLine": 41514,
+      "completionTimeUtc": "2026-12-08T18:59:29.435000+00:00"
+    }
+  ],
+  "haltCount": 0,
+  "openPositions": [
+    {
+      "symbol": "RIOT",
+      "direction": "long",
+      "status": "open"
+    },
+    {
+      "symbol": "MARA",
+      "direction": "long",
+      "status": "open"
+    }
+  ],
+  "closedRowCount": 1892,
+  "limits": "Retained paper state and event observations; not complete trade-fill or accounting reconciliation."
+}

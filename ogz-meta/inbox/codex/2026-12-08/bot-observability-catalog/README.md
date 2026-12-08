@@ -28,12 +28,12 @@ This is an internal evidence index, not published marketing or whole-bot accepta
 
 ## Coverage and freshness
 
-The initial inventory has **13 entries** covering paths already inspected or
+The running inventory has **14 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
 
-Source locations were checked on December 8 against `aefe78b7` and its qualified
+The initial source inventory was checked on December 8 against `aefe78b7` and its qualified
 working tree on `codex/archive-legacy-env`. The tree retains unrelated edits,
 including ConfigLoader, StateManager and OrderExecutor; source references alone
 do not bless those edits. Runtime and replay claims below belong to the exact
@@ -103,8 +103,10 @@ documentation change performs no new replay, runtime activation or browser test.
   results distinguish correct configured hours from an equal-sized wrong window;
   its [December 8 paper activation](../smart-money-session-clock/activation/README.md)
   joins 26 analyses to saved decisions and two dashboard history payloads to
-  backend facts. It also records three remaining feed halts: profile readiness
-  does not establish transport health or permission to trade.
+  backend facts. That bounded activation window recorded three remaining feed
+  halts. The [later recovery observation](../stock-native-recovery/README.md)
+  found all three cleared automatically; OBS-014 records that separate path.
+  Profile readiness alone does not establish transport health or permission to trade.
 - **Limit:** This readiness record currently describes SMS, not every strategy.
   It proves input qualification, not a winning signal, permission to trade or
   current transport health. Daily automatic counts and short-frame Kraken history
@@ -240,6 +242,25 @@ documentation change performs no new replay, runtime activation or browser test.
   identity; formatting was exercised separately. It is not a fresh external-browser
   screenshot or proof that every customer sees every event. Trace settings,
   disconnections and backpressure still affect delivery.
+
+### OBS-014 — Did a symbol's feed recover, and why was its halt cleared?
+
+- **Answer available:** A feed recovery event identifies the symbol, scoped cause,
+  history/reconciliation outcome and recovery status. The saved halt map can be
+  checked independently of process uptime. A quiet native interval can also carry
+  an explicit REST-backed `verified_quiet` result.
+- **Path and inspection:** Runner `_inspectNativeSilence`,
+  `hydrateActiveTimeframeFromRest` and `_resolveCandleDataHalt` ->
+  `NATIVE_FEED_EVIDENCE`, `NATIVE_FEED_RECOVERED`, `REST_HYDRATION_COMPLETE` ->
+  StateManager's saved `symbolEntryHalts`.
+- **Evidence:** [December 8 natural paper recovery](../stock-native-recovery/README.md)
+  records TSLA, MARA and RIOT recovery, zero saved symbol halts at the subsequent
+  observation, and twelve `verified_quiet` checks in the bounded log window.
+- **Limit:** These are engineering log/state observations, not verified customer
+  presentation or proof that every recovery branch works. Clearing a feed-data halt
+  does not clear unrelated money-safety halts or prove uninterrupted future feed
+  health. The same investigation reproduced synchronous historical calculation
+  cost; its unapplied repair proposal has no live-runtime proof.
 
 ## Remaining inventory as the walk proceeds
 
