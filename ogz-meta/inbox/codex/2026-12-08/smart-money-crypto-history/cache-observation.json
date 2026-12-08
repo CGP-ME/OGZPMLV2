@@ -1,0 +1,64 @@
+{
+  "observedAtUtc": "2026-12-08T17:20:50.088927+00:00",
+  "observedAtPacific": "2026-12-08T09:20:50.088927-08:00",
+  "base": "aefe78b77fdcf57e4894e1ff262c75eb1be51fa0",
+  "cacheSavedAtUtc": "2026-12-08T17:20:22.176000+00:00",
+  "cacheSha256": "5e572dde1889c1d0b7991d68c575c82da8ee22eed9c591a66253f469f7ddea85",
+  "schemaVersion": 3,
+  "settings": {
+    "vpDays": 5,
+    "vpRthOnly": true,
+    "vpLookbackBars": 0,
+    "cashSessionStartHour": 9,
+    "cashSessionStartMinute": 30,
+    "cashSessionEndHour": 16,
+    "cashSessionEndMinute": 0
+  },
+  "slots": [
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "retained": 640,
+      "required": 1950,
+      "qualified": 390,
+      "qualifiedByDate": {
+        "2026-12-07": 390
+      },
+      "firstMs": 1796653800000,
+      "lastMs": 1796740140000
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "retained": 444,
+      "required": 390,
+      "qualified": 234,
+      "qualifiedByDate": {
+        "2026-12-05": 78,
+        "2026-12-06": 78,
+        "2026-12-07": 78
+      },
+      "firstMs": 1796481000000,
+      "lastMs": 1796739900000
+    }
+  ],
+  "sourceSha256": {
+    "modules/SmartMoneySweep.js": "530e0ce8ecc255bbdee0c9714bed031abe5c3c91aa1132ae7708f20e9640eb89",
+    "core/CandleStore.js": "5527a70138fbe08c9327ea82f2aefffc492f337ad9a2b67b4a41617faf00476f",
+    "core/TradingLoop.js": "b4aa7ad0f0b238d98f41e803d694167c03cbb0bd320ead8d64c4bdf570b2b975",
+    "core/StrategyOrchestrator.js": "6f476c08344031def983b48d11931dd8bb7df9c7c311dc740b1953ed445cc753",
+    "core/SessionRouter.js": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+    "run-empire-v2.js": "a99c5ba6640289995c8a5d6a3baf526381095a89a08b36d94ff7fdb4135a70ab",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+    "brokers/KrakenIBrokerAdapter.js": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef"
+  },
+  "limits": [
+    "Read-only saved-cache observation, not a new live strategy evaluation or provider response.",
+    "Qualification mirrors the existing SMS month-based clock for these December rows; it does not endorse that clock for March/November.",
+    "No provider call, offline execution, runtime mutation or restart was performed."
+  ]
+}

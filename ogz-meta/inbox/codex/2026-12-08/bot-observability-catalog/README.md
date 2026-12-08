@@ -95,6 +95,9 @@ documentation change performs no new replay, runtime activation or browser test.
   -> TradingLoop `STRATEGY_HISTORY` -> stdout and the dashboard live-report event.
 - **Evidence:** [December 7 actual profile counts and authenticated delivery](../../2026-12-07/smart-money-history/history-receipt/activation/README.md),
   backed by [isolated shortage/recovery behavior](../../2026-12-07/smart-money-history/shared-history/README.md).
+  The [December 8 BTC shortage trace and saved-cache counts](../smart-money-crypto-history/README.md)
+  distinguish configured history demand from the recent-history provider limit;
+  that follow-up is source/cache inspection, not a new strategy execution.
 - **Limit:** This readiness record currently describes SMS, not every strategy.
   It proves input qualification, not a winning signal, permission to trade or
   current transport health. Daily automatic counts and short-frame Kraken history
