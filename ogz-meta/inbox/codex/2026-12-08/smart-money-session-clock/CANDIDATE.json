@@ -1,0 +1,2417 @@
+{
+  "phase": "candidate",
+  "sourceIdentity": "staged-3052596f62e0d6822729f3373ae5c395748d4041",
+  "sourceFilesVerifiedBeforeAndAfter": 854,
+  "hostTimezone": "America/New_York",
+  "calendarTimezone": "America/New_York",
+  "configuredWindows": {
+    "cashStart": 570,
+    "cashEnd": 960,
+    "entryStart": 585,
+    "entryEnd": 945
+  },
+  "mismatches": {
+    "clock": 0,
+    "profileSelection": 0,
+    "ivbStart": 0
+  },
+  "clockCases": [
+    {
+      "utc": "2024-03-08T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-08T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-03-11T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-01T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2024-11-04T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-07T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-03-10T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-10-31T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2025-11-03T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-06T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-03-09T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T13:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T13:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T19:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T20:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T13:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T13:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T19:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-10-30T19:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-11-02T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-01-12T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T14:29:00.000Z",
+      "localMinute": 569,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T14:30:00.000Z",
+      "localMinute": 570,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T20:59:00.000Z",
+      "localMinute": 959,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T21:00:00.000Z",
+      "localMinute": 960,
+      "expected": {
+        "cash": false,
+        "entry": false
+      },
+      "actual": {
+        "cash": false,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T14:44:00.000Z",
+      "localMinute": 584,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T14:45:00.000Z",
+      "localMinute": 585,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T20:44:00.000Z",
+      "localMinute": 944,
+      "expected": {
+        "cash": true,
+        "entry": true
+      },
+      "actual": {
+        "cash": true,
+        "entry": true
+      },
+      "matches": true
+    },
+    {
+      "utc": "2026-12-08T20:45:00.000Z",
+      "localMinute": 945,
+      "expected": {
+        "cash": true,
+        "entry": false
+      },
+      "actual": {
+        "cash": true,
+        "entry": false
+      },
+      "matches": true
+    }
+  ],
+  "historyCases": [
+    {
+      "day": "2024-03-08",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1709935200000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-03-08T14:30:00.000Z",
+      "expectedLast": "2024-03-08T20:59:00.000Z",
+      "actualFirst": "2024-03-08T14:30:00.000Z",
+      "actualLast": "2024-03-08T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-03-08",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1709935200000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-03-08T14:30:00.000Z",
+      "expectedLast": "2024-03-08T20:55:00.000Z",
+      "actualFirst": "2024-03-08T14:30:00.000Z",
+      "actualLast": "2024-03-08T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-03-11",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1710190800000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-03-11T13:30:00.000Z",
+      "expectedLast": "2024-03-11T19:59:00.000Z",
+      "actualFirst": "2024-03-11T13:30:00.000Z",
+      "actualLast": "2024-03-11T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-03-11",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1710190800000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-03-11T13:30:00.000Z",
+      "expectedLast": "2024-03-11T19:55:00.000Z",
+      "actualFirst": "2024-03-11T13:30:00.000Z",
+      "actualLast": "2024-03-11T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-11-01",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1730494800000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-11-01T13:30:00.000Z",
+      "expectedLast": "2024-11-01T19:59:00.000Z",
+      "actualFirst": "2024-11-01T13:30:00.000Z",
+      "actualLast": "2024-11-01T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-11-01",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1730494800000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-11-01T13:30:00.000Z",
+      "expectedLast": "2024-11-01T19:55:00.000Z",
+      "actualFirst": "2024-11-01T13:30:00.000Z",
+      "actualLast": "2024-11-01T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-11-04",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1730757600000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-11-04T14:30:00.000Z",
+      "expectedLast": "2024-11-04T20:59:00.000Z",
+      "actualFirst": "2024-11-04T14:30:00.000Z",
+      "actualLast": "2024-11-04T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2024-11-04",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1730757600000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2024-11-04T14:30:00.000Z",
+      "expectedLast": "2024-11-04T20:55:00.000Z",
+      "actualFirst": "2024-11-04T14:30:00.000Z",
+      "actualLast": "2024-11-04T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-03-07",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1741384800000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-03-07T14:30:00.000Z",
+      "expectedLast": "2025-03-07T20:59:00.000Z",
+      "actualFirst": "2025-03-07T14:30:00.000Z",
+      "actualLast": "2025-03-07T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-03-07",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1741384800000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-03-07T14:30:00.000Z",
+      "expectedLast": "2025-03-07T20:55:00.000Z",
+      "actualFirst": "2025-03-07T14:30:00.000Z",
+      "actualLast": "2025-03-07T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-03-10",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1741640400000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-03-10T13:30:00.000Z",
+      "expectedLast": "2025-03-10T19:59:00.000Z",
+      "actualFirst": "2025-03-10T13:30:00.000Z",
+      "actualLast": "2025-03-10T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-03-10",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1741640400000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-03-10T13:30:00.000Z",
+      "expectedLast": "2025-03-10T19:55:00.000Z",
+      "actualFirst": "2025-03-10T13:30:00.000Z",
+      "actualLast": "2025-03-10T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-10-31",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1761944400000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-10-31T13:30:00.000Z",
+      "expectedLast": "2025-10-31T19:59:00.000Z",
+      "actualFirst": "2025-10-31T13:30:00.000Z",
+      "actualLast": "2025-10-31T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-10-31",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1761944400000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-10-31T13:30:00.000Z",
+      "expectedLast": "2025-10-31T19:55:00.000Z",
+      "actualFirst": "2025-10-31T13:30:00.000Z",
+      "actualLast": "2025-10-31T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-11-03",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1762207200000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-11-03T14:30:00.000Z",
+      "expectedLast": "2025-11-03T20:59:00.000Z",
+      "actualFirst": "2025-11-03T14:30:00.000Z",
+      "actualLast": "2025-11-03T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2025-11-03",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1762207200000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2025-11-03T14:30:00.000Z",
+      "expectedLast": "2025-11-03T20:55:00.000Z",
+      "actualFirst": "2025-11-03T14:30:00.000Z",
+      "actualLast": "2025-11-03T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-03-06",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1772834400000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-03-06T14:30:00.000Z",
+      "expectedLast": "2026-03-06T20:59:00.000Z",
+      "actualFirst": "2026-03-06T14:30:00.000Z",
+      "actualLast": "2026-03-06T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-03-06",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1772834400000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-03-06T14:30:00.000Z",
+      "expectedLast": "2026-03-06T20:55:00.000Z",
+      "actualFirst": "2026-03-06T14:30:00.000Z",
+      "actualLast": "2026-03-06T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-03-09",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1773090000000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-03-09T13:30:00.000Z",
+      "expectedLast": "2026-03-09T19:59:00.000Z",
+      "actualFirst": "2026-03-09T13:30:00.000Z",
+      "actualLast": "2026-03-09T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-03-09",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1773090000000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-03-09T13:30:00.000Z",
+      "expectedLast": "2026-03-09T19:55:00.000Z",
+      "actualFirst": "2026-03-09T13:30:00.000Z",
+      "actualLast": "2026-03-09T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-10-30",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1793394000000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-10-30T13:30:00.000Z",
+      "expectedLast": "2026-10-30T19:59:00.000Z",
+      "actualFirst": "2026-10-30T13:30:00.000Z",
+      "actualLast": "2026-10-30T19:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-10-30",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1793394000000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-10-30T13:30:00.000Z",
+      "expectedLast": "2026-10-30T19:55:00.000Z",
+      "actualFirst": "2026-10-30T13:30:00.000Z",
+      "actualLast": "2026-10-30T19:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-11-02",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1793656800000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-11-02T14:30:00.000Z",
+      "expectedLast": "2026-11-02T20:59:00.000Z",
+      "actualFirst": "2026-11-02T14:30:00.000Z",
+      "actualLast": "2026-11-02T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-11-02",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1793656800000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-11-02T14:30:00.000Z",
+      "expectedLast": "2026-11-02T20:55:00.000Z",
+      "actualFirst": "2026-11-02T14:30:00.000Z",
+      "actualLast": "2026-11-02T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-01-12",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1768255200000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-01-12T14:30:00.000Z",
+      "expectedLast": "2026-01-12T20:59:00.000Z",
+      "actualFirst": "2026-01-12T14:30:00.000Z",
+      "actualLast": "2026-01-12T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-01-12",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1768255200000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-01-12T14:30:00.000Z",
+      "expectedLast": "2026-01-12T20:55:00.000Z",
+      "actualFirst": "2026-01-12T14:30:00.000Z",
+      "actualLast": "2026-01-12T20:55:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-12-08",
+      "timeframe": "1m",
+      "inputRows": 510,
+      "expectedRows": 390,
+      "required": 390,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "cutoff": 1796767200000,
+        "status": "ready",
+        "reason": null,
+        "required": 390,
+        "available": 510,
+        "qualified": 390,
+        "selected": 390
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-12-08T14:30:00.000Z",
+      "expectedLast": "2026-12-08T20:59:00.000Z",
+      "actualFirst": "2026-12-08T14:30:00.000Z",
+      "actualLast": "2026-12-08T20:59:00.000Z",
+      "signal": null
+    },
+    {
+      "day": "2026-12-08",
+      "timeframe": "5m",
+      "inputRows": 102,
+      "expectedRows": 78,
+      "required": 78,
+      "readiness": {
+        "strategyName": "SmartMoneySweep",
+        "source": "native_profile_history",
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "brokerId": "kraken",
+        "cutoff": 1796767200000,
+        "status": "ready",
+        "reason": null,
+        "required": 78,
+        "available": 102,
+        "qualified": 78,
+        "selected": 78
+      },
+      "selectedMatches": true,
+      "expectedFirst": "2026-12-08T14:30:00.000Z",
+      "expectedLast": "2026-12-08T20:55:00.000Z",
+      "actualFirst": "2026-12-08T14:30:00.000Z",
+      "actualLast": "2026-12-08T20:55:00.000Z",
+      "signal": null
+    }
+  ],
+  "ivbCases": [
+    {
+      "day": "2024-03-08",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2024-03-08",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2024-03-11",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2024-03-11",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2024-11-01",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2024-11-01",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2024-11-04",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2024-11-04",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2025-03-07",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2025-03-07",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2025-03-10",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2025-03-10",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2025-10-31",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2025-10-31",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2025-11-03",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2025-11-03",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-03-06",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-03-06",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-03-09",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-03-09",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-10-30",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-10-30",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-11-02",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-11-02",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-01-12",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-01-12",
+        "bars": 1
+      },
+      "matches": true
+    },
+    {
+      "day": "2026-12-08",
+      "beforeOpen": {
+        "sessionDay": "",
+        "bars": 0
+      },
+      "atOpen": {
+        "sessionDay": "2026-12-08",
+        "bars": 1
+      },
+      "matches": true
+    }
+  ],
+  "formatterConstructionsFor1000Reads": 1,
+  "controls": {
+    "hotWindowRefresh": true,
+    "allHoursHistory": true,
+    "nullDate": true
+  },
+  "calendarSamplesSha256": "8f0dca6be215adf7544773653530a0db89de3e9baa9dd29765aceeb72ca2ec2a",
+  "limits": [
+    "Synthetic native-shaped candles, no provider or order calls.",
+    "Actual SMS update/history/IVB and shared clock methods; not a whole trading-loop or profitability run.",
+    "Window membership remains a clock predicate, not a holiday/weekend calendar.",
+    "IVB reconstruction after a late start and daily automatic profile counts remain separate."
+  ]
+}

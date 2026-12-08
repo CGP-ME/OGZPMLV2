@@ -379,13 +379,17 @@ class MarketCalendar {
    * @returns {{date: string, hour: number, minute: number, weekday: string, minuteOfDay: number}}
    */
   getNYTimeParts(date = new Date()) {
-    const dtf = new Intl.DateTimeFormat('en-US', {
-      timeZone: this.timezone,
-      year: 'numeric', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', second: '2-digit',
-      hour12: false, weekday: 'short',
-    });
-    const parts = dtf.formatToParts(date);
+    // History qualification reads this clock once per candle. Reuse the
+    // formatter for this calendar's configured timezone across those reads.
+    if (!this._timePartsFormatter) {
+      this._timePartsFormatter = new Intl.DateTimeFormat('en-US', {
+        timeZone: this.timezone,
+        year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', second: '2-digit',
+        hour12: false, weekday: 'short',
+      });
+    }
+    const parts = this._timePartsFormatter.formatToParts(date);
     const get = (t) => (parts.find(p => p.type === t) || {}).value;
     const hour = parseInt(get('hour'), 10) % 24;
     const minute = parseInt(get('minute'), 10);

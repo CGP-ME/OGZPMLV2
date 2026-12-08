@@ -1,0 +1,79 @@
+{
+  "startedAt": "2026-12-08T18:47:38.709987+00:00",
+  "endedAt": "2026-12-08T18:49:02.680633+00:00",
+  "pid": 1790770,
+  "logs": {
+    "pm_out_log_path": {
+      "startOffset": 35820667082,
+      "endOffset": 35836040736,
+      "bytesRead": 15373654,
+      "fullWindowSha256": "94c20d9e86ef64747eb7180b4542e9a877cf63cd629ecee2e8f5f6a926fc96bc",
+      "counts": {
+        "streamSilence": 0,
+        "streamUnavailable": 0,
+        "nativeEvidence": 1,
+        "nativeHalt": 8,
+        "authentication": 2,
+        "hydration": 32955
+      },
+      "retainedMatchedLines": 11,
+      "retainedMatchedSha256": "ca951d67844cdfed44a678bdb8e1e848c0d86ab723e03b8d4d4f3112505b13fd"
+    },
+    "pm_err_log_path": {
+      "startOffset": 359167263,
+      "endOffset": 359168620,
+      "bytesRead": 1357,
+      "fullWindowSha256": "8e4e410ede6729c5dd2cf56342adfdef471e6552aa1b896844277df68d3fe29c",
+      "counts": {
+        "streamSilence": 1,
+        "streamUnavailable": 1,
+        "nativeEvidence": 0,
+        "nativeHalt": 0,
+        "authentication": 0,
+        "hydration": 0
+      },
+      "retainedMatchedLines": 2,
+      "retainedMatchedSha256": "2eaab0a3f6fc02b3aa0acfc2a8a22eafcd10d4e0e37d9fd13771802d34dee423"
+    }
+  },
+  "positionsAtStart": [],
+  "positionsAtEnd": [],
+  "haltsAtEnd": [
+    {
+      "symbol": "COIN",
+      "code": "native_feed_unavailable",
+      "source": "native_feed_watchdog",
+      "haltedAt": 1796752848948,
+      "reason": "Candle data unavailable for COIN @ 1m: native data unavailable: 1m connection_unavailable"
+    },
+    {
+      "symbol": "MARA",
+      "code": "native_feed_unavailable",
+      "source": "native_feed_watchdog",
+      "haltedAt": 1796754838960,
+      "reason": "Candle data unavailable for MARA @ 1m: native data unavailable: 1m connection_unavailable, 5m connection_unavailable"
+    },
+    {
+      "symbol": "RIOT",
+      "code": "native_feed_unavailable",
+      "source": "native_feed_watchdog",
+      "haltedAt": 1796755718266,
+      "reason": "Candle data unavailable for RIOT @ 1m: native data unavailable: 1m connection_unavailable"
+    },
+    {
+      "symbol": "TSLA",
+      "code": "native_feed_unavailable",
+      "source": "native_feed_watchdog",
+      "haltedAt": 1796752848661,
+      "reason": "Candle data unavailable for TSLA @ 1m: native data unavailable: 1m connection_unavailable"
+    },
+    {
+      "symbol": "NVDA",
+      "code": "native_feed_unavailable",
+      "source": "native_feed_watchdog",
+      "haltedAt": 1796752848800,
+      "reason": "Candle data unavailable for NVDA @ 1m: native data unavailable: 1m connection_unavailable"
+    }
+  ],
+  "qualification": "Read-only fixed log-offset window before activation; no causal inference from warning count alone. Private matched lines retained locally. No broker requests."
+}

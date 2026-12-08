@@ -1,0 +1,10 @@
+{
+  "phase": "after",
+  "inputRows": 1950,
+  "retained": 1950,
+  "working": 250,
+  "durationMs": 27032.01198,
+  "required": 1950,
+  "fetchBars": 8640,
+  "retainedTimeHash": "8ba7e9f8175acf5b924e505dc7873dfb6796bc5a8dbf8307363e544369daf790"
+}

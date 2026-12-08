@@ -21,6 +21,7 @@
 'use strict';
 
 const ConfigLoader = require('../foundation/ConfigLoader');
+const { getNYTimeParts } = require('../foundation/MarketCalendar');
 
 const { c, o, h, l, v, t } = require('../core/CandleHelper');
 
@@ -62,6 +63,7 @@ class SmartMoneySweep {
 
     this.consumedLongSweeps = new Set();
     this.consumedShortSweeps = new Set();
+    this.candleTimes = new WeakMap();
 
   }
 
@@ -157,7 +159,7 @@ class SmartMoneySweep {
       fetchBars: this.vpRthOnly && requiredBars > 0 && cashMinutes > 0
         ? Math.ceil(requiredBars * 1440 / cashMinutes) + Math.ceil(1440 / minutes)
         : requiredBars,
-      accepts: candle => !this.vpRthOnly || this._inCashSession(this._getCandleDate(candle)),
+      accepts: candle => !this.vpRthOnly || this._inCashSession(this._getCandleTime(candle)),
     };
   }
 
@@ -203,7 +205,7 @@ class SmartMoneySweep {
     const atrVal = this._computeATR(priceHistory, this.atrLen);
 
     // ─── Session filter ───
-    const candleTime = this._getCandleDate(candle);
+    const candleTime = this._getCandleTime(candle);
     const inCash = this._inCashSession(candleTime);
     const inValid = this.useSessionFilter ? this._inValidSession(candleTime) : true;
 
@@ -370,7 +372,7 @@ class SmartMoneySweep {
     if (!this.vpRthOnly) return priceHistory.slice(-lookbackBars);
     const rthCandles = [];
     for (let i = priceHistory.length - 1; i >= 0 && rthCandles.length < lookbackBars; i--) {
-      if (this._inCashSession(this._getCandleDate(priceHistory[i]))) {
+      if (this._inCashSession(this._getCandleTime(priceHistory[i]))) {
         rthCandles.push(priceHistory[i]);
       }
     }
@@ -510,13 +512,13 @@ class SmartMoneySweep {
   // ═══════════════════════════════════════════════════════════════════
 
   _updateIVB(candle, tfMinutes) {
-    const candleDate = this._getCandleDate(candle);
-    if (!candleDate) return;
+    const candleTime = this._getCandleTime(candle);
+    if (!candleTime) return;
 
-    const inCash = this._inCashSession(candleDate);
+    const inCash = this._inCashSession(candleTime);
     // FIX 2026-03-29: Use actual date string, not day-of-week (getUTCDay returns 0-6)
     // This ensures daily reset happens per calendar day, not per weekday
-    const currentDay = candleDate.toISOString().slice(0, 10);
+    const currentDay = candleTime.date.toISOString().slice(0, 10);
 
 
     // Detect this timeframe's new session; its IVB range remains local.
@@ -1014,46 +1016,34 @@ class SmartMoneySweep {
     return atr / period;
   }
 
-  _getCandleDate(candle) {
+  _getCandleTime(candle) {
     const ts = t(candle);
     if (!ts) return null;
     // Timestamps could be seconds or milliseconds
     const ms = ts > 1e12 ? ts : ts * 1000;
-    return new Date(ms);
+    // Retention revisits the same candle many times. Convert its timestamp
+    // once; membership still uses the current configured window on every read.
+    // Weak keys release this derived value when the candle leaves its owner.
+    let time = this.candleTimes.get(candle);
+    if (!time || time.timestamp !== ms) {
+      const date = new Date(ms);
+      time = { timestamp: ms, date, minuteOfDay: getNYTimeParts(date).minuteOfDay };
+      this.candleTimes.set(candle, time);
+    }
+    return time;
   }
 
-  _inCashSession(date) {
-    if (!date) return false;
-    // Convert to US Eastern (UTC-5 standard, UTC-4 DST)
-    // Approximate: use UTC offset. For production, would use proper timezone lib.
-    const utcHour = date.getUTCHours();
-    const utcMin = date.getUTCMinutes();
-    // EST = UTC-5, EDT = UTC-4. Check DST roughly (March-November)
-    const month = date.getUTCMonth(); // 0-indexed
-    const isDST = month >= 2 && month <= 10; // Rough DST approximation
-    const offset = isDST ? 4 : 5;
-    let etHour = utcHour - offset;
-    if (etHour < 0) etHour += 24;
-    const etMin = utcMin;
-
-    const etTime = etHour * 60 + etMin;
+  _inCashSession(time) {
+    if (!time) return false;
+    const etTime = time.minuteOfDay;
     const sessionStartTime = this.cashSessionStart * 60 + this.cashSessionStartMin; // 9:30 = 570
     const sessionEndTime = this.cashSessionEndHour * 60 + this.cashSessionEndMin;   // 16:00 = 960
     return etTime >= sessionStartTime && etTime < sessionEndTime;
   }
 
-  _inValidSession(date) {
-    if (!date) return false;
-    const utcHour = date.getUTCHours();
-    const utcMin = date.getUTCMinutes();
-    const month = date.getUTCMonth();
-    const isDST = month >= 2 && month <= 10;
-    const offset = isDST ? 4 : 5;
-    let etHour = utcHour - offset;
-    if (etHour < 0) etHour += 24;
-    const etMin = utcMin;
-
-    const etTime = etHour * 60 + etMin;
+  _inValidSession(time) {
+    if (!time) return false;
+    const etTime = time.minuteOfDay;
     const validStart = this.validSessionStartHour * 60 + this.validSessionStartMin; // 9:45 = 585
     const validEnd = this.validSessionEndHour * 60 + this.validSessionEndMin;       // 15:45 = 945
     return etTime >= validStart && etTime < validEnd;

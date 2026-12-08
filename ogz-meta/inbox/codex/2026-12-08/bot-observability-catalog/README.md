@@ -98,6 +98,10 @@ documentation change performs no new replay, runtime activation or browser test.
   The [December 8 BTC shortage trace and saved-cache counts](../smart-money-crypto-history/README.md)
   distinguish configured history demand from the recent-history provider limit;
   that follow-up is source/cache inspection, not a new strategy execution.
+  The [session-clock reproduction and repair](../smart-money-session-clock/README.md)
+  check which candle timestamps were selected, not just their count. Its isolated
+  results distinguish correct configured hours from an equal-sized wrong window;
+  runtime activation is recorded separately in that evidence.
 - **Limit:** This readiness record currently describes SMS, not every strategy.
   It proves input qualification, not a winning signal, permission to trade or
   current transport health. Daily automatic counts and short-frame Kraken history
