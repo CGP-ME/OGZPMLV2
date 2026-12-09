@@ -21,6 +21,25 @@ The backtester supplies a way to examine entries, strategy competition, confiden
 
 For the whole trading-pipeline walk, retain the five-asset/seven-frame dataset. The first command below is a narrower operator example, not a substitute for that full MTF acceptance run.
 
+### Planned strategy-by-exit comparison — December 9 operator direction
+
+Trey directed leaving the upside tie-break open while exit choices are evaluated
+through backtesting. For each strategy, keep its entry rules and other controls
+fixed, compare supported exit types/settings on the same historical inputs, then
+freeze a candidate for the existing earlier/later and cross-ticker gauntlet. The
+intended result is an evidence-supported, visible, customer-adjustable default
+for that strategy. The comparison metric and candidate defaults have not been
+chosen; no matrix was launched or live setting changed by this decision.
+
+This is a planned experiment, not a claim that every exit type already has a
+matrix control. The Python grid currently exposes confidence/ATR/stop axes;
+Matrix's exit phase excludes structural-exit strategies; Parallel provides
+strategy-owned exit-geometry presets. Before launching the broader comparison,
+verify each variant reaches the production strategy/exit owner and that the
+recorded policy matches the requested case. Keep that proof and the exact
+source/data/configuration with the results. No separate exit engine or ML exit
+controller is part of this direction. [Decision and current limitations](../ogz-meta/inbox/codex/2026-12-09/stop3-winner-selection/README.md).
+
 ## Copyable explicit-value example
 
 The supplied [confidence-example.json](confidence-example.json) compares 0.40, 0.50 and 0.60 thresholds for EMASMACrossover. ATR minimum stays at 0.4 percent and the strategy stop input stays at -0.5 percent in all three cases. Those fixed values were read from the current settings; the three confidence values are illustrative experiments, not approved live policy. `0.60` is a score threshold, not a claim of a calibrated 60% win probability. The plan applies that threshold to the global entry gate and selected strategy contract floors, including their timeframe entries. It enables the existing ATR filter in each cell; it does not change the confidence-producing formula.

@@ -144,6 +144,9 @@ documentation change performs no new replay, runtime activation or browser test.
 - **Limit:** A confidence score is not automatically a calibrated win probability.
   Recorded reasoning is not proof that every strategy or tie-break is correct.
   The replay does not compute hypothetical profits for unselected candidates.
+  Trey directed leaving the upside comparison open for exit-variant backtesting
+  on December 9; neither that comparison nor the higher-timeframe tie-break is
+  implemented by the reproduction or this recorded decision.
 
 ### OBS-007 — Why did the bot hold or refuse an entry?
 

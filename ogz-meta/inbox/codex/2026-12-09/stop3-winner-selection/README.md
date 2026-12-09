@@ -92,18 +92,53 @@ shared MTF context, not proof of a strategy-specific confirmation comparison.
   chosen candidate to that consumer. Supporting-strategy text currently uses
   `agreeing.slice(1)` at `:2756`, also assuming the winner is first.
 
-Trey's ordered rule is already settled: confidence, then confluence, then
-potential upside. The remaining question concerns **how unavailable or still
-equal evidence participates**, plus a concrete confirmation/return definition.
-The current question recommends existing strategy-specific higher-frame
-confirmations, a planned-return comparison only when supported by the exit
-rules, and an explicit record if existing order is retained because the tie
-cannot be resolved. It does not authorize new confidence formulas, new strategy
-predicates, arbitrary weights, zero-value substitutions or a new entry halt.
+Trey's ordered rule is confidence, then confluence, then potential upside.
+The initial combined question proposed strategy-specific higher-frame
+confirmations, supported planned-return facts and an explicit unresolved-tie
+receipt. That proposal was not approved or implemented.
 
-Production editing is held at this decision boundary. Source changes, atomic
-delivery, paper activation and live comparison receipts remain outstanding;
-Stop 3 remains open. The author has not represented this reproduction as a fix.
+### Operator direction: leave exit comparison open for backtesting
+
+On December 9, Trey asked to leave this open and test different exit types during
+backtesting. He considered then withdrew the idea of ML choosing exits during a
+trade or adding scaffolding for it. The resulting scope is:
+
+- Leave the definition and implementation of the upside tie-break open for the
+  exit-variant backtesting work. Do not call it completed or treat a fixed target
+  as demonstrated expected profit.
+- Retain each strategy's existing exit ownership, configured exit behavior and
+  sizing behavior. This decision does not add an exit-based approval gate, an ML
+  exit controller, a new sizing rule or supporting scaffolding.
+- Continue the walk's mechanism checks: the chosen strategy must carry its own
+  exit policy, and decisions, sizing and exits must record what actually happens.
+  Choosing profitable exit settings is separate from proving that wiring.
+- Keep the higher-timeframe tie comparison separately open. Deferring upside
+  does not define a common confirmation metric, approve an arbitrary substitute,
+  or establish that the higher-timeframe comparison already works.
+
+Trey then specified the future experiment: run a matrix for each strategy across
+different exit types, inspect their performance, and use the supported result as
+that strategy's recommended default. The documented plan is now linked from
+`backtester/README.md`. Entries and other controls stay fixed during each exit
+comparison; candidate defaults are then frozen for the earlier/later and
+cross-ticker checks already requested by Trey. Recommended defaults remain
+visible and customer-adjustable. No exit variant, optimization metric, winning
+configuration or live default was chosen here.
+
+Current tooling has narrower controls than an all-exit-types matrix:
+`tools/backtest-matrix.py` exposes confidence/ATR/stop axes; Matrix's exit phase
+skips strategies whose structural exits would ignore those controls; Parallel
+has strategy-owned exit-geometry presets. These are inspected source boundaries,
+not a fresh run proving all exit modes for every strategy. The experiment must
+first establish that each requested variant reaches its real strategy/exit
+owner and is reflected in the recorded policy. This is a named future capability
+check, not authorization to add an independent exit engine.
+
+This supersedes the combined policy question; it is not acceptance of its
+proposed missing-evidence treatment. The existing candidate-order behavior
+remains unchanged and explicitly documented. A future change still needs actual
+behavior verification and source review; paper activation and live comparison
+receipts remain outstanding. Stop 3 remains open.
 
 ## Review and custody
 
