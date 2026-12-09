@@ -141,6 +141,12 @@ documentation change performs no new replay, runtime activation or browser test.
   [December 9 selector reproduction](../../2026-12-09/stop3-winner-selection/README.md)
   shows exact-score ties retaining candidate order even with higher-frame data
   and different stated targets; this is a verified open mechanism, not a repair.
+  [December 9 natural tie observations](../../2026-12-09/stop3-confirmation-ownership/README.md)
+  identify three saved RIOT decisions where PropSafeEMAPullback and EMATrendRetest
+  both propose longs at the same exact score; candidate order selects PropSafe.
+  Each entry is then skipped because the asset already has a position. The
+  bounded observation covers 10,551 paper rows, including 738 with candidates;
+  it does not establish a losing fill or a better counterfactual trade.
 - **Limit:** A confidence score is not automatically a calibrated win probability.
   Recorded reasoning is not proof that every strategy or tie-break is correct.
   The replay does not compute hypothetical profits for unselected candidates.

@@ -1,0 +1,370 @@
+{
+  "capturedAtUtc": "2026-12-09T21:50:09.437485+00:00",
+  "head": "f0469abfcb0a26ad30cc78c58e9c9072c5fcd6dc",
+  "branch": "codex/archive-legacy-env",
+  "sourceLog": "logs/decisions/autopsy_2026-12-09.jsonl",
+  "prefixBytes": 43605465,
+  "prefixSha256": "de422b9b2080ed53d599ebd268b7e9fe460d78fd64778892c3dba469154687dd",
+  "rowTimestampRangeUtc": [
+    "2026-12-09T00:00:00.991Z",
+    "2026-12-09T21:47:26.058Z"
+  ],
+  "counts": {
+    "parsedRows": 10551,
+    "trading_loop": 3345,
+    "rowsWithCandidates": 738,
+    "exit_only": 7206,
+    "tieRows": 3
+  },
+  "cases": [
+    {
+      "sourceLine": 4963,
+      "rawRowSha256": "948933bf2c3c98e7322877f5088ae5256d0cfde9629ba09c67fba0fc2b553bf9",
+      "timestampUtc": "2026-12-09T15:15:03.126Z",
+      "timestampPacific": "2026-12-09T07:15:03.126000-08:00",
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "source": "trading_loop",
+      "status": "skip",
+      "skipReason": "asset_already_open",
+      "winner": "PropSafeEMAPullback",
+      "configuration": {
+        "fingerprint": "874048e41477200c43c4cfc875e3b0bc02959b1919e47ef8e1c3a22518b21fab",
+        "role": "bot",
+        "settings": 24,
+        "internals": 15,
+        "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+        "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+      },
+      "candidates": [
+        {
+          "name": "PropSafeEMAPullback",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": false,
+          "rejectReason": null,
+          "reason": "PropSafe EMA pullback buy: EMA9>EMA21, price above EMA50, pullback 0.00 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.68,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 1.2542682584646154,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "15m",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "EMATrendRetest",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8599999999999999; PropSafeEMAPullback selected by existing candidate order",
+          "reason": "EMA9 trend retest buy: slope 1.780%, retest 2 bars ago, extension 2.44 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.7,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 1.2542682584646154,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "15m",
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "mtfSnapshot": {
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "available": true,
+        "unavailableReason": null,
+        "direction": "neutral",
+        "confluenceScore": 0.00876875792942414,
+        "confidence": 0.42857142857142855,
+        "readyTimeframes": [
+          "1m",
+          "5m",
+          "15m",
+          "30m",
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": false,
+        "overallBias": "neutral"
+      }
+    },
+    {
+      "sourceLine": 8743,
+      "rawRowSha256": "7e9cf4aebd6529e5b3c6b8cd3f32194f0459e72c4bdd9c2a5730190fe6e1e06c",
+      "timestampUtc": "2026-12-09T19:05:03.019Z",
+      "timestampPacific": "2026-12-09T11:05:03.019000-08:00",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "source": "trading_loop",
+      "status": "skip",
+      "skipReason": "asset_already_open",
+      "winner": "PropSafeEMAPullback",
+      "configuration": {
+        "fingerprint": "874048e41477200c43c4cfc875e3b0bc02959b1919e47ef8e1c3a22518b21fab",
+        "role": "bot",
+        "settings": 24,
+        "internals": 15,
+        "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+        "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+      },
+      "candidates": [
+        {
+          "name": "PropSafeEMAPullback",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": false,
+          "rejectReason": null,
+          "reason": "PropSafe EMA pullback buy: EMA9>EMA21, price above EMA50, pullback 0.00 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.68,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "5m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 0.44124358027645627,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "5m",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "EMATrendRetest",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8599999999999999; PropSafeEMAPullback selected by existing candidate order",
+          "reason": "EMA20 trend retest buy: slope 0.177%, retest 0 bars ago, extension 0.17 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.7,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "5m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 0.44124358027645627,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "5m",
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "mtfSnapshot": {
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "available": true,
+        "unavailableReason": null,
+        "direction": "neutral",
+        "confluenceScore": -0.06016362316898305,
+        "confidence": 0.22857142857142856,
+        "readyTimeframes": [
+          "1m",
+          "5m",
+          "15m",
+          "30m",
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": false,
+        "overallBias": "neutral"
+      }
+    },
+    {
+      "sourceLine": 9668,
+      "rawRowSha256": "4adb01f9beaf3b64ea4bc746815cea9048b9ab29db62c31258981e51d2c8a414",
+      "timestampUtc": "2026-12-09T20:05:02.639Z",
+      "timestampPacific": "2026-12-09T12:05:02.639000-08:00",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "source": "trading_loop",
+      "status": "skip",
+      "skipReason": "asset_already_open",
+      "winner": "PropSafeEMAPullback",
+      "configuration": {
+        "fingerprint": "874048e41477200c43c4cfc875e3b0bc02959b1919e47ef8e1c3a22518b21fab",
+        "role": "bot",
+        "settings": 24,
+        "internals": 15,
+        "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+        "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+      },
+      "candidates": [
+        {
+          "name": "PropSafeEMAPullback",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": false,
+          "rejectReason": null,
+          "reason": "PropSafe EMA pullback buy: EMA9>EMA21, price above EMA50, pullback 0.00 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.68,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "5m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 0.6697516572260953,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "5m",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "name": "EMATrendRetest",
+          "direction": "long",
+          "score": 0.8599999999999999,
+          "baseConfidence": 0.8599999999999999,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8599999999999999; PropSafeEMAPullback selected by existing candidate order",
+          "reason": "EMA9 trend retest buy: slope 0.814%, retest 2 bars ago, extension 1.37 ATR",
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8599999999999999,
+              "score": 0.8599999999999999
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.7,
+              "actualConfidence": 0.8599999999999999,
+              "timeframe": "5m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 0.6697516572260953,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "5m",
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "mtfSnapshot": {
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "available": true,
+        "unavailableReason": null,
+        "direction": "neutral",
+        "confluenceScore": -0.15057933482830785,
+        "confidence": 0.22857142857142856,
+        "readyTimeframes": [
+          "1m",
+          "5m",
+          "15m",
+          "30m",
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": false,
+        "overallBias": "bearish"
+      }
+    }
+  ],
+  "currentSourceSha256": {
+    "core/StrategyOrchestrator.js": "6f476c08344031def983b48d11931dd8bb7df9c7c311dc740b1953ed445cc753",
+    "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+    "modules/MultiTimeframeAdapter.js": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+    "core/TradingLoop.js": "b4aa7ad0f0b238d98f41e803d694167c03cbb0bd320ead8d64c4bdf570b2b975",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "limits": [
+    "Read-only saved paper records; no new strategy evaluation, broker call, trade or restart.",
+    "Exact loaded source manifest not recaptured; current source inspection and historical runtime observations are separate.",
+    "Receipt configuration hashes are canonical JSON hashes, distinct from file-byte SHA256 values.",
+    "No original per-frame candle/indicator inputs are retained in these selected rows. No counterfactual winner or profit claim.",
+    "Current sources include preserved inherited edits; HEAD alone does not identify all working inputs.",
+    "Tie search used producer-owned candidate-order reasons and exact recorded selection scores; it is not a census of unrecorded decisions."
+  ]
+}
