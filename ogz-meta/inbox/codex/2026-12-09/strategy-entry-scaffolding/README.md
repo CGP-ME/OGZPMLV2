@@ -123,7 +123,10 @@ The working checkout retains ten inherited modified-file bodies. Only the author
 producer/consumer changes and their documentation belong to this logical change;
 selective three-way staging preserves unrelated changes. No position, journal, bank
 or credential file was edited. Commit/push and runtime activation are separate steps;
-the activation receipt will state what the running paper bot actually loaded.
+the [paper activation receipt](activation/README.md) records delivery as `c898a22d`,
+four canonical restarts, matching loaded settings, preserved state and the bounded
+natural observations. No new entry proposal occurred in that window, so the new
+confirmation/fill evidence remains the completed isolated/replay evidence above.
 
 The [backtester guide](../../../../../backtester/README.md) lists the controls and
 current experiment limits. [OBS-016](../../2026-12-08/bot-observability-catalog/README.md)

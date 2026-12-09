@@ -1,0 +1,32 @@
+{
+  "startedAt": "2026-12-09T22:52:53.869542+00:00",
+  "completedAt": "2026-12-09T22:52:55.865706+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "sourceCommit": "c898a22d1849e4fda5e735781712e3784868e6f3",
+  "confirmedRemote": "c898a22d1849e4fda5e735781712e3784868e6f3",
+  "returncode": 0,
+  "outputSha256": "4175e013036daff9d59c15fd6b3b3ac2747563c50b8ea4e4cdea00aedd0724dc",
+  "environmentSource": "config/internals.json deployment.pm2.launchEnvironment and services.supervisor.pm2Home; canonical ecosystem roles",
+  "authorization": "Standing explicit Trey approval for restarts needed to verify completed repairs; all four refresh canonical config snapshots.",
+  "sourceDifferencesFromPriorActivation": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/CandleProcessor.js",
+    "core/OrderExecutor.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/MultiTimeframeAdapter.js",
+    "run-empire-v2.js",
+    "tools/backtest-matrix.py"
+  ],
+  "preservedPositionsBefore": 1
+}

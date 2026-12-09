@@ -1,0 +1,37 @@
+{
+  "startedAt": "2026-12-09T22:53:04.351Z",
+  "sessionAuthentication": true,
+  "settingsVerified": true,
+  "confirmationFields": 144,
+  "messageCounts": {
+    "auth_success": 1,
+    "state_update": 7,
+    "broker_status": 115,
+    "depth_update": 2133,
+    "settings_result": 1,
+    "price": 1060,
+    "ticker_price": 339,
+    "market_internals": 514,
+    "trace_event": 8687,
+    "cvd_update": 146,
+    "divergence": 66,
+    "journal_snapshot": 5,
+    "bot_state": 3,
+    "pattern_analysis": 4,
+    "narrator_event": 4,
+    "signal_analysis": 4,
+    "bot_thinking": 8,
+    "golden_setup_state": 4
+  },
+  "confirmations": [],
+  "errors": [],
+  "configuration": {
+    "fingerprint": "a6504e78d0419f992f59eebad8bc637618f5a2a403fd4d145cae5cad3cb0b11c",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "85242f03670ce0be1a41f45851f88294e2b624e2efea67dcfcf0df5a391e9e0e",
+    "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+  },
+  "completedAt": "2026-12-09T22:56:04.368Z"
+}

@@ -37,8 +37,9 @@ The initial source inventory was checked on December 8 against `aefe78b7` and it
 working tree on `codex/archive-legacy-env`. The tree retains unrelated edits,
 including ConfigLoader, StateManager and OrderExecutor; source references alone
 do not bless those edits. Runtime and replay claims below belong to the exact
-builds, dates and finite observation windows in their linked receipts. This
-documentation change performs no new replay, runtime activation or browser test.
+builds, dates and finite observation windows in their linked receipts. Creating
+the initial inventory performed no new replay, activation or browser test;
+subsequent entries identify their own dated verification and activation evidence.
 
 ## Configuration and running-build identity
 
@@ -323,11 +324,18 @@ documentation change performs no new replay, runtime activation or browser test.
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39
   positions each. Neutral controls preserve all 25 compared economic fields. A
   non-neutral owner multiplier changes actual filled size and is retained in receipts.
+  The [paper activation](../../2026-12-09/strategy-entry-scaffolding/activation/README.md)
+  of `c898a22d` verifies all 144 new settings through an authenticated dashboard
+  response against canonical files and the bot's runtime fingerprint. Five natural
+  analyses and 15 exit-monitor autopsies are persisted with that configuration.
 - **Limit:** These are configurable confirmations using the existing MTF indicator
   service, not complete strategy reruns on every higher frame. Score changes also
   feed existing confidence sizing and exits. Defaults are provisional and add no new
-  requirement or boost; missing data stays visible. Isolated/replay evidence is not
-  live activation, browser rendering, full-gauntlet performance or whole-bot acceptance.
+  requirement or boost; missing data stays visible. The activation window has no
+  new entry proposal, so natural confirmation/fill transport is not yet demonstrated.
+  SmartMoneySweep's 1m history remains explicitly insufficient. Local dashboard
+  transport proof is not browser rendering, full-gauntlet performance or whole-bot
+  acceptance.
 
 ## Remaining inventory as the walk proceeds
 
