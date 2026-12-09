@@ -1,7 +1,10 @@
 # Historical candle batch handoff
 
-Status: source repair, isolated verification, independent source review and evidence
-assessment complete. Delivery and paper activation remain separate steps.
+Status: source repair delivered as `51926cf786f4907e470568368e995e6d3241b81e`
+and activated in paper mode. Source and isolated evidence reviews are complete.
+The [separate natural runtime receipts](activation/README.md) record the running
+build, timing, preserved position and dashboard delivery; their evidence review
+is recorded separately.
 
 Trey authorized recording the corrected diagnosis and making the root-level
 repair after questioning the proposed IndicatorEngine prefix cache. That earlier
@@ -121,5 +124,4 @@ The new batch timing receipt measures execution directly. Per-candle boot trace
 IDs are now prepared before application and must not be interpreted as individual
 application durations. Raw logs, source bodies and state remain private.
 
-CHANGELOG.md remains the primary record. Runtime evidence will be recorded under
-`activation/` after delivery and a fresh paper preflight.
+CHANGELOG.md remains the primary record. Runtime evidence is under `activation/`.

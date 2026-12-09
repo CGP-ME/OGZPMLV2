@@ -1,0 +1,44 @@
+{
+  "sourceCommit": "51926cf786f4907e470568368e995e6d3241b81e",
+  "newProcessStartMs": 1796791001066,
+  "initialHydrationCompleteMs": 1796791016712,
+  "initialHydrationElapsedMs": 15646,
+  "batchApplicationTotalMs": 2569,
+  "batchApplicationMaxMs": 476,
+  "dashboardBatchJoins": 7,
+  "dashboardHistoryJoins": 2,
+  "dashboardRawHashMatched": true,
+  "noDashboardErrors": true,
+  "namedJavaScriptExceptions": [],
+  "stderrObservations": {
+    "profileHistoryIncompleteLines": 3,
+    "stateManagerDashboardClosedLines": 1
+  },
+  "newProcessStateManagerConnected": true,
+  "knownHistoryShortage": {
+    "strategy": "SmartMoneySweep",
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "qualified": 780,
+    "required": 1950,
+    "meaning": "Declared profile remains unavailable; do not substitute a shorter history or claim strategy readiness."
+  },
+  "limits": [
+    "One crypto symbol and seven frames; not a like-for-like repeat of the earlier five-symbol stock startup.",
+    "Bounded paper observation, not every recovery path, browser rendering or profitability.",
+    "Untimestamped stderr includes the pre-restart window; closure is not independently timestamped.",
+    "Source/environment and journal prefixes were checked by read-only collectors; complete current journal bodies were not retained."
+  ],
+  "pushNotice": {
+    "scope": "GitHub default branch dependency alerts",
+    "count": 113,
+    "critical": 1,
+    "high": 39,
+    "moderate": 63,
+    "low": 10,
+    "status": "untriaged; reported by source push; no dependency changes in this repair"
+  },
+  "batchApplicationScope": "Seven boot_rest_hydration batches; separate cache batch totals follow.",
+  "cacheBatchApplicationTotalMs": 29,
+  "allRecordedBatchApplicationTotalMs": 2598
+}

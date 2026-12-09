@@ -274,8 +274,10 @@ documentation change performs no new replay, runtime activation or browser test.
   TraceSpine stdout/subscriber/dashboard transport when enabled.
 - **Evidence:** [December 9 handoff repair](../../2026-12-09/history-batch-handoff/README.md)
   includes real-method timing, numerical parity, retained-checkpoint recovery,
-  newer-native preservation and scoped receipt assertions. At source delivery,
-  these are isolated results; paper activation remains a separate receipt.
+  newer-native preservation and scoped receipt assertions. Its
+  [paper activation](../../2026-12-09/history-batch-handoff/activation/README.md)
+  records all seven native BTC REST publication batches totaling 2,569 ms of application
+  work and their exact delivery to an authenticated dashboard observer.
 - **Limit:** The receipt measures synchronous application of one frame, not the
   entire download or all startup work. The older per-candle boot trace IDs are now
   allocated before application and cannot measure individual application times.

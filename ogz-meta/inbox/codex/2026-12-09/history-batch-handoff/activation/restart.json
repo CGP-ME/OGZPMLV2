@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-12-09T04:36:39.618846+00:00",
+  "completedAt": "2026-12-09T04:36:41.117016+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "sourceCommit": "51926cf786f4907e470568368e995e6d3241b81e",
+  "confirmedRemote": "51926cf786f4907e470568368e995e6d3241b81e",
+  "returncode": 0,
+  "outputSha256": "294a7dbacd02159d3c499eb2039eecb58a3bfc4f6492da12183bed0f4df6da98",
+  "environmentSource": "config/internals.json deployment.pm2.launchEnvironment and services.supervisor.pm2Home; ecosystem bot role",
+  "authorization": "Standing explicit Trey approval for restarts needed to verify completed repairs."
+}

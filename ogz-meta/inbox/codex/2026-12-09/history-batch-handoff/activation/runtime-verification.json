@@ -1,0 +1,363 @@
+{
+  "capturedThrough": "2026-12-09T04:38:39.942034+00:00",
+  "sourceCommit": "51926cf786f4907e470568368e995e6d3241b81e",
+  "mode": "paper",
+  "canonicalConfiguration": {
+    "settingsHash": "e3b41d1e00daf4b183f70c86dac959cc1fd365e823488965bfc69fe3c4d81199",
+    "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+  },
+  "fingerprint": "874048e41477200c43c4cfc875e3b0bc02959b1919e47ef8e1c3a22518b21fab",
+  "restarted": [
+    "ogz-prime-v2"
+  ],
+  "naturalAnalyses": 2,
+  "persistedAnalyses": 2,
+  "notYetMatchedAnalyses": [],
+  "persistedRowEvidence": {
+    "path": "private/matched-autopsy.jsonl",
+    "rows": 2,
+    "sha256": "b46f639e5cc4139bb296dffda1ca7bc6c3e082d40e34406526390cce7ad9c9a8"
+  },
+  "historyReceiptJoins": [
+    {
+      "traceId": "candle_1796791020160_8rsgbj",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "cutoff": 1796791020000,
+      "status": "unavailable",
+      "required": 1950,
+      "available": 1030,
+      "qualified": 780,
+      "selected": 0
+    },
+    {
+      "traceId": "candle_1796791086401_t8w529",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "cutoff": 1796791080000,
+      "status": "unavailable",
+      "required": 1950,
+      "available": 1030,
+      "qualified": 780,
+      "selected": 0
+    }
+  ],
+  "hydration": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "cutoff": 1796791006594,
+          "status": "ready",
+          "reason": null,
+          "required": 130,
+          "available": 302,
+          "qualified": 131,
+          "selected": 130
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "candles": 721,
+      "requestedCandles": 8640,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "brokerId": "kraken",
+          "cutoff": 1796791006701,
+          "status": "unavailable",
+          "reason": "profile_history_incomplete",
+          "required": 1950,
+          "available": 1029,
+          "qualified": 780,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "candles": 721,
+      "requestedCandles": 1728,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "brokerId": "kraken",
+          "cutoff": 1796791007707,
+          "status": "unavailable",
+          "reason": "profile_history_incomplete",
+          "required": 390,
+          "available": 483,
+          "qualified": 312,
+          "selected": 0
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "brokerId": "kraken",
+          "cutoff": 1796791008715,
+          "status": "ready",
+          "reason": null,
+          "required": 65,
+          "available": 250,
+          "qualified": 66,
+          "selected": 65
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "brokerId": "kraken",
+          "cutoff": 1796791009713,
+          "status": "ready",
+          "reason": null,
+          "required": 35,
+          "available": 249,
+          "qualified": 62,
+          "selected": 35
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "brokerId": "kraken",
+          "cutoff": 1796791010697,
+          "status": "ready",
+          "reason": null,
+          "required": 10,
+          "available": 249,
+          "qualified": 80,
+          "selected": 10
+        }
+      ]
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "strategyHistory": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "source": "CandleStore",
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "brokerId": "kraken",
+          "cutoff": 1796791011696,
+          "status": "unavailable",
+          "reason": "profile_count_unavailable",
+          "required": 0,
+          "available": 249,
+          "qualified": 0,
+          "selected": 0
+        }
+      ]
+    }
+  ],
+  "historyBatches": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "source": "boot_rest_hydration",
+      "received": 576,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:52.776Z",
+      "elapsedMs": 476
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "source": "boot_rest_hydration",
+      "received": 721,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:53.493Z",
+      "elapsedMs": 359
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "source": "boot_rest_hydration",
+      "received": 721,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:54.078Z",
+      "elapsedMs": 336
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "source": "boot_rest_hydration",
+      "received": 288,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:54.664Z",
+      "elapsedMs": 352
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "boot_rest_hydration",
+      "received": 250,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:55.185Z",
+      "elapsedMs": 357
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "source": "boot_rest_hydration",
+      "received": 250,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:55.697Z",
+      "elapsedMs": 341
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "source": "boot_rest_hydration",
+      "received": 250,
+      "working": 249,
+      "newCandles": 249,
+      "newerObservationsRetained": 1,
+      "startedAt": "2026-12-09T04:36:56.151Z",
+      "elapsedMs": 348
+    }
+  ],
+  "batchApplicationTotalMs": 2569,
+  "batchApplicationMaxMs": 476,
+  "newerNativeReceiptJoins": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "etime": 1796791500000,
+      "close": 47405.6,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "etime": 1796791020000,
+      "close": 47405.6,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "etime": 1796791200000,
+      "close": 47405.6,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "etime": 1796792400000,
+      "close": 47421.3,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "etime": 1796792400000,
+      "close": 47422,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "etime": 1796803200000,
+      "close": 47422,
+      "disposition": "newer_observation_retained"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "etime": 1796860800000,
+      "close": 47422,
+      "disposition": "newer_observation_retained"
+    }
+  ],
+  "transportStatus": "ready",
+  "pendingRecovery": [],
+  "cacheSaves": 2,
+  "traceCounts": {
+    "CANDLE_INGRESS": 294,
+    "CANDLE_NORMALIZED": 294,
+    "LAST_PRICE_INFLUENCE": 301,
+    "CANDLE_PROCESSOR_RECEIVED": 294,
+    "CANDLE_ACCEPTED": 2037,
+    "CANDLE_OBSERVATION_ONLY": 84,
+    "NATIVE_HISTORY_SAVE": 2,
+    "CANDLE_HISTORY_APPLIED": 14,
+    "NATIVE_HISTORY_RESTORE": 7,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 2,
+    "ANALYSIS_START": 2,
+    "STRATEGY_HISTORY": 2,
+    "STRATEGY_DECISION": 2,
+    "DECISION_SKIP": 2,
+    "DECISION_AUTOPSY": 8,
+    "EXIT_ONLY_START": 6
+  },
+  "priorClosedRowsPreserved": 1899,
+  "newClosedPositions": 0,
+  "allJournalPathsRetained": 3223,
+  "changedReplayArtifacts": 0,
+  "stateMutations": [],
+  "limits": "Fixed natural paper window with selected autopsy rows retained privately and explicit journal-prefix comparisons. Readiness is not selection, feed health or profitability. Actual browser rendering is separate."
+}

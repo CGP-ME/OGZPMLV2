@@ -76,5 +76,7 @@ exit codes remain recorded author-run observations. Four changed blobs were
 pinned, while dependencies came from the shared inventoried snapshot. Runner
 fixture Date.now is frozen, so its batch receipts verify fields and routing with
 zero elapsedMs; separate performance.now observations establish isolated timing.
-The pre-delivery paper observation is supported; activation remains pending.
+The pre-delivery paper observation was supported; activation was pending at this
+source-delivery checkpoint. The subsequent [activation review](activation/REVIEW.md)
+records the separate completed runtime assessment.
 No provider call or runtime operation was performed by the reviewer.

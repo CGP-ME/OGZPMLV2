@@ -1,0 +1,150 @@
+{
+  "files": [
+    {
+      "path": "private/before-source.json",
+      "size": 119453,
+      "sha256": "712f15d604f5220c6753c2240c253db9201f0b25befb260475ff8e8c06566efb"
+    },
+    {
+      "path": "private/before-log-offsets.json",
+      "size": 1242,
+      "sha256": "28102fcf3241f7f4577ac18fe202d12e00550a5f5fa82938d59bf6b73da642f7"
+    },
+    {
+      "path": "private/before-state.json",
+      "size": 1655538,
+      "sha256": "4fdab014eafd7949063d26c66ec8b5f066ceaf89833d067c2a1b3170885b23f9"
+    },
+    {
+      "path": "private/before-transition.json",
+      "size": 927,
+      "sha256": "f30a2f0bba248ec69e08c509afa9a6148d9e43297139b369773d33af355ed01b"
+    },
+    {
+      "path": "private/after-source.json",
+      "size": 119453,
+      "sha256": "712f15d604f5220c6753c2240c253db9201f0b25befb260475ff8e8c06566efb"
+    },
+    {
+      "path": "private/after-log-offsets.json",
+      "size": 1242,
+      "sha256": "01454bc05468188721d99f7add236971d9ba6ac2c67520ea7110d03f8fefb6ff"
+    },
+    {
+      "path": "private/after-state.json",
+      "size": 1655583,
+      "sha256": "c28cc875c8b153f0c5155d1324288cafa7de2f7ada13ba9b8269d1f8e4de0a23"
+    },
+    {
+      "path": "private/after-transition.json",
+      "size": 929,
+      "sha256": "77feb5f182ed93e75f5ce8dab166cab9518165835d5c7702e0a40d03523a53d0"
+    },
+    {
+      "path": "private/final-source.json",
+      "size": 119453,
+      "sha256": "712f15d604f5220c6753c2240c253db9201f0b25befb260475ff8e8c06566efb"
+    },
+    {
+      "path": "private/final-log-offsets.json",
+      "size": 1242,
+      "sha256": "d8ae954d1656a7c341883d9ceb284284b0bf97c840366939d251d170c67d458c"
+    },
+    {
+      "path": "private/final-state.json",
+      "size": 1655583,
+      "sha256": "c28cc875c8b153f0c5155d1324288cafa7de2f7ada13ba9b8269d1f8e4de0a23"
+    },
+    {
+      "path": "private/final-transition.json",
+      "size": 929,
+      "sha256": "77feb5f182ed93e75f5ce8dab166cab9518165835d5c7702e0a40d03523a53d0"
+    },
+    {
+      "path": "private/before-journal.json",
+      "size": 829982,
+      "sha256": "b6231abf8bab5381cd5db8a46f15067a7992fe97120610e6f8c1874cd0b9fd29"
+    },
+    {
+      "path": "private/before-dotenv.json",
+      "size": 83,
+      "sha256": "c4d574d7a9a02d20d75c982e064051a328b0da193bda69812dfe20c33b614d79"
+    },
+    {
+      "path": "private/restart-output.log",
+      "size": 2917,
+      "sha256": "294a7dbacd02159d3c499eb2039eecb58a3bfc4f6492da12183bed0f4df6da98"
+    },
+    {
+      "path": "private/dashboard-history.json",
+      "size": 9201,
+      "sha256": "9e812eecdf5379559e29aeb9c01793d942025abbfe72281f23ab162ebb995227"
+    },
+    {
+      "path": "private/matched-autopsy.jsonl",
+      "size": 14167,
+      "sha256": "b46f639e5cc4139bb296dffda1ca7bc6c3e082d40e34406526390cce7ad9c9a8"
+    },
+    {
+      "path": "private/ogz-supervisor-stdout.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-supervisor-stderr.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-websocket-stdout.log",
+      "size": 18701,
+      "sha256": "4b71f66578fad53102795a97d69c459d9c0cc9645be09f5aa06d8ca87ac10e76"
+    },
+    {
+      "path": "private/ogz-websocket-stderr.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-stripe-stdout.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-stripe-stderr.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-prime-v2-stdout.log",
+      "size": 2825583,
+      "sha256": "770c21ef3c371f879111717ba0b7bdb4c1f851d99c80dbb94a6142e2558bb7fb"
+    },
+    {
+      "path": "private/ogz-prime-v2-stderr.log",
+      "size": 474,
+      "sha256": "3750f74822af2ffc23c8ff343eb4d268a9c7200875b381b64ab065de10a85ed2"
+    },
+    {
+      "path": "fixtures/observe-dashboard.cjs",
+      "size": 5217,
+      "sha256": "688146c9083178537e8db17ac6564ebc0515d3f82323397a00fc323f88d4e33b"
+    },
+    {
+      "path": "fixtures/capture.py",
+      "size": 8277,
+      "sha256": "34bace51a259c5ca7a5c15db561b5793c093d1cc5dc64884b88df8f510ccf269"
+    },
+    {
+      "path": "fixtures/verify.py",
+      "size": 9712,
+      "sha256": "889042a5864d4fce531193b6bfc1ce7151ad3db2bcf83572919972e3fbd36282"
+    },
+    {
+      "path": "fixtures/capture-log-windows.py",
+      "size": 1552,
+      "sha256": "db3f44f09f1b34b0a9cf4bf6ab419de965043d105e294b4078d45b1db2b368ff"
+    }
+  ],
+  "qualification": "Raw copies retained only for named files. Journal-prefix equality is collector-recorded; current complete journal bodies are not archived."
+}
