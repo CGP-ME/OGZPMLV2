@@ -1,6 +1,6 @@
 # Backtester commands and controls
 
-Updated December 4, 2026 for single-strategy and all-enabled-strategy competition gauntlets. Exact source identities, execution results and review are retained in [the original gauntlet receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/README.md) and [the competition receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-competition/README.md). The earlier tool reference was checked at `7d27c4c11680474201bec9028826e914920c13b8`. The shared checkout includes separately recorded inherited edits; a run's source manifest identifies its actual build.
+Updated December 9, 2026 for named strategy-owned exit variants and their complete gauntlet schedules. Exact source identities, execution results and review are retained in [the exit-selection receipts](../ogz-meta/inbox/codex/2026-12-09/strategy-exit-selectability/README.md), [the original gauntlet receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-gauntlet/README.md) and [the competition receipts](../ogz-meta/inbox/codex/2026-12-04/backtest-competition/README.md). The earlier tool reference was checked at `7d27c4c11680474201bec9028826e914920c13b8`. The shared checkout includes separately recorded inherited edits; a run's source manifest identifies its actual build.
 
 This folder holds the operating guide and example plans. The existing runners remain in `tools/`; no second backtesting engine is introduced here. Run the commands from the repository root, `/opt/ogzprime/OGZPMLV2`.
 
@@ -14,6 +14,7 @@ The backtester supplies a way to examine entries, strategy competition, confiden
 |---|---|---|
 | What happens at particular confidence, volatility and stop values? | `tools/backtest-matrix.py` plus an explicit JSON plan | One symbol and one native timeframe; no complete MTF input bundle |
 | Does one frozen strategy survive two years, two earlier years, two later years, and other tickers? | `tools/backtest-matrix.py --gauntlet ...` | All configured native frames; explicit windows, independent accounts and full per-case receipts; historical files must exist |
+| Compare named exit configurations within each strategy, without changing its entries or sizing | `mode: strategy_exits` in a plan or gauntlet | Each variant belongs to one strategy; every declared variant gets every gauntlet window/ticker; unsupported controls are rejected |
 | Which strategies would the bot select with all enabled strategies competing, and how did their filled trades perform by regime? | `--gauntlet` with `experiment.mode: competition` | Existing strategy-specific settings and production selector; decision timeline and actual completed-position outcomes |
 | What happens with all native observation/entry frames? | `tools/matrix-sweep.js --dataset-descriptor ...` inside an isolated capture | Descriptor names every input stream; the preset also selects experimental settings |
 | Compare preset sizing, ATR, profit-tier or strategy cases | `tools/parallel-backtest.js` inside an isolated capture | One input file; presets are owned by canonical configuration |
@@ -21,7 +22,7 @@ The backtester supplies a way to examine entries, strategy competition, confiden
 
 For the whole trading-pipeline walk, retain the five-asset/seven-frame dataset. The first command below is a narrower operator example, not a substitute for that full MTF acceptance run.
 
-### Planned strategy-by-exit comparison — December 9 operator direction
+### Strategy-by-exit comparison — December 9 operator direction
 
 Trey clarified that **every strategy and every exit variant must receive the
 full gauntlet**. The unit is one strategy plus one exit configuration, held fixed
@@ -43,19 +44,114 @@ Compare the complete results within each strategy to select that strategy's own
 visible, customer-adjustable recommended default. The comparison metric and
 defaults are not chosen here. Periods inspected to select a default are selection
 evidence; do not relabel them untouched validation of that selected default.
-No matrix was launched, strategy independence newly proved, or live setting
-changed by this documentation correction. The upside tie-break remains open.
+The upside tie-break remains open. The selection mechanism below does not choose
+profitable defaults or launch the performance campaign automatically. It uses
+the existing trading runner, strategy owners and frozen exit policies; it does
+not add an exit engine or ML controller.
 
-This is a planned experiment, not a claim that every exit type already has a
-matrix control. The Python grid currently exposes confidence/ATR/stop axes;
-Matrix's exit phase excludes structural-exit strategies; Parallel provides
-strategy-owned exit-geometry presets. Those current limits do not reduce the
-requested all-strategy/all-exit coverage. Inventory missing controls explicitly
-and address them at the relevant owners before claiming that coverage. Verify
-each variant reaches its production strategy/exit owner and that the recorded
-policy matches the requested case. Keep that proof and the exact
-source/data/configuration with the results. No separate exit engine or ML exit
-controller is part of this direction. [Decision and current limitations](../ogz-meta/inbox/codex/2026-12-09/stop3-winner-selection/README.md).
+### Select exit variants
+
+Use [exit-variants-example.json](exit-variants-example.json) with `--plan` for a
+bounded single-file comparison, or [exit-gauntlet-example.json](exit-gauntlet-example.json)
+with `--gauntlet` for all native frames and the complete baseline/before/after/
+cross-ticker sequence. Replace the gauntlet's example history paths with real
+broker-native files before running it. The example's four variants produce 24
+cases, including the earlier and later windows for the cross ticker. No variant
+is discarded because its baseline loses money. An execution failure stays failed
+in its receipt while the other scheduled cases continue; any failed case keeps
+the overall gauntlet failed. Input/coverage rejection precedes execution.
+
+```bash
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/exit-gauntlet-example.json --dry-run
+
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/exit-gauntlet-example.json \
+  --output ogz-meta/inbox/codex/2026-12-09/exit-comparison/run-01 \
+  --workers 1
+```
+
+For a shorter comparison on one existing native data file:
+
+```bash
+python3 tools/backtest-matrix.py \
+  --plan backtester/exit-variants-example.json \
+  --data /path/to/native-TSLA-15m.json \
+  --output ogz-meta/inbox/codex/2026-12-09/exit-comparison/short-01 \
+  --workers 1
+```
+
+Each `variants` item supplies `strategy`, a unique `name` within that strategy,
+and `changes`. Paths are relative to **that strategy's** `exitContracts` object:
+
+```json
+{
+  "strategy": "CandlePattern",
+  "name": "tiered-targets",
+  "changes": {
+    "tpMode": "off",
+    "profitManagement.tieredExit.enabled": true,
+    "partialExit.enabled": false,
+    "profitManagement.beScaleOut.enabled": false
+  }
+}
+```
+
+`changes: {}` selects the current native exit policy. Each worker changes a
+disposable configuration copy, selects only its named strategy, and preserves
+entry predicates, confidence gates, sizing and other strategies' settings. A
+disabled strategy is reported as inactive; the planner does not enable it. No
+experiment is promoted into the running bot or recommended defaults.
+
+Select the control its producer actually consumes:
+
+| Strategy | Native stop control | Native target control |
+|---|---|---|
+| EMASMACrossover, MADynamicSR, CandlePattern, MarketRegime, RSI, RSI2MeanReversion | `stopLossPercent` | `takeProfitPercent` |
+| PropSafeEMAPullback, EMATrendRetest | `atrStopMult` | `targetRR`; trailing uses `trailActivationR` / `trailDistanceR` |
+| DonchianBreakout | `atrStopMult` and native channel/re-entry rules | Contract target off; strategy-owned profit tiers can be selected |
+| TimeSeriesMomentum | `atrStopMult` | Contract target off; strategy-owned profit tiers can be selected |
+| OpeningRangeBreakout | `stopBufferPct` | `targetRR` |
+| NoWickImbalance | `stopLookbackBars` / `stopBufferAtr` | `targetRR` |
+| BreakRetest | `stopBufferAtrMultiplier` | `rewardRiskRatio` |
+| LiquiditySweep, SmartMoneySweep, OGZTPO | Native pattern/price-level geometry | Native pattern/price-level geometry; generic percentage seeds are not selectors |
+
+All sixteen strategy owners have their own profit-management controls. Existing
+`profitManagement.beScaleOut`, `breakEvenStop`, `tieredExit`, managed `trail`,
+`partialExit`, hold-time and native geometry leaves can be named explicitly when
+their owner supports them. Donchian's channel trail uses `trailChannelBars`;
+managed `trail.enabled` does not switch that separate mechanic. Removing an
+existing invalidation condition is explicit; invented condition names are
+rejected. Base controls shadowed by timeframe-specific settings are rejected,
+so a comparison cannot silently leave those frames unchanged.
+
+Mechanics retain their existing priority: contract take-profit comes before
+partial scale-out and tiers, and enabled `partialExit` takes precedence over
+`beScaleOut`. Select the complete intended combination yourself. The planner
+does not silently disable competing exits. The example disables the contract
+target and scale-out options explicitly for its tier comparison; it retains
+the strategy's existing stop, trailing and invalidation rules.
+
+The following are **not implemented alternatives** and cannot be advertised as
+working selections: ATR-multiple contract targets, session-boundary hold mode,
+switching a remainder trail after partial fill, and replacing a native stop or
+trail family with another family. Donchian/TSM family modes remain owned and
+enforced by their current native producers. Their existing geometry and profit
+controls are selectable; these gaps must be repaired at their owners before a
+future all-exit-type campaign can claim universal coverage. The planner rejects
+such unsupported requests and ineffective percentage seeds instead of substituting
+a different experiment. The older JavaScript Matrix structural exclusions and
+Parallel presets remain separate tools, not evidence of universal coverage.
+
+Inspect `policy.exitVariant`, `resolved`, `consumerEvidence.exitVariant`, the
+completed trade's `frozenExitPolicy` and the source/data hashes together. A
+recorded requested setting is compared with resolved configuration; direct
+frozen fields are checked when available. Derived geometry, volatility-adjusted
+distances and adapted tiers retain explicit verification limits. No completed
+trade means `no_trade_policy_evidence`, not successful behavioral verification.
+CSV comparisons name the strategy and variant and preserve its changes as JSON.
+Detailed implementation, replay and review receipts are in the
+[exit-selectability record](../ogz-meta/inbox/codex/2026-12-09/strategy-exit-selectability/README.md).
 
 ## Copyable explicit-value example
 
@@ -117,7 +213,7 @@ To compare other exact values, copy the plan and edit its arrays. A single value
 |---|---|
 | `--plan FILE` | Required JSON experiment plan |
 | `--data FILE` | Required raw native OHLCV JSON array |
-| `--gauntlet FILE` | Frozen single-strategy or competition policy, period and ticker plan; replaces `--plan` and `--data` |
+| `--gauntlet FILE` | Frozen single-strategy, competition or strategy-exit variants with period/ticker plan; replaces `--plan` and `--data` |
 | `--output DIR` | Required for execution; directory must be new |
 | `--workers N` | Concurrent isolated cells; default 1 |
 | `--fee-profile NAME` | Optional fee schedule for this experiment or gauntlet; omitted selection resolves to `zero` |
@@ -131,7 +227,7 @@ The required numeric experiment-plan keys are `baseProfile`, `identity`, `strate
 
 Use [gauntlet-example.json](gauntlet-example.json) as the complete plan template. It names one CandlePattern experiment and all seven native frames for TSLA and RIOT. Its paths are deliberately placeholders: replace them with your retained broker files. Its dates and parameter values are examples, not a recommended trading policy or a claim those periods are still unseen.
 
-The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. The planner never chooses or retunes a policy from the results, changes thresholds, or stops because a result loses money. The production selector still chooses among eligible strategy signals within each replay. Execution/admission failures stop advancement and remain in the receipts.
+The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. The planner never chooses or retunes a policy from the results, changes thresholds, or stops because a result loses money. The production selector still chooses among eligible strategy signals within each replay. Input/coverage rejection prevents execution. In the single-policy numeric and competition modes, an execution failure stops later phases and remains in the receipts. In `strategy_exits`, independent cases continue and every failure remains recorded; any failed case keeps the overall run failed.
 
 | Example stage | Native close availability, UTC | What stays fixed |
 |---|---|---|
@@ -144,7 +240,7 @@ Each ticker/window gets a fresh isolated account, fresh strategy state and empty
 
 The plan contains:
 
-- `schemaVersion: 1` and `experiment`: freeze one strategy and one value per numeric axis, or use the competition form below. A tuning grid is refused here. Run exploratory grids separately, then choose and freeze the policy before viewing holdout results.
+- `schemaVersion: 1` and `experiment`: numeric mode freezes one strategy and one value per axis; competition freezes one enabled-strategy policy. Numeric tuning grids are refused in this gauntlet. The `strategy_exits` form above instead declares multiple named variants, each independently frozen across every window/ticker; it does not shortlist candidates or tune them between phases.
 - `windows.baseline`, `windows.before`, and `windows.after`, each with `start` and `end` in `YYYY-MM-DD` UTC. Windows must be adjacent and nonoverlapping. Arbitrary lengths are accepted for focused checks; the receipt explicitly records `twoYearWindows: true` only when all three are two calendar years. A shorter check is not the six-year gauntlet.
 - `baselineSymbols` and `crossTickers`, nonempty arrays of distinct canonical symbols for the same broker/asset class.
 - `warmupBars`, an explicit number of preceding native bars **per timeframe**. The example requests 250. Warm-up rows populate history and indicators before the start; no entry, exit or strategy-decision cycle runs on those rows. Sequential strategy setups from before the start are therefore not reconstructed. This models fresh strategy startup with historical indicators, not continuous pre-start strategy operation.

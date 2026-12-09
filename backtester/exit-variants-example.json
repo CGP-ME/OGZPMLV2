@@ -1,0 +1,43 @@
+{
+  "mode": "strategy_exits",
+  "baseProfile": "paper",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": [
+      "TSLA"
+    ],
+    "candleTimeframe": "15m"
+  },
+  "variants": [
+    {
+      "strategy": "CandlePattern",
+      "name": "native",
+      "changes": {}
+    },
+    {
+      "strategy": "CandlePattern",
+      "name": "tiered-targets",
+      "changes": {
+        "tpMode": "off",
+        "profitManagement.tieredExit.enabled": true,
+        "partialExit.enabled": false,
+        "profitManagement.beScaleOut.enabled": false
+      }
+    },
+    {
+      "strategy": "TimeSeriesMomentum",
+      "name": "native",
+      "changes": {}
+    },
+    {
+      "strategy": "TimeSeriesMomentum",
+      "name": "scale-out",
+      "changes": {
+        "partialExit.enabled": false,
+        "profitManagement.beScaleOut.enabled": true
+      }
+    }
+  ]
+}

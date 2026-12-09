@@ -34,6 +34,15 @@ STOP_OWNERS = {
     'OpeningRangeBreakout': 'stopBufferPct',
 }
 
+# These strategies compute entry-relative target/trail geometry. Selecting the
+# generic percentage seed would leave the requested value unused by the signal.
+NATIVE_TARGET_OWNERS = {
+    'PropSafeEMAPullback': 'targetRR', 'EMATrendRetest': 'targetRR',
+    'OpeningRangeBreakout': 'targetRR', 'NoWickImbalance': 'targetRR',
+    'BreakRetest': 'rewardRiskRatio', 'LiquiditySweep': 'native wick/box levels',
+    'SmartMoneySweep': 'native sweep/volume-profile levels', 'OGZTPO': 'native TPO levels',
+}
+
 
 def failure(stage, detail, cause=None):
     """A rejected unit is data, never an alternative successful result."""
@@ -54,24 +63,96 @@ def finite(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool) and (isinstance(value, int) or math.isfinite(value))
 
 
+def selected_strategies(plan, cell):
+    if plan.get('mode') == 'competition':
+        return []
+    if plan.get('mode') == 'strategy_exits':
+        return [cell['strategy']]
+    return plan['strategies']
+
+
+def prepare_exit_variant(settings, cell):
+    """Apply explicit exit-only leaves to this strategy's disposable contract."""
+    strategy = cell['strategy']
+    contracts = settings['exitContracts']
+    if strategy == 'default' or strategy not in contracts:
+        return failure('plan', f'Unknown strategy exit owner: {strategy}')
+    allowed = {'stopLossPercent', 'atrStopMult', 'stopType', 'takeProfitPercent',
+        'tpMode', 'tpAtrMultiple', 'trailingStopPercent', 'trailingActivation',
+        'trailType', 'trailAtrMult', 'trailChannelBars', 'maxHoldMode',
+        'maxHoldTimeMinutes', 'partialExit', 'invalidationConditions',
+        'profitManagement', 'rsiExitLong', 'stopLookbackBars', 'stopBufferAtr',
+        'stopBufferAtrMultiplier', 'stopBufferPct', 'targetRR', 'rewardRiskRatio',
+        'trailActivationR', 'trailDistanceR'}
+    contract = contracts[strategy]
+    if settings['strategyBehavior']['atrContracts']['enabled']:
+        return failure('plan', 'Exit-only comparison requires the common ATR contract override disabled; strategy owners must remain effective')
+    for field, value in cell['changes'].items():
+        parts = field.split('.')
+        if (parts[0] not in allowed or any(not re.fullmatch(r'[A-Za-z][A-Za-z0-9]*', p) for p in parts)
+                or any(parts[0] in frame for frame in contract.get('timeframes', {}).values())):
+            return failure('plan', f'{strategy}.{field} is not an unshadowed strategy exit control')
+        owner = contract
+        for part in parts[:-1]:
+            if not isinstance(owner.get(part), dict):
+                return failure('plan', f'Unknown strategy exit control: {strategy}.{field}')
+            owner = owner[part]
+        if parts[-1] not in owner:
+            return failure('plan', f'Unknown strategy exit control: {strategy}.{field}')
+        old = owner[parts[-1]]
+        valid = ((finite(old) and finite(value)) or
+                 (type(value) is type(old) and not isinstance(value, (dict, int, float))))
+        if isinstance(old, bool):
+            valid = isinstance(value, bool)
+        if isinstance(value, list):
+            valid = field == 'invalidationConditions' and all(isinstance(v, str) and v in old for v in value) and len(set(value)) == len(value)
+        if not valid:
+            return failure('plan', f'{strategy}.{field} must retain its canonical leaf type and finite value')
+        if field == 'stopLossPercent' and STOP_OWNERS.get(strategy) != field:
+            return failure('plan', f'{strategy} derives its stop from its native setup; select its geometry input instead')
+        if field == 'takeProfitPercent' and strategy in NATIVE_TARGET_OWNERS:
+            return failure('plan', f'{strategy} derives its target from {NATIVE_TARGET_OWNERS[strategy]}; its percentage seed is not an effective target control')
+        if field in ('trailingStopPercent', 'trailingActivation') and strategy in ('PropSafeEMAPullback', 'EMATrendRetest'):
+            return failure('plan', f'{strategy} derives trailing geometry from trailDistanceR/trailActivationR')
+        if field in ('stopType', 'trailType') and value != old:
+            return failure('plan', f'{strategy}.{field} changes a native geometry family; that alternative needs producer support before selection')
+        if field == 'tpMode' and value not in ('off', 'percent'):
+            return failure('plan', 'ATR-multiple contract targets have no effective target producer; select an implemented target mechanic')
+        if field == 'maxHoldMode' and value not in ('off', 'minutes'):
+            return failure('plan', 'Session-boundary max hold is not implemented; use off or explicit minutes')
+        if field == 'partialExit.remainderTrail' and value != old:
+            return failure('plan', 'A partial-exit remainder trail switch has no confirmed fill consumer; select the strategy trail directly')
+        if strategy == 'DonchianBreakout' and field.startswith('profitManagement.trail.'):
+            return failure('plan', 'Donchian channel trailing is controlled by trailChannelBars; managed trail settings do not select that mechanic')
+        owner[parts[-1]] = copy.deepcopy(value)
+    return {'strategy': strategy, 'variant': cell['variant'], 'changes': copy.deepcopy(cell['changes'])}
+
+
 def prepare_settings(settings, plan, cell):
     """Change only a disposable settings copy, preserving current policy owners."""
     checked = plan_inputs(plan, settings)
     if rejected(checked):
         return checked
-    if plan.get('mode') == 'competition':
+    if plan.get('mode') in ('competition', 'strategy_exits'):
         result = copy.deepcopy(settings)
         profile = copy.deepcopy(settings['launchProfiles'][plan['baseProfile']])
         prior_filter = profile['strategies']['soloFilter']
+        variant = None
+        if plan.get('mode') == 'strategy_exits':
+            variant = prepare_exit_variant(result, cell)
+            if rejected(variant):
+                return variant
         profile['mode'] = 'backtest'
         profile['confirmLive'] = False
         profile['sessionRouter']['mode'] = 'static'
         profile['sessionRouter']['staticSession'] = plan['identity']['assetClass']
-        profile['strategies']['soloFilter'] = []
+        profile['strategies']['soloFilter'] = selected_strategies(plan, cell)
         result['launchProfiles']['matrix-replay'] = profile
         return result, {'baseProfile': plan['baseProfile'], 'replayProfile': 'matrix-replay',
-            'mode': 'competition', 'priorSoloFilter': prior_filter, 'soloFilter': [],
-            'policySemantics': 'all enabled strategies compete with their existing individual settings and regime boosts',
+            'mode': plan['mode'], 'priorSoloFilter': prior_filter, 'soloFilter': profile['strategies']['soloFilter'],
+            'exitVariant': variant,
+            'policySemantics': ('one strategy with explicitly selected exit controls; entry, sizing and other strategy settings unchanged'
+                if variant is not None else 'all enabled strategies compete with their existing individual settings and regime boosts'),
             'initialState': 'empty isolated account/learned stores; no live state imported',
             'transport': 'file candles, simulated execution, static dataset session, no network',
             'modelAvailability': 'external model services unavailable in offline sandbox; configured TrAI not disabled'}
@@ -145,6 +226,25 @@ def expand_grid(plan):
     """Stable, deduplicated Cartesian product; confidence is a 0..1 fraction."""
     if isinstance(plan, dict) and plan.get('mode') == 'competition':
         return [{'id': 'competition', 'mode': 'competition'}]
+    if isinstance(plan, dict) and plan.get('mode') == 'strategy_exits':
+        variants = plan.get('variants')
+        if not isinstance(variants, list) or not variants:
+            return failure('plan', 'strategy_exits requires explicit nonempty variants')
+        cells, names = [], set()
+        for variant in variants:
+            if (not isinstance(variant, dict) or set(variant) != {'strategy', 'name', 'changes'}
+                    or any(not isinstance(variant[k], str) or not re.fullmatch(r'[A-Za-z0-9_-]+', variant[k]) for k in ('strategy', 'name'))
+                    or not isinstance(variant['changes'], dict)
+                    or any(not isinstance(k, str) for k in variant['changes'])):
+                return failure('plan', 'Each variant requires strategy, name and explicit relative exit changes; {} retains the native policy')
+            key = (variant['strategy'], variant['name'])
+            if key in names:
+                return failure('plan', 'Variant names must be unique within each strategy')
+            names.add(key)
+            identity = json.dumps(variant, sort_keys=True, separators=(',', ':'))
+            cells.append({'id': hashlib.sha256(identity.encode()).hexdigest()[:16],
+                'strategy': variant['strategy'], 'variant': variant['name'], 'changes': copy.deepcopy(variant['changes'])})
+        return cells
     if not isinstance(plan, dict) or not {'confidence', 'atrMinPercent', 'stopLoss'} <= plan.keys() or not isinstance(plan['stopLoss'], dict) or 'values' not in plan['stopLoss']:
         return failure('plan', 'Grid requires confidence, atrMinPercent and stopLoss.values')
     axes = []
@@ -175,8 +275,11 @@ def expand_grid(plan):
 def plan_inputs(plan, settings):
     required = {'baseProfile', 'identity', 'strategies', 'confidence', 'atrMinPercent', 'stopLoss'}
     competition = isinstance(plan, dict) and plan.get('mode') == 'competition'
+    exit_variants = isinstance(plan, dict) and plan.get('mode') == 'strategy_exits'
     if competition:
         required = {'mode', 'baseProfile', 'identity'}
+    elif exit_variants:
+        required = {'mode', 'baseProfile', 'identity', 'variants'}
     if not isinstance(plan, dict) or not required <= plan.keys() or not set(plan) <= required | {'feeProfile'}:
         return failure('plan', f'Plan requires {sorted(required)}; feeProfile is optional')
     if not isinstance(settings, dict) or any(not isinstance(settings.get(k), dict) for k in ('launchProfiles', 'exitContracts', 'feeProfiles', 'filters', 'strategyBehavior', 'trai')):
@@ -185,12 +288,12 @@ def plan_inputs(plan, settings):
         return failure('settings', 'Settings require fee definitions, ATR policy and LLM variable name')
     if not isinstance(plan['baseProfile'], str) or plan['baseProfile'] not in settings['launchProfiles'] or not isinstance(settings['launchProfiles'][plan['baseProfile']], dict):
         return failure('plan', 'baseProfile must name an existing operational launch profile')
-    if not competition and (not isinstance(plan['strategies'], list) or any(not isinstance(s, str) for s in plan['strategies'])):
+    if not (competition or exit_variants) and (not isinstance(plan['strategies'], list) or any(not isinstance(s, str) for s in plan['strategies'])):
         return failure('plan', 'strategies must be an array of names')
     profile = settings['launchProfiles'][plan['baseProfile']]
     if any(not isinstance(profile.get(k), dict) for k in ('sessionRouter', 'confidence', 'strategies')):
         return failure('settings', 'Selected profile requires sessionRouter, confidence and strategies')
-    if competition and not isinstance(profile['strategies'].get('soloFilter'), list):
+    if (competition or exit_variants) and not isinstance(profile['strategies'].get('soloFilter'), list):
         return failure('settings', 'Competition profile requires explicit strategies.soloFilter')
     for strategy in plan.get('strategies', []):
         if strategy in settings['exitContracts']:
@@ -215,7 +318,7 @@ def plan_inputs(plan, settings):
     fee = settings['feeProfiles']['definitions'].get(plan['feeProfile'])
     if not isinstance(fee, dict) or not isinstance(fee.get('assetClasses'), list) or identity['assetClass'] not in fee['assetClasses']:
         return failure('plan', 'feeProfile must explicitly cover the selected asset class')
-    if competition:
+    if competition or exit_variants:
         return {'status': 'valid'}
     if not isinstance(plan['stopLoss'], dict) or set(plan['stopLoss']) != {'values', 'paths', 'unit'}:
         return failure('plan', 'stopLoss requires exactly values, paths, unit')
@@ -334,6 +437,53 @@ def consumer_evidence(report, plan, cell, resolved=None):
                 'observedTrades': len(trades), 'mismatches': [], 'strategies': {}}
     resolved = resolved or {}
     evidence['stopChecks'] = []
+    if plan.get('mode') == 'strategy_exits':
+        evidence['exitVariant'] = {'strategy': cell['strategy'], 'name': cell['variant'],
+            'requested': cell['changes'], 'resolved': {}, 'policyChecks': [],
+            'limits': ['Derived geometry and adapted profit tiers require behavior evidence; configuration agreement alone does not establish their effect.']}
+        for field, value in cell['changes'].items():
+            path = f"exitContracts.{cell['strategy']}.{field}"
+            observed = resolved.get(path)
+            evidence['exitVariant']['resolved'][field] = observed
+            if path not in resolved or observed != value:
+                evidence['mismatches'].append({'field': path, 'requested': value, 'observed': observed})
+        for trade in trades:
+            policy = trade['frozenExitPolicy']
+            if trade['strategyName'] != cell['strategy'] or policy.get('strategyName') != cell['strategy']:
+                evidence['mismatches'].append({'tradeId': trade.get('tradeId'), 'field': 'strategyName',
+                    'requested': cell['strategy'], 'observed': [trade['strategyName'], policy.get('strategyName')]})
+            for field, value in cell['changes'].items():
+                parts = field.split('.')
+                observed = policy if field.startswith('profitManagement.') else policy['contract']
+                for part in parts:
+                    observed = observed.get(part) if isinstance(observed, dict) else None
+                tiers = policy.get('profitManagement', {}).get('tieredExit', {}).get('tiers', [])
+                if field.startswith('profitManagement.tieredExit.profitTiers.'):
+                    tier = next((tier for tier in tiers if tier.get('name') == parts[-1]), {})
+                    observed = tier.get('baseTargetProfitMove')
+                elif field in ('profitManagement.tieredExit.tier1ExitFraction', 'profitManagement.tieredExit.tier2ExitFraction', 'profitManagement.tieredExit.tier3ExitFraction'):
+                    tier = next((tier for tier in tiers if tier.get('name') == parts[-1].replace('ExitFraction', '')), {})
+                    observed = tier.get('exitFraction')
+                check = {'tradeId': trade.get('tradeId'), 'policyHash': policy.get('policyHash'),
+                    'field': field, 'requested': value, 'observed': observed}
+                if field in ('stopLossPercent', 'takeProfitPercent'):
+                    adjustment = resolved[f"exitContracts.{cell['strategy']}"]['profitManagement']['contractVolatilityAdjustment']
+                    multiplier = adjustment['stopMultiplier' if field == 'stopLossPercent' else 'targetMultiplier']
+                    if field == 'takeProfitPercent' and policy['contract']['tpMode'] == 'off':
+                        check['status'] = 'inactive_target_mode_off'
+                    elif finite(observed) and any(math.isclose(observed, expected, rel_tol=1e-12, abs_tol=1e-12) for expected in (value, value * multiplier)):
+                        check['status'] = 'compatible_volatility_trigger_unverified'
+                    else:
+                        check['status'] = 'mismatch'
+                elif observed is None and field not in policy['contract']:
+                    check['status'] = 'derived_setting_effect_requires_behavior_evidence'
+                else:
+                    check['status'] = 'matches' if observed == value else 'mismatch'
+                evidence['exitVariant']['policyChecks'].append(check)
+                if check['status'] == 'mismatch':
+                    evidence['mismatches'].append(check)
+        evidence['policySemantics'] = 'One explicit strategy owner per variant; persisted contracts retain effective exits separately from requested settings'
+        return evidence
     for trade in trades:
         strategy = trade.get('strategyName')
         contract = (trade.get('frozenExitPolicy') or {}).get('contract', {})
@@ -362,8 +512,6 @@ def consumer_evidence(report, plan, cell, resolved=None):
                 # PolicyBuilder drops the contract adjustment and creation context.
                 # ATR-at-entry / fill price and later policy volatility are not
                 # necessarily the orchestrator's exact ATR/price trigger inputs.
-                def finite(value):
-                    return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
                 if (finite(base) and isinstance(adjustment, dict)
                         and finite(adjustment.get('threshold')) and finite(adjustment.get('stopMultiplier'))):
                     candidates = [base, base * adjustment['stopMultiplier']]
@@ -649,11 +797,15 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
     disabled: registered.filter(name => !active.includes(name))}}));
 """
     competition = plan.get('mode') == 'competition'
+    exit_variants = plan.get('mode') == 'strategy_exits'
     tracked_paths = ['confidence.minTradeConfidence', 'filters.atrEnabled', 'filters.atrMinPercent',
                      'strategyBehavior.emaCrossover', 'trai.enabled', 'features.enableLearning']
     if competition:
         tracked_paths += ['strategies', 'exitContracts', 'regimeBoosts', 'strategyBehavior',
                           'orchestrator', 'entryLogic', 'features', 'internals.decisionRecords.autopsyEnabled']
+    elif exit_variants:
+        tracked_paths += ['strategies', f"exitContracts.{cell['strategy']}"]
+        tracked_paths += [f"exitContracts.{cell['strategy']}.{field}" for field in cell['changes']]
     else:
         tracked_paths += plan['stopLoss']['paths']
         tracked_paths += [f'exitContracts.{s}.{k}' for s in plan['strategies'] for k in ('minConfidence', 'atrMinPercent')]
@@ -675,7 +827,7 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
     if not isinstance(resolved, dict) or not isinstance(resolved.get('resolved'), dict) or not isinstance(resolved.get('fingerprint'), str) or not isinstance(resolved.get('strategySelection'), dict):
         return failure('configuration_report', 'Probe requires resolved values, fingerprint and strategy selection')
     selection = resolved['strategySelection']
-    requested = [] if competition else plan['strategies']
+    requested = selected_strategies(plan, cell)
     if any(not isinstance(selection.get(k), list) or any(not isinstance(v, str) for v in selection[k]) for k in ('requested', 'active', 'inactive')) or selection['requested'] != requested or selection['inactive'] != [s for s in requested if s not in selection['active']]:
         return failure('configuration_report', 'Probe strategy selection is inconsistent')
     outcome.update(resolved)
@@ -919,15 +1071,20 @@ def execute_matrix(plan, candles, output, workers=1):
             if rejected(saved):
                 aggregate['publicationFailures'].append(saved)
             print(f"{aggregate['finishedCells']}/{len(cells)} {cell['id']} {result['status']} {result.get('failure') or ''}", flush=True)
-    fields = ['id', 'confidence', 'atrMinPercent', 'stopLoss', 'status', 'totalTrades', 'totalPnL', 'totalFeesPaid', 'maxDrawdownPercent', 'winRate', 'windowEndPositions', 'failure']
+    cell_fields = (['id', 'strategy', 'variant', 'changes'] if plan.get('mode') == 'strategy_exits'
+        else ['id', 'mode'] if plan.get('mode') == 'competition'
+        else ['id', 'confidence', 'atrMinPercent', 'stopLoss'])
+    economics = ['totalTrades', 'totalPnL', 'totalFeesPaid', 'maxDrawdownPercent', 'winRate']
+    fields = cell_fields + ['status'] + economics + ['windowEndPositions', 'failure']
     try:
         with (output / 'matrix.csv.tmp').open('w', newline='') as stream:
             writer = csv.DictWriter(stream, fieldnames=fields)
             writer.writeheader()
             for row in aggregate['results']:
                 summary = row['summary'] or {}
-                writer.writerow({**row['cell'], 'status': row['status'],
-                    **{k: summary.get(k) for k in fields[5:10]},
+                values = {key: (json.dumps(row['cell'][key], sort_keys=True) if key == 'changes' else row['cell'][key]) for key in cell_fields}
+                writer.writerow({**values, 'status': row['status'],
+                    **{k: summary.get(k) for k in economics},
                     'windowEndPositions': row['windowEndPositions'], 'failure': row['failure']})
         os.replace(output / 'matrix.csv.tmp', output / 'matrix.csv')
     except (OSError, UnicodeError, csv.Error) as error:
@@ -990,7 +1147,7 @@ def candle_interval(row, timeframe):
 
 
 def prepare_gauntlet(spec, settings, internals):
-    """Resolve one frozen parameter choice and the declared chronological checks."""
+    """Every declared strategy/exit variant receives every chronological check."""
     required = {'schemaVersion', 'experiment', 'windows', 'baselineSymbols', 'crossTickers', 'warmupBars', 'streams'}
     if not isinstance(spec, dict) or set(spec) != required or spec['schemaVersion'] != 1:
         return failure('gauntlet', f'Gauntlet keys must be exactly {sorted(required)}; schemaVersion is 1')
@@ -998,7 +1155,8 @@ def prepare_gauntlet(spec, settings, internals):
     cells = validate_plan(plan, settings)
     if rejected(cells):
         return cells
-    if len(cells) != 1 or (plan.get('mode') != 'competition' and len(plan['strategies']) != 1):
+    exit_variants = plan.get('mode') == 'strategy_exits'
+    if not exit_variants and (len(cells) != 1 or (plan.get('mode') != 'competition' and len(plan['strategies']) != 1)):
         return failure('gauntlet', 'Freeze one competition policy or one strategy/parameter choice before held-out evaluation')
     baseline, cross = spec['baselineSymbols'], spec['crossTickers']
     if (not isinstance(baseline, list) or not baseline or not isinstance(cross, list) or not cross
@@ -1040,26 +1198,33 @@ def prepare_gauntlet(spec, settings, internals):
     expected = {(symbol, frame) for symbol in baseline + cross for frame in frames}
     if len(set(stream_keys)) != len(stream_keys) or set(stream_keys) != expected:
         return failure('gauntlet', 'Native streams must exactly cover the selected tickers and configured observation frames; no aggregation or omitted frames')
-    policy = prepare_settings(settings, plan, cells[0])
-    if rejected(policy):
-        return policy
-    policy_hash = hashlib.sha256(json.dumps(policy[0], sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+    policies = {}
+    for cell in cells:
+        policy = prepare_settings(settings, plan, cell)
+        if rejected(policy):
+            return policy
+        policies[cell['id']] = hashlib.sha256(json.dumps(policy[0], sort_keys=True, separators=(',', ':')).encode()).hexdigest()
     cases = []
     for phase in ('baseline', 'before', 'after', 'cross_ticker'):
         for window_name in (('baseline', 'before', 'after') if phase == 'cross_ticker' else (phase,)):
             for symbol in (cross if phase == 'cross_ticker' else baseline):
-                case_id = f'{phase}-{window_name}-{symbol}'
-                cases.append({'id': case_id, 'phase': phase, 'windowName': window_name,
-                              'symbol': symbol, 'evaluationWindow': resolved[window_name]})
+                for cell in cells:
+                    case_id = f'{phase}-{window_name}-{symbol}'
+                    if exit_variants:
+                        case_id += f"-{cell['strategy']}-{cell['variant']}-{cell['id']}"
+                    cases.append({'id': case_id, 'phase': phase, 'windowName': window_name,
+                        'symbol': symbol, 'evaluationWindow': resolved[window_name],
+                        'cellId': cell['id'], 'policySha256': policies[cell['id']]})
     two_year_windows = all(utc_date(w['end']).year - utc_date(w['start']).year == 2
         and w['end'][5:] == w['start'][5:] for w in windows.values())
-    return {'cases': cases, 'cell': cells[0], 'policySha256': policy_hash,
+    return {'cases': cases, 'cells': cells, 'policies': policies,
+            **({'cell': cells[0], 'policySha256': policies[cells[0]['id']]} if not exit_variants else {}),
             'observationTimeframes': frames, 'entryTimeframes': settings['orchestrator']['entryTimeframes'],
             'workingHistoryCapacity': internals['candleStore']['maxCandles'],
             'twoYearWindows': two_year_windows,
             'holdoutStatus': 'operator-declared; software cannot certify these data were never previously inspected',
-            'experimentMode': 'competition' if plan.get('mode') == 'competition' else 'single_strategy',
-            'policySemantics': 'one frozen policy; separate fresh account per ticker/window; production strategy selection within each run, no parameter retuning'}
+            'experimentMode': plan['mode'] if plan.get('mode') in ('competition', 'strategy_exits') else 'single_strategy',
+            'policySemantics': 'each variant frozen across every window/ticker; separate fresh account per case; no winner shortlisting or automatic tuning'}
 
 
 def load_gauntlet_inputs(spec, prepared):
@@ -1127,7 +1292,8 @@ def gauntlet_case_input(spec, prepared, inputs, case):
     plan = copy.deepcopy(spec['experiment'])
     plan['identity']['tradingPair'] = case['symbol']
     plan['identity']['symbols'] = [case['symbol']]
-    return {'plan': plan, 'cell': prepared['cell'], 'streams': streams,
+    cell = next(cell for cell in prepared['cells'] if cell['id'] == case['cellId'])
+    return {'plan': plan, 'cell': cell, 'streams': streams,
             'evaluationWindow': case['evaluationWindow'], 'coverage': coverage}
 
 
@@ -1185,11 +1351,11 @@ def execute_gauntlet(spec, output, workers=1, dry_run=False):
         payload['sources'] = manifest
         expected = sum(len(stream['candles']) for stream in payload['streams'])
         result = dispatch_cell(payload, directory, expected)
-        if result.get('status') in ('complete', 'no_trades') and result.get('policy', {}).get('settingsSha256') != prepared['policySha256']:
+        if result.get('status') in ('complete', 'no_trades') and result.get('policy', {}).get('settingsSha256') != case['policySha256']:
             result.update(status='failed', failure='frozen_policy_changed')
         result['gauntletCase'] = case
         result['selectedCoverage'] = payload['coverage']
-        result['frozenPolicySha256'] = prepared['policySha256']
+        result['frozenPolicySha256'] = case['policySha256']
         saved = write_json(directory / 'result.json', result)
         return (saved, False) if rejected(saved) else (result, True)
 
@@ -1218,7 +1384,9 @@ def execute_gauntlet(spec, output, workers=1, dry_run=False):
                 if rejected(saved):
                     return saved
                 print(f"{len(aggregate['results'])}/{len(prepared['cases'])} {case['id']} {result['status']}", flush=True)
-        if any(row['status'] == 'failed' for row in aggregate['results']):
+        # Exit variants are independent experiments: retain a failed case and
+        # finish the declared schedule for every variant, without shortlisting.
+        if prepared['experimentMode'] != 'strategy_exits' and any(row['status'] == 'failed' for row in aggregate['results']):
             break
     aggregate['status'] = 'execution_complete' if len(aggregate['results']) == len(prepared['cases']) and all(
         row['status'] in ('complete', 'no_trades') for row in aggregate['results']) else 'failed'
@@ -1228,7 +1396,7 @@ def execute_gauntlet(spec, output, workers=1, dry_run=False):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--plan', type=Path, help='JSON confidence/ATR/stop-loss experiment plan')
+    parser.add_argument('--plan', type=Path, help='JSON numeric grid, competition or strategy exit-variant plan')
     parser.add_argument('--gauntlet', type=Path, help='Frozen strategy, three time windows and cross-ticker native-data plan')
     parser.add_argument('--data', type=Path, help='Raw historical REST OHLCV JSON array')
     parser.add_argument('--output', type=Path, help='New result directory (never overwrites a run)')

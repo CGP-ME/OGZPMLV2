@@ -229,6 +229,16 @@ documentation change performs no new replay, runtime activation or browser test.
 - **Evidence:** [Frozen-strategy gauntlet](../../2026-12-04/backtest-gauntlet/README.md),
   [enabled-strategy competition](../../2026-12-04/backtest-competition/README.md),
   and [explicit fee-option verification](../../2026-12-04/backtest-opt-in-fees/RESULTS.json).
+- **December 9 exit-selection extension:** Named variants identify one strategy's
+  requested exit settings, resolved configuration and the completed trade's frozen
+  policy. Direct matches, mismatches, derived geometry and absent trade evidence
+  are distinct. `tools/backtest-matrix.py` carries that identity through isolated
+  settings -> existing strategy/contract/policy/executor -> report and CSV. Each
+  variant receives every declared window and ticker; a failed case stays visible
+  while independent cases continue. [Selection, replay and scheduler receipts](../../2026-12-09/strategy-exit-selectability/README.md)
+  distinguish all-owner plan checks, controlled scheduling failures and completed
+  CandlePattern replays. These establish an operator CLI surface, not a dashboard
+  selector, live activation or a completed all-strategy exit campaign.
 - **Limit:** Completed short windows prove those mechanics. The full two-year,
   earlier-two-year, later-two-year and cross-ticker campaign remains unperformed
   in the linked evidence. Supplied history, genuinely withheld data, adequate

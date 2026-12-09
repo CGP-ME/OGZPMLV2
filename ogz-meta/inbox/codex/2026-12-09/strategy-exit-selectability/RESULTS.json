@@ -1,0 +1,750 @@
+{
+  "recordedAt": "2026-12-09T20:54:52.552656+00:00",
+  "source": {
+    "baseHead": "e2f2d07d846aa1a10757d0a45c8319840ba7ad66",
+    "branch": "codex/archive-legacy-env",
+    "reviewedTree": "aeb42ed38a0f468acb3ce3d8e57ad33ae8881d47",
+    "toolSha256": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+    "inheritedModifiedFiles": {
+      "CHANGELOG.md": "f48a885d7404c4bf6baf804d38061762d7544a2415d1625b3174ebfc526ced57",
+      "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+      "core/OrderExecutor.js": "30552dc41873527f38b5aa0e6f2346f3886e9b528e00b6ecab8afe75df93c66e",
+      "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+      "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    },
+    "inheritedAllUnchangedAtEvidencePublication": true,
+    "buildQualification": "Isolated replay source included inherited working changes. This delivery does not commit those changes or establish a clean checkout of HEAD alone as equivalent."
+  },
+  "input": {
+    "source": "tuning/alpaca-riot-15m-2y.json",
+    "sourceSha256": "129a985b4de1912ab3da22ed5ff70b3d7ba413e1117dded2cc013f81a2ae9c45",
+    "rowSelection": "last 4831 native rows; bounded mechanism probe, not a two-year gauntlet",
+    "selectedSha256": "0ef60aa8160a73f3e04775afd07a30e2395f4df489e69e3693457ee238fa9b11",
+    "first": 1760022900000,
+    "last": 1783021500000
+  },
+  "planner": {
+    "sourceSha256": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+    "strategyOwners": [
+      "EMASMACrossover",
+      "LiquiditySweep",
+      "BreakRetest",
+      "RSI",
+      "MADynamicSR",
+      "CandlePattern",
+      "MarketRegime",
+      "OGZTPO",
+      "OpeningRangeBreakout",
+      "SmartMoneySweep",
+      "DonchianBreakout",
+      "PropSafeEMAPullback",
+      "EMATrendRetest",
+      "RSI2MeanReversion",
+      "TimeSeriesMomentum",
+      "NoWickImbalance"
+    ],
+    "variantCount": 32,
+    "gauntletCases": 192,
+    "allVariantsReceiveFullGauntlet": true,
+    "entryAndOtherOwnersUnchanged": true,
+    "canonicalSettingsUnchanged": true,
+    "rejectedRequests": [
+      {
+        "strategy": "PropSafeEMAPullback",
+        "changes": "{'takeProfitPercent': 8}",
+        "reason": "PropSafeEMAPullback derives its target from targetRR; its percentage seed is not an effective target control"
+      },
+      {
+        "strategy": "EMATrendRetest",
+        "changes": "{'stopLossPercent': -0.5}",
+        "reason": "EMATrendRetest derives its stop from its native setup; select its geometry input instead"
+      },
+      {
+        "strategy": "EMATrendRetest",
+        "changes": "{'trailingStopPercent': 1}",
+        "reason": "EMATrendRetest derives trailing geometry from trailDistanceR/trailActivationR"
+      },
+      {
+        "strategy": "DonchianBreakout",
+        "changes": "{'profitManagement.trail.enabled': False}",
+        "reason": "Donchian channel trailing is controlled by trailChannelBars; managed trail settings do not select that mechanic"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'minConfidence': 0.01}",
+        "reason": "EMASMACrossover.minConfidence is not an unshadowed strategy exit control"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'profitManagement': {}}",
+        "reason": "EMASMACrossover.profitManagement must retain its canonical leaf type and finite value"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'tpMode': 'atrMultiple'}",
+        "reason": "ATR-multiple contract targets have no effective target producer; select an implemented target mechanic"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'maxHoldMode': 'session'}",
+        "reason": "Session-boundary max hold is not implemented; use off or explicit minutes"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'invalidationConditions': ['fictional_exit']}",
+        "reason": "EMASMACrossover.invalidationConditions must retain its canonical leaf type and finite value"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'profitManagement.beScaleOut.enabled': 'false'}",
+        "reason": "EMASMACrossover.profitManagement.beScaleOut.enabled must retain its canonical leaf type and finite value"
+      },
+      {
+        "strategy": "EMASMACrossover",
+        "changes": "{'takeProfitPercent': inf}",
+        "reason": "EMASMACrossover.takeProfitPercent must retain its canonical leaf type and finite value"
+      }
+    ],
+    "limits": [
+      "Plan and report-admission verification only; no historical simulation or profitability claim."
+    ]
+  },
+  "controlledDriver": {
+    "sourceSha256": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+    "csvPublication": [
+      {
+        "mode": "strategy_exits",
+        "rows": 2,
+        "published": true
+      },
+      {
+        "mode": "numeric",
+        "rows": 1,
+        "published": true
+      },
+      {
+        "mode": "competition",
+        "rows": 1,
+        "published": true
+      }
+    ],
+    "scheduledCases": 12,
+    "recordedCases": 12,
+    "intentionalWorkerFailures": 1,
+    "overallStatus": "failed",
+    "limits": [
+      "Controlled worker outcomes prove scheduling/publication only, not trading or historical data quality."
+    ]
+  },
+  "actualReplays": [
+    {
+      "variant": {
+        "id": "97e3d9f45cb0fec6",
+        "strategy": "CandlePattern",
+        "variant": "target-025-mechanism-probe",
+        "changes": {
+          "profitManagement.trail.enabled": false,
+          "profitManagement.beScaleOut.enabled": false,
+          "profitManagement.tieredExit.enabled": false,
+          "takeProfitPercent": 0.25
+        }
+      },
+      "status": "complete",
+      "runnerExitCode": 0,
+      "summary": {
+        "totalTrades": 891,
+        "totalExitEvents": 891,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 528,
+        "losers": 363,
+        "breakeven": 0,
+        "winRate": "59.3",
+        "startingBalance": 10000,
+        "finalBalance": 9838.017197500014,
+        "netPnlDollars": -161.9828024999855,
+        "netPnlPercent": "-1.62",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.2068968844697125,
+        "avgLoserDollars": -2.2017199931129303,
+        "avgWinnerPercent": "0.83",
+        "avgLoserPercent": "-1.50",
+        "maxDrawdownPercent": "2.03",
+        "maxDrawdownDollars": "202.77",
+        "profitFactor": "0.80",
+        "expectancy": "-0.18",
+        "maxLosingStreak": 7,
+        "maxWinningStreak": 16,
+        "bestTrade": {
+          "number": 382,
+          "strategy": "CandlePattern",
+          "pnl": "9.56"
+        },
+        "worstTrade": {
+          "number": 31,
+          "strategy": "CandlePattern",
+          "pnl": "-12.20"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 528,
+            "losses": 363,
+            "pnl": -161.9828024999855,
+            "count": 891
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 496,
+            "pnl": 505.05373750000825
+          },
+          "stop_loss": {
+            "count": 356,
+            "pnl": -793.7326574999937
+          },
+          "max_hold_winner": {
+            "count": 32,
+            "pnl": 132.18781750000053
+          },
+          "max_hold_loser": {
+            "count": 6,
+            "pnl": -5.359099999999875
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -0.13259999999996808
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -1.6198280249998587,
+        "totalPnL": -161.9828024999855,
+        "duration": "238.1s",
+        "candlesProcessed": 4831,
+        "candlesAttempted": 4831,
+        "candlesAccepted": 4831,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 891,
+        "completedPositions": 891,
+        "totals": {
+          "gross": -161.98280249998555,
+          "fees": 0.0,
+          "net": -161.98280249998555
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -161.98280249998513,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "strategySelection": {
+        "requested": [
+          "CandlePattern"
+        ],
+        "active": [
+          "CandlePattern"
+        ],
+        "inactive": [],
+        "registered": [
+          "CandlePattern"
+        ],
+        "disabled": []
+      },
+      "resolvedRequested": {
+        "profitManagement.trail.enabled": false,
+        "profitManagement.beScaleOut.enabled": false,
+        "profitManagement.tieredExit.enabled": false,
+        "takeProfitPercent": 0.25
+      },
+      "policyChecks": {
+        "count": 3564,
+        "statuses": {
+          "matches": 2673,
+          "compatible_volatility_trigger_unverified": 891
+        },
+        "mismatches": [],
+        "allRecordedTargetsEqualRequested": true,
+        "allRecordedOwnersMatch": true
+      },
+      "exampleTrades": [
+        {
+          "tradeNumber": 1,
+          "entryTime": "2025-10-10T13:45:00.000Z",
+          "exitTime": "2025-10-10T14:00:00.000Z",
+          "direction": "long",
+          "entryPrice": 23.781885,
+          "exitPrice": 23.8330775,
+          "entryOrderQuantity": 8,
+          "takeProfit": 0.25,
+          "exitReason": "take_profit",
+          "netPnlDollars": 0.4095400000000211,
+          "holdTimeMinutes": 15,
+          "strategyName": "CandlePattern",
+          "policyHash": "3f55547a4000e4fabde6a174fc8226ef9f84fe992f6685c22a3edee300d73271"
+        },
+        {
+          "tradeNumber": 2,
+          "entryTime": "2025-10-10T14:15:00.000Z",
+          "exitTime": "2025-10-10T14:30:00.000Z",
+          "direction": "short",
+          "entryPrice": 23.08845,
+          "exitPrice": 23.041515,
+          "entryOrderQuantity": 6,
+          "takeProfit": 0.25,
+          "exitReason": "take_profit",
+          "netPnlDollars": 0.28161000000000774,
+          "holdTimeMinutes": 15,
+          "strategyName": "CandlePattern",
+          "policyHash": "f6e2a5a6ed7b88e0b53f085bf3f8efc77e6a73f5034c8eb155e2bc214df3b6ac"
+        },
+        {
+          "tradeNumber": 3,
+          "entryTime": "2025-10-10T16:45:00.000Z",
+          "exitTime": "2025-10-10T17:00:00.000Z",
+          "direction": "short",
+          "entryPrice": 22.1889,
+          "exitPrice": 21.960974999999998,
+          "entryOrderQuantity": 8,
+          "takeProfit": 0.25,
+          "exitReason": "take_profit",
+          "netPnlDollars": 1.8234000000000208,
+          "holdTimeMinutes": 15,
+          "strategyName": "CandlePattern",
+          "policyHash": "f7a22ec87ec823402aed9fe705d5229ba8e5724f048f70e7aeb3c4d691a58a5d"
+        }
+      ],
+      "configurationFingerprint": "03c006ab0d05319dc09b5c61ae38d5f6188f186cf448593edaa7ddb5d2d0aea2",
+      "experimentPolicy": {
+        "baseProfile": "backtest-all",
+        "replayProfile": "matrix-replay",
+        "mode": "strategy_exits",
+        "priorSoloFilter": [],
+        "soloFilter": [
+          "CandlePattern"
+        ],
+        "exitVariant": {
+          "strategy": "CandlePattern",
+          "variant": "target-025-mechanism-probe",
+          "changes": {
+            "profitManagement.trail.enabled": false,
+            "profitManagement.beScaleOut.enabled": false,
+            "profitManagement.tieredExit.enabled": false,
+            "takeProfitPercent": 0.25
+          }
+        },
+        "policySemantics": "one strategy with explicitly selected exit controls; entry, sizing and other strategy settings unchanged",
+        "initialState": "empty isolated account/learned stores; no live state imported",
+        "transport": "file candles, simulated execution, static dataset session, no network",
+        "modelAvailability": "external model services unavailable in offline sandbox; configured TrAI not disabled",
+        "settingsSha256": "7d36fc3785357ae9b3553dbdccb1d69a2232be32051ff5b959444ab647eb9937",
+        "credentialInputs": "inert offline constructor tokens; no real credentials or service responses"
+      },
+      "rawResultFile": "private/replay-riot-025-result.json",
+      "rawResultSha256": "0a943477d0193b3b678f9782a1290152e8f285d41a8ca6a14c3a8347dd1ff80d",
+      "reportSha256": "45a483ad873fb1ea4cb82e52471000e4cc82681ce998aebe2ceb8844b167c9bd",
+      "toolSourceSha256": null,
+      "sourceQualification": "Early fixture omitted tool hash; live source remained on the same HEAD and preserved inherited dependencies. Later corrections affected schedule/publication only; this run is supporting mechanism evidence, not independently pinned candidate acceptance."
+    },
+    {
+      "variant": {
+        "id": "fe7ca255fc0603a4",
+        "strategy": "CandlePattern",
+        "variant": "target-150-mechanism-probe",
+        "changes": {
+          "profitManagement.trail.enabled": false,
+          "profitManagement.beScaleOut.enabled": false,
+          "profitManagement.tieredExit.enabled": false,
+          "takeProfitPercent": 1.5
+        }
+      },
+      "status": "complete",
+      "runnerExitCode": 0,
+      "summary": {
+        "totalTrades": 612,
+        "totalExitEvents": 612,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 248,
+        "losers": 364,
+        "breakeven": 0,
+        "winRate": "40.5",
+        "startingBalance": 10000,
+        "finalBalance": 9880.63794750001,
+        "netPnlDollars": -119.36205249999,
+        "netPnlPercent": "-1.19",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 2.7680348185484007,
+        "avgLoserDollars": -2.213831559065917,
+        "avgWinnerPercent": "1.88",
+        "avgLoserPercent": "-1.52",
+        "maxDrawdownPercent": "1.53",
+        "maxDrawdownDollars": "153.05",
+        "profitFactor": "0.85",
+        "expectancy": "-0.20",
+        "maxLosingStreak": 12,
+        "maxWinningStreak": 9,
+        "bestTrade": {
+          "number": 428,
+          "strategy": "CandlePattern",
+          "pnl": "10.70"
+        },
+        "worstTrade": {
+          "number": 95,
+          "strategy": "CandlePattern",
+          "pnl": "-9.94"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 248,
+            "losses": 364,
+            "pnl": -119.36205249999,
+            "count": 612
+          }
+        },
+        "exitStats": {
+          "stop_loss": {
+            "count": 347,
+            "pnl": -796.025679999994
+          },
+          "take_profit": {
+            "count": 162,
+            "pnl": 456.7574825000024
+          },
+          "max_hold_loser": {
+            "count": 15,
+            "pnl": -9.63475749999975
+          },
+          "max_hold_winner": {
+            "count": 87,
+            "pnl": 229.6735025000016
+          },
+          "BACKTEST_END_CLOSE": {
+            "count": 1,
+            "pnl": -0.13259999999996808
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -1.1936205249998944,
+        "totalPnL": -119.36205249999,
+        "duration": "195.3s",
+        "candlesProcessed": 4831,
+        "candlesAttempted": 4831,
+        "candlesAccepted": 4831,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 612,
+        "completedPositions": 612,
+        "totals": {
+          "gross": -119.36205249999006,
+          "fees": 0.0,
+          "net": -119.36205249999006
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -119.36205249999011,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "strategySelection": {
+        "requested": [
+          "CandlePattern"
+        ],
+        "active": [
+          "CandlePattern"
+        ],
+        "inactive": [],
+        "registered": [
+          "CandlePattern"
+        ],
+        "disabled": []
+      },
+      "resolvedRequested": {
+        "profitManagement.trail.enabled": false,
+        "profitManagement.beScaleOut.enabled": false,
+        "profitManagement.tieredExit.enabled": false,
+        "takeProfitPercent": 1.5
+      },
+      "policyChecks": {
+        "count": 2448,
+        "statuses": {
+          "matches": 1836,
+          "compatible_volatility_trigger_unverified": 612
+        },
+        "mismatches": [],
+        "allRecordedTargetsEqualRequested": true,
+        "allRecordedOwnersMatch": true
+      },
+      "exampleTrades": [
+        {
+          "tradeNumber": 1,
+          "entryTime": "2025-10-10T13:45:00.000Z",
+          "exitTime": "2025-10-10T14:15:00.000Z",
+          "direction": "long",
+          "entryPrice": 23.781885,
+          "exitPrice": 23.08845,
+          "entryOrderQuantity": 8,
+          "takeProfit": 1.5,
+          "exitReason": "stop_loss",
+          "netPnlDollars": -5.547479999999979,
+          "holdTimeMinutes": 30,
+          "strategyName": "CandlePattern",
+          "policyHash": "dce4bbd2f33f17e9fcbd3d918868bfe1e2965bf15fb3cdaf1d49b8dd375228a7"
+        },
+        {
+          "tradeNumber": 2,
+          "entryTime": "2025-10-10T16:45:00.000Z",
+          "exitTime": "2025-10-10T17:15:00.000Z",
+          "direction": "short",
+          "entryPrice": 22.1889,
+          "exitPrice": 21.720855,
+          "entryOrderQuantity": 8,
+          "takeProfit": 1.5,
+          "exitReason": "take_profit",
+          "netPnlDollars": 3.7443600000000004,
+          "holdTimeMinutes": 30,
+          "strategyName": "CandlePattern",
+          "policyHash": "f78a20c41533c007e05d2bfb94f03d3dae475451a0418f4cb30afbabf7dc45ee"
+        },
+        {
+          "tradeNumber": 3,
+          "entryTime": "2025-10-10T19:00:00.000Z",
+          "exitTime": "2025-10-10T19:15:00.000Z",
+          "direction": "long",
+          "entryPrice": 21.4757325,
+          "exitPrice": 21.2543675,
+          "entryOrderQuantity": 6,
+          "takeProfit": 1.5,
+          "exitReason": "stop_loss",
+          "netPnlDollars": -1.3281899999999924,
+          "holdTimeMinutes": 15,
+          "strategyName": "CandlePattern",
+          "policyHash": "ece384d6645eaa29e23474b14c3c5f2dc93928ea51099c01633bf8a0d5d2876d"
+        }
+      ],
+      "configurationFingerprint": "a7e226004b3888efd3ee46908d6a30dbae6a051df81d005a5c361ee16092716d",
+      "experimentPolicy": {
+        "baseProfile": "backtest-all",
+        "replayProfile": "matrix-replay",
+        "mode": "strategy_exits",
+        "priorSoloFilter": [],
+        "soloFilter": [
+          "CandlePattern"
+        ],
+        "exitVariant": {
+          "strategy": "CandlePattern",
+          "variant": "target-150-mechanism-probe",
+          "changes": {
+            "profitManagement.trail.enabled": false,
+            "profitManagement.beScaleOut.enabled": false,
+            "profitManagement.tieredExit.enabled": false,
+            "takeProfitPercent": 1.5
+          }
+        },
+        "policySemantics": "one strategy with explicitly selected exit controls; entry, sizing and other strategy settings unchanged",
+        "initialState": "empty isolated account/learned stores; no live state imported",
+        "transport": "file candles, simulated execution, static dataset session, no network",
+        "modelAvailability": "external model services unavailable in offline sandbox; configured TrAI not disabled",
+        "settingsSha256": "d663045e16fb13aedc1cf9077074439dc959ed129dfac42a686d6487b595da9a",
+        "credentialInputs": "inert offline constructor tokens; no real credentials or service responses"
+      },
+      "rawResultFile": "private/replay-riot-150-result.json",
+      "rawResultSha256": "79fea97be4e38515b25bb900f15cd5a41e2919a8218af846c0f36313258f7ea1",
+      "reportSha256": "b5a1749d253ee88a20e3f6a02f45e5cf61f7e98f0db9d13b78aa002ad5251769",
+      "toolSourceSha256": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+      "sourceQualification": "Final reviewed tool hash recorded by fixture"
+    }
+  ],
+  "comparison": {
+    "sameFirstEntry": true,
+    "firstExitDiffers": true,
+    "onlyBetweenVariantSetting": "CandlePattern.takeProfitPercent: 0.25 vs 1.5",
+    "explicitSharedExperimentSettings": {
+      "profitManagement.trail.enabled": false,
+      "profitManagement.beScaleOut.enabled": false,
+      "profitManagement.tieredExit.enabled": false
+    }
+  },
+  "earlierAttempt": {
+    "symbol": "TSLA",
+    "candles": 4831,
+    "completedTrades": 0,
+    "status": "no_trades",
+    "why": "Observed stock_share_range_impossible:min=2:max=0; same profile retained and lower-priced RIOT selected",
+    "interpretation": "No exit proof; retained privately, not counted as a successful mechanic check"
+  },
+  "review": {
+    "reviewer": "Independent fully aligned Astra",
+    "mercury": "Not called under Treys existing clean-Astra exception",
+    "initialFindings": 3,
+    "sourceFindingsResolved": 3,
+    "evidenceReview": "Complete for supplied artifacts and revised documentation; no unresolved actionable findings within scope",
+    "independentChecks": {
+      "recordedExitRows": 1503,
+      "targetExitsAtOrBeyondFrozenThresholdBeforeSlippage": 658,
+      "allExitFillsMatchConfiguredSlippage": true,
+      "noOwnerMismatch": true,
+      "noAccountReconciliationMismatch": true,
+      "noOverlappingPositions": true,
+      "workerSettingsHashesIndependentlyReconstructed": true
+    },
+    "cliSupplement": "Independent artifact check complete; all 72 trade rows, worker handoff, input/source hashes, accounts and JSON/CSV publication support the bounded claim; no actionable mismatch"
+  },
+  "limits": [
+    "Only CandlePattern received historical trading proof in this task; all-16-owner coverage is planner/configuration evidence.",
+    "The 12-case failure drill used controlled worker outcomes and sparse synthetic input, not a trading gauntlet.",
+    "No full two-year/before/after/cross-ticker performance campaign, profitability selection, live fill proof or paper-runtime activation.",
+    "Single native 15m stream for historical probes; absent higher frames remain unavailable. Offline external TRAI services are unavailable.",
+    "Fees omitted explicitly by the current default profile; existing simulation slippage retained. Both samples lost money.",
+    "Frozen-field agreement alone does not prove a derived geometry, adapted-tier or volatility trigger.",
+    "Unsupported native family replacement, ATR-multiple targets, session-boundary holds and remainder-trail switching remain outside the selection surface.",
+    "Each historical run logged 4817 offline TRAI cycle errors, plus initialization failures, 82 feature-vector-unavailable and 82 pattern-feature-unavailable messages. Empty configuration warnings and zero executor errors do not mean every subsystem was available."
+  ],
+  "actualCliHandoff": {
+    "status": "complete",
+    "command": "python3 tools/backtest-matrix.py --plan <packet>/fixtures/replay-plan.json --data <packet>/private/cli-candles.json --output <packet>/private/cli-smoke --workers 2",
+    "processExitCode": 0,
+    "dataSelection": "first 256 rows of the same 4831-row native RIOT slice",
+    "sourceManifestSha256": "c0fa81b1d5cab1635621a0250760db2fbc6cfc05a0d91a9d82f63a3904014ac6",
+    "sourceCount": 854,
+    "toolSha256": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+    "dataSha256": "c8ef9e2b788ac366aa290549bdb47fa9b8104e71b1e7ab7711bd4b7b6510151c",
+    "matrixJsonSha256": "5698f8a0d62b4700e3109a8cd6bdbf3806e0bae2203100b3fb80999aa7ad87f6",
+    "matrixCsvSha256": "7940a6f1063f6038ac4b8cc6bcc63d40c21c1ff886f3d9e8aa1ce35812b616ce",
+    "expectedCells": 2,
+    "finishedCells": 2,
+    "failedCells": 0,
+    "publicationFailures": [],
+    "cells": [
+      {
+        "variant": {
+          "id": "97e3d9f45cb0fec6",
+          "strategy": "CandlePattern",
+          "variant": "target-025-mechanism-probe",
+          "changes": {
+            "profitManagement.trail.enabled": false,
+            "profitManagement.beScaleOut.enabled": false,
+            "profitManagement.tieredExit.enabled": false,
+            "takeProfitPercent": 0.25
+          }
+        },
+        "status": "complete",
+        "candles": 256,
+        "completedPositions": 39,
+        "netPnl": -18.33929749999939,
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 39,
+          "completedPositions": 39,
+          "totals": {
+            "gross": -18.33929749999939,
+            "fees": 0.0,
+            "net": -18.33929749999939
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -18.33929749999939,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "consumerMismatches": [],
+        "rawResultSha256": "1d6720e521712757efb214db7ece673c128ff5ab2589028a911fbee11f08cf28",
+        "reportSha256": "19ae904a553fcc3a80553f3bb81f1e25de41a6a82307a734e50369fb006c4db6",
+        "csvRow": {
+          "id": "97e3d9f45cb0fec6",
+          "strategy": "CandlePattern",
+          "variant": "target-025-mechanism-probe",
+          "changes": "{\"profitManagement.beScaleOut.enabled\": false, \"profitManagement.tieredExit.enabled\": false, \"profitManagement.trail.enabled\": false, \"takeProfitPercent\": 0.25}",
+          "status": "complete",
+          "totalTrades": "39",
+          "totalPnL": "-18.33929749999939",
+          "totalFeesPaid": "0",
+          "maxDrawdownPercent": "0.34",
+          "winRate": "51.3",
+          "windowEndPositions": "0",
+          "failure": ""
+        }
+      },
+      {
+        "variant": {
+          "id": "fe7ca255fc0603a4",
+          "strategy": "CandlePattern",
+          "variant": "target-150-mechanism-probe",
+          "changes": {
+            "profitManagement.trail.enabled": false,
+            "profitManagement.beScaleOut.enabled": false,
+            "profitManagement.tieredExit.enabled": false,
+            "takeProfitPercent": 1.5
+          }
+        },
+        "status": "complete",
+        "candles": 256,
+        "completedPositions": 33,
+        "netPnl": -3.0744749999994845,
+        "accounting": {
+          "status": "reconciled",
+          "exitRows": 33,
+          "completedPositions": 33,
+          "totals": {
+            "gross": -3.0744749999994845,
+            "fees": 0.0,
+            "net": -3.0744749999994845
+          },
+          "executionAccount": {
+            "owner": "StateManager",
+            "initialBalance": 10000,
+            "realizedPnL": -3.0744749999995236,
+            "openPositions": 0
+          },
+          "mismatches": []
+        },
+        "consumerMismatches": [],
+        "rawResultSha256": "d3fea9867d68799a157a488b2dc778344d7c65cca9c990c952ddc25181822fd1",
+        "reportSha256": "f2f58885957e29561c9b51c19e28bab65eef511511c58902a34981698bfe407a",
+        "csvRow": {
+          "id": "fe7ca255fc0603a4",
+          "strategy": "CandlePattern",
+          "variant": "target-150-mechanism-probe",
+          "changes": "{\"profitManagement.beScaleOut.enabled\": false, \"profitManagement.tieredExit.enabled\": false, \"profitManagement.trail.enabled\": false, \"takeProfitPercent\": 1.5}",
+          "status": "complete",
+          "totalTrades": "33",
+          "totalPnL": "-3.0744749999994845",
+          "totalFeesPaid": "0",
+          "maxDrawdownPercent": "0.22",
+          "winRate": "36.4",
+          "windowEndPositions": "0",
+          "failure": ""
+        }
+      }
+    ],
+    "scope": "Actual command -> dispatch_cell -> helper isolation -> production run_cell -> captured receipts -> JSON and CSV. Short single-file comparison, not a multi-frame gauntlet."
+  }
+}
