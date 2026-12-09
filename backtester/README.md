@@ -23,20 +23,37 @@ For the whole trading-pipeline walk, retain the five-asset/seven-frame dataset. 
 
 ### Planned strategy-by-exit comparison — December 9 operator direction
 
-Trey directed leaving the upside tie-break open while exit choices are evaluated
-through backtesting. For each strategy, keep its entry rules and other controls
-fixed, compare supported exit types/settings on the same historical inputs, then
-freeze a candidate for the existing earlier/later and cross-ticker gauntlet. The
-intended result is an evidence-supported, visible, customer-adjustable default
-for that strategy. The comparison metric and candidate defaults have not been
-chosen; no matrix was launched or live setting changed by this decision.
+Trey clarified that **every strategy and every exit variant must receive the
+full gauntlet**. The unit is one strategy plus one exit configuration, held fixed
+through the two-year baseline, two earlier years, two later years and cross-ticker
+checks. Repeat that complete sequence for every variant of every strategy. Do
+not shortlist variants on the baseline and run only finalists through the rest.
+
+Each row exercises that strategy's complete path, with its own entry and exit
+rules and the recorded sizing configuration.
+Once the orchestrator assigns a trade, the selected strategy owns it through
+final closure, including any partial exit, break-even or trailing behavior it
+defines. The experiment must not introduce shared exit rules, transfer an open
+trade to another strategy, or let a common exit policy replace its owner's rules.
+Hold entry rules and other controls fixed within each strategy's exit comparison;
+actual entry opportunities can change when different exits release the asset at
+different times under the existing one-trade-per-asset rule.
+
+Compare the complete results within each strategy to select that strategy's own
+visible, customer-adjustable recommended default. The comparison metric and
+defaults are not chosen here. Periods inspected to select a default are selection
+evidence; do not relabel them untouched validation of that selected default.
+No matrix was launched, strategy independence newly proved, or live setting
+changed by this documentation correction. The upside tie-break remains open.
 
 This is a planned experiment, not a claim that every exit type already has a
 matrix control. The Python grid currently exposes confidence/ATR/stop axes;
 Matrix's exit phase excludes structural-exit strategies; Parallel provides
-strategy-owned exit-geometry presets. Before launching the broader comparison,
-verify each variant reaches the production strategy/exit owner and that the
-recorded policy matches the requested case. Keep that proof and the exact
+strategy-owned exit-geometry presets. Those current limits do not reduce the
+requested all-strategy/all-exit coverage. Inventory missing controls explicitly
+and address them at the relevant owners before claiming that coverage. Verify
+each variant reaches its production strategy/exit owner and that the recorded
+policy matches the requested case. Keep that proof and the exact
 source/data/configuration with the results. No separate exit engine or ML exit
 controller is part of this direction. [Decision and current limitations](../ogz-meta/inbox/codex/2026-12-09/stop3-winner-selection/README.md).
 

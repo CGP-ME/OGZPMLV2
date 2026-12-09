@@ -116,23 +116,35 @@ trade or adding scaffolding for it. The resulting scope is:
   does not define a common confirmation metric, approve an arbitrary substitute,
   or establish that the higher-timeframe comparison already works.
 
-Trey then specified the future experiment: run a matrix for each strategy across
-different exit types, inspect their performance, and use the supported result as
-that strategy's recommended default. The documented plan is now linked from
-`backtester/README.md`. Entries and other controls stay fixed during each exit
-comparison; candidate defaults are then frozen for the earlier/later and
-cross-ticker checks already requested by Trey. Recommended defaults remain
-visible and customer-adjustable. No exit variant, optimization metric, winning
-configuration or live default was chosen here.
+Trey then specified the future experiment and corrected the first recorded
+interpretation: **every strategy times every exit variant gets the full
+gauntlet**, not a baseline shortlist followed by holdouts for only finalists.
+Each strategy/exit configuration remains fixed through the two-year baseline,
+two earlier years, two later years and cross-ticker checks. Compare complete
+results within each strategy to select its own recommended default. The full
+plan is linked from `backtester/README.md`.
+
+The pipelines remain independent: after the orchestrator assigns a trade, that
+strategy owns the position and its entry/exit behavior through final closure. The
+experiment must not introduce shared exits/rules or hand the position to another
+strategy. Entry rules and other controls stay fixed within each strategy's exit
+comparison; the actual entry opportunities may differ as exits release an asset
+at different times. Recommended defaults remain visible and customer-adjustable.
+No exit variant, optimization metric, winning configuration or live default was
+chosen here. This correction is not proof that every existing pipeline already
+satisfies that independence. Periods used to select defaults must not subsequently
+be described as untouched validation of those selected defaults.
 
 Current tooling has narrower controls than an all-exit-types matrix:
 `tools/backtest-matrix.py` exposes confidence/ATR/stop axes; Matrix's exit phase
 skips strategies whose structural exits would ignore those controls; Parallel
 has strategy-owned exit-geometry presets. These are inspected source boundaries,
-not a fresh run proving all exit modes for every strategy. The experiment must
-first establish that each requested variant reaches its real strategy/exit
-owner and is reflected in the recorded policy. This is a named future capability
-check, not authorization to add an independent exit engine.
+not a fresh run proving all exit modes for every strategy. They do not narrow
+Trey's requested coverage: missing controls must remain explicit work, rather
+than silently omitting strategies or exit variants. The experiment must first
+establish that each requested variant reaches its real strategy/exit owner and
+is reflected in the recorded policy. This is a named future capability check,
+not authorization to add a separate exit engine or shared exit rules.
 
 This supersedes the combined policy question; it is not acceptance of its
 proposed missing-evidence treatment. The existing candidate-order behavior
