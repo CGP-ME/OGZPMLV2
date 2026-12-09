@@ -1,0 +1,1037 @@
+{
+  "baseCommit": "63b104f4f14bd8d7fddc93d0db2a9acf38cea46a",
+  "rejectedTree": "57d4b2717f76fde997c4b589262b8c179240d79a",
+  "reviewedTree": "342615afdf0ba1cf8dddfdd8cdba4f616d3c772d",
+  "baseline": {
+    "phase": "before",
+    "source": {
+      "run-empire-v2.js": "a99c5ba6640289995c8a5d6a3baf526381095a89a08b36d94ff7fdb4135a70ab",
+      "core/CandleStore.js": "5527a70138fbe08c9327ea82f2aefffc492f337ad9a2b67b4a41617faf00476f",
+      "core/CandleProcessor.js": "e36586b016e7b06e1f74c0a4bd2d785d6def800e3390ae538cbaa8cd44c4a664",
+      "core/indicators/IndicatorEngine.js": "8bb8bd856fb96ea87bf3f0b350d2803c4d9db815d13870c1823b9c47418ed340"
+    },
+    "results": [
+      {
+        "name": "cold",
+        "rows": 250,
+        "natives": 0,
+        "elapsedMs": 644.635854,
+        "callbackDelayMs": 646.822311,
+        "work": {
+          "indicatorApplications": 500,
+          "indicatorReplays": 0,
+          "retentionSelections": 250
+        },
+        "newRows": 250,
+        "outputHashes": {
+          "working": "51649dcf7b7aef2f70c80c39563f3a7fefaba4eb86ea0da421da5c7a282da0b1",
+          "retained": "6930e034c3dbf1bcd8ff7bfa47cf34130628bdcf5c20dba447d02e81019737ec",
+          "frame": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "root": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "render": "e124cd91bc38bde041ba402a4776de4ef138186158d31345ad4572d2f45c3ea6",
+          "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "maSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+          "volumeProfile": "9c6d8fb7fb88c208d692eaacde4939c16a9c371fc5b727628fc05615b253110b",
+          "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "rootMaSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+          "rootVolumeProfile": "9c6d8fb7fb88c208d692eaacde4939c16a9c371fc5b727628fc05615b253110b",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ec3319942217fed7e82460c00248ec87fc5f7bd4494d655467f5ef8e0c6a29e8",
+          "mtfIndicators": "614478ce9b1b05287e75351cd807c5a208dbdf3aee37e0efdfaf58b33be9e011"
+        },
+        "subsequentHashes": [
+          {
+            "working": "353e6b2589697769adfad6fdf4ad0d13d8c4f6bb45e023c857cd9422d3608b3d",
+            "retained": "ee5143b9d516f5548c82f48a4c18fdd31a0cb36d50489bc65cee2967b8402d45",
+            "frame": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "root": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "render": "36306e17d7bb225497a1d1597a3210cf080e65a3c61236536602ab355733e561",
+            "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "maSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "rootMaSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "060d9a105c21936bfb9de3bfd91cb3024ef81a015ecccee12446af335370c90e",
+            "mtfIndicators": "6e355a747c363b6593edb9e2aa0f04690689d43459a0c9b2add34e7729cc71c4"
+          },
+          {
+            "working": "5f5ba248257386036f52d1a7d5687bf1c1dddcfc76628e2d5f29955ae5f152d5",
+            "retained": "50eb6e6044c561387f3826e6dfb0ceab9170b1c61f4e046eb25f9b212d274d77",
+            "frame": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "root": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "render": "96f25e609e6a2897d889e14ea3ca643a469397151306d016e39e2d0b8649844f",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "9628ab32da60e2069e794d821d2564c8d024e98eb22c2daa86ff954d3c778035",
+            "mtfIndicators": "d55cb166613969ba508a0642d3bf3b95f6fd260bb68025b4b0aecbf996fce8ed"
+          },
+          {
+            "working": "c7c7fb4f2fe344f66317b0c1e1127053a743279f13cf7fb6807ed40e31beafc2",
+            "retained": "87f5bb0e99d6f32aad7695a3dfa0ec886a82aab5a93e33d41a6fb9cf75c7ca9f",
+            "frame": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "root": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "render": "c2cf4c5231dedbb8c2455f99f047e12be6039bd54ecc8988851e7ee58ca45242",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "603495834505d249ff847e1ed8b0238c7fb296651783b9750d943f1e9d43907e",
+            "mtfIndicators": "5ce2265d00f7e2ef13dfaf9a3d8813210561f0ec7c20934ea321ac380d20fb0b"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "two_native_then_history",
+        "rows": 250,
+        "natives": 2,
+        "elapsedMs": 28822.790856,
+        "callbackDelayMs": 28825.712727000002,
+        "work": {
+          "indicatorApplications": 62746,
+          "indicatorReplays": 496,
+          "retentionSelections": 250
+        },
+        "newRows": 248,
+        "outputHashes": {
+          "working": "51649dcf7b7aef2f70c80c39563f3a7fefaba4eb86ea0da421da5c7a282da0b1",
+          "retained": "6930e034c3dbf1bcd8ff7bfa47cf34130628bdcf5c20dba447d02e81019737ec",
+          "frame": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "root": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "render": "e124cd91bc38bde041ba402a4776de4ef138186158d31345ad4572d2f45c3ea6",
+          "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "maSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+          "volumeProfile": "e48e21b39877d305bd291ce9cf2b3807bb9cc579decb877eef604eb3548cb3c9",
+          "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "rootMaSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+          "rootVolumeProfile": "e48e21b39877d305bd291ce9cf2b3807bb9cc579decb877eef604eb3548cb3c9",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ec3319942217fed7e82460c00248ec87fc5f7bd4494d655467f5ef8e0c6a29e8",
+          "mtfIndicators": "614478ce9b1b05287e75351cd807c5a208dbdf3aee37e0efdfaf58b33be9e011"
+        },
+        "subsequentHashes": [
+          {
+            "working": "353e6b2589697769adfad6fdf4ad0d13d8c4f6bb45e023c857cd9422d3608b3d",
+            "retained": "ee5143b9d516f5548c82f48a4c18fdd31a0cb36d50489bc65cee2967b8402d45",
+            "frame": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "root": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "render": "36306e17d7bb225497a1d1597a3210cf080e65a3c61236536602ab355733e561",
+            "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "maSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "rootMaSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "060d9a105c21936bfb9de3bfd91cb3024ef81a015ecccee12446af335370c90e",
+            "mtfIndicators": "6e355a747c363b6593edb9e2aa0f04690689d43459a0c9b2add34e7729cc71c4"
+          },
+          {
+            "working": "5f5ba248257386036f52d1a7d5687bf1c1dddcfc76628e2d5f29955ae5f152d5",
+            "retained": "50eb6e6044c561387f3826e6dfb0ceab9170b1c61f4e046eb25f9b212d274d77",
+            "frame": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "root": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "render": "96f25e609e6a2897d889e14ea3ca643a469397151306d016e39e2d0b8649844f",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "9628ab32da60e2069e794d821d2564c8d024e98eb22c2daa86ff954d3c778035",
+            "mtfIndicators": "d55cb166613969ba508a0642d3bf3b95f6fd260bb68025b4b0aecbf996fce8ed"
+          },
+          {
+            "working": "c7c7fb4f2fe344f66317b0c1e1127053a743279f13cf7fb6807ed40e31beafc2",
+            "retained": "87f5bb0e99d6f32aad7695a3dfa0ec886a82aab5a93e33d41a6fb9cf75c7ca9f",
+            "frame": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "root": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "render": "c2cf4c5231dedbb8c2455f99f047e12be6039bd54ecc8988851e7ee58ca45242",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "603495834505d249ff847e1ed8b0238c7fb296651783b9750d943f1e9d43907e",
+            "mtfIndicators": "5ce2265d00f7e2ef13dfaf9a3d8813210561f0ec7c20934ea321ac380d20fb0b"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "native_tail_outside_history",
+        "rows": 250,
+        "natives": 2,
+        "elapsedMs": 28543.743548000002,
+        "callbackDelayMs": 28545.790332,
+        "work": {
+          "indicatorApplications": 63750,
+          "indicatorReplays": 500,
+          "retentionSelections": 250
+        },
+        "newRows": 250,
+        "outputHashes": {
+          "working": "611b1bd2b80d6b994a2e0ad5aa25866059c2e4185d38bd76ab0290a7a6f19fee",
+          "retained": "44c1b621d800b6447b0896b5e038880b7a2ca777768995f2c380889a0c1bc045",
+          "frame": "41939961e62f51d85b351a1788b167e0b909d4bc1027d67e095b2b7b11a53a2f",
+          "root": "41939961e62f51d85b351a1788b167e0b909d4bc1027d67e095b2b7b11a53a2f",
+          "render": "de46242a216e75edfab60cc636fd70293015a2697a4001ff846ca6f3a84437d9",
+          "emaSignal": "59ead1a429f24d4c1cd439fa799478ca04b34e798b70be398ad6dd16b23e204a",
+          "maSignal": "b3d0c069934a8afb65ada9db8632c9ca6f3e3633e0f25bc8f55065fa6deed692",
+          "volumeProfile": "08d1199794f0959f416e17c2efb4f51c1680058a7639e5f599df023a468ed7a0",
+          "rootEmaSignal": "c42c5c259d838aefa6c87cda6492a213ba1a29641484bb34dbb6e9ef987d6e60",
+          "rootMaSignal": "64c3a58895ae50d9b23bf178bc20466477ac7263b86998b9efbe1ee7262fb324",
+          "rootVolumeProfile": "08d1199794f0959f416e17c2efb4f51c1680058a7639e5f599df023a468ed7a0",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ae85e3b90e58d90a233a6e87701855e376d98e1497f2efc826bf76ab469b9d6e",
+          "mtfIndicators": "194bcf2fa9311bbe5e12b01f6d9502505d6afe834e0bcf52aec2a44fc5b7ff08"
+        },
+        "subsequentHashes": [
+          {
+            "working": "0b5930b61e247e91a6d7025def2beed08e9ddbd211a56d5e0aa6add9ccda2d18",
+            "retained": "c1f0709c6cd1b8ea7e1af7c9e55a8fe189856167f5527cf9ff958bd1c126c84a",
+            "frame": "7ee36e24f2e7608ed8c5882bcbdf5b8e9fdf22d08d290bf9ad6d005ff261ed84",
+            "root": "7ee36e24f2e7608ed8c5882bcbdf5b8e9fdf22d08d290bf9ad6d005ff261ed84",
+            "render": "7b658b24ee6aad83f28b98c3730d18d11cc9ee3b40cbab5e1648073b7fd8b4de",
+            "emaSignal": "59ead1a429f24d4c1cd439fa799478ca04b34e798b70be398ad6dd16b23e204a",
+            "maSignal": "b3d0c069934a8afb65ada9db8632c9ca6f3e3633e0f25bc8f55065fa6deed692",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "c42c5c259d838aefa6c87cda6492a213ba1a29641484bb34dbb6e9ef987d6e60",
+            "rootMaSignal": "64c3a58895ae50d9b23bf178bc20466477ac7263b86998b9efbe1ee7262fb324",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "8bd20db1dff9c685e681a6e7701018d31e1b7baaebe07c1416db080c3dbaf536",
+            "mtfIndicators": "be114f9a9754a59b081e01500a3cc88802e7c9b84604ae4a2424e8f133312fb0"
+          },
+          {
+            "working": "5eec0f68c76d1be8e7c8e48ad0a70024148538d9c7ec3c09ad8b2ce9b50cd5c0",
+            "retained": "5140c4d91d3ba918e01f1d6e786069df6a2b521293948d64b86d4a17edcdb283",
+            "frame": "9e3a566a7d816d6152a2471d2f0d4ae6d6b871fc99f595842f328ea919b2474e",
+            "root": "9e3a566a7d816d6152a2471d2f0d4ae6d6b871fc99f595842f328ea919b2474e",
+            "render": "33774060c19fb7ee8a0fa81e15b237fd84bfce385a3b66bfb7940889f9b26c4d",
+            "emaSignal": "9a4f3c1a9dad69b5d49617d126264714f0b190f73a7ba14f2139c8098d1e427f",
+            "maSignal": "ae5f185dffe7866efc51b3733a56a252f4178833664ae1c20e624e0705d5166a",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "fcf6c1465d786fc50a10856fa43080821bdc9bada21be83f7bff3ab801c184f3",
+            "rootMaSignal": "ea91f3bc7e556b011d67c3172f6df726203ed76e73d2b27b61048ddb267c4b8c",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "d796ed6cebaffe7061a859108110663a9f9584c0f66fa5f52876af11debab497",
+            "mtfIndicators": "fab462c15d5fac2c3ca6c07c4bfbcd3a4cf08347f8035a131dff0bc8cacdba2b"
+          },
+          {
+            "working": "d82d4ba78a5076cbe1d7e9eb369653e41b43bd5be86d0aaad5efbf02cd1bf445",
+            "retained": "d8b0ffbb2b81def3cfe484931274f1ab6f4b104d7afeb76b38ecb436809f9da2",
+            "frame": "25a24974ff821cecd7f606447574a2c17af26c7d7378771affeb5bc4b6703fa7",
+            "root": "25a24974ff821cecd7f606447574a2c17af26c7d7378771affeb5bc4b6703fa7",
+            "render": "6672ee17cb2e3bdd740cd85dee7e01454aa37e3656bf2c77f8589aa6328a31bd",
+            "emaSignal": "9a4f3c1a9dad69b5d49617d126264714f0b190f73a7ba14f2139c8098d1e427f",
+            "maSignal": "ae5f185dffe7866efc51b3733a56a252f4178833664ae1c20e624e0705d5166a",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "fcf6c1465d786fc50a10856fa43080821bdc9bada21be83f7bff3ab801c184f3",
+            "rootMaSignal": "ea91f3bc7e556b011d67c3172f6df726203ed76e73d2b27b61048ddb267c4b8c",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "07e937e0d50844bd2bdcf0fa79b4c17f3dd57fbb0899bb9b407ba65bdfaae8d6",
+            "mtfIndicators": "00c7c481fcfdb643449472e3e8e762976962d6046816467da527bab1aa50d422"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "extended_native_history",
+        "rows": 8640,
+        "natives": 2,
+        "elapsedMs": 31530.100789000004,
+        "callbackDelayMs": 31530.831644000005,
+        "work": {
+          "indicatorApplications": 62746,
+          "indicatorReplays": 496,
+          "retentionSelections": 8640
+        },
+        "newRows": 248,
+        "outputHashes": {
+          "working": "b899038e7c3c193a97cdd7d195c588b3368306cde731f9da56b729b6bd55ca0b",
+          "retained": "3067f79ecde705321316414898f14c0557eb9668b6606dbd71ae8738bb48c457",
+          "frame": "33e43b0f3a6e375567dbc9b83e90d2d624c6a642df923fc6a3a2fe1eaebe4f08",
+          "root": "33e43b0f3a6e375567dbc9b83e90d2d624c6a642df923fc6a3a2fe1eaebe4f08",
+          "render": "c27728adfd11caf2443877c5c833005587a6b28f1fcc2e8b0e4beb28b5980fb2",
+          "emaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+          "maSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+          "volumeProfile": "45c34e71beba94f574f718abc15ddadfe6d9e3cb39dd1f84ac3ef83ee5ffa7c9",
+          "rootEmaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+          "rootMaSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+          "rootVolumeProfile": "45c34e71beba94f574f718abc15ddadfe6d9e3cb39dd1f84ac3ef83ee5ffa7c9",
+          "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+          "mtfCandles": "c039c927efcaec0e8ebd855dab71aca9d385c1ee88d1812638d01a9aa0896ccb",
+          "mtfIndicators": "ed48ed162286c507ac62e2e2583eb19d86d1453a2d1b394209737ba7087de60c"
+        },
+        "subsequentHashes": [
+          {
+            "working": "f7dbc204cfd26abff10ac9ea84e1961d69541908cd96be1f6763857622e40cc5",
+            "retained": "3a83ba6606c57f5f770fc10a4d5956308aad5109d306f8a7de16105df62cf7f6",
+            "frame": "7fedb052c159eef0b7c28205e4f8036c72e8ff8448027cfdae73cc4b7bdc8410",
+            "root": "7fedb052c159eef0b7c28205e4f8036c72e8ff8448027cfdae73cc4b7bdc8410",
+            "render": "72d6c2a6d186f511c2513b76223ecb9ac7004ad1db5324dd4396b920eb135553",
+            "emaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+            "maSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+            "rootMaSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "466701fe90d83ad04a15b65fc491ba987929d6574f0015d770f02085bc5d0e22",
+            "mtfIndicators": "24a1436f424b1a2ad71f3e0bde66a3a9d6c8f3c4931feb697de8880ca74fe719"
+          },
+          {
+            "working": "b791dcaa42fb9716145a273897f96e5ec27abe03d06596f0cfab0e4e688a971a",
+            "retained": "d2ad3eaf9795110a35f4837c4ca3857a5c42b6f7497047d24fda43de311ec95c",
+            "frame": "677e8785c53192ee1553d0b26cd891390152418cd9c025d46c3d54fbf26176ad",
+            "root": "677e8785c53192ee1553d0b26cd891390152418cd9c025d46c3d54fbf26176ad",
+            "render": "9dc40dd77c8ad9d9efc4a98ee20dd7a31cda79514e62b8e03c95974b9934b000",
+            "emaSignal": "84e845697ef10333138d72781bc0b8ab2e204f050fcf15090f53e847ea277c0b",
+            "maSignal": "8396af4abc782729b33b29300c27163e8de68edd7b9f07a6e3375f0103b0acc0",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "bdbdbd428ed341e930e741adb8ff034a63c3dc015c842e90adfa03f65f1cb6c1",
+            "rootMaSignal": "7dacf3c01ac99616f734808df0fde3c184f0c67d7e5ba7f0d2caaf652e8a5c78",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "f2af4e9be3bea10026b0398a3cdb08bd871bbf166e7e8a5fe6c6ee3040e7ba21",
+            "mtfIndicators": "e50c7060600b41f155494c3f825024e74c0bab4a92b8d9087595781ccb96d42a"
+          },
+          {
+            "working": "e5d9b9a4f3b6575faba1aeb772005e47e8e0aceb7f270717642b54ac43ff23fb",
+            "retained": "c79b1bfe61bdaa87e8adde7230dce2c096bddb8f6fde39e9b1638d49f590004d",
+            "frame": "7a31c22a1f546a86f7159a1e5c261f302ed9f8a0d8fc88992b0f2b438a683093",
+            "root": "7a31c22a1f546a86f7159a1e5c261f302ed9f8a0d8fc88992b0f2b438a683093",
+            "render": "587ba86b589b26439646b7855b8e7daf0b4afe757c3e8a7d5df5b5d4a2f42580",
+            "emaSignal": "84e845697ef10333138d72781bc0b8ab2e204f050fcf15090f53e847ea277c0b",
+            "maSignal": "8396af4abc782729b33b29300c27163e8de68edd7b9f07a6e3375f0103b0acc0",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "bdbdbd428ed341e930e741adb8ff034a63c3dc015c842e90adfa03f65f1cb6c1",
+            "rootMaSignal": "7dacf3c01ac99616f734808df0fde3c184f0c67d7e5ba7f0d2caaf652e8a5c78",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "ffea189e3432623492e5ae088716923755b5cde487aa94249f5a91d3f2901a21",
+            "mtfIndicators": "4d1bb0574afc527d87af206a9e4667c6f4794fc4aa9a91f83756a8ba5cca8c57"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "populated_checkpoint_recovery",
+        "capacity": 32,
+        "initialRows": 118,
+        "repairedRows": 3,
+        "subsequentRows": 3,
+        "equal": true
+      },
+      {
+        "name": "newer_native_observation",
+        "expectedClose": 99.55119077029899,
+        "actualClose": 98.55119077029899,
+        "preserved": false,
+        "disposition": null
+      }
+    ],
+    "limits": "Actual store, processor, engines, per-frame EMA/MA/volume and MTF modules with synthetic candles; runner, broker, orders, native transport and live activation are separate verification."
+  },
+  "candidate": {
+    "phase": "after",
+    "source": {
+      "run-empire-v2.js": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9",
+      "core/CandleStore.js": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "core/CandleProcessor.js": "aabcfa782de11c08aea328ca2b1d5107f9b8904d555bd7e697392652e6b51b4a",
+      "core/indicators/IndicatorEngine.js": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9"
+    },
+    "results": [
+      {
+        "name": "cold",
+        "rows": 250,
+        "natives": 0,
+        "elapsedMs": 524.791637,
+        "callbackDelayMs": 526.365259,
+        "work": {
+          "indicatorApplications": 500,
+          "indicatorReplays": 0,
+          "retentionSelections": 1
+        },
+        "newRows": 250,
+        "outputHashes": {
+          "working": "51649dcf7b7aef2f70c80c39563f3a7fefaba4eb86ea0da421da5c7a282da0b1",
+          "retained": "6930e034c3dbf1bcd8ff7bfa47cf34130628bdcf5c20dba447d02e81019737ec",
+          "frame": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "root": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "render": "e124cd91bc38bde041ba402a4776de4ef138186158d31345ad4572d2f45c3ea6",
+          "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "maSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+          "volumeProfile": "9c6d8fb7fb88c208d692eaacde4939c16a9c371fc5b727628fc05615b253110b",
+          "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "rootMaSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+          "rootVolumeProfile": "9c6d8fb7fb88c208d692eaacde4939c16a9c371fc5b727628fc05615b253110b",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ec3319942217fed7e82460c00248ec87fc5f7bd4494d655467f5ef8e0c6a29e8",
+          "mtfIndicators": "614478ce9b1b05287e75351cd807c5a208dbdf3aee37e0efdfaf58b33be9e011"
+        },
+        "subsequentHashes": [
+          {
+            "working": "353e6b2589697769adfad6fdf4ad0d13d8c4f6bb45e023c857cd9422d3608b3d",
+            "retained": "ee5143b9d516f5548c82f48a4c18fdd31a0cb36d50489bc65cee2967b8402d45",
+            "frame": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "root": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "render": "36306e17d7bb225497a1d1597a3210cf080e65a3c61236536602ab355733e561",
+            "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "maSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "rootMaSignal": "62f18da720635b77082fe42c6aa4853ff740b3eb83dba963badf040617d61412",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "060d9a105c21936bfb9de3bfd91cb3024ef81a015ecccee12446af335370c90e",
+            "mtfIndicators": "6e355a747c363b6593edb9e2aa0f04690689d43459a0c9b2add34e7729cc71c4"
+          },
+          {
+            "working": "5f5ba248257386036f52d1a7d5687bf1c1dddcfc76628e2d5f29955ae5f152d5",
+            "retained": "50eb6e6044c561387f3826e6dfb0ceab9170b1c61f4e046eb25f9b212d274d77",
+            "frame": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "root": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "render": "96f25e609e6a2897d889e14ea3ca643a469397151306d016e39e2d0b8649844f",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "9628ab32da60e2069e794d821d2564c8d024e98eb22c2daa86ff954d3c778035",
+            "mtfIndicators": "d55cb166613969ba508a0642d3bf3b95f6fd260bb68025b4b0aecbf996fce8ed"
+          },
+          {
+            "working": "c7c7fb4f2fe344f66317b0c1e1127053a743279f13cf7fb6807ed40e31beafc2",
+            "retained": "87f5bb0e99d6f32aad7695a3dfa0ec886a82aab5a93e33d41a6fb9cf75c7ca9f",
+            "frame": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "root": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "render": "c2cf4c5231dedbb8c2455f99f047e12be6039bd54ecc8988851e7ee58ca45242",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "a7b32ff1e39d10cdd43a3aeec51f08310218bcb3438ed255306c5c7923bf7de5",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "603495834505d249ff847e1ed8b0238c7fb296651783b9750d943f1e9d43907e",
+            "mtfIndicators": "5ce2265d00f7e2ef13dfaf9a3d8813210561f0ec7c20934ea321ac380d20fb0b"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "two_native_then_history",
+        "rows": 250,
+        "natives": 2,
+        "elapsedMs": 418.86539000000016,
+        "callbackDelayMs": 420.0049560000002,
+        "work": {
+          "indicatorApplications": 500,
+          "indicatorReplays": 2,
+          "retentionSelections": 2
+        },
+        "newRows": 248,
+        "outputHashes": {
+          "working": "51649dcf7b7aef2f70c80c39563f3a7fefaba4eb86ea0da421da5c7a282da0b1",
+          "retained": "6930e034c3dbf1bcd8ff7bfa47cf34130628bdcf5c20dba447d02e81019737ec",
+          "frame": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "root": "84b507668562470f8eadacc01ec6f99ee9d3ac6c4eaf87221f0799a2a6951abf",
+          "render": "e124cd91bc38bde041ba402a4776de4ef138186158d31345ad4572d2f45c3ea6",
+          "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "maSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+          "volumeProfile": "e48e21b39877d305bd291ce9cf2b3807bb9cc579decb877eef604eb3548cb3c9",
+          "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+          "rootMaSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+          "rootVolumeProfile": "e48e21b39877d305bd291ce9cf2b3807bb9cc579decb877eef604eb3548cb3c9",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ec3319942217fed7e82460c00248ec87fc5f7bd4494d655467f5ef8e0c6a29e8",
+          "mtfIndicators": "614478ce9b1b05287e75351cd807c5a208dbdf3aee37e0efdfaf58b33be9e011"
+        },
+        "subsequentHashes": [
+          {
+            "working": "353e6b2589697769adfad6fdf4ad0d13d8c4f6bb45e023c857cd9422d3608b3d",
+            "retained": "ee5143b9d516f5548c82f48a4c18fdd31a0cb36d50489bc65cee2967b8402d45",
+            "frame": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "root": "0b67ec4608a90b6a86272f1c3bc5962a61111534715a20d336365c8223fe4846",
+            "render": "36306e17d7bb225497a1d1597a3210cf080e65a3c61236536602ab355733e561",
+            "emaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "maSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "8ed5a6faa1a94905d3a9619877520af0c98a308811c5472d5d6a102401569790",
+            "rootMaSignal": "3356aeefa90b2c4a8ac260289843e813db12784cefed944485732cef7993afe2",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "060d9a105c21936bfb9de3bfd91cb3024ef81a015ecccee12446af335370c90e",
+            "mtfIndicators": "6e355a747c363b6593edb9e2aa0f04690689d43459a0c9b2add34e7729cc71c4"
+          },
+          {
+            "working": "5f5ba248257386036f52d1a7d5687bf1c1dddcfc76628e2d5f29955ae5f152d5",
+            "retained": "50eb6e6044c561387f3826e6dfb0ceab9170b1c61f4e046eb25f9b212d274d77",
+            "frame": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "root": "9173b0f2828a8a27ef384a384c840b1b6f02f59ad46d724fd2c6feb0684bb3b0",
+            "render": "96f25e609e6a2897d889e14ea3ca643a469397151306d016e39e2d0b8649844f",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "9628ab32da60e2069e794d821d2564c8d024e98eb22c2daa86ff954d3c778035",
+            "mtfIndicators": "d55cb166613969ba508a0642d3bf3b95f6fd260bb68025b4b0aecbf996fce8ed"
+          },
+          {
+            "working": "c7c7fb4f2fe344f66317b0c1e1127053a743279f13cf7fb6807ed40e31beafc2",
+            "retained": "87f5bb0e99d6f32aad7695a3dfa0ec886a82aab5a93e33d41a6fb9cf75c7ca9f",
+            "frame": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "root": "bbe1e5c7e73017ce5244f45fa8daf1d5726f013c36d71332c5c182c71c94e341",
+            "render": "c2cf4c5231dedbb8c2455f99f047e12be6039bd54ecc8988851e7ee58ca45242",
+            "emaSignal": "4d8a1bacc3ae9817b7a46148b0d2650273a95c3f6cdd93e388d211c89a8dea95",
+            "maSignal": "3f858bfa680e0a61ee4f0714844b3a941c81548c14c93498f083a2dc77427c2c",
+            "volumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootEmaSignal": "a7f8486614e5389fe6c78eeaad75c02f8287201d3ccf64102682823eba5dc966",
+            "rootMaSignal": "8ec041da45424a752e61367ce8de480f390259afe331a930751a5605c19b8b02",
+            "rootVolumeProfile": "fe4cf666e13de5cc86da954e0e5fff2564917c8572f84198aa6539f4b0187802",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "603495834505d249ff847e1ed8b0238c7fb296651783b9750d943f1e9d43907e",
+            "mtfIndicators": "5ce2265d00f7e2ef13dfaf9a3d8813210561f0ec7c20934ea321ac380d20fb0b"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "native_tail_outside_history",
+        "rows": 250,
+        "natives": 2,
+        "elapsedMs": 431.40853300000003,
+        "callbackDelayMs": 432.0521540000002,
+        "work": {
+          "indicatorApplications": 504,
+          "indicatorReplays": 2,
+          "retentionSelections": 2
+        },
+        "newRows": 250,
+        "outputHashes": {
+          "working": "611b1bd2b80d6b994a2e0ad5aa25866059c2e4185d38bd76ab0290a7a6f19fee",
+          "retained": "44c1b621d800b6447b0896b5e038880b7a2ca777768995f2c380889a0c1bc045",
+          "frame": "41939961e62f51d85b351a1788b167e0b909d4bc1027d67e095b2b7b11a53a2f",
+          "root": "41939961e62f51d85b351a1788b167e0b909d4bc1027d67e095b2b7b11a53a2f",
+          "render": "de46242a216e75edfab60cc636fd70293015a2697a4001ff846ca6f3a84437d9",
+          "emaSignal": "59ead1a429f24d4c1cd439fa799478ca04b34e798b70be398ad6dd16b23e204a",
+          "maSignal": "b3d0c069934a8afb65ada9db8632c9ca6f3e3633e0f25bc8f55065fa6deed692",
+          "volumeProfile": "08d1199794f0959f416e17c2efb4f51c1680058a7639e5f599df023a468ed7a0",
+          "rootEmaSignal": "c42c5c259d838aefa6c87cda6492a213ba1a29641484bb34dbb6e9ef987d6e60",
+          "rootMaSignal": "64c3a58895ae50d9b23bf178bc20466477ac7263b86998b9efbe1ee7262fb324",
+          "rootVolumeProfile": "08d1199794f0959f416e17c2efb4f51c1680058a7639e5f599df023a468ed7a0",
+          "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+          "mtfCandles": "ae85e3b90e58d90a233a6e87701855e376d98e1497f2efc826bf76ab469b9d6e",
+          "mtfIndicators": "194bcf2fa9311bbe5e12b01f6d9502505d6afe834e0bcf52aec2a44fc5b7ff08"
+        },
+        "subsequentHashes": [
+          {
+            "working": "0b5930b61e247e91a6d7025def2beed08e9ddbd211a56d5e0aa6add9ccda2d18",
+            "retained": "c1f0709c6cd1b8ea7e1af7c9e55a8fe189856167f5527cf9ff958bd1c126c84a",
+            "frame": "7ee36e24f2e7608ed8c5882bcbdf5b8e9fdf22d08d290bf9ad6d005ff261ed84",
+            "root": "7ee36e24f2e7608ed8c5882bcbdf5b8e9fdf22d08d290bf9ad6d005ff261ed84",
+            "render": "7b658b24ee6aad83f28b98c3730d18d11cc9ee3b40cbab5e1648073b7fd8b4de",
+            "emaSignal": "59ead1a429f24d4c1cd439fa799478ca04b34e798b70be398ad6dd16b23e204a",
+            "maSignal": "b3d0c069934a8afb65ada9db8632c9ca6f3e3633e0f25bc8f55065fa6deed692",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "c42c5c259d838aefa6c87cda6492a213ba1a29641484bb34dbb6e9ef987d6e60",
+            "rootMaSignal": "64c3a58895ae50d9b23bf178bc20466477ac7263b86998b9efbe1ee7262fb324",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "8bd20db1dff9c685e681a6e7701018d31e1b7baaebe07c1416db080c3dbaf536",
+            "mtfIndicators": "be114f9a9754a59b081e01500a3cc88802e7c9b84604ae4a2424e8f133312fb0"
+          },
+          {
+            "working": "5eec0f68c76d1be8e7c8e48ad0a70024148538d9c7ec3c09ad8b2ce9b50cd5c0",
+            "retained": "5140c4d91d3ba918e01f1d6e786069df6a2b521293948d64b86d4a17edcdb283",
+            "frame": "9e3a566a7d816d6152a2471d2f0d4ae6d6b871fc99f595842f328ea919b2474e",
+            "root": "9e3a566a7d816d6152a2471d2f0d4ae6d6b871fc99f595842f328ea919b2474e",
+            "render": "33774060c19fb7ee8a0fa81e15b237fd84bfce385a3b66bfb7940889f9b26c4d",
+            "emaSignal": "9a4f3c1a9dad69b5d49617d126264714f0b190f73a7ba14f2139c8098d1e427f",
+            "maSignal": "ae5f185dffe7866efc51b3733a56a252f4178833664ae1c20e624e0705d5166a",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "fcf6c1465d786fc50a10856fa43080821bdc9bada21be83f7bff3ab801c184f3",
+            "rootMaSignal": "ea91f3bc7e556b011d67c3172f6df726203ed76e73d2b27b61048ddb267c4b8c",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "d796ed6cebaffe7061a859108110663a9f9584c0f66fa5f52876af11debab497",
+            "mtfIndicators": "fab462c15d5fac2c3ca6c07c4bfbcd3a4cf08347f8035a131dff0bc8cacdba2b"
+          },
+          {
+            "working": "d82d4ba78a5076cbe1d7e9eb369653e41b43bd5be86d0aaad5efbf02cd1bf445",
+            "retained": "d8b0ffbb2b81def3cfe484931274f1ab6f4b104d7afeb76b38ecb436809f9da2",
+            "frame": "25a24974ff821cecd7f606447574a2c17af26c7d7378771affeb5bc4b6703fa7",
+            "root": "25a24974ff821cecd7f606447574a2c17af26c7d7378771affeb5bc4b6703fa7",
+            "render": "6672ee17cb2e3bdd740cd85dee7e01454aa37e3656bf2c77f8589aa6328a31bd",
+            "emaSignal": "9a4f3c1a9dad69b5d49617d126264714f0b190f73a7ba14f2139c8098d1e427f",
+            "maSignal": "ae5f185dffe7866efc51b3733a56a252f4178833664ae1c20e624e0705d5166a",
+            "volumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootEmaSignal": "fcf6c1465d786fc50a10856fa43080821bdc9bada21be83f7bff3ab801c184f3",
+            "rootMaSignal": "ea91f3bc7e556b011d67c3172f6df726203ed76e73d2b27b61048ddb267c4b8c",
+            "rootVolumeProfile": "1273d949ef027d1ffb8e3c1e761f754208c50ed47f934e491dae49e70202c6dc",
+            "rootLiquiditySignal": "6b0b712fab471bafce6ad59bd52af515fa8a2821f9ec1609c28c665e1905303e",
+            "mtfCandles": "07e937e0d50844bd2bdcf0fa79b4c17f3dd57fbb0899bb9b407ba65bdfaae8d6",
+            "mtfIndicators": "00c7c481fcfdb643449472e3e8e762976962d6046816467da527bab1aa50d422"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "extended_native_history",
+        "rows": 8640,
+        "natives": 2,
+        "elapsedMs": 644.0111570000004,
+        "callbackDelayMs": 645.0564040000004,
+        "work": {
+          "indicatorApplications": 500,
+          "indicatorReplays": 2,
+          "retentionSelections": 2
+        },
+        "newRows": 248,
+        "outputHashes": {
+          "working": "b899038e7c3c193a97cdd7d195c588b3368306cde731f9da56b729b6bd55ca0b",
+          "retained": "3067f79ecde705321316414898f14c0557eb9668b6606dbd71ae8738bb48c457",
+          "frame": "33e43b0f3a6e375567dbc9b83e90d2d624c6a642df923fc6a3a2fe1eaebe4f08",
+          "root": "33e43b0f3a6e375567dbc9b83e90d2d624c6a642df923fc6a3a2fe1eaebe4f08",
+          "render": "c27728adfd11caf2443877c5c833005587a6b28f1fcc2e8b0e4beb28b5980fb2",
+          "emaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+          "maSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+          "volumeProfile": "45c34e71beba94f574f718abc15ddadfe6d9e3cb39dd1f84ac3ef83ee5ffa7c9",
+          "rootEmaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+          "rootMaSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+          "rootVolumeProfile": "45c34e71beba94f574f718abc15ddadfe6d9e3cb39dd1f84ac3ef83ee5ffa7c9",
+          "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+          "mtfCandles": "c039c927efcaec0e8ebd855dab71aca9d385c1ee88d1812638d01a9aa0896ccb",
+          "mtfIndicators": "ed48ed162286c507ac62e2e2583eb19d86d1453a2d1b394209737ba7087de60c"
+        },
+        "subsequentHashes": [
+          {
+            "working": "f7dbc204cfd26abff10ac9ea84e1961d69541908cd96be1f6763857622e40cc5",
+            "retained": "3a83ba6606c57f5f770fc10a4d5956308aad5109d306f8a7de16105df62cf7f6",
+            "frame": "7fedb052c159eef0b7c28205e4f8036c72e8ff8448027cfdae73cc4b7bdc8410",
+            "root": "7fedb052c159eef0b7c28205e4f8036c72e8ff8448027cfdae73cc4b7bdc8410",
+            "render": "72d6c2a6d186f511c2513b76223ecb9ac7004ad1db5324dd4396b920eb135553",
+            "emaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+            "maSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "e55f02cb01338e86bdbd4273751300be8352dcab8c3bb3fd3224eee18ef0219b",
+            "rootMaSignal": "a2405c6c01ae79dc0f69292b0970a6f1c8051e79e330c3ab44e7430b006a9adb",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "466701fe90d83ad04a15b65fc491ba987929d6574f0015d770f02085bc5d0e22",
+            "mtfIndicators": "24a1436f424b1a2ad71f3e0bde66a3a9d6c8f3c4931feb697de8880ca74fe719"
+          },
+          {
+            "working": "b791dcaa42fb9716145a273897f96e5ec27abe03d06596f0cfab0e4e688a971a",
+            "retained": "d2ad3eaf9795110a35f4837c4ca3857a5c42b6f7497047d24fda43de311ec95c",
+            "frame": "677e8785c53192ee1553d0b26cd891390152418cd9c025d46c3d54fbf26176ad",
+            "root": "677e8785c53192ee1553d0b26cd891390152418cd9c025d46c3d54fbf26176ad",
+            "render": "9dc40dd77c8ad9d9efc4a98ee20dd7a31cda79514e62b8e03c95974b9934b000",
+            "emaSignal": "84e845697ef10333138d72781bc0b8ab2e204f050fcf15090f53e847ea277c0b",
+            "maSignal": "8396af4abc782729b33b29300c27163e8de68edd7b9f07a6e3375f0103b0acc0",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "bdbdbd428ed341e930e741adb8ff034a63c3dc015c842e90adfa03f65f1cb6c1",
+            "rootMaSignal": "7dacf3c01ac99616f734808df0fde3c184f0c67d7e5ba7f0d2caaf652e8a5c78",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "f2af4e9be3bea10026b0398a3cdb08bd871bbf166e7e8a5fe6c6ee3040e7ba21",
+            "mtfIndicators": "e50c7060600b41f155494c3f825024e74c0bab4a92b8d9087595781ccb96d42a"
+          },
+          {
+            "working": "e5d9b9a4f3b6575faba1aeb772005e47e8e0aceb7f270717642b54ac43ff23fb",
+            "retained": "c79b1bfe61bdaa87e8adde7230dce2c096bddb8f6fde39e9b1638d49f590004d",
+            "frame": "7a31c22a1f546a86f7159a1e5c261f302ed9f8a0d8fc88992b0f2b438a683093",
+            "root": "7a31c22a1f546a86f7159a1e5c261f302ed9f8a0d8fc88992b0f2b438a683093",
+            "render": "587ba86b589b26439646b7855b8e7daf0b4afe757c3e8a7d5df5b5d4a2f42580",
+            "emaSignal": "84e845697ef10333138d72781bc0b8ab2e204f050fcf15090f53e847ea277c0b",
+            "maSignal": "8396af4abc782729b33b29300c27163e8de68edd7b9f07a6e3375f0103b0acc0",
+            "volumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootEmaSignal": "bdbdbd428ed341e930e741adb8ff034a63c3dc015c842e90adfa03f65f1cb6c1",
+            "rootMaSignal": "7dacf3c01ac99616f734808df0fde3c184f0c67d7e5ba7f0d2caaf652e8a5c78",
+            "rootVolumeProfile": "bb48b53fb1bc4854e82a04d9dd3ef66809eea077af8bc272fc7e7e96d3c09542",
+            "rootLiquiditySignal": "aa5c1a8a1e8f090694d95e459e5e16d50bc5850097559b557cd3378326d21c5b",
+            "mtfCandles": "ffea189e3432623492e5ae088716923755b5cde487aa94249f5a91d3f2901a21",
+            "mtfIndicators": "4d1bb0574afc527d87af206a9e4667c6f4794fc4aa9a91f83756a8ba5cca8c57"
+          }
+        ],
+        "chronologicalIndicatorEquality": true
+      },
+      {
+        "name": "populated_checkpoint_recovery",
+        "capacity": 32,
+        "initialRows": 118,
+        "repairedRows": 3,
+        "subsequentRows": 3,
+        "equal": true
+      },
+      {
+        "name": "newer_native_observation",
+        "expectedClose": 99.55119077029899,
+        "actualClose": 99.55119077029899,
+        "preserved": true,
+        "disposition": "newer_observation_retained"
+      }
+    ],
+    "limits": "Actual store, processor, engines, per-frame EMA/MA/volume and MTF modules with synthetic candles; runner, broker, orders, native transport and live activation are separate verification."
+  },
+  "comparisons": [
+    {
+      "name": "cold",
+      "rows": 250,
+      "beforeMs": 644.635854,
+      "afterMs": 524.791637,
+      "beforeCallbackMs": 646.822311,
+      "afterCallbackMs": 526.365259,
+      "beforeWork": {
+        "indicatorApplications": 500,
+        "indicatorReplays": 0,
+        "retentionSelections": 250
+      },
+      "afterWork": {
+        "indicatorApplications": 500,
+        "indicatorReplays": 0,
+        "retentionSelections": 1
+      },
+      "equalFields": [
+        "working",
+        "retained",
+        "frame",
+        "root",
+        "render",
+        "emaSignal",
+        "maSignal",
+        "volumeProfile",
+        "rootEmaSignal",
+        "rootMaSignal",
+        "rootVolumeProfile",
+        "rootLiquiditySignal",
+        "mtfCandles",
+        "mtfIndicators"
+      ],
+      "equalFollowingUpdates": 3
+    },
+    {
+      "name": "two_native_then_history",
+      "rows": 250,
+      "beforeMs": 28822.790856,
+      "afterMs": 418.86539000000016,
+      "beforeCallbackMs": 28825.712727000002,
+      "afterCallbackMs": 420.0049560000002,
+      "beforeWork": {
+        "indicatorApplications": 62746,
+        "indicatorReplays": 496,
+        "retentionSelections": 250
+      },
+      "afterWork": {
+        "indicatorApplications": 500,
+        "indicatorReplays": 2,
+        "retentionSelections": 2
+      },
+      "equalFields": [
+        "working",
+        "retained",
+        "frame",
+        "root",
+        "render",
+        "emaSignal",
+        "maSignal",
+        "volumeProfile",
+        "rootEmaSignal",
+        "rootMaSignal",
+        "rootVolumeProfile",
+        "rootLiquiditySignal",
+        "mtfCandles",
+        "mtfIndicators"
+      ],
+      "equalFollowingUpdates": 3
+    },
+    {
+      "name": "native_tail_outside_history",
+      "rows": 250,
+      "beforeMs": 28543.743548000002,
+      "afterMs": 431.40853300000003,
+      "beforeCallbackMs": 28545.790332,
+      "afterCallbackMs": 432.0521540000002,
+      "beforeWork": {
+        "indicatorApplications": 63750,
+        "indicatorReplays": 500,
+        "retentionSelections": 250
+      },
+      "afterWork": {
+        "indicatorApplications": 504,
+        "indicatorReplays": 2,
+        "retentionSelections": 2
+      },
+      "equalFields": [
+        "working",
+        "retained",
+        "frame",
+        "root",
+        "render",
+        "emaSignal",
+        "maSignal",
+        "volumeProfile",
+        "rootEmaSignal",
+        "rootMaSignal",
+        "rootVolumeProfile",
+        "rootLiquiditySignal",
+        "mtfCandles",
+        "mtfIndicators"
+      ],
+      "equalFollowingUpdates": 3
+    },
+    {
+      "name": "extended_native_history",
+      "rows": 8640,
+      "beforeMs": 31530.100789000004,
+      "afterMs": 644.0111570000004,
+      "beforeCallbackMs": 31530.831644000005,
+      "afterCallbackMs": 645.0564040000004,
+      "beforeWork": {
+        "indicatorApplications": 62746,
+        "indicatorReplays": 496,
+        "retentionSelections": 8640
+      },
+      "afterWork": {
+        "indicatorApplications": 500,
+        "indicatorReplays": 2,
+        "retentionSelections": 2
+      },
+      "equalFields": [
+        "working",
+        "retained",
+        "frame",
+        "root",
+        "render",
+        "emaSignal",
+        "maSignal",
+        "volumeProfile",
+        "rootEmaSignal",
+        "rootMaSignal",
+        "rootVolumeProfile",
+        "rootLiquiditySignal",
+        "mtfCandles",
+        "mtfIndicators"
+      ],
+      "equalFollowingUpdates": 3
+    }
+  ],
+  "rejectedRecovery": {
+    "phase": "candidate1",
+    "nativeRows": 5001,
+    "indicatorCapacity": 2000,
+    "retainedOldNative": 1506,
+    "retainedBeforeCheckpoint": 780,
+    "signalCalls": 1756,
+    "acceptedAsNew": 1506,
+    "indicatorsUnchanged": false,
+    "rootUnchanged": false,
+    "source": {
+      "run-empire-v2.js": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9",
+      "core/CandleStore.js": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "core/CandleProcessor.js": "e046c53349907d7bad4ffbde13b58066df13c254481f8fa2bfc02315272974b1",
+      "core/indicators/IndicatorEngine.js": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9"
+    },
+    "limits": "Real native processor, strategy retention, indicator checkpoints and historical handoff; synthetic candles and account, no orders or broker calls."
+  },
+  "revisedRecovery": {
+    "phase": "after",
+    "nativeRows": 5001,
+    "indicatorCapacity": 2000,
+    "retainedOldNative": 1506,
+    "retainedBeforeCheckpoint": 780,
+    "signalCalls": 500,
+    "acceptedAsNew": 0,
+    "indicatorsUnchanged": true,
+    "rootUnchanged": true,
+    "source": {
+      "run-empire-v2.js": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9",
+      "core/CandleStore.js": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "core/CandleProcessor.js": "aabcfa782de11c08aea328ca2b1d5107f9b8904d555bd7e697392652e6b51b4a",
+      "core/indicators/IndicatorEngine.js": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9"
+    },
+    "limits": "Real native processor, strategy retention, indicator checkpoints and historical handoff; synthetic candles and account, no orders or broker calls."
+  },
+  "recoveryCounterQualification": "The revised signalCalls total includes two hydrations (250 each). The fixture asserts 250 after the first call; the rejected run performs one hydration.",
+  "runner": {
+    "phase": "after",
+    "results": [
+      {
+        "name": "complete_two_native_frames",
+        "requests": 2,
+        "status": "ready",
+        "hydrated": [
+          {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "candles": 8640,
+            "historyComplete": true,
+            "strategyHistory": [
+              {
+                "strategyName": "SmartMoneySweep",
+                "source": "CandleStore",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "brokerId": "alpaca",
+                "cutoff": 1796756100000,
+                "status": "ready",
+                "reason": null,
+                "required": 1950,
+                "available": 2201,
+                "qualified": 1951,
+                "selected": 1950
+              }
+            ]
+          },
+          {
+            "symbol": "TSLA",
+            "timeframe": "5m",
+            "candles": 1728,
+            "historyComplete": true,
+            "strategyHistory": [
+              {
+                "strategyName": "SmartMoneySweep",
+                "source": "CandleStore",
+                "symbol": "TSLA",
+                "timeframe": "5m",
+                "brokerId": "alpaca",
+                "cutoff": 1796756100001,
+                "status": "ready",
+                "reason": null,
+                "required": 390,
+                "available": 582,
+                "qualified": 391,
+                "selected": 390
+              }
+            ]
+          }
+        ],
+        "callbacks": 1,
+        "durationMs": 1529.9785500000003,
+        "batchReceipts": [
+          {
+            "traceId": "boot_rest_1796756100002_i3611b",
+            "source": "boot_rest_hydration",
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-paper",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "scopeKey": "paper:alpaca:synthetic-paper:stocks:TSLA:1m",
+            "received": 8640,
+            "working": 248,
+            "newCandles": 248,
+            "newerObservationsRetained": 2,
+            "startedAt": "2026-12-08T18:55:00.002Z",
+            "elapsedMs": 0
+          },
+          {
+            "traceId": "boot_rest_1796756100002_fu03dv",
+            "source": "boot_rest_hydration",
+            "symbol": "TSLA",
+            "timeframe": "5m",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-paper",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "scopeKey": "paper:alpaca:synthetic-paper:stocks:TSLA:5m",
+            "received": 1728,
+            "working": 248,
+            "newCandles": 248,
+            "newerObservationsRetained": 2,
+            "startedAt": "2026-12-08T18:55:00.002Z",
+            "elapsedMs": 0
+          }
+        ],
+        "sourceSha256": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9",
+        "scopeFenceObserved": false,
+        "marketDataMatchesRetained": true
+      },
+      {
+        "name": "session_changes_between_frames",
+        "requests": 2,
+        "status": "session_changed",
+        "hydrated": [
+          {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "candles": 8640,
+            "historyComplete": true,
+            "strategyHistory": [
+              {
+                "strategyName": "SmartMoneySweep",
+                "source": "CandleStore",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "brokerId": "alpaca",
+                "cutoff": 1796756100000,
+                "status": "ready",
+                "reason": null,
+                "required": 1950,
+                "available": 2201,
+                "qualified": 1951,
+                "selected": 1950
+              }
+            ]
+          }
+        ],
+        "callbacks": 1,
+        "durationMs": 979.8001099999997,
+        "batchReceipts": [
+          {
+            "traceId": "boot_rest_1796756100002_g8vi6l",
+            "source": "boot_rest_hydration",
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-paper",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "scopeKey": "paper:alpaca:synthetic-paper:stocks:TSLA:1m",
+            "received": 8640,
+            "working": 248,
+            "newCandles": 248,
+            "newerObservationsRetained": 2,
+            "startedAt": "2026-12-08T18:55:00.002Z",
+            "elapsedMs": 0
+          }
+        ],
+        "sourceSha256": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9",
+        "scopeFenceObserved": true,
+        "marketDataMatchesRetained": true
+      },
+      {
+        "name": "actual_native_cache_restore",
+        "status": "loaded",
+        "restored": 1951,
+        "workingAndIndicatorsUnchanged": true,
+        "sourceSha256": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9"
+      }
+    ],
+    "limits": "Actual extracted runner hydration/normalization/cache-restoration methods and actual candle consumers; synthetic broker/account/mark/persistence collaborators. No orders, broker calls or runtime activation."
+  },
+  "isolation": "All four staged production blobs supplied on stdin, verified by SHA256 and written only inside disposable source snapshots; current inherited dependencies retained. No credentials, brokers, host state or orders."
+}

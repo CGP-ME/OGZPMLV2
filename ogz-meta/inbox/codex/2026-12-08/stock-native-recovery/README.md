@@ -1,5 +1,12 @@
 # Stock native-feed recovery and historical calculation cost
 
+December 9 update: Trey authorized the broader root-level historical handoff
+repair after challenging this proposal's scope. The prefix-cache proposal below
+remains unapplied and is superseded by the
+[batch-handoff repair and evidence](../../2026-12-09/history-batch-handoff/README.md).
+The original observations and proposal are retained as history. Initial hydration
+took 171.784 seconds; the 10:55/10:56/10:57 Pacific values are clock times.
+
 Status: investigation and isolated proposal verification. The production proposal
 is **unapplied** and scoped approval is pending. No process was restarted for this
 investigation. Stop 3 remains open.

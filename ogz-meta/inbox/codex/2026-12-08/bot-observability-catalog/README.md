@@ -28,7 +28,7 @@ This is an internal evidence index, not published marketing or whole-bot accepta
 
 ## Coverage and freshness
 
-The running inventory has **14 entries** covering paths already inspected or
+The running inventory has **15 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
@@ -261,6 +261,25 @@ documentation change performs no new replay, runtime activation or browser test.
   does not clear unrelated money-safety halts or prove uninterrupted future feed
   health. The same investigation reproduced synchronous historical calculation
   cost; its unapplied repair proposal has no live-runtime proof.
+
+### OBS-015 — Where was historical candle loading time spent?
+
+- **Answer available:** `CANDLE_HISTORY_APPLIED` records scope, source, received
+  rows, working rows, newly accepted rows, newer observations retained, start time
+  and application elapsed milliseconds. It separates publication work from
+  network request latency and distinguishes older retained history from working
+  indicator input.
+- **Path and inspection:** Runner hydration/cache restore -> CandleProcessor
+  historical batch -> CandleStore/IndicatorEngine and existing signals ->
+  TraceSpine stdout/subscriber/dashboard transport when enabled.
+- **Evidence:** [December 9 handoff repair](../../2026-12-09/history-batch-handoff/README.md)
+  includes real-method timing, numerical parity, retained-checkpoint recovery,
+  newer-native preservation and scoped receipt assertions. At source delivery,
+  these are isolated results; paper activation remains a separate receipt.
+- **Limit:** The receipt measures synchronous application of one frame, not the
+  entire download or all startup work. The older per-candle boot trace IDs are now
+  allocated before application and cannot measure individual application times.
+  This entry does not claim an already verified customer-facing timing panel.
 
 ## Remaining inventory as the walk proceeds
 

@@ -432,9 +432,7 @@ class CandleProcessor {
    * @param {boolean} [options.persist=true] - persist periodic live history
    * @returns {boolean} true if new candle, false if update to existing
    */
-  processNewCandle(candle, options = {}) {
-    const persist = options.persist !== false;
-    const traceId = this._resolveTraceContext(options).traceId || candle?.traceId || null;
+  _prepareCandle(candle, options) {
     const scoped = this._attachCandleScope(candle, options);
     candle = scoped.candle;
     const candleTimeframe = this._resolveCandleTimeframe(candle);
@@ -446,6 +444,116 @@ class CandleProcessor {
       console.error(`[OHLC] ${message}`);
       throw new Error(message);
     }
+    return candle;
+  }
+
+  processHistoricalCandles(candles, options = {}) {
+    if (candles.length === 0) return [];
+    const startedAt = Date.now();
+    const prepared = candles.map(candle => ({
+      ...this._prepareCandle(candle, options),
+      historyOnly: options.retainOnly === true || candle.historyOnly === true,
+    }));
+    const { symbol, timeframe } = prepared[0];
+    const frameCtx = this.ctx.getSymbolTimeframeContext(symbol, timeframe);
+    const workingHistory = frameCtx.priceHistory.slice();
+    const workingTimes = new Set(workingHistory.map(candle => candle.t));
+    const existing = new Map(this.ctx._candleStore.getRetainedCandles(symbol, timeframe).map(candle => [candle.t, candle]));
+    const isLegacyRootMirrorCandle = normalizeCandleSymbol(symbol) === normalizeCandleSymbol(this.ctx.tradingPair)
+      && timeframe === this.ctx.candleTimeframe;
+    let rootHistory = isLegacyRootMirrorCandle ? this.ctx.priceHistory.slice() : null;
+    const results = prepared.map(candle => {
+      const previous = existing.get(candle.t);
+      const newerRetained = previous?.scopeKey === candle.scopeKey
+        && previous.historyObservedAt > candle.historyObservedAt;
+      if (newerRetained) return { candle: previous, acceptedAsNew: false, disposition: 'newer_observation_retained' };
+      // A cache-only row cannot demote an already active working candle.
+      if (workingTimes.has(candle.t)) candle.historyOnly = false;
+      existing.set(candle.t, candle);
+      return { candle, acceptedAsNew: false, disposition: candle.historyOnly ? 'retained_history' : 'applied' };
+    });
+    const applied = results.filter(result => result.disposition !== 'newer_observation_retained');
+    this.ctx._candleStore.addCandles(symbol, timeframe, applied.map(result => result.candle));
+    const working = applied.filter(result => !result.candle.historyOnly);
+    if (working.length > 0) {
+      const inputs = working.map(({ candle }) => ({
+        t: candle.t, o: candle.o, h: candle.h, l: candle.l, c: candle.c, v: candle.v,
+      }));
+      if (isLegacyRootMirrorCandle && this.ctx.indicatorEngine) this.ctx.indicatorEngine.updateCandles(inputs);
+      frameCtx.indicatorEngine.updateCandles(inputs);
+      for (const result of working) {
+        const { candle } = result;
+        const index = workingHistory.findIndex(previous => previous.etime === candle.etime);
+        const isUpdate = index !== -1;
+        if (isUpdate) workingHistory[index] = candle;
+        else {
+          const insertAt = workingHistory.findIndex(previous => previous.etime > candle.etime);
+          workingHistory.splice(insertAt === -1 ? workingHistory.length : insertAt, 0, candle);
+        }
+        if (workingHistory.length > this.ctx._candleStore.config.maxCandles) {
+          workingHistory.splice(0, workingHistory.length - this.ctx._candleStore.config.maxCandles);
+        }
+        if (isLegacyRootMirrorCandle) {
+          if (isUpdate) rootHistory[index] = candle;
+          else {
+            const insertAt = rootHistory.findIndex(previous => previous.etime > candle.etime);
+            rootHistory.splice(insertAt === -1 ? rootHistory.length : insertAt, 0, candle);
+          }
+          this.ctx.priceHistory = rootHistory;
+        }
+        this._updateCandleSignals(candle, frameCtx, workingHistory, isUpdate, isLegacyRootMirrorCandle);
+        if (isLegacyRootMirrorCandle) {
+          rootHistory = rootHistory.slice(-ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.legacyHistoryLimit'));
+          this.ctx.priceHistory = rootHistory;
+        }
+        result.acceptedAsNew = !isUpdate;
+        const traceId = options.traceId || candle.traceId;
+        if (traceId) emitTrace(this.ctx, 'CANDLE_ACCEPTED', {
+          traceId, symbol, timeframe, update: isUpdate, source: options.source,
+          priceHistory: workingHistory.length, close: candle.c, etime: candle.etime,
+          brokerId: candle.brokerId, accountId: candle.accountId, assetClass: candle.assetClass,
+          executionMode: candle.executionMode, scopeKey: candle.scopeKey,
+        });
+      }
+    }
+    const newCandles = working.filter(result => result.acceptedAsNew).length;
+    if (options.persist !== false && newCandles > 0) {
+      this.ctx.candleSaveCounter += newCandles;
+      const saveEvery = ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.saveEveryCandles');
+      if (this.ctx.candleSaveCounter >= saveEvery) {
+        this.ctx.saveCandleHistory();
+        this.ctx.candleSaveCounter %= saveEvery;
+      }
+    }
+    emitTrace(this.ctx, 'CANDLE_HISTORY_APPLIED', {
+      traceId: options.traceId || prepared[0].traceId, source: options.source,
+      symbol, timeframe, brokerId: prepared[0].brokerId, accountId: prepared[0].accountId,
+      assetClass: prepared[0].assetClass, executionMode: prepared[0].executionMode,
+      scopeKey: prepared[0].scopeKey, received: prepared.length, working: working.length,
+      newCandles, newerObservationsRetained: results.length - applied.length,
+      startedAt: new Date(startedAt).toISOString(), elapsedMs: Date.now() - startedAt,
+    });
+    return results;
+  }
+
+  _updateCandleSignals(candle, frameCtx, history, isUpdate, isLegacyRootMirrorCandle) {
+    this.ctx.strategyOrchestrator.ingestMarketCandle(candle.symbol, candle);
+    if (!isUpdate) {
+      if (isLegacyRootMirrorCandle && this.ctx.emaCrossover) this.ctx.emaCrossoverSignal = this.ctx.emaCrossover.update(candle, this.ctx.priceHistory);
+      if (isLegacyRootMirrorCandle && this.ctx.maDynamicSR) this.ctx.maDynamicSRSignal = this.ctx.maDynamicSR.update(candle, this.ctx.priceHistory);
+      if (isLegacyRootMirrorCandle && this.ctx.liquiditySweep) this.ctx.liquiditySweepSignal = this.ctx.liquiditySweep.feedCandle(candle);
+      if (frameCtx.emaCrossover) frameCtx.emaCrossoverSignal = frameCtx.emaCrossover.update(candle, history);
+      if (frameCtx.maDynamicSR) frameCtx.maDynamicSRSignal = frameCtx.maDynamicSR.update(candle, history);
+    }
+    if (isLegacyRootMirrorCandle && this.ctx.volumeProfile) this.ctx.volumeProfile.update(candle, this.ctx.priceHistory);
+    if (frameCtx.volumeProfile) frameCtx.volumeProfile.update(candle, history);
+  }
+
+  processNewCandle(candle, options = {}) {
+    const persist = options.persist !== false;
+    const traceId = this._resolveTraceContext(options).traceId || candle?.traceId || null;
+    candle = this._prepareCandle(candle, options);
+    const candleTimeframe = this._resolveCandleTimeframe(candle);
 
     const candleStoreSymbol = candle.symbol;
     if (options.retainOnly === true) {
@@ -492,9 +600,7 @@ class CandleProcessor {
       frameCtx.indicatorEngine.updateCandle({
         t: candle.t, o: candle.o, h: candle.h, l: candle.l, c: candle.c, v: candle.v
       });
-      this.ctx.strategyOrchestrator.ingestMarketCandle(candleStoreSymbol, candle);
-      if (isLegacyRootMirrorCandle && this.ctx.volumeProfile) this.ctx.volumeProfile.update(candle, this.ctx.priceHistory);
-      if (frameCtx.volumeProfile) frameCtx.volumeProfile.update(candle, frameCtx.priceHistory);
+      this._updateCandleSignals(candle, frameCtx, frameCtx.priceHistory, true, isLegacyRootMirrorCandle);
       if (traceId) {
         emitTrace(this.ctx, 'CANDLE_ACCEPTED', {
           traceId,
@@ -545,15 +651,6 @@ class CandleProcessor {
       });
     }
 
-    // Feed modular entry systems (only on NEW candles, not updates)
-    this.ctx.strategyOrchestrator.ingestMarketCandle(candleStoreSymbol, candle);
-    if (isLegacyRootMirrorCandle && this.ctx.emaCrossover) this.ctx.emaCrossoverSignal = this.ctx.emaCrossover.update(candle, this.ctx.priceHistory);
-    if (isLegacyRootMirrorCandle && this.ctx.maDynamicSR) this.ctx.maDynamicSRSignal = this.ctx.maDynamicSR.update(candle, this.ctx.priceHistory);
-    // 2026-05-04: BreakAndRetest moved to self-contained pattern (owned by StrategyOrchestrator).
-    if (isLegacyRootMirrorCandle && this.ctx.liquiditySweep) this.ctx.liquiditySweepSignal = this.ctx.liquiditySweep.feedCandle(candle);
-
-    if (isLegacyRootMirrorCandle && this.ctx.volumeProfile) this.ctx.volumeProfile.update(candle, this.ctx.priceHistory);
-
     // CC-C Multi-Symbol Commit 3/6: per-symbol routing for NEW-candle path.
     // Routes the new candle to its SymbolTradingContext's signal modules and
     // indicatorEngine. symCtx.priceHistory is a getter onto candleStore (Trey
@@ -573,9 +670,7 @@ class CandleProcessor {
       frameCtx.indicatorEngine.updateCandle({
         t: candle.t, o: candle.o, h: candle.h, l: candle.l, c: candle.c, v: candle.v
       });
-      if (frameCtx.emaCrossover)   frameCtx.emaCrossoverSignal = frameCtx.emaCrossover.update(candle, frameCtx.priceHistory);
-      if (frameCtx.maDynamicSR)    frameCtx.maDynamicSRSignal  = frameCtx.maDynamicSR.update(candle, frameCtx.priceHistory);
-      if (frameCtx.volumeProfile)  frameCtx.volumeProfile.update(candle, frameCtx.priceHistory);
+      this._updateCandleSignals(candle, frameCtx, frameCtx.priceHistory, false, isLegacyRootMirrorCandle);
     }
     if (traceId) {
       emitTrace(this.ctx, 'CANDLE_ACCEPTED', {

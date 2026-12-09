@@ -1,0 +1,111 @@
+[
+  {
+    "name": "baseline-handoff",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "before"
+    ],
+    "stdin": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/baseline-source.json",
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/before-final.log",
+    "exitCode": 0,
+    "executedPrimaryFixtureSha256": "8f550f8adae93c38ae484512752f5fb1a70be35105d1676117d1913f4f2f7ca1",
+    "qualification": "Baseline fixture copy preserves the earlier pin-only-in-before implementation; later fixtures pin supplied source in every mode."
+  },
+  {
+    "name": "revised-handoff",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "after"
+    ],
+    "stdin": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/candidate-final-source.json",
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/after-final.log",
+    "exitCode": 0,
+    "executedPrimaryFixtureSha256": "778e72868ea0129975d3fbd469e9aaf3c032826f96aa8f499910865b4e3a9a72",
+    "qualification": "Four source blobs from supplied payload were verified and written only inside the disposable snapshot."
+  },
+  {
+    "name": "rejected-recovery",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/recovery.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/recovery.cjs",
+      "candidate1"
+    ],
+    "stdin": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/candidate-1-source.json",
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/recovery-rejected.log",
+    "exitCode": 0,
+    "executedPrimaryFixtureSha256": "ba37d1846ca7d19a1cb56183c74fbe620fa6d4a0b6c98eebd785a0be7f94377b",
+    "qualification": "Four source blobs from supplied payload were verified and written only inside the disposable snapshot."
+  },
+  {
+    "name": "revised-recovery",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/recovery.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/recovery.cjs",
+      "after"
+    ],
+    "stdin": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/candidate-final-source.json",
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/recovery-final.log",
+    "exitCode": 0,
+    "executedPrimaryFixtureSha256": "ba37d1846ca7d19a1cb56183c74fbe620fa6d4a0b6c98eebd785a0be7f94377b",
+    "qualification": "Four source blobs from supplied payload were verified and written only inside the disposable snapshot."
+  },
+  {
+    "name": "revised-runner",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/handoff.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/runner.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/fixtures/runner.cjs",
+      "after"
+    ],
+    "stdin": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/candidate-final-source.json",
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/runner-receipts.log",
+    "exitCode": 0,
+    "executedPrimaryFixtureSha256": "9a63b18e2f6a20f59188a47c4b1f4f57a53ffd94f58948b1c00edd402098301b",
+    "qualification": "Four source blobs from supplied payload were verified and written only inside the disposable snapshot."
+  },
+  {
+    "name": "runner-syntax",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--",
+      "node",
+      "--check",
+      "run-empire-v2.js"
+    ],
+    "fullOutput": "ogz-meta/inbox/codex/2026-12-09/history-batch-handoff/private/runner-syntax.log",
+    "exitCode": 0
+  }
+]

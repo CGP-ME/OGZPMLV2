@@ -261,6 +261,38 @@ class IndicatorEngine {
     return this.getSnapshot();
   }
 
+  updateCandles(candles) {
+    this._refreshSettings();
+    const retained = [...this._previousCandleChunk, ...this._currentCandleChunk];
+    const merged = new Map(retained.map(candle => [_t(candle), candle]));
+    const latestTime = this._lastCandle() ? _t(this._lastCandle()) : null;
+    let changed = false;
+    let changesHistory = false;
+    for (const candle of candles) {
+      this._validateCandle(candle);
+      const time = _t(candle);
+      const previous = merged.get(time);
+      if (previous && _o(previous) === _o(candle) && _h(previous) === _h(candle)
+          && _l(previous) === _l(candle) && _c(previous) === _c(candle) && _v(previous) === _v(candle)) continue;
+      merged.set(time, candle);
+      changed = true;
+      if (latestTime !== null && time <= latestTime) changesHistory = true;
+    }
+    if (changed) {
+      const ordered = [...merged.values()].sort((left, right) => _t(left) - _t(right));
+      if (changesHistory) {
+        // Merge the complete historical response before replaying. The retained
+        // checkpoint owns the earlier accumulators; a working-window reset does not.
+        this._replayRetainedCandles(ordered);
+      } else {
+        for (const candle of ordered) {
+          if (latestTime === null || _t(candle) > latestTime) this._appendForwardCandle(candle);
+        }
+      }
+    }
+    return this.getSnapshot();
+  }
+
   _appendForwardCandle(c) {
     if (this._currentCandleChunk.length >= this.config.maxCandles) {
       this._previousCandleChunk = this._currentCandleChunk;

@@ -111,9 +111,15 @@ class CandleStore {
    * @param {Array} candles - Array of OHLCV candles
    */
   addCandles(symbol, timeframe, candles) {
+    const merged = new Map(this._getCandles(symbol, timeframe).map(candle => [_t(candle), candle]));
     for (const candle of candles) {
-      this.addCandle(symbol, timeframe, candle);
+      this.validator.validateCandle(candle);
+      merged.set(_t(candle), candle);
     }
+    if (!this.store.has(symbol)) this.store.set(symbol, new Map());
+    this.store.get(symbol).set(timeframe, this._selectRetained(
+      [...merged.values()].sort((left, right) => _t(left) - _t(right)), timeframe
+    ));
   }
 
   // ═══════════════════════════════════════════════════════════════════════════

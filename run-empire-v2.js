@@ -1550,11 +1550,10 @@ class OGZPrimeV14Bot {
     const result = this._candleStore.loadFromDisk(candleFile, scopeEnvelope.brokerId, symbol, timeframe);
     const existing = new Set(this._candleStore.getRetainedCandles(symbol, timeframe).map(c => c.t));
     const restored = result.candles.filter(c => c.t < workingStart && !existing.has(c.t));
-    for (const candle of restored) {
-      this.candleProcessor.processNewCandle({ ...candle, ...scopeEnvelope, symbol, timeframe }, {
-        persist: false, retainOnly: true, source: 'native_history_cache',
-      });
-    }
+    this.candleProcessor.processHistoricalCandles(
+      restored.map(candle => ({ ...candle, ...scopeEnvelope, symbol, timeframe })),
+      { persist: false, retainOnly: true, source: 'native_history_cache' }
+    );
     const { candles, ...receipt } = result;
     emitTrace(this, 'NATIVE_HISTORY_RESTORE', { ...receipt, restored: restored.length, available: candles.length });
     console.log(`[NATIVE-HISTORY] restore ${JSON.stringify({ ...receipt, restored: restored.length, available: candles.length })}`);
@@ -1849,23 +1848,20 @@ class OGZPrimeV14Bot {
       for (const { timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, hydrationLimit, candles } of frames) {
         this.loadCandleHistory(symbol, timeframe, scopeEnvelope,
           candles[Math.max(0, candles.length - this._candleStore.config.maxCandles)].t);
-        for (let index = 0; index < candles.length; index += 1) {
-          const traceId = createTraceId('boot_rest');
-          const candle = {
-            ...candles[index],
-            ...scopeEnvelope,
-            historyOrigin: 'broker_rest', historyObservedAt: restRequestStartedAt,
-            historyComplete: candles[index].etime <= restRequestStartedAt,
-            traceId,
-          };
-          const acceptedAsNew = this.candleProcessor.processNewCandle(candle, {
-            persist: false,
-            retainOnly: index < candles.length - this._candleStore.config.maxCandles,
-            traceId,
-            source: 'boot_rest_hydration',
-          });
+        const history = candles.map((candle, index) => ({
+          ...candle, ...scopeEnvelope,
+          historyOrigin: 'broker_rest', historyObservedAt: restRequestStartedAt,
+          historyComplete: candle.etime <= restRequestStartedAt,
+          historyOnly: index < candles.length - this._candleStore.config.maxCandles,
+          traceId: createTraceId('boot_rest'),
+        }));
+        const appliedHistory = this.candleProcessor.processHistoricalCandles(history, {
+          persist: false, source: 'boot_rest_hydration',
+        });
+        for (let index = 0; index < appliedHistory.length; index += 1) {
+          const { candle, acceptedAsNew, disposition } = appliedHistory[index];
           emitTrace(this, 'BOOT_REST_HYDRATION_CANDLE', {
-            traceId,
+            traceId: history[index].traceId,
             source: 'boot_rest_hydration',
             symbol,
             timeframe,
@@ -1879,10 +1875,12 @@ class OGZPrimeV14Bot {
             executionMode: candle.executionMode,
             scopeKey: candle.scopeKey,
             acceptedAsNew,
+            disposition,
           });
         }
 
-        const latest = candles[candles.length - 1];
+        const symCtx = this.getSymbolTimeframeContext(symbol, timeframe);
+        const latest = symCtx.priceHistory.at(-1);
         const marketData = {
           symbol,
           price: latest.c,
@@ -1897,8 +1895,7 @@ class OGZPrimeV14Bot {
         if (symbol === normalizeRuntimeSymbol(this.tradingPair) && timeframe === this.candleTimeframe) {
           this.marketData = marketData;
         }
-        const symCtx = this.getSymbolTimeframeContext(symbol, timeframe);
-        if (symCtx) symCtx.marketData = marketData;
+        symCtx.marketData = marketData;
         if (stateManager && stateManager.updateLastPrice) {
           // REST can include an unfinished interval with a future scheduled end.
           const markCandle = candles.findLast(candle => candle.etime <= restRequestStartedAt);
@@ -1923,6 +1920,10 @@ class OGZPrimeV14Bot {
           }),
           latestEndTime: latest.etime });
         console.log(`[BOOT][REST-HYDRATE] symbol=${symbol} timeframe=${timeframe} candles=${candles.length} latest=${new Date(latest.etime).toISOString()} close=${latest.c}`);
+        // Publish a complete frame before native callbacks resume. Recheck the
+        // existing owner fence after yielding; a session may have changed.
+        await new Promise(resolve => setImmediate(resolve));
+        if (!scopeIsCurrent()) return { ...receipt, status: 'session_changed' };
       }
       for (const code of ['rest_hydration_unavailable', 'native_feed_unavailable']) {
         if (!stateManager.isSymbolHalted(symbol, code)) continue;

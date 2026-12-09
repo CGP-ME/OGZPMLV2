@@ -1,0 +1,89 @@
+{
+  "capturedAt": "2026-12-09T04:25:03.408034+00:00",
+  "files": [
+    {
+      "path": "fixtures/handoff.cjs",
+      "bytes": 11796,
+      "sha256": "778e72868ea0129975d3fbd469e9aaf3c032826f96aa8f499910865b4e3a9a72",
+      "published": true
+    },
+    {
+      "path": "fixtures/recovery.cjs",
+      "bytes": 2890,
+      "sha256": "ba37d1846ca7d19a1cb56183c74fbe620fa6d4a0b6c98eebd785a0be7f94377b",
+      "published": true
+    },
+    {
+      "path": "fixtures/runner.cjs",
+      "bytes": 7359,
+      "sha256": "9a63b18e2f6a20f59188a47c4b1f4f57a53ffd94f58948b1c00edd402098301b",
+      "published": true
+    },
+    {
+      "path": "private/handoff-baseline-final.cjs",
+      "bytes": 11820,
+      "sha256": "8f550f8adae93c38ae484512752f5fb1a70be35105d1676117d1913f4f2f7ca1",
+      "published": false
+    },
+    {
+      "path": "private/baseline-source.json",
+      "bytes": 339859,
+      "sha256": "a2df5086f0c9a0d0734fd09fd3d6831d5056db5c39be9d05ca1b6230944a1930",
+      "published": false
+    },
+    {
+      "path": "private/candidate-1-source.json",
+      "bytes": 346633,
+      "sha256": "d51ba0a65e50377ae069ff62fabb4b31479612021af1bf900aee9579bdbc370a",
+      "published": false
+    },
+    {
+      "path": "private/candidate-final-source.json",
+      "bytes": 347200,
+      "sha256": "66e0af73a5faf58426c05dd8707c6ab1ea9fc0e95a4281be9365b7ad1dbe66b7",
+      "published": false
+    },
+    {
+      "path": "private/before-final.log",
+      "bytes": 150065,
+      "sha256": "cc92cecb9384c72f2799d4270b5f75d8d79c9264286fae5695b7117c0aa3a15e",
+      "published": false
+    },
+    {
+      "path": "private/after-final.log",
+      "bytes": 26832,
+      "sha256": "da9a7aa2fd67679905735ff2ccc3daf4aa33acc1b51ac7499f8a19cd484c67bc",
+      "published": false
+    },
+    {
+      "path": "private/recovery-rejected.log",
+      "bytes": 491260,
+      "sha256": "a299cd04419db7b855e77c210c9d1ff65d537f88ee3d060de40caeb1320e224c",
+      "published": false
+    },
+    {
+      "path": "private/recovery-final.log",
+      "bytes": 491249,
+      "sha256": "b429d730770dbe1377f4b52f1242ce6ea90790397e0359e45d62e7cef542354f",
+      "published": false
+    },
+    {
+      "path": "private/runner-receipts.log",
+      "bytes": 11071,
+      "sha256": "305fedd0219feb916db5809139c5c0c041049cdb6bf0162c492d4b84909236d8",
+      "published": false
+    },
+    {
+      "path": "private/inherited-before.json",
+      "bytes": 1019,
+      "sha256": "7de4953710fa935e69d4bba6d8e4939765ee257d9a1eda338d3840fcfcfd7009",
+      "published": false
+    },
+    {
+      "path": "source-census.json",
+      "bytes": 94290,
+      "sha256": "62fff63593e890a9a79cc3976532477a797d40245a138bfa1997ce67eed2b2fc",
+      "published": true
+    }
+  ]
+}
