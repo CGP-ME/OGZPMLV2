@@ -2650,6 +2650,20 @@ function openingRangeBreakoutConfigurationProblem(config) {
   return null;
 }
 
+// Each strategy owns these provisional entry-confirmation controls. The numeric
+// domains describe valid input, not a recommendation or a win probability.
+const ENTRY_CONFIRMATION_FIELDS = {
+  calibration: { type: 'string', values: ['provisional', 'operator_calibrated'], unit: 'calibration status' },
+  timeframes: { type: 'array', itemType: 'string', minItems: 0, maxItems: 7, unit: 'broker-native frames' },
+  check: { type: 'string', values: ['trend_alignment', 'macd_alignment', 'rsi_extreme'], unit: 'confirmation method' },
+  minimumConfirmations: { type: 'number', integer: true, min: 0, max: 7, unit: 'confirmed higher frames' },
+  scoreBonusPerConfirmation: { type: 'number', min: 0, max: 1, unit: 'selection score points' },
+  baseSizeMultiplier: { type: 'number', min: 0, exclusiveMin: true, max: Number.MAX_SAFE_INTEGER / 8, unit: 'multiplier' },
+  sizeBonusPerConfirmation: { type: 'number', min: 0, max: Number.MAX_SAFE_INTEGER / 8, unit: 'multiplier increment' },
+  rsiBuyMax: { type: 'number', min: 0, max: 100, unit: 'RSI' },
+  rsiSellMin: { type: 'number', min: 0, max: 100, unit: 'RSI' },
+};
+
 // This is the delivered hot-edit surface, not a list of every declared setting.
 // Add fields only with their producer/consumer connection in the same change.
 const EDITABLE_SETTINGS = deepFreeze({
@@ -2658,6 +2672,15 @@ const EDITABLE_SETTINGS = deepFreeze({
   'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },
   'fibonacci.minimumHistoryCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci minimum history candles', effect: 'next_fibonacci_analysis' },
   'entryLogic.warmupCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Global analysis warmup candles', effect: 'next_entry_evaluation' },
+  ...Object.fromEntries([
+    'EMASMACrossover', 'LiquiditySweep', 'BreakRetest', 'RSI', 'MADynamicSR',
+    'CandlePattern', 'MarketRegime', 'OGZTPO', 'OpeningRangeBreakout', 'SmartMoneySweep',
+    'DonchianBreakout', 'PropSafeEMAPullback', 'EMATrendRetest', 'RSI2MeanReversion',
+    'TimeSeriesMomentum', 'NoWickImbalance',
+  ].flatMap(strategyName => Object.entries(ENTRY_CONFIRMATION_FIELDS).map(([field, domain]) => [
+    `strategies.${strategyName}.entryConfirmation.${field}`,
+    { ...domain, label: `${strategyName} entry confirmation: ${field}`, effect: 'next_strategy_entry_proposal' },
+  ]))),
   ...Object.fromEntries([
     ['maxTokens', 'TRAI LLM maximum request tokens', { type: 'number', min: 1, max: 200000, integer: true, unit: 'tokens' }],
     ['minimumTokens', 'TRAI LLM minimum request tokens', { type: 'number', min: 0, max: 200000, integer: true, unit: 'tokens' }],
@@ -4256,6 +4279,37 @@ function getEntrySizingInput() {
   return _cached.entrySizing;
 }
 
+function getStrategyEntryInput(strategyName, config = null) {
+  if (!config) {
+    if (!_cached) load({ silent: true });
+    config = _cached.config;
+  }
+  const path = `strategies.${strategyName}.entryConfirmation`;
+  const value = readConfiguredPath(config, path);
+  const issues = [];
+  for (const [field, domain] of Object.entries(ENTRY_CONFIRMATION_FIELDS)) {
+    const item = value?.[field];
+    const valid = domain.type === 'array'
+      ? Array.isArray(item) && item.length <= domain.maxItems
+        && new Set(item).size === item.length
+        && item.every(frame => config.orchestrator.mtfTimeframes.includes(frame))
+      : typeof item === domain.type
+        && (!domain.values || domain.values.includes(item))
+        && (domain.type !== 'number' || (Number.isFinite(item)
+          && item >= domain.min && item <= domain.max
+          && (!domain.exclusiveMin || item > domain.min)
+          && (!domain.integer || Number.isSafeInteger(item))));
+    if (!valid) issues.push({ path: `${path}.${field}`, reason: item === undefined ? 'missing_setting' : 'invalid_setting_value' });
+  }
+  if (issues.length === 0 && value.rsiBuyMax >= value.rsiSellMin) {
+    issues.push({ path, reason: 'rsi_buy_threshold_must_be_below_sell_threshold' });
+  }
+  if (issues.length === 0 && value.minimumConfirmations > value.timeframes.length) {
+    issues.push({ path, reason: 'required_confirmations_exceed_configured_frames' });
+  }
+  return { path, policy: issues.length === 0 ? value : null, issues };
+}
+
 function getSettingsView() {
   if (!_cached) load({ silent: true });
   return {
@@ -4418,6 +4472,10 @@ function saveSettings(request) {
   const nextEntrySizing = buildEntrySizingInput(nextConfig);
   if (nextEntrySizing.issues.length > 0) {
     return reject('invalid_entry_sizing_configuration', { issues: nextEntrySizing.issues });
+  }
+  for (const strategyName of new Set(entries.filter(([key]) => key.includes('.entryConfirmation.')).map(([key]) => key.split('.')[1]))) {
+    const input = getStrategyEntryInput(strategyName, nextConfig);
+    if (input.issues.length > 0) return reject('invalid_strategy_entry_confirmation', { issues: input.issues });
   }
   if (entries.some(([key]) => /^exitContracts\.[A-Za-z0-9_]+\.profitManagement\.trail\./.test(key))) {
     for (const contract of Object.values(nextConfig.exitContracts)) {
@@ -4664,6 +4722,7 @@ const exported = Object.assign(ConfigLoader, {
   getReceipt,
   getSettingsView,
   getEntrySizingInput,
+  getStrategyEntryInput,
   saveSettings,
   fingerprint,
   snapshot,

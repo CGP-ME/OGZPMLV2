@@ -3201,6 +3201,21 @@
   },
   "strategies": {
     "MADynamicSR": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "entryMaPeriod": 20,
       "srMaPeriod": 200,
       "touchZonePct": 0.6,
@@ -3259,6 +3274,21 @@
       }
     },
     "EMASMACrossover": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "decayBars": 10,
       "decayMinMultiplier": 0.6,
       "velocityWindowBars": 5,
@@ -3282,6 +3312,21 @@
       }
     },
     "LiquiditySweep": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "sweepLookbackBars": 50,
       "sweepMinExtensionPct": 0.1,
       "sweepExtensionBandMult": 5,
@@ -3308,6 +3353,21 @@
       }
     },
     "RSI": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "rsi_extreme",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "period": 5,
       "buyBelow": 35,
       "exitAbove": 50,
@@ -3335,6 +3395,21 @@
       "recalcInterval": 5
     },
     "BreakRetest": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "sessionLookback": 96,
       "srZonePct": 0.5,
       "minLevelTests": 2,
@@ -3377,18 +3452,63 @@
       }
     },
     "CandlePattern": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "confluenceBoost": {
         "enabled": false,
         "weight": 0
       }
     },
     "MarketRegime": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "confluenceBoost": {
         "enabled": false,
         "weight": 0
       }
     },
     "SmartMoneySweep": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "minimumHistoryBars": 30,
       "vpDays": 5,
       "vpBins": 50,
@@ -3438,6 +3558,21 @@
       }
     },
     "OpeningRangeBreakout": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "sessionOpenHourUTC": 14,
       "sessionOpenET": "09:30",
       "sessionTimeZone": "America/New_York",
@@ -3453,6 +3588,21 @@
       }
     },
     "DonchianBreakout": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "entryPeriod": 20,
       "atrPeriod": 20,
       "allowShorts": false,
@@ -3462,6 +3612,21 @@
       }
     },
     "OGZTPO": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "macd_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "mode": "standard",
       "dynamicSL": true,
       "confluence": false,
@@ -3503,6 +3668,21 @@
       }
     },
     "NoWickImbalance": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "maxCandleAge": 9,
       "swingLookback": 20,
       "minBodyPercent": 0.3,
@@ -3518,6 +3698,21 @@
       }
     },
     "PropSafeEMAPullback": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "fastEmaPeriod": 9,
       "pullbackEmaPeriod": 21,
       "trendEmaPeriod": 50,
@@ -3543,6 +3738,21 @@
       }
     },
     "EMATrendRetest": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "emaPeriods": "9,20,21,50,100,200",
       "atrPeriod": 14,
       "slopeLookbackBars": 5,
@@ -3567,6 +3777,21 @@
       }
     },
     "RSI2MeanReversion": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "rsi_extreme",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "rsiPeriod": 2,
       "rsiEntry": 10,
       "rsiEntryOB": 95,
@@ -3581,6 +3806,21 @@
       }
     },
     "TimeSeriesMomentum": {
+      "entryConfirmation": {
+        "calibration": "provisional",
+        "timeframes": [
+          "1h",
+          "4h",
+          "1d"
+        ],
+        "check": "trend_alignment",
+        "minimumConfirmations": 0,
+        "scoreBonusPerConfirmation": 0,
+        "baseSizeMultiplier": 1,
+        "sizeBonusPerConfirmation": 0,
+        "rsiBuyMax": 40,
+        "rsiSellMin": 60
+      },
       "lookback": 100,
       "trendPeriod": 200,
       "atrPeriod": 14,

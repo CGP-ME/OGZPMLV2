@@ -1,0 +1,35 @@
+{
+  "mode": "strategy_exits",
+  "baseProfile": "backtest-all",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "RIOT",
+    "symbols": [
+      "RIOT"
+    ],
+    "candleTimeframe": "15m"
+  },
+  "variants": [
+    {
+      "strategy": "CandlePattern",
+      "name": "target-025-mechanism-probe",
+      "changes": {
+        "profitManagement.trail.enabled": false,
+        "profitManagement.beScaleOut.enabled": false,
+        "profitManagement.tieredExit.enabled": false,
+        "takeProfitPercent": 0.25
+      }
+    },
+    {
+      "strategy": "CandlePattern",
+      "name": "target-150-mechanism-probe",
+      "changes": {
+        "profitManagement.trail.enabled": false,
+        "profitManagement.beScaleOut.enabled": false,
+        "profitManagement.tieredExit.enabled": false,
+        "takeProfitPercent": 1.5
+      }
+    }
+  ]
+}

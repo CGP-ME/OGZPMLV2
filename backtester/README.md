@@ -153,6 +153,53 @@ CSV comparisons name the strategy and variant and preserve its changes as JSON.
 Detailed implementation, replay and review receipts are in the
 [exit-selectability record](../ogz-meta/inbox/codex/2026-12-09/strategy-exit-selectability/README.md).
 
+## Provisional strategy entry confirmation
+
+Each of the 16 built-in strategies owns `strategies.<name>.entryConfirmation` in
+`config/settings.json`. The production selector reads this policy for each proposal
+before choosing a winner. The same production owner runs during replay. The
+[December 9 receipts](../ogz-meta/inbox/codex/2026-12-09/strategy-entry-scaffolding/README.md)
+distinguish isolated behavior, completed historical trades and runtime activation.
+
+| Control | Provisional value | Meaning |
+| --- | --- | --- |
+| `calibration` | `provisional` | These are plumbing values, not optimized trading recommendations |
+| `timeframes` | `1h`, `4h`, `1d` | Inspect only listed frames strictly higher than the proposal's frame |
+| `check` | `trend_alignment`, `macd_alignment` or `rsi_extreme` | Each strategy selects its own check; all use the existing MTF indicator producer |
+| `minimumConfirmations` | `0` | No additional confirmation is required; absence is still recorded as unavailable |
+| `scoreBonusPerConfirmation` | `0` | No new score boost |
+| `baseSizeMultiplier` | `1` | No new base size adjustment |
+| `sizeBonusPerConfirmation` | `0` | No new size increment per confirmation |
+| `rsiBuyMax`, `rsiSellMin` | `40`, `60` | Provisional RSI limits when that check is selected |
+
+RSI and RSI2MeanReversion initially select `rsi_extreme`; OGZTPO selects
+`macd_alignment`; the other 13 select `trend_alignment`. Trend checks compare
+finite fast/slow SMA values in the proposed direction. MACD checks its line's
+sign. RSI checks the applicable explicit threshold. Equal moving averages or a
+zero MACD line confirm neither direction. This does not rerun a strategy's entire
+entry setup on another frame. MTF indicator periods remain shared configuration.
+
+Only candles with recorded completion and the matching decision scope/cutoff feed
+the confirmation snapshot. Each receipt records the check, actual values, latest
+admitted candle end time, status, owner policy, score change and size multiplier.
+Unavailable evidence is neither a zero indicator nor a confirmed check. If required
+confirmations are not met, that proposal is excluded before selection. Lower/equal
+frames are explicitly not applicable; a daily entry has no higher frame in this list.
+
+The explicit multiplier is `baseSizeMultiplier + confirmedCount × sizeBonusPerConfirmation`.
+It combines with existing direction-confluence and regime sizing before account
+limits and quantity rounding. A score bonus also changes bounded public confidence,
+which existing sizing and frozen exit-policy calculations consume; it is **not a
+selection-only control**. Existing strategy entry rules and four strategy-specific
+MTF adjustments remain in place and retain their separate attribution.
+
+The existing settings writer supports these owner-specific edits and rejects invalid
+values before publication. These settings are visible in its schema/provenance view;
+browser interaction is separate evidence. Canonical values flow into a replay's frozen
+configuration. The Python matrix does not yet provide dedicated sweep axes for these
+new controls; do not invent command flags for them. Comparing profitable values across
+the complete gauntlet is later work, not an acceptance condition for this plumbing.
+
 ## Copyable explicit-value example
 
 The supplied [confidence-example.json](confidence-example.json) compares 0.40, 0.50 and 0.60 thresholds for EMASMACrossover. ATR minimum stays at 0.4 percent and the strategy stop input stays at -0.5 percent in all three cases. Those fixed values were read from the current settings; the three confidence values are illustrative experiments, not approved live policy. `0.60` is a score threshold, not a claim of a calibrated 60% win probability. The plan applies that threshold to the global entry gate and selected strategy contract floors, including their timeframe entries. It enables the existing ATR filter in each cell; it does not change the confidence-producing formula.

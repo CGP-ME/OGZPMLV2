@@ -272,7 +272,8 @@ class MultiTimeframeAdapter extends EventEmitter {
     const candles = {};
     const indicators = new Map();
     for (const [timeframe, history] of this.candles) {
-      const closed = history.filter(candle => candle.etime <= closedCandle.etime
+      const closed = history.filter(candle => candle.historyComplete === true
+        && candle.etime <= closedCandle.etime
         && scopeFields.every(field => candle[field] === closedCandle[field]));
       candles[timeframe] = structuredClone(closed);
       if (closed.length >= ConfigLoader.get('orchestrator.mtfAdapter.minCandlesForAnalysis')) {

@@ -20,6 +20,17 @@ Trey selected `codex/archive-legacy-env` for the current recovery on 2026-11-09,
 superseding the older `astra-era` branch reference. Verify the checkout before
 delivery; do not switch branches or include unrelated work implicitly.
 
+## Plumbing before parameter tuning — Trey, 2026-12-09
+
+For the remaining authorized walk work, build the selectable mechanism and use
+explicitly labeled provisional configuration values where a new numeric control
+needs a value. Verify its actual effect; choose profitable numbers later through
+backtesting. This is not permission to replace existing trading settings, invent
+missing market/broker data, hide an override, or claim a placeholder is calibrated.
+Keep the configuration owner and its actual downstream effects in the receipts.
+The [strategy entry scaffold](../inbox/codex/2026-12-09/strategy-entry-scaffolding/README.md)
+records the first implementation of this instruction.
+
 ## Running observability catalog — Trey, 2026-12-08
 
 Read the maintenance instructions in the [bot observability catalog](../inbox/codex/2026-12-08/bot-observability-catalog/README.md)

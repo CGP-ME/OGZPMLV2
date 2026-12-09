@@ -1345,6 +1345,62 @@ class StrategyOrchestrator {
     return { applied: true };
   }
 
+  _evaluateEntryConfirmation(result, ctx, input) {
+    const policy = input.policy;
+    const decisionInput = ctx.extras.mtf;
+    const entryDuration = TIMEFRAME_MS[result.timeframe];
+    const checks = policy.timeframes.map(timeframe => {
+      const receipt = { timeframe, check: policy.check, status: 'unavailable', values: null,
+        candleEndTime: null, reason: null };
+      if (!Number.isFinite(entryDuration)) return { ...receipt, reason: 'entry_timeframe_unavailable' };
+      if (TIMEFRAME_MS[timeframe] <= entryDuration) {
+        return { ...receipt, status: 'not_applicable', reason: 'not_a_higher_timeframe' };
+      }
+      const frame = decisionInput.indicators[timeframe];
+      const candles = decisionInput.candles[timeframe];
+      receipt.candleEndTime = candles?.length ? candles[candles.length - 1].etime : null;
+      if (!frame) return { ...receipt, reason: 'higher_frame_indicators_unavailable' };
+      let confirmed;
+      if (policy.check === 'trend_alignment') {
+        if (!Number.isFinite(frame.smaFast) || !Number.isFinite(frame.smaSlow)) {
+          return { ...receipt, reason: 'higher_frame_moving_averages_unavailable' };
+        }
+        receipt.values = { smaFast: frame.smaFast, smaSlow: frame.smaSlow };
+        confirmed = result.direction === 'buy' ? frame.smaFast > frame.smaSlow : frame.smaFast < frame.smaSlow;
+      } else if (policy.check === 'macd_alignment') {
+        if (!Number.isFinite(frame.macd?.macdLine)) return { ...receipt, reason: 'higher_frame_macd_unavailable' };
+        receipt.values = { macdLine: frame.macd.macdLine };
+        confirmed = result.direction === 'buy' ? frame.macd.macdLine > 0 : frame.macd.macdLine < 0;
+      } else if (policy.check === 'rsi_extreme') {
+        if (!Number.isFinite(frame.rsi)) return { ...receipt, reason: 'higher_frame_rsi_unavailable' };
+        receipt.values = { rsi: frame.rsi, threshold: result.direction === 'buy' ? policy.rsiBuyMax : policy.rsiSellMin };
+        confirmed = result.direction === 'buy' ? frame.rsi <= policy.rsiBuyMax : frame.rsi >= policy.rsiSellMin;
+      }
+      return { ...receipt, status: confirmed ? 'confirmed' : 'not_confirmed' };
+    });
+    const confirmedCount = checks.filter(check => check.status === 'confirmed').length;
+    const unavailableCount = checks.filter(check => check.status === 'unavailable').length;
+    const eligible = Number.isFinite(entryDuration) && confirmedCount >= policy.minimumConfirmations;
+    const receipt = {
+      owner: result.strategyName, configurationPath: input.path, policy: structuredClone(policy),
+      entryTimeframe: result.timeframe, direction: result.direction,
+      decisionCandleEndTime: decisionInput.candleEndTime, checks, confirmedCount, unavailableCount,
+      eligible, reason: !Number.isFinite(entryDuration) ? 'entry_timeframe_unavailable'
+        : eligible ? (policy.minimumConfirmations === 0 ? 'no_additional_confirmation_required' : 'required_confirmations_met')
+          : 'required_confirmations_not_met',
+      scoreBonus: confirmedCount * policy.scoreBonusPerConfirmation,
+      sizingMultiplier: policy.baseSizeMultiplier + confirmedCount * policy.sizeBonusPerConfirmation,
+    };
+    result.entryConfirmation = deepFreezePlain(receipt);
+    result.decisionAttribution.entryConfirmation = receipt;
+    recordRankingScoreChange(result, result.rankingScore + receipt.scoreBonus,
+      `${result.strategyName}.entryConfirmation`, {
+        name: 'strategy_entry_confirmation', type: 'additive', amount: receipt.scoreBonus,
+        configurationPath: input.path, confirmedCount, unavailableCount, passed: eligible,
+      });
+    return receipt;
+  }
+
   /**
    * Print diagnostic funnel at end of backtest
    */
@@ -2249,6 +2305,20 @@ class StrategyOrchestrator {
             });
           }
           this._applyStrategyMtfConfluence(candidate, ctx, strategy);
+          const entryInput = ConfigLoader.getStrategyEntryInput(strategy.name);
+          if (entryInput.policy === null) {
+            this._recordStrategyUnavailable({ strategyName: strategy.name, source: entryInput.path,
+              reason: 'entry_confirmation_configuration_unavailable', configurationIssues: entryInput.issues, ctx });
+            filteredResults.push({ ...candidate, rejectedBy: 'strategy_entry_confirmation',
+              rejectReason: entryInput.issues.map(issue => `${issue.path}:${issue.reason}`).join(', ') });
+            continue;
+          }
+          const entryConfirmation = this._evaluateEntryConfirmation(candidate, ctx, entryInput);
+          if (!entryConfirmation.eligible) {
+            filteredResults.push({ ...candidate, rejectedBy: 'strategy_entry_confirmation',
+              rejectReason: entryConfirmation.reason });
+            continue;
+          }
           results.push(candidate);
         }
       } catch (err) {
@@ -2673,7 +2743,14 @@ class StrategyOrchestrator {
     const cappedCount = Math.min(confluenceCount, confluenceConfig.maximumBucket);
     const confluenceSizing = entrySizingInput.multipliers;
     const rawSizingMultiplier = confluenceSizing[cappedCount];
-    const sizingMultiplier = rawSizingMultiplier * regimePositionMultiplier;
+    const sizingMultiplier = rawSizingMultiplier * regimePositionMultiplier * winner.entryConfirmation.sizingMultiplier;
+    const sizingContributors = {
+      strategy: winner.strategyName,
+      strategyEntryMultiplier: winner.entryConfirmation.sizingMultiplier,
+      sameDirectionMultiplier: rawSizingMultiplier,
+      regimeMultiplier: regimePositionMultiplier,
+      combinedMultiplier: sizingMultiplier,
+    };
 
     // ─── Step 7: Create exit contract from winning strategy ───
     let exitContract = null;
@@ -2772,6 +2849,8 @@ class StrategyOrchestrator {
       marketCondition: detectedRegimeType,
       exitContract,
       sizingMultiplier,
+      sizingContributors,
+      entryConfirmation: winner.entryConfirmation,
       confluence: {
         count: confluenceCount,
         strategies: agreeing.map(r => r.strategyName),
@@ -2795,6 +2874,7 @@ class StrategyOrchestrator {
         winnerConfidence: publicWinnerConfidence,
         confluenceCount,
         sizingMultiplier,
+        sizingContributors,
         unavailableStrategies: publicUnavailableStrategies,
         signals: publicResults.map(r => ({
           name: r.strategyName,

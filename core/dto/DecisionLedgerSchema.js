@@ -31,6 +31,7 @@ const StrategySignalSchema = z.object({
   name: z.string(),
   direction: z.enum(['long', 'short', 'hold']),
   baseConfidence: z.number().min(0).max(1),
+  decisionAttribution: z.record(z.string(), z.unknown()).optional(),
   reason: z.string(),
   learningSnapshot: LearningSnapshotSchema.nullable().optional(),
   indicatorValues: z.record(z.string(), z.union([z.number(), z.string(), z.null()])).optional(),
@@ -39,6 +40,7 @@ const StrategySignalSchema = z.object({
 const OrchestratorDecisionSchema = z.object({
   winnerStrategy: z.string().nullable(),
   finalConfidence: z.number().min(0).max(1),
+  decisionAttribution: z.record(z.string(), z.unknown()).optional(),
   winnerAttribution: z.object({
     status: z.enum(['exact', 'missing', 'ambiguous']),
     winnerIndex: z.number().int().min(0).nullable(),
@@ -51,6 +53,7 @@ const OrchestratorDecisionSchema = z.object({
   competingStrategies: z.array(z.object({
     name: z.string(),
     adjustedConfidence: z.number(),
+    decisionAttribution: z.record(z.string(), z.unknown()).optional(),
     rejected: z.boolean().optional(),
     rejectReason: z.string().nullable().optional(),
     learningSnapshot: LearningSnapshotSchema.nullable().optional(),
@@ -61,6 +64,7 @@ const ConfluenceSchema = z.object({
   count: z.number().int().min(0),
   agreeingStrategies: z.array(z.string()).optional(),
   sizingMultiplier: z.number(),
+  sizingContributors: z.record(z.string(), z.unknown()).optional(),
   reason: z.string().optional(),
 });
 
@@ -68,6 +72,8 @@ const PositionSizingSchema = z.object({
   basePercent: z.number(),
   confidenceMultiplier: z.number(),
   confluenceMultiplier: z.number(),
+  sizingContributors: z.record(z.string(), z.unknown()).optional(),
+  entryConfirmation: z.record(z.string(), z.unknown()).optional(),
   finalPercent: z.number(),
   finalSizeUsd: z.number(),
   formula: z.string(),

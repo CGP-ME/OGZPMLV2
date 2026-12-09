@@ -1148,9 +1148,11 @@ class CandleProcessor {
     const gapHistory = frameCtx.priceHistory;
     const lastCandle = gapHistory[gapHistory.length - 1];
     if (!isBacktesting && wrappedInput?.candleClosed === false && lastCandle
-        && lastCandle.etime === candle.t && lastCandle.brokerId === candle.brokerId) {
+        && lastCandle.historyComplete !== true
+        && lastCandle.etime <= candle.t && lastCandle.brokerId === candle.brokerId) {
       lastCandle.historyComplete = true;
       lastCandle.historyObservedAt = now;
+      this.ctx.strategyOrchestrator.ingestMarketCandle(lastCandle.symbol, lastCandle);
     }
     const isNewCandle = !lastCandle || lastCandle.etime !== candle.etime;
     const candleIntervalMs = timeframeToMs(candle.timeframe);

@@ -1,0 +1,1143 @@
+{
+  "candidate": {
+    "tree": "521eb43bfcd2ab6ff3fb529662bea2791e9f7d72",
+    "base": "18e6b10195c6995b3f62921097d6bb15fd7dc5fe",
+    "hashes": {
+      "config/settings.json": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+      "foundation/ConfigLoader.js": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+      "core/StrategyOrchestrator.js": "56da57b6f94a40a27a710b58bdf4f6fa7e57dccda993a5eddcc339413ce4746d",
+      "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+      "core/TradingLoop.js": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "core/CandleProcessor.js": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "run-empire-v2.js": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+    }
+  },
+  "isolated": {
+    "observations": 41,
+    "proof": {
+      "ownerCount": 16,
+      "realMtfProducer": true,
+      "realSelector": true,
+      "persistedAndReadBack": true,
+      "hotConfigurationIsolation": true,
+      "realEntryPlanner": true
+    },
+    "cases": [
+      {
+        "kind": "neutral_owner",
+        "owner": "EMASMACrossover",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "EMASMACrossover",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "MADynamicSR",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "MADynamicSR",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "LiquiditySweep",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "LiquiditySweep",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "BreakRetest",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "BreakRetest",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "RSI",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "RSI",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "MarketRegime",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "MarketRegime",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "OGZTPO",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "OGZTPO",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "OpeningRangeBreakout",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "OpeningRangeBreakout",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "SmartMoneySweep",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "SmartMoneySweep",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "NoWickImbalance",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "NoWickImbalance",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "DonchianBreakout",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "DonchianBreakout",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "PropSafeEMAPullback",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "PropSafeEMAPullback",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "EMATrendRetest",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "EMATrendRetest",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "RSI2MeanReversion",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "RSI2MeanReversion",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "TimeSeriesMomentum",
+        "action": null
+      },
+      {
+        "kind": "neutral_owner",
+        "owner": "TimeSeriesMomentum",
+        "action": null
+      },
+      {
+        "kind": "long_confirmed",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "short_conflicts",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "higher_only",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "no_higher_frame",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "missing_evidence",
+        "owner": "CandlePattern",
+        "action": null
+      },
+      {
+        "kind": "qualification_before_selection",
+        "owner": null,
+        "action": null
+      },
+      {
+        "kind": "actual_entry_planner",
+        "owner": null,
+        "action": "BUY"
+      },
+      {
+        "kind": "actual_entry_planner",
+        "owner": null,
+        "action": "SELL_SHORT"
+      },
+      {
+        "kind": "invalid_edit_rejected_without_publication",
+        "owner": null,
+        "action": null
+      }
+    ]
+  },
+  "closure": [
+    {
+      "phase": "before",
+      "beforeHourClose": {
+        "rows": 90,
+        "trend": "bullish"
+      },
+      "afterHourClose": {
+        "rows": 90,
+        "complete": false,
+        "trend": "bullish"
+      },
+      "observationOnlyDay": {
+        "rows": 90,
+        "complete": false,
+        "entryCycles": 2
+      },
+      "observationGap": {
+        "priorEnd": 1796922000000,
+        "nextStart": 1797008400000,
+        "priorComplete": false,
+        "requestedBackfills": [
+          [
+            1796922000000,
+            1797094800000
+          ]
+        ]
+      },
+      "scope": "Actual native handler extracted unchanged with AST, actual processor/store/frame engines/MTF/decision capture; synthetic events, no broker calls/orders."
+    },
+    {
+      "phase": "after",
+      "beforeHourClose": {
+        "rows": 89,
+        "trend": "bearish"
+      },
+      "afterHourClose": {
+        "rows": 90,
+        "complete": true,
+        "trend": "bullish"
+      },
+      "observationOnlyDay": {
+        "rows": 90,
+        "complete": true,
+        "entryCycles": 2
+      },
+      "observationGap": {
+        "priorEnd": 1796922000000,
+        "nextStart": 1797008400000,
+        "priorComplete": true,
+        "requestedBackfills": [
+          [
+            1796922000000,
+            1797094800000
+          ]
+        ]
+      },
+      "scope": "Actual native handler extracted unchanged with AST, actual processor/store/frame engines/MTF/decision capture; synthetic events, no broker calls/orders."
+    }
+  ],
+  "replays": [
+    {
+      "phase": "before",
+      "reportSha256": "1b47bc251d6d05f518bffbc744193e21c76ef20d6db58b5f2c748e05aafefc43",
+      "settingsSha256": "4b40ea6d7eaf7d1516dd74d37b94cd083b677b6ff5bffc777725757d25008351",
+      "marketSha256": "66654604629111c6e1d0220631874c77845521c743e49d9c296b580860286198",
+      "sourceHashes": {
+        "config/settings.json": "4b40ea6d7eaf7d1516dd74d37b94cd083b677b6ff5bffc777725757d25008351",
+        "foundation/ConfigLoader.js": "4d3a9890c40010d9561bff499c1c0ea6e0cd11fb628ac078c29d9c7374bab7e6",
+        "core/StrategyOrchestrator.js": "6f476c08344031def983b48d11931dd8bb7df9c7c311dc740b1953ed445cc753",
+        "core/OrderExecutor.js": "d7e31436266a0ebaea9d0ef4cf695eaf0f45c773153d2339423bf7fe2944709b",
+        "core/TradingLoop.js": "b4aa7ad0f0b238d98f41e803d694167c03cbb0bd320ead8d64c4bdf570b2b975",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "modules/MultiTimeframeAdapter.js": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+        "core/CandleProcessor.js": "aabcfa782de11c08aea328ca2b1d5107f9b8904d555bd7e697392652e6b51b4a",
+        "run-empire-v2.js": "aa4420751ba2ea026424f88975727ae95a60b5dcc1173dc9878dfebc2d38c9b9"
+      },
+      "summary": {
+        "totalTrades": 39,
+        "totalExitEvents": 39,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 20,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "51.3",
+        "startingBalance": 10000,
+        "finalBalance": 9981.660702500001,
+        "netPnlDollars": -18.33929749999939,
+        "netPnlPercent": "-0.18",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.5098687500000139,
+        "avgLoserDollars": -2.5545617105262983,
+        "avgWinnerPercent": "0.96",
+        "avgLoserPercent": "-1.72",
+        "maxDrawdownPercent": "0.34",
+        "maxDrawdownDollars": "33.99",
+        "profitFactor": "0.62",
+        "expectancy": "-0.47",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 6,
+          "strategy": "CandlePattern",
+          "pnl": "4.43"
+        },
+        "worstTrade": {
+          "number": 31,
+          "strategy": "CandlePattern",
+          "pnl": "-12.20"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 20,
+            "losses": 19,
+            "pnl": -18.33929749999939,
+            "count": 39
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 18,
+            "pnl": 23.52404000000022
+          },
+          "stop_loss": {
+            "count": 19,
+            "pnl": -48.53667249999967
+          },
+          "max_hold_winner": {
+            "count": 2,
+            "pnl": 6.673335000000058
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.1833929749999852,
+        "totalPnL": -18.33929749999939,
+        "duration": "3.7s",
+        "candlesProcessed": 256,
+        "candlesAttempted": 256,
+        "candlesAccepted": 256,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 39,
+        "completedPositions": 39,
+        "totals": {
+          "gross": -18.33929749999939,
+          "fees": 0.0,
+          "net": -18.33929749999939
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -18.33929749999939,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "runnerExitCode": 0,
+      "persistedCompletedLedgers": 39,
+      "firstFilledTrade": {
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:00:00.000Z",
+        "direction": "long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.8330775,
+        "stopLoss": -0.8,
+        "takeProfit": 0.25,
+        "size": 190.25508,
+        "entryOrderQuantity": 8,
+        "entryOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 8,
+        "closedOrderQuantity": 8,
+        "rawPnlDollars": 0.4095400000000211,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": 0.4095400000000211,
+        "netPnlPercent": 0.21525837838338988,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "take_profit",
+        "balanceBefore": 10000,
+        "balanceAfter": 10000.40954,
+        "holdTimeMinutes": 15
+      },
+      "firstSizingReceipt": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 2.02,
+        "confidencePercent": 0.0202,
+        "confluenceMultiplier": 1,
+        "finalPercent": 0.019025508,
+        "accountBalance": 10000,
+        "accountEquity": 10000,
+        "finalSizeUsd": 190.25508,
+        "formula": "1.0% base \u00d7 2.02 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 1.90% of equity $10000 = $190.26"
+      },
+      "offlineTraiCalls": 242,
+      "offlineTraiInitializationFailure": 1,
+      "featureAndLearningLimits": {
+        "FEATURE_VECTOR_UNAVAILABLE": 15,
+        "PATTERN_FEATURES_UNAVAILABLE": 15,
+        "no_entry_features": 2,
+        "PATTERN SYSTEM UNHEALTHY": 2
+      },
+      "recordedPatternOutcomes": 37
+    },
+    {
+      "phase": "neutral",
+      "reportSha256": "57b988b57624cbfc24171e15b5979ef8bdd448989fe90335b8e4a010e52e23ee",
+      "settingsSha256": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+      "marketSha256": "66654604629111c6e1d0220631874c77845521c743e49d9c296b580860286198",
+      "sourceHashes": {
+        "config/settings.json": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+        "foundation/ConfigLoader.js": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+        "core/StrategyOrchestrator.js": "56da57b6f94a40a27a710b58bdf4f6fa7e57dccda993a5eddcc339413ce4746d",
+        "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+        "core/TradingLoop.js": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+        "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+        "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "core/CandleProcessor.js": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+        "run-empire-v2.js": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+      },
+      "summary": {
+        "totalTrades": 39,
+        "totalExitEvents": 39,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 20,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "51.3",
+        "startingBalance": 10000,
+        "finalBalance": 9981.660702500001,
+        "netPnlDollars": -18.33929749999939,
+        "netPnlPercent": "-0.18",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.5098687500000139,
+        "avgLoserDollars": -2.5545617105262983,
+        "avgWinnerPercent": "0.96",
+        "avgLoserPercent": "-1.72",
+        "maxDrawdownPercent": "0.34",
+        "maxDrawdownDollars": "33.99",
+        "profitFactor": "0.62",
+        "expectancy": "-0.47",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 6,
+          "strategy": "CandlePattern",
+          "pnl": "4.43"
+        },
+        "worstTrade": {
+          "number": 31,
+          "strategy": "CandlePattern",
+          "pnl": "-12.20"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 20,
+            "losses": 19,
+            "pnl": -18.33929749999939,
+            "count": 39
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 18,
+            "pnl": 23.52404000000022
+          },
+          "stop_loss": {
+            "count": 19,
+            "pnl": -48.53667249999967
+          },
+          "max_hold_winner": {
+            "count": 2,
+            "pnl": 6.673335000000058
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.1833929749999852,
+        "totalPnL": -18.33929749999939,
+        "duration": "3.4s",
+        "candlesProcessed": 256,
+        "candlesAttempted": 256,
+        "candlesAccepted": 256,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 39,
+        "completedPositions": 39,
+        "totals": {
+          "gross": -18.33929749999939,
+          "fees": 0.0,
+          "net": -18.33929749999939
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -18.33929749999939,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "runnerExitCode": 0,
+      "persistedCompletedLedgers": 39,
+      "firstFilledTrade": {
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:00:00.000Z",
+        "direction": "long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.8330775,
+        "stopLoss": -0.8,
+        "takeProfit": 0.25,
+        "size": 190.25508,
+        "entryOrderQuantity": 8,
+        "entryOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 8,
+        "closedOrderQuantity": 8,
+        "rawPnlDollars": 0.4095400000000211,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": 0.4095400000000211,
+        "netPnlPercent": 0.21525837838338988,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "take_profit",
+        "balanceBefore": 10000,
+        "balanceAfter": 10000.40954,
+        "holdTimeMinutes": 15
+      },
+      "firstSizingReceipt": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 2.02,
+        "confidencePercent": 0.0202,
+        "confluenceMultiplier": 1,
+        "sizingContributors": {
+          "strategy": "CandlePattern",
+          "strategyEntryMultiplier": 1,
+          "sameDirectionMultiplier": 1,
+          "regimeMultiplier": 1,
+          "combinedMultiplier": 1
+        },
+        "entryConfirmation": {
+          "owner": "CandlePattern",
+          "configurationPath": "strategies.CandlePattern.entryConfirmation",
+          "policy": {
+            "calibration": "provisional",
+            "timeframes": [
+              "1h",
+              "4h",
+              "1d"
+            ],
+            "check": "trend_alignment",
+            "minimumConfirmations": 0,
+            "scoreBonusPerConfirmation": 0,
+            "baseSizeMultiplier": 1,
+            "sizeBonusPerConfirmation": 0,
+            "rsiBuyMax": 40,
+            "rsiSellMin": 60
+          },
+          "entryTimeframe": "15m",
+          "direction": "buy",
+          "decisionCandleEndTime": 1760103900000,
+          "checks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            }
+          ],
+          "confirmedCount": 0,
+          "unavailableCount": 3,
+          "eligible": true,
+          "reason": "no_additional_confirmation_required",
+          "scoreBonus": 0,
+          "sizingMultiplier": 1
+        },
+        "finalPercent": 0.019025508,
+        "accountBalance": 10000,
+        "accountEquity": 10000,
+        "finalSizeUsd": 190.25508,
+        "formula": "1.0% base \u00d7 2.02 confidence \u00d7 1.00 combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: 1.90% of equity $10000 = $190.26"
+      },
+      "offlineTraiCalls": 242,
+      "offlineTraiInitializationFailure": 1,
+      "featureAndLearningLimits": {
+        "FEATURE_VECTOR_UNAVAILABLE": 15,
+        "PATTERN_FEATURES_UNAVAILABLE": 15,
+        "no_entry_features": 2,
+        "PATTERN SYSTEM UNHEALTHY": 2
+      },
+      "recordedPatternOutcomes": 37
+    },
+    {
+      "phase": "sized",
+      "reportSha256": "d60b8ffc2c1e10a88be0157b9a154b5299208d6b8a00f18403e37e273abe8fc3",
+      "settingsSha256": "50626724d940b5628342e68a6adbd21a76122b9cc6e554870dc0643e386d142e",
+      "marketSha256": "66654604629111c6e1d0220631874c77845521c743e49d9c296b580860286198",
+      "sourceHashes": {
+        "config/settings.json": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+        "foundation/ConfigLoader.js": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+        "core/StrategyOrchestrator.js": "56da57b6f94a40a27a710b58bdf4f6fa7e57dccda993a5eddcc339413ce4746d",
+        "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+        "core/TradingLoop.js": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+        "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+        "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "core/CandleProcessor.js": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+        "run-empire-v2.js": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+      },
+      "summary": {
+        "totalTrades": 39,
+        "totalExitEvents": 39,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 20,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "51.3",
+        "startingBalance": 10000,
+        "finalBalance": 9978.680777500002,
+        "netPnlDollars": -21.319222499999242,
+        "netPnlPercent": "-0.21",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.901817750000017,
+        "avgLoserDollars": -3.1239777631578733,
+        "avgWinnerPercent": "0.96",
+        "avgLoserPercent": "-1.72",
+        "maxDrawdownPercent": "0.41",
+        "maxDrawdownDollars": "40.98",
+        "profitFactor": "0.64",
+        "expectancy": "-0.55",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 6,
+          "strategy": "CandlePattern",
+          "pnl": "5.54"
+        },
+        "worstTrade": {
+          "number": 31,
+          "strategy": "CandlePattern",
+          "pnl": "-14.91"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 20,
+            "losses": 19,
+            "pnl": -21.319222499999242,
+            "count": 39
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 18,
+            "pnl": 29.267970000000272
+          },
+          "stop_loss": {
+            "count": 19,
+            "pnl": -59.3555774999996
+          },
+          "max_hold_winner": {
+            "count": 2,
+            "pnl": 8.768385000000077
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.2131922249999807,
+        "totalPnL": -21.319222499999242,
+        "duration": "3.8s",
+        "candlesProcessed": 256,
+        "candlesAttempted": 256,
+        "candlesAccepted": 256,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 39,
+        "completedPositions": 39,
+        "totals": {
+          "gross": -21.319222499999245,
+          "fees": 0.0,
+          "net": -21.319222499999245
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -21.319222499999256,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "runnerExitCode": 0,
+      "persistedCompletedLedgers": 39,
+      "firstFilledTrade": {
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:00:00.000Z",
+        "direction": "long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.8330775,
+        "stopLoss": -0.8,
+        "takeProfit": 0.25,
+        "size": 237.81885,
+        "entryOrderQuantity": 10,
+        "entryOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 10,
+        "closedOrderQuantity": 10,
+        "rawPnlDollars": 0.5119250000000264,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": 0.5119250000000264,
+        "netPnlPercent": 0.21525837838338988,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "take_profit",
+        "balanceBefore": 10000,
+        "balanceAfter": 10000.511925,
+        "holdTimeMinutes": 15
+      },
+      "firstSizingReceipt": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 2.02,
+        "confidencePercent": 0.0202,
+        "confluenceMultiplier": 1.25,
+        "sizingContributors": {
+          "strategy": "CandlePattern",
+          "strategyEntryMultiplier": 1.25,
+          "sameDirectionMultiplier": 1,
+          "regimeMultiplier": 1,
+          "combinedMultiplier": 1.25
+        },
+        "entryConfirmation": {
+          "owner": "CandlePattern",
+          "configurationPath": "strategies.CandlePattern.entryConfirmation",
+          "policy": {
+            "calibration": "provisional",
+            "timeframes": [
+              "1h",
+              "4h",
+              "1d"
+            ],
+            "check": "trend_alignment",
+            "minimumConfirmations": 0,
+            "scoreBonusPerConfirmation": 0,
+            "baseSizeMultiplier": 1.25,
+            "sizeBonusPerConfirmation": 0,
+            "rsiBuyMax": 40,
+            "rsiSellMin": 60
+          },
+          "entryTimeframe": "15m",
+          "direction": "buy",
+          "decisionCandleEndTime": 1760103900000,
+          "checks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            }
+          ],
+          "confirmedCount": 0,
+          "unavailableCount": 3,
+          "eligible": true,
+          "reason": "no_additional_confirmation_required",
+          "scoreBonus": 0,
+          "sizingMultiplier": 1.25
+        },
+        "finalPercent": 0.023781885,
+        "accountBalance": 10000,
+        "accountEquity": 10000,
+        "finalSizeUsd": 237.81885,
+        "formula": "1.0% base \u00d7 2.02 confidence \u00d7 1.25 combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: 2.38% of equity $10000 = $237.82"
+      },
+      "offlineTraiCalls": 242,
+      "offlineTraiInitializationFailure": 1,
+      "featureAndLearningLimits": {
+        "FEATURE_VECTOR_UNAVAILABLE": 15,
+        "PATTERN_FEATURES_UNAVAILABLE": 15,
+        "no_entry_features": 2,
+        "PATTERN SYSTEM UNHEALTHY": 2
+      },
+      "recordedPatternOutcomes": 37
+    },
+    {
+      "phase": "working",
+      "reportSha256": "4e19efe1d29cbd50e191cd8180256f1bed9aa9cdf5d7976f7de48516e14c00aa",
+      "settingsSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "marketSha256": "66654604629111c6e1d0220631874c77845521c743e49d9c296b580860286198",
+      "sourceHashes": {
+        "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+        "foundation/ConfigLoader.js": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+        "core/StrategyOrchestrator.js": "56da57b6f94a40a27a710b58bdf4f6fa7e57dccda993a5eddcc339413ce4746d",
+        "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+        "core/TradingLoop.js": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+        "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+        "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "core/CandleProcessor.js": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+        "run-empire-v2.js": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+      },
+      "summary": {
+        "totalTrades": 39,
+        "totalExitEvents": 39,
+        "positionResults": {
+          "errors": [],
+          "pending": []
+        },
+        "winners": 20,
+        "losers": 19,
+        "breakeven": 0,
+        "winRate": "51.3",
+        "startingBalance": 10000,
+        "finalBalance": 9981.660702500001,
+        "netPnlDollars": -18.33929749999939,
+        "netPnlPercent": "-0.18",
+        "totalFeesPaid": 0,
+        "avgWinnerDollars": 1.5098687500000139,
+        "avgLoserDollars": -2.5545617105262983,
+        "avgWinnerPercent": "0.96",
+        "avgLoserPercent": "-1.72",
+        "maxDrawdownPercent": "0.34",
+        "maxDrawdownDollars": "33.99",
+        "profitFactor": "0.62",
+        "expectancy": "-0.47",
+        "maxLosingStreak": 5,
+        "maxWinningStreak": 3,
+        "bestTrade": {
+          "number": 6,
+          "strategy": "CandlePattern",
+          "pnl": "4.43"
+        },
+        "worstTrade": {
+          "number": 31,
+          "strategy": "CandlePattern",
+          "pnl": "-12.20"
+        },
+        "strategyStats": {
+          "CandlePattern": {
+            "wins": 20,
+            "losses": 19,
+            "pnl": -18.33929749999939,
+            "count": 39
+          }
+        },
+        "exitStats": {
+          "take_profit": {
+            "count": 18,
+            "pnl": 23.52404000000022
+          },
+          "stop_loss": {
+            "count": 19,
+            "pnl": -48.53667249999967
+          },
+          "max_hold_winner": {
+            "count": 2,
+            "pnl": 6.673335000000058
+          }
+        },
+        "initialBalance": 10000,
+        "totalReturn": -0.1833929749999852,
+        "totalPnL": -18.33929749999939,
+        "duration": "3.0s",
+        "candlesProcessed": 256,
+        "candlesAttempted": 256,
+        "candlesAccepted": 256,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 39,
+        "completedPositions": 39,
+        "totals": {
+          "gross": -18.33929749999939,
+          "fees": 0.0,
+          "net": -18.33929749999939
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -18.33929749999939,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "runnerExitCode": 0,
+      "persistedCompletedLedgers": 39,
+      "firstFilledTrade": {
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:00:00.000Z",
+        "direction": "long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.8330775,
+        "stopLoss": -0.8,
+        "takeProfit": 0.25,
+        "size": 190.25508,
+        "entryOrderQuantity": 8,
+        "entryOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 8,
+        "closedOrderQuantity": 8,
+        "rawPnlDollars": 0.4095400000000211,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": 0.4095400000000211,
+        "netPnlPercent": 0.21525837838338988,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "take_profit",
+        "balanceBefore": 10000,
+        "balanceAfter": 10000.40954,
+        "holdTimeMinutes": 15
+      },
+      "firstSizingReceipt": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 2.02,
+        "confidencePercent": 0.0202,
+        "confluenceMultiplier": 1,
+        "sizingContributors": {
+          "strategy": "CandlePattern",
+          "strategyEntryMultiplier": 1,
+          "sameDirectionMultiplier": 1,
+          "regimeMultiplier": 1,
+          "combinedMultiplier": 1
+        },
+        "entryConfirmation": {
+          "owner": "CandlePattern",
+          "configurationPath": "strategies.CandlePattern.entryConfirmation",
+          "policy": {
+            "calibration": "provisional",
+            "timeframes": [
+              "1h",
+              "4h",
+              "1d"
+            ],
+            "check": "trend_alignment",
+            "minimumConfirmations": 0,
+            "scoreBonusPerConfirmation": 0,
+            "baseSizeMultiplier": 1,
+            "sizeBonusPerConfirmation": 0,
+            "rsiBuyMax": 40,
+            "rsiSellMin": 60
+          },
+          "entryTimeframe": "15m",
+          "direction": "buy",
+          "decisionCandleEndTime": 1760103900000,
+          "checks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "unavailable",
+              "values": null,
+              "candleEndTime": null,
+              "reason": "higher_frame_indicators_unavailable"
+            }
+          ],
+          "confirmedCount": 0,
+          "unavailableCount": 3,
+          "eligible": true,
+          "reason": "no_additional_confirmation_required",
+          "scoreBonus": 0,
+          "sizingMultiplier": 1
+        },
+        "finalPercent": 0.019025508,
+        "accountBalance": 10000,
+        "accountEquity": 10000,
+        "finalSizeUsd": 190.25508,
+        "formula": "1.0% base \u00d7 2.02 confidence \u00d7 1.00 combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: 1.90% of equity $10000 = $190.26"
+      },
+      "offlineTraiCalls": 242,
+      "offlineTraiInitializationFailure": 1,
+      "featureAndLearningLimits": {
+        "FEATURE_VECTOR_UNAVAILABLE": 15,
+        "PATTERN_FEATURES_UNAVAILABLE": 15,
+        "no_entry_features": 2,
+        "PATTERN SYSTEM UNHEALTHY": 2
+      },
+      "recordedPatternOutcomes": 37
+    }
+  ],
+  "neutralComparison": {
+    "positions": 39,
+    "equalFields": [
+      "entryTime",
+      "exitTime",
+      "direction",
+      "entryPrice",
+      "exitPrice",
+      "stopLoss",
+      "takeProfit",
+      "size",
+      "entryOrderQuantity",
+      "entryOrderQuantityUnit",
+      "exitOrderQuantity",
+      "closedOrderQuantity",
+      "rawPnlDollars",
+      "entryOrderFeeDollars",
+      "entryFeeDollars",
+      "exitFeeDollars",
+      "feesDollars",
+      "netPnlDollars",
+      "netPnlPercent",
+      "strategyName",
+      "confidence",
+      "exitReason",
+      "balanceBefore",
+      "balanceAfter",
+      "holdTimeMinutes"
+    ],
+    "allEqual": true
+  },
+  "limits": [
+    "Finite synthetic checks and 256 native RIOT 15m rows, not performance optimization or complete gauntlet.",
+    "No broker fees in these runs; existing simulation slippage retained.",
+    "Live paper and browser proof are separate."
+  ],
+  "workingTreeProof": {
+    "observations": 41,
+    "positions": 39,
+    "realizedEqualityWithNeutral": true,
+    "qualification": "Includes preserved inherited working dependencies; candidate source review does not approve unrelated edits."
+  },
+  "sourceQualification": "Nine candidate-file overlays atop qualified working dependencies, including preserved inherited StateManager; not an otherwise clean pinned-tree replay."
+}

@@ -28,7 +28,7 @@ This is an internal evidence index, not published marketing or whole-bot accepta
 
 ## Coverage and freshness
 
-The running inventory has **15 entries** covering paths already inspected or
+The running inventory has **16 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
@@ -304,6 +304,30 @@ documentation change performs no new replay, runtime activation or browser test.
   entire download or all startup work. The older per-candle boot trace IDs are now
   allocated before application and cannot measure individual application times.
   This entry does not claim an already verified customer-facing timing panel.
+
+### OBS-016 — What confirmed this strategy's entry, and how did it affect size?
+
+- **Answer available:** A proposal identifies its own confirmation policy, provisional
+  status, selected higher frames, actual SMA/MACD/RSI inputs, candle end times,
+  confirmed/not-confirmed/unavailable/not-applicable statuses, eligibility and score
+  adjustment. The winner's receipt names its sizing factor alongside the existing
+  direction-confluence and regime factors. The filled ledger records final dollars
+  after account limits and quantity rounding.
+- **Path and inspection:** Canonical `strategies.<name>.entryConfirmation` -> ConfigLoader
+  settings view/writer -> broker completion handoff -> MultiTimeframeAdapter completed
+  decision snapshot -> StrategyOrchestrator pre-selection evaluation -> candidate
+  attribution/TradingLoop autopsy -> OrderExecutor plan and completed position ledger.
+  TradingLoop also includes the owner receipt in its dashboard decision payload.
+- **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
+  records source review, 41 isolated observations across all 16 owners, the actual
+  Kraken-shaped completion handoff, and three completed 256-candle replays with 39
+  positions each. Neutral controls preserve all 25 compared economic fields. A
+  non-neutral owner multiplier changes actual filled size and is retained in receipts.
+- **Limit:** These are configurable confirmations using the existing MTF indicator
+  service, not complete strategy reruns on every higher frame. Score changes also
+  feed existing confidence sizing and exits. Defaults are provisional and add no new
+  requirement or boost; missing data stays visible. Isolated/replay evidence is not
+  live activation, browser rendering, full-gauntlet performance or whole-bot acceptance.
 
 ## Remaining inventory as the walk proceeds
 

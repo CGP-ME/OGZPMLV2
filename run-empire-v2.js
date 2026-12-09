@@ -987,6 +987,7 @@ class OGZPrimeV14Bot {
           if (closedCandle && eventData.candleClosed === false) {
             closedCandle.historyComplete = true;
             closedCandle.historyObservedAt = Date.now();
+            this.strategyOrchestrator.ingestMarketCandle(sym, closedCandle);
           }
           let decisionInput = closedCandle && eventData.candleClosed === false
             ? this.tradingLoop.captureDecisionInput(sym, tf)
