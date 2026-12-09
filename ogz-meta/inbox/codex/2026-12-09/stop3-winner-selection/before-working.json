@@ -1,0 +1,2135 @@
+{
+  "phase": "before",
+  "fixtureSha256": "1ab26f6d7a1e7f353ea86f8c3100172c52bbc8fa96fbe5108196e3c9100cfc68",
+  "verifiedSourceCount": 854,
+  "sourceManifestSha256": "dd462ef74561f45f467dee5e4110c23bdf0bfe41d1507e6d227e1b4d22da6c68",
+  "higherTimeframeEvidence": {
+    "module": "MultiTimeframe",
+    "source": "MultiTimeframeAdapter.crossFrameScore",
+    "timestamp": 1796774400000,
+    "readyTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "totalTimeframes": 7,
+    "minReadyTimeframes": 2,
+    "available": true,
+    "unavailableReason": null,
+    "bullishCount": 7,
+    "bearishCount": 0,
+    "neutralCount": 0,
+    "overallBias": "bullish",
+    "confluenceScore": 0.30000000000000004,
+    "confidence": 1,
+    "rsiAverage": 58.169268278839695,
+    "rsiExtreme": false,
+    "trendAlignment": 1,
+    "timeframeSignals": {
+      "1m": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.05
+      },
+      "5m": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.08
+      },
+      "15m": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.1
+      },
+      "30m": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.1
+      },
+      "1h": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.15
+      },
+      "4h": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.17
+      },
+      "1d": {
+        "signal": "bullish",
+        "strength": 0.30000000000000004,
+        "rsi": 58.2,
+        "trend": "bullish",
+        "weight": 0.15
+      }
+    },
+    "shouldTrade": true,
+    "direction": "buy",
+    "reasoning": []
+  },
+  "observations": [
+    {
+      "name": "higher_score_wins",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.9,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        }
+      ],
+      "action": "SELL",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.9
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (90%) \u2014 Synthetic CandlePattern sell candidate",
+        "Confluence: 1 strategies agree on SELL",
+        "Sizing: 1x base position",
+        "  Opposing: MarketRegime says buy (80%)"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.9,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.9,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.9,
+              "final": 0.9
+            },
+            "finalConfidence": 0.9,
+            "publicConfidence": 0.9,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.9,
+                "score": 0.9
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Lower ranking score 0.8 than CandlePattern (0.9)",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "opposite_directions_equal_score",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        }
+      ],
+      "action": "SELL",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (80%) \u2014 Synthetic CandlePattern sell candidate",
+        "Confluence: 1 strategies agree on SELL",
+        "Sizing: 1x base position",
+        "  Opposing: MarketRegime says buy (80%)"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "opposite_directions_reversed",
+      "inputs": [
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        }
+      ],
+      "action": "BUY",
+      "winner": "MarketRegime",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.6,
+        "trailingActivation": 0.8,
+        "maxHoldTimeMinutes": 360,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [
+          "regime_change"
+        ],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "MarketRegime",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: MarketRegime 15m (80%) \u2014 Synthetic MarketRegime buy candidate",
+        "Confluence: 1 strategies agree on BUY",
+        "Sizing: 1x base position",
+        "  Opposing: CandlePattern says sell (80%)"
+      ],
+      "candidates": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; MarketRegime selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "same_direction_different_targets",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        }
+      ],
+      "action": "BUY",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (80%) \u2014 Synthetic CandlePattern buy candidate",
+        "Confluence: 2 strategies agree on BUY",
+        "Sizing: 1.5x base position",
+        "  Supporting: MarketRegime: Synthetic MarketRegime buy candidate"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "same_direction_targets_reversed",
+      "inputs": [
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        },
+        {
+          "name": "CandlePattern",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        }
+      ],
+      "action": "BUY",
+      "winner": "MarketRegime",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 3,
+        "trailingStopPercent": 0.6,
+        "trailingActivation": 0.8,
+        "maxHoldTimeMinutes": 360,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [
+          "regime_change"
+        ],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "MarketRegime",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: MarketRegime 15m (80%) \u2014 Synthetic MarketRegime buy candidate",
+        "Confluence: 2 strategies agree on BUY",
+        "Sizing: 1.5x base position",
+        "  Supporting: CandlePattern: Synthetic CandlePattern buy candidate"
+      ],
+      "candidates": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; MarketRegime selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "short_direction_different_targets",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "sell",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        }
+      ],
+      "action": "SELL",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (80%) \u2014 Synthetic CandlePattern sell candidate",
+        "Confluence: 2 strategies agree on SELL",
+        "Sizing: 1.5x base position",
+        "  Supporting: MarketRegime: Synthetic MarketRegime sell candidate"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "no_fixed_target",
+      "inputs": [
+        {
+          "name": "TimeSeriesMomentum",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic TimeSeriesMomentum buy candidate"
+        },
+        {
+          "name": "CandlePattern",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        }
+      ],
+      "action": "BUY",
+      "winner": "TimeSeriesMomentum",
+      "exitContract": {
+        "stopLossPercent": -2,
+        "stopType": "atr",
+        "atrStopMult": 2,
+        "takeProfitPercent": null,
+        "tpAtrMultiple": null,
+        "trailingStopPercent": null,
+        "trailingActivation": null,
+        "trailAtrMult": 2,
+        "trailChannelBars": null,
+        "maxHoldTimeMinutes": null,
+        "useStructuralExits": false,
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "minConfidence": 0.6,
+        "atrMinPercent": null,
+        "invalidationConditions": [
+          "tsm_return_flip"
+        ],
+        "_validated": null,
+        "trailType": "atr",
+        "tpMode": "off",
+        "maxHoldMode": "off",
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "TimeSeriesMomentum",
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: TimeSeriesMomentum 15m (80%) \u2014 Synthetic TimeSeriesMomentum buy candidate",
+        "Confluence: 2 strategies agree on BUY",
+        "Sizing: 1.5x base position",
+        "  Supporting: CandlePattern: Synthetic CandlePattern buy candidate"
+      ],
+      "candidates": [
+        {
+          "name": "TimeSeriesMomentum",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "TimeSeriesMomentum",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "exit_contract_confidence_gate",
+                "type": "gate",
+                "minConfidence": 0.6,
+                "actualConfidence": 0.8,
+                "timeframe": "15m",
+                "passed": true
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; TimeSeriesMomentum selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "missing_mtf",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        }
+      ],
+      "action": "SELL",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (80%) \u2014 Synthetic CandlePattern sell candidate",
+        "Confluence: 1 strategies agree on SELL",
+        "Sizing: 1x base position",
+        "  Opposing: MarketRegime says buy (80%)"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "everything_equal",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.8,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        }
+      ],
+      "action": "BUY",
+      "winner": "CandlePattern",
+      "exitContract": {
+        "stopLossPercent": -1,
+        "takeProfitPercent": 1,
+        "trailingStopPercent": 0.5,
+        "trailingActivation": 0.7,
+        "maxHoldTimeMinutes": 150,
+        "useStructuralExits": false,
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "stopType": "percent",
+        "trailType": "percent",
+        "tpMode": "percent",
+        "maxHoldMode": "minutes",
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "invalidationConditions": [],
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "tieredExit": {
+            "enabled": false,
+            "tier1ExitFraction": 0.3,
+            "tier2ExitFraction": 0.3,
+            "tier3ExitFraction": 0.2,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "profitTiers": {
+              "tier1": 0.007,
+              "tier2": 0.01,
+              "tier3": 0.015,
+              "final": 0.025
+            }
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "volatilityAdjustment": {
+            "enabled": false,
+            "lowThresholdPercent": 0.5,
+            "highThresholdPercent": 2,
+            "lookbackPeriods": 20,
+            "lowTargetMultiplier": 0.8,
+            "highTargetMultiplier": 1.4
+          },
+          "contractVolatilityAdjustment": {
+            "threshold": 5,
+            "stopMultiplier": 1.15,
+            "targetMultiplier": 1.2
+          }
+        },
+        "strategyName": "CandlePattern",
+        "atrStopMult": null,
+        "tpAtrMultiple": null,
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "timeframe": "15m",
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null,
+        "maxConcurrentEntries": 1,
+        "scaleIn": {
+          "enabled": false,
+          "maxAdds": 0,
+          "addTriggerClass": "none",
+          "requireProfitConfirmation": true,
+          "aggregateRiskCap": 1,
+          "addSizingLadder": []
+        },
+        "createdAt": 1796774400000,
+        "signalConfidence": 0.8
+      },
+      "reasons": [
+        "Winner: CandlePattern 15m (80%) \u2014 Synthetic CandlePattern buy candidate",
+        "Confluence: 2 strategies agree on BUY",
+        "Sizing: 1.5x base position",
+        "  Supporting: MarketRegime: Synthetic MarketRegime buy candidate"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rejected": false,
+          "rejectReason": null,
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.8,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.8,
+              "final": 0.8
+            },
+            "finalConfidence": 0.8,
+            "publicConfidence": 0.8,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.8,
+                "score": 0.8
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    },
+    {
+      "name": "below_threshold",
+      "inputs": [
+        {
+          "name": "CandlePattern",
+          "direction": "sell",
+          "confidence": 0.2,
+          "timeframe": "15m",
+          "reason": "Synthetic CandlePattern sell candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 1
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "direction": "buy",
+          "confidence": 0.1,
+          "timeframe": "15m",
+          "reason": "Synthetic MarketRegime buy candidate",
+          "exitContractHint": {
+            "stopLossPercent": -1,
+            "takeProfitPercent": 3
+          }
+        }
+      ],
+      "action": "HOLD",
+      "winner": null,
+      "exitContract": null,
+      "reasons": [
+        "No strategy above 35% ranking threshold (best: CandlePattern confidence 20%)"
+      ],
+      "candidates": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.2,
+          "rejected": true,
+          "rejectReason": "Ranking score 0.2 did not meet selection threshold 0.35",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "CandlePattern",
+            "baseConfidence": 0.2,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.2,
+              "final": 0.2
+            },
+            "finalConfidence": 0.2,
+            "publicConfidence": 0.2,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.2,
+                "score": 0.2
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.1,
+          "rejected": true,
+          "rejectReason": "Ranking score 0.1 did not meet selection threshold 0.35",
+          "learningSnapshot": null,
+          "decisionAttribution": {
+            "strategyName": "MarketRegime",
+            "baseConfidence": 0.1,
+            "confidenceScale": "0..1",
+            "selectionScore": {
+              "scale": "nonnegative_selector",
+              "initial": 0.1,
+              "final": 0.1
+            },
+            "finalConfidence": 0.1,
+            "publicConfidence": 0.1,
+            "contributors": [
+              {
+                "name": "strategy_signal",
+                "type": "base",
+                "confidence": 0.1,
+                "score": 0.1
+              },
+              {
+                "name": "atr_pre_entry_filter",
+                "type": "gate",
+                "atrPercent": 1.6231779361020624,
+                "threshold": 0.4,
+                "thresholdSource": "global",
+                "timeframe": "15m",
+                "passed": true
+              }
+            ]
+          }
+        }
+      ],
+      "selection": null
+    }
+  ],
+  "proof": {
+    "realSelector": true,
+    "realMtfProducer": true,
+    "entryAutopsyAgreement": true,
+    "persistedAndReadBack": true
+  },
+  "limits": [
+    "Synthetic candidate callbacks and candles; no built-in signal-generation or fill proof.",
+    "No broker, runtime process, credentials, journals or learned banks accessed."
+  ]
+}

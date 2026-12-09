@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-09T05:43:45.562619+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "8fe771f1d9dc5d6751081959b8091ef189d7b91f",
+  "sourceKind": "captured working tree including inherited edits; no production repair applied",
+  "inheritedTrackedFileHashes": {
+    "CHANGELOG.md": "4e40b8e85a3905b3f0269edc8cf39de11e0c000c9a7aeb543971c50e4438c8e6",
+    "config/settings.json": "be065407916bea513e508618b4f22b736ded5be76c603a63e9d3efa516ead18f",
+    "core/OrderExecutor.js": "30552dc41873527f38b5aa0e6f2346f3886e9b528e00b6ecab8afe75df93c66e",
+    "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+    "foundation/ConfigLoader.js": "6bbc46739cb98d37a80ef02612058be24227d8473787574e498ba7c54f2e63ef",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "eligibleSourceCount": 854,
+  "sourceManifest": "fixtures/source-manifest.json",
+  "artifactHashes": {
+    "fixtures/observe.cjs": "1ab26f6d7a1e7f353ea86f8c3100172c52bbc8fa96fbe5108196e3c9100cfc68",
+    "fixtures/source-manifest.json": "dd462ef74561f45f467dee5e4110c23bdf0bfe41d1507e6d227e1b4d22da6c68",
+    "before-working.json": "7abd836a7778dbc4b903b7be7de429c622a549f8c49f8c81d6dd3468dddd198c"
+  },
+  "privateRawLog": {
+    "path": "private/before-working.log",
+    "sha256": "7e15b1e3dfaf960527258af5c21aa6ba13cdcaf4a969966706e37f212e9e5500",
+    "exitCode": 0
+  },
+  "verification": "Synthetic candidate callbacks through actual isolated production selector, MTF producer and receipt methods; no broker/fill/runtime proof"
+}

@@ -138,6 +138,9 @@ documentation change performs no new replay, runtime activation or browser test.
   and `_writeDecisionAutopsy` -> decision/ledger files and trace notifications.
 - **Evidence:** Current TradingLoop source plus [December 4 production-path competition replay](../../2026-12-04/backtest-competition/README.md)
   and [December 7 natural decision persistence](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
+  [December 9 selector reproduction](../../2026-12-09/stop3-winner-selection/README.md)
+  shows exact-score ties retaining candidate order even with higher-frame data
+  and different stated targets; this is a verified open mechanism, not a repair.
 - **Limit:** A confidence score is not automatically a calibrated win probability.
   Recorded reasoning is not proof that every strategy or tie-break is correct.
   The replay does not compute hypothetical profits for unselected candidates.
