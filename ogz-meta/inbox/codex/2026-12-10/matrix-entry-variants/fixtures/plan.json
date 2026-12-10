@@ -1,0 +1,16 @@
+{
+  "mode": "strategy_entries",
+  "baseProfile": "paper",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "RIOT",
+    "symbols": ["RIOT"],
+    "candleTimeframe": "15m"
+  },
+  "variants": [
+    {"strategy": "CandlePattern", "name": "current-policy", "changes": {}},
+    {"strategy": "CandlePattern", "name": "illustrative-size-125", "changes": {"baseSizeMultiplier": 1.25}},
+    {"strategy": "CandlePattern", "name": "require-one-higher-frame", "changes": {"minimumConfirmations": 1}}
+  ]
+}

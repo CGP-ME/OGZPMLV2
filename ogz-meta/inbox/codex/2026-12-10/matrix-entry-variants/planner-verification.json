@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "before": {
+    "status": "failed",
+    "failure": "plan_failed",
+    "stage": "plan",
+    "detail": "Plan requires ['atrMinPercent', 'baseProfile', 'confidence', 'identity', 'stopLoss', 'strategies']; feeProfile is optional",
+    "report": null
+  },
+  "ownersChecked": [
+    "MADynamicSR",
+    "EMASMACrossover",
+    "LiquiditySweep",
+    "RSI",
+    "BreakRetest",
+    "CandlePattern",
+    "MarketRegime",
+    "SmartMoneySweep",
+    "OpeningRangeBreakout",
+    "DonchianBreakout",
+    "OGZTPO",
+    "NoWickImbalance",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "controlsChecked": [
+    "calibration",
+    "timeframes",
+    "check",
+    "minimumConfirmations",
+    "scoreBonusPerConfirmation",
+    "baseSizeMultiplier",
+    "sizeBonusPerConfirmation",
+    "rsiBuyMax",
+    "rsiSellMin"
+  ],
+  "invalidPlansRejected": 16,
+  "sourceSettingsUnchanged": true,
+  "otherModesAccepted": [
+    "numeric",
+    "strategy_exits",
+    "competition"
+  ],
+  "gauntletCases": 18,
+  "variantsReceiveEveryCase": true
+}

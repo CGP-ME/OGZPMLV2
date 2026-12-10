@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "path": "private/cli-run-01/09fd28c744beabdd-decisions.jsonl",
+      "bytes": 794067,
+      "sha256": "65fd258a7c42668559c3a2186d909a74adc5ed0020197f9381c8e5720122b998"
+    },
+    {
+      "path": "private/cli-run-01/09fd28c744beabdd.json",
+      "bytes": 210681,
+      "sha256": "d3fbae937bc3ec366cc31c7b3d050aa7b58e49c7acde0cfcae1d0fcfba9c0fa0"
+    },
+    {
+      "path": "private/cli-run-01/09fd28c744beabdd.log",
+      "bytes": 17412,
+      "sha256": "5a7810ed5e6f65b15bb464877c0091a1adf160ca69c4feb6da928c776041f32e"
+    },
+    {
+      "path": "private/cli-run-01/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 1330597,
+      "sha256": "2e9551bba008fb7a5666b99d7818dc33b96d934ab245c93c5ed5e080b82b91dc"
+    },
+    {
+      "path": "private/cli-run-01/54f7b0754da7bbb9.json",
+      "bytes": 852521,
+      "sha256": "f804f16aa19173a9df88531bcd729a09d3cc9480913cb32c9bd5a0bf1ebcdaa8"
+    },
+    {
+      "path": "private/cli-run-01/54f7b0754da7bbb9.log",
+      "bytes": 23857,
+      "sha256": "dd553f2a1ae09c347413bc7ac06f70861e46a0df339639000742eee038e41f50"
+    },
+    {
+      "path": "private/cli-run-01/64d59218ac5c10fa-decisions.jsonl",
+      "bytes": 1331787,
+      "sha256": "711b300c435a796bfdc1bbea30ddb6fb52cc682715e5df84123ed955722165c2"
+    },
+    {
+      "path": "private/cli-run-01/64d59218ac5c10fa.json",
+      "bytes": 854242,
+      "sha256": "d73f7039d3f7324cf9804fa7a035e69fb54602badc8f152e16238c42fd38df0a"
+    },
+    {
+      "path": "private/cli-run-01/64d59218ac5c10fa.log",
+      "bytes": 23954,
+      "sha256": "0c9dabef893acb0b0f4ff38ad678df2718d3e406b46fdff7c98fd186125f0846"
+    },
+    {
+      "path": "private/cli-run-01/matrix.csv",
+      "bytes": 471,
+      "sha256": "774c5be8331dae79aa7939c09b27a0a4973f52c397994ca9267815968198a2e6"
+    },
+    {
+      "path": "private/cli-run-01/matrix.json",
+      "bytes": 865517,
+      "sha256": "cf458141154c80c3259007ccf342ec88f34ac8dcd9dd43c86b65eb651111f3d5"
+    },
+    {
+      "path": "private/cli-run-01/plan.json",
+      "bytes": 669,
+      "sha256": "98b28ac12cc8366d3e09a5c23c55096dc6c71461c85c8fd5b5a6f9c081d1b423"
+    },
+    {
+      "path": "private/cli-run-01/sources.json",
+      "bytes": 92125,
+      "sha256": "bc50591b269f8b5d04cdb0acd7386bfc39402cf1e449417af441470dbf365fc5"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "head": "23ad2778f468d31b64f3e3f670afacb68c5e125f",
+  "inheritedBodiesPreserved": {
+    "CHANGELOG.md": true,
+    "config/settings.json": true,
+    "core/OrderExecutor.js": true,
+    "core/StateManager.js": true,
+    "foundation/ConfigLoader.js": true,
+    "ogzprime-ssl-server.js": true,
+    "test/mercury-astra-challenger.test.js": true,
+    "test/session-router-fail-safe.test.js": true,
+    "test/trade-replay-capture-contract.test.js": true,
+    "trai_brain/mercury-bridge/react-loop.js": true
+  },
+  "changelogComparison": "Remove only the exact new changelog-entry.md prefix before comparing inherited body."
+}

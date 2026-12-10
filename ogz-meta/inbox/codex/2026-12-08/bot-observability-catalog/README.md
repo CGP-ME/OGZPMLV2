@@ -224,6 +224,11 @@ subsequent entries identify their own dated verification and activation evidence
   handoffs; inspect schema-bearing receipts, bank summaries and pipeline snapshots.
 - **Evidence:** [Measurement contract and isolated custody checks](../../2026-12-06/pattern-feature-contract/README.md)
   and [natural classified-observation persistence](../../2026-12-06/pattern-feature-contract/activation/README.md).
+  The [December 10 entry Matrix replay](../../2026-12-10/matrix-entry-variants/README.md)
+  also records five completed trades whose outcome learning was skipped because
+  entry features were unavailable. OrderExecutor's `no_entry_features` and pattern
+  health log messages expose that missing delivery despite reconciled fill/account
+  results. This is an open learning-path observation, not a completed repair.
 - **Limit:** Natural saved observations are not proof of a naturally completed
   learning cycle or exactly-once delivery. A schema identifies the declared
   measurement layout/settings, not the entire trading configuration or predictive skill.
@@ -346,6 +351,11 @@ subsequent entries identify their own dated verification and activation evidence
   score-changing controls from annotation-only values and names editing limits.
   The December 10 selector uses these counts to resolve exact-score ties even when
   the provisional minimum/score bonus are zero and size multiplier is one (OBS-006).
+  Matrix `strategy_entries` experiments now expose the requested versus resolved
+  owner policy, recorded candidate confirmations/rejections and filled-trade policy
+  checks in `consumerEvidence.entryVariant`; per-cell decision timelines remain
+  distinct from fills. Its multi-frame gauntlet preserves each variant across all
+  declared windows and tickers.
 - **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
   records source review, 41 isolated observations across all 16 owners, the actual
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39
@@ -362,6 +372,9 @@ subsequent entries identify their own dated verification and activation evidence
   again matches all 144 settings through authenticated dashboard transport and
   the bot fingerprint. Its bounded window contains no new candidate confirmation
   payload or fill; the existing positive controlled/replay evidence stays separate.
+  The [December 10 entry Matrix receipt](../../2026-12-10/matrix-entry-variants/README.md)
+  records actual production replays for the new experiment controls, including a
+  changed filled quantity and an explicitly unfulfilled confirmation requirement.
 - **Limit:** These are configurable confirmations using the existing MTF indicator
   service, not complete strategy reruns on every higher frame. Score changes also
   feed existing confidence sizing and exits. Defaults are provisional and add no new

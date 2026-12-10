@@ -218,10 +218,13 @@ browser render/Save proof. This register adds no new UI or automatic tuning.
   Freeze the selected configuration across the holdouts and tickers, record which
   data informed selection, and do not call already-used tuning data unseen.
   Results support a documented choice; they do not guarantee future returns.
-- The current matrix has no dedicated sweep axes for these nine new controls.
-  The [backtester guide](../../../../../backtester/README.md#provisional-strategy-entry-confirmation)
-  records that limit. Do not invent flags or change live configuration to run a
-  disposable experiment. Missing sweep support remains explicit follow-up work.
+- The December 10 [entry Matrix integration](../matrix-entry-variants/README.md)
+  adds named `strategy_entries` variants for all nine controls and carries every
+  variant through every declared window/ticker. The
+  [backtester guide](../../../../../backtester/README.md#entry-confirmation-experiments)
+  gives the commands, accepted values and receipt locations. Experiments use
+  disposable configuration copies; no provisional live value was replaced.
+  Short plumbing replays do not complete this register's calibration gauntlet.
 
 The [December 10 selector repair](../confirmation-selection/README.md) compares
 the owner's higher-frame confirmation count after an exact ranking-score tie.

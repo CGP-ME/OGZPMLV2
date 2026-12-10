@@ -1,0 +1,18 @@
+{
+  "observedAt": "2026-12-10T11:43:35.961460+00:00",
+  "base": "23ad2778f468d31b64f3e3f670afacb68c5e125f",
+  "candidateTree": "fb665520a70f8ede3608454e21199d4dcccf65d7",
+  "workingSourceManifestSha256": "1cefb2a68ebe612d41f5606a4dcdb5077893e3144ba9a401410596e2676dee4c",
+  "matrixSha256": "e57a21e6ec73368bdfc8279c903ffa789593aab3bba69c10c46fb8738e64b3fe",
+  "question": "How can a strategy_entries Matrix experiment fail or mislead an operator about the selected strategy-owned entry-confirmation policy from the plan through recorded replay outcomes?",
+  "updatedCandidateTree": "c937197f96703f92556658d3770a5eb7d55aa7d2",
+  "updatedToolSha256": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c",
+  "update": "Filtered proposals and rejection metadata included; reviewer independently verified accepted/filtered collections do not double-count current production paths.",
+  "updatedManifestFileSha256": "bc50591b269f8b5d04cdb0acd7386bfc39402cf1e449417af441470dbf365fc5",
+  "updatedObservedAt": "2026-12-10T11:55:26.377440+00:00",
+  "actualReplayManifests": [
+    "private/cli-run-01/sources.json",
+    "private/native-gauntlet-01/sources.json"
+  ],
+  "manifestQualification": "The original fields identify the initial source review. Updated fields and fixtures/sources.json identify the revised tool and the actual replay source bodies."
+}

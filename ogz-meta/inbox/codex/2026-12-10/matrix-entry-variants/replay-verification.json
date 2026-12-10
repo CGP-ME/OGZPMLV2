@@ -1,0 +1,327 @@
+{
+  "status": "verified",
+  "runs": [
+    {
+      "path": "private/cli-run-01/09fd28c744beabdd.json",
+      "sha256": "d3fbae937bc3ec366cc31c7b3d050aa7b58e49c7acde0cfcae1d0fcfba9c0fa0",
+      "status": "no_trades",
+      "variant": "require-one-higher-frame",
+      "candles": 256,
+      "completedPositions": 0,
+      "proposals": 80,
+      "eligible": 0,
+      "confirmedCounts": [
+        0
+      ],
+      "directions": [],
+      "accounting": "independently_reconciled",
+      "policySha256": null,
+      "decisionSha256": "65fd258a7c42668559c3a2186d909a74adc5ed0020197f9381c8e5720122b998"
+    },
+    {
+      "path": "private/cli-run-01/54f7b0754da7bbb9.json",
+      "sha256": "f804f16aa19173a9df88531bcd729a09d3cc9480913cb32c9bd5a0bf1ebcdaa8",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 256,
+      "completedPositions": 33,
+      "proposals": 80,
+      "eligible": 80,
+      "confirmedCounts": [
+        0
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": null,
+      "decisionSha256": "2e9551bba008fb7a5666b99d7818dc33b96d934ab245c93c5ed5e080b82b91dc"
+    },
+    {
+      "path": "private/cli-run-01/64d59218ac5c10fa.json",
+      "sha256": "d73f7039d3f7324cf9804fa7a035e69fb54602badc8f152e16238c42fd38df0a",
+      "status": "complete",
+      "variant": "illustrative-size-125",
+      "candles": 256,
+      "completedPositions": 33,
+      "proposals": 80,
+      "eligible": 80,
+      "confirmedCounts": [
+        0
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": null,
+      "decisionSha256": "711b300c435a796bfdc1bbea30ddb6fb52cc682715e5df84123ed955722165c2"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "ee1300ebfe405975576358c5865d4cbb6c3d52b905896a9907d0151b887ebe7f",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 1003,
+      "completedPositions": 18,
+      "proposals": 223,
+      "eligible": 130,
+      "confirmedCounts": [
+        0,
+        1,
+        2
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "610303ffc9fa7ba4bd29ce45b8dd07545ff9da15c4d894686751708ce695e7d5"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "ea4b4407ce67f6cafbdf23b56a8f2c4f1709ae64186f1c77977e8ff29e08d9a2",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 1003,
+      "completedPositions": 24,
+      "proposals": 223,
+      "eligible": 223,
+      "confirmedCounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "012602708b0648567e071926fd32168cbb2f402f3123d6dd29d621895b210038"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "203a8e01157a210dc056a59696057866faddd8267ddf0cb01ceb75c6a969f4d6",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 975,
+      "completedPositions": 17,
+      "proposals": 185,
+      "eligible": 97,
+      "confirmedCounts": [
+        0,
+        1,
+        2
+      ],
+      "directions": [
+        "long"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "cc2440de990d6ede1406c3cfc50bfd738f87c6e5b47d5702db990ad09cd295e2"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "a0c66c7a7d38013db6001b95ce40fdc3803a2ebb8ace0850ca68b7e850547032",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 975,
+      "completedPositions": 22,
+      "proposals": 185,
+      "eligible": 185,
+      "confirmedCounts": [
+        0,
+        2,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "081f46f16446d0989c0e3ee6d1350daa1a734b0891f83fc3c582568916ef5b7c"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "0d06ee038317bb2025cf6f77e03ff97dfe5fc0f03f847df1de529d5f214ee99d",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 936,
+      "completedPositions": 6,
+      "proposals": 174,
+      "eligible": 108,
+      "confirmedCounts": [
+        0,
+        2
+      ],
+      "directions": [
+        "long"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "fa33bb56354b23d41d7b4aec376216c12254b809f95739b6771d55529ef9b955"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "425965e7e37cd9fdd7159b65ce63ecedf023179e0301b6b8ba7667b48cd02fb6",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 936,
+      "completedPositions": 8,
+      "proposals": 174,
+      "eligible": 174,
+      "confirmedCounts": [
+        0,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "6a3884f0f5514715664c0e34df3d409bc9a27c6e3c2c18645c717c34a095763d"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "e025a326ca0751cdcdfdc63b4023e31a9182dfdd484ddb41ef3872e33e9734d5",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 978,
+      "completedPositions": 14,
+      "proposals": 224,
+      "eligible": 132,
+      "confirmedCounts": [
+        0,
+        2
+      ],
+      "directions": [
+        "long"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "ba1aa2f5fbddacf48853083c0efde410ff2f20ea59cd9d4b78d6cc89003d644a"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "6dec30544101a737c36100ce45994307f18e77d796af67cf05040e74af4aea0a",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 978,
+      "completedPositions": 23,
+      "proposals": 224,
+      "eligible": 224,
+      "confirmedCounts": [
+        0,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "8167c2df6f6cf0ce49c086e9e4b24a9f1c378500b1aaa4df5744b88caab65566"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "d4ef61016dc9a0afee4be69be5df650d5989222ce8c61873e4345a4942721e81",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 959,
+      "completedPositions": 13,
+      "proposals": 167,
+      "eligible": 122,
+      "confirmedCounts": [
+        0,
+        1,
+        2
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "0107f97a1a3aeece49c1012987f27aacf3f27b97640ea4f5daf455036d0de552"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "34850d157ebb37a6ab8a8e0469cad8921c2acc71d091c9aec4ad007438c92a0b",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 959,
+      "completedPositions": 18,
+      "proposals": 167,
+      "eligible": 167,
+      "confirmedCounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "1dddaf70171f65b4dfc91212b6204f6d70fdfc269fd25555748fc1fb13429060"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "sha256": "71e07459ff9e2e8968825ed9f58bd21912ee05b4f6c2e59fe5e570b7ed220971",
+      "status": "complete",
+      "variant": "confirmed-size-score",
+      "candles": 917,
+      "completedPositions": 7,
+      "proposals": 192,
+      "eligible": 110,
+      "confirmedCounts": [
+        0,
+        1,
+        2
+      ],
+      "directions": [
+        "long"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "1de0d3ccbc0e8e1fab5463deae03cc5f745ec771d86e845a786e3fae4788fc01",
+      "decisionSha256": "52139a4d95550b157a1f67610325c39dc220efbecb541ebf8a6a664f071d3ddb"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "sha256": "02655585476b3d43bbbfcd7bd39e830d850dc6ebc2ddeb77b47c4e3541c2e0f8",
+      "status": "complete",
+      "variant": "current-policy",
+      "candles": 917,
+      "completedPositions": 10,
+      "proposals": 192,
+      "eligible": 192,
+      "confirmedCounts": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "directions": [
+        "long",
+        "short"
+      ],
+      "accounting": "independently_reconciled",
+      "policySha256": "cd346cf65c34c106520d97e1f8435fbaf8e6f861051314096782b5ff6257a7df",
+      "decisionSha256": "71c0a376346d00f57c6a6956248d1b847cbdc530911590927ed30729fe34995a"
+    }
+  ],
+  "sameEntryQuantity": {
+    "current": 8,
+    "multiplier125": 10
+  },
+  "sourcePolicyAndTimelineVerified": true,
+  "fullTwoYearCalibrationRun": false
+}

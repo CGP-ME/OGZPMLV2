@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "experiment": {
+    "mode": "strategy_entries",
+    "baseProfile": "paper",
+    "identity": {
+      "broker": "alpaca",
+      "assetClass": "stocks",
+      "tradingPair": "TSLA",
+      "symbols": [
+        "TSLA"
+      ],
+      "candleTimeframe": "15m"
+    },
+    "variants": [
+      {
+        "strategy": "CandlePattern",
+        "name": "current-policy",
+        "changes": {}
+      },
+      {
+        "strategy": "CandlePattern",
+        "name": "illustrative-size-125",
+        "changes": {
+          "baseSizeMultiplier": 1.25
+        }
+      },
+      {
+        "strategy": "CandlePattern",
+        "name": "require-one-higher-frame",
+        "changes": {
+          "minimumConfirmations": 1
+        }
+      }
+    ]
+  },
+  "windows": {
+    "baseline": {
+      "start": "2022-01-01",
+      "end": "2024-01-01"
+    },
+    "before": {
+      "start": "2020-01-01",
+      "end": "2022-01-01"
+    },
+    "after": {
+      "start": "2024-01-01",
+      "end": "2026-01-01"
+    }
+  },
+  "baselineSymbols": [
+    "TSLA"
+  ],
+  "crossTickers": [
+    "RIOT"
+  ],
+  "warmupBars": 250,
+  "streams": [
+    {
+      "candleFile": "/replace-with-native-history/TSLA-1m.json",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-5m.json",
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-15m.json",
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-30m.json",
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-1h.json",
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-4h.json",
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/TSLA-1d.json",
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-1m.json",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-5m.json",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-15m.json",
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-30m.json",
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-1h.json",
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-4h.json",
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "/replace-with-native-history/RIOT-1d.json",
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    }
+  ]
+}

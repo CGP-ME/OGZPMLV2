@@ -201,9 +201,72 @@ MTF adjustments remain in place and retain their separate attribution.
 The existing settings writer supports these owner-specific edits and rejects invalid
 values before publication. These settings are visible in its schema/provenance view;
 browser interaction is separate evidence. Canonical values flow into a replay's frozen
-configuration. The Python matrix does not yet provide dedicated sweep axes for these
-new controls; do not invent command flags for them. Comparing profitable values across
-the complete gauntlet is later work, not an acceptance condition for this plumbing.
+configuration. The Python Matrix now accepts named `strategy_entries` variants for
+all nine controls. Comparing profitable values across the complete gauntlet remains
+later calibration work.
+
+### Entry-confirmation experiments
+
+Copy [entry-variants-example.json](entry-variants-example.json) and edit its named
+variants. Each variant selects one strategy and supplies explicit `changes` relative
+to `strategies.<name>.entryConfirmation`; `{}` keeps that owner's current policy.
+Every variant uses its own disposable configuration and account. Other strategies'
+policies and all exit contracts remain unchanged. These experiments do not edit the
+live configuration or automatically choose new defaults.
+
+| Control | Accepted experiment input |
+|---|---|
+| `calibration` | `provisional` or `operator_calibrated`; a label, not evidence of calibration |
+| `timeframes` | Unique configured native frames; lower/equal frames are recorded as not applicable |
+| `check` | `trend_alignment`, `macd_alignment`, or `rsi_extreme` |
+| `minimumConfirmations` | Integer from zero through the number of selected frames |
+| `scoreBonusPerConfirmation` | Finite fraction from 0 through 1 |
+| `baseSizeMultiplier` | Positive finite multiplier within the canonical schema bounds |
+| `sizeBonusPerConfirmation` | Nonnegative finite multiplier within the canonical schema bounds |
+| `rsiBuyMax`, `rsiSellMin` | Finite RSI values from 0 through 100, with buy below sell |
+
+For a raw native RIOT 15m candle array, replace the data/output paths and run:
+
+```bash
+python3 tools/backtest-matrix.py \
+  --plan backtester/entry-variants-example.json \
+  --data /path/to/RIOT-15m.json \
+  --output /path/to/new-entry-results \
+  --workers 2
+```
+
+Add `--dry-run` to preview. A single-frame file cannot supply higher-frame
+confirmations: a variant requiring them can correctly produce no trades. For actual
+MTF confirmation use [entry-gauntlet-example.json](entry-gauntlet-example.json), replace
+its native history paths/dates/tickers, then run:
+
+```bash
+python3 tools/backtest-matrix.py \
+  --gauntlet backtester/entry-gauntlet-example.json \
+  --output /path/to/new-entry-gauntlet-results \
+  --workers 2
+```
+
+All declared variants receive every window and ticker, without shortlisting or
+retuning. The supplied two-year dates and the `1.25` example are illustrative, not
+recommended values. Fees remain optional via `--fee-profile NAME`. Entry and exit
+variants are separate experiment modes; there is no combined arbitrary override flag.
+
+Each result's `consumerEvidence.entryVariant` records requested changes, the full
+resolved owner policy, actual candidate confirmations/rejections and filled-trade
+policy checks. `<cell-id>-decisions.jsonl` retains the full production decision
+timeline with its hash and entry-evaluation coverage. Configuration alone does not
+prove a fill; `no_trade_policy_evidence` remains explicit when no trade occurred.
+The canonical configuration reader validates the resolved policy before replay, so
+a launch-profile override cannot silently replace the requested experiment.
+The existing recorder must be enabled; the Matrix does not turn it on silently.
+
+Changing score bonuses can also affect confidence-based sizing and exits. Size
+multipliers apply before existing account limits and quantity rounding, so an
+uncapped multiplier is not a promise of an exact final-quantity ratio. Disabled
+strategies remain disabled and are reported as inactive, rather than silently enabled.
+See the [entry Matrix verification receipt](../ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/README.md)
+for the actual source version, replay results and limits.
 
 ## Copyable explicit-value example
 
@@ -265,7 +328,7 @@ To compare other exact values, copy the plan and edit its arrays. A single value
 |---|---|
 | `--plan FILE` | Required JSON experiment plan |
 | `--data FILE` | Required raw native OHLCV JSON array |
-| `--gauntlet FILE` | Frozen single-strategy, competition or strategy-exit variants with period/ticker plan; replaces `--plan` and `--data` |
+| `--gauntlet FILE` | Frozen single-strategy, competition or strategy entry/exit variants with period/ticker plan; replaces `--plan` and `--data` |
 | `--output DIR` | Required for execution; directory must be new |
 | `--workers N` | Concurrent isolated cells; default 1 |
 | `--fee-profile NAME` | Optional fee schedule for this experiment or gauntlet; omitted selection resolves to `zero` |
@@ -279,7 +342,7 @@ The required numeric experiment-plan keys are `baseProfile`, `identity`, `strate
 
 Use [gauntlet-example.json](gauntlet-example.json) as the complete plan template. It names one CandlePattern experiment and all seven native frames for TSLA and RIOT. Its paths are deliberately placeholders: replace them with your retained broker files. Its dates and parameter values are examples, not a recommended trading policy or a claim those periods are still unseen.
 
-The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. The planner never chooses or retunes a policy from the results, changes thresholds, or stops because a result loses money. The production selector still chooses among eligible strategy signals within each replay. Input/coverage rejection prevents execution. In the single-policy numeric and competition modes, an execution failure stops later phases and remains in the receipts. In `strategy_exits`, independent cases continue and every failure remains recorded; any failed case keeps the overall run failed.
+The order is baseline, earlier holdout, later holdout, then cross-ticker checks. Cross-ticker checks run the same three windows on every cross ticker. The planner never chooses or retunes a policy from the results, changes thresholds, or stops because a result loses money. The production selector still chooses among eligible strategy signals within each replay. Input/coverage rejection prevents execution. In the single-policy numeric and competition modes, an execution failure stops later phases and remains in the receipts. In `strategy_exits` and `strategy_entries`, independent cases continue and every failure remains recorded; any failed case keeps the overall run failed.
 
 | Example stage | Native close availability, UTC | What stays fixed |
 |---|---|---|
@@ -292,7 +355,7 @@ Each ticker/window gets a fresh isolated account, fresh strategy state and empty
 
 The plan contains:
 
-- `schemaVersion: 1` and `experiment`: numeric mode freezes one strategy and one value per axis; competition freezes one enabled-strategy policy. Numeric tuning grids are refused in this gauntlet. The `strategy_exits` form above instead declares multiple named variants, each independently frozen across every window/ticker; it does not shortlist candidates or tune them between phases.
+- `schemaVersion: 1` and `experiment`: numeric mode freezes one strategy and one value per axis; competition freezes one enabled-strategy policy. Numeric tuning grids are refused in this gauntlet. The `strategy_exits` and `strategy_entries` forms above instead declare multiple named variants, each independently frozen across every window/ticker; neither shortlists candidates nor tunes them between phases.
 - `windows.baseline`, `windows.before`, and `windows.after`, each with `start` and `end` in `YYYY-MM-DD` UTC. Windows must be adjacent and nonoverlapping. Arbitrary lengths are accepted for focused checks; the receipt explicitly records `twoYearWindows: true` only when all three are two calendar years. A shorter check is not the six-year gauntlet.
 - `baselineSymbols` and `crossTickers`, nonempty arrays of distinct canonical symbols for the same broker/asset class.
 - `warmupBars`, an explicit number of preceding native bars **per timeframe**. The example requests 250. Warm-up rows populate history and indicators before the start; no entry, exit or strategy-decision cycle runs on those rows. Sequential strategy setups from before the start are therefore not reconstructed. This models fresh strategy startup with historical indicators, not continuous pre-start strategy operation.

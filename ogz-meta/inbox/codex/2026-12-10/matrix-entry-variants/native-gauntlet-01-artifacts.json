@@ -1,0 +1,199 @@
+{
+  "files": [
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 2470041,
+      "sha256": "610303ffc9fa7ba4bd29ce45b8dd07545ff9da15c4d894686751708ce695e7d5"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 45817,
+      "sha256": "777927914cc126b5123043319bc33cc3edf7cf48b712fdc9c532e077f6aa177c"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 909160,
+      "sha256": "ee1300ebfe405975576358c5865d4cbb6c3d52b905896a9907d0151b887ebe7f"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2871746,
+      "sha256": "012602708b0648567e071926fd32168cbb2f402f3123d6dd29d621895b210038"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 47020,
+      "sha256": "c5e6635eed14586089c96a2a3a206856c856b48da4052ab3b333c90551eaac85"
+    },
+    {
+      "path": "private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 1146029,
+      "sha256": "ea4b4407ce67f6cafbdf23b56a8f2c4f1709ae64186f1c77977e8ff29e08d9a2"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 2171981,
+      "sha256": "cc2440de990d6ede1406c3cfc50bfd738f87c6e5b47d5702db990ad09cd295e2"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 41729,
+      "sha256": "7bcb03f163aa3d98fb260567487fd00799289d3f6dc051262c9f8199adbaa4ca"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 781851,
+      "sha256": "203a8e01157a210dc056a59696057866faddd8267ddf0cb01ceb75c6a969f4d6"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2427523,
+      "sha256": "081f46f16446d0989c0e3ee6d1350daa1a734b0891f83fc3c582568916ef5b7c"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 42652,
+      "sha256": "c75d17df24d81603db1c4524abd90606c14f86cf3958b434667322c2bab4646d"
+    },
+    {
+      "path": "private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 995454,
+      "sha256": "a0c66c7a7d38013db6001b95ce40fdc3803a2ebb8ace0850ca68b7e850547032"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 1952218,
+      "sha256": "fa33bb56354b23d41d7b4aec376216c12254b809f95739b6771d55529ef9b955"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 46428,
+      "sha256": "fc200b6aa9b808b4556072a89d8d5e8adf11190a8570931850992a195b583a61"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 561458,
+      "sha256": "0d06ee038317bb2025cf6f77e03ff97dfe5fc0f03f847df1de529d5f214ee99d"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2105579,
+      "sha256": "6a3884f0f5514715664c0e34df3d409bc9a27c6e3c2c18645c717c34a095763d"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 46818,
+      "sha256": "ccbbb0075fa70f9aea202b8d91a8fa5425e8803cf742c0c81e4000b38266d570"
+    },
+    {
+      "path": "private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 675984,
+      "sha256": "425965e7e37cd9fdd7159b65ce63ecedf023179e0301b6b8ba7667b48cd02fb6"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 2355721,
+      "sha256": "ba1aa2f5fbddacf48853083c0efde410ff2f20ea59cd9d4b78d6cc89003d644a"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 57379,
+      "sha256": "bbb67d02998e7b9360ce10ec24cde65c7173bf14fb4b0cbd0d41d04996e4c119"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 833180,
+      "sha256": "e025a326ca0751cdcdfdc63b4023e31a9182dfdd484ddb41ef3872e33e9734d5"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2747499,
+      "sha256": "8167c2df6f6cf0ce49c086e9e4b24a9f1c378500b1aaa4df5744b88caab65566"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 59082,
+      "sha256": "b647f743abdf7f0b9e3dbfa7b5e9cb5d34311d7890ed122ea1ddd5738cbf06a1"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 1123127,
+      "sha256": "6dec30544101a737c36100ce45994307f18e77d796af67cf05040e74af4aea0a"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 2091823,
+      "sha256": "0107f97a1a3aeece49c1012987f27aacf3f27b97640ea4f5daf455036d0de552"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 47410,
+      "sha256": "0156d425d9b41cdc4a847a02f776df99cc52474a8502aec6574bb7ff8215095f"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 665017,
+      "sha256": "d4ef61016dc9a0afee4be69be5df650d5989222ce8c61873e4345a4942721e81"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2343980,
+      "sha256": "1dddaf70171f65b4dfc91212b6204f6d70fdfc269fd25555748fc1fb13429060"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 47912,
+      "sha256": "dade7d8063a0eeddec832c30ba0b98cd0eebca51e68aba4a55077f8efab1f289"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 864365,
+      "sha256": "34850d157ebb37a6ab8a8e0469cad8921c2acc71d091c9aec4ad007438c92a0b"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8-decisions.jsonl",
+      "bytes": 1975329,
+      "sha256": "52139a4d95550b157a1f67610325c39dc220efbecb541ebf8a6a664f071d3ddb"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log",
+      "bytes": 50495,
+      "sha256": "91869e853a08d446a23330030cc9b1c819348c39f1eb1b623440217228d8c82a"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "bytes": 605858,
+      "sha256": "71e07459ff9e2e8968825ed9f58bd21912ee05b4f6c2e59fe5e570b7ed220971"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9-decisions.jsonl",
+      "bytes": 2136992,
+      "sha256": "71c0a376346d00f57c6a6956248d1b847cbdc530911590927ed30729fe34995a"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log",
+      "bytes": 51024,
+      "sha256": "5067dc40a9daa8d9bdc5c43306a7daf7065d03329186dcb097245c2200f118b1"
+    },
+    {
+      "path": "private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "bytes": 764127,
+      "sha256": "02655585476b3d43bbbfcd7bd39e830d850dc6ebc2ddeb77b47c4e3541c2e0f8"
+    },
+    {
+      "path": "private/native-gauntlet-01/gauntlet-plan.json",
+      "bytes": 4610,
+      "sha256": "92e6f731c5b120334a38cbeb41f6ba5fa5d70b925fe9cf7db37e0815aa3d3590"
+    },
+    {
+      "path": "private/native-gauntlet-01/gauntlet.json",
+      "bytes": 7248095,
+      "sha256": "e8b436c640a23a8eccc227d3884520cdca2330c012277c2ca2eda8605042fbd4"
+    },
+    {
+      "path": "private/native-gauntlet-01/sources.json",
+      "bytes": 92125,
+      "sha256": "bc50591b269f8b5d04cdb0acd7386bfc39402cf1e449417af441470dbf365fc5"
+    }
+  ]
+}

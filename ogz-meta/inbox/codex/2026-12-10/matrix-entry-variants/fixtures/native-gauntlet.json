@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "experiment": {
+    "mode": "strategy_entries",
+    "baseProfile": "paper",
+    "identity": {
+      "broker": "alpaca",
+      "assetClass": "stocks",
+      "tradingPair": "MARA",
+      "symbols": [
+        "MARA"
+      ],
+      "candleTimeframe": "15m"
+    },
+    "feeProfile": "zero",
+    "variants": [
+      {
+        "strategy": "CandlePattern",
+        "name": "current-policy",
+        "changes": {}
+      },
+      {
+        "strategy": "CandlePattern",
+        "name": "confirmed-size-score",
+        "changes": {
+          "calibration": "provisional",
+          "timeframes": [
+            "1h",
+            "4h"
+          ],
+          "check": "trend_alignment",
+          "minimumConfirmations": 1,
+          "scoreBonusPerConfirmation": 0.02,
+          "baseSizeMultiplier": 1.1,
+          "sizeBonusPerConfirmation": 0.1,
+          "rsiBuyMax": 35,
+          "rsiSellMin": 65
+        }
+      }
+    ]
+  },
+  "windows": {
+    "before": {
+      "start": "2025-05-20",
+      "end": "2025-05-21"
+    },
+    "baseline": {
+      "start": "2025-05-21",
+      "end": "2025-05-22"
+    },
+    "after": {
+      "start": "2025-05-22",
+      "end": "2025-05-23"
+    }
+  },
+  "baselineSymbols": [
+    "MARA"
+  ],
+  "crossTickers": [
+    "RIOT"
+  ],
+  "warmupBars": 60,
+  "streams": [
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1m.json",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-5m.json",
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-15m.json",
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-30m.json",
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1h.json",
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-4h.json",
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1d.json",
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1m.json",
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-5m.json",
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-15m.json",
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-30m.json",
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1h.json",
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-4h.json",
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "provider": "alpaca"
+    },
+    {
+      "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1d.json",
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "provider": "alpaca"
+    }
+  ]
+}
