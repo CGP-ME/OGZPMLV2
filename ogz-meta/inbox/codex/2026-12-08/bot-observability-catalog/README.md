@@ -329,6 +329,9 @@ subsequent entries identify their own dated verification and activation evidence
   selected bot's settings writer; it requires an applied receipt before confirming.
   The [provisional-values register](../../2026-12-10/provisional-values-register/README.md)
   identifies the initial values and outstanding calibration work for all 16 owners.
+  Its higher-timeframe census lists each owner separately, the applicable frame
+  subsets, earlier MTF adjustments and shared indicator inputs. It distinguishes
+  score-changing controls from annotation-only values and names editing limits.
 - **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
   records source review, 41 isolated observations across all 16 owners, the actual
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39

@@ -1,8 +1,10 @@
 # Provisional values to revisit during backtesting
 
-Running sheet requested by Trey on December 10, 2026 (Pacific). These values make
-the adjustable mechanisms operable. They are **PROVISIONAL — calibration open**,
-not recommended trading settings or established win probabilities.
+Running sheet requested by Trey on December 10, 2026 (Pacific). The entry-scaffold
+values make the adjustable mechanisms operable. They are **PROVISIONAL — calibration
+open**, not recommended trading settings or established win probabilities. Earlier
+MTF controls are identified separately below with their actual effects and evidence
+limits; recording them does not change their configuration or calibration status.
 
 ## Maintenance instructions
 
@@ -47,8 +49,9 @@ All paths below are relative to
 
 ## Values and the work still owed
 
-Every row currently has status **PROVISIONAL**. The value column is a checked
-configuration snapshot, not a live dashboard or an instruction to overwrite it.
+Each PV-001 through PV-009 control below has status **PROVISIONAL**. The value
+column is a checked configuration snapshot, not a live dashboard or an instruction
+to overwrite it. The later MTF context tables carry their separate status.
 
 | ID | Control | Current value | Actual meaning/effect | What later evaluation must establish |
 | --- | --- | --- | --- | --- |
@@ -70,19 +73,119 @@ RSI thresholds are configured for every owner but affect confirmation only when
 that owner selects `rsi_extreme`. A daily entry has no higher frame in this initial
 list; a positive required count would therefore exclude that proposal.
 
-### Initial PV-003 assignments — all provisional
+### Every strategy's higher-timeframe values from the last repair
 
-| Check | Strategy owners |
+Rechecked on December 10 at **12:11 AM PST** against `107814cf` and source repair
+`c898a22d`. All 16 policies still match committed HEAD. Every row has
+`calibration: provisional`. Columns expand PV-002 through PV-009 for each owner;
+"size base / increment" means `baseSizeMultiplier / sizeBonusPerConfirmation`.
+"RSI buy / sell" means `rsiBuyMax / rsiSellMin`, used only by the RSI check.
+These are configured owners; a row does not establish enablement or a natural trade.
+
+| Strategy owner | Listed higher frames | Check | Minimum count | Score bonus / confirmation | Size base / increment | RSI buy / sell |
+| --- | --- | --- | --- | --- | --- | --- |
+| `EMASMACrossover` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `LiquiditySweep` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `BreakRetest` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `RSI` | `1h,4h,1d` | `rsi_extreme` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `MADynamicSR` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `CandlePattern` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `MarketRegime` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `OGZTPO` | `1h,4h,1d` | `macd_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `OpeningRangeBreakout` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `SmartMoneySweep` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `DonchianBreakout` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `PropSafeEMAPullback` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `EMATrendRetest` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `RSI2MeanReversion` | `1h,4h,1d` | `rsi_extreme` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `TimeSeriesMomentum` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+| `NoWickImbalance` | `1h,4h,1d` | `trend_alignment` | `0` | `0` | `1 / 0` | `40 / 60` |
+
+The applicable subset depends on the proposal's own frame. Source:
+`core/StrategyOrchestrator.js:1348`, `_evaluateEntryConfirmation`.
+
+| Proposal frame | Applicable frames from this initial list |
 | --- | --- |
-| `rsi_extreme` | `RSI`, `RSI2MeanReversion` |
-| `macd_alignment` | `OGZTPO` |
-| `trend_alignment` | `EMASMACrossover`, `LiquiditySweep`, `BreakRetest`, `MADynamicSR`, `CandlePattern`, `MarketRegime`, `OpeningRangeBreakout`, `SmartMoneySweep`, `DonchianBreakout`, `PropSafeEMAPullback`, `EMATrendRetest`, `TimeSeriesMomentum`, `NoWickImbalance` |
+| `1m`, `5m`, `15m`, `30m` | `1h`, `4h`, `1d` |
+| `1h` | `4h`, `1d` |
+| `4h` | `1d` |
+| `1d` | None; no higher frame is configured |
 
 Shared starting assignments do not create a shared strategy pipeline. Each strategy
 owns its proposal and policy. The MTF indicator periods are existing shared inputs;
 this sheet does not claim they have become individually owned or calibrated.
 
-## Where to adjust and inspect them
+### Earlier MTF values alongside the new controls
+
+These four owner groups and the shared indicator inputs predate `c898a22d` and are
+unchanged by that repair. Their values match both current HEAD and its pre-repair
+source. Status: **existing configuration; calibration not established by this
+inventory**. They are recorded here so later evaluation accounts for both old and
+new contributions, rather than treating the new zero bonuses as the entire MTF path.
+All paths in this table are in `config/settings.json`.
+
+| ID | Configuration path | Current value | Actual consumer effect |
+| --- | --- | --- | --- |
+| MTF-001 | `orchestrator.emaCrossoverMtf.hourlyTrendVetoMultiplier` | `0.95` | Recorded in the 1h conflict annotation; this path does not multiply the score or veto the proposal |
+| MTF-002 | `orchestrator.emaCrossoverMtf.fourHourMacdBoostMultiplier` | `1.15` | Recorded in the 4h MACD-alignment annotation; this path does not boost the score |
+| MTF-003 | `orchestrator.emaCrossoverMtf.freshLongTermCrossoverMinTrendStrength` | `0.3` | Threshold for the 1h unconfirmed-fresh-50/200-cross annotation |
+| MTF-004 | `orchestrator.maDynamicSRMtf.requireHourlyTrendAlign` | `true` | Enables the 1h trend-conflict score penalty; it is not a separate rejection gate |
+| MTF-005 | `orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier` | `0.95` | Multiplies the conflicting proposal's score, subject to the existing minimum-score floor |
+| MTF-006 | `orchestrator.maDynamicSRMtf.fourHourAlignBoost` | `0.08` | Adds score points for a 1h proposal aligned with 4h trend, subject to the existing clamp |
+| MTF-007 | `orchestrator.maDynamicSRMtf.compressionBandwidthThreshold` | `0.01` | Threshold for a 4h compression annotation; no score change |
+| MTF-008 | `orchestrator.rsiMtf.penalizeAgainst4hTrend` | `true` | Enables RSI's 4h conflict score penalty |
+| MTF-009 | `orchestrator.rsiMtf.fourHourTrendConflictMultiplier` | `0.95` | Multiplies RSI's conflicting score, subject to the existing minimum-score floor |
+| MTF-010 | `orchestrator.rsiMtf.hourlyRsiAlignBoost` | `0.1` | Adds points when 1h RSI supports the proposed direction, subject to the existing clamp |
+| MTF-011 | `orchestrator.rsiMtf.hourlyRsiBuyMax` | `40` | Legacy 1h buy check uses strictly below this threshold |
+| MTF-012 | `orchestrator.rsiMtf.hourlyRsiSellMin` | `60` | Legacy 1h sell check uses strictly above this threshold |
+| MTF-013 | `orchestrator.ogzTpoMtf.fourHourTrendBoostMultiplier` | `1.12` | Multiplies OGZTPO's score when 4h trend agrees |
+| MTF-014 | `orchestrator.ogzTpoMtf.hourlyMacdAlignBoost` | `1.08` | Multiplies OGZTPO's score when 1h MACD agrees |
+| MTF-015 | `orchestrator.ogzTpoMtf.bandwidthThreshold` | `0.015` | Threshold for a 4h volatility annotation; no score change |
+
+Source: `core/StrategyOrchestrator.js:1159` and `modules/RSIStrategy.js:165`.
+These earlier adjustments use their fixed 1h/4h lookups; the new scaffold's
+strictly-higher-frame filter does not redefine them. The earlier RSI check uses
+strict comparisons, while PV-008/PV-009 use inclusive comparisons. Both paths
+remain identifiable; this documentation does not merge or alter them.
+
+The gate comes from
+`launchProfiles.<profile>.confluence.strategyMtf.enabled` (paper: `true`), resolved
+to `orchestrator.strategyMtfConfluence.enabled` by `foundation/ConfigLoader.js:1153`.
+The existing settings schema exposes MTF-004/005/006, MTF-008 through MTF-014 for
+the next ranking evaluation. MTF-001/002/003/007/015 are not in that editable
+schema; their customer editing is not claimed here. Source: `ConfigLoader.js:3222`.
+
+### Shared inputs used by the higher-frame checks
+
+These are existing configuration, not additional provisional values introduced by
+the last repair. Record any later authorized tuning here with its cross-strategy
+effect; changing a shared period affects every consumer using that indicator.
+
+| ID | Configuration path | Current value | Effect |
+| --- | --- | --- | --- |
+| MTF-016 | `orchestrator.mtfAdapter.indicatorPeriods.rsi` | `14` | RSI period in candles of the inspected frame |
+| MTF-017 | `orchestrator.mtfAdapter.indicatorPeriods.smaFast` | `10` | Fast SMA period |
+| MTF-018 | `orchestrator.mtfAdapter.indicatorPeriods.smaSlow` | `50` | Slow SMA period |
+| MTF-019 | `orchestrator.mtfAdapter.indicatorPeriods.ema` | `21` | EMA period in the shared snapshot |
+| MTF-020 | `orchestrator.mtfAdapter.indicatorPeriods.macdFast` | `12` | Fast MACD period |
+| MTF-021 | `orchestrator.mtfAdapter.indicatorPeriods.macdSlow` | `26` | Slow MACD period |
+| MTF-022 | `orchestrator.mtfAdapter.indicatorPeriods.atr` | `14` | ATR period in the shared snapshot |
+| MTF-023 | `orchestrator.mtfAdapter.indicatorPeriods.bollingerPeriod` | `20` | Bollinger period, including bandwidth annotations |
+| MTF-024 | `orchestrator.mtfAdapter.indicatorPeriods.bollingerStd` | `2` | Bollinger standard-deviation multiplier |
+| MTF-025 | `orchestrator.mtfAdapter.minCandlesForAnalysis` | `30` | Minimum completed bars before calculating a frame snapshot; not proof every longer-period indicator is available |
+
+Source: `modules/MultiTimeframeAdapter.js:228,270`; all ten fields are in the
+existing editable schema at `foundation/ConfigLoader.js:2762`. These producer
+values are shared; RSI2MeanReversion's new higher-frame RSI confirmation therefore
+uses this 14-period input, not an implicit rerun of its own entry algorithm.
+
+The separate common MTF booster also remains distinguishable. In all 16 listed
+strategies, `confluenceBoost.enabled=false` and `confluenceBoost.weight=0`; the paper
+profile's global booster switch is `true`, but those per-owner opt-ins prevent it
+from changing their scores. It does not disable the new `entryConfirmation` checks
+or the earlier four owner groups. Source: `core/StrategyOrchestrator.js:1075,1159,2316`.
+
+## Where to adjust and inspect the new entry controls
 
 Use `/control-panel.html`, select the authenticated bot owner, then **Strategy ->
 strategy name**, or search `entryConfirmation`. The existing settings schema exposes
