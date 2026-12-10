@@ -319,6 +319,10 @@ subsequent entries identify their own dated verification and activation evidence
   decision snapshot -> StrategyOrchestrator pre-selection evaluation -> candidate
   attribution/TradingLoop autopsy -> OrderExecutor plan and completed position ledger.
   TradingLoop also includes the owner receipt in its dashboard decision payload.
+  Customer adjustment uses `/control-panel.html` -> Strategy -> strategy name,
+  or a search for `entryConfirmation`. The existing schema-driven panel exposes
+  all nine controls per strategy and sends revision/hash-qualified edits to the
+  selected bot's settings writer; it requires an applied receipt before confirming.
 - **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
   records source review, 41 isolated observations across all 16 owners, the actual
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39
@@ -328,6 +332,9 @@ subsequent entries identify their own dated verification and activation evidence
   of `c898a22d` verifies all 144 new settings through an authenticated dashboard
   response against canonical files and the bot's runtime fingerprint. Five natural
   analyses and 15 exit-monitor autopsies are persisted with that configuration.
+  The [December 10 customer-controls trace](../../2026-12-10/customer-settings-confirmation/README.md)
+  confirms the served page/script hashes, all 144 editable schema flags and their
+  current canonical values, and traces the actual renderer and Save handler.
 - **Limit:** These are configurable confirmations using the existing MTF indicator
   service, not complete strategy reruns on every higher frame. Score changes also
   feed existing confidence sizing and exits. Defaults are provisional and add no new
@@ -335,7 +342,8 @@ subsequent entries identify their own dated verification and activation evidence
   new entry proposal, so natural confirmation/fill transport is not yet demonstrated.
   SmartMoneySweep's 1m history remains explicitly insufficient. Local dashboard
   transport proof is not browser rendering, full-gauntlet performance or whole-bot
-  acceptance.
+  acceptance. The December 10 read-only Chromium attempt could not launch because
+  a host library is missing; no browser Save round trip or live value edit is claimed.
 
 ## Remaining inventory as the walk proceeds
 

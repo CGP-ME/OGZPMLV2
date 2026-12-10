@@ -1,0 +1,55 @@
+{
+  "observedAt": "2026-12-10T01:38:06.515534+00:00",
+  "sourceCommit": "cfb63dce9e24560f85e88c1f9342b2cdd4159de8",
+  "routes": [
+    {
+      "route": "/control-panel.html",
+      "status": 200,
+      "cacheControl": "no-store",
+      "servedSha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "diskSha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "source": "public/control-panel.html"
+    },
+    {
+      "route": "/js/panels/configuration-settings.js",
+      "status": 200,
+      "cacheControl": "public, max-age=0",
+      "servedSha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "diskSha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "source": "public/js/panels/configuration-settings.js"
+    }
+  ],
+  "settingsFields": 144,
+  "strategies": 16,
+  "allFieldsEditableInRetainedAuthenticatedResponse": true,
+  "retainedResponseDate": "2026-12-09",
+  "retainedValuesStillMatchCanonicalSettings": true,
+  "controlTypes": {
+    "string": 32,
+    "array": 16,
+    "number": 96
+  },
+  "allEffects": "next_strategy_entry_proposal",
+  "sourcePath": [
+    "public/control-panel.html:51",
+    "public/js/panels/configuration-settings.js:368",
+    "public/js/panels/configuration-settings.js:542",
+    "ogzprime-ssl-server.js:2101",
+    "core/WebSocketManager.js:140",
+    "foundation/ConfigLoader.js:4316"
+  ],
+  "browserAttempt": {
+    "completed": false,
+    "stage": "browser launch before page navigation or authentication request",
+    "reason": "Chromium shared library libatk-1.0.so.0 unavailable",
+    "installedDependencies": false
+  },
+  "liveSettingsWrites": 0,
+  "productionEdits": 0,
+  "restartCountForThisVerification": 0,
+  "limits": [
+    "Source/served-asset inspection and retained authenticated schema; not completed browser render/save proof.",
+    "Prior isolated checks verify real settings writer and subsequent owner-specific consumers; this turn did not repeat or broaden them.",
+    "No claim that every unrelated setting in the repo is customer-editable."
+  ]
+}
