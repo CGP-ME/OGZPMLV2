@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-10T21:20:13.323349+00:00",
+  "head": "7c840f3930a23375d2da33b7c4753a8f386c19d1",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2270132,
+      "status": "online",
+      "startedAt": 1796885046459,
+      "restartCount": 0,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2270133,
+      "status": "online",
+      "startedAt": 1796885046469,
+      "restartCount": 0,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2270134,
+      "status": "online",
+      "startedAt": 1796885046496,
+      "restartCount": 0,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 2400692,
+      "status": "online",
+      "startedAt": 1796937414686,
+      "restartCount": 2,
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceCount": 854,
+  "sourceManifestSha256": "80f013323b2a0fcb4592dd19b7d58d219f876c28188b5827d06ea9e311c1a785",
+  "configFiles": {
+    "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+    "config/internals.json": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+  },
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "remainingQuantity": 0.0020859338113905774
+    }
+  ],
+  "closedPositions": 2029,
+  "pauseReason": null,
+  "symbolHaltCount": 2,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "banks": [
+    {
+      "path": "data/unified-patterns.paper.crypto.backup.json",
+      "size": 11493247,
+      "sha256": "2fecff3b4d85d8487d46536106d60ab946a1046ad8ae534ce65765c4320ad8e4"
+    },
+    {
+      "path": "data/unified-patterns.paper.crypto.json",
+      "size": 11493247,
+      "sha256": "f873a05acd25ce502423fe0dbbcf84b1659ebca7bde081c6f2225530da3573c1"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.backup.json",
+      "size": 13875678,
+      "sha256": "05da0d5003dd7aafafd12d8e5a7b3a6bb958b8109ea1884043a3f5e1648bac09"
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.json",
+      "size": 13875678,
+      "sha256": "2aa386bdf0911071249fe794f31c7d9dad40c922b4f5fbae00451f54387f7a1c"
+    }
+  ],
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "BTC-USD",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "priorClosedRowsEqual": true,
+    "journalFilesBefore": 3483,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [
+      {
+        "pathSha256": "e4ff510023bbbf1c97dbcdb8bdf90ee9cbf7b40bfba5afa4499fdf288df054c4",
+        "filename": "SIM_1796910300729_go2f1t.json"
+      }
+    ],
+    "sourceUnchanged": true,
+    "dotenvUnchanged": true
+  }
+}

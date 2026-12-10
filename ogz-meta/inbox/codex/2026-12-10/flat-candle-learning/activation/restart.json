@@ -1,0 +1,19 @@
+{
+  "startedAt": "2026-12-10T21:16:53.103966+00:00",
+  "completedAt": "2026-12-10T21:16:54.743256+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "exitCode": 0,
+  "authorization": "Trey standing explicit restart/reload permission after verified repair, with direct paper-runtime receipts",
+  "target": [
+    "ogz-prime-v2"
+  ],
+  "retainedState": true,
+  "sourceCommit": "7c840f3930a23375d2da33b7c4753a8f386c19d1"
+}

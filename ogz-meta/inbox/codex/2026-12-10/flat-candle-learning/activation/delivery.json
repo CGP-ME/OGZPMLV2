@@ -1,0 +1,9 @@
+{
+  "commit": "7c840f3930a23375d2da33b7c4753a8f386c19d1",
+  "remoteConfirmed": "7c840f3930a23375d2da33b7c4753a8f386c19d1",
+  "branch": "codex/archive-legacy-env",
+  "sourceOnlyChangesSinceReplay": [
+    "CHANGELOG.md"
+  ],
+  "providerNotice": "GitHub default-branch dependency notice: 115 alerts (1 critical, 40 high, 64 moderate, 10 low), untriaged by this repair."
+}

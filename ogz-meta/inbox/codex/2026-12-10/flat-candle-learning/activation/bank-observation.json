@@ -1,0 +1,169 @@
+{
+  "beforeCapturedAt": "2026-12-10T21:16:23.487385+00:00",
+  "finalCapturedAt": "2026-12-10T21:20:13.323349+00:00",
+  "banks": [
+    {
+      "path": "data/unified-patterns.paper.crypto.backup.json",
+      "beforePatterns": 10000,
+      "finalPatterns": 10000,
+      "removedPatterns": 7,
+      "addedPatterns": 7,
+      "commonPatterns": 9993,
+      "changedCommonPatterns": 0,
+      "removedWins": 1,
+      "removedLosses": 2,
+      "beforeStatuses": {
+        "learning": 10000
+      },
+      "finalStatuses": {
+        "learning": 10000
+      },
+      "statsBefore": {
+        "observations": 59003,
+        "outcomes": 577,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 1076,
+        "exactMatches": 95397,
+        "lastPruneTime": 1796937082147
+      },
+      "statsFinal": {
+        "observations": 59010,
+        "outcomes": 577,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 1076,
+        "exactMatches": 95413,
+        "lastPruneTime": 1796937382147
+      },
+      "changedTopLevelFields": [
+        "patterns",
+        "savedAt",
+        "stats"
+      ]
+    },
+    {
+      "path": "data/unified-patterns.paper.crypto.json",
+      "beforePatterns": 10000,
+      "finalPatterns": 10000,
+      "removedPatterns": 0,
+      "addedPatterns": 0,
+      "commonPatterns": 10000,
+      "changedCommonPatterns": 0,
+      "removedWins": 0,
+      "removedLosses": 0,
+      "beforeStatuses": {
+        "learning": 10000
+      },
+      "finalStatuses": {
+        "learning": 10000
+      },
+      "statsBefore": {
+        "observations": 59010,
+        "outcomes": 577,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 1076,
+        "exactMatches": 95413,
+        "lastPruneTime": 1796937382147
+      },
+      "statsFinal": {
+        "observations": 59010,
+        "outcomes": 577,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 1076,
+        "exactMatches": 95413,
+        "lastPruneTime": 1796937414114
+      },
+      "changedTopLevelFields": [
+        "savedAt",
+        "stats"
+      ]
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.backup.json",
+      "beforePatterns": 10000,
+      "finalPatterns": 10000,
+      "removedPatterns": 0,
+      "addedPatterns": 0,
+      "commonPatterns": 10000,
+      "changedCommonPatterns": 0,
+      "removedWins": 0,
+      "removedLosses": 0,
+      "beforeStatuses": {
+        "learning": 10000
+      },
+      "finalStatuses": {
+        "learning": 10000
+      },
+      "statsBefore": {
+        "observations": 66971,
+        "outcomes": 1363,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 0,
+        "exactMatches": 107489,
+        "lastPruneTime": 1796936182147
+      },
+      "statsFinal": {
+        "observations": 66971,
+        "outcomes": 1363,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 0,
+        "exactMatches": 107489,
+        "lastPruneTime": 1796936182147
+      },
+      "changedTopLevelFields": [
+        "savedAt"
+      ]
+    },
+    {
+      "path": "data/unified-patterns.paper.stocks.json",
+      "beforePatterns": 10000,
+      "finalPatterns": 10000,
+      "removedPatterns": 0,
+      "addedPatterns": 0,
+      "commonPatterns": 10000,
+      "changedCommonPatterns": 0,
+      "removedWins": 0,
+      "removedLosses": 0,
+      "beforeStatuses": {
+        "learning": 10000
+      },
+      "finalStatuses": {
+        "learning": 10000
+      },
+      "statsBefore": {
+        "observations": 66971,
+        "outcomes": 1363,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 0,
+        "exactMatches": 107489,
+        "lastPruneTime": 1796936182147
+      },
+      "statsFinal": {
+        "observations": 66971,
+        "outcomes": 1363,
+        "promoted": 0,
+        "quarantined": 0,
+        "dtwMatches": 0,
+        "exactMatches": 107489,
+        "lastPruneTime": 1796936182147
+      },
+      "changedTopLevelFields": [
+        "savedAt"
+      ]
+    }
+  ],
+  "existingRetentionSource": "core/UnifiedPatternMemory.js:601-660",
+  "knownOpenPriorityDefect": "core/UnifiedPatternMemory.js:631 maps promoted rank 0 to 2; already recorded in 2026-12-07/learning-review-intake/README.md. Not changed by this repair.",
+  "limits": [
+    "These are frozen file snapshot differences, not a per-mutation event audit.",
+    "Status distributions and removed win/loss counts are reported separately for every captured file; no per-mutation cause is inferred.",
+    "Backup files have their own older baselines. Their changes do not establish an outcome loss from the active bank during this window.",
+    "Existing retention remains active. Snapshot comparison does not approve retention policy or prove crash-safe exactly-once persistence."
+  ]
+}

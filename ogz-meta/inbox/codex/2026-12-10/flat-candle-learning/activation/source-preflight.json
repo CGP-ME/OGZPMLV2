@@ -1,0 +1,19 @@
+{
+  "sincePreviousActivation": [
+    {
+      "path": "CHANGELOG.md",
+      "previousActivation": "156cca7300c66f4bb34c852f868ce3d0c73754a88f5d37edffeaf8b79c7e992a",
+      "current": "533d258098d65eec151b6fcde655a1e24f8c4c189fd6534685609d85cc2a4161"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "previousActivation": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8",
+      "current": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "previousActivation": "00ee35d2ddf35fad7bb0e0d9f75491d58e1cfc4b82359ab84692cb2c4e268b7b",
+      "current": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c"
+    }
+  ]
+}

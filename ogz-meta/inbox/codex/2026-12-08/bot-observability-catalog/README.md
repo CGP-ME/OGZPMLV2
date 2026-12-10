@@ -234,6 +234,9 @@ subsequent entries identify their own dated verification and activation evidence
   verify long/short stored identities, schema separation and paper save/reload.
   Inspect `FEATURE_VECTOR_PARTIAL`, its definition's `unavailableFeatures`, and
   the existing outcome/health receipts to distinguish omission from a numeric zero.
+  [Paper activation](../../2026-12-10/flat-candle-learning/activation/README.md)
+  verifies the loaded source/configuration, retained position/banks and five natural
+  analyses. No flat-candle position completes in that bounded runtime window.
 - **Limit:** Natural saved observations are not proof of a naturally completed
   learning cycle or exactly-once delivery. A schema identifies the declared
   measurement layout/settings, not the entire trading configuration or predictive skill.

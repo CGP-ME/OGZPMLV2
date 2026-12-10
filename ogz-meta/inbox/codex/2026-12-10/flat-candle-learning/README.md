@@ -158,6 +158,8 @@ settings. Existing live bank contents are not rewritten, and historical missing
 outcomes are not retroactively invented. Global bank retention/pruning and startup
 readiness remain separate identified limitations. Stop 3 is still open.
 
-Source delivery and paper runtime are separate. At initial delivery no PM2 process
-has been restarted for this patch; the authorized activation follows a fresh
-source/configuration/state preflight and gets its own receipt.
+Source delivery and paper runtime are separate. Source commit `7c840f39` was pushed
+before the [authorized paper activation](activation/README.md). That packet records
+the fresh source/configuration/state boundary, retained position, five natural
+analyses and dashboard transport. No flat-candle position completes in its window;
+the repaired learning behavior remains the bounded replay/method proof above.
