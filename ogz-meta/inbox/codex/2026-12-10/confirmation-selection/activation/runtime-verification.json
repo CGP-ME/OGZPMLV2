@@ -1,0 +1,515 @@
+{
+  "sourceCommit": "0c05e2ac6432e117a3c272fa3746e6c0d6b082f5",
+  "mode": "paper",
+  "capturedThrough": "2026-12-10T10:21:49.972635+00:00",
+  "canonicalConfiguration": {
+    "settingsHash": "85242f03670ce0be1a41f45851f88294e2b624e2efea67dcfcf0df5a391e9e0e",
+    "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+  },
+  "botFingerprint": "a6504e78d0419f992f59eebad8bc637618f5a2a403fd4d145cae5cad3cb0b11c",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2270132,
+      "startedAt": 1796885046459,
+      "restartCount": 0,
+      "status": "online"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2270133,
+      "startedAt": 1796885046469,
+      "restartCount": 0,
+      "status": "online"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2270134,
+      "startedAt": 1796885046496,
+      "restartCount": 0,
+      "status": "online"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 2308451,
+      "startedAt": 1796897779852,
+      "restartCount": 1,
+      "status": "online"
+    }
+  ],
+  "sourceFilesPreserved": 854,
+  "allLaunchEnvironmentsVerified": true,
+  "perRoleResolvedSnapshotLimit": "Bot runtime and dashboard settings response verified; no independent resolved fingerprint captured for the other three roles.",
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "remainingQuantity": 0.003214349406280965
+    }
+  ],
+  "closedRowsPreserved": 1985,
+  "newClosedPositions": 0,
+  "journalPathsRetained": 3395,
+  "changedReplayArtifacts": 0,
+  "unchangedOtherJournalPrefixes": 3395,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "symbolHaltCount": 0,
+  "pauseReason": null,
+  "dashboardSettingsFieldsVerified": 144,
+  "dashboardMessages": {
+    "auth_success": 1,
+    "state_update": 7,
+    "broker_status": 114,
+    "depth_update": 1903,
+    "settings_result": 1,
+    "price": 1008,
+    "ticker_price": 294,
+    "market_internals": 492,
+    "cvd_update": 118,
+    "trace_event": 8644,
+    "divergence": 45,
+    "pattern_analysis": 3,
+    "narrator_event": 3,
+    "signal_analysis": 3,
+    "bot_thinking": 6,
+    "golden_setup_state": 3,
+    "journal_snapshot": 5,
+    "bot_state": 3
+  },
+  "dashboardConfirmationReceipts": 0,
+  "naturalAnalyses": 6,
+  "persistedAnalyses": 6,
+  "persistedAutopsies": 26,
+  "autopsySummaries": [
+    {
+      "traceId": "trace_1796897813282_gioswr",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:16:53.290Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796897821903_xrgx5f",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": "2026-12-10T10:17:02.193Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897828759_hhb25r",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:17:08.761Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897843759_w08rlb",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:17:23.761Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897858759_fjax0k",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:17:38.762Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897873760_lx81wh",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:17:53.762Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796897881366_yhqyn9",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": "2026-12-10T10:18:01.550Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897888761_y1cctg",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:18:08.764Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897903762_w509iy",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:18:23.765Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897918763_iymyk7",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:18:38.766Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897933764_x78mpw",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:18:53.766Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796897940121_aibkg1",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": "2026-12-10T10:19:00.545Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897948765_430hnz",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:19:08.767Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897963765_gqcvaf",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:19:23.767Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897978766_mns8gn",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:19:38.768Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796897993766_urz673",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:19:53.768Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796898001218_8giu6a",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": "2026-12-10T10:20:01.416Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796898001257_ulouj3",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "timestamp": "2026-12-10T10:20:01.510Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898008766_yxj4um",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:20:08.769Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898023766_hikpmm",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:20:23.768Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898038767_ii24ye",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:20:38.769Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898053767_h8o95o",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:20:53.768Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "candle_1796898063700_6zhbu6",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": "2026-12-10T10:21:03.885Z",
+      "skipReason": "hold_direction",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898068767_8m6hkc",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:21:08.769Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898083768_x9z8a2",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:21:23.770Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    },
+    {
+      "traceId": "trace_1796898098769_86xf3k",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "timestamp": "2026-12-10T10:21:38.771Z",
+      "skipReason": "no_exit_condition",
+      "strategyCandidates": 0,
+      "confirmationReceipts": 0
+    }
+  ],
+  "naturalSelectionReceipts": [],
+  "persistedEvidence": {
+    "path": "private/matched-autopsy.jsonl",
+    "rows": 26,
+    "sha256": "fef15a4ba942acc04efbd5edd5fcf95dd106a5e947b8ce24c4682f620b274eb8"
+  },
+  "strategyDecisions": [
+    {
+      "traceId": "candle_1796897821903_xrgx5f",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    },
+    {
+      "traceId": "candle_1796897881366_yhqyn9",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    },
+    {
+      "traceId": "candle_1796897940121_aibkg1",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    },
+    {
+      "traceId": "candle_1796898001218_8giu6a",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    },
+    {
+      "traceId": "candle_1796898001257_ulouj3",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    },
+    {
+      "traceId": "candle_1796898063700_6zhbu6",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "winnerStrategy": null,
+      "candidateCount": 0
+    }
+  ],
+  "strategyHistory": [
+    {
+      "traceId": "candle_1796897821903_xrgx5f",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "unavailable",
+      "reason": "profile_history_incomplete",
+      "required": 1950,
+      "available": 1420,
+      "qualified": 1170,
+      "selected": 0
+    },
+    {
+      "traceId": "candle_1796897881366_yhqyn9",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "unavailable",
+      "reason": "profile_history_incomplete",
+      "required": 1950,
+      "available": 1420,
+      "qualified": 1170,
+      "selected": 0
+    },
+    {
+      "traceId": "candle_1796897940121_aibkg1",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "unavailable",
+      "reason": "profile_history_incomplete",
+      "required": 1950,
+      "available": 1420,
+      "qualified": 1170,
+      "selected": 0
+    },
+    {
+      "traceId": "candle_1796898001218_8giu6a",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "unavailable",
+      "reason": "profile_history_incomplete",
+      "required": 1950,
+      "available": 1420,
+      "qualified": 1170,
+      "selected": 0
+    },
+    {
+      "traceId": "candle_1796898001257_ulouj3",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "status": "ready",
+      "reason": null,
+      "required": 390,
+      "available": 562,
+      "qualified": 390,
+      "selected": 390
+    },
+    {
+      "traceId": "candle_1796898063700_6zhbu6",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "unavailable",
+      "reason": "profile_history_incomplete",
+      "required": 1950,
+      "available": 1420,
+      "qualified": 1170,
+      "selected": 0
+    }
+  ],
+  "hydration": {
+    "status": "ready",
+    "unavailable": [],
+    "recoveryPending": []
+  },
+  "hydratedFrames": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "candles": 576,
+      "requestedCandles": 576,
+      "historyComplete": true
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "candles": 721,
+      "requestedCandles": 8640,
+      "historyComplete": false
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "candles": 721,
+      "requestedCandles": 1728,
+      "historyComplete": false
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "candles": 288,
+      "requestedCandles": 288,
+      "historyComplete": true
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "historyComplete": true
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "candles": 250,
+      "requestedCandles": 250,
+      "historyComplete": true
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "candles": 250,
+      "requestedCandles": 250,
+      "historyComplete": true
+    }
+  ],
+  "stderrMessages": {
+    "[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=SmartMoneySweep source=native_profile_history reason=profile_history_incomplete": 6,
+    "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped": 1
+  },
+  "stateDashboardReconnected": true,
+  "limits": [
+    "0 natural decisions with selection receipts in this fixed window; do not infer a confirmation tie or new fill without its own evidence.",
+    "Native strategy history remains insufficient for SmartMoneySweep 1m; transport readiness is not strategy readiness.",
+    "Authenticated dashboard transport/settings proof is not browser rendering or public-host verification.",
+    "No profitable calibration, full gauntlet or whole-bot acceptance is claimed."
+  ]
+}

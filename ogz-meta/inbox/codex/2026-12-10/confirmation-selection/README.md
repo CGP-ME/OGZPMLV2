@@ -113,8 +113,10 @@ kept explicit. Its initial request supplied one behavior and source identity, no
 the author's findings, preferred answer or before/after receipts. The actual behavior
 proof is the separate evidence above, not the review label.
 
-Paper activation is separate from source delivery. The preflight at 02:03 AM PST
-found all four canonical processes online, paper mode, one saved BTC short, 1,985
-closed records, no symbol halts and an unfrozen active crypto session. This is a
-preflight observation, not proof that the new selector is loaded. Runtime evidence
-and any natural-tie limitations will be recorded after the authorized activation.
+Source delivery was confirmed at `0c05e2ac6432e117a3c272fa3746e6c0d6b082f5`.
+The [separate paper activation](activation/README.md) restarted only the bot at
+02:16 AM PST and verified its canonical configuration, preserved position/journals,
+six natural analyses joined to saved records, and authenticated delivery of all
+144 entry-confirmation settings. The observation contains no new candidate, tie
+or fill; positive tie behavior remains established by the controlled cases above.
+History and pattern-retention limitations remain explicit in the runtime receipt.

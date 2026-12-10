@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-12-10T10:16:18.321477+00:00",
+  "completedAt": "2026-12-10T10:16:19.906856+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "exitCode": 0,
+  "authorization": "Trey standing explicit approval for needed restarts followed by direct runtime verification; paper activation only",
+  "target": [
+    "ogz-prime-v2"
+  ],
+  "retainedState": true
+}

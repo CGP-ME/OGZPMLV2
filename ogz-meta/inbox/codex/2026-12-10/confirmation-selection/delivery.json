@@ -1,0 +1,21 @@
+{
+  "commit": "0c05e2ac6432e117a3c272fa3746e6c0d6b082f5",
+  "confirmedRemote": "0c05e2ac6432e117a3c272fa3746e6c0d6b082f5",
+  "branch": "codex/archive-legacy-env",
+  "reviewedProductionTree": "dad6b00d09c1d745db0c17f5b127a60c0109d73b",
+  "activationSourceDifferencesFromPreviousBuild": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "core/StrategyOrchestrator.js",
+    "core/TradeNarrator.js"
+  ],
+  "githubDefaultBranchDependencyNotice": {
+    "total": 114,
+    "critical": 1,
+    "high": 40,
+    "moderate": 63,
+    "low": 10,
+    "status": "GitHub push notice only; not independently triaged in this selector repair",
+    "url": "https://github.com/CGP-ME/OGZPMLV2/security/dependabot"
+  }
+}

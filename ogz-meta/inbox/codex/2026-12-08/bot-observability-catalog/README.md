@@ -158,7 +158,10 @@ subsequent entries identify their own dated verification and activation evidence
   registration order, owner-specific sizing/exits, missing evidence and no qualified
   winner. A completed 256-candle native replay retains the new selection receipt in
   all 39 closed-position ledgers. The narrator receives the actual qualified winner;
-  its no-winner event is explicit. Runtime activation is recorded separately there.
+  its no-winner event is explicit. The [separate paper activation](../../2026-12-10/confirmation-selection/activation/README.md)
+  joins six fresh analyses to saved autopsies under the new build/configuration.
+  All six naturally report HOLD with no candidates; it does not establish a
+  natural confirmation tie, selected proposal or fill.
 - **Limit:** A confidence score is not automatically a calibrated win probability.
   Recorded reasoning is not proof that every strategy or tie-break is correct.
   The replay does not compute hypothetical profits for unselected candidates.
@@ -355,6 +358,10 @@ subsequent entries identify their own dated verification and activation evidence
   The [December 10 customer-controls trace](../../2026-12-10/customer-settings-confirmation/README.md)
   confirms the served page/script hashes, all 144 editable schema flags and their
   current canonical values, and traces the actual renderer and Save handler.
+  The [December 10 selector activation](../../2026-12-10/confirmation-selection/activation/README.md)
+  again matches all 144 settings through authenticated dashboard transport and
+  the bot fingerprint. Its bounded window contains no new candidate confirmation
+  payload or fill; the existing positive controlled/replay evidence stays separate.
 - **Limit:** These are configurable confirmations using the existing MTF indicator
   service, not complete strategy reruns on every higher frame. Score changes also
   feed existing confidence sizing and exits. Defaults are provisional and add no new
