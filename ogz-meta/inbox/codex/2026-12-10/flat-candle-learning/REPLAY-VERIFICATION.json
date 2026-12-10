@@ -1,0 +1,372 @@
+{
+  "cases": [
+    {
+      "case": "09fd28c744beabdd.json",
+      "candles": 256,
+      "completedTrades": 0,
+      "learningBefore": 0,
+      "learningAfter": 0,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 15,
+      "featureWarningsAfter": 5,
+      "offlineProviderWarnings": 249,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/09fd28c744beabdd.json": "d3fbae937bc3ec366cc31c7b3d050aa7b58e49c7acde0cfcae1d0fcfba9c0fa0",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/09fd28c744beabdd.json": "d51200491e9a7a4314dbca70bb4504740f6239ef464c7db1c4ac4885dbf006eb",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/09fd28c744beabdd.log": "5a7810ed5e6f65b15bb464877c0091a1adf160ca69c4feb6da928c776041f32e",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/09fd28c744beabdd.log": "11328d514e6dc566e9f01f2085eaa1c92f1be5aa115108263f424a312c6557a7"
+      }
+    },
+    {
+      "case": "54f7b0754da7bbb9.json",
+      "candles": 256,
+      "completedTrades": 33,
+      "learningBefore": 32,
+      "learningAfter": 33,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 15,
+      "featureWarningsAfter": 5,
+      "offlineProviderWarnings": 249,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/54f7b0754da7bbb9.json": "f804f16aa19173a9df88531bcd729a09d3cc9480913cb32c9bd5a0bf1ebcdaa8",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/54f7b0754da7bbb9.json": "e27696507d6044c8521c7dfda369b17c166fd04402baa5b9dbc3ad9dda83ded1",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/54f7b0754da7bbb9.log": "dd553f2a1ae09c347413bc7ac06f70861e46a0df339639000742eee038e41f50",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/54f7b0754da7bbb9.log": "9811c63d40b6c0e6c74dd57cb1425301e8eac090af19b43b71c6c82ea2f70ce0"
+      }
+    },
+    {
+      "case": "64d59218ac5c10fa.json",
+      "candles": 256,
+      "completedTrades": 33,
+      "learningBefore": 32,
+      "learningAfter": 33,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 15,
+      "featureWarningsAfter": 5,
+      "offlineProviderWarnings": 249,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/64d59218ac5c10fa.json": "d73f7039d3f7324cf9804fa7a035e69fb54602badc8f152e16238c42fd38df0a",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/64d59218ac5c10fa.json": "537aaa3604286ccc37d740b41ff04dbc46b11b31e81efc47a283b97506cf09c6",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/cli-run-01/64d59218ac5c10fa.log": "0c9dabef893acb0b0f4ff38ad678df2718d3e406b46fdff7c98fd186125f0846",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/cli-after/64d59218ac5c10fa.log": "7f55b8969bdebb2455c9e9f596cb1f926ab44534a873dc13db1cc134014aff93"
+      }
+    },
+    {
+      "case": "after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 1003,
+      "completedTrades": 18,
+      "learningBefore": 18,
+      "learningAfter": 18,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 58,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 573,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "ee1300ebfe405975576358c5865d4cbb6c3d52b905896a9907d0151b887ebe7f",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "2f1fd3ec59c44174f623a69d8e087441eed774165e025277b2a1dcd2f58db3a9",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "777927914cc126b5123043319bc33cc3edf7cf48b712fdc9c532e077f6aa177c",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/after-after-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "7749dd540caaf51dd5eac6419367ed0a0cdb210210e51ec67da465867edbf1a1"
+      }
+    },
+    {
+      "case": "after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 1003,
+      "completedTrades": 24,
+      "learningBefore": 24,
+      "learningAfter": 24,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 58,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 573,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "ea4b4407ce67f6cafbdf23b56a8f2c4f1709ae64186f1c77977e8ff29e08d9a2",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "6f09aec877496909ff491aad608a7bc28a52a569664b41a1ede7f590f070078f",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "c5e6635eed14586089c96a2a3a206856c856b48da4052ab3b333c90551eaac85",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/after-after-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "8b0fc2ff38608a81ebaeca56dcf140beeb1723424ebd90e28bb41931da247d89"
+      }
+    },
+    {
+      "case": "baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 975,
+      "completedTrades": 17,
+      "learningBefore": 17,
+      "learningAfter": 17,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 43,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 545,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "203a8e01157a210dc056a59696057866faddd8267ddf0cb01ceb75c6a969f4d6",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "1de9a102c4aeda83beb987711a7e302f255743e3e9e8dc3b5c39285cb03dd106",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "7bcb03f163aa3d98fb260567487fd00799289d3f6dc051262c9f8199adbaa4ca",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/baseline-baseline-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "56a3b2dff21802cfd902a033cfb6dcf5c0a1e581369f940df7bf4ca7571fcacf"
+      }
+    },
+    {
+      "case": "baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 975,
+      "completedTrades": 22,
+      "learningBefore": 22,
+      "learningAfter": 22,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 43,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 545,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "a0c66c7a7d38013db6001b95ce40fdc3803a2ebb8ace0850ca68b7e850547032",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "feaf6e65df1894de220e2fef016b903de0f1b6f737c1fa544fd80ffbae63a63f",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "c75d17df24d81603db1c4524abd90606c14f86cf3958b434667322c2bab4646d",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/baseline-baseline-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "187235893d3c3ff196e7a1bf54ca01d606e89794bb33e920e95c8a5b737b3359"
+      }
+    },
+    {
+      "case": "before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 936,
+      "completedTrades": 6,
+      "learningBefore": 6,
+      "learningAfter": 6,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 103,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 506,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "0d06ee038317bb2025cf6f77e03ff97dfe5fc0f03f847df1de529d5f214ee99d",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "5d026bd52a10c311083abf7bc05e8684766a004df8272bb76858adcdeeba5009",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "fc200b6aa9b808b4556072a89d8d5e8adf11190a8570931850992a195b583a61",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/before-before-MARA-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "f162fd40dfdbbee171de959657ba58d126bcfd07d2c6c989bc3439a70400a0b8"
+      }
+    },
+    {
+      "case": "before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 936,
+      "completedTrades": 8,
+      "learningBefore": 8,
+      "learningAfter": 8,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 103,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 506,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "425965e7e37cd9fdd7159b65ce63ecedf023179e0301b6b8ba7667b48cd02fb6",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "6c01db0a1ccf3e740cf9579d504606661c4a446ab52ac330007a00eba6809771",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "ccbbb0075fa70f9aea202b8d91a8fa5425e8803cf742c0c81e4000b38266d570",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/before-before-MARA-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "1dcd868f379f45775081edb4c3a7f649c904f624d4fb7e532c2914164bbe150e"
+      }
+    },
+    {
+      "case": "cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 978,
+      "completedTrades": 14,
+      "learningBefore": 14,
+      "learningAfter": 14,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 150,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 548,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "e025a326ca0751cdcdfdc63b4023e31a9182dfdd484ddb41ef3872e33e9734d5",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "c58d823f5c96b405a188b9a17b8e54c2fcc9f326bc11db2ce360af30dddd80ec",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "bbb67d02998e7b9360ce10ec24cde65c7173bf14fb4b0cbd0d41d04996e4c119",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-after-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "fa3455c2bffd51c0b685b1aa75e2a8f83fac58b0726fcafa2bf5d30db3d8c62d"
+      }
+    },
+    {
+      "case": "cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 978,
+      "completedTrades": 23,
+      "learningBefore": 23,
+      "learningAfter": 23,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 150,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 548,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "6dec30544101a737c36100ce45994307f18e77d796af67cf05040e74af4aea0a",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "2f14fca04dc7513c6485ce208bf174a421cb03149380a5059084d6667982f26a",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "b647f743abdf7f0b9e3dbfa7b5e9cb5d34311d7890ed122ea1ddd5738cbf06a1",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-after-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "6cdbdceec8472545ab6cb9e0f3f9cfea18f50f6593bc213774e0611423fbd67d"
+      }
+    },
+    {
+      "case": "cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 959,
+      "completedTrades": 13,
+      "learningBefore": 12,
+      "learningAfter": 13,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 89,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 529,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "d4ef61016dc9a0afee4be69be5df650d5989222ce8c61873e4345a4942721e81",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "afdd5c59d2a93963742b7e6c2aaf2e08e385bc6f12c25e308f6e9bccb11b8d40",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "0156d425d9b41cdc4a847a02f776df99cc52474a8502aec6574bb7ff8215095f",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "d6502f1ad399e26787c233578a9e4f951c9b178af2187393dcd089d0fee7c499"
+      }
+    },
+    {
+      "case": "cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 959,
+      "completedTrades": 18,
+      "learningBefore": 18,
+      "learningAfter": 18,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 89,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 529,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "34850d157ebb37a6ab8a8e0469cad8921c2acc71d091c9aec4ad007438c92a0b",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "6a9ed5a1e37c7d636c56bb1309d3dd1e81ea65f9bb5549ed17579f871cc3d967",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "dade7d8063a0eeddec832c30ba0b98cd0eebca51e68aba4a55077f8efab1f289",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-baseline-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "6a138543ef6a8c199201a05e010e0e6dcf34850c3c142f756b5195172d957a78"
+      }
+    },
+    {
+      "case": "cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json",
+      "candles": 917,
+      "completedTrades": 7,
+      "learningBefore": 6,
+      "learningAfter": 7,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 134,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 487,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "71e07459ff9e2e8968825ed9f58bd21912ee05b4f6c2e59fe5e570b7ed220971",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json": "2b37f3a3dbb8edef2d84aa388b3d17a42e4830a3458118c9a970c9ea2f5d9b24",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "91869e853a08d446a23330030cc9b1c819348c39f1eb1b623440217228d8c82a",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/daa873f7eeb5daf8.log": "20d65f2ac72daeffd305137f7ee41e272b38465f433f9b7af43b7235a271aead"
+      }
+    },
+    {
+      "case": "cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json",
+      "candles": 917,
+      "completedTrades": 10,
+      "learningBefore": 9,
+      "learningAfter": 10,
+      "economicFieldsComparedPerTrade": 46,
+      "featureWarningsBefore": 134,
+      "featureWarningsAfter": 0,
+      "offlineProviderWarnings": 487,
+      "hashes": {
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "02655585476b3d43bbbfcd7bd39e830d850dc6ebc2ddeb77b47c4e3541c2e0f8",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json": "0489e5a0c32abef69968333cf90eff1982f4d22cf73e99155fe5169da0a54e5a",
+        "ogz-meta/inbox/codex/2026-12-10/matrix-entry-variants/private/native-gauntlet-01/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "5067dc40a9daa8d9bdc5c43306a7daf7065d03329186dcb097245c2200f118b1",
+        "ogz-meta/inbox/codex/2026-12-10/flat-candle-learning/private/native-after/cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/54f7b0754da7bbb9.log": "b1ebd21cc237db77e1a5641bc5f113b94081dce41bc35c607dd66f43ed440b6a"
+      }
+    }
+  ],
+  "recovered": [
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "direction": "long",
+      "entryTime": "2025-10-16T12:30:00.000Z",
+      "exitTime": "2025-10-16T13:30:00.000Z",
+      "netPnlDollars": -1.6175999999999817,
+      "case": "54f7b0754da7bbb9.json"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "direction": "long",
+      "entryTime": "2025-10-16T12:30:00.000Z",
+      "exitTime": "2025-10-16T13:30:00.000Z",
+      "netPnlDollars": -2.021999999999977,
+      "case": "64d59218ac5c10fa.json"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "direction": "short",
+      "entryTime": "2025-05-21T13:15:00.000Z",
+      "exitTime": "2025-05-21T13:27:00.000Z",
+      "netPnlDollars": 0.48725499999997984,
+      "case": "cross_ticker-baseline-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "direction": "long",
+      "entryTime": "2025-05-20T12:30:00.000Z",
+      "exitTime": "2025-05-20T13:31:00.000Z",
+      "netPnlDollars": -4.816129999999981,
+      "case": "cross_ticker-before-RIOT-CandlePattern-confirmed-size-score-daa873f7eeb5daf8/result.json"
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "direction": "long",
+      "entryTime": "2025-05-20T12:30:00.000Z",
+      "exitTime": "2025-05-20T13:31:00.000Z",
+      "netPnlDollars": -3.2837249999999867,
+      "case": "cross_ticker-before-RIOT-CandlePattern-current-policy-54f7b0754da7bbb9/result.json"
+    }
+  ],
+  "comparedFields": [
+    "entryTime",
+    "exitTime",
+    "direction",
+    "positionEffect",
+    "entryPrice",
+    "exitPrice",
+    "stopLoss",
+    "takeProfit",
+    "size",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "remainingOrderQuantityBeforeExit",
+    "remainingOrderQuantityUnit",
+    "exitOrderQuantity",
+    "exitOrderQuantityUnit",
+    "closedOrderQuantity",
+    "quantityUnit",
+    "entryFeeQuantity",
+    "exitFeeQuantity",
+    "rawPnlDollars",
+    "entryOrderFeeDollars",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "netPnlDollars",
+    "netPnlPercent",
+    "strategyName",
+    "confidence",
+    "exitReason",
+    "maxFavorableExcursionPercent",
+    "maxAdverseExcursionPercent",
+    "mfePercent",
+    "maePercent",
+    "isPartialClose",
+    "partialFraction",
+    "balanceBefore",
+    "balanceAfter",
+    "holdTimeMinutes",
+    "symbol",
+    "brokerId",
+    "assetClass",
+    "executionMode",
+    "timeframe",
+    "regimeAtEntry",
+    "atrAtEntry",
+    "rsiAtEntry"
+  ],
+  "sourceChanges": [
+    "CHANGELOG.md",
+    "core/FeatureExtractor.js"
+  ],
+  "sourceFiles": 854,
+  "loadedExtractorSha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+  "frozenExitPoliciesEqualExcept": [
+    "builtAtMs",
+    "policyHash",
+    "configuration.fingerprint"
+  ],
+  "totalCandles": 12304,
+  "completedTrades": 246,
+  "learnedBefore": 241,
+  "learnedAfter": 246,
+  "executionEconomicsUnchanged": true,
+  "learningCountMatchesCompletedTrades": true,
+  "limits": "Offline short-window CandlePattern replays; inherited working source identified. Success-event console lines are filtered by the existing replay logging mode: these are bank/report count reconciliations, not per-trade event joins or crash-safe exactly-once proof. No live acceptance or profitability claim. Stored record identity and disk persistence checked separately with real production methods."
+}

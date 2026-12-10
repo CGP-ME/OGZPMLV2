@@ -1,0 +1,56 @@
+{
+  "base": "ffe5a78a07bc8e475d446848b7fc11d492fd1207",
+  "branch": "codex/archive-legacy-env",
+  "reviewSourceTree": "12ebe0481d8e88a9c12988d4f58aa04b2ca4149f",
+  "extractorSha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+  "retainedArtifacts": [
+    {
+      "path": "private/cli-after/sources.json",
+      "sha256": "23b8ba93512c97cbec374c4b4fa8152beb6ade5b410f2690b7f228d7a412ddd1",
+      "bytes": 92125
+    },
+    {
+      "path": "private/native-after/sources.json",
+      "sha256": "23b8ba93512c97cbec374c4b4fa8152beb6ade5b410f2690b7f228d7a412ddd1",
+      "bytes": 92125
+    },
+    {
+      "path": "private/before-02.log",
+      "sha256": "afdfa6237f97564cead5e04337a222fdb8d84f31dcdd69356c0eda4c9c7bb457",
+      "bytes": 2624
+    },
+    {
+      "path": "private/after-03.log",
+      "sha256": "8a41c2d5a7ab16885f5d6b9fbbfe58d1a5fd245cbcdf05ad9e592d1c4e5b255e",
+      "bytes": 7078
+    },
+    {
+      "path": "private/warmup-02.log",
+      "sha256": "18fa5715284c63b5afd9c660ed06454d24e8bf3b2d3019efedcc92248c0e5bda",
+      "bytes": 2931
+    },
+    {
+      "path": "private/verify-replays-04.log",
+      "sha256": "ceb592acccfb40008c6899e9af387bfcedfb2374e751d787ad1fc50668d21bb1",
+      "bytes": 20979
+    },
+    {
+      "path": "fixtures/replay-evidence.json",
+      "sha256": "d140611406c265f03514e0f9c385db6945e1d9b3f11a344d83bdb74293b6c5a9",
+      "bytes": 15591192
+    }
+  ],
+  "inheritedBodiesPreserved": {
+    "CHANGELOG.md": "68048ffaef84f7f4e3f4f4dc130dbe7ff1a8034c6aeab15262dae96c55d4ab9c",
+    "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+    "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+    "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+    "foundation/ConfigLoader.js": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "note": "Artifact hashes identify local private evidence; raw operator state and credentials are not published. Inherited bodies are qualified, not accepted by this review."
+}

@@ -1,0 +1,131 @@
+{
+  "warmup": 15,
+  "bollingerPeriod": 20,
+  "rows": [
+    {
+      "candles": 15,
+      "candleTime": "2025-10-09T18:45:00.000Z",
+      "bbPercentB": null,
+      "available": false,
+      "unavailableFields": [
+        "bbPosition"
+      ]
+    },
+    {
+      "candles": 16,
+      "candleTime": "2025-10-09T19:00:00.000Z",
+      "bbPercentB": null,
+      "available": false,
+      "unavailableFields": [
+        "bbPosition"
+      ]
+    },
+    {
+      "candles": 17,
+      "candleTime": "2025-10-09T19:15:00.000Z",
+      "bbPercentB": null,
+      "available": false,
+      "unavailableFields": [
+        "bbPosition"
+      ]
+    },
+    {
+      "candles": 18,
+      "candleTime": "2025-10-09T19:30:00.000Z",
+      "bbPercentB": null,
+      "available": false,
+      "unavailableFields": [
+        "bbPosition"
+      ]
+    },
+    {
+      "candles": 19,
+      "candleTime": "2025-10-09T19:45:00.000Z",
+      "bbPercentB": null,
+      "available": false,
+      "unavailableFields": [
+        "bbPosition"
+      ]
+    },
+    {
+      "candles": 20,
+      "candleTime": "2025-10-10T12:15:00.000Z",
+      "bbPercentB": 121.94225277115127,
+      "available": true,
+      "unavailableFields": [
+        "priceAction"
+      ]
+    },
+    {
+      "candles": 21,
+      "candleTime": "2025-10-10T13:30:00.000Z",
+      "bbPercentB": 132.04758798997108,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 22,
+      "candleTime": "2025-10-10T13:45:00.000Z",
+      "bbPercentB": 115.05897947695351,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 23,
+      "candleTime": "2025-10-10T14:00:00.000Z",
+      "bbPercentB": 85.29880550796062,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 24,
+      "candleTime": "2025-10-10T14:15:00.000Z",
+      "bbPercentB": 79.72729867406366,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 25,
+      "candleTime": "2025-10-10T14:30:00.000Z",
+      "bbPercentB": 69.77401795361457,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 26,
+      "candleTime": "2025-10-10T14:45:00.000Z",
+      "bbPercentB": 61.142181165069566,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 27,
+      "candleTime": "2025-10-10T15:00:00.000Z",
+      "bbPercentB": 70.07724016542043,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 28,
+      "candleTime": "2025-10-10T15:15:00.000Z",
+      "bbPercentB": 44.80994731727455,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 29,
+      "candleTime": "2025-10-10T15:30:00.000Z",
+      "bbPercentB": 41.115695831993214,
+      "available": true,
+      "unavailableFields": []
+    },
+    {
+      "candles": 30,
+      "candleTime": "2025-10-10T15:45:00.000Z",
+      "bbPercentB": 46.96512186537224,
+      "available": true,
+      "unavailableFields": []
+    }
+  ],
+  "conclusion": "Five initial measurements lack Bollinger history; all measured coordinates become available at candle 20. This diagnosis does not change entry readiness or invent missing indicator values."
+}

@@ -1,0 +1,103 @@
+{
+  "before": true,
+  "full": {
+    "available": true,
+    "status": "trusted",
+    "features": [
+      0.35,
+      0.15,
+      0.2,
+      0.25,
+      0.522673031026253,
+      0,
+      0.5,
+      0.4999,
+      0.5
+    ],
+    "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+    "featureDefinition": {
+      "version": "ogz-normalized-features-v1",
+      "labels": [
+        "rsiNormalized",
+        "trendStrength",
+        "volatilityLevel",
+        "bbPosition",
+        "volumeProfile",
+        "priceAction",
+        "structureType",
+        "momentumScore",
+        "directionBias"
+      ],
+      "normalization": {
+        "volumeMinimumCandles": 10,
+        "volumeLookback": 20,
+        "volumeRatioCeiling": 2,
+        "volatilityPercentCeiling": 5,
+        "changeMultiplier": 10,
+        "macdDeltaRange": 1000,
+        "trendBullishValue": 0.85,
+        "trendBearishValue": 0.15,
+        "neutralValue": 0.5,
+        "longDirectionValue": 0.75,
+        "shortDirectionValue": 0.25
+      }
+    },
+    "labels": [
+      "rsiNormalized",
+      "trendStrength",
+      "volatilityLevel",
+      "bbPosition",
+      "volumeProfile",
+      "priceAction",
+      "structureType",
+      "momentumScore",
+      "directionBias"
+    ],
+    "raw": {
+      "rsi": 35,
+      "trend": "downtrend",
+      "atr": 1,
+      "atrPercent": 1,
+      "bb": {
+        "percentB": 25
+      },
+      "macd": -0.2,
+      "macdSignal": -0.1
+    }
+  },
+  "flat": {
+    "available": false,
+    "status": "unavailable",
+    "code": "feature_vector_unavailable",
+    "reason": "feature_input_unavailable",
+    "features": null,
+    "labels": [
+      "rsiNormalized",
+      "trendStrength",
+      "volatilityLevel",
+      "bbPosition",
+      "volumeProfile",
+      "priceAction",
+      "structureType",
+      "momentumScore",
+      "directionBias"
+    ],
+    "raw": {
+      "rsi": 35,
+      "trend": "downtrend",
+      "atr": 1,
+      "atrPercent": 1,
+      "bb": {
+        "percentB": 25
+      },
+      "macd": -0.2,
+      "macdSignal": -0.1
+    },
+    "unavailableFields": [
+      "priceAction"
+    ]
+  },
+  "gatheredPatterns": [],
+  "loadedExtractorSha256": "ae6a54fba7441d253c3c47c8b98a38879d38a67464ee333243e49eacd3ff20b8",
+  "recorded": 0
+}

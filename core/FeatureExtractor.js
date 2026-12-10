@@ -4,9 +4,11 @@
  * PURPOSE: Pure function that extracts normalized feature vectors from indicators.
  * All features normalized to 0-1 range for consistent pattern matching.
  *
- * FEATURE VECTOR (9 elements):
+ * COMPLETE FEATURE VECTOR (9 elements):
  * [rsiNormalized, trendStrength, volatilityLevel, bbPosition, volumeProfile,
  *  priceAction, structureType, momentumScore, directionBias]
+ * A valid zero-range candle has no body/range measurement. Its eight measured
+ * coordinates use a distinct, explicit definition; missing values are not zero.
  *
  * @see ogz-meta/ledger/PHASES-4-14-EXTRACTION-ROADMAP.md
  */
@@ -148,19 +150,27 @@ class FeatureExtractor {
     ];
 
     const unavailableFields = [];
-    const clampedFeatures = features.map((f, i) => {
+    let clampedFeatures = features.map((f, i) => {
       if (f === null || f === undefined) {
         unavailableFields.push(FeatureExtractor.labels()[i]);
         return null;
       }
-      if (typeof f !== 'number' || isNaN(f)) {
+      if (!Number.isFinite(f)) {
         unavailableFields.push(FeatureExtractor.labels()[i]);
         return null;
       }
       return Math.max(0, Math.min(1, f));
     });
 
-    if (unavailableFields.length > 0) {
+    // Zero range is a valid market observation, unlike malformed OHLC or an
+    // unavailable indicator. Keep its other measurements under their own schema.
+    // The full nine-coordinate definition and existing bank identity stay intact.
+    const flatPrice = c(latestCandle);
+    const flatCandle = Number.isFinite(flatPrice) && flatPrice > 0
+      && o(latestCandle) === flatPrice && h(latestCandle) === flatPrice && l(latestCandle) === flatPrice;
+    const partial = flatCandle && unavailableFields.length === 1 && unavailableFields[0] === 'priceAction';
+
+    if (unavailableFields.length > 0 && !partial) {
       return this.unavailable('feature_input_unavailable', {
         unavailableFields,
         raw: {
@@ -176,14 +186,30 @@ class FeatureExtractor {
     }
 
     const featureDefinition = this.definition();
+    if (partial) {
+      const measured = featureDefinition.labels.map((label, index) => ({ label, value: clampedFeatures[index] }))
+        .filter(coordinate => coordinate.label !== 'priceAction');
+      clampedFeatures = measured.map(coordinate => coordinate.value);
+      featureDefinition.labels = measured.map(coordinate => coordinate.label);
+      featureDefinition.unavailableFeatures = { priceAction: 'zero_candle_range' };
+    }
     const featureSchema = crypto.createHash('sha256').update(JSON.stringify(featureDefinition)).digest('hex');
+    if (partial) {
+      console.log('[FeatureExtractor] FEATURE_VECTOR_PARTIAL: priceAction undefined on zero-range candle; eight measured coordinates retained');
+      emitTrace({}, 'FEATURE_VECTOR_PARTIAL', {
+        traceId: createTraceId('feature_vector_partial'),
+        featureSchema, featureDefinition, unavailableFields,
+        candle: { open: o(latestCandle), high: h(latestCandle), low: l(latestCandle), close: flatPrice },
+      });
+    }
     return {
       available: true,
-      status: 'trusted',
+      status: partial ? 'partial' : 'trusted',
+      ...(partial ? { unavailableFields } : {}),
       features: clampedFeatures,
       featureSchema,
       featureDefinition,
-      labels: FeatureExtractor.labels(),
+      labels: featureDefinition.labels,
       raw: {
         rsi: indicators.rsi,
         trend: indicators.trend ?? indicators.superTrendDirection,
@@ -250,6 +276,8 @@ class FeatureExtractor {
     const open = o(candle);
     const close = c(candle);
 
+    if (![high, low, open, close].every(value => Number.isFinite(value) && value > 0)
+      || high < low || open < low || open > high || close < low || close > high) return null;
     const range = high - low;
     if (range <= 0) return null;
 

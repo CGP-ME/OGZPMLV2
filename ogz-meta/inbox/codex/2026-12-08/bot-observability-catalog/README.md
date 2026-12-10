@@ -225,13 +225,22 @@ subsequent entries identify their own dated verification and activation evidence
 - **Evidence:** [Measurement contract and isolated custody checks](../../2026-12-06/pattern-feature-contract/README.md)
   and [natural classified-observation persistence](../../2026-12-06/pattern-feature-contract/activation/README.md).
   The [December 10 entry Matrix replay](../../2026-12-10/matrix-entry-variants/README.md)
-  also records five completed trades whose outcome learning was skipped because
-  entry features were unavailable. OrderExecutor's `no_entry_features` and pattern
-  health log messages expose that missing delivery despite reconciled fill/account
-  results. This is an open learning-path observation, not a completed repair.
+  exposed five completed trades with missing entry features despite reconciled
+  accounts. The [flat-candle producer repair](../../2026-12-10/flat-candle-learning/README.md)
+  retains eight real measurements under an explicit partial schema when only
+  body/range is undefined. The repeated 15 cases retain 246 completed positions
+  and identical compared economics; learned outcome counts rise from 241 to 246,
+  with no `no_entry_features` skips. Focused production-method receipts separately
+  verify long/short stored identities, schema separation and paper save/reload.
+  Inspect `FEATURE_VECTOR_PARTIAL`, its definition's `unavailableFeatures`, and
+  the existing outcome/health receipts to distinguish omission from a numeric zero.
 - **Limit:** Natural saved observations are not proof of a naturally completed
   learning cycle or exactly-once delivery. A schema identifies the declared
   measurement layout/settings, not the entire trading configuration or predictive skill.
+  Replay outcome counts are not per-trade crash-safe delivery proof. Early replay
+  warmup can still lack Bollinger history; malformed/missing inputs stay unavailable.
+  No historical live-bank repair, new natural completed cycle or customer browser
+  display of the partial definition is established by the isolated repair receipts.
 
 ### OBS-011 — Did historical success originate a new buy or sell?
 
