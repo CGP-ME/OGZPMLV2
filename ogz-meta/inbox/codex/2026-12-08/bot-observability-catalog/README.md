@@ -26,6 +26,10 @@ This is an internal evidence index, not published marketing or whole-bot accepta
   A customer docsheet will need curated examples and proof of the actual surface
   customers receive. This request does not itself publish anything.
 
+The separate [provisional-values register](../../2026-12-10/provisional-values-register/README.md)
+tracks which adjustable numbers and choices still need calibration. Keep its value
+status separate from the observable-mechanism evidence recorded here.
+
 ## Coverage and freshness
 
 The running inventory has **16 entries** covering paths already inspected or
@@ -323,6 +327,8 @@ subsequent entries identify their own dated verification and activation evidence
   or a search for `entryConfirmation`. The existing schema-driven panel exposes
   all nine controls per strategy and sends revision/hash-qualified edits to the
   selected bot's settings writer; it requires an applied receipt before confirming.
+  The [provisional-values register](../../2026-12-10/provisional-values-register/README.md)
+  identifies the initial values and outstanding calibration work for all 16 owners.
 - **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
   records source review, 41 isolated observations across all 16 owners, the actual
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39

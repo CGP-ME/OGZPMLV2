@@ -32,6 +32,12 @@ does not match current doctrine.
   Distinguish source, isolated/replay, paper-runtime and customer-visible proof.
   This catalogs what a customer can know from observing the bot; it does not
   authorize new instrumentation, a fresh whole-repo audit or website publication.
+- Maintain Trey's running provisional-values register:
+  `ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md`.
+  Read its maintenance instructions at startup. During authorized work, record each
+  provisional control's exact value, configuration owner, effects, customer surface
+  and outstanding calibration evidence. Keep mechanism verification separate from
+  calibrated trading values; update this same register when values are replaced.
 - One logical change, one atomic commit, then push that commit. Keep the
   producer/consumer edits required for that single change together; separate
   independent changes in dependency order. Splitting by filename does not prove

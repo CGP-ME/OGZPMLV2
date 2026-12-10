@@ -155,6 +155,11 @@ Detailed implementation, replay and review receipts are in the
 
 ## Provisional strategy entry confirmation
 
+The [running provisional-values register](../ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md)
+tracks these controls by stable ID, strategy owner, exact value, actual effect and
+remaining calibration work. Update it when adding or replacing a provisional value;
+keep the source/configuration identity and backtest evidence with the decision.
+
 Each of the 16 built-in strategies owns `strategies.<name>.entryConfirmation` in
 `config/settings.json`. The production selector reads this policy for each proposal
 before choosing a winner. The same production owner runs during replay. The

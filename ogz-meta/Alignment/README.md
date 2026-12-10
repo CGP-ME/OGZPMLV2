@@ -31,6 +31,13 @@ Keep the configuration owner and its actual downstream effects in the receipts.
 The [strategy entry scaffold](../inbox/codex/2026-12-09/strategy-entry-scaffolding/README.md)
 records the first implementation of this instruction.
 
+Trey requested a [running provisional-values register](../inbox/codex/2026-12-10/provisional-values-register/README.md)
+on December 10. Read its maintenance instructions at startup and keep it current
+within each relevant authorized change. Record the exact value, owner, downstream
+effect, customer control and evidence still needed to replace it. A working mechanism
+does not make its number calibrated. Keep provisional labels visible and preserve
+the old value and supporting receipts when an owner-specific value is later chosen.
+
 ## Running observability catalog — Trey, 2026-12-08
 
 Read the maintenance instructions in the [bot observability catalog](../inbox/codex/2026-12-08/bot-observability-catalog/README.md)
