@@ -2666,34 +2666,55 @@ class StrategyOrchestrator {
       this._logNoSignalSummary(ctx, noSignalStrategies, thrownStrategies);
     }
 
-    // Narrator: strategy-eval event. Uses module-cached singleton.
-    // Disabled path: property-access + branch-taken, zero allocation.
-    if (narrator.enabled && results.length > 0) {
-      try {
-        narrator.strategyEval(results, results[0]);
-      } catch (e) {
-        console.warn('[Narrator] strategyEval hook failed:', e && e.message);
-      }
-    }
-
     // ─── Step 3: Filter by ranking score threshold ───
     // Regime/VP multipliers historically affected eligibility before winner
     // selection. Public/risk/exit confidence remains bounded by capping that
     // boosted score to 1.0 at the orchestrator boundary.
-    const qualified = results.filter(r => r.rankingScore >= this.minStrategyConfidence);
+    // Every candidate here passed _evaluateEntryConfirmation before results.push.
+    // Compare its actual confirmations only after an exact uncapped score tie.
+    const qualified = results.filter(r => r.rankingScore >= this.minStrategyConfidence)
+      .sort((a, b) => b.rankingScore - a.rankingScore
+        || b.entryConfirmation.confirmedCount - a.entryConfirmation.confirmedCount);
     const winner = qualified[0];
+    const scoreTies = winner ? qualified.filter(r => r.rankingScore === winner.rankingScore) : [];
+    const remainingTies = winner ? scoreTies.filter(r =>
+      r.entryConfirmation.confirmedCount === winner.entryConfirmation.confirmedCount) : [];
+    const selectionBasis = !winner ? 'no_qualified_candidate'
+      : remainingTies.length > 1 ? 'candidate_order_unresolved_upside'
+        : scoreTies.length > 1 ? 'higher_timeframe_confirmations' : 'ranking_score';
+    const pendingTieBreaker = remainingTies.length > 1 ? 'potential_upside' : null;
     // Record the selection outcome here, while the exact candidate and uncapped
     // ranking scores are available. Receipt consumers must not infer it by name.
     for (const result of results) {
+      result.decisionAttribution.selection = {
+        selected: result === winner,
+        qualified: qualified.includes(result),
+        threshold: this.minStrategyConfidence,
+        winnerStrategy: winner ? winner.strategyName : null,
+        basis: selectionBasis,
+        pendingTieBreaker,
+        remainingTieStrategies: remainingTies.length > 1 ? remainingTies.map(r => r.strategyName) : [],
+      };
       result.rejected = result !== winner;
       if (result === winner) {
         result.rejectReason = null;
       } else if (!qualified.includes(result)) {
         result.rejectReason = `Ranking score ${result.rankingScore} did not meet selection threshold ${this.minStrategyConfidence}`;
       } else if (result.rankingScore === winner.rankingScore) {
-        result.rejectReason = `Equal ranking score ${result.rankingScore}; ${winner.strategyName} selected by existing candidate order`;
+        result.rejectReason = result.entryConfirmation.confirmedCount < winner.entryConfirmation.confirmedCount
+          ? `Equal ranking score ${result.rankingScore}; fewer strategy-owned higher-timeframe confirmations (${result.entryConfirmation.confirmedCount}) than ${winner.strategyName} (${winner.entryConfirmation.confirmedCount})`
+          : `Equal ranking score ${result.rankingScore} and ${result.entryConfirmation.confirmedCount} higher-timeframe confirmations; ${winner.strategyName} selected by existing candidate order; potential-upside comparison pending`;
       } else {
         result.rejectReason = `Lower ranking score ${result.rankingScore} than ${winner.strategyName} (${winner.rankingScore})`;
+      }
+    }
+    // Narrate the qualified winner, including no winner when every signal misses
+    // the threshold. The display order is not selection authority.
+    if (narrator.enabled && results.length > 0) {
+      try {
+        narrator.strategyEval(results, winner);
+      } catch (e) {
+        console.warn('[Narrator] strategyEval hook failed:', e && e.message);
       }
     }
     const publicResults = results.map(publicResult);
@@ -2730,7 +2751,7 @@ class StrategyOrchestrator {
       };
     }
 
-    // ─── Step 4: Winner = highest ranking score among bounded candidates ───
+    // ─── Step 4: Public confidence for the selected candidate ───
     const publicWinnerConfidence = boundedConfidenceFromRankingScore(winner.rankingScore, `${winner.strategyName}.winnerRankingScore`);
     assertRankingScore(winner.rankingScore, `${winner.strategyName}.winnerRankingScore`);
 
@@ -2825,12 +2846,13 @@ class StrategyOrchestrator {
     // ─── Step 8: Build reasons list ───
     const reasons = [
       `Winner: ${winner.strategyName} ${winnerTimeframe} (${(publicWinnerConfidence * 100).toFixed(0)}%) — ${winner.reason}`,
+      `Selection: ${selectionBasis}; ranking score ${winner.rankingScore}; ${winner.entryConfirmation.confirmedCount} strategy-owned higher-timeframe confirmations${pendingTieBreaker ? '; potential-upside comparison pending' : ''}`,
       `Confluence: ${confluenceCount} strategies agree on ${winner.direction.toUpperCase()}`,
       `Sizing: ${sizingMultiplier}x base position`,
     ];
 
     // Add supporting strategies
-    agreeing.slice(1).forEach(r => {
+    agreeing.filter(r => r !== winner).forEach(r => {
       reasons.push(`  Supporting: ${r.strategyName}: ${r.reason}`);
     });
 
@@ -2894,7 +2916,7 @@ class StrategyOrchestrator {
     // Log decision
     console.log(`\n[ORCHESTRATOR] ${output.action} | ${winner.strategyName} @ ${(publicWinnerConfidence * 100).toFixed(0)}% | Confluence: ${confluenceCount}x (sizing: ${sizingMultiplier}x)`);
     if (agreeing.length > 1) {
-      console.log(`   Supporting: ${agreeing.slice(1).map(r => r.strategyName).join(', ')}`);
+      console.log(`   Supporting: ${agreeing.filter(r => r !== winner).map(r => r.strategyName).join(', ')}`);
     }
 
     return output;

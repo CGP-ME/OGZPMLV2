@@ -1,0 +1,12 @@
+{
+  "base": "cae00ddd33faecc380632adfcd2627e9d2bbf1bc",
+  "candidateTree": "dad6b00d09c1d745db0c17f5b127a60c0109d73b",
+  "sourceManifest": "fixtures/sources-after.json",
+  "sourceManifestSha256": "d12d9690a9e2c49b2a22119989ea44ee4d418a28591d966f3070191a3968b5f7",
+  "scope": [
+    "core/StrategyOrchestrator.js",
+    "core/TradeNarrator.js"
+  ],
+  "reviewer": "native gpt-6-astra max; user-authorized Mercury substitute",
+  "question": "How can selection among qualified strategy candidates with equal ranking scores fail or cost money in production? Investigate the selected candidate and its downstream ownership from this source."
+}

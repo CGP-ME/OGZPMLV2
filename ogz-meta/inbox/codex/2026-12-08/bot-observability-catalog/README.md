@@ -144,20 +144,29 @@ subsequent entries identify their own dated verification and activation evidence
 - **Evidence:** Current TradingLoop source plus [December 4 production-path competition replay](../../2026-12-04/backtest-competition/README.md)
   and [December 7 natural decision persistence](../../2026-12-07/smart-money-history/history-receipt/activation/README.md).
   [December 9 selector reproduction](../../2026-12-09/stop3-winner-selection/README.md)
-  shows exact-score ties retaining candidate order even with higher-frame data
-  and different stated targets; this is a verified open mechanism, not a repair.
+  records the then-existing exact-score ties retaining candidate order even with
+  higher-frame data and different stated targets.
   [December 9 natural tie observations](../../2026-12-09/stop3-confirmation-ownership/README.md)
   identify three saved RIOT decisions where PropSafeEMAPullback and EMATrendRetest
   both propose longs at the same exact score; candidate order selects PropSafe.
   Each entry is then skipped because the asset already has a position. The
   bounded observation covers 10,551 paper rows, including 738 with candidates;
   it does not establish a losing fill or a better counterfactual trade.
+  The [December 10 confirmation selector repair](../../2026-12-10/confirmation-selection/README.md)
+  now compares each candidate's produced higher-frame confirmation count after an
+  exact ranking-score tie. Eight before/after observations cover both directions,
+  registration order, owner-specific sizing/exits, missing evidence and no qualified
+  winner. A completed 256-candle native replay retains the new selection receipt in
+  all 39 closed-position ledgers. The narrator receives the actual qualified winner;
+  its no-winner event is explicit. Runtime activation is recorded separately there.
 - **Limit:** A confidence score is not automatically a calibrated win probability.
   Recorded reasoning is not proof that every strategy or tie-break is correct.
   The replay does not compute hypothetical profits for unselected candidates.
   Trey directed leaving the upside comparison open for exit-variant backtesting
-  on December 9; neither that comparison nor the higher-timeframe tie-break is
-  implemented by the reproduction or this recorded decision.
+  on December 9. Equal scores and equal confirmation counts still retain candidate
+  order, explicitly labeled `candidate_order_unresolved_upside`; they do not establish
+  a completed upside comparison. Confirmation counts use the owner's selected checks,
+  not a calibrated probability or normalized quality score.
 
 ### OBS-007 — Why did the bot hold or refuse an entry?
 
@@ -332,6 +341,8 @@ subsequent entries identify their own dated verification and activation evidence
   Its higher-timeframe census lists each owner separately, the applicable frame
   subsets, earlier MTF adjustments and shared indicator inputs. It distinguishes
   score-changing controls from annotation-only values and names editing limits.
+  The December 10 selector uses these counts to resolve exact-score ties even when
+  the provisional minimum/score bonus are zero and size multiplier is one (OBS-006).
 - **Evidence:** [December 9 entry scaffold](../../2026-12-09/strategy-entry-scaffolding/README.md)
   records source review, 41 isolated observations across all 16 owners, the actual
   Kraken-shaped completion handoff, and three completed 256-candle replays with 39

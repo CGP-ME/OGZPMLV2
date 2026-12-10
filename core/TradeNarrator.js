@@ -421,20 +421,22 @@ class TradeNarrator {
         }));
         const winnerLabel = winner
           ? this.labelFor(winner.strategyName)
-          : (visible[0] && visible[0].label);
+          : null;
         const winnerDir = winner
           ? String(winner.direction || '').toLowerCase()
-          : (visible[0] && visible[0].direction);
+          : null;
         const payload = {
           type: 'narrator_event',
           scope: 'USER',
           event: 'strategy_eval',
           timestamp: Date.now(),
-          winner: { label: winnerLabel, direction: winnerDir },
+          winner: winner ? { label: winnerLabel, direction: winnerDir } : null,
           field: visible,
         };
         this._emitUser(
-          `Field evaluated (${visible.length} strategies) — ${winnerLabel} leads with a ${winnerDir} bias.`,
+          winner
+            ? `Field evaluated (${visible.length} strategies) — ${winnerLabel} selected with a ${winnerDir} bias.`
+            : `Field evaluated (${visible.length} strategies) — No strategy qualified for selection.`,
           payload
         );
       }

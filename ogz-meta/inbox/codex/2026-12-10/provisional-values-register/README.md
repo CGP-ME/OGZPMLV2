@@ -223,9 +223,13 @@ browser render/Save proof. This register adds no new UI or automatic tuning.
   records that limit. Do not invent flags or change live configuration to run a
   disposable experiment. Missing sweep support remains explicit follow-up work.
 
-Exact-score tie ordering and the subsequent potential-upside comparison remain
-separate implementation work. This register supplies neither an invented upside
-number nor a claim that Stop 3 is closed. Optional fee assumptions and example
+The [December 10 selector repair](../confirmation-selection/README.md) compares
+the owner's higher-frame confirmation count after an exact ranking-score tie.
+Frame and check choices therefore affect ties even with a zero minimum/score bonus
+and a size multiplier of one; counts are not normalized quality scores. Equal scores
+and equal counts still retain candidate order with an explicit pending-upside receipt.
+The potential-upside comparison remains separate work. This register supplies neither
+an invented upside number nor a claim that Stop 3 is closed. Optional fee assumptions and example
 experiment numbers remain labeled in the backtester guide; they are not established
 broker pricing or newly selected production values.
 

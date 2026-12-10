@@ -1,0 +1,76 @@
+{
+  "base": "cae00ddd33faecc380632adfcd2627e9d2bbf1bc",
+  "candidateTree": "dad6b00d09c1d745db0c17f5b127a60c0109d73b",
+  "marketSha256": "66654604629111c6e1d0220631874c77845521c743e49d9c296b580860286198",
+  "nativeCandlesEach": 256,
+  "completedPositionsEach": 39,
+  "comparedEconomicFields": [
+    "entryTime",
+    "exitTime",
+    "direction",
+    "entryPrice",
+    "exitPrice",
+    "size",
+    "entryOrderQuantity",
+    "exitOrderQuantity",
+    "closedOrderQuantity",
+    "entryFeeQuantity",
+    "exitFeeQuantity",
+    "rawPnlDollars",
+    "entryOrderFeeDollars",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "netPnlDollars",
+    "netPnlPercent",
+    "strategyName",
+    "confidence",
+    "exitReason",
+    "isPartialClose",
+    "partialFraction",
+    "balanceBefore",
+    "balanceAfter"
+  ],
+  "allComparedRowsEqual": true,
+  "accounting": {
+    "status": "reconciled",
+    "exitRows": 39,
+    "completedPositions": 39,
+    "totals": {
+      "gross": -18.33929749999939,
+      "fees": 0.0,
+      "net": -18.33929749999939
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -18.33929749999939,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "savedRecordsEach": 295,
+  "beforeReceiptSha256": "adab4dc0f62facc44723e28ad8bc066534c0b8b2d24de8b86f3980d109d2bfce",
+  "afterReceiptSha256": "aa6e052d9c88f038ed77ad47ec7cc003338724e0904600a1541c7dcfbae0a418",
+  "limits": [
+    "Single-strategy native RIOT replay verifies delivery/accounting and unchanged economics.",
+    "Positive confirmation tie cases use separately identified synthetic candles/proposals.",
+    "Both phases retain offline TRAI provider errors, 15 unavailable feature-vector messages and 39 trade-quality warnings; this comparison does not validate those subsystems."
+  ],
+  "retainedLogWarnings": {
+    "before": {
+      "featureVectorUnavailableLines": 15,
+      "patternFeaturesUnavailableLines": 15,
+      "providerDnsFailureOccurrences": 249,
+      "lowQualityTradeWarnings": 39,
+      "emptyReportedFailureArrays": true
+    },
+    "after": {
+      "featureVectorUnavailableLines": 15,
+      "patternFeaturesUnavailableLines": 15,
+      "providerDnsFailureOccurrences": 249,
+      "lowQualityTradeWarnings": 39,
+      "emptyReportedFailureArrays": true
+    }
+  }
+}
