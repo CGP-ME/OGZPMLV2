@@ -1,0 +1,19 @@
+{
+  "capturedAt": "2026-12-11T14:14:12.642988+00:00",
+  "filesystem": "/dev/vda2",
+  "mount": "/",
+  "type": "ext4",
+  "totalBytes": 351748014080,
+  "freeBytesIncludingReserved": 43458015232,
+  "availableBytes": 28373970944,
+  "usedBytes": 308289998848,
+  "totalInodes": 91350912,
+  "freeInodes": 89780044,
+  "botStdoutLogBytes": 41500412776,
+  "botStdoutLogPath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+  "workingBranch": "codex/archive-legacy-env",
+  "head": "a9815f27a80fde258575608b1868e7afcbf43229",
+  "trackedMissingFiles": [],
+  "pm2LogrotateModuleConfigurationPresent": false,
+  "scope": "Read-only storage inspection; no log truncation, deletion, archive relocation, restart or retention-policy change. This is not a backup restore or filesystem integrity test."
+}
