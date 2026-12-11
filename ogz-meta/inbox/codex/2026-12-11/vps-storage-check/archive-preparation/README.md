@@ -1,8 +1,9 @@
-# First Mercury archive batch — transfer pending
+# First Mercury archive batch — transferred and expanded originals removed
 
 Trey authorized the archival plan on December 11, 2026 and designated
-`Q:\Mercury Archive` as the destination. This packet records actual preparation,
-not a completed off-host backup or reclaimed disk space.
+`Q:\Mercury Archive` as the destination. Preparation is recorded below; the
+subsequent verified Windows transfer and exact original removal are recorded in
+[CLEANUP.md](CLEANUP.md). The eight compressed archives remain on both machines.
 
 ## Prepared and verified
 
@@ -18,8 +19,10 @@ not a completed off-host backup or reclaimed disk space.
   `/opt/ogzprime/archives/2026-12-11-storage`, outside the Git checkout.
 - [CATALOG.json](CATALOG.json) pins archive and complete per-file manifest hashes.
   Its SHA-256 is `ec2ff9ec6fd6652991eaa27c091be1093ab8b13c5f13b57051350472fa26c6ab`.
-- All originals remain present. Reclaimed space: **zero**. The temporary extra
-  archive allocation is approximately 318 MiB including manifests/receipts.
+- At preparation, all originals remained and reclaimed space was zero. After the
+  Windows receipt matched, the eight expanded snapshots were removed with recovery
+  pointers retained. The removal reclaimed 1,824,022,528 allocated bytes (1.70 GiB).
+  Local compressed archives and manifests still occupy approximately 318 MiB.
 
 The preparation command was `python3 prepare_batch.py <archive-directory>`.
 The independent second read used `python3 prepare_batch.py <archive-directory> --verify`.
@@ -39,14 +42,15 @@ hash, checks all archive and manifest hashes, and uploads `WINDOWS-RECEIPT.json`
 back to the private VPS archive directory. It refuses an already-existing batch
 destination so an interrupted copy can be inspected before retrying.
 
-Matching destination archive hashes would establish that its bytes equal the
-fully decoded/verified local archives. The script does not remove any VPS files.
-This VPS session cannot access Windows drives; PowerShell execution and actual
-transfer are **unverified and pending**. No Windows receipt exists yet.
+The returned Windows receipt matches all sixteen expected archive/manifest hashes
+and sizes, establishing byte equality with the fully decoded local archives.
+The PowerShell script itself removes no VPS files. This session cannot mount Q:
+or attest to extraction/restored use there; [CLEANUP.md](CLEANUP.md) records the
+returned receipt, independent review and separately executed VPS removal.
 
-Before exact original removal, verify the returned receipt, recheck original
-manifests and source use, and record the archived path/restore location. Preserve
-compact ledgers and archive catalogs so old citations have a recovery route.
+The original-removal checks verified the returned receipt, rehashed original
+manifests, checked process use and recorded archive/restore locations. Compact
+ledgers, catalogs and recovery pointers preserve a route for old citations.
 To restore on Linux/WSL, first verify the archive against this catalog, then use
 `tar --zstd -xpf <archive.tar.zst> -C <new-empty-recovery-directory>`.
 Do not extract over the live repository. This packet has not performed extraction
@@ -58,8 +62,9 @@ or certified recovery on Trey's Windows machine.
   ledgers have not been transferred or removed. Directory age is not evidence of
   a successful completed review; the first batch preserves complete snapshots
   regardless of the historical review outcome.
-- A same-user descriptor scan found no open Mercury files, but nine processes
-  were inaccessible. That scan is not complete host-wide proof of inactivity.
+- The preparation's same-user descriptor scan had nine inaccessible processes.
+  The later root inspection covered all 317 observed processes with no selected
+  source references or Mercury processes; it remains a point-in-time check.
 - PM2 7.0.3 destroys log streams without draining them when reloading logs, acts
   on all four applications and reports success before asynchronous reopen finishes.
   Independent review therefore held the proposed log rotation. No rename,
