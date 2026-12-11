@@ -1,0 +1,341 @@
+{
+  "kind": "unchanged-source diagnosis; no repair or live activation",
+  "sourceBase": "a9815f27a80fde258575608b1868e7afcbf43229",
+  "probe": {
+    "logSha256": "526fba8202a7e10e4c3f0a760196f0b76c3107fd2fdda6567569d6e0321679f2",
+    "observations": 704,
+    "coldStarts": 64,
+    "warmup": 15,
+    "bollingerPeriod": 20,
+    "selectedWithMissingFeatures": 88,
+    "strategyExceptions": 0,
+    "allEvaluationsRetainCompleteBaseFrameHistory": true,
+    "qualification": "Overlapping windows; these are evaluations, not distinct filled trades."
+  },
+  "cases": {
+    "cold-replay": {
+      "reportSha256": "a0495ec28594507e7f276dffd39f6df832cb798928cf7595574499c8d2e9b7e0",
+      "logSha256": "ce0f4c10cfafa49b10132dee78d86df64509d7b132faa6ace19e1f54cd33954c",
+      "decisionSha256": "fd016a1e3c4d55df880968af90487fd06278cb1ebc02eb78429a6aaf4dc7569d",
+      "sourceManifestSha256": "f0c3f6f60e8225f7238104535ff860e616c497643803f096af6e8ef233470372",
+      "status": "complete",
+      "candles": 45,
+      "completedPositions": 4,
+      "countedLearningOutcomes": 3,
+      "learningPolicy": "backtest_harvest_only",
+      "noEntryFeaturesSkips": 1,
+      "featureUnavailableWarnings": 5,
+      "healthWarnings": 1,
+      "offlineProviderErrorOccurrences": 38,
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 4,
+        "completedPositions": 4,
+        "totals": {
+          "gross": -2.365617499999928,
+          "fees": 0.0,
+          "net": -2.365617499999928
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -2.365617499999928,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "firstTrade": {
+        "tradeId": "SIM_1796998433014_ajet3q",
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:15:00.000Z",
+        "direction": "long",
+        "positionEffect": "close_long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.08845,
+        "stopLoss": -0.8,
+        "takeProfit": 1,
+        "size": 190.25508,
+        "entryOrderQuantity": 8,
+        "entryOrderQuantityUnit": "shares",
+        "remainingOrderQuantityBeforeExit": 8,
+        "remainingOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 8,
+        "exitOrderQuantityUnit": "shares",
+        "closedOrderQuantity": 8,
+        "quantityUnit": "shares",
+        "entryFeeQuantity": 8,
+        "exitFeeQuantity": 8,
+        "rawPnlDollars": -5.547479999999979,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": -5.547479999999979,
+        "netPnlPercent": -2.9158117617674013,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "stop_loss"
+      },
+      "firstTradeSkipLogPresent": true,
+      "firstEntryHistoryCount": 19,
+      "firstEntryCandleTimestamp": 1760103000000,
+      "firstEntryDecision": {
+        "action": "BUY",
+        "direction": "long",
+        "confidence": 88,
+        "blockReason": null,
+        "exitReason": null,
+        "tradeId": null
+      },
+      "firstEntryLearning": {
+        "mode": "shadow",
+        "applied": false,
+        "decisionImpact": "none_shadow_only",
+        "featureSource": null,
+        "source": "no_features",
+        "status": "unavailable",
+        "confidence": null,
+        "wins": null,
+        "losses": null,
+        "sampleCount": null,
+        "modifier": null,
+        "candidateRole": "winner"
+      }
+    },
+    "earlier-history-replay": {
+      "reportSha256": "d0df530c5ed82069c632fbc1e9ec616171cf9e1eb2b6de50e61ba30c6fbf6cd9",
+      "logSha256": "da231ffa6340a7569d13392a4bff336e322d47e1b9cfd027480692bed0dc6e87",
+      "decisionSha256": "bd39e577adaeceeee06aee94525e38887940e5bd46f91f1e4cb8cf80a194452a",
+      "sourceManifestSha256": "f0c3f6f60e8225f7238104535ff860e616c497643803f096af6e8ef233470372",
+      "status": "complete",
+      "candles": 47,
+      "completedPositions": 4,
+      "countedLearningOutcomes": 4,
+      "learningPolicy": "backtest_harvest_only",
+      "noEntryFeaturesSkips": 0,
+      "featureUnavailableWarnings": 5,
+      "healthWarnings": 0,
+      "offlineProviderErrorOccurrences": 40,
+      "accounting": {
+        "status": "reconciled",
+        "exitRows": 4,
+        "completedPositions": 4,
+        "totals": {
+          "gross": -5.244824999999935,
+          "fees": 0.0,
+          "net": -5.244824999999935
+        },
+        "executionAccount": {
+          "owner": "StateManager",
+          "initialBalance": 10000,
+          "realizedPnL": -5.244824999999963,
+          "openPositions": 0
+        },
+        "mismatches": []
+      },
+      "firstTrade": {
+        "tradeId": "SIM_1796998535863_80qvy4",
+        "entryTime": "2025-10-10T13:45:00.000Z",
+        "exitTime": "2025-10-10T14:15:00.000Z",
+        "direction": "long",
+        "positionEffect": "close_long",
+        "entryPrice": 23.781885,
+        "exitPrice": 23.08845,
+        "stopLoss": -0.8,
+        "takeProfit": 1,
+        "size": 190.25508,
+        "entryOrderQuantity": 8,
+        "entryOrderQuantityUnit": "shares",
+        "remainingOrderQuantityBeforeExit": 8,
+        "remainingOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 8,
+        "exitOrderQuantityUnit": "shares",
+        "closedOrderQuantity": 8,
+        "quantityUnit": "shares",
+        "entryFeeQuantity": 8,
+        "exitFeeQuantity": 8,
+        "rawPnlDollars": -5.547479999999979,
+        "entryOrderFeeDollars": 0,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "feesDollars": 0,
+        "netPnlDollars": -5.547479999999979,
+        "netPnlPercent": -2.9158117617674013,
+        "strategyName": "CandlePattern",
+        "confidence": 88,
+        "exitReason": "stop_loss"
+      },
+      "firstTradeSkipLogPresent": false,
+      "firstEntryHistoryCount": 21,
+      "firstEntryCandleTimestamp": 1760103000000,
+      "firstEntryDecision": {
+        "action": "BUY",
+        "direction": "long",
+        "confidence": 88,
+        "blockReason": null,
+        "exitReason": null,
+        "tradeId": null
+      },
+      "firstEntryLearning": {
+        "mode": "shadow",
+        "applied": false,
+        "decisionImpact": "none_shadow_only",
+        "featureSource": "signalData.features",
+        "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+        "source": "unknown",
+        "status": "unknown",
+        "confidence": null,
+        "wins": null,
+        "losses": null,
+        "sampleCount": null,
+        "modifier": null,
+        "candidateRole": "winner"
+      }
+    }
+  },
+  "comparison": {
+    "fieldsComparedPerPosition": [
+      "entryTime",
+      "exitTime",
+      "direction",
+      "positionEffect",
+      "entryPrice",
+      "exitPrice",
+      "stopLoss",
+      "takeProfit",
+      "size",
+      "entryOrderQuantity",
+      "entryOrderQuantityUnit",
+      "remainingOrderQuantityBeforeExit",
+      "remainingOrderQuantityUnit",
+      "exitOrderQuantity",
+      "exitOrderQuantityUnit",
+      "closedOrderQuantity",
+      "quantityUnit",
+      "entryFeeQuantity",
+      "exitFeeQuantity",
+      "rawPnlDollars",
+      "entryOrderFeeDollars",
+      "entryFeeDollars",
+      "exitFeeDollars",
+      "feesDollars",
+      "netPnlDollars",
+      "netPnlPercent",
+      "strategyName",
+      "confidence",
+      "exitReason"
+    ],
+    "firstThreePositionsEqual": true,
+    "allFourPositionsEqual": false,
+    "differences": [
+      {
+        "positionOrdinal": 4,
+        "field": "entryTime",
+        "cold": "2025-10-10T19:45:00.000Z",
+        "earlierHistory": "2025-10-13T13:45:00.000Z"
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "direction",
+        "cold": "long",
+        "earlierHistory": "short"
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "positionEffect",
+        "cold": "close_long",
+        "earlierHistory": "close_short"
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "entryPrice",
+        "cold": 21.000494999999997,
+        "earlierHistory": 21.3843025
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "exitPrice",
+        "cold": 21.3843025,
+        "earlierHistory": 21.4056975
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "size",
+        "cold": 147.00346499999998,
+        "earlierHistory": 192.4587225
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "entryOrderQuantity",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "remainingOrderQuantityBeforeExit",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "exitOrderQuantity",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "closedOrderQuantity",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "entryFeeQuantity",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "exitFeeQuantity",
+        "cold": 7,
+        "earlierHistory": 9
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "rawPnlDollars",
+        "cold": 2.6866525000000223,
+        "earlierHistory": -0.1925549999999845
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "netPnlDollars",
+        "cold": 2.6866525000000223,
+        "earlierHistory": -0.1925549999999845
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "netPnlPercent",
+        "cold": 1.8276116824865474,
+        "earlierHistory": -0.1000500250124982
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "confidence",
+        "cold": 77.63157894736837,
+        "earlierHistory": 88
+      },
+      {
+        "positionOrdinal": 4,
+        "field": "exitReason",
+        "cold": "max_hold_winner",
+        "earlierHistory": "BACKTEST_END_CLOSE"
+      }
+    ]
+  },
+  "limits": [
+    "Historical RIOT 15m CandlePattern replay; not a demonstrated live startup failure.",
+    "Adding real history changes indicator state and the fourth position; not a no-behavior-change repair.",
+    "Learning counts and skip logs do not establish persisted per-trade exactly-once delivery.",
+    "No strategy rule, production configuration, source, bank or runtime changed."
+  ]
+}

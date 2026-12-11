@@ -237,6 +237,12 @@ subsequent entries identify their own dated verification and activation evidence
   [Paper activation](../../2026-12-10/flat-candle-learning/activation/README.md)
   verifies the loaded source/configuration, retained position/banks and five natural
   analyses. No flat-candle position completes in that bounded runtime window.
+  [December 11 startup-readiness reproduction](../../2026-12-11/startup-learning-readiness/README.md)
+  joins a 19-candle entry decision to its completed trade and `no_entry_features`
+  skip: four positions close, three outcomes are counted. Supplying two real earlier
+  candles yields four counted outcomes, but the fourth position changes; this is
+  a source-history diagnosis, not an unchanged-decision repair. The existing
+  decision history count, learning snapshot, skip log and report expose the gap.
 - **Limit:** Natural saved observations are not proof of a naturally completed
   learning cycle or exactly-once delivery. A schema identifies the declared
   measurement layout/settings, not the entire trading configuration or predictive skill.
