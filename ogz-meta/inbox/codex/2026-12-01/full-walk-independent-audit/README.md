@@ -1,5 +1,9 @@
 # Independent full-walk audit
 
+## Fresh lifecycle research wave — December 11, 2026
+
+Trey authorized three new Astra Max investigations: sizing through filled-position creation, exits through reconciliation, and TRAI's complete evidence and decision path. The [wave index](2026-12-11-wave/README.md) records each assignment, its alignment/release state, source baseline and research boundaries. The investigators build their own current-source maps before receiving earlier findings. The older dated summaries below remain historical; this dispatch does not certify their present accuracy, implement a repair or close a walk stop.
+
 ## Learned-pattern follow-up — December 7, 2026 UTC
 
 [Hermes's latest lifecycle report and its verification](learning/hermes-2026-12-07/README.md) are now filed in the learning research. The supplied report is preserved verbatim; the linked Astra reconciliation distinguishes all seven groups, the reproduced success-to-direction defect, independent review and evidence still outstanding. Trey's later ruling resolves the report's operator question: shared pattern evidence can qualify configurable sizing, while strategies retain trade direction. This filing makes no production change and closes no walk stop. The older dated status sections below remain historical snapshots.
