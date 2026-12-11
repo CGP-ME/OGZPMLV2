@@ -1,0 +1,20 @@
+{
+  "source": "ogz-meta/cognition-history/mercury-runs/2026-11-16T23-37-24-518Z-2619331-240702614fb2",
+  "archive": "/tmp/ogz-storage-compression-20261211-5ilivu5z/2026-11-16T23-37-24-518Z-2619331-240702614fb2.tar.zst",
+  "regularFiles": 1486,
+  "logicalBytes": 456835297,
+  "compressedBytes": 83345404,
+  "archiveSha256": "91eb112c13803fe02274f5706a57cbbf45ee1167ec476aedabf49fee79ebbcd9",
+  "compressionSeconds": 2.995,
+  "reductionPercent": 81.76,
+  "verifiedAllArchivedFileBodies": true,
+  "allOriginalFilesUnchanged": true,
+  "qualification": "One historical run; no full-corpus estimate, transfer or deletion. Archive created under private /tmp, not durable off-host storage.",
+  "capturedAtUtc": "2026-12-11T17:04:32.929634+00:00",
+  "sourceHead": "8c0e9dbdbb189050b9032e03f26c1be0769a8d46",
+  "fileManifest": {
+    "path": "SAMPLE-FILES.json.gz",
+    "uncompressedSha256": "a8a48e04fef9647c42ed97a4a114008c8f93391299c49c5c93fba0c9cd508a6d",
+    "compressedSha256": "3964a4184a84ce502e1689b4573a7db7e9726b29de21ccc7d357a1302348b327"
+  }
+}

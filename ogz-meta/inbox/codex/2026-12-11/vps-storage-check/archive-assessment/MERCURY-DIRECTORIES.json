@@ -1,0 +1,1267 @@
+{
+  "capturedAtUtc": "2026-12-11T17:02:14.168984+00:00",
+  "directoryCount": 315,
+  "allocatedBytes": 80278540288,
+  "children": [
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/raw",
+      "allocatedBytes": 574193664
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/evidence",
+      "allocatedBytes": 478883840
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-16T23-37-24-518Z-2619331-240702614fb2",
+      "allocatedBytes": 460369920
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-16T23-19-52-161Z-2601529-29636fd72184",
+      "allocatedBytes": 459943936
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T08-31-49-970Z-3502180-ef47153a91d3",
+      "allocatedBytes": 459735040
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-01-36-634Z-2918526-90f5e35fe3f8",
+      "allocatedBytes": 459366400
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-13-49-111Z-2927359-e49bbaa76a9c",
+      "allocatedBytes": 459268096
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-12T03-07-34-388Z-3840927-c2b018f5a4a3",
+      "allocatedBytes": 458960896
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-12T02-59-59-701Z-3832332-cc3269398350",
+      "allocatedBytes": 458960896
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-16T23-55-11-724Z-2635218-03772575e21a",
+      "allocatedBytes": 458928128
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-16T21-24-18-438Z-2528069-a4fffa264407",
+      "allocatedBytes": 458854400
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-12T02-32-31-422Z-3805061-f609c274f481",
+      "allocatedBytes": 458571776
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-13T06-00-38-489Z-406012-492bbd9a7b7f",
+      "allocatedBytes": 458502144
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-16T21-51-33-870Z-2548152-50b07cf48cca",
+      "allocatedBytes": 458469376
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T23-35-05-786Z-3319830-77397419d288",
+      "allocatedBytes": 458391552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T23-22-46-025Z-3309283-91c47210c6b8",
+      "allocatedBytes": 458379264
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T00-18-02-537Z-3343270-58f807d1cf02",
+      "allocatedBytes": 458350592
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T08-41-34-054Z-3509414-0b7143954310",
+      "allocatedBytes": 458317824
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T23-55-59-267Z-3331386-fd7475006efc",
+      "allocatedBytes": 458231808
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T16-01-20-760Z-3620924-46d1f5e0f945",
+      "allocatedBytes": 458153984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T08-23-13-361Z-3495885-b82ed572302f",
+      "allocatedBytes": 458129408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T07-56-47-996Z-3475868-f2db328dd8d3",
+      "allocatedBytes": 458104832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T07-23-30-205Z-3448239-94ee2b62dd75",
+      "allocatedBytes": 458067968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T07-33-13-699Z-3457694-21253df58c1e",
+      "allocatedBytes": 458067968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T08-15-29-801Z-3490241-0b98927f4f96",
+      "allocatedBytes": 457961472
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T08-05-56-516Z-3482369-7449072f2998",
+      "allocatedBytes": 457953280
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T07-45-40-885Z-3466402-2bf7862aef4b",
+      "allocatedBytes": 457891840
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-28T02-31-44-015Z-3361968-644de25493f5",
+      "allocatedBytes": 229613568
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-28T00-51-34-475Z-3329237-8a3e4eb64ab3",
+      "allocatedBytes": 229576704
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-27T21-36-27-417Z-3300127-e0fd0b1766fd",
+      "allocatedBytes": 229568512
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-27T20-28-24-644Z-3285940-ce5ba67783ee",
+      "allocatedBytes": 229543936
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-26T18-00-40-729Z-3101818-bb677a7a3e14",
+      "allocatedBytes": 229543936
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-27T14-55-17-134Z-3247752-a854ea93acc6",
+      "allocatedBytes": 229543936
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-22-46-679Z-2935787-597d04fd1ee7",
+      "allocatedBytes": 229527552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-10-58-503Z-2925666-62abe0bcf559",
+      "allocatedBytes": 229519360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-39-37-193Z-2941373-329e4ff76c2a",
+      "allocatedBytes": 229519360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T21-44-07-509Z-2943424-1bd046c44cda",
+      "allocatedBytes": 229519360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-43-42-895Z-2909661-f91fb8df30b5",
+      "allocatedBytes": 229511168
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-38-03-547Z-2906603-e4f3e318a27d",
+      "allocatedBytes": 229511168
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-46-13-317Z-2911173-a2c80b91cf64",
+      "allocatedBytes": 229511168
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-54-12-722Z-2914664-2fa9b94596e7",
+      "allocatedBytes": 229507072
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-24-59-247Z-2901167-cd408d2ab624",
+      "allocatedBytes": 229507072
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-25T20-59-01-597Z-2917056-b009b1d8a82a",
+      "allocatedBytes": 229507072
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T22-03-47-674Z-2738352-1423a0bca635",
+      "allocatedBytes": 229478400
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T22-25-06-449Z-2746142-14a0a0434160",
+      "allocatedBytes": 229474304
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T22-29-44-925Z-2748180-c2864f013db4",
+      "allocatedBytes": 229474304
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T22-20-22-419Z-2743935-532123a0f36f",
+      "allocatedBytes": 229474304
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T17-31-45-285Z-2701147-49addcd8d049",
+      "allocatedBytes": 229466112
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T17-23-37-817Z-2698297-c2902917fc0f",
+      "allocatedBytes": 229462016
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T16-57-01-136Z-2691044-e02ef039ea62",
+      "allocatedBytes": 229445632
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-24T17-04-25-085Z-2693140-43316626b314",
+      "allocatedBytes": 229445632
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-23T11-25-47-181Z-2469334-f1d44869ee02",
+      "allocatedBytes": 229433344
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-23T13-44-23-379Z-2491294-1a811748e2d0",
+      "allocatedBytes": 229408768
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T11-53-17-179Z-2315767-db9f374d6480",
+      "allocatedBytes": 229408768
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-23T13-41-52-803Z-2489056-2e51207ca085",
+      "allocatedBytes": 229408768
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T11-44-14-567Z-2312875-953689fbdef3",
+      "allocatedBytes": 229404672
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-23T13-43-13-403Z-2490189-bf0a700afbc0",
+      "allocatedBytes": 229400576
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-23T13-40-15-374Z-2487812-bad4c334ff8d",
+      "allocatedBytes": 229400576
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T04-25-54-990Z-2257874-3b919ae654a9",
+      "allocatedBytes": 229388288
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T04-21-51-570Z-2255928-3e516ed28bed",
+      "allocatedBytes": 229384192
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T04-10-52-523Z-2252789-83e50fb5d196",
+      "allocatedBytes": 229376000
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-22T00-40-00-517Z-2222055-5e063d5faa1b",
+      "allocatedBytes": 229355520
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-21T18-47-33-189Z-2168115-e998b23665e7",
+      "allocatedBytes": 229339136
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-21T11-23-28-163Z-1939134-a61a90630192",
+      "allocatedBytes": 229330944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-21T11-16-38-636Z-1933720-b537d5bd9fc2",
+      "allocatedBytes": 229318656
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-20T06-44-02-004Z-1052816-2b81089978bd",
+      "allocatedBytes": 229310464
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T15-09-00-270Z-534518-95e158136764",
+      "allocatedBytes": 229298176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T15-02-56-170Z-529823-0cd6b65f9b9c",
+      "allocatedBytes": 229294080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T14-53-04-076Z-521930-dd2bb60ab29f",
+      "allocatedBytes": 229294080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T15-29-36-000Z-548732-a9a28533b92a",
+      "allocatedBytes": 229289984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T15-39-14-298Z-557253-2caf623aca4f",
+      "allocatedBytes": 229285888
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T16-20-57-210Z-585896-fb7ab931595e",
+      "allocatedBytes": 229285888
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T16-15-21-789Z-580793-9d6851b4869f",
+      "allocatedBytes": 229285888
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-19T15-36-38-401Z-554657-30f107717660",
+      "allocatedBytes": 229281792
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T20-10-40-293Z-4122063-e00f6757bade",
+      "allocatedBytes": 229281792
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T20-24-58-833Z-4132522-953d5cbfab75",
+      "allocatedBytes": 229277696
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T20-31-30-875Z-4137476-2905a473b89a",
+      "allocatedBytes": 229277696
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T19-27-30-726Z-4095802-4a8aa0179b5d",
+      "allocatedBytes": 229273600
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T20-52-30-368Z-4151092-2fffa1248688",
+      "allocatedBytes": 229273600
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T21-06-58-607Z-4161155-97190cc19aee",
+      "allocatedBytes": 229269504
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T09-04-37-690Z-3758444-d7ba5bb5bc3a",
+      "allocatedBytes": 229257216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T08-52-09-084Z-3748128-2f8256c1759e",
+      "allocatedBytes": 229257216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T08-49-32-250Z-3745785-18915bfc6aeb",
+      "allocatedBytes": 229253120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T08-59-42-383Z-3754572-238cac35a8b0",
+      "allocatedBytes": 229253120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-18T08-57-27-038Z-3752365-04a5339c668f",
+      "allocatedBytes": 229253120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T06-34-29-933Z-2923562-1a013a42dbed",
+      "allocatedBytes": 229236736
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T06-30-33-465Z-2919821-f4d0c33ec525",
+      "allocatedBytes": 229236736
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T06-32-56-224Z-2921938-83364066d84d",
+      "allocatedBytes": 229236736
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-59-09-965Z-2882815-4cb2952a1f2e",
+      "allocatedBytes": 229232640
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-29-38-871Z-2857385-f92e21a805e3",
+      "allocatedBytes": 229220352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-37-02-520Z-2864239-5d7d5696f64e",
+      "allocatedBytes": 229216256
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-17-14-809Z-2847946-6925fe76d0b5",
+      "allocatedBytes": 229212160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-05-02-389Z-2837189-f8cbc888171b",
+      "allocatedBytes": 229212160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-09-08-904Z-2840533-1ad6376e0012",
+      "allocatedBytes": 229212160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-58-13-978Z-2832109-fd4783cdfea2",
+      "allocatedBytes": 229208064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-13-58-359Z-2844879-da789b8a7bd7",
+      "allocatedBytes": 229208064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T05-19-26-675Z-2850204-c78e84ae2d0e",
+      "allocatedBytes": 229208064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-28-34-163Z-2808473-2d7b0b8240d7",
+      "allocatedBytes": 229208064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-49-15-344Z-2824594-c88daf976dcd",
+      "allocatedBytes": 229208064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-40-35-268Z-2817420-859a89dced0e",
+      "allocatedBytes": 229203968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-32-19-713Z-2811671-a22581f34ccb",
+      "allocatedBytes": 229203968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-53-19-598Z-2828085-c182e7c0048c",
+      "allocatedBytes": 229203968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-23-42-930Z-2804720-effcd87bf90b",
+      "allocatedBytes": 229199872
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-44-26-679Z-2820499-b472f7063eba",
+      "allocatedBytes": 229199872
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-20-41-083Z-2801841-02b26f2cea7d",
+      "allocatedBytes": 229199872
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T04-14-04-698Z-2796730-65e3fe084a5e",
+      "allocatedBytes": 229195776
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T03-57-16-826Z-2785779-5ef83a61ed96",
+      "allocatedBytes": 229187584
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T03-50-12-437Z-2781113-8e316f00ddca",
+      "allocatedBytes": 229183488
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T00-27-49-685Z-2664486-3c04ec055149",
+      "allocatedBytes": 229154816
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T01-31-24-445Z-2700596-a0b836aac618",
+      "allocatedBytes": 229150720
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T00-25-32-055Z-2662265-c6ce276047d0",
+      "allocatedBytes": 229150720
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T01-34-12-731Z-2703260-5047a99d47ce",
+      "allocatedBytes": 229150720
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-17T00-12-50-135Z-2653173-02f4989d7731",
+      "allocatedBytes": 229146624
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T19-44-53-449Z-3696025-8a46a106ddbd",
+      "allocatedBytes": 229097472
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T19-21-51-431Z-3686860-e7d4a17f9d54",
+      "allocatedBytes": 229093376
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T19-15-58-299Z-3684557-d8f359746451",
+      "allocatedBytes": 229093376
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-11T14-51-49-776Z-3603301-501e6d8b2336",
+      "allocatedBytes": 229019648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T22-58-18-306Z-3301851-10fe74c4bc03",
+      "allocatedBytes": 228900864
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T20-48-38-668Z-3271538-23480b67bf4a",
+      "allocatedBytes": 228884480
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T17-41-42-142Z-3228540-eb4786e0b17d",
+      "allocatedBytes": 228884480
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T09-03-12-257Z-3006568-84092b10cf28",
+      "allocatedBytes": 228864000
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T08-50-17-633Z-2991375-97f234125ffd",
+      "allocatedBytes": 228859904
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T09-11-39-544Z-3016472-61c3d7107b5d",
+      "allocatedBytes": 228859904
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T07-13-52-484Z-2888383-8111ee57f4c5",
+      "allocatedBytes": 228851712
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T08-18-43-252Z-2960667-c865c8728d78",
+      "allocatedBytes": 228839424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T07-49-25-657Z-2926322-c00e29fc2c57",
+      "allocatedBytes": 228839424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T08-07-15-050Z-2948391-bc0ff227309a",
+      "allocatedBytes": 228839424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T07-58-41-979Z-2938279-25d923b7c65a",
+      "allocatedBytes": 228839424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T07-51-23-451Z-2928969-76f26917344e",
+      "allocatedBytes": 228839424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T07-29-12-883Z-2908005-ed42b953255b",
+      "allocatedBytes": 228835328
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T05-42-33-441Z-2791206-2993a1ac63b1",
+      "allocatedBytes": 228818944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T06-47-21-817Z-2858554-78d25e302643",
+      "allocatedBytes": 228818944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T05-58-42-273Z-2809558-fc3892ea5aa6",
+      "allocatedBytes": 228818944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T06-21-39-667Z-2832615-a723d7f2dc88",
+      "allocatedBytes": 228818944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T03-48-28-767Z-2692328-f2dce209b240",
+      "allocatedBytes": 228790272
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T03-41-41-025Z-2683549-409073a3c1b2",
+      "allocatedBytes": 228786176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T03-15-17-687Z-2651321-9adb0a53e107",
+      "allocatedBytes": 228782080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T03-19-46-657Z-2656949-5e1c3208df3f",
+      "allocatedBytes": 228777984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T02-51-28-835Z-2626439-fa86c8354e8d",
+      "allocatedBytes": 228761600
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T02-46-13-204Z-2620322-9178f5109eee",
+      "allocatedBytes": 228757504
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T02-38-56-162Z-2611109-cad01ed50e4c",
+      "allocatedBytes": 228745216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T02-28-31-185Z-2598949-aa5d61c8e59f",
+      "allocatedBytes": 228745216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-53-25-857Z-1850641-bd59f805a238",
+      "allocatedBytes": 228515840
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-27-53-616Z-687356-f318fbd87bdf",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-34-20-180Z-1831416-70c50e4f4527",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-54-04-445Z-1852062-ab535f1b8c7a",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-56-46-878Z-1855306-713858d1e9ca",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-15-17-830Z-670154-58ae70a7ec0f",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-18-09-785Z-673389-5c2242b73bc1",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-14-00-999Z-668189-642e468d2aea",
+      "allocatedBytes": 228511744
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-03T12-29-27-590Z-166975-28521837cb6c",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-31-19-385Z-691253-0112448f4eb4",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-39-27-150Z-1838269-c48812aa5b61",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-24-28-458Z-1815519-c27092a1ff94",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-07T12-16-54-064Z-173309-b9d3d7da78fa",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-04T00-36-53-894Z-696852-f89742e05820",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-05T01-27-32-177Z-1819318-b42283baadb9",
+      "allocatedBytes": 228507648
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-01T03-50-45-634Z-1404359-ff161cc25332",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-07T12-17-58-879Z-174898-88c11a2fd3ec",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T08-06-09-643Z-318824-86ee4b0651ae",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T08-05-03-547Z-317700-5a0a0d8a9a96",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-03T19-09-19-996Z-501960-1a0497f7c8db",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-01T05-42-50-967Z-1453547-5674c890eeee",
+      "allocatedBytes": 228503552
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T07-53-34-773Z-310424-1efe5076a4ae",
+      "allocatedBytes": 228499456
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-02T00-40-40-674Z-2386085-3e073ae4e811",
+      "allocatedBytes": 228499456
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-31T13-45-30-987Z-909207-f3039e679b7b",
+      "allocatedBytes": 228499456
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-01T10-07-29-287Z-1583890-3743940efb99",
+      "allocatedBytes": 228499456
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T08-09-25-888Z-320787-f925babe8941",
+      "allocatedBytes": 228495360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T12-25-01-464Z-380802-8e88263ca84c",
+      "allocatedBytes": 228495360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T08-22-16-207Z-327587-9ae3e1dcf905",
+      "allocatedBytes": 228495360
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-31T15-29-10-103Z-1008768-143ce2f37033",
+      "allocatedBytes": 228491264
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T12-17-03-609Z-373903-7d3d84741416",
+      "allocatedBytes": 228491264
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-31T01-27-51-667Z-503976-66afaae46958",
+      "allocatedBytes": 228483072
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T12-00-55-502Z-365119-5d0184efe197",
+      "allocatedBytes": 228478976
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-30T07-37-08-685Z-302604-e36c183e3e47",
+      "allocatedBytes": 228466688
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-34-12-574Z-54492-62f06d513456",
+      "allocatedBytes": 228454400
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-40-02-557Z-59405-a2d4c2930049",
+      "allocatedBytes": 228454400
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-08-56-402Z-30447-a11639ee8fd2",
+      "allocatedBytes": 228450304
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-26-25-863Z-46668-2126747a426d",
+      "allocatedBytes": 228450304
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-12-27-240Z-33543-56fb75f42f8d",
+      "allocatedBytes": 228446208
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-10-34-984Z-31908-ed522f537678",
+      "allocatedBytes": 228446208
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-35-59-378Z-56534-4e67d84250c7",
+      "allocatedBytes": 228446208
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-47-23-870Z-409362-c42c20a05870",
+      "allocatedBytes": 228442112
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-46-34-017Z-407284-87cc852ccf89",
+      "allocatedBytes": 228442112
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-00-01-020Z-23511-3bffcea2e9fd",
+      "allocatedBytes": 228438016
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-29T04-21-16-110Z-41597-dd3ee5b26858",
+      "allocatedBytes": 228433920
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-50-14-868Z-413422-1827bc033de8",
+      "allocatedBytes": 228421632
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-49-27-626Z-411219-4620d081da14",
+      "allocatedBytes": 228421632
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-57-05-669Z-4031261-0c269d1b3ae7",
+      "allocatedBytes": 228376576
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T09-40-23-698Z-362049-17477755d0e5",
+      "allocatedBytes": 228376576
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T08-34-19-365Z-323816-71d4c16981cc",
+      "allocatedBytes": 228372480
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T08-37-20-576Z-327307-b3e0e30a83f5",
+      "allocatedBytes": 228372480
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-52-25-250Z-4026682-87a5da28605f",
+      "allocatedBytes": 228368384
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-38-49-821Z-4014414-bb7de12944f0",
+      "allocatedBytes": 228364288
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-46-36-595Z-4020868-ea2c8190b2e6",
+      "allocatedBytes": 228364288
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-35-16-357Z-4010076-cb54a54d8d47",
+      "allocatedBytes": 228360192
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-34-18-841Z-4008615-7fc4910249c7",
+      "allocatedBytes": 228356096
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-28-30-325Z-4002485-185663b80b82",
+      "allocatedBytes": 228352000
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-15-21-158Z-3992459-3fdc8c616a35",
+      "allocatedBytes": 228347904
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-34-26-809Z-4050077-d82d2cc8a6a6",
+      "allocatedBytes": 228343808
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T20-39-27-411Z-3976973-d5d11e3f65b1",
+      "allocatedBytes": 228343808
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T13-10-42-442Z-3987961-2c63d51c16e8",
+      "allocatedBytes": 228343808
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-52-32-222Z-3975561-58ae3338244d",
+      "allocatedBytes": 228339712
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-20-53-647Z-4031474-a463edd2e6cc",
+      "allocatedBytes": 228339712
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-49-29-669Z-3972546-00052a4df2e7",
+      "allocatedBytes": 228327424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-28-52-718Z-4043027-70ad64506c5d",
+      "allocatedBytes": 228327424
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-16-38-943Z-4024052-e67b9d9e8696",
+      "allocatedBytes": 228323328
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-44-55-817Z-3967768-ccbc2004bb75",
+      "allocatedBytes": 228319232
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-14-19-292Z-4020388-86a5a4f31662",
+      "allocatedBytes": 228315136
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-40-22-971Z-3962900-faafa3ab1221",
+      "allocatedBytes": 228315136
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-23-52-049Z-3952024-1d6f97c1a248",
+      "allocatedBytes": 228311040
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-15-31-665Z-3945699-1b1aafefa50f",
+      "allocatedBytes": 228306944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-08-14-325Z-4013267-12e2bf6f80b4",
+      "allocatedBytes": 228306944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-11-09-572Z-3941318-a7158e6e8f2e",
+      "allocatedBytes": 228306944
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-35-24-761Z-4052332-dc7812f90c73",
+      "allocatedBytes": 228302848
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-08-36-364Z-3939199-53574aac01e3",
+      "allocatedBytes": 228298752
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T12-02-07-500Z-3933646-c098bfd05be2",
+      "allocatedBytes": 228294656
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-22-45-084Z-4034571-9ded493a157e",
+      "allocatedBytes": 228290560
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-02-13-648Z-4005138-2f9faac122ab",
+      "allocatedBytes": 228290560
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-40-40-719Z-4062887-0e5ad5fd1cba",
+      "allocatedBytes": 228286464
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-59-06-878Z-3929924-169f7de8c298",
+      "allocatedBytes": 228286464
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-52-23-112Z-3924370-8254a0e66f64",
+      "allocatedBytes": 228282368
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-44-49-721Z-3918560-5f3c4207a0cf",
+      "allocatedBytes": 228278272
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-39-42-481Z-4061519-6f4f1eab37c4",
+      "allocatedBytes": 228278272
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-14-32-597Z-3892815-1bc37aea394a",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-27-59-346Z-3908264-06777f809bc6",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-21-16-629Z-3900465-64a616418760",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-36-16-903Z-4055896-9881f31199ee",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-17-51-194Z-3896718-1cfc23f2413c",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-00-42-260Z-4000798-f635da0dcfd2",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-24-06-994Z-3904280-e427bee61652",
+      "allocatedBytes": 228274176
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-10-11-676Z-3886129-bbd9ad0fc505",
+      "allocatedBytes": 228270080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-38-08-192Z-4059134-893b660a3b89",
+      "allocatedBytes": 228270080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-37-12-220Z-4057828-33ac4e8aeb0b",
+      "allocatedBytes": 228270080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T21-38-55-610Z-4060346-724e2496ccf3",
+      "allocatedBytes": 228270080
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T11-12-29-273Z-3889537-66430a0da194",
+      "allocatedBytes": 228265984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-46-55-413Z-3869801-ac2d279e7d6e",
+      "allocatedBytes": 228265984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-49-04-910Z-3872009-b8558e465ebf",
+      "allocatedBytes": 228265984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-22T04-52-56-124Z-1633480-620a8a51a3cd",
+      "allocatedBytes": 228265984
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-22T04-51-56-898Z-1632391-4266b6b1cd2f",
+      "allocatedBytes": 228261888
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T12-44-28-648Z-463434-1a75a2053625",
+      "allocatedBytes": 228261888
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T12-41-21-764Z-459693-af9e97a2099a",
+      "allocatedBytes": 228257792
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T20-45-17-788Z-3982071-3d1f5b34f48c",
+      "allocatedBytes": 228257792
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T20-53-05-571Z-3992409-f30987ebab12",
+      "allocatedBytes": 228253696
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-33-00-466Z-3855395-dd3a4a55891a",
+      "allocatedBytes": 228249600
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-36-54-023Z-3861109-f6866dfc98aa",
+      "allocatedBytes": 228249600
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-32-00-295Z-394808-6f1398643d9c",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-23-34-619Z-387943-b69a697ba03f",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-27-09-827Z-3848819-70ccb42923b0",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T20-28-04-580Z-3963581-b1ff91899209",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-28T20-32-00-247Z-3968418-33134c75435f",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-19T10-31-11-362Z-393448-27230618a353",
+      "allocatedBytes": 228241408
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-22-30-654Z-3845013-73ed3140f2a0",
+      "allocatedBytes": 228237312
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-46-35-037Z-3819038-391c47f381df",
+      "allocatedBytes": 228237312
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T23-24-06-947Z-3466613-8c4992ad71e4",
+      "allocatedBytes": 228237312
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T23-25-07-809Z-3467808-078f0364c88e",
+      "allocatedBytes": 228237312
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T23-23-07-030Z-3465362-13ae5fdb8954",
+      "allocatedBytes": 228237312
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T18-53-48-848Z-3336510-089b445febb8",
+      "allocatedBytes": 228233216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-17-37-001Z-3841342-5ca23fbd3a55",
+      "allocatedBytes": 228233216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-40-58-122Z-3815439-3fef996391f9",
+      "allocatedBytes": 228233216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-13-55-307Z-3838054-ec61b34967d8",
+      "allocatedBytes": 228233216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T19-05-14-449Z-3346952-40b0a9a9e304",
+      "allocatedBytes": 228233216
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-06-34-946Z-3831120-01b086332030",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-38-44-894Z-3814172-28a60ecd8571",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-49-17-997Z-3821773-78a532f4bee9",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T23-15-21-913Z-3458943-65130583b56c",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T10-10-23-732Z-3834561-ec8d28508873",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T19-21-52-364Z-3364318-d70d35acde76",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T18-54-58-512Z-3337835-06bdc7007d15",
+      "allocatedBytes": 228229120
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T19-10-34-026Z-3351561-498086fce431",
+      "allocatedBytes": 228225024
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-55-24-873Z-3825501-07b3a85ecc89",
+      "allocatedBytes": 228225024
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-31-14-197Z-3809869-b5a9299940aa",
+      "allocatedBytes": 228225024
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T19-13-56-473Z-3355412-b4fd065744f9",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T22-06-19-758Z-2844694-0ddfca12f765",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T18-42-09-879Z-3326201-4923f8dd5632",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T20-52-07-832Z-2809785-f2684cf8d327",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T18-45-51-885Z-3330384-c75b295d00f4",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-27T19-16-47-179Z-3359248-a8ac0762e4ae",
+      "allocatedBytes": 228220928
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T20-29-48-707Z-2796960-27d13bd0608d",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-28-49-191Z-3807113-c49b80f6b097",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T02-14-10-705Z-2350915-c6b706de19d8",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T02-14-57-527Z-2352811-b2e8c551f646",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T20-34-35-227Z-2800197-c113200d504f",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T19-58-00-895Z-2779105-8b81b05f4af5",
+      "allocatedBytes": 228216832
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-26T03-11-33-769Z-2377167-ff6e7845dbeb",
+      "allocatedBytes": 228212736
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-23-08-722Z-3801234-65000c2df3ad",
+      "allocatedBytes": 228212736
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-13-01-520Z-3793897-a831f1efc069",
+      "allocatedBytes": 228204544
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-25-37-946Z-3804123-720e4c67a96e",
+      "allocatedBytes": 228204544
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-10-25-194Z-3790954-1f317df08393",
+      "allocatedBytes": 228204544
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-18-05-762Z-3797530-b6832ca45bbd",
+      "allocatedBytes": 228200448
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T09-02-41-089Z-3787069-16143892113d",
+      "allocatedBytes": 228200448
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-50-53-196Z-3779332-155fbf42362d",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-58-44-017Z-3783952-f50ab0a32e28",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-56-22-617Z-3782568-f215775d6474",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-25-20-890Z-3762216-d5792e576a36",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-27-36-915Z-3763589-94a9ebe881d7",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-45-05-871Z-3775569-4c2234cf85f6",
+      "allocatedBytes": 228196352
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-10-39-545Z-3748836-58ee1da788ce",
+      "allocatedBytes": 228188160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-12-27-766Z-3750133-57693095aae2",
+      "allocatedBytes": 228188160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-33-17-702Z-3769244-e7a893ca65c2",
+      "allocatedBytes": 228188160
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-17-14-260Z-3754149-62944672290d",
+      "allocatedBytes": 228184064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-19-45-450Z-3756783-544ef564947f",
+      "allocatedBytes": 228184064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-14-04-626Z-3751359-9316d9da52b6",
+      "allocatedBytes": 228184064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-21-13-491Z-3758118-b8e1f8113b5f",
+      "allocatedBytes": 228184064
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T07-49-37-895Z-3741656-84809046c966",
+      "allocatedBytes": 228175872
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T08-42-29-936Z-3772765-e9d3b7b2afb4",
+      "allocatedBytes": 228163584
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-17T15-51-01-237Z-3606322-f8d568f08bfb",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T07-32-30-027Z-3727853-462c63d4ecb0",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-17T15-27-30-745Z-3593498-007d55b72d34",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-18T07-46-43-439Z-3738654-07adcf5adb40",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-17T15-35-45-426Z-3596869-5e89d3a6efbd",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-17T15-48-32-266Z-3604652-9213ee47705b",
+      "allocatedBytes": 228155392
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-11-10T02-45-24-748Z-2618785-7574208f646c",
+      "allocatedBytes": 227401728
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-31T15-29-14-377Z-1009202-50a789fe711e",
+      "allocatedBytes": 227155968
+    },
+    {
+      "path": "ogz-meta/cognition-history/mercury-runs/2026-10-02T04-39-14-612Z-2588738-6f5554eafc44",
+      "allocatedBytes": 226979840
+    }
+  ]
+}
