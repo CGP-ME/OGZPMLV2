@@ -1,0 +1,130 @@
+{
+  "source_root": "ogz-meta/cognition-history/mercury-runs",
+  "archive_root": "/opt/ogzprime/archives/2026-12-11-storage",
+  "designated_destination": "Q:\\Mercury Archive",
+  "catalog_sha256": "ec2ff9ec6fd6652991eaa27c091be1093ab8b13c5f13b57051350472fa26c6ab",
+  "archive_count": 8,
+  "source_regular_files": 5771,
+  "source_content_bytes": 1810425705,
+  "archive_bytes": 331023542,
+  "verification": "Every archived file body, size, mode, owner and timestamp checked; complete source rehashed afterward; second read verified all archive and manifest hashes and decompressed content.",
+  "same_uid_open_descriptor_check": {
+    "matching_mercury_files": 0,
+    "inaccessible_processes": 9,
+    "limit": "Not a proof that every host descriptor was observable. No original removals are authorized by this scan alone."
+  },
+  "originals_removed": false,
+  "reclaimed_bytes": 0,
+  "destination_verified": false,
+  "windows_script_execution": "not run; this environment has no Windows/Q: access or PowerShell installation",
+  "pm2_operation": "none; log rotation held after review found possible loss of pending log records",
+  "preservation": {
+    "before": {
+      "utc": "2026-12-11T18:29:39Z",
+      "head": "b8925252c6bcbf8b32ead31ecf2cbc17c6a99704",
+      "dirty_sha256": {
+        "CHANGELOG.md": "88a648aec45321bd935d2c73b803b6a7ddc5313cd73efb9bb7fac2eefe905de2",
+        "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+        "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+        "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+        "foundation/ConfigLoader.js": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+        "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+      },
+      "pm2": [
+        {
+          "name": "ogz-supervisor",
+          "pid": 2270132,
+          "pm_id": 0,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-websocket",
+          "pid": 2270133,
+          "pm_id": 1,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-stripe",
+          "pid": 2270134,
+          "pm_id": 2,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-prime-v2",
+          "pid": 2400692,
+          "pm_id": 3,
+          "status": "online",
+          "restart_time": 2,
+          "exec_mode": "fork_mode"
+        }
+      ],
+      "free_bytes": 26214404096,
+      "originals_removed": false
+    },
+    "after": {
+      "utc": "2026-12-11T18:35:39Z",
+      "head": "b8925252c6bcbf8b32ead31ecf2cbc17c6a99704",
+      "dirty_files_hashes_unchanged": true,
+      "dirty_sha256": {
+        "CHANGELOG.md": "88a648aec45321bd935d2c73b803b6a7ddc5313cd73efb9bb7fac2eefe905de2",
+        "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+        "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+        "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+        "foundation/ConfigLoader.js": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+        "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+      },
+      "pm2": [
+        {
+          "name": "ogz-supervisor",
+          "pid": 2270132,
+          "pm_id": 0,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-websocket",
+          "pid": 2270133,
+          "pm_id": 1,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-stripe",
+          "pid": 2270134,
+          "pm_id": 2,
+          "status": "online",
+          "restart_time": 0,
+          "exec_mode": "fork_mode"
+        },
+        {
+          "name": "ogz-prime-v2",
+          "pid": 2400692,
+          "pm_id": 3,
+          "status": "online",
+          "restart_time": 2,
+          "exec_mode": "fork_mode"
+        }
+      ],
+      "free_bytes": 25837084672,
+      "originals_removed": false,
+      "windows_destination": "Q:\\Mercury Archive",
+      "destination_receipt_present": false
+    }
+  }
+}

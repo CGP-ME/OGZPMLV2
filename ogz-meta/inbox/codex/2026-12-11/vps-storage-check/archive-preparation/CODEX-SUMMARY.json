@@ -1,0 +1,50 @@
+{
+  "captured_utc": "2026-12-11T18:35:38Z",
+  "days": [
+    {
+      "bytes": 26691891200,
+      "path": "ogz-meta/inbox/codex/2026-10-06"
+    },
+    {
+      "bytes": 16675332096,
+      "path": "ogz-meta/inbox/codex/2026-10-11"
+    }
+  ],
+  "largest_packets": [
+    {
+      "bytes": 4816801792,
+      "path": "ogz-meta/inbox/codex/2026-10-11/indicator-candle-revisions"
+    },
+    {
+      "bytes": 4652261376,
+      "path": "ogz-meta/inbox/codex/2026-10-11/stop1-execution"
+    },
+    {
+      "bytes": 4038856704,
+      "path": "ogz-meta/inbox/codex/2026-10-06/exit-owner-sequential-rebase"
+    },
+    {
+      "bytes": 3254595584,
+      "path": "ogz-meta/inbox/codex/2026-10-11/mtf-runtime-dispatch"
+    },
+    {
+      "bytes": 2983071744,
+      "path": "ogz-meta/inbox/codex/2026-10-06/breakretest-controls"
+    },
+    {
+      "bytes": 2059550720,
+      "path": "ogz-meta/inbox/codex/2026-10-06/smartmoney-controls"
+    },
+    {
+      "bytes": 2059550720,
+      "path": "ogz-meta/inbox/codex/2026-10-06/ogztpo-controls"
+    },
+    {
+      "bytes": 1846018048,
+      "path": "ogz-meta/inbox/codex/2026-10-06/opening-range-breakout-mechanics-repaired"
+    }
+  ],
+  "tracked_files": 257,
+  "tracked_current_bytes": 8296578,
+  "classification": "size inventory only; private source and checkpoints require custody review; no deletion candidates approved"
+}
