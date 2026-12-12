@@ -1,0 +1,934 @@
+{
+  "head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "branch": "codex/archive-legacy-env",
+  "source": "working tree; source read only",
+  "files": {
+    "core/ExitContractManager.js": {
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "total_lines": 1110,
+      "read_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          256,
+          439
+        ],
+        [
+          440,
+          675
+        ],
+        [
+          676,
+          982
+        ],
+        [
+          181,
+          255
+        ],
+        [
+          819,
+          860
+        ],
+        [
+          983,
+          1110
+        ],
+        [
+          492,
+          560
+        ]
+      ]
+    },
+    "core/TradingLoop.js": {
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "total_lines": 2317,
+      "read_ranges": [
+        [
+          1083,
+          1265
+        ],
+        [
+          1266,
+          1330
+        ],
+        [
+          1480,
+          1655
+        ],
+        [
+          1330,
+          1384
+        ],
+        [
+          1984,
+          2120
+        ],
+        [
+          980,
+          1082
+        ]
+      ]
+    },
+    "core/ProfitExitPlanner.js": {
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "total_lines": 338,
+      "read_ranges": [
+        [
+          1,
+          338
+        ]
+      ]
+    },
+    "core/PolicyBuilder.js": {
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "total_lines": 574,
+      "read_ranges": [
+        [
+          1,
+          500
+        ],
+        [
+          501,
+          574
+        ]
+      ]
+    },
+    "core/dto/ExitContractOwnership.js": {
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "total_lines": 17,
+      "read_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    "core/dto/FrozenExitPolicy.js": {
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "total_lines": 70,
+      "read_ranges": [
+        [
+          1,
+          70
+        ]
+      ]
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "total_lines": 5890,
+      "read_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          2726,
+          2896
+        ],
+        [
+          3053,
+          3210
+        ],
+        [
+          3470,
+          3778
+        ],
+        [
+          3779,
+          4055
+        ],
+        [
+          4640,
+          4900
+        ],
+        [
+          4901,
+          5260
+        ],
+        [
+          5261,
+          5515
+        ],
+        [
+          5516,
+          5890
+        ],
+        [
+          2362,
+          2420
+        ],
+        [
+          476,
+          590
+        ],
+        [
+          1995,
+          2052
+        ],
+        [
+          2090,
+          2163
+        ],
+        [
+          990,
+          1065
+        ],
+        [
+          1360,
+          1607
+        ],
+        [
+          216,
+          300
+        ],
+        [
+          2380,
+          2420
+        ],
+        [
+          5210,
+          5273
+        ],
+        [
+          5750,
+          5807
+        ],
+        [
+          5070,
+          5135
+        ],
+        [
+          5280,
+          5310
+        ],
+        [
+          5850,
+          5890
+        ],
+        [
+          3777,
+          3837
+        ],
+        [
+          1003,
+          1065
+        ],
+        [
+          2380,
+          2420
+        ],
+        [
+          3768,
+          3837
+        ],
+        [
+          4138,
+          4160
+        ],
+        [
+          4414,
+          4437
+        ],
+        [
+          5070,
+          5135
+        ],
+        [
+          5217,
+          5269
+        ],
+        [
+          5750,
+          5807
+        ]
+      ]
+    },
+    "core/StateManager.js": {
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "total_lines": 5198,
+      "read_ranges": [
+        [
+          3110,
+          3193
+        ],
+        [
+          4131,
+          4148
+        ],
+        [
+          3194,
+          3521
+        ],
+        [
+          3522,
+          3710
+        ],
+        [
+          3711,
+          3998
+        ],
+        [
+          1245,
+          1596
+        ],
+        [
+          84,
+          255
+        ],
+        [
+          578,
+          737
+        ],
+        [
+          1113,
+          1244
+        ],
+        [
+          1919,
+          2035
+        ],
+        [
+          985,
+          1029
+        ],
+        [
+          4308,
+          4365
+        ],
+        [
+          4840,
+          4878
+        ],
+        [
+          2570,
+          2615
+        ],
+        [
+          3390,
+          3515
+        ]
+      ]
+    },
+    "core/exit/TakeProfitChecker.js": {
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "total_lines": 38,
+      "read_ranges": [
+        [
+          1,
+          38
+        ]
+      ]
+    },
+    "core/exit/MaxHoldChecker.js": {
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "total_lines": 55,
+      "read_ranges": [
+        [
+          1,
+          55
+        ]
+      ]
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "total_lines": 114,
+      "read_ranges": [
+        [
+          1,
+          114
+        ]
+      ]
+    },
+    "core/SessionRouter.js": {
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "total_lines": 2032,
+      "read_ranges": [
+        [
+          1,
+          278
+        ],
+        [
+          381,
+          552
+        ],
+        [
+          1276,
+          1480
+        ],
+        [
+          1481,
+          1701
+        ],
+        [
+          1702,
+          1830
+        ],
+        [
+          1952,
+          2032
+        ],
+        [
+          279,
+          380
+        ],
+        [
+          1830,
+          1951
+        ],
+        [
+          554,
+          750
+        ],
+        [
+          820,
+          1015
+        ],
+        [
+          1276,
+          1478
+        ],
+        [
+          751,
+          819
+        ],
+        [
+          1016,
+          1275
+        ],
+        [
+          553,
+          553
+        ]
+      ]
+    },
+    "core/exit/StopLossChecker.js": {
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "total_lines": 86,
+      "read_ranges": [
+        [
+          1,
+          86
+        ]
+      ]
+    },
+    "config/settings.json": {
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "total_lines": 4185,
+      "read_ranges": [],
+      "structured_fields_read": [
+        "exitContracts",
+        "strategies",
+        "fees",
+        "execution",
+        "strategyBehavior",
+        "root keys; optional webhookOrders/pipeline/sessionRouting absent"
+      ]
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "total_lines": 4758,
+      "read_ranges": [
+        [
+          2288,
+          2365
+        ],
+        [
+          2520,
+          2620
+        ],
+        [
+          2520,
+          2605
+        ],
+        [
+          2650,
+          2740
+        ],
+        [
+          3990,
+          4070
+        ],
+        [
+          1120,
+          1143
+        ]
+      ]
+    },
+    "test/helpers/require-isolation.cjs": {
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "total_lines": 17,
+      "read_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    "test/state-manager-apply-fill-ledger.test.js": {
+      "sha256": "6d9f119527fb66162c756ff96ccbec30888061e195337dda0f894089faa68dfc",
+      "total_lines": 506,
+      "read_ranges": [
+        [
+          1,
+          110
+        ]
+      ]
+    },
+    "core/exit/BreakEvenManager.js": {
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "total_lines": 90,
+      "read_ranges": [
+        [
+          1,
+          90
+        ]
+      ]
+    },
+    "core/FeeModel.js": {
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "total_lines": 174,
+      "read_ranges": [
+        [
+          1,
+          174
+        ]
+      ]
+    },
+    "core/OrderRouter.js": {
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f",
+      "total_lines": 663,
+      "read_ranges": [
+        [
+          1,
+          360
+        ],
+        [
+          336,
+          430
+        ]
+      ]
+    },
+    "core/RiskManager.js": {
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "total_lines": 145,
+      "read_ranges": [
+        [
+          1,
+          145
+        ]
+      ]
+    },
+    "run-empire-v2.js": {
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "total_lines": 4019,
+      "read_ranges": [
+        [
+          1973,
+          2118
+        ],
+        [
+          2551,
+          2710
+        ],
+        [
+          3836,
+          3995
+        ],
+        [
+          1360,
+          1395
+        ],
+        [
+          1625,
+          1748
+        ]
+      ]
+    },
+    "core/TRAIDecisionModule.js": {
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "total_lines": 1159,
+      "read_ranges": [
+        [
+          1080,
+          1159
+        ]
+      ]
+    },
+    "core/TradeJournalBridge.js": {
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "total_lines": 1767,
+      "read_ranges": [
+        [
+          732,
+          820
+        ],
+        [
+          960,
+          1165
+        ],
+        [
+          544,
+          610
+        ],
+        [
+          1590,
+          1685
+        ]
+      ]
+    },
+    "core/TradeJournal.js": {
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "total_lines": 1512,
+      "read_ranges": [
+        [
+          649,
+          1030
+        ],
+        [
+          1280,
+          1512
+        ],
+        [
+          100,
+          210
+        ],
+        [
+          354,
+          475
+        ],
+        [
+          476,
+          534
+        ]
+      ]
+    },
+    "brokers/AlpacaAdapter.js": {
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "total_lines": 1364,
+      "read_ranges": [
+        [
+          590,
+          670
+        ],
+        [
+          434,
+          565
+        ]
+      ]
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "total_lines": 2980,
+      "read_ranges": [
+        [
+          1451,
+          1775
+        ],
+        [
+          2770,
+          2895
+        ],
+        [
+          1776,
+          2091
+        ],
+        [
+          619,
+          721
+        ],
+        [
+          377,
+          423
+        ]
+      ]
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "total_lines": 527,
+      "read_ranges": [
+        [
+          34,
+          155
+        ],
+        [
+          260,
+          405
+        ]
+      ]
+    },
+    "modules/DonchianBreakout.js": {
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "total_lines": 188,
+      "read_ranges": [
+        [
+          100,
+          185
+        ]
+      ]
+    },
+    "modules/TimeSeriesMomentum.js": {
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "total_lines": 176,
+      "read_ranges": [
+        [
+          94,
+          173
+        ]
+      ]
+    },
+    "modules/RSIStrategy.js": {
+      "sha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "total_lines": 195,
+      "read_ranges": [
+        [
+          95,
+          120
+        ]
+      ]
+    },
+    "modules/RSI2MeanReversion.js": {
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "total_lines": 189,
+      "read_ranges": [
+        [
+          141,
+          188
+        ]
+      ]
+    },
+    "modules/PropSafeEMAPullback.js": {
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "total_lines": 363,
+      "read_ranges": [
+        [
+          290,
+          362
+        ]
+      ]
+    },
+    "modules/EMATrendRetest.js": {
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "total_lines": 346,
+      "read_ranges": [
+        [
+          284,
+          346
+        ]
+      ]
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "total_lines": 581,
+      "read_ranges": [
+        [
+          442,
+          510
+        ]
+      ]
+    },
+    "modules/NoWickImbalance.js": {
+      "sha256": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "total_lines": 530,
+      "read_ranges": [
+        [
+          425,
+          491
+        ]
+      ]
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "total_lines": 864,
+      "read_ranges": [
+        [
+          501,
+          552
+        ]
+      ]
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "total_lines": 586,
+      "read_ranges": [
+        [
+          1,
+          40
+        ],
+        [
+          140,
+          194
+        ],
+        [
+          270,
+          316
+        ]
+      ]
+    },
+    "core/trai_core.js": {
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "total_lines": 1089,
+      "read_ranges": [
+        [
+          745,
+          805
+        ]
+      ]
+    },
+    "core/BacktestRecorder.js": {
+      "sha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "total_lines": 814,
+      "read_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          207,
+          315
+        ]
+      ]
+    },
+    "kraken_adapter_simple.js": {
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "total_lines": 1480,
+      "read_ranges": [
+        [
+          425,
+          580
+        ]
+      ]
+    },
+    "core/indicators/IndicatorEngine.js": {
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "total_lines": 1726,
+      "read_ranges": [
+        [
+          418,
+          520
+        ]
+      ]
+    },
+    "core/TtpCutoffEnforcer.js": {
+      "sha256": "f4a7ad5ff859b1d5f058014a0dd7f8987fcf0984728fff093cb74ee0d07b45ac",
+      "total_lines": 993,
+      "read_ranges": [
+        [
+          1,
+          285
+        ],
+        [
+          360,
+          455
+        ],
+        [
+          540,
+          730
+        ],
+        [
+          830,
+          900
+        ],
+        [
+          286,
+          359
+        ],
+        [
+          456,
+          539
+        ],
+        [
+          731,
+          829
+        ],
+        [
+          901,
+          993
+        ]
+      ]
+    },
+    "core/PnLTracker.js": {
+      "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "total_lines": 90,
+      "read_ranges": [
+        [
+          1,
+          90
+        ]
+      ]
+    },
+    "core/PerformanceAnalyzer.js": {
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "total_lines": 1175,
+      "read_ranges": [
+        [
+          177,
+          265
+        ]
+      ]
+    },
+    "public/js/panels/open-positions.js": {
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "total_lines": 1172,
+      "read_ranges": [
+        [
+          1084,
+          1135
+        ]
+      ]
+    },
+    "public/js/panels/live-report.js": {
+      "sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "total_lines": 1226,
+      "read_ranges": [
+        [
+          793,
+          850
+        ],
+        [
+          945,
+          985
+        ]
+      ]
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/ASSIGNMENT.md": {
+      "sha256": "86b086a45afaa5d1cf75636bc55f3d7916d432ebb650f9d34d142a0830c85889",
+      "total_lines": 13,
+      "read_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "role": "dispatch only, no peer findings"
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/README.md": {
+      "sha256": "593551e2e0f56866c5e2a440a185220befd2af13f44972666ecc21dbf5540acc",
+      "total_lines": 47,
+      "read_ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "role": "dispatch only, no peer findings"
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/BASELINE.json": {
+      "sha256": "6c5f1d74b24100e5bb4d5960ebd5423179cfc28471aa8f73f99c027bc4f54e29",
+      "total_lines": 99,
+      "read_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "role": "dispatch only, no peer findings"
+    }
+  },
+  "current_documentation_head": "03c585502445a6541e06b2c666665b052be676aa",
+  "inherited_baseline_check": "receipts/baseline-check.json",
+  "source_drift": [],
+  "final_source_check": "receipts/final-source-check.json",
+  "coverage_note": "Ranges are actual complete reads; config/settings.json records structured field reads. Current working bytes include inherited dirty modifications. No peer or prior topic audit contents were read before this independent freeze."
+}

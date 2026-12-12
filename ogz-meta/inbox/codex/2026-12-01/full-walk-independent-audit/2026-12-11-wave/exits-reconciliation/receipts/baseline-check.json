@@ -1,0 +1,60 @@
+{
+  "observed_at_utc": "2026-12-11T23:56:17.103093+00:00",
+  "original_head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "current_head": "03c585502445a6541e06b2c666665b052be676aa",
+  "status": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "index_paths": [],
+  "inherited": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6766aa9b1b1ec58cde88de0fb9e7b391bc65f5b953e14f8cc2a55bba2cafd0d2",
+      "matches_dispatch_baseline": false
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matches_dispatch_baseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matches_dispatch_baseline": true
+    }
+  ],
+  "examined_source_drift": []
+}

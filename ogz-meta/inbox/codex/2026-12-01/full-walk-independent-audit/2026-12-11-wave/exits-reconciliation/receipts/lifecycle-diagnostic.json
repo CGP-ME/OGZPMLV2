@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "case": "two_exit_position_long",
+      "completed": {
+        "tradeId": "OPEN_multi_long",
+        "symbol": "TSLA",
+        "outcomeStatus": "complete",
+        "pnl": -40,
+        "pnlPercent": -4,
+        "rawPnlDollars": -40,
+        "netPnlDollars": -40,
+        "rawPnlPercent": -4,
+        "netPnlPercent": -4,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "direction": "long",
+        "positionEffect": "close_long",
+        "entryPrice": 100,
+        "exitPrice": 90,
+        "strategy": "ProbeStrategy",
+        "holdMs": 2007,
+        "closedAt": 1797001202007,
+        "exitReason": "unmapped:diagnostic_exit",
+        "fillId": "second_long-broker:7:630",
+        "brokerOrderId": "second_long-broker",
+        "intentId": "second_long-intent",
+        "sourceEventId": "second_long-decision",
+        "lifecycleState": "full_fill",
+        "executionMode": "live",
+        "simulated": false
+      },
+      "trai": [
+        {
+          "profitLoss": 30,
+          "profitLossPercent": 10
+        }
+      ],
+      "pattern": [
+        {
+          "netPnlDollars": -40,
+          "pnl": -4
+        }
+      ],
+      "journalFillCount": 2,
+      "performanceCount": 2,
+      "brokerOrdersRemaining": 0
+    },
+    {
+      "case": "two_exit_position_short",
+      "completed": {
+        "tradeId": "OPEN_multi_short",
+        "symbol": "TSLA",
+        "outcomeStatus": "complete",
+        "pnl": -40,
+        "pnlPercent": -4,
+        "rawPnlDollars": -40,
+        "netPnlDollars": -40,
+        "rawPnlPercent": -4,
+        "netPnlPercent": -4,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "direction": "short",
+        "positionEffect": "close_short",
+        "entryPrice": 100,
+        "exitPrice": 110,
+        "strategy": "ProbeStrategy",
+        "holdMs": 2007,
+        "closedAt": 1797001202007,
+        "exitReason": "unmapped:diagnostic_exit",
+        "fillId": "second_short-broker:7:770",
+        "brokerOrderId": "second_short-broker",
+        "intentId": "second_short-intent",
+        "sourceEventId": "second_short-decision",
+        "lifecycleState": "full_fill",
+        "executionMode": "live",
+        "simulated": false
+      },
+      "trai": [
+        {
+          "profitLoss": 30,
+          "profitLossPercent": 10
+        }
+      ],
+      "pattern": [
+        {
+          "netPnlDollars": -40,
+          "pnl": -4
+        }
+      ],
+      "journalFillCount": 2,
+      "performanceCount": 2,
+      "brokerOrdersRemaining": 0
+    },
+    {
+      "case": "partial_then_cancel_single_observation",
+      "remaining": 9,
+      "pendingExitIntent": null,
+      "tierState": {
+        "tierIndex": 0,
+        "name": "tier1",
+        "status": "partial",
+        "intentId": "cancel_false-intent",
+        "targetQuantity": 3,
+        "filledQuantity": 1,
+        "brokerOrderIds": [
+          "cancel_false-broker"
+        ],
+        "completedAtMs": null
+      },
+      "next": {
+        "action": "none",
+        "reason": "no_profit_exit",
+        "exitFraction": null,
+        "exitRole": null,
+        "stateKey": null,
+        "tierIndex": null,
+        "intentId": null,
+        "expectedTradeRevision": null,
+        "evidence": {
+          "profitPercent": 0.015,
+          "policyHash": "1176e326c97747858427b02275306b65437d8b54d5a781a7309eac009b4b87b3"
+        }
+      },
+      "nextRequestedQuantity": null
+    },
+    {
+      "case": "partial_then_cancel_separate_observations",
+      "remaining": 9,
+      "pendingExitIntent": null,
+      "tierState": {
+        "tierIndex": 0,
+        "name": "tier1",
+        "status": "idle",
+        "intentId": null,
+        "targetQuantity": null,
+        "filledQuantity": 1,
+        "brokerOrderIds": [],
+        "completedAtMs": null
+      },
+      "next": {
+        "action": "exit_partial",
+        "reason": "profit_tier_1",
+        "exitFraction": 0.3,
+        "exitRole": "profit",
+        "stateKey": "tierStates",
+        "tierIndex": 0,
+        "intentId": "next-intent",
+        "expectedTradeRevision": 3,
+        "expectedRemainingQuantity": 6.3,
+        "evidence": {
+          "profitPercent": 0.015,
+          "targetProfitMove": 0.01,
+          "policyHash": "1176e326c97747858427b02275306b65437d8b54d5a781a7309eac009b4b87b3"
+        }
+      },
+      "nextRequestedQuantity": 2.6999999999999997
+    },
+    {
+      "case": "one_full_exit_order_two_broker_fills",
+      "completed": {
+        "tradeId": "OPEN_one_order_two_fills",
+        "symbol": "TSLA",
+        "outcomeStatus": "complete",
+        "pnl": -40,
+        "pnlPercent": -4,
+        "rawPnlDollars": -40,
+        "netPnlDollars": -40,
+        "rawPnlPercent": -4,
+        "netPnlPercent": -4,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "direction": "long",
+        "positionEffect": "close_long",
+        "entryPrice": 100,
+        "exitPrice": 90,
+        "strategy": "ProbeStrategy",
+        "holdMs": 2010,
+        "closedAt": 1797001202010,
+        "exitReason": "unmapped:diagnostic_exit",
+        "fillId": "one_order_two_fills-broker:10:960",
+        "brokerOrderId": "one_order_two_fills-broker",
+        "intentId": "one_order_two_fills-intent",
+        "sourceEventId": "one_order_two_fills-decision",
+        "lifecycleState": "full_fill",
+        "executionMode": "live",
+        "simulated": false
+      },
+      "trai": [
+        {
+          "profitLoss": 30,
+          "profitLossPercent": 10
+        }
+      ],
+      "pattern": [
+        {
+          "netPnlDollars": -40,
+          "pnl": -4
+        }
+      ]
+    },
+    {
+      "case": "trailing_persistence_without_later_transaction",
+      "decision": {
+        "shouldExit": false,
+        "exitReason": null,
+        "details": "Holding: P&L 10.00%, hold 0 min",
+        "profitPlanner": {
+          "action": "none",
+          "reason": "no_profit_exit",
+          "exitFraction": null,
+          "exitRole": null,
+          "stateKey": null,
+          "tierIndex": null,
+          "intentId": null,
+          "expectedTradeRevision": null,
+          "evidence": {
+            "profitPercent": 0.1,
+            "policyHash": "e37c4672653cacf8671ce663b0ebdf3f81347b453f3fa9e3f32e91cf6369dc57"
+          }
+        },
+        "profitStopUpdate": {
+          "updated": true,
+          "trailing": {
+            "updated": true,
+            "newStop": 109.34,
+            "trailDistance": 0.006
+          },
+          "breakeven": {
+            "updated": false,
+            "reason": "breakeven_disabled_or_active"
+          }
+        }
+      },
+      "memory": {
+        "currentStop": 109.34,
+        "maxProfitPercent": 10
+      },
+      "diskUnchanged": true,
+      "diskTrade": {
+        "currentStop": 98,
+        "maxProfitPercent": 0,
+        "trailingActive": false
+      }
+    },
+    {
+      "case": "rejected_exit_retains_position_releases_order",
+      "result": {
+        "success": false,
+        "reason": "broker_order_rejected",
+        "pending": false,
+        "orderId": "rejected_exit-broker",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "remaining": 10,
+      "pending": null,
+      "brokerOrdersRemaining": 0
+    },
+    {
+      "case": "unknown_exit_retains_reservation",
+      "result": {
+        "success": false,
+        "pending": true,
+        "reason": "synthetic_timeout",
+        "error": null,
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "remaining": 10,
+      "pending": {
+        "intentId": "unknown_exit-intent",
+        "sourceEventId": "unknown_exit-decision",
+        "brokerOrderId": null,
+        "lifecycleState": "submitted",
+        "submittedAtMs": 1797001201000,
+        "exitFraction": 1,
+        "expectedRemainingQuantity": 0,
+        "tradeRevision": 0
+      },
+      "brokerOrdersRemaining": 1
+    },
+    {
+      "case": "journal_receipt_retry_does_not_repeat_accounting",
+      "journalAttempts": 2,
+      "beforeClosedCount": 1,
+      "afterClosedCount": 1,
+      "beforeBalance": 10000,
+      "afterBalance": 10000,
+      "brokerOrdersRemaining": 0
+    },
+    {
+      "case": "post_fill_consumer_exception_retry",
+      "faultMessage": "synthetic_ancillary_failure_after_accounting",
+      "completed": {
+        "tradeId": "OPEN_post_fill_consumer_exception",
+        "symbol": "TSLA",
+        "outcomeStatus": "complete",
+        "pnl": 100,
+        "pnlPercent": 10,
+        "rawPnlDollars": 100,
+        "netPnlDollars": 100,
+        "rawPnlPercent": 10,
+        "netPnlPercent": 10,
+        "entryFeeDollars": 0,
+        "exitFeeDollars": 0,
+        "direction": "long",
+        "positionEffect": "close_long",
+        "entryPrice": 100,
+        "exitPrice": 110,
+        "strategy": "ProbeStrategy",
+        "holdMs": 2010,
+        "closedAt": 1797001202010,
+        "exitReason": "unmapped:diagnostic_exit",
+        "fillId": "post_fill_consumer_exception-broker:10:1100",
+        "brokerOrderId": "post_fill_consumer_exception-broker",
+        "intentId": "post_fill_consumer_exception-intent",
+        "sourceEventId": "post_fill_consumer_exception-decision",
+        "lifecycleState": "full_fill",
+        "executionMode": "live",
+        "simulated": false
+      },
+      "journalCount": 1,
+      "patternCount": 1,
+      "performanceCount": 0,
+      "riskCount": 0,
+      "traiCount": 0,
+      "brokerOrdersRemaining": 0
+    },
+    {
+      "case": "successful_two_fill_tier",
+      "remaining": 7,
+      "tierState": {
+        "tierIndex": 0,
+        "name": "tier1",
+        "status": "complete",
+        "intentId": "successful_tier-intent",
+        "targetQuantity": 3,
+        "filledQuantity": 3,
+        "brokerOrderIds": [
+          "successful_tier-broker"
+        ],
+        "completedAtMs": 1797033284857
+      },
+      "pendingExitIntent": null
+    },
+    {
+      "case": "atr_multiple_target",
+      "frozenContract": {
+        "strategyName": "ProbeStrategy",
+        "stopLossPercent": -2,
+        "stopType": "percent",
+        "atrStopMult": null,
+        "takeProfitPercent": null,
+        "tpMode": "atrMultiple",
+        "tpAtrMultiple": 2,
+        "trailingStopPercent": 0.6,
+        "trailingActivation": 0.8,
+        "trailType": "percent",
+        "trailAtrMult": null,
+        "trailChannelBars": null,
+        "maxHoldMode": "off",
+        "maxHoldTimeMinutes": 240,
+        "partialExit": {
+          "enabled": false,
+          "triggerR": 1,
+          "fraction": 0.5,
+          "remainderTrail": "atr"
+        },
+        "minConfidence": null,
+        "atrMinPercent": null,
+        "timeframe": "15m",
+        "useStructuralExits": false,
+        "invalidationConditions": [],
+        "donchianChannelUpper": null,
+        "donchianChannelLower": null,
+        "tsmLookback": null,
+        "tsmEntryTrailingReturn": null,
+        "validatedAt": null
+      },
+      "result": {
+        "action": "none",
+        "reason": "no_profit_exit",
+        "exitFraction": null,
+        "exitRole": null,
+        "stateKey": null,
+        "tierIndex": null,
+        "intentId": null,
+        "expectedTradeRevision": null,
+        "evidence": {
+          "profitPercent": 0.2,
+          "policyHash": "0b4083bb1341d48916a0f9f8a7485827acc1911bb08e34ed6d3abe3a3767ea9b"
+        }
+      }
+    },
+    {
+      "case": "optional_sweep_invalidation",
+      "result": {
+        "triggered": false,
+        "reason": null
+      }
+    }
+  ]
+}

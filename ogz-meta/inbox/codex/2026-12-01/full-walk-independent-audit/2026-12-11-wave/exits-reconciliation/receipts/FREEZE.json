@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-12-12T00:09:00.787349+00:00",
+  "lane": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation",
+  "original_source_head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "documentation_head_at_freeze": "03c585502445a6541e06b2c666665b052be676aa",
+  "branch": "codex/archive-legacy-env",
+  "first_independent_version": true,
+  "peer_or_prior_audit_report_contents_read": false,
+  "historical_governing_exposure": "Disclosed in alignment and COVERAGE.md; not adopted as current technical evidence.",
+  "source_drift": [],
+  "inherited_whole_file_hashes_matching_original_dispatch": 9,
+  "inherited_exception": "CHANGELOG.md differs after parent documentation work; no lane write.",
+  "index_empty": true,
+  "production_changes": false,
+  "runtime_changes": false,
+  "broker_provider_or_paid_calls": false,
+  "diagnostics": [
+    {
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/lifecycle-diagnostic.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/lifecycle-diagnostic.cjs",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "observed_exit_code": 0,
+      "observations": 13,
+      "stdout_stderr": "receipts/lifecycle-diagnostic.log",
+      "structured_observations": "receipts/lifecycle-diagnostic.json",
+      "proof_level": "isolated production methods; synthetic inputs and mocked external boundaries"
+    },
+    {
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/reconciliation-diagnostic.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/reconciliation-diagnostic.cjs",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "observed_exit_code": 0,
+      "observations": 7,
+      "stdout_stderr": "receipts/reconciliation-diagnostic.log",
+      "structured_observations": "receipts/reconciliation-diagnostic.json",
+      "proof_level": "isolated production methods; synthetic inputs and mocked external boundaries"
+    }
+  ],
+  "artifacts": {
+    "ARCHITECTURE.md": {
+      "sha256": "b38928a6c0ebf4a6c74b86383c35ead282c95077ead7bea0215f45dca071f368",
+      "bytes": 24574
+    },
+    "COVERAGE.md": {
+      "sha256": "8c0df92452c10ad552138c6cabe9276b02b04ec272af9948202ff5ae9f09ad28",
+      "bytes": 27510
+    },
+    "REPORT.md": {
+      "sha256": "1ed19880f2fae30f3f4e387c746fbef434fe46948ffb38c45d91d8498b0d616a",
+      "bytes": 34741
+    },
+    "SOURCE-MANIFEST.json": {
+      "sha256": "5bc9f02fa3cdb2becaaba44207b5031ac791a4951a154cfdf697c0f6fba4f02f",
+      "bytes": 18074
+    },
+    "fixtures/lifecycle-diagnostic.cjs": {
+      "sha256": "4e4b631d0e0e0444f3c0ef8215578509e37daa7af1ccc33b2e12e63f48495857",
+      "bytes": 15791
+    },
+    "fixtures/reconciliation-diagnostic.cjs": {
+      "sha256": "7509a2543cff4bb06db8769838f879b3997bb2f8394943808e1ca6eda05c51dd",
+      "bytes": 8140
+    },
+    "receipts/baseline-check.json": {
+      "sha256": "d786328a4d78131aec903fd1eaff11a746164efc5aee18471f30db5024853446",
+      "bytes": 2490
+    },
+    "receipts/final-source-check.json": {
+      "sha256": "110cbc73c4da9980978075c1f0394a355b90487b76a8b1453994ef817f0cdbd1",
+      "bytes": 2586
+    },
+    "receipts/lifecycle-diagnostic-attempt-1.log": {
+      "sha256": "dfa3ab1168b6460b5bc9d48365a35eed5753def7874c08bf1c634e1c8b8bfa8b",
+      "bytes": 1562
+    },
+    "receipts/lifecycle-diagnostic-expanded-success.log": {
+      "sha256": "42ce00c727253e6ba1bd0c4f4b3ef53bf6e075085bc5a85d242da1704cfb1cf8",
+      "bytes": 21271
+    },
+    "receipts/lifecycle-diagnostic-initial-success.log": {
+      "sha256": "5968ff566677483bded80bf2cf84f1e50b4c2de77aad501c54a81807789292a3",
+      "bytes": 16409
+    },
+    "receipts/lifecycle-diagnostic.json": {
+      "sha256": "e0893d7b907ca1032c185bea9742dad6683e4852990d06e88db88ac4d2b6b076",
+      "bytes": 11441
+    },
+    "receipts/lifecycle-diagnostic.log": {
+      "sha256": "69bd1af41e1c9858053de2afce1e361a7cff685c89fbabb725d0749db354a331",
+      "bytes": 28231
+    },
+    "receipts/reconciliation-diagnostic-attempt-1.log": {
+      "sha256": "a2e135a74a3804f103f4e9b069ced9641853c832d0b3baa75b344b60267dba76",
+      "bytes": 1455
+    },
+    "receipts/reconciliation-diagnostic.json": {
+      "sha256": "34906642d8e8fccba9ba517591755d9677329ff6cb0cbe857515e08926e50563",
+      "bytes": 8138
+    },
+    "receipts/reconciliation-diagnostic.log": {
+      "sha256": "bf70651066e76489ac36e24195361e67030477a336f9e0f1b562c037c2fc413e",
+      "bytes": 6292
+    }
+  },
+  "limits": "See COVERAGE.md for seeded prerequisites, mocked boundaries, conditional routes and all unexamined live behavior. This receipt does not pin itself recursively."
+}

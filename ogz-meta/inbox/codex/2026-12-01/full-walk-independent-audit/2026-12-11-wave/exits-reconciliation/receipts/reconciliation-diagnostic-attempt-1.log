@@ -1,0 +1,26 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[RiskManager] Initialized reconciliation reporter
+[RiskManager] Initialized reconciliation reporter
+[RiskManager] Initialized reconciliation reporter
+[RiskManager] Initialized reconciliation reporter
+[OrderRouter] Initialized
+[OrderRouter] TSLA -> alpaca
+[OrderRouter] Routing sell 10 TSLA -> alpaca
+[OrderRouter] Routing sell 10 TSLA -> alpaca
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeJournal] ENTRY logged: BUY size=1000.000000 @ $100.00 | Conf: 80% | Regime: null
+[TradeJournal] EXIT logged: WIN BUY | P&L: $28.40 (+9.47%) | Reason: partial | Hold: 1s
+[TradeJournal] EXIT logged: LOSS BUY | P&L: $-72.40 (-10.34%) | Reason: stop | Hold: 2s
+TradeJournal: Rebuilt from ledger — 2 completed trades, 0 open positions
+[TradeJournal] initialized | 2 historical trades loaded | Balance: $9956.00
+RECONCILIATION_DIAGNOSTIC_FAILURE AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ -44.00000000000001
+- -44
+     ^
+
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/reconciliation-diagnostic.cjs:101:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

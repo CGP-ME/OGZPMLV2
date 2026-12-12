@@ -1,0 +1,369 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_multi_long to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: first_long-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $300.00, P&L: $30.00)
+[2026-12-11 23:53:22] TRADE: SELL 300 TSLA @ $110
+   └─ Value: $300.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 0.0 minutes. Profit of 10.00% ($30.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $110.00
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[TRAI] Learning from WIN: 10.00% ($30.00)
+SELL executed: first_long-broker | Size: $300.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: second_long-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 700, Balance: $10000
+Trade closed: FAIL -10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $700.00, P&L: $-70.00)
+[2026-12-11 23:53:22] TRADE: SELL 700 TSLA @ $90
+   └─ Value: $700.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $90.00 after 0.0 minutes. Loss of -10.00% ($-70.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $90.00
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[PATTERN][OUTCOME] tradeId=OPEN_multi_long direction=long netUsd=-40 netPercent=-4 closedAt=1797001202007
+SELL executed: second_long-broker | Size: $700.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening SHORT position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade OPEN_multi_short to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - SHORT, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: first_short-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for COVER
+CP7-COVER: COVER PATH - Position: -1000, Balance: $10000
+SHORT closed: PASS 10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8-COVER: COVER COMPLETE - New Balance: $10000 (P&L: $30.00)
+[2026-12-11 23:53:22] TRADE: COVER 300 TSLA @ $90
+   └─ Value: $300.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[TRAI] Learning from SHORT WIN: 10.00% ($30.00)
+COVER executed: first_short-broker | Size: $300.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: second_short-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for COVER
+CP7-COVER: COVER PATH - Position: -700, Balance: $10000
+SHORT closed: FAIL -10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8-COVER: COVER COMPLETE - New Balance: $10000 (P&L: $-70.00)
+[2026-12-11 23:53:22] TRADE: COVER 700 TSLA @ $110
+   └─ Value: $700.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[PATTERN][OUTCOME] tradeId=OPEN_multi_short direction=short netUsd=-40 netPercent=-4 closedAt=1797001202007
+COVER executed: second_short-broker | Size: $700.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_cancel_false to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: cancel_false-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 1.50% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $100.00, P&L: $1.50)
+[2026-12-11 23:53:22] TRADE: SELL 100 TSLA @ $101.5
+   └─ Value: $100.00 | Fees: $0.0000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $101.50 after 0.0 minutes. Profit of 1.50% ($1.50).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $101.50
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[TRAI] Learning from WIN: 1.50% ($1.50)
+SELL executed: cancel_false-broker | Size: $100.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_cancel_true to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: cancel_true-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 1.50% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $100.00, P&L: $1.50)
+[2026-12-11 23:53:22] TRADE: SELL 100 TSLA @ $101.5
+   └─ Value: $100.00 | Fees: $0.0000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $101.50 after 0.0 minutes. Profit of 1.50% ($1.50).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $101.50
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[TRAI] Learning from WIN: 1.50% ($1.50)
+SELL executed: cancel_true-broker | Size: $100.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_one_order_two_fills to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: one_order_two_fills-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $300.00, P&L: $30.00)
+[2026-12-11 23:53:22] TRADE: SELL 300 TSLA @ $110
+   └─ Value: $300.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 0.0 minutes. Profit of 10.00% ($30.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $110.00
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[TRAI] Learning from WIN: 10.00% ($30.00)
+SELL executed: one_order_two_fills-broker | Size: $300.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: one_order_two_fills-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 700, Balance: $10000
+Trade closed: FAIL -10.00% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $700.00, P&L: $-70.00)
+[2026-12-11 23:53:22] TRADE: SELL 700 TSLA @ $90
+   └─ Value: $700.00 | Fees: $0.0000
+   └─ Reason: diagnostic_exit
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $90.00 after 0.0 minutes. Loss of -10.00% ($-70.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $90.00
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[PATTERN][OUTCOME] tradeId=OPEN_one_order_two_fills direction=long netUsd=-40 netPercent=-4 closedAt=1797001202010
+SELL executed: one_order_two_fills-broker | Size: $700.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_trailing_persistence to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_successful_tier to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/— risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: successful_tier-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 1.50% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $100.00, P&L: $1.50)
+[2026-12-11 23:53:22] TRADE: SELL 100 TSLA @ $101.5
+   └─ Value: $100.00 | Fees: $0.0000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $101.50 after 0.0 minutes. Profit of 1.50% ($1.50).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $101.50
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+[TRAI] Learning from WIN: 1.50% ($1.50)
+SELL executed: successful_tier-broker | Size: $100.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: successful_tier-broker
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 900, Balance: $10000
+Trade closed: PASS 1.50% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $200.00, P&L: $3.00)
+[2026-12-11 23:53:22] TRADE: SELL 200 TSLA @ $101.5
+   └─ Value: $200.00 | Fees: $0.0000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-11 23:53:22] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $101.50 after 0.0 minutes. Profit of 1.50% ($3.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $101.50
+      • Hold time: 0.0 min
+      • RSI at exit: N/A
+SELL executed: successful_tier-broker | Size: $200.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade OPEN_atr_target to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-H - LONG, conviction Peak, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+EXITS_DIAGNOSTIC_RESULT {"schema":1,"cases":[{"case":"two_exit_position_long","completed":{"tradeId":"OPEN_multi_long","symbol":"TSLA","outcomeStatus":"complete","pnl":-40,"pnlPercent":-4,"rawPnlDollars":-40,"netPnlDollars":-40,"rawPnlPercent":-4,"netPnlPercent":-4,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":90,"strategy":"ProbeStrategy","holdMs":2007,"closedAt":1797001202007,"exitReason":"unmapped:diagnostic_exit","fillId":"second_long-broker:7:630","brokerOrderId":"second_long-broker","intentId":"second_long-intent","sourceEventId":"second_long-decision","lifecycleState":"full_fill","executionMode":"live","simulated":false},"trai":[{"profitLoss":30,"profitLossPercent":10}],"pattern":[{"netPnlDollars":-40,"pnl":-4}],"journalFillCount":2,"performanceCount":2,"brokerOrdersRemaining":0},{"case":"two_exit_position_short","completed":{"tradeId":"OPEN_multi_short","symbol":"TSLA","outcomeStatus":"complete","pnl":-40,"pnlPercent":-4,"rawPnlDollars":-40,"netPnlDollars":-40,"rawPnlPercent":-4,"netPnlPercent":-4,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"short","positionEffect":"close_short","entryPrice":100,"exitPrice":110,"strategy":"ProbeStrategy","holdMs":2007,"closedAt":1797001202007,"exitReason":"unmapped:diagnostic_exit","fillId":"second_short-broker:7:770","brokerOrderId":"second_short-broker","intentId":"second_short-intent","sourceEventId":"second_short-decision","lifecycleState":"full_fill","executionMode":"live","simulated":false},"trai":[{"profitLoss":30,"profitLossPercent":10}],"pattern":[{"netPnlDollars":-40,"pnl":-4}],"journalFillCount":2,"performanceCount":2,"brokerOrdersRemaining":0},{"case":"partial_then_cancel_single_observation","remaining":9,"pendingExitIntent":null,"tierState":{"tierIndex":0,"name":"tier1","status":"partial","intentId":"cancel_false-intent","targetQuantity":3,"filledQuantity":1,"brokerOrderIds":["cancel_false-broker"],"completedAtMs":null},"next":{"action":"none","reason":"no_profit_exit","exitFraction":null,"exitRole":null,"stateKey":null,"tierIndex":null,"intentId":null,"expectedTradeRevision":null,"evidence":{"profitPercent":0.015,"policyHash":"1176e326c97747858427b02275306b65437d8b54d5a781a7309eac009b4b87b3"}},"nextRequestedQuantity":null},{"case":"partial_then_cancel_separate_observations","remaining":9,"pendingExitIntent":null,"tierState":{"tierIndex":0,"name":"tier1","status":"idle","intentId":null,"targetQuantity":null,"filledQuantity":1,"brokerOrderIds":[],"completedAtMs":null},"next":{"action":"exit_partial","reason":"profit_tier_1","exitFraction":0.3,"exitRole":"profit","stateKey":"tierStates","tierIndex":0,"intentId":"next-intent","expectedTradeRevision":3,"expectedRemainingQuantity":6.3,"evidence":{"profitPercent":0.015,"targetProfitMove":0.01,"policyHash":"1176e326c97747858427b02275306b65437d8b54d5a781a7309eac009b4b87b3"}},"nextRequestedQuantity":2.6999999999999997},{"case":"one_full_exit_order_two_broker_fills","completed":{"tradeId":"OPEN_one_order_two_fills","symbol":"TSLA","outcomeStatus":"complete","pnl":-40,"pnlPercent":-4,"rawPnlDollars":-40,"netPnlDollars":-40,"rawPnlPercent":-4,"netPnlPercent":-4,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":90,"strategy":"ProbeStrategy","holdMs":2010,"closedAt":1797001202010,"exitReason":"unmapped:diagnostic_exit","fillId":"one_order_two_fills-broker:10:960","brokerOrderId":"one_order_two_fills-broker","intentId":"one_order_two_fills-intent","sourceEventId":"one_order_two_fills-decision","lifecycleState":"full_fill","executionMode":"live","simulated":false},"trai":[{"profitLoss":30,"profitLossPercent":10}],"pattern":[{"netPnlDollars":-40,"pnl":-4}]},{"case":"trailing_persistence_without_later_transaction","decision":{"shouldExit":false,"exitReason":null,"details":"Holding: P&L 10.00%, hold 0 min","profitPlanner":{"action":"none","reason":"no_profit_exit","exitFraction":null,"exitRole":null,"stateKey":null,"tierIndex":null,"intentId":null,"expectedTradeRevision":null,"evidence":{"profitPercent":0.1,"policyHash":"e37c4672653cacf8671ce663b0ebdf3f81347b453f3fa9e3f32e91cf6369dc57"}},"profitStopUpdate":{"updated":true,"trailing":{"updated":true,"newStop":109.34,"trailDistance":0.006},"breakeven":{"updated":false,"reason":"breakeven_disabled_or_active"}}},"memory":{"currentStop":109.34,"maxProfitPercent":10},"diskUnchanged":true},{"case":"successful_two_fill_tier","remaining":7,"tierState":{"tierIndex":0,"name":"tier1","status":"complete","intentId":"successful_tier-intent","targetQuantity":3,"filledQuantity":3,"brokerOrderIds":["successful_tier-broker"],"completedAtMs":1797033202153},"pendingExitIntent":null},{"case":"atr_multiple_target","frozenContract":{"strategyName":"ProbeStrategy","stopLossPercent":-2,"stopType":"percent","atrStopMult":null,"takeProfitPercent":null,"tpMode":"atrMultiple","tpAtrMultiple":2,"trailingStopPercent":0.6,"trailingActivation":0.8,"trailType":"percent","trailAtrMult":null,"trailChannelBars":null,"maxHoldMode":"off","maxHoldTimeMinutes":240,"partialExit":{"enabled":false,"triggerR":1,"fraction":0.5,"remainderTrail":"atr"},"minConfidence":null,"atrMinPercent":null,"timeframe":"15m","useStructuralExits":false,"invalidationConditions":[],"donchianChannelUpper":null,"donchianChannelLower":null,"tsmLookback":null,"tsmEntryTrailingReturn":null,"validatedAt":null},"result":{"action":"none","reason":"no_profit_exit","exitFraction":null,"exitRole":null,"stateKey":null,"tierIndex":null,"intentId":null,"expectedTradeRevision":null,"evidence":{"profitPercent":0.2,"policyHash":"0b4083bb1341d48916a0f9f8a7485827acc1911bb08e34ed6d3abe3a3767ea9b"}}},{"case":"optional_sweep_invalidation","result":{"triggered":false,"reason":null}}]}

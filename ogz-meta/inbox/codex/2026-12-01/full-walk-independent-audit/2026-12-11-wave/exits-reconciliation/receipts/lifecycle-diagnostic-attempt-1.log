@@ -1,0 +1,18 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:2385
+    throw new Error(`ConfigLoader: ${errors.length} validation errors: ${errors.join('; ')}`);
+    ^
+
+Error: ConfigLoader: 5 validation errors: services.dashboard.authToken must be a non-empty string; ALPACA_API_KEY must be configured when SessionRouter uses stocks outside backtest mode; ALPACA_API_SECRET must be configured when SessionRouter uses stocks outside backtest mode; KRAKEN_API_KEY must be configured when SessionRouter uses crypto outside backtest mode; KRAKEN_API_SECRET must be configured when SessionRouter uses crypto outside backtest mode
+    at buildSnapshot (/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:2385:11)
+    at ConfigLoader.load (/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js:2567:21)
+    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/fixtures/lifecycle-diagnostic.cjs:11:8)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+
+Node.js v22.22.1
