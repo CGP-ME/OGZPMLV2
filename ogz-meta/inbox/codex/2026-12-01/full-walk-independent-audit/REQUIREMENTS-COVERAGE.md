@@ -2,7 +2,7 @@
 
 Prepared by the parent during the December 1 independent research round. This is a requirements inventory, not a finding list, active assignment list or acceptance receipt. An acceptance claim needs source evidence and, where applicable, observed behavior; existing accepted receipts must be considered before assigning new investigation. A row's presence does not mean the requirement is unproved. Reading a module, a passing diagnostic and a live paper receipt are different evidence levels.
 
-Trey subsequently rejected reopening completed boot/configuration work. The active assignments are the independent complete-strategy pair and frontend; see [RESEARCH-COVERAGE.md](RESEARCH-COVERAGE.md). Historical owner labels below identify subject boundaries, not active workers. Boot, broad broker compatibility and Pine research are paused. The completed candle-feed stop is not a new standalone assignment. Relevant input/output contracts may still be followed within the active topics.
+Trey subsequently rejected reopening completed boot/configuration work. As of December 12, the [current synthesis](2026-12-12-wave/COMPARISON.md) maps all requirement families to the completed research waves and explicit remaining acceptance. Historical owner/status labels below describe the original inventory, not active workers. Later authorization included the paired Pine investigation and the current semantic contract. Boot and broad broker compatibility remain outside the refreshed whole-topic assignments; the completed candle-feed stop is not a new standalone audit. Relevant input/output contracts were followed within the authorized topics.
 
 ## Authority and interpretation
 

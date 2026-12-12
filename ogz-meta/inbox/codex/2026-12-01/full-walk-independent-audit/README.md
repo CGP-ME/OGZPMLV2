@@ -2,7 +2,7 @@
 
 ## Additional independent research — December 12, 2026
 
-Trey authorized another research wave after his subscription reset. The [current wave index](2026-12-12-wave/README.md) records three Astra Max assignments covering all strategy decisions, pattern/ML/PID lifecycle, and backtesting/Matrix/gauntlet truth, with source identities, alignment release status and the subsequent coverage queue. Prior reports are withheld until each initial report freezes. This is research only: the bot remains stopped following the disk emergency, and the storage-retention design still awaits Trey's implementation approval. The dated reports below remain historical evidence, not current certification.
+Trey authorized another research wave after his subscription reset. Three fully aligned Astra Max researchers completed six assignments: all strategies, learning, backtesting/Matrix/gauntlet, Pine semantics, customer surfaces, and information ownership/retention. Each packet froze before historical/peer comparison and was reviewed and pushed separately. Start with the [current synthesis](2026-12-12-wave/COMPARISON.md) and [delivery index](2026-12-12-wave/README.md) for evidence, shared causes and remaining acceptance. This is research only: the bot remains stopped following the disk emergency, and the storage-retention design still awaits Trey's implementation approval. The dated reports below remain historical evidence, not current certification.
 
 ## Fresh lifecycle research wave — December 11, 2026
 
@@ -12,7 +12,7 @@ Trey authorized three new Astra Max investigations: sizing through filled-positi
 
 [Hermes's latest lifecycle report and its verification](learning/hermes-2026-12-07/README.md) are now filed in the learning research. The supplied report is preserved verbatim; the linked Astra reconciliation distinguishes all seven groups, the reproduced success-to-direction defect, independent review and evidence still outstanding. Trey's later ruling resolves the report's operator question: shared pattern evidence can qualify configurable sizing, while strategies retain trade direction. This filing makes no production change and closes no walk stop. The older dated status sections below remain historical snapshots.
 
-## Current status — scoped repairs verified, December 3, 2026, Pacific time
+## Historical status — scoped repairs verified, December 3, 2026, Pacific time
 
 Trey supplied [Hermes's independent verification and corrected baseline](backtester-finish-plan/HERMES-RECONCILIATION.md): the original review used `469dea94`, before the later repairs. **The specific executor occupancy guard (`88721f17`) and completed-position outcome calculation (`29bbcf5e`) are repaired and removed from the open-defect list.** The retained 42-position replay has zero overlapping same-symbol positions; the long and short partial-exit cases now record +$50 instead of -$20, matching the account. Other inherited edits remain uncommitted.
 

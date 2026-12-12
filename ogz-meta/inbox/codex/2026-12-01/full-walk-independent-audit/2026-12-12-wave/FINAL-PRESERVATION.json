@@ -1,0 +1,134 @@
+{
+  "checkedAtUtc": "2026-12-12T13:05:50.132852+00:00",
+  "branch": "codex/archive-legacy-env",
+  "headBeforeSynthesisCommit": "94b1a187b977f29f2d76d2dd78c77713a242208a",
+  "remoteAtCheck": "94b1a187b977f29f2d76d2dd78c77713a242208a",
+  "inheritedTechnicalFiles": [
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matchesBaseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matchesBaseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesBaseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesBaseline": true
+    }
+  ],
+  "inheritedChangelogSuffix": {
+    "marker": "## 2026-12-12 \u2014 Reconcile the independent lifecycle research and observability limits",
+    "sha256": "3f03c06a68a6fa61f56758019f48ddd58ff958e4bed4826404370ba1907f25f7",
+    "matches": true
+  },
+  "indexBeforeSynthesis": [],
+  "stashRef": "697e7d945acb5863de7a6500400377254ddb68e4",
+  "documentationLinkCheck": "All links in synthesis/current routing documents resolve locally; external sites not recrawled.",
+  "researchBytesBeforeThisReceipt": 1012830,
+  "packetBytes": {
+    "strategies": 129354,
+    "learning": 234965,
+    "backtesting": 148425,
+    "pine-semantics": 102032,
+    "customer-surfaces": 214811,
+    "observability-storage": 156228
+  },
+  "filesystem": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       328G  291G   23G  93% /\n",
+  "processObservation": {
+    "existingDaemonPid": 2270094,
+    "processes": [
+      {
+        "name": "ogz-supervisor",
+        "pid": 2270132,
+        "status": "online",
+        "restartCount": 0
+      },
+      {
+        "name": "ogz-websocket",
+        "pid": 2270133,
+        "status": "online",
+        "restartCount": 0
+      },
+      {
+        "name": "ogz-stripe",
+        "pid": 2270134,
+        "status": "online",
+        "restartCount": 0
+      },
+      {
+        "name": "ogz-prime-v2",
+        "pid": 0,
+        "status": "stopped",
+        "restartCount": 2
+      }
+    ],
+    "action": "read-only existing PM2 jlist; no start/stop/restart/reload"
+  },
+  "productionChangesThisWave": false,
+  "deletedArchivedTransferredFilesThisWave": false,
+  "paidCallsThisWave": false,
+  "acceptance": "Research delivery and preservation only. No trading correctness, new runtime activation or public-browser claim.",
+  "governingHashCheck": "All baseline governing-file hashes rechecked and unchanged.",
+  "observabilityCatalog": "22 unique OBS identifiers; count matches the displayed inventory.",
+  "stashMatchesBaseline": true,
+  "synthesisReview": {
+    "reviewer": "/root/astra_research_b",
+    "model": "gpt-6-astra/max; previously aligned and parent-verified",
+    "outcome": "No material corrections found in bounded document consistency review.",
+    "synthesisSha256": "fd8180e36c617b3e823b8decdd6a9dabd172600c659f58a9c01e4a1597dbf0c2",
+    "readRanges": {
+      "COMPARISON.md": [
+        1,
+        124
+      ],
+      "learning/PARENT-REVIEW.md": [
+        1,
+        83
+      ],
+      "pine-semantics/PARENT-REVIEW.md": [
+        1,
+        54
+      ],
+      "README.md": [
+        1,
+        142
+      ]
+    },
+    "linesRead": 403,
+    "limits": "Consistency and firsthand learning/Pine evidence only; did not independently revalidate other lanes, delivery, runtime or shared-register counts. No implementation approval or panel vote."
+  }
+}

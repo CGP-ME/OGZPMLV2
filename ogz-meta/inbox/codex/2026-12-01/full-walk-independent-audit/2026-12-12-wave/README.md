@@ -6,6 +6,11 @@ authorize production repairs or runtime activation. The bot was explicitly stopp
 during the disk emergency. The [storage retention design](../../../2026-12-12/storage-retention-design/README.md)
 still awaits his review before implementation.
 
+All six topic packets below are now frozen, parent-reviewed and individually
+pushed. Start with the [comparison and repair-boundary synthesis](COMPARISON.md)
+for shared causes, working counterevidence, the full-walk requirement map and
+remaining acceptance. No researcher remains assigned to open-ended work.
+
 ## Current assignments
 
 | Researcher | Whole topic | Assignment | Status |
@@ -120,9 +125,9 @@ Do not manufacture defects or promote an absent proof into a broken mechanism.
   direction, risk, exit policy or unsupported broker capability. Numbers already
   labeled provisional remain provisional. Recommendations do not install settings.
 
-## Subsequent research queue
+## Completed coverage and comparison
 
-The first frozen packets are being compared while the second round proceeds.
+The first and second rounds are complete and compared after their independent freezes.
 Customer source changed materially since its earlier report. The parent checked
 52 Pine source identities against the previous paired audit and found them
 unchanged, so the new Pine lane emphasizes the official semantic contract and
