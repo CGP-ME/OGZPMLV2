@@ -1,0 +1,1004 @@
+{
+  "scope": "Independent current-source customer controls and delivered audit facts research; line ranges mean requested source output, with any tool truncations explicitly recovered. No production execution implied.",
+  "branch": "codex/archive-legacy-env",
+  "head": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "files": {
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "lineCount": 2393,
+      "bytes": 97289,
+      "readRanges": [
+        [
+          1,
+          1510
+        ],
+        [
+          1850,
+          2393
+        ]
+      ]
+    },
+    "server/dashboard-session-auth.js": {
+      "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+      "lineCount": 135,
+      "bytes": 3957,
+      "readRanges": [
+        [
+          1,
+          135
+        ]
+      ]
+    },
+    "ecosystem.config.js": {
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "lineCount": 103,
+      "bytes": 4560,
+      "readRanges": [
+        [
+          1,
+          103
+        ]
+      ]
+    },
+    "public/stripe-checkout.js": {
+      "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "lineCount": 131,
+      "bytes": 4307,
+      "readRanges": [
+        [
+          1,
+          131
+        ]
+      ]
+    },
+    "public/control-panel.html": {
+      "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "lineCount": 118,
+      "bytes": 6989,
+      "readRanges": [
+        [
+          1,
+          118
+        ]
+      ]
+    },
+    "public/js/operator/trade-manager.js": {
+      "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "lineCount": 167,
+      "bytes": 7536,
+      "readRanges": [
+        [
+          1,
+          167
+        ]
+      ]
+    },
+    "public/js/websocket.js": {
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "lineCount": 541,
+      "bytes": 19769,
+      "readRanges": [
+        [
+          1,
+          541
+        ]
+      ]
+    },
+    "public/js/core.js": {
+      "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "lineCount": 361,
+      "bytes": 18275,
+      "readRanges": [
+        [
+          1,
+          361
+        ]
+      ]
+    },
+    "public/js/panels/configuration-settings.js": {
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "lineCount": 657,
+      "bytes": 39861,
+      "readRanges": [
+        [
+          1,
+          657
+        ]
+      ]
+    },
+    "public/pricing.html": {
+      "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "lineCount": 181,
+      "bytes": 16065,
+      "readRanges": [
+        [
+          1,
+          181
+        ]
+      ]
+    },
+    "public/success.html": {
+      "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "lineCount": 30,
+      "bytes": 1547,
+      "readRanges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    "public/js/panels/trade-log.js": {
+      "sha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+      "lineCount": 152,
+      "bytes": 6303,
+      "readRanges": [
+        [
+          1,
+          152
+        ]
+      ]
+    },
+    "public/js/position-results.js": {
+      "sha256": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+      "lineCount": 74,
+      "bytes": 3723,
+      "readRanges": [
+        [
+          1,
+          74
+        ]
+      ]
+    },
+    "core/DashboardBroadcaster.js": {
+      "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "lineCount": 197,
+      "bytes": 7390,
+      "readRanges": [
+        [
+          1,
+          197
+        ]
+      ]
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "lineCount": 527,
+      "bytes": 19913,
+      "readRanges": [
+        [
+          1,
+          527
+        ]
+      ]
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "bytes": 273351,
+      "readRanges": [
+        [
+          4120,
+          4145
+        ],
+        [
+          4303,
+          4505
+        ]
+      ]
+    },
+    "public/unified-dashboard.html": {
+      "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "lineCount": 3467,
+      "bytes": 126877,
+      "readRanges": [
+        [
+          2930,
+          3060
+        ],
+        [
+          3170,
+          3230
+        ],
+        [
+          3350,
+          3467
+        ]
+      ]
+    },
+    "public/unified-dashboard-v2.html": {
+      "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "lineCount": 1221,
+      "bytes": 47625,
+      "readRanges": [
+        [
+          1060,
+          1221
+        ]
+      ]
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "bytes": 271230,
+      "readRanges": [
+        [
+          1970,
+          2057
+        ],
+        [
+          4300,
+          4355
+        ],
+        [
+          5010,
+          5075
+        ],
+        [
+          5600,
+          5650
+        ],
+        [
+          5670,
+          5716
+        ]
+      ]
+    },
+    "config/settings.json": {
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "bytes": 143522,
+      "readRanges": [
+        [
+          4128,
+          4143
+        ],
+        [
+          4169,
+          4171
+        ]
+      ]
+    },
+    "config/internals.json": {
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "bytes": 103910,
+      "readRanges": [
+        [
+          1090,
+          1170
+        ],
+        [
+          2630,
+          2655
+        ],
+        [
+          2870,
+          2880
+        ]
+      ]
+    },
+    "public/js/command-palette.js": {
+      "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "lineCount": 1067,
+      "bytes": 40572,
+      "readRanges": [
+        [
+          415,
+          500
+        ]
+      ]
+    },
+    "public/js/panels/open-positions.js": {
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "lineCount": 1172,
+      "bytes": 48313,
+      "readRanges": [
+        [
+          1,
+          115
+        ],
+        [
+          465,
+          1172
+        ]
+      ]
+    },
+    "public/js/panels/system-health.js": {
+      "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "lineCount": 827,
+      "bytes": 34082,
+      "readRanges": [
+        [
+          650,
+          810
+        ]
+      ]
+    },
+    "public/js/panels/header-strip.js": {
+      "sha256": "020013fca272b2a0677bccc64abbeb0aef6dea3c97a7e818a85e60984d934431",
+      "lineCount": 1094,
+      "bytes": 44905,
+      "readRanges": [
+        [
+          640,
+          744
+        ],
+        [
+          850,
+          957
+        ]
+      ]
+    },
+    "public/js/panels/chart-panel.js": {
+      "sha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+      "lineCount": 2685,
+      "bytes": 127698,
+      "readRanges": [
+        [
+          140,
+          295
+        ],
+        [
+          1458,
+          1662
+        ],
+        [
+          1964,
+          2057
+        ],
+        [
+          2108,
+          2196
+        ]
+      ]
+    },
+    "public/js/chart.js": {
+      "sha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+      "lineCount": 1102,
+      "bytes": 61606,
+      "readRanges": [
+        [
+          894,
+          950
+        ],
+        [
+          1031,
+          1102
+        ]
+      ]
+    },
+    "public/js/panels/live-report.js": {
+      "sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "lineCount": 1226,
+      "bytes": 55325,
+      "readRanges": [
+        [
+          286,
+          398
+        ],
+        [
+          691,
+          1018
+        ]
+      ]
+    },
+    "public/js/panels/strategy-leaderboard.js": {
+      "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+      "lineCount": 366,
+      "bytes": 14885,
+      "readRanges": [
+        [
+          1,
+          72
+        ],
+        [
+          208,
+          366
+        ]
+      ]
+    },
+    "public/js/panels/confidence-heatbar.js": {
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "lineCount": 383,
+      "bytes": 15204,
+      "readRanges": [
+        [
+          18,
+          67
+        ],
+        [
+          239,
+          383
+        ]
+      ]
+    },
+    "public/js/panels/chain-of-thought.js": {
+      "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "lineCount": 732,
+      "bytes": 24618,
+      "readRanges": [
+        [
+          382,
+          505
+        ],
+        [
+          634,
+          725
+        ]
+      ]
+    },
+    "public/js/panels/trai-brain.js": {
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "lineCount": 1079,
+      "bytes": 41984,
+      "readRanges": [
+        [
+          602,
+          1028
+        ]
+      ]
+    },
+    "public/trai-widget.js": {
+      "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "lineCount": 641,
+      "bytes": 19556,
+      "readRanges": [
+        [
+          325,
+          640
+        ]
+      ]
+    },
+    "core/TradeJournalBridge.js": {
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "lineCount": 1767,
+      "bytes": 80566,
+      "readRanges": [
+        [
+          1091,
+          1127
+        ],
+        [
+          1490,
+          1767
+        ]
+      ]
+    },
+    "public/trade-journal.html": {
+      "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+      "lineCount": 1148,
+      "bytes": 53477,
+      "readRanges": [
+        [
+          700,
+          838
+        ],
+        [
+          1040,
+          1148
+        ]
+      ]
+    },
+    "public/trade-replay.html": {
+      "sha256": "ab27aee4eac04e578f7872900b3b659d64da212785178fbf2e30b7402178f8c1",
+      "lineCount": 821,
+      "bytes": 36782,
+      "readRanges": [
+        [
+          350,
+          480
+        ],
+        [
+          750,
+          821
+        ]
+      ]
+    },
+    "public/command-center.html": {
+      "sha256": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+      "lineCount": 1049,
+      "bytes": 62454,
+      "readRanges": [
+        [
+          180,
+          1049
+        ]
+      ]
+    },
+    "scripts/generate-live-proof.js": {
+      "sha256": "56fad11f0553539baaa4ccf78681417cf8729b0f5e9ea9b9af4d3d82585c2eac",
+      "lineCount": 344,
+      "bytes": 10469,
+      "readRanges": [
+        [
+          1,
+          344
+        ]
+      ]
+    },
+    "public/proof/track-record/app.js": {
+      "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+      "lineCount": 554,
+      "bytes": 20991,
+      "readRanges": [
+        [
+          1,
+          554
+        ]
+      ]
+    },
+    "public/proof/index.html": {
+      "sha256": "4777d0f7586a6eb160eaa621c1aabfa31ca3802d9f826c3f905716b64235aa8a",
+      "lineCount": 299,
+      "bytes": 8169,
+      "readRanges": [
+        [
+          165,
+          299
+        ]
+      ]
+    },
+    "scripts/publish-gates-proof.sh": {
+      "sha256": "7667f8c28e32e56717e2585c980ce48762d8a8cfb5b2218810796eaf408f5708",
+      "lineCount": 22,
+      "bytes": 452,
+      "readRanges": [
+        [
+          1,
+          22
+        ]
+      ]
+    },
+    "public/proof.html": {
+      "sha256": "4bd16809e6284830b7aae38b32d32ec29727c3f56da48d5db7512e23765fafc8",
+      "lineCount": 178,
+      "bytes": 15734,
+      "readRanges": [
+        [
+          80,
+          178
+        ]
+      ]
+    },
+    "public/distribution-portal.html": {
+      "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "lineCount": 878,
+      "bytes": 30213,
+      "readRanges": [
+        [
+          680,
+          878
+        ]
+      ]
+    },
+    "public/customer-control-panel.html": {
+      "sha256": "2864d9863f41c2295473fc7e7f927cd117138487ce047dd331bdf10b75e777c7",
+      "lineCount": 674,
+      "bytes": 21906,
+      "readRanges": [
+        [
+          545,
+          674
+        ]
+      ]
+    },
+    "public/launcher.html": {
+      "sha256": "e37a268980944559a485bd36abeb3c68dcc9db229ca43da3cb4a5c2d5a49a4f8",
+      "lineCount": 253,
+      "bytes": 8718,
+      "readRanges": [
+        [
+          120,
+          253
+        ]
+      ]
+    },
+    "TierFeatureFlags.js": {
+      "sha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55",
+      "lineCount": 258,
+      "bytes": 8118,
+      "readRanges": [
+        [
+          1,
+          258
+        ]
+      ]
+    },
+    "TradingProfileManager.js": {
+      "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+      "lineCount": 23,
+      "bytes": 595,
+      "readRanges": [
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    "ogz-meta/claudito-logger.js": {
+      "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "lineCount": 935,
+      "bytes": 33254,
+      "readRanges": [
+        [
+          162,
+          235
+        ],
+        [
+          244,
+          747
+        ]
+      ]
+    },
+    "public/js/panels/gate-meter.js": {
+      "sha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+      "lineCount": 422,
+      "bytes": 16326,
+      "readRanges": [
+        [
+          1,
+          108
+        ],
+        [
+          187,
+          278
+        ],
+        [
+          285,
+          422
+        ]
+      ]
+    },
+    "public/js/panels/asset-tf-card.js": {
+      "sha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+      "lineCount": 120,
+      "bytes": 4724,
+      "readRanges": [
+        [
+          1,
+          120
+        ]
+      ]
+    },
+    "run-empire-v2.js": {
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "bytes": 189919,
+      "readRanges": [
+        [
+          1085,
+          1145
+        ],
+        [
+          3430,
+          3532
+        ]
+      ]
+    },
+    "core/StateManager.js": {
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "lineCount": 5198,
+      "bytes": 213782,
+      "readRanges": [
+        [
+          3100,
+          3190
+        ]
+      ]
+    },
+    "core/FeatureFlagManager.js": {
+      "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "lineCount": 323,
+      "bytes": 9170,
+      "readRanges": [
+        [
+          58,
+          139
+        ],
+        [
+          207,
+          283
+        ]
+      ]
+    },
+    "core/TradeJournal.js": {
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "lineCount": 1512,
+      "bytes": 66712,
+      "readRanges": [
+        [
+          150,
+          197
+        ],
+        [
+          332,
+          400
+        ],
+        [
+          465,
+          500
+        ],
+        [
+          926,
+          1005
+        ]
+      ]
+    },
+    "public/js/run-frontend-empire-v2.js": {
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "lineCount": 709,
+      "bytes": 27540,
+      "readRanges": [
+        [
+          1,
+          157
+        ],
+        [
+          216,
+          318
+        ],
+        [
+          442,
+          508
+        ],
+        [
+          573,
+          700
+        ]
+      ]
+    },
+    "public/js/panels/supervisor-recovery.js": {
+      "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "lineCount": 109,
+      "bytes": 5350,
+      "readRanges": [
+        [
+          1,
+          109
+        ]
+      ]
+    },
+    "public/js/panels/equity-curve.js": {
+      "sha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+      "lineCount": 987,
+      "bytes": 35164,
+      "readRanges": [
+        [
+          1,
+          214
+        ],
+        [
+          766,
+          898
+        ]
+      ]
+    },
+    "public/js/panels/pattern-card.js": {
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "lineCount": 1195,
+      "bytes": 60980,
+      "readRanges": [
+        [
+          526,
+          671
+        ],
+        [
+          925,
+          1090
+        ]
+      ]
+    },
+    "public/js/panels/edge-analytics-panel.js": {
+      "sha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+      "lineCount": 495,
+      "bytes": 23479,
+      "readRanges": [
+        [
+          196,
+          425
+        ]
+      ]
+    },
+    "public/index.html": {
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "lineCount": 286,
+      "bytes": 24758,
+      "readRanges": [
+        [
+          231,
+          263
+        ],
+        [
+          265,
+          286
+        ]
+      ]
+    },
+    "public/demo.html": {
+      "sha256": "b1be99c13f0008a9349434e7b825d2ecdef0a1c758e2d4ed8f6d0846320ca48e",
+      "lineCount": 1596,
+      "bytes": 64459,
+      "readRanges": [
+        [
+          1270,
+          1400
+        ]
+      ]
+    },
+    "public/payment-portal.html": {
+      "sha256": "87a8b24a1a264408789dc288bad43f9081efac66f37c3f952ab80d6c08f53a48",
+      "lineCount": 732,
+      "bytes": 25543,
+      "readRanges": [
+        [
+          560,
+          635
+        ],
+        [
+          637,
+          732
+        ]
+      ]
+    },
+    "public/snapshot.html": {
+      "sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+      "lineCount": 565,
+      "bytes": 14718,
+      "readRanges": [
+        [
+          350,
+          565
+        ]
+      ]
+    },
+    "public/js/panels/system-snapshot.js": {
+      "sha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+      "lineCount": 34,
+      "bytes": 1611,
+      "readRanges": [
+        [
+          1,
+          34
+        ]
+      ]
+    },
+    "public/js/panels/spoofing-detector.js": {
+      "sha256": "522256dc9557e08c1eb3d62827780d2a5a37155d0f87f593fe46b2cc8578bb16",
+      "lineCount": 53,
+      "bytes": 2145,
+      "readRanges": [
+        [
+          1,
+          53
+        ]
+      ]
+    },
+    "public/js/panels/size-preview.js": {
+      "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "lineCount": 311,
+      "bytes": 12905,
+      "readRanges": [
+        [
+          1,
+          52
+        ],
+        [
+          157,
+          311
+        ]
+      ]
+    },
+    "public/js/panels/risk-gauge.js": {
+      "sha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+      "lineCount": 521,
+      "bytes": 21724,
+      "readRanges": [
+        [
+          1,
+          167
+        ],
+        [
+          349,
+          521
+        ]
+      ]
+    },
+    "public/js/panels/bot-intelligence.js": {
+      "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "lineCount": 65,
+      "bytes": 3487,
+      "readRanges": [
+        [
+          1,
+          65
+        ]
+      ]
+    },
+    "public/js/posthog-init.js": {
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "lineCount": 37,
+      "bytes": 1394,
+      "readRanges": [
+        [
+          1,
+          37
+        ]
+      ]
+    },
+    "public/js/panels/pattern-sparkline.js": {
+      "sha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+      "lineCount": 210,
+      "bytes": 8252,
+      "readRanges": [
+        [
+          1,
+          118
+        ]
+      ]
+    },
+    "core/TradingLoop.js": {
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "bytes": 102227,
+      "readRanges": [
+        [
+          810,
+          865
+        ],
+        [
+          2224,
+          2317
+        ]
+      ]
+    },
+    "core/TradeNarrator.js": {
+      "sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+      "lineCount": 960,
+      "bytes": 35962,
+      "readRanges": [
+        [
+          309,
+          347
+        ],
+        [
+          720,
+          750
+        ]
+      ]
+    },
+    "core/TRAIDecisionModule.js": {
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "bytes": 48003,
+      "readRanges": [
+        [
+          363,
+          449
+        ]
+      ]
+    },
+    "core/exit/StopLossChecker.js": {
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "lineCount": 86,
+      "bytes": 3244,
+      "readRanges": [
+        [
+          1,
+          86
+        ]
+      ]
+    },
+    "public/js/panels/live-readouts.js": {
+      "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "lineCount": 825,
+      "bytes": 31056,
+      "readRanges": [
+        [
+          584,
+          663
+        ]
+      ]
+    }
+  }
+}

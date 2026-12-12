@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "authorization": "Parent approved this exact single isolated helper diagnostic and released the slot.",
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/customer-surfaces/fixtures/dashboard-session-probe.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/customer-surfaces/fixtures/dashboard-session-probe.cjs",
+  "attempt": 1,
+  "scope": "Synthetic session helper only; no browser, HTTP route, WebSocket, real credential, account, network or runtime proof.",
+  "result": {
+    "chunk_id": "a003fc",
+    "wall_time_seconds": 0.498343516,
+    "exit_code": 0,
+    "original_token_count": 265,
+    "output": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n{\n  \"diagnostic\": \"Synthetic dashboard-session helper; copied bearer validity is distinct from cleared-browser logout\",\n  \"inputs\": {\n    \"startTime\": 1700000000000,\n    \"sessionTtlMs\": 1000,\n    \"ticketTtlMs\": 100,\n    \"secureCookies\": true\n  },\n  \"issuedSyntheticSession\": {\n    \"token\": \"UsCrahryIJ4HaSSYqIfY8lcn6vwvdsH5IxQczw-9TZg\",\n    \"expiresAt\": 1700000001000\n  },\n  \"beforeClear\": {\n    \"valid\": true,\n    \"requestAuthenticated\": true\n  },\n  \"clearCookieOperation\": \"ogz_dashboard_session=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0; Secure\",\n  \"afterClear\": {\n    \"copiedCredentialValid\": true,\n    \"copiedRequestAuthenticated\": true,\n    \"clearedBrowserRequestAuthenticated\": false\n  },\n  \"atExpiry\": {\n    \"time\": 1700000001000,\n    \"copiedCredentialValid\": false,\n    \"copiedRequestAuthenticated\": false\n  },\n  \"limitations\": \"No real session, HTTP logout route, browser, WebSocket expiry, deployment, account or production runtime was exercised.\"\n}\n"
+  },
+  "originalPublicToolOutput": {
+    "sessionFile": "/home/linuxuser/.codex/sessions/2026/12/12/rollout-2026-12-12T11-38-50-01a26a0c-71a5-7fc3-b44f-0d19b8777c30.jsonl",
+    "line": 1414,
+    "recordType": "custom_tool_call_output",
+    "callId": "call_41e4e0f19fd54f418bfdf08ce6f571b9",
+    "timestamp": "2026-12-12T12:31:09.081Z",
+    "chunkId": "a003fc"
+  },
+  "outputSha256": "39bfa9105619f6ea4d1e43e8ff4959fa6d3e6942fd04db9eb94e9ee42348baaf",
+  "parentIndependentMatch": "Parent confirmed original public output and metadata match on 2026-12-12; no rerun."
+}

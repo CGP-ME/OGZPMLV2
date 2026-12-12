@@ -32,7 +32,7 @@ status separate from the observable-mechanism evidence recorded here.
 
 ## Coverage and freshness
 
-The running inventory has **21 entries** covering paths already inspected or
+The running inventory has **22 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
@@ -350,6 +350,15 @@ subsequent entries identify their own dated verification and activation evidence
   screenshot or proof that every customer sees every event. Trace settings,
   disconnections and backpressure still affect delivery.
 
+- **December 12 customer qualification:** [Source map and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/customer-surfaces/PARENT-REVIEW.md)
+  distinguish real decision/receipt paths from incorrect consumers. The main
+  dashboard can refresh its bot light from independent quotes; some widgets count
+  entry/exit events rather than completed positions, hide a partial remainder,
+  or omit a negative dollar sign. V2 health, canonical financial state and native
+  completed-position imports have separate contracts. This was source inspection,
+  not a browser demonstration. No claim of universal dashboard correctness follows
+  from relay connectivity or a single working panel.
+
 ### OBS-014 — Did a symbol's feed recover, and why was its halt cleared?
 
 - **Answer available:** A feed recovery event identifies the symbol, scoped cause,
@@ -544,6 +553,23 @@ subsequent entries identify their own dated verification and activation evidence
   establishes different facts; none alone proves customer delivery, power-loss
   durability or restored reader behavior. The proposed retention design remains
   unimplemented. Financial-history migration is not needed for source-copy cleanup.
+
+### OBS-022 — Did my control reach the intended owner and actually take effect?
+
+- **Answer available:** Settings and fixed-stop source paths expose request/owner,
+  revision, persistence and effect receipts. A socket send alone does not answer
+  this question; the inspected pause/resume palette path is dropped by the relay,
+  while fixed-stop response loss can leave the browser indefinitely pending.
+- **Path and inspection:** ConfigurationSettings -> relay -> ConfigLoader and
+  settings_result; OpenPositions -> relay -> StateManager -> stop checker and
+  trade_stop_result; CommandPalette -> relay -> bot WebSocketManager.
+- **Evidence:** [December 12 customer architecture and review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/customer-surfaces/PARENT-REVIEW.md).
+  Source establishes the different contracts. The only new executed observation
+  was a synthetic authentication-helper check, not a control or browser operation.
+- **Limit:** Do not interpret a lost receipt as failed execution or resubmit a
+  money command blindly. Browser, reconnect, selected-owner and actual effect
+  proof remain required for a delivered control repair. The legacy emergency
+  mock page does not establish a working flatten capability.
 
 ## Remaining inventory as the walk proceeds
 

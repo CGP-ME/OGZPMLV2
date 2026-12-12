@@ -1,0 +1,143 @@
+{
+  "frozenAtUtc": "2026-12-12T12:58:14.601789+00:00",
+  "status": "Independent first conclusions frozen before prior/peer technical report comparison; preserve originals unchanged.",
+  "agent": "/root/astra_research_a",
+  "modelVerification": "Parent verified gpt-6-astra/max and complete alignment before technical release.",
+  "branch": "codex/archive-legacy-env",
+  "assignmentSourceBaselineHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "headAtFreeze": "6f177d27d52829fce97c80818cd24846e7cb5fbb",
+  "headAdvance": "Parent documentation-only commits; production identities are separately verified below. This agent performed no Git mutation.",
+  "gitStatusCommand": "git status --short --branch --untracked-files=no",
+  "gitStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "inheritedPreservation": {
+    "config/settings.json": {
+      "baselineSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "currentSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches": true
+    },
+    "core/OrderExecutor.js": {
+      "baselineSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "currentSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches": true
+    },
+    "core/StateManager.js": {
+      "baselineSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "currentSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches": true
+    },
+    "foundation/ConfigLoader.js": {
+      "baselineSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "currentSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches": true
+    },
+    "ogzprime-ssl-server.js": {
+      "baselineSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matches": true
+    },
+    "test/mercury-astra-challenger.test.js": {
+      "baselineSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matches": true
+    },
+    "test/session-router-fail-safe.test.js": {
+      "baselineSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matches": true
+    },
+    "test/trade-replay-capture-contract.test.js": {
+      "baselineSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matches": true
+    },
+    "trai_brain/mercury-bridge/react-loop.js": {
+      "baselineSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matches": true
+    }
+  },
+  "changelog": {
+    "owner": "Parent",
+    "currentSha256": "f9bac19f93bf9eb4e5fd9942ad3e6c3165b77c99985810cbc6a17d7fac63557d",
+    "qualification": "Inherited body plus parent-owned documentation prefixes; this agent did not edit it and does not claim entire file byte identity to the initial baseline."
+  },
+  "sourceVerification": {
+    "numberedFiles": 75,
+    "numberedUniqueLines": 18927,
+    "fullyReadFiles": 26,
+    "pageMetadataFiles": 37,
+    "loadedScriptMetadataFiles": 51,
+    "identityChecksIncludingOverlaps": 163,
+    "uniquePathsChecked": 114,
+    "mismatches": [],
+    "exactSourceIdentities": "SOURCE-MANIFEST.json, PAGE-INVENTORY.json, CLIENT-SURFACE-INVENTORY.json"
+  },
+  "diagnostic": {
+    "runs": 1,
+    "failedAttempts": 0,
+    "exitCode": 0,
+    "outputSha256": "39bfa9105619f6ea4d1e43e8ff4959fa6d3e6942fd04db9eb94e9ee42348baaf",
+    "receipt": "DASHBOARD-SESSION-PROBE.json",
+    "scope": "Synthetic helper in approved isolation only; no browser/HTTP/WebSocket/runtime proof."
+  },
+  "limits": [
+    "No production/runtime/private-account/state/journal/bank reads or writes.",
+    "No PM2, production HTTP/browser, login, payment, paid API/Mercury, dependency install, replay, archive/delete or Git mutation.",
+    "No peer/prior technical reports opened; prior own strategy knowledge and governing exposure disclosed.",
+    "Only this assignment directory was written. Prior strategy packet left unchanged.",
+    "No source fixes, deployment or activation; parent comparison/shared-docs/Git delivery remain separate."
+  ],
+  "artifactCountExcludingFreeze": 12,
+  "artifactBytesExcludingFreeze": 141172,
+  "artifacts": {
+    "ARCHITECTURE.md": {
+      "sha256": "558bb10ea11f5f63fe4fcdf14a2d389a2de958b2bf24e0abdc29be096fd366e4",
+      "bytes": 15133
+    },
+    "ASSIGNMENT.md": {
+      "sha256": "716388f0d7a4a3eb630345303947699ccf63801b3a85dc4263896ccf411092f4",
+      "bytes": 2888
+    },
+    "CATALOG-REGISTER-HANDOFF.md": {
+      "sha256": "2226c2025eb0f557b9b52f1f899ae6b201a50bc75ee9ac88577508cfb61459a2",
+      "bytes": 7206
+    },
+    "CLIENT-SURFACE-INVENTORY.json": {
+      "sha256": "392974f7d3faf2955cd8fed7ba4427c309c904e28a8d6e1c2605f4c36097a01e",
+      "bytes": 25498
+    },
+    "COVERAGE.md": {
+      "sha256": "293c364711ca95b736f594b3070e7e1ccb48197224217deaea2b2550790b81c6",
+      "bytes": 11873
+    },
+    "DASHBOARD-SESSION-PROBE.json": {
+      "sha256": "52a5eacd2635909c51f21b8361936081754a0834473d5a93ce150da8b4276c42",
+      "bytes": 2463
+    },
+    "MANIFEST.md": {
+      "sha256": "fbd57f3486a4a8a8816d36e772b9c01827013c84494b27e1e349d8073b383e7c",
+      "bytes": 3192
+    },
+    "PAGE-INVENTORY.json": {
+      "sha256": "8b204e043f0b27b281e2fd9486f627afaa7d2a3efc7c3f04eebd8bd42ca6f746",
+      "bytes": 25246
+    },
+    "PRIMARY-SOURCES.md": {
+      "sha256": "97d1e979344aea3c06a82c1212456539ca9c824da0f3d5c01ad119b604a0512e",
+      "bytes": 2954
+    },
+    "REPORT.md": {
+      "sha256": "a185e29ab5a6ad8dcbdd92654a1aa6f4557d736fbd9b35f1845aff5bee10ebd9",
+      "bytes": 21002
+    },
+    "SOURCE-MANIFEST.json": {
+      "sha256": "642ce57cba9d91450a508f8325a515440d3a0c8b8422ed02afb0886b769321ec",
+      "bytes": 21468
+    },
+    "fixtures/dashboard-session-probe.cjs": {
+      "sha256": "bd658dc82a3dfca33f20a7c28d04ccdad1b0b4561f0148700cbc2e1b6925a44f",
+      "bytes": 2249
+    }
+  },
+  "freezeFileIdentity": "Excluded from its own artifact map to avoid recursive hashing; SHA-256 reported in conversation."
+}

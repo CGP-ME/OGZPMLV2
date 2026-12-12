@@ -18,7 +18,7 @@ The second round is released after those independent freezes:
 
 | Researcher | Whole topic | Assignment | Status |
 | --- | --- | --- | --- |
-| Astra A | Customer controls, access and delivered audit facts | [Customer surfaces](customer-surfaces/ASSIGNMENT.md) | Active source/primary-document research |
+| Astra A | Customer controls, access and delivered audit facts | [Report and parent review](customer-surfaces/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
 | Astra B | Pine language/execution meaning and external parity evidence | [Report](pine-semantics/REPORT.md), [parent review](pine-semantics/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
 | Astra C | Information ownership, durability, display and retention | [Report and design comparison](observability-storage/PARENT-REVIEW.md) | Frozen, compared after freeze and reviewed; delivered with its scoped changelog entry |
 

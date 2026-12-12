@@ -1,0 +1,758 @@
+{
+  "scope": "Loaded local script identities for current dashboard/control/journal/replay/import pages. This does not execute or establish deployed loading. CSS, vendor/minified internals, cosmetic modules and route-only standalone mockups are not full-source reviewed.",
+  "scripts": [
+    {
+      "path": "public/js/posthog-init.js",
+      "loadedBy": [
+        "public/command-center.html",
+        "public/trade-journal.html",
+        "public/trade-replay.html",
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 1394,
+      "lines": 37,
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/position-results.js",
+      "loadedBy": [
+        "public/command-center.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 3723,
+      "lines": 74,
+      "sha256": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/core.js",
+      "loadedBy": [
+        "public/control-panel.html",
+        "public/trade-journal.html",
+        "public/trade-replay.html",
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 18275,
+      "lines": 361,
+      "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "handlerTypes": [
+        "balance_update",
+        "bot_state",
+        "bot_thinking",
+        "depth_update",
+        "golden_setup_state",
+        "historical_candles",
+        "narrator_event",
+        "pattern_analysis",
+        "price",
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/websocket.js",
+      "loadedBy": [
+        "public/control-panel.html",
+        "public/trade-journal.html",
+        "public/trade-replay.html",
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 19769,
+      "lines": 541,
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "loadedBy": [
+        "public/control-panel.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 39861,
+      "lines": 657,
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "handlerTypes": [
+        "auth_success",
+        "settings_result",
+        "socket_disconnected"
+      ]
+    },
+    {
+      "path": "public/js/panels/supervisor-recovery.js",
+      "loadedBy": [
+        "public/control-panel.html",
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 5350,
+      "lines": 109,
+      "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "handlerTypes": [
+        "auth_success"
+      ]
+    },
+    {
+      "path": "public/js/indicators.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 9419,
+      "lines": 205,
+      "sha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/drawing-tools.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 1340,
+      "lines": 43,
+      "sha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/theme-customizer.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 5002,
+      "lines": 110,
+      "sha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/command-palette.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 40572,
+      "lines": 1067,
+      "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/operator/trade-manager.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 7536,
+      "lines": 167,
+      "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/rail-resize.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 4542,
+      "lines": 121,
+      "sha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/system-snapshot.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 1611,
+      "lines": 34,
+      "sha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/asset-tf-card.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 4724,
+      "lines": 120,
+      "sha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/pattern-sparkline.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 8252,
+      "lines": 210,
+      "sha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 15204,
+      "lines": 383,
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "handlerTypes": [
+        "bot_thinking",
+        "signal_analysis"
+      ]
+    },
+    {
+      "path": "public/js/panels/risk-gauge.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 21724,
+      "lines": 521,
+      "sha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+      "handlerTypes": [
+        "balance_update",
+        "price",
+        "state_update"
+      ]
+    },
+    {
+      "path": "public/js/panels/candle-countdown.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 10086,
+      "lines": 256,
+      "sha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+      "handlerTypes": [
+        "price"
+      ]
+    },
+    {
+      "path": "public/js/panels/session-phase.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 10379,
+      "lines": 263,
+      "sha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/size-preview.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 12905,
+      "lines": 311,
+      "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "handlerTypes": [
+        "balance_update",
+        "bot_thinking",
+        "price",
+        "signal_analysis",
+        "state_update"
+      ]
+    },
+    {
+      "path": "public/js/panels/strategy-leaderboard.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 14885,
+      "lines": 366,
+      "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+      "handlerTypes": [
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/trade-log.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 6303,
+      "lines": 152,
+      "sha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/watchlist-strip.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 35035,
+      "lines": 862,
+      "sha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+      "handlerTypes": [
+        "broker_status",
+        "position_update",
+        "price",
+        "ticker_price"
+      ]
+    },
+    {
+      "path": "public/js/panels/news-ticker.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 30921,
+      "lines": 783,
+      "sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "handlerTypes": [
+        "news_event"
+      ]
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 60980,
+      "lines": 1195,
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "handlerTypes": [
+        "bot_state",
+        "pattern_analysis"
+      ]
+    },
+    {
+      "path": "public/js/panels/header-strip.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 44905,
+      "lines": 1094,
+      "sha256": "020013fca272b2a0677bccc64abbeb0aef6dea3c97a7e818a85e60984d934431",
+      "handlerTypes": [
+        "balance_update",
+        "bot_state",
+        "bot_thinking",
+        "narrator_event",
+        "price",
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/trai-brain.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 41984,
+      "lines": 1079,
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "handlerTypes": [
+        "bot_thinking",
+        "escalation",
+        "narrator_event",
+        "news_event",
+        "whale_trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 48313,
+      "lines": 1172,
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "handlerTypes": [
+        "price",
+        "state_update",
+        "trade",
+        "trade_stop_result"
+      ]
+    },
+    {
+      "path": "public/js/panels/chain-of-thought.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 24618,
+      "lines": 732,
+      "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "handlerTypes": [
+        "bot_thinking",
+        "narrator_event",
+        "signal_analysis"
+      ]
+    },
+    {
+      "path": "public/js/panels/gate-meter.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 16326,
+      "lines": 422,
+      "sha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 55325,
+      "lines": 1226,
+      "sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "handlerTypes": [
+        "asset_switched",
+        "bot_thinking",
+        "journal_snapshot",
+        "price",
+        "state_update",
+        "ticker_price",
+        "trace_event",
+        "trade_closed_replay"
+      ]
+    },
+    {
+      "path": "public/js/panels/equity-curve.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 35164,
+      "lines": 987,
+      "sha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+      "handlerTypes": [
+        "balance_update",
+        "price",
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/system-health.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 34082,
+      "lines": 827,
+      "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "handlerTypes": [
+        "bot_thinking",
+        "broker_status",
+        "error_event",
+        "price",
+        "state_update"
+      ]
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 31056,
+      "lines": 825,
+      "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "handlerTypes": [
+        "bot_state",
+        "pattern_analysis",
+        "price",
+        "signal_analysis"
+      ]
+    },
+    {
+      "path": "public/js/panels/celebration.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 19953,
+      "lines": 551,
+      "sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+      "handlerTypes": [
+        "bot_thinking",
+        "narrator_event",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/custom-alerts.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 19698,
+      "lines": 482,
+      "sha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+      "handlerTypes": [
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/victory-animations.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 10160,
+      "lines": 245,
+      "sha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/loss-recovery.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 10044,
+      "lines": 217,
+      "sha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/milestone-effects.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 19888,
+      "lines": 480,
+      "sha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/voice-manager.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 11407,
+      "lines": 240,
+      "sha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/voice-fx.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 10066,
+      "lines": 236,
+      "sha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/ambient-fx.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 14364,
+      "lines": 309,
+      "sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+      "handlerTypes": [
+        "bot_thinking",
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/layout-switcher.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 18063,
+      "lines": 452,
+      "sha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/chart-panel.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 127698,
+      "lines": 2685,
+      "sha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+      "handlerTypes": [
+        "state_update",
+        "trade"
+      ]
+    },
+    {
+      "path": "public/js/panels/edge-analytics-panel.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 23479,
+      "lines": 495,
+      "sha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 39610,
+      "lines": 1006,
+      "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "handlerTypes": [
+        "replay_data",
+        "replay_not_found"
+      ]
+    },
+    {
+      "path": "public/js/run-frontend-empire-v2.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 27540,
+      "lines": 709,
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/trai-widget.js",
+      "loadedBy": [
+        "public/unified-dashboard-v2.html",
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 19556,
+      "lines": 641,
+      "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/chart.js",
+      "loadedBy": [
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 61606,
+      "lines": 1102,
+      "sha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/edge-analytics.js",
+      "loadedBy": [
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 4553,
+      "lines": 90,
+      "sha256": "64b92db0f958ed406a70e5926aa268261899bc9c845b64139a332145148b3837",
+      "handlerTypes": []
+    },
+    {
+      "path": "public/js/panels/bot-intelligence.js",
+      "loadedBy": [
+        "public/unified-dashboard.html"
+      ],
+      "exists": true,
+      "coverage": "Metadata/event-registration extraction only; numbered behavioral reads are in SOURCE-MANIFEST.json.",
+      "bytes": 3487,
+      "lines": 65,
+      "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "handlerTypes": []
+    }
+  ]
+}

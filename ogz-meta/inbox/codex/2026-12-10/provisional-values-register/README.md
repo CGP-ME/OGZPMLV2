@@ -238,6 +238,19 @@ broker pricing or newly selected production values.
 
 ## December 12 research control inventory — no value changes
 
+The [customer control/preview handoff](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/customer-surfaces/CATALOG-REGISTER-HANDOFF.md)
+records additional display assumptions separately from canonical trading controls.
+SizePreview hardcodes 1% risk, 1.5 ATR, a 0.3% stop floor, a 50% equity cap and
+0.5/1/1.4/1.8 multipliers at confidence 0.45/0.65/0.80, substituting 0.5 for
+missing confidence. RiskGauge's browser-local 5% limit and 50%/80% warning levels
+do not set the bot's loss policy. Golden-proximity uses five 0.2 weights and a
+0.8 display threshold; the handoff names its individual tests and source owners.
+These are existing, uncalibrated display mechanisms, not approved sizing values.
+The same handoff identifies operational session/ticket/heartbeat/UI waits, the
+count-based learning label and mismatched checkout offers. No value was changed;
+customer-configurable execution settings, browser constants and product choices
+must not be presented as one interchangeable configuration surface.
+
 The [storage ownership handoff](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/CATALOG-HANDOFF.md)
 records current memory/list/queue/capture limits, writer intervals and their exact
 owners. A list limit does not necessarily bound file reading or disk usage. The
