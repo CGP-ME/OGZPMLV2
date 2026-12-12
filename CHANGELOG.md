@@ -1,3 +1,10 @@
+## 2026-12-12 — Dispatch the second independent research round
+
+- Trey authorized broad research after his reset. After all three initial packets froze, released the already fully aligned Astra Max researchers onto complete customer controls/audit delivery, Pine semantic/external-parity contracts, and observability/storage ownership. All baseline governing hashes were rechecked and unchanged; each new assignment identifies current source, inherited work, knowledge carried from the previous topic, and independent-freeze requirements.
+- The Pine lane adds official-language semantics and an external evidence protocol: 52 current Pine source identities match the previous paired audit, so another identical source audit would add little. Customer source changed materially; storage requirements are derived before the pending plan is disclosed. Existing boot/native-feed acceptance is preserved unless current evidence establishes a concrete adjacent defect.
+- Updated the research-wave index and three exact assignments. Review checked assignment breadth, non-overlapping artifact ownership, primary-source use, explicit proof levels, no paid calls or heavy disk jobs, and unchanged stop/approval boundaries. No new production policy, diagnostic execution, cleanup, configuration or PM2 operation is included. The bot remains deliberately stopped; the storage design still awaits Trey review. First-round research delivery is separate, one packet per commit/push.
+- Index and assignments: `ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md`.
+
 ## 2026-12-12 — Dispatch independent strategy, learning and backtesting research
 
 - **Request and scope:** Trey authorized substantial research after his subscription reset. Re-read the entire expanded 266-line walk and reconciled topic assignments with the earlier research coverage. Launched three fresh `gpt-6-astra` / `max` researchers covering all strategy decisions, the complete pattern/ML/PID lifecycle, and backtesting/Matrix/historical-gauntlet truth. This is research authorization, not production repair or runtime activation.

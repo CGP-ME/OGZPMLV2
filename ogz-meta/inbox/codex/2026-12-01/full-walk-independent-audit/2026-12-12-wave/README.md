@@ -10,9 +10,22 @@ still awaits his review before implementation.
 
 | Researcher | Whole topic | Assignment | Status |
 | --- | --- | --- | --- |
-| Astra Max `/root/astra_research_a` | All strategies and the decision lifecycle | [Strategies](strategies/ASSIGNMENT.md) | Parent verified alignment and released independent research |
-| Astra Max `/root/astra_research_b` | Pattern memory, learning, PID and their consumers | [Learning](learning/ASSIGNMENT.md) | Parent verified alignment and released independent research |
-| Astra Max `/root/astra_research_c` | Backtesting, Matrix, the historical gauntlet and result truth | [Backtesting](backtesting/ASSIGNMENT.md) | Parent verified alignment and released independent research |
+| Astra Max `/root/astra_research_a` | All strategies and the decision lifecycle | [Strategies](strategies/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
+| Astra Max `/root/astra_research_b` | Pattern memory, learning, PID and their consumers | [Learning](learning/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
+| Astra Max `/root/astra_research_c` | Backtesting, Matrix, the historical gauntlet and result truth | [Backtesting](backtesting/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
+
+The second round is released after those independent freezes:
+
+| Researcher | Whole topic | Assignment | Status |
+| --- | --- | --- | --- |
+| Astra A | Customer controls, access and delivered audit facts | [Customer surfaces](customer-surfaces/ASSIGNMENT.md) | Active source/primary-document research |
+| Astra B | Pine language/execution meaning and external parity evidence | [Pine semantics](pine-semantics/ASSIGNMENT.md) | Active source/official-document research |
+| Astra C | Information ownership, durability, display and retention | [Observability/storage](observability-storage/ASSIGNMENT.md) | Active independent requirements research; pending design withheld |
+
+The parent rechecked every baseline governing-file hash before release: unchanged.
+The previously verified full alignment carries forward; each agent reads its new
+assignment and discloses knowledge from its previous topic. This is independent
+discovery of the new topic, not a claim that the reused agents have no prior context.
 
 All three were requested explicitly as `gpt-6-astra` with `max` reasoning and fresh
 conversations. There are three researcher slots alongside the parent. The parent
@@ -109,14 +122,14 @@ Do not manufacture defects or promote an absent proof into a broken mechanism.
 
 ## Subsequent research queue
 
-After the first reports freeze and their evidence is compared, select the next
-whole-topic lanes against actual coverage: customer-facing controls and audit
-delivery; the existing Pine system and its semantic/integration parity; and durable
-observability/retention from event creation through display and archival. These are
-candidate assignments, not active researchers or permission to implement the storage
-plan. Any overlap with completed research must have a stated freshness or coverage
-reason. The useful result is evidence that shortens the remaining walk, not a usage
-target or a growing pile of repeated reports.
+The first frozen packets are being compared while the second round proceeds.
+Customer source changed materially since its earlier report. The parent checked
+52 Pine source identities against the previous paired audit and found them
+unchanged, so the new Pine lane emphasizes the official semantic contract and
+external comparison evidence instead of repeating that audit. The storage lane
+derives requirements before seeing the pending design. These assignments grant no
+implementation or cleanup authority. The useful result is evidence that shortens
+the remaining walk, not a usage target or a growing pile of repeated reports.
 
 Each completed logical research packet receives review, a detailed changelog entry,
 an explicit scoped diff, one atomic commit and its own push. The parent records
