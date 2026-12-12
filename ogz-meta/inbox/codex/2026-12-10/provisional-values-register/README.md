@@ -296,6 +296,15 @@ unsupported presentation behavior, not recommended defaults. Advisory pooled
 sample thresholds are not statistical acceptance guarantees. Use the linked exact
 owner/value inventory when those mechanisms are repaired or later calibrated.
 
+The [December 12 Pine control inventory](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics/COVERAGE.md)
+records existing internal constants: 500 retained bars, a 1,000-iteration while
+limit, bridge confidence 0.75, quantity/sizing fallback 1 and internal equity
+10,000. It also records the native comparator's direction-only default and
+numeric comparison tolerances. These are inspected implementation values, not
+customer-approved trading numbers, calibrated probabilities or an actual account
+balance. Their effects and missing customer/configuration surfaces remain explicit;
+research does not authorize moving them into a new configuration owner.
+
 ## Replacement history
 
 No provisional value has been replaced by this change. Add dated, owner-specific

@@ -508,6 +508,24 @@ subsequent entries identify their own dated verification and activation evidence
   run was performed. Actual providers, current banks, ingress and runtime remain
   unverified. A displayed explanation is not yet an auditable executed-trade join.
 
+### OBS-020 — What does Pine support, and what does its parity result prove?
+
+- **Answer available:** Current source exposes admission refusals, named unavailable
+  results and local comparison counts. The [versioned semantic matrix and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics/PARENT-REVIEW.md)
+  distinguish implemented features, host restrictions, semantic differences and
+  missing external evidence across 34 contracts.
+- **Path and inspection:** Local importer -> scanner/generated runtime -> parser,
+  history/TA and strategy bridge -> parity harness or native comparator. Inspect
+  original source/version, host context, unavailable records, action count and
+  comparison fields. Native SmartMoneySweep and direct dashboard PineTALib calls
+  are separate consumers.
+- **Evidence and limit:** December 12 source/official-document research, compared
+  after freeze with the earlier paired investigation. The current match flag uses
+  sets of bar index/direction; it does not certify timestamps, multiplicity,
+  quantities, order types, closes or simulated fills. A proposed external protocol
+  specifies those observations. No new execution, TradingView export, customer
+  browser, live integration or full-language/percentage compatibility is proved.
+
 ## Remaining inventory as the walk proceeds
 
 Trey's December 12 requirement is to retain and display the complete sanitized

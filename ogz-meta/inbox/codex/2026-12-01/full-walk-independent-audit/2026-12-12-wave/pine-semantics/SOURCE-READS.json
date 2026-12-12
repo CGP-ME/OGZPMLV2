@@ -1,0 +1,469 @@
+{
+  "startedAtHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "branch": "codex/archive-legacy-env",
+  "scope": "Independent Pine semantic/external parity research; no execution yet",
+  "reads": [
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "lineCount": 153,
+      "ranges": [
+        [
+          1,
+          153
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "lineCount": 174,
+      "ranges": [
+        [
+          1,
+          174
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "lineCount": 73,
+      "ranges": [
+        [
+          1,
+          73
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "lineCount": 239,
+      "ranges": [
+        [
+          1,
+          239
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1,
+          260
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          255,
+          530
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "lineCount": 739,
+      "ranges": [
+        [
+          1,
+          250
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          531,
+          820
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "lineCount": 739,
+      "ranges": [
+        [
+          251,
+          500
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          821,
+          1090
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "lineCount": 739,
+      "ranges": [
+        [
+          501,
+          739
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "lineCount": 739,
+      "ranges": [
+        [
+          666,
+          739
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1091,
+          1345
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1346,
+          1630
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1631,
+          1870
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1871,
+          2026
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "lineCount": 76,
+      "ranges": [
+        [
+          1,
+          76
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "lineCount": 77,
+      "ranges": [
+        [
+          1,
+          77
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "lineCount": 257,
+      "ranges": [
+        [
+          1,
+          257
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "lineCount": 378,
+      "ranges": [
+        [
+          1,
+          180
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "lineCount": 378,
+      "ranges": [
+        [
+          181,
+          378
+        ]
+      ]
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "lineCount": 256,
+      "ranges": [
+        [
+          1,
+          220
+        ]
+      ]
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "lineCount": 256,
+      "ranges": [
+        [
+          221,
+          256
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics/ASSIGNMENT.md",
+      "sha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "lineCount": 37,
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "sha256": "4d6736ab865cfd4f2d138aba77569ede2e3aeb096341ef0f35244ec6c95eae9d",
+      "lineCount": 137,
+      "ranges": [
+        [
+          1,
+          137
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "lineCount": 730,
+      "ranges": [
+        [
+          1,
+          42
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "lineCount": 730,
+      "ranges": [
+        [
+          694,
+          730
+        ]
+      ]
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "lineCount": 2393,
+      "ranges": [
+        [
+          430,
+          496
+        ]
+      ]
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "lineCount": 518,
+      "ranges": [
+        [
+          72,
+          158
+        ]
+      ]
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "lineCount": 518,
+      "ranges": [
+        [
+          239,
+          310
+        ]
+      ]
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          40,
+          56
+        ]
+      ]
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          1888,
+          1918
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          67,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          255,
+          326
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          871,
+          982
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1068,
+          1091
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          645,
+          711
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "lineCount": 174,
+      "ranges": [
+        [
+          1,
+          174
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          712,
+          820
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1012,
+          1063
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "lineCount": 153,
+      "ranges": [
+        [
+          82,
+          153
+        ]
+      ]
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "lineCount": 73,
+      "ranges": [
+        [
+          1,
+          73
+        ]
+      ]
+    }
+  ]
+}

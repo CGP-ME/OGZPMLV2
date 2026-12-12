@@ -1,0 +1,401 @@
+{
+  "recordedAtUtc": "2026-12-12T12:46:06.091506+00:00",
+  "branch": "codex/archive-legacy-env",
+  "laneStartHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "waveStartHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "observedHead": "68cdbc97f743bdf602078f1eb89c417ddcff2862",
+  "statusCommand": "git status --short --branch --untracked-files=no",
+  "trackedStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "sourceFiles": [
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "lineCount": 153,
+      "ranges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "readLines": 153,
+      "fullRead": true,
+      "currentSha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "stillMatches": true,
+      "headSha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "lineCount": 174,
+      "ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "readLines": 174,
+      "fullRead": true,
+      "currentSha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "stillMatches": true,
+      "headSha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "lineCount": 73,
+      "ranges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "readLines": 73,
+      "fullRead": true,
+      "currentSha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "stillMatches": true,
+      "headSha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "lineCount": 239,
+      "ranges": [
+        [
+          1,
+          239
+        ]
+      ],
+      "readLines": 239,
+      "fullRead": true,
+      "currentSha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "stillMatches": true,
+      "headSha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "lineCount": 2026,
+      "ranges": [
+        [
+          1,
+          2026
+        ]
+      ],
+      "readLines": 2026,
+      "fullRead": true,
+      "currentSha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "stillMatches": true,
+      "headSha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "lineCount": 739,
+      "ranges": [
+        [
+          1,
+          739
+        ]
+      ],
+      "readLines": 739,
+      "fullRead": true,
+      "currentSha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "stillMatches": true,
+      "headSha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "lineCount": 76,
+      "ranges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "readLines": 76,
+      "fullRead": true,
+      "currentSha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "stillMatches": true,
+      "headSha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "lineCount": 77,
+      "ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "readLines": 77,
+      "fullRead": true,
+      "currentSha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "stillMatches": true,
+      "headSha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "lineCount": 257,
+      "ranges": [
+        [
+          1,
+          257
+        ]
+      ],
+      "readLines": 257,
+      "fullRead": true,
+      "currentSha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "stillMatches": true,
+      "headSha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "lineCount": 378,
+      "ranges": [
+        [
+          1,
+          378
+        ]
+      ],
+      "readLines": 378,
+      "fullRead": true,
+      "currentSha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "stillMatches": true,
+      "headSha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "lineCount": 256,
+      "ranges": [
+        [
+          1,
+          256
+        ]
+      ],
+      "readLines": 256,
+      "fullRead": true,
+      "currentSha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "stillMatches": true,
+      "headSha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics/ASSIGNMENT.md",
+      "sha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "lineCount": 37,
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "readLines": 37,
+      "fullRead": true,
+      "currentSha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "stillMatches": true,
+      "headSha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "sha256": "4d6736ab865cfd4f2d138aba77569ede2e3aeb096341ef0f35244ec6c95eae9d",
+      "lineCount": 137,
+      "ranges": [
+        [
+          1,
+          137
+        ]
+      ],
+      "readLines": 137,
+      "fullRead": true,
+      "currentSha256": "c6a4654d5454c9070178dd1d8951c551acbaac03dc667d8ad155aa2406cea8e7",
+      "stillMatches": false,
+      "headSha256": "c6a4654d5454c9070178dd1d8951c551acbaac03dc667d8ad155aa2406cea8e7",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "lineCount": 730,
+      "ranges": [
+        [
+          1,
+          42
+        ],
+        [
+          694,
+          730
+        ]
+      ],
+      "readLines": 79,
+      "fullRead": false,
+      "currentSha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "stillMatches": true,
+      "headSha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "lineCount": 2393,
+      "ranges": [
+        [
+          430,
+          496
+        ]
+      ],
+      "readLines": 67,
+      "fullRead": false,
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "stillMatches": true,
+      "headSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "workingBytesMatchHead": false
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "lineCount": 518,
+      "ranges": [
+        [
+          72,
+          158
+        ],
+        [
+          239,
+          310
+        ]
+      ],
+      "readLines": 159,
+      "fullRead": false,
+      "currentSha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "stillMatches": true,
+      "headSha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "workingBytesMatchHead": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          40,
+          56
+        ],
+        [
+          1888,
+          1918
+        ]
+      ],
+      "readLines": 48,
+      "fullRead": false,
+      "currentSha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "stillMatches": true,
+      "headSha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "workingBytesMatchHead": true
+    }
+  ],
+  "inheritedPreservation": [
+    {
+      "path": "CHANGELOG.md",
+      "baselineSha256": "f2abb38fcdc33a455153e22b49b5a53652cdc6fa7aa0a446699a965bb05b78ff",
+      "currentSha256": "1172f6dd68237bd7acc325c5247a4305b5e85615fc4a7bc770b388f77327c5cf",
+      "matchesWaveBaseline": false,
+      "ownership": "parent changelog; this researcher did not edit"
+    },
+    {
+      "path": "config/settings.json",
+      "baselineSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "currentSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baselineSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "currentSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "core/StateManager.js",
+      "baselineSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "currentSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baselineSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "currentSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baselineSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baselineSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baselineSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baselineSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baselineSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesWaveBaseline": true,
+      "ownership": "inherited; this researcher did not edit"
+    }
+  ],
+  "readCoverage": {
+    "distinctFiles": 17,
+    "uniqueLines": 4975,
+    "fullFiles": 13
+  },
+  "scope": {
+    "executedDiagnostics": 0,
+    "externalTradingViewRuns": 0,
+    "productionWrites": 0,
+    "gitMutations": 0,
+    "writesRestrictedTo": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics"
+  },
+  "readCorrections": [
+    "Combined read output truncated parser range501-739 after665;666-739 was reread separately.",
+    "Truncated v5 operators retrieval was replaced by a separate complete relevant excerpt."
+  ],
+  "sourceManifestLimit": "Hashes and ranges record source identity and coverage, not full source contents."
+}

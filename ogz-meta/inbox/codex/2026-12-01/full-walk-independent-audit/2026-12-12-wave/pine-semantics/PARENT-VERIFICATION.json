@@ -1,0 +1,235 @@
+{
+  "verifiedAtUtc": "2026-12-12T12:51:22.368046+00:00",
+  "headAtVerification": "68cdbc97f743bdf602078f1eb89c417ddcff2862",
+  "freezeSha256": "ef2352f0cd18cc844d0f83ba0433b2940c421013ce2aa53452d780757e6ca527",
+  "artifacts": [
+    {
+      "path": "ASSIGNMENT.md",
+      "sha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "matches": true
+    },
+    {
+      "path": "COVERAGE.md",
+      "sha256": "8ab5528068e1cc62ec0af949f1242c30b79c1e3d7ffd083e73277c35bb0ddc2b",
+      "matches": true
+    },
+    {
+      "path": "EXTERNAL-PROTOCOL.md",
+      "sha256": "79edab5114be21e16e52a3ebc221a77206d35f6fec46f963e0c080433c76955a",
+      "matches": true
+    },
+    {
+      "path": "MANIFEST.json",
+      "sha256": "a79a998be8b2f366a18405bd3b0c84eae111cf6eb91acf1ea19dbe34e98306ca",
+      "matches": true
+    },
+    {
+      "path": "PRIMARY-SOURCES.md",
+      "sha256": "2e195b23c1b5d590505c678d55da42d771be901e398f233a709da7b23fa0f6c4",
+      "matches": true
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "be054d24d8e8d7130f3eadadf473b4f1e8bc36f10bd48115d5209aa6bd3557ce",
+      "matches": true
+    },
+    {
+      "path": "SEMANTIC-MATRIX.md",
+      "sha256": "14211496ad4d070b516c5ffe6ab3a08dade3e71951d014b94f28d552f4ce7165",
+      "matches": true
+    },
+    {
+      "path": "SOURCE-READS.json",
+      "sha256": "bbeef645efa8a1891d044c4813475359aabceba36d3af8e23b755251e466d825",
+      "matches": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/pine-semantics/ASSIGNMENT.md",
+      "sha256": "7fe637d826d1c7f9a032bc66a8b24f8cc8bdb89248df474dbae4d0cea7b9fab2",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "sha256": "c6a4654d5454c9070178dd1d8951c551acbaac03dc667d8ad155aa2406cea8e7",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": false
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "matchesFreezeCheck": true,
+      "matchesReadVersion": true
+    }
+  ],
+  "inheritedChecks": [
+    {
+      "path": "config/settings.json",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "matchesBaseline": true
+    }
+  ],
+  "parentSourceReads": {
+    "pine-transpiler/core/PineRuntime.js": [
+      [
+        760,
+        780
+      ],
+      [
+        866,
+        902
+      ],
+      [
+        1028,
+        1051
+      ],
+      [
+        1268,
+        1287
+      ]
+    ],
+    "pine-transpiler/core/PineParityHarness.js": [
+      [
+        136,
+        153
+      ],
+      [
+        171,
+        219
+      ]
+    ],
+    "pine-transpiler/core/PineStrategyBridge.js": [
+      [
+        1,
+        69
+      ],
+      [
+        122,
+        173
+      ]
+    ]
+  },
+  "primarySourceChecks": [
+    "https://www.tradingview.com/pine-script-docs/migration-guides/to-pine-version-6/",
+    "https://www.tradingview.com/pine-script-docs/v5/concepts/timeframes/"
+  ],
+  "comparison": "Prior paired Pine investigation compared only after independent freeze. No external TradingView run or new diagnosis execution. Parent did not repeat every source read.",
+  "runtimeAction": "none"
+}
