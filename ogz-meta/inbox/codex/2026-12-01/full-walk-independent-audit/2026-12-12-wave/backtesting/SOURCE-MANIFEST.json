@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_backtesting_source_read_manifest",
+  "researcher": "/root/astra_research_c",
+  "date": "2026-12-12",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "startingHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "freezeHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "hashCheckTimeUtc": "2026-12-12 12:24:55 UTC",
+  "scope": "Technical research body reads and required technical guides. Alignment coverage was separately reported and parent-verified; this is not a duplicate alignment packet.",
+  "rangeConvention": "Inclusive one-based lines of readVersionSha256. Hashing the complete file does not imply reading its complete body. Segmented reads were merged; repeated overlap counted once. Truncated technical read ranges used in this manifest were retrieved.",
+  "independence": "No previous technical research/repair report or peer finding opened before freeze. Governing guides/source comments exposed historical claims; all findings were independently checked against source.",
+  "counts": {
+    "files": 41,
+    "completeBodies": 24,
+    "selectedRangeBodies": 17,
+    "numberedLinesRead": 15216
+  },
+  "sourceDrift": "Only parent-owned wave README differs from its read version: read 114 lines at d5c5acd2..., current 124 lines at cc6e67a3.... New content intentionally not opened before independent freeze. All other listed hashes match.",
+  "nonBodyCoverage": "Bounded symbol/registration searches were used as routing and limited negative evidence. They are not counted as full reads. Private data, prior reports, cognition-history and copied source archives were not scanned.",
+  "files": [
+    {
+      "path": "backtest.ps1",
+      "totalLines": 107,
+      "readRanges": [
+        [
+          1,
+          107
+        ]
+      ],
+      "bodyLinesRead": 107,
+      "bodyCoverage": "complete",
+      "freezeSha256": "1066587f90ea5720c9858a9f2ed3929c389a4bbfefb0f9274e45d58d9dc8c6bf",
+      "freezeTotalLines": 107,
+      "freezeBytes": 4765,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "1066587f90ea5720c9858a9f2ed3929c389a4bbfefb0f9274e45d58d9dc8c6bf"
+    },
+    {
+      "path": "backtest.sh",
+      "totalLines": 121,
+      "readRanges": [
+        [
+          1,
+          121
+        ]
+      ],
+      "bodyLinesRead": 121,
+      "bodyCoverage": "complete",
+      "freezeSha256": "3b4861783aaecef5fcf3245eb403112d1b8108c867d71cbb810359664f1da369",
+      "freezeTotalLines": 121,
+      "freezeBytes": 4297,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "3b4861783aaecef5fcf3245eb403112d1b8108c867d71cbb810359664f1da369"
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "totalLines": 798,
+      "readRanges": [
+        [
+          1,
+          680
+        ],
+        [
+          770,
+          798
+        ]
+      ],
+      "bodyLinesRead": 709,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "freezeTotalLines": 798,
+      "freezeBytes": 21974,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+    },
+    {
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "totalLines": 386,
+      "readRanges": [
+        [
+          1,
+          386
+        ]
+      ],
+      "bodyLinesRead": 386,
+      "bodyCoverage": "complete",
+      "freezeSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "freezeTotalLines": 386,
+      "freezeBytes": 13353,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199"
+    },
+    {
+      "path": "backtester/README.md",
+      "totalLines": 541,
+      "readRanges": [
+        [
+          1,
+          541
+        ]
+      ],
+      "bodyLinesRead": 541,
+      "bodyCoverage": "complete",
+      "freezeSha256": "fa9a97ec38b663c4287612b6637457b9a6d0372a3cdde5a7bc08a349bd2c9aee",
+      "freezeTotalLines": 541,
+      "freezeBytes": 45916,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "fa9a97ec38b663c4287612b6637457b9a6d0372a3cdde5a7bc08a349bd2c9aee"
+    },
+    {
+      "path": "config/internals.json",
+      "totalLines": 2943,
+      "readRanges": [
+        [
+          43,
+          64
+        ],
+        [
+          2470,
+          2536
+        ]
+      ],
+      "bodyLinesRead": 89,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "freezeTotalLines": 2943,
+      "freezeBytes": 103910,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+    },
+    {
+      "path": "config/settings.json",
+      "totalLines": 4185,
+      "readRanges": [
+        [
+          1011,
+          1613
+        ],
+        [
+          3824,
+          3864
+        ],
+        [
+          4078,
+          4096
+        ]
+      ],
+      "bodyLinesRead": 663,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "freezeTotalLines": 4185,
+      "freezeBytes": 143522,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "totalLines": 814,
+      "readRanges": [
+        [
+          1,
+          814
+        ]
+      ],
+      "bodyLinesRead": 814,
+      "bodyCoverage": "complete",
+      "freezeSha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "freezeTotalLines": 814,
+      "freezeBytes": 35579,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "totalLines": 864,
+      "readRanges": [
+        [
+          1,
+          864
+        ]
+      ],
+      "bodyLinesRead": 864,
+      "bodyCoverage": "complete",
+      "freezeSha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "freezeTotalLines": 864,
+      "freezeBytes": 47856,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61"
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "totalLines": 129,
+      "readRanges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "bodyLinesRead": 129,
+      "bodyCoverage": "complete",
+      "freezeSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "freezeTotalLines": 129,
+      "freezeBytes": 4709,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "totalLines": 548,
+      "readRanges": [
+        [
+          141,
+          169
+        ],
+        [
+          376,
+          417
+        ]
+      ],
+      "bodyLinesRead": 71,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "freezeTotalLines": 548,
+      "freezeBytes": 19685,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "totalLines": 5890,
+      "readRanges": [
+        [
+          3529,
+          3595
+        ],
+        [
+          3832,
+          3880
+        ],
+        [
+          4750,
+          4863
+        ],
+        [
+          5380,
+          5475
+        ]
+      ],
+      "bodyLinesRead": 326,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "freezeTotalLines": 5890,
+      "freezeBytes": 271230,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "totalLines": 32,
+      "readRanges": [
+        [
+          1,
+          32
+        ]
+      ],
+      "bodyLinesRead": 32,
+      "bodyCoverage": "complete",
+      "freezeSha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "freezeTotalLines": 32,
+      "freezeBytes": 1482,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e"
+    },
+    {
+      "path": "core/StateManager.js",
+      "totalLines": 5198,
+      "readRanges": [
+        [
+          762,
+          873
+        ],
+        [
+          4306,
+          4323
+        ],
+        [
+          4380,
+          4400
+        ]
+      ],
+      "bodyLinesRead": 151,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "freezeTotalLines": 5198,
+      "freezeBytes": 213782,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "totalLines": 2980,
+      "readRanges": [
+        [
+          527,
+          556
+        ],
+        [
+          2196,
+          2290
+        ],
+        [
+          2661,
+          2715
+        ]
+      ],
+      "bodyLinesRead": 180,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "freezeTotalLines": 2980,
+      "freezeBytes": 133630,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "totalLines": 2317,
+      "readRanges": [
+        [
+          1010,
+          1085
+        ],
+        [
+          1120,
+          1190
+        ],
+        [
+          1625,
+          1689
+        ],
+        [
+          1860,
+          1938
+        ]
+      ],
+      "bodyLinesRead": 291,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "freezeTotalLines": 2317,
+      "freezeBytes": 102227,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "totalLines": 1159,
+      "readRanges": [
+        [
+          22,
+          123
+        ]
+      ],
+      "bodyLinesRead": 102,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "freezeTotalLines": 1159,
+      "freezeBytes": 48003,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "totalLines": 1267,
+      "readRanges": [
+        [
+          202,
+          284
+        ],
+        [
+          403,
+          453
+        ],
+        [
+          739,
+          770
+        ],
+        [
+          1015,
+          1060
+        ],
+        [
+          1124,
+          1149
+        ],
+        [
+          1190,
+          1237
+        ]
+      ],
+      "bodyLinesRead": 286,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "freezeTotalLines": 1267,
+      "freezeBytes": 51643,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "totalLines": 4758,
+      "readRanges": [
+        [
+          802,
+          865
+        ],
+        [
+          904,
+          1046
+        ],
+        [
+          1838,
+          1895
+        ]
+      ],
+      "bodyLinesRead": 265,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "freezeTotalLines": 4758,
+      "freezeBytes": 273351,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+    },
+    {
+      "path": "ogz-meta/BACKTEST-OPS.md",
+      "totalLines": 434,
+      "readRanges": [
+        [
+          1,
+          434
+        ]
+      ],
+      "bodyLinesRead": 434,
+      "bodyCoverage": "complete",
+      "freezeSha256": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a",
+      "freezeTotalLines": 434,
+      "freezeBytes": 17999,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/ASSIGNMENT.md",
+      "totalLines": 42,
+      "readRanges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "bodyLinesRead": 42,
+      "bodyCoverage": "complete",
+      "freezeSha256": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0",
+      "freezeTotalLines": 42,
+      "freezeBytes": 2970,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "totalLines": 114,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "bodyLinesRead": 114,
+      "bodyCoverage": "complete",
+      "freezeSha256": "cc6e67a3250979e2898f1d9114b77be574a156bc7f12dde49a47005333c0de68",
+      "freezeTotalLines": 124,
+      "freezeBytes": 9446,
+      "changedAfterBodyRead": true,
+      "readVersionSha256": "d5c5acd2d45f4385954daacce682aefd4844deeff621aa215d3598d886fcce49"
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "totalLines": 266,
+      "readRanges": [
+        [
+          1,
+          266
+        ]
+      ],
+      "bodyLinesRead": 266,
+      "bodyCoverage": "complete",
+      "freezeSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "freezeTotalLines": 266,
+      "freezeBytes": 27171,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf"
+    },
+    {
+      "path": "public/command-center.html",
+      "totalLines": 1049,
+      "readRanges": [
+        [
+          1,
+          1049
+        ]
+      ],
+      "bodyLinesRead": 1049,
+      "bodyCoverage": "complete",
+      "freezeSha256": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+      "freezeTotalLines": 1049,
+      "freezeBytes": 62454,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc"
+    },
+    {
+      "path": "public/js/position-results.js",
+      "totalLines": 74,
+      "readRanges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "bodyLinesRead": 74,
+      "bodyCoverage": "complete",
+      "freezeSha256": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+      "freezeTotalLines": 74,
+      "freezeBytes": 3723,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "totalLines": 4019,
+      "readRanges": [
+        [
+          1086,
+          1127
+        ],
+        [
+          1180,
+          1237
+        ],
+        [
+          1240,
+          1481
+        ],
+        [
+          3276,
+          3320
+        ],
+        [
+          3603,
+          3628
+        ]
+      ],
+      "bodyLinesRead": 413,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "freezeTotalLines": 4019,
+      "freezeBytes": 189919,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "totalLines": 140,
+      "readRanges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "bodyLinesRead": 140,
+      "bodyCoverage": "complete",
+      "freezeSha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "freezeTotalLines": 140,
+      "freezeBytes": 4488,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "totalLines": 114,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "bodyLinesRead": 114,
+      "bodyCoverage": "complete",
+      "freezeSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "freezeTotalLines": 114,
+      "freezeBytes": 6207,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "totalLines": 1589,
+      "readRanges": [
+        [
+          1,
+          1589
+        ]
+      ],
+      "bodyLinesRead": 1589,
+      "bodyCoverage": "complete",
+      "freezeSha256": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c",
+      "freezeTotalLines": 1589,
+      "freezeBytes": 101258,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "totalLines": 240,
+      "readRanges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "bodyLinesRead": 240,
+      "bodyCoverage": "complete",
+      "freezeSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "freezeTotalLines": 240,
+      "freezeBytes": 10136,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "totalLines": 729,
+      "readRanges": [
+        [
+          1,
+          170
+        ],
+        [
+          297,
+          448
+        ],
+        [
+          510,
+          638
+        ],
+        [
+          678,
+          729
+        ]
+      ],
+      "bodyLinesRead": 503,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "564c00fb771123d97b43143fc56456e1950ba72ffffeda0751c543a0f4f785ae",
+      "freezeTotalLines": 729,
+      "freezeBytes": 35243,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "564c00fb771123d97b43143fc56456e1950ba72ffffeda0751c543a0f4f785ae"
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "totalLines": 50,
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "bodyLinesRead": 50,
+      "bodyCoverage": "complete",
+      "freezeSha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "freezeTotalLines": 50,
+      "freezeBytes": 1456,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283"
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "totalLines": 785,
+      "readRanges": [
+        [
+          1,
+          360
+        ],
+        [
+          574,
+          785
+        ]
+      ],
+      "bodyLinesRead": 572,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "freezeTotalLines": 785,
+      "freezeBytes": 40098,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "totalLines": 414,
+      "readRanges": [
+        [
+          198,
+          361
+        ]
+      ],
+      "bodyLinesRead": 164,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "freezeTotalLines": 414,
+      "freezeBytes": 14746,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56"
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "totalLines": 15,
+      "readRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "bodyLinesRead": 15,
+      "bodyCoverage": "complete",
+      "freezeSha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "freezeTotalLines": 15,
+      "freezeBytes": 325,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "totalLines": 1368,
+      "readRanges": [
+        [
+          1,
+          1368
+        ]
+      ],
+      "bodyLinesRead": 1368,
+      "bodyCoverage": "complete",
+      "freezeSha256": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "freezeTotalLines": 1368,
+      "freezeBytes": 61913,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "totalLines": 879,
+      "readRanges": [
+        [
+          1,
+          879
+        ]
+      ],
+      "bodyLinesRead": 879,
+      "bodyCoverage": "complete",
+      "freezeSha256": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5",
+      "freezeTotalLines": 879,
+      "freezeBytes": 36836,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "totalLines": 186,
+      "readRanges": [
+        [
+          1,
+          186
+        ]
+      ],
+      "bodyLinesRead": 186,
+      "bodyCoverage": "complete",
+      "freezeSha256": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167",
+      "freezeTotalLines": 186,
+      "freezeBytes": 5739,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "totalLines": 601,
+      "readRanges": [
+        [
+          1,
+          178
+        ],
+        [
+          201,
+          446
+        ],
+        [
+          454,
+          524
+        ]
+      ],
+      "bodyLinesRead": 495,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "bb0505da5bd9767ccce0cb5632d7f657829080121976c1b4247c856797d4a5ec",
+      "freezeTotalLines": 601,
+      "freezeBytes": 22531,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "bb0505da5bd9767ccce0cb5632d7f657829080121976c1b4247c856797d4a5ec"
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "totalLines": 39,
+      "readRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "bodyLinesRead": 39,
+      "bodyCoverage": "complete",
+      "freezeSha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "freezeTotalLines": 39,
+      "freezeBytes": 1239,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "totalLines": 1209,
+      "readRanges": [
+        [
+          622,
+          684
+        ],
+        [
+          768,
+          827
+        ],
+        [
+          894,
+          1113
+        ]
+      ],
+      "bodyLinesRead": 343,
+      "bodyCoverage": "selected_ranges",
+      "freezeSha256": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a",
+      "freezeTotalLines": 1209,
+      "freezeBytes": 42516,
+      "changedAfterBodyRead": false,
+      "readVersionSha256": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a"
+    }
+  ]
+}

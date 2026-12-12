@@ -1,0 +1,200 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{
+  "diagnostic": "command_center_import_functions",
+  "source": "public/command-center.html",
+  "source_sha256": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+  "scope": "Actual parse and metrics functions in VM; DOM event never fired; no browser, network, storage or trading runner",
+  "registeredEvents": [
+    "DOMContentLoaded"
+  ],
+  "observations": [
+    {
+      "case": "numeric_profit_control",
+      "input": "date,profit\n2026-01-01,10.5\n",
+      "format": "generic",
+      "source": "Imported Strategy",
+      "summary": {
+        "strategyName": "Imported",
+        "startDate": "2026-01-01",
+        "endDate": "2026-01-01",
+        "startBalance": 10000,
+        "finalBalance": 10010.5,
+        "netPnL": 10.5,
+        "netPnLPct": 0.105,
+        "totalTrades": 1,
+        "winners": 1,
+        "losers": 0,
+        "breakeven": 0,
+        "winRate": 100,
+        "profitFactor": "unbounded",
+        "avgWin": 10.5,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 0,
+        "winningStreak": 1,
+        "totalFees": 0
+      },
+      "trades": [
+        {
+          "id": 1,
+          "date": "2026-01-01",
+          "direction": "long",
+          "entry": 0,
+          "exit": 0,
+          "pnl": 10.5,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "Imported",
+          "confidence": 0,
+          "exitReason": "unknown",
+          "balance": 10010.5,
+          "holdMins": 0
+        }
+      ],
+      "formattedNetPnl": "+$10.50"
+    },
+    {
+      "case": "percent_return",
+      "input": "date,return\n2026-01-01,5%\n",
+      "format": "generic",
+      "source": "Imported Strategy",
+      "summary": {
+        "strategyName": "Imported",
+        "startDate": "2026-01-01",
+        "endDate": "2026-01-01",
+        "startBalance": 10000,
+        "finalBalance": 10000,
+        "netPnL": 0,
+        "netPnLPct": 0,
+        "totalTrades": 1,
+        "winners": 0,
+        "losers": 0,
+        "breakeven": 1,
+        "winRate": 0,
+        "profitFactor": null,
+        "avgWin": 0,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 0,
+        "winningStreak": 0,
+        "totalFees": 0
+      },
+      "trades": [
+        {
+          "id": 1,
+          "date": "2026-01-01",
+          "direction": "long",
+          "entry": 0,
+          "exit": 0,
+          "pnl": 0,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "Imported",
+          "confidence": 0,
+          "exitReason": "unknown",
+          "balance": 10000,
+          "holdMins": 0
+        }
+      ],
+      "formattedNetPnl": "+$0.00"
+    },
+    {
+      "case": "malformed_profit",
+      "input": "date,profit\n2026-01-01,not-a-number\n",
+      "format": "generic",
+      "source": "Imported Strategy",
+      "summary": {
+        "strategyName": "Imported",
+        "startDate": "2026-01-01",
+        "endDate": "2026-01-01",
+        "startBalance": 10000,
+        "finalBalance": 10000,
+        "netPnL": 0,
+        "netPnLPct": 0,
+        "totalTrades": 1,
+        "winners": 0,
+        "losers": 0,
+        "breakeven": 1,
+        "winRate": 0,
+        "profitFactor": null,
+        "avgWin": 0,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 0,
+        "winningStreak": 0,
+        "totalFees": 0
+      },
+      "trades": [
+        {
+          "id": 1,
+          "date": "2026-01-01",
+          "direction": "long",
+          "entry": 0,
+          "exit": 0,
+          "pnl": 0,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "Imported",
+          "confidence": 0,
+          "exitReason": "unknown",
+          "balance": 10000,
+          "holdMins": 0
+        }
+      ],
+      "formattedNetPnl": "+$0.00"
+    },
+    {
+      "case": "tradingview_no_account_or_quantity",
+      "input": "time,close,high,low,long,short,long sl,long tp,vah,val\n1700000000,100,101,99,1,0,95,110,101,99\n1700000060,110,111,99,0,0,95,110,111,99\n",
+      "format": "tradingview",
+      "source": "TradingView Signals",
+      "summary": {
+        "strategyName": "TradingView Signal",
+        "startDate": "2023-11-14",
+        "endDate": "2023-11-14",
+        "startBalance": 10000,
+        "finalBalance": 10010,
+        "netPnL": 10,
+        "netPnLPct": 0.1,
+        "totalTrades": 1,
+        "winners": 1,
+        "losers": 0,
+        "breakeven": 0,
+        "winRate": 100,
+        "profitFactor": "unbounded",
+        "avgWin": 10,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 0,
+        "winningStreak": 1,
+        "totalFees": 0
+      },
+      "trades": [
+        {
+          "id": 1,
+          "date": "2023-11-14",
+          "direction": "long",
+          "entry": 100,
+          "exit": 110,
+          "pnl": 10,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "TradingView Signal",
+          "confidence": 75,
+          "exitReason": "take_profit",
+          "balance": 10010,
+          "holdMins": 0,
+          "sl": 95,
+          "tp": 110
+        }
+      ],
+      "formattedNetPnl": "+$10.00"
+    },
+    {
+      "case": "raw_ohlc_rejection_control",
+      "input": "time,open,high,low,close,volume\n1700000000,100,101,99,100,5\n",
+      "format": "unsupported",
+      "importError": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results."
+    }
+  ]
+}

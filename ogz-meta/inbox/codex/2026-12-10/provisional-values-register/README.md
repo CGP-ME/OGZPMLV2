@@ -286,6 +286,16 @@ optional exit controls, maturity labels and TRAI settings, with exact owner and
 customer-descriptor limits. Dormant values are not active decision controls.
 No bank, setting, calibration status or trading policy changed in this research.
 
+The [December 12 backtesting inventory](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/INVENTORY.md)
+records the existing explicit fee profiles, slippage, tuning-profile controls,
+entry/exit variant owners, campaign reserve and result-analysis assumptions. No
+fee or trading value was selected or changed. A zero-commission profile still
+contains price slippage; an explicitly selected crypto placeholder is not a broker
+fee claim. Generic-import capital/confidence/fee assumptions are reported as
+unsupported presentation behavior, not recommended defaults. Advisory pooled
+sample thresholds are not statistical acceptance guarantees. Use the linked exact
+owner/value inventory when those mechanisms are repaired or later calibrated.
+
 ## Replacement history
 
 No provisional value has been replaced by this change. Add dated, owner-specific

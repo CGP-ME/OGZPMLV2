@@ -325,6 +325,16 @@ subsequent entries identify their own dated verification and activation evidence
   in the linked evidence. Supplied history, genuinely withheld data, adequate
   warmup, large-run capacity and profitability require their own proof. Separate
   per-ticker accounts do not simulate a shared-capital portfolio.
+- **December 12 research qualification:** [Frozen backtesting investigation and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/PARENT-REVIEW.md)
+  confirm the canonical shared-code path while finding an earlier Python admission
+  step can discard contradictory outer-file identity. Actual isolated page functions
+  also show unsupported defaults/coercions in generic and TradingView import branches;
+  these are separate from the repaired native OGZ CSV parser. Source checks identify
+  parallel CLI failure-status propagation, realized-only drawdown sampling and pooled
+  trial-count limitations. A balanced final account does not establish intratrade
+  marked-equity risk or independent statistical evidence. This wave did not run a
+  full replay, multi-year campaign or customer browser and does not supersede valid
+  existing completed-position/fee receipts. No runtime activation occurred.
 
 ### OBS-013 — Did the backend explanation actually reach the dashboard?
 

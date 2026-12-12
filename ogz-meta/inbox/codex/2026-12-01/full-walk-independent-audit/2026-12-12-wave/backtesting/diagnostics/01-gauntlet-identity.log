@@ -1,0 +1,90 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{
+  "diagnostic": "gauntlet_wrapper_identity_admission",
+  "source": "tools/backtest-matrix.py",
+  "source_sha256": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c",
+  "scope": "Python admission only; no trading worker or price effects exercised",
+  "temporary_files_removed": true,
+  "observations": [
+    {
+      "case": "matching_outer",
+      "input_outer_identity": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "provider": "alpaca"
+      },
+      "input_metadata": null,
+      "declared_identity": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "provider": "alpaca"
+      },
+      "admission": "accepted",
+      "forwarded_metadata": {},
+      "forwarded_candles": [
+        {
+          "timestamp": 1700000000000,
+          "open": 100,
+          "high": 101,
+          "low": 99,
+          "close": 100,
+          "volume": 5
+        }
+      ],
+      "receipt_has_input_hash": true
+    },
+    {
+      "case": "conflicting_outer",
+      "input_outer_identity": {
+        "symbol": "NVDA",
+        "timeframe": "1h",
+        "provider": "kraken"
+      },
+      "input_metadata": null,
+      "declared_identity": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "provider": "alpaca"
+      },
+      "admission": "accepted",
+      "forwarded_metadata": {},
+      "forwarded_candles": [
+        {
+          "timestamp": 1700000000000,
+          "open": 100,
+          "high": 101,
+          "low": 99,
+          "close": 100,
+          "volume": 5
+        }
+      ],
+      "receipt_has_input_hash": true
+    },
+    {
+      "case": "conflicting_metadata_control",
+      "input_outer_identity": {
+        "symbol": null,
+        "timeframe": null,
+        "provider": null
+      },
+      "input_metadata": {
+        "symbol": "NVDA",
+        "timeframe": "1h",
+        "provider": "kraken"
+      },
+      "declared_identity": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "provider": "alpaca"
+      },
+      "admission": "rejected",
+      "failure": {
+        "status": "failed",
+        "failure": "data_failed",
+        "stage": "data",
+        "detail": "/tmp/gauntlet-identity-fixture-eh35159j/conflicting_metadata_control.json metadata.symbol conflicts with the stream declaration",
+        "report": null
+      }
+    }
+  ]
+}

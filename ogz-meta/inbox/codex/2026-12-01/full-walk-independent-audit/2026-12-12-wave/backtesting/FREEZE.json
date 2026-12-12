@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_research_freeze",
+  "researcher": "/root/astra_research_c",
+  "model": "gpt-6-astra",
+  "reasoningEffort": "max",
+  "frozenAtUtc": "2026-12-12 12:26:03 UTC",
+  "scope": "Backtesting, Matrix, historical gauntlet and result truth; before peer/historical technical comparison.",
+  "branch": "codex/archive-legacy-env",
+  "startingHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "freezeHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "independence": {
+    "priorTechnicalReportsRead": false,
+    "peerFindingsRead": false,
+    "governingHistoricalClaimsExposed": true,
+    "qualification": "Current operating guides and source comments exposed historical claims; findings were independently verified against current source. Parent-owned wave README advanced after reading; new content was not reopened before freeze."
+  },
+  "sourceCoverage": {
+    "files": 41,
+    "completeBodies": 24,
+    "selectedRangeBodies": 17,
+    "numberedLinesRead": 15216
+  },
+  "sourceManifest": "SOURCE-MANIFEST.json",
+  "sourceDrift": "Only parent-owned wave README differs from its read version: read 114 lines at d5c5acd2..., current 124 lines at cc6e67a3.... New content intentionally not opened before independent freeze. All other listed hashes match.",
+  "inheritedTrackedDirtyFiles": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "preservation": "Same tracked dirty identities at final check. Researcher wrote only this assigned backtesting directory, preserving all inherited files. Listed read source bytes were rehashed; this is not a claim of an independent full-body comparison of every unread inherited file.",
+  "diagnostics": {
+    "attempts": "diagnostics/ATTEMPTS.json",
+    "authorizedProcesses": 2,
+    "successfulAuthorizedProcesses": 2,
+    "syntheticObservations": 8,
+    "rejectedCommandEntryAttempts": 1,
+    "rejectedEntryExitCode": 2,
+    "allProcessesExited": true,
+    "temporarySnapshotsRemainingAtPostRunCheck": [],
+    "outputCapture": "Complete combined tool-returned stdout/stderr; first successful log transcribed from returned output, other attempt outputs saved directly. No separate stdout/stderr tagging available.",
+    "proofLimits": "Python admission only and actual page functions in Node VM. No trading replay, browser session, network/storage flow or production behavior was exercised."
+  },
+  "findings": [
+    {
+      "id": "BT-01",
+      "proof": "source plus isolated admission observation",
+      "summary": "Outer wrapper identity discarded before strict runner admission"
+    },
+    {
+      "id": "BT-02",
+      "proof": "source plus isolated actual page functions",
+      "summary": "Generic import coerces malformed/ambiguous financial values and invents capital"
+    },
+    {
+      "id": "BT-03",
+      "proof": "source plus isolated actual page functions",
+      "summary": "TradingView signal import uses undisclosed separate simulation assumptions"
+    },
+    {
+      "id": "BT-04",
+      "proof": "source",
+      "summary": "Parallel CLI does not propagate collected worker failures"
+    },
+    {
+      "id": "BT-05",
+      "proof": "source measurement semantics",
+      "summary": "Drawdown/equity labels use realized exit balances without open-position marks"
+    },
+    {
+      "id": "BT-06",
+      "proof": "source population semantics",
+      "summary": "Strategy Lab sample gate pools repeated historical opportunities across trials"
+    }
+  ],
+  "runtime": "Bot remains stopped by operator instruction; no PM2 operation or runtime activation performed. No production/config/state/bank/credential changes, paid/Mercury calls, dependency install, history acquisition, full replay, Git mutation or shared-document writes.",
+  "validation": {
+    "jsonArtifactsParsed": true,
+    "localMarkdownLinks": "all existing targets resolved",
+    "sourceManifestCoverageArithmetic": "consistent",
+    "artifactBytesExcludingFreeze": 121493,
+    "artifactHashes": "SHA-256 of exact current bytes; FREEZE.json excluded from its own artifact list to avoid a self-hash."
+  },
+  "artifacts": [
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "05c071a8574399eb867ff8237471b07f2ac994424576ca9e49410231b6d723f3",
+      "bytes": 17238,
+      "lines": 123,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "ASSIGNMENT.md",
+      "sha256": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0",
+      "bytes": 2970,
+      "lines": 42,
+      "owner": "parent"
+    },
+    {
+      "path": "EXPERIMENT-DESIGN.md",
+      "sha256": "82a4c256cb2e847061befa70e2a787521578bd368d3c974ef252bd82eb84d7d8",
+      "bytes": 19459,
+      "lines": 113,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "fa7d31108a2621a826d376a0e5a65fcc4ed5525cdf29c326e2544607d9b50dd1",
+      "bytes": 17300,
+      "lines": 86,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "31eb4eb273ba8fc7da61fbe36c7dc9e86211d73d872b38c5bdf5cb7fea91702e",
+      "bytes": 25552,
+      "lines": 138,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "d16c40e8e300b9ebb45c59b16eaddf68333aeeedb929cdde746318676db98150",
+      "bytes": 24296,
+      "lines": 857,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "diagnostics/01-gauntlet-identity.log",
+      "sha256": "22413eb4173afd70e3c852d1cbece48612396a8bbc0289c9afd2f1496661d4e9",
+      "bytes": 2411,
+      "lines": 90,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "diagnostics/02-rejected-command-entry.log",
+      "sha256": "07e6eea05fe5b2d8013cffc58bb46209c0f7473c2d8eaef96562ae0e01fa6a6e",
+      "bytes": 144,
+      "lines": 2,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "diagnostics/03-command-center-import.log",
+      "sha256": "41980815670804db048ca7075229df43fc9176ab4258849a20ac0c23cc8c398f",
+      "bytes": 5555,
+      "lines": 200,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "diagnostics/ATTEMPTS.json",
+      "sha256": "b68426fe06f53e0d7520d3aa738dbbef61269c0f72415539c0ddd03690b6f616",
+      "bytes": 2082,
+      "lines": 39,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "fixtures/command_center_import.cjs",
+      "sha256": "fba1a7d1b915910c549577c027d04efb555de2a233feeeea7c5ea56a4fcd39a3",
+      "bytes": 2295,
+      "lines": 37,
+      "owner": "astra_research_c"
+    },
+    {
+      "path": "fixtures/gauntlet_identity.py",
+      "sha256": "6e0f88412eab041692b5cecad0f78f1499d2b7fc6dd871c9f0bbc23c5ed07aba",
+      "bytes": 2191,
+      "lines": 44,
+      "owner": "astra_research_c"
+    }
+  ],
+  "nextBoundary": "Frozen for parent review/comparison. Parent owns shared-register/changelog updates and Git delivery. No further probe or expansion authorized by this freeze."
+}

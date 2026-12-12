@@ -12,7 +12,7 @@ still awaits his review before implementation.
 | --- | --- | --- | --- |
 | Astra Max `/root/astra_research_a` | All strategies and the decision lifecycle | [Report](strategies/REPORT.md), [parent review](strategies/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
 | Astra Max `/root/astra_research_b` | Pattern memory, learning, PID and their consumers | [Report](learning/REPORT.md), [parent review](learning/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
-| Astra Max `/root/astra_research_c` | Backtesting, Matrix, the historical gauntlet and result truth | [Backtesting](backtesting/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
+| Astra Max `/root/astra_research_c` | Backtesting, Matrix, the historical gauntlet and result truth | [Report](backtesting/REPORT.md), [parent review](backtesting/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
 
 The second round is released after those independent freezes:
 

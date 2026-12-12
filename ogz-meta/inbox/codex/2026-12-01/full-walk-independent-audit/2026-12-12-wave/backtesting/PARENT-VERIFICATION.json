@@ -1,0 +1,375 @@
+{
+  "verifiedAtUtc": "2026-12-12T12:30:56.792089+00:00",
+  "headAtVerification": "8e293bdcb87f2e51a1578322153030a7d68fe207",
+  "reviewPurpose": "Research artifact and source identity review, not production acceptance",
+  "freezeSha256": "fb5058555307116ab6313b240e630c6644fe842641d1950a4fc9e13de5fd7319",
+  "frozenArtifacts": [
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "05c071a8574399eb867ff8237471b07f2ac994424576ca9e49410231b6d723f3",
+      "matchesFreeze": true
+    },
+    {
+      "path": "ASSIGNMENT.md",
+      "sha256": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0",
+      "matchesFreeze": true
+    },
+    {
+      "path": "EXPERIMENT-DESIGN.md",
+      "sha256": "82a4c256cb2e847061befa70e2a787521578bd368d3c974ef252bd82eb84d7d8",
+      "matchesFreeze": true
+    },
+    {
+      "path": "INVENTORY.md",
+      "sha256": "fa7d31108a2621a826d376a0e5a65fcc4ed5525cdf29c326e2544607d9b50dd1",
+      "matchesFreeze": true
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "31eb4eb273ba8fc7da61fbe36c7dc9e86211d73d872b38c5bdf5cb7fea91702e",
+      "matchesFreeze": true
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "d16c40e8e300b9ebb45c59b16eaddf68333aeeedb929cdde746318676db98150",
+      "matchesFreeze": true
+    },
+    {
+      "path": "diagnostics/01-gauntlet-identity.log",
+      "sha256": "22413eb4173afd70e3c852d1cbece48612396a8bbc0289c9afd2f1496661d4e9",
+      "matchesFreeze": true
+    },
+    {
+      "path": "diagnostics/02-rejected-command-entry.log",
+      "sha256": "07e6eea05fe5b2d8013cffc58bb46209c0f7473c2d8eaef96562ae0e01fa6a6e",
+      "matchesFreeze": true
+    },
+    {
+      "path": "diagnostics/03-command-center-import.log",
+      "sha256": "41980815670804db048ca7075229df43fc9176ab4258849a20ac0c23cc8c398f",
+      "matchesFreeze": true
+    },
+    {
+      "path": "diagnostics/ATTEMPTS.json",
+      "sha256": "b68426fe06f53e0d7520d3aa738dbbef61269c0f72415539c0ddd03690b6f616",
+      "matchesFreeze": true
+    },
+    {
+      "path": "fixtures/command_center_import.cjs",
+      "sha256": "fba1a7d1b915910c549577c027d04efb555de2a233feeeea7c5ea56a4fcd39a3",
+      "matchesFreeze": true
+    },
+    {
+      "path": "fixtures/gauntlet_identity.py",
+      "sha256": "6e0f88412eab041692b5cecad0f78f1499d2b7fc6dd871c9f0bbc23c5ed07aba",
+      "matchesFreeze": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "path": "backtest.ps1",
+      "expected": "1066587f90ea5720c9858a9f2ed3929c389a4bbfefb0f9274e45d58d9dc8c6bf",
+      "current": "1066587f90ea5720c9858a9f2ed3929c389a4bbfefb0f9274e45d58d9dc8c6bf",
+      "matches": true
+    },
+    {
+      "path": "backtest.sh",
+      "expected": "3b4861783aaecef5fcf3245eb403112d1b8108c867d71cbb810359664f1da369",
+      "current": "3b4861783aaecef5fcf3245eb403112d1b8108c867d71cbb810359664f1da369",
+      "matches": true
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "expected": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "current": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "matches": true
+    },
+    {
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "expected": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "current": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "matches": true
+    },
+    {
+      "path": "backtester/README.md",
+      "expected": "fa9a97ec38b663c4287612b6637457b9a6d0372a3cdde5a7bc08a349bd2c9aee",
+      "current": "fa9a97ec38b663c4287612b6637457b9a6d0372a3cdde5a7bc08a349bd2c9aee",
+      "matches": true
+    },
+    {
+      "path": "config/internals.json",
+      "expected": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "current": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "matches": true
+    },
+    {
+      "path": "config/settings.json",
+      "expected": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "current": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "expected": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "current": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "matches": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "expected": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "current": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "matches": true
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "expected": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "current": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "matches": true
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "expected": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "current": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "matches": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "expected": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "current": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches": true
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "expected": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "current": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "matches": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "expected": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "current": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "expected": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "current": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "matches": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "expected": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "current": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "matches": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "expected": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "current": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "matches": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "expected": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "current": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "matches": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "expected": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "current": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/BACKTEST-OPS.md",
+      "expected": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a",
+      "current": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/ASSIGNMENT.md",
+      "expected": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0",
+      "current": "2a10838538fe201025b98b4cd9dd384c906a755b94118efa8ff9ddba05edd0b0",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "expected": "cc6e67a3250979e2898f1d9114b77be574a156bc7f12dde49a47005333c0de68",
+      "current": "fda70639793c37f3999c00938f3bce4c30c161b66a5a47ca4329a644915c28bc",
+      "matches": false
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "expected": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "current": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "matches": true
+    },
+    {
+      "path": "public/command-center.html",
+      "expected": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+      "current": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+      "matches": true
+    },
+    {
+      "path": "public/js/position-results.js",
+      "expected": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+      "current": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+      "matches": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "expected": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "current": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "matches": true
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "expected": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "current": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "matches": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "expected": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "current": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "matches": true
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "expected": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c",
+      "current": "e764f07c8712f94510589ede3811718e1635932e4bc10329afd64ab92ea53b2c",
+      "matches": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "expected": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "current": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "matches": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "expected": "564c00fb771123d97b43143fc56456e1950ba72ffffeda0751c543a0f4f785ae",
+      "current": "564c00fb771123d97b43143fc56456e1950ba72ffffeda0751c543a0f4f785ae",
+      "matches": true
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "expected": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "current": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "matches": true
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "expected": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "current": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "matches": true
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "expected": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "current": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "matches": true
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "expected": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "current": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "matches": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "expected": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "current": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "matches": true
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "expected": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5",
+      "current": "0cf4ea407400c8a847e11787a11d829ecd6f564ae5c90d44bd604a4fd91071a5",
+      "matches": true
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "expected": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167",
+      "current": "c090e5cbd9135c3fe39953ffaf75fbc337972abc9a4f858d6a1880254aad9167",
+      "matches": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "expected": "bb0505da5bd9767ccce0cb5632d7f657829080121976c1b4247c856797d4a5ec",
+      "current": "bb0505da5bd9767ccce0cb5632d7f657829080121976c1b4247c856797d4a5ec",
+      "matches": true
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "expected": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "current": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "matches": true
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "expected": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a",
+      "current": "44557b8b593f6c3ee780af56d4fdbf44b280bc7a1689b1df2a02f5671846220a",
+      "matches": true
+    }
+  ],
+  "expectedDocumentationDrift": "Second-round dispatch changed only the parent-owned wave README after the independent freezes; original read/freeze identities remain retained. No technical source mismatch is accepted.",
+  "inheritedChecks": [
+    {
+      "path": "config/settings.json",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "matchesBaseline": true
+    }
+  ],
+  "runtimeAction": "none; bot remains deliberately stopped",
+  "verificationLimits": "Parent read narrative companions and fixtures/output; source spot-checks listed in PARENT-REVIEW. Researchers complete read ranges are their coverage records, not duplicate full reads by parent.",
+  "captureVerification": [
+    {
+      "artifact": "diagnostics/01-gauntlet-identity.log",
+      "originalToolChunk": "7d92f0",
+      "comparison": "retained text equals complete original output byte for byte"
+    },
+    {
+      "artifact": "diagnostics/02-rejected-command-entry.log",
+      "originalToolChunk": "1861fc",
+      "comparison": "retained text equals complete original output byte for byte"
+    },
+    {
+      "artifact": "diagnostics/03-command-center-import.log",
+      "originalToolChunk": "0a7797",
+      "comparison": "retained text equals complete original output byte for byte"
+    }
+  ],
+  "parentVerificationCorrection": "Initial read-only manifest-check helper assumed a sha256 key; this manifest uses freezeSha256/readVersionSha256. Helper stopped with KeyError, then reran against the declared schema. Artifact checks had passed before that error. No source or probe ran in the helper."
+}

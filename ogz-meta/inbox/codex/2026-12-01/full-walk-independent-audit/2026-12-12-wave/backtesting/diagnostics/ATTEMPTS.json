@@ -1,0 +1,39 @@
+{
+  "capture": "Complete combined output returned by exec_command; tool does not identify stdout/stderr separately. The first output is transcribed from its returned JSON; later outputs saved directly from tool response.",
+  "attempts": [
+    {
+      "order": 1,
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/fixtures/gauntlet_identity.py -- python3 ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/fixtures/gauntlet_identity.py",
+      "exitCode": 0,
+      "elapsedSeconds": 0.334198956,
+      "toolChunk": "7d92f0",
+      "output": "diagnostics/01-gauntlet-identity.log",
+      "scope": "Authorized Python admission diagnostic. No trading execution."
+    },
+    {
+      "order": 2,
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-01-01/unused -- python3 nonexistent",
+      "exitCode": 2,
+      "elapsedSeconds": 0.000006061,
+      "toolChunk": "1861fc",
+      "output": "diagnostics/02-rejected-command-entry.log",
+      "scope": "Agent command-entry error. Launcher rejected fixture syntax before snapshot creation or module execution. Not product behavior."
+    },
+    {
+      "order": 3,
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/fixtures/command_center_import.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/backtesting/fixtures/command_center_import.cjs",
+      "exitCode": 0,
+      "elapsedSeconds": 0.42719154,
+      "toolChunk": "0a7797",
+      "output": "diagnostics/03-command-center-import.log",
+      "scope": "Authorized actual page-function diagnostic in Node VM; only DOM event registration stubbed. Not browser or production replay."
+    }
+  ],
+  "cleanup": {
+    "launcherSource": "scripts/test-isolated.py:85,110",
+    "postRunCheck": {
+      "remaining_helper_snapshot_roots": []
+    },
+    "allLauncherProcessesExited": true
+  }
+}
