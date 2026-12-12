@@ -1,0 +1,21 @@
+{
+  "prepared_utc": "2026-12-12T05:37:28Z",
+  "mercury_archives": 305,
+  "original_files": 240807,
+  "original_content_bytes": 74924663740,
+  "mercury_archive_bytes": 13714885745,
+  "log_snapshot_bytes": 44833321843,
+  "log_archive_bytes": 1431755558,
+  "cataloged_transfer_files": 1229,
+  "cataloged_transfer_bytes": 15226435963,
+  "transfer_catalog_sha256": "88b6244968c0b9b8970ea4d465616945d896cd424f156fd1ccebf9314b060e46",
+  "mercury_catalog_sha256": "456fe35f876eef0090d5396b4a5ae8bd7c183f8c012d6e0ba42bb7ab7953e972",
+  "powershell_script_sha256": "c43088669226155bf4285eba185d4bd633c85a57420ee2a510cf734be19b80c4",
+  "all_transfer_file_hashes_rechecked": true,
+  "available_bytes_after_preparation": 9440931840,
+  "windows_transfer_verified": false,
+  "originals_removed": false,
+  "active_log_prefix_removal": "held",
+  "production_code_modified": false,
+  "pm2_restarted": false
+}

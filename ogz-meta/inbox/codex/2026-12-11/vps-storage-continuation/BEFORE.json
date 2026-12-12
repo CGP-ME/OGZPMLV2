@@ -1,0 +1,57 @@
+{
+  "captured_utc": "2026-12-12T05:14:13.795350+00:00",
+  "head": "cc0ec2d7297796ff4d90729d619a0482961ba2be",
+  "branch": "codex/archive-legacy-env",
+  "inherited_modified_file_hashes": {
+    "CHANGELOG.md": "3f03c06a68a6fa61f56758019f48ddd58ff958e4bed4826404370ba1907f25f7",
+    "config/settings.json": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+    "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+    "core/StateManager.js": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+    "foundation/ConfigLoader.js": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "stash_ref": "697e7d945acb5863de7a6500400377254ddb68e4",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2270132,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2270133,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2270134,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 2400692,
+      "status": "online",
+      "restarts": 2
+    }
+  ],
+  "available_bytes": 24694243328,
+  "archive_directory": "/opt/ogzprime/archives/2026-12-11-remaining-mercury",
+  "windows_destination": "Q:\\Mercury Archive\\2026-12-11-remaining-mercury",
+  "preparation_helper": "ogz-meta/inbox/codex/2026-12-11/vps-storage-check/archive-preparation/prepare_batch.py",
+  "preparation_helper_sha256": "c3f6aab493419feca9473d496d1899c42c6318704b0c2bfc143dc6a85daafa1d",
+  "plan_sha256": "cd67b026993f8625a1b93a05897e0fd964fd2f12c5bbc1521dca61c004585f9a",
+  "remaining_runs": 305,
+  "source_inventory": {
+    "regular_files": 240807,
+    "content_bytes": 74924663740,
+    "allocated_descendant_bytes": 75495587840
+  },
+  "originals_removed": false
+}

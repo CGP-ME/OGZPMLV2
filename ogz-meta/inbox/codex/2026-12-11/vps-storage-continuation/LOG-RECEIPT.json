@@ -1,0 +1,23 @@
+{
+  "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+  "device": 64770,
+  "inode": 4708918,
+  "snapshot_bytes": 44833321843,
+  "mode": 436,
+  "uid": 1000,
+  "gid": 1000,
+  "mtime_ns": 1797053022366625534,
+  "block_size": 4096,
+  "proposed_prefix_removal_bytes": 43758542848,
+  "minimum_recent_bytes_retained": 1074778995,
+  "snapshot_started_utc": "2026-12-12T05:23:42Z",
+  "source_modified_by_this_program": false,
+  "archive": "ogz-prime-v2-out.log.zst",
+  "archive_bytes": 1431755558,
+  "archive_sha256": "cc8267bbf230774e6f73c1e1e44930c3e3b8dfd8bf9f5537aa27646eb555df47",
+  "decoded_sha256": "4d089f2463cee4dc145df16a6250f023f2dfc6ad19ba9b35e822f96d7b84c8f0",
+  "verified_utc": "2026-12-12T05:27:57Z",
+  "source_bytes_after": 44834641959,
+  "prefix_removal_executed": false,
+  "off_host_transfer_verified": false
+}

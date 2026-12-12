@@ -1,0 +1,40 @@
+{
+  "evidence_source": "Actual isolated command output, tool chunk a3a440; transcribed without rerunning",
+  "command": "TMPDIR=/opt/ogzprime/archives python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-11/vps-storage-continuation/fixtures/verify-log-prefix-collapse.py -- python3 ogz-meta/inbox/codex/2026-12-11/vps-storage-continuation/fixtures/verify-log-prefix-collapse.py",
+  "exit_code": 0,
+  "isolation": "Disposable source snapshot; host runtime, credentials and network excluded. TMPDIR selects the ext4 staging filesystem; launcher isolation remains enabled.",
+  "filesystem_stat_label": "ext2/ext3",
+  "kernel": "7.0.0-34-generic",
+  "scope": "Synthetic Node append stream only; no PM2 or live log mutation",
+  "results": [
+    {
+      "attempt": 1,
+      "records_preserved": 32768,
+      "prefix_bytes_archived": 131072,
+      "same_inode": true,
+      "collapse_seconds": 0.01934007741510868,
+      "whole_stream_sha256": "be0664d893198ac332afea779e684731dca32964712cb343e568f85ef5beb445"
+    },
+    {
+      "attempt": 2,
+      "records_preserved": 32768,
+      "prefix_bytes_archived": 131072,
+      "same_inode": true,
+      "collapse_seconds": 0.002949901856482029,
+      "whole_stream_sha256": "be0664d893198ac332afea779e684731dca32964712cb343e568f85ef5beb445"
+    },
+    {
+      "attempt": 3,
+      "records_preserved": 32768,
+      "prefix_bytes_archived": 131072,
+      "same_inode": true,
+      "collapse_seconds": 0.1070607639849186,
+      "whole_stream_sha256": "be0664d893198ac332afea779e684731dca32964712cb343e568f85ef5beb445"
+    }
+  ],
+  "limits": [
+    "No full PM2 integration or live source removal was performed.",
+    "This does not prove crash or storage-error atomicity, reader-offset compatibility or all concurrent access patterns.",
+    "An off-host receipt and independent operation review remain prerequisites for any actual original removal."
+  ]
+}
