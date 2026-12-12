@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "phase": "post-freeze comparison only",
+  "checked_at_utc": "2026-12-12T12:57:31.038343+00:00",
+  "researcher": "/root/astra_research_c",
+  "independent_freeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/FREEZE.json",
+    "bytes": 12871,
+    "sha256": "289c71315b3c6b9d65e97b6d6d38797c4c3b19da29cd4b852af7e43a862b12ae",
+    "frozen_at_utc": "2026-12-12T12:49:10.895786+00:00",
+    "unchanged": true
+  },
+  "frozen_artifacts": [
+    {
+      "path": "ASSIGNMENT.md",
+      "bytes": 3083,
+      "sha256": "22061184f8f14a0c1f39d54babdd1e14eb0685311ffb01f365fa975dea862931",
+      "matches_frozen": true
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 16635,
+      "sha256": "caad1c7b826c466edde5a6d980e98d46bcf559693e8d71c2186fe243d813987c",
+      "matches_frozen": true
+    },
+    {
+      "path": "OWNERSHIP-MATRIX.md",
+      "bytes": 15876,
+      "sha256": "34735d8696eec1edc6deccf91add77ffde2b2c07e91136f36a69621715a6a5f8",
+      "matches_frozen": true
+    },
+    {
+      "path": "ACCEPTANCE.md",
+      "bytes": 12452,
+      "sha256": "9f04cda4346e9c343fb9416fcc67f1a63a63bb5030284f9ddff928dd2f626542",
+      "matches_frozen": true
+    },
+    {
+      "path": "REFERENCES.md",
+      "bytes": 4290,
+      "sha256": "5bfa69b0c867dc701d6a4b2036c08258fe50cff41d5b36ac70b653fe67a41812",
+      "matches_frozen": true
+    },
+    {
+      "path": "CATALOG-HANDOFF.md",
+      "bytes": 7586,
+      "sha256": "1d591333e70f3e5859c61509dd699beb9c7749f97347c2db0a81235b263823a0",
+      "matches_frozen": true
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 34542,
+      "sha256": "d699fb7a43a8eb272454eb729e97ad07267f7a25957de0667c4635deec1839ab",
+      "matches_frozen": true
+    }
+  ],
+  "comparison_artifact": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/POST-FREEZE-COMPARISON.md",
+    "bytes": 16281,
+    "sha256": "5885862877efaa2f1a01b464b608d25433274becfbcd882d5c17e7fc7dcec9a0",
+    "lines": 72,
+    "words": 2095
+  },
+  "comparison_reads": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-12/storage-retention-design/README.md",
+      "bytes": 15937,
+      "sha256": "0a9241aa72cc0b59ada14610e07644025ae2eef1e71dbbbc22f11bd1e1be1ee8",
+      "total_lines": 222,
+      "read_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          222
+        ]
+      ],
+      "complete_read": true,
+      "first_opened_after_independent_freeze": true,
+      "unchanged_since_read": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-12/storage-retention-design/SOURCE-RECEIPT.json",
+      "bytes": 3758,
+      "sha256": "7334ab83f3fbf0536ce5f0c690e9cc4b143868aaa0f37866cc4457217fd36567",
+      "total_lines": 85,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "complete_read": true,
+      "first_opened_after_independent_freeze": true,
+      "unchanged_since_read": true
+    }
+  ],
+  "new_plan_lines_read": 307,
+  "new_production_source_body_reads": 0,
+  "additional_peer_reports_opened": 0,
+  "shared_source_identity_comparison": [
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "plan_sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348",
+      "independent_read_sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348",
+      "result": "match"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "plan_sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202",
+      "independent_read_sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202",
+      "result": "match"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "plan_sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31",
+      "independent_read_sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31",
+      "result": "match"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "plan_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "independent_read_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "result": "match"
+    },
+    {
+      "path": "config/internals.json",
+      "plan_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "independent_read_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "result": "match"
+    },
+    {
+      "path": "config/settings.json",
+      "plan_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "independent_read_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "result": "match"
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "plan_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "independent_read_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "result": "match"
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "plan_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "independent_read_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "result": "match"
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "plan_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "independent_read_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "result": "match"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "plan_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "independent_read_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "result": "match"
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "plan_sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "independent_read_sha256": null,
+      "result": "not_independently_read_or_hash_verified"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "plan_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "independent_read_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "result": "match"
+    }
+  ],
+  "inherited_production_test_identity_check": [
+    {
+      "path": "config/settings.json",
+      "bytes": 143522,
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "bytes": 271230,
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "core/StateManager.js",
+      "bytes": 213782,
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 273351,
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "bytes": 97289,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "bytes": 23185,
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "bytes": 31470,
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "bytes": 9715,
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "bytes": 55088,
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matches_original_baseline": true,
+      "check": "hash only; no new body read"
+    }
+  ],
+  "changelog_note": "Parent-owned delivery additions already qualified at independent freeze; not re-read or re-hashed in comparison.",
+  "source_citation_ranges_checked": [
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "range": [
+        428,
+        475
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "range": [
+        1047,
+        1052
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "range": [
+        1280,
+        1316
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "range": [
+        49,
+        148
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "range": [
+        1209,
+        1233
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "range": [
+        1099,
+        1128
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "range": [
+        411,
+        456
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "range": [
+        1158,
+        1188
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "range": [
+        1313,
+        1341
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "range": [
+        125,
+        131
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "range": [
+        1900,
+        1906
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "range": [
+        3971,
+        3977
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "range": [
+        1053,
+        1058
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/Telemetry.js",
+      "range": [
+        54,
+        72
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/Telemetry.js",
+      "range": [
+        163,
+        172
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "config/internals.json",
+      "range": [
+        2937,
+        2941
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "range": [
+        1704,
+        1729
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "public/trade-journal.html",
+      "range": [
+        789,
+        793
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "range": [
+        1286,
+        1384
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "range": [
+        484,
+        576
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "range": [
+        1249,
+        1285
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "range": [
+        190,
+        213
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "range": [
+        105,
+        125
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "range": [
+        140,
+        207
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "range": [
+        282,
+        431
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "range": [
+        534,
+        540
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "range": [
+        589,
+        603
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "range": [
+        1329,
+        1439
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "range": [
+        96,
+        172
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "range": [
+        236,
+        313
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "range": [
+        557,
+        625
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/Supervisor.js",
+      "range": [
+        966,
+        1061
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "range": [
+        595,
+        823
+      ],
+      "covered_by_frozen_read_manifest": true
+    },
+    {
+      "path": "core/trai_core.js",
+      "range": [
+        674,
+        730
+      ],
+      "covered_by_frozen_read_manifest": true
+    }
+  ],
+  "delivery_boundaries": [
+    "Mercury immutable source-view lifecycle and its actual readers; other stores excluded",
+    "PM2 identified routine-log streams and descriptor handoff, independently scoped",
+    "Decision-ledger logger/caller failure visibility, TRAI persistence visibility and Telemetry visibility as separate behaviors",
+    "Customer export or protected-history migration only if later specifically authorized"
+  ],
+  "authorization_limit": "Comparison only; no plan edits, implementation, cleanup or runtime activation. Parent owns shared documentation and Git delivery.",
+  "operations": {
+    "synthetic_diagnostics": 0,
+    "tests": 0,
+    "production_or_configuration_edits": 0,
+    "git_commands": 0,
+    "pm2_actions": 0,
+    "archive_compression_transfer_deletion": 0,
+    "private_payload_or_credential_reads": 0,
+    "paid_calls": 0,
+    "new_agents": 0
+  },
+  "written_artifacts": [
+    "POST-FREEZE-COMPARISON.md",
+    "POST-FREEZE-COMPARISON-RECEIPT.json"
+  ],
+  "remaining_evidence_limits": [
+    "Source mechanics and design comparison, not demonstrated runtime or customer behavior",
+    "Plan storage counts, installed PM2 inspection and destination custody were not independently repeated",
+    "Proposed retention ages/byte budgets remain unapproved and uncalibrated",
+    "Current HEAD and runtime state were not queried; separate operator stop instruction remains in effect",
+    "No journal/replay/history migration is required for the first source-copy repair when those classes remain excluded"
+  ]
+}

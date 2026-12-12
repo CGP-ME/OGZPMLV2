@@ -32,7 +32,7 @@ status separate from the observable-mechanism evidence recorded here.
 
 ## Coverage and freshness
 
-The running inventory has **19 entries** covering paths already inspected or
+The running inventory has **21 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
@@ -525,6 +525,25 @@ subsequent entries identify their own dated verification and activation evidence
   quantities, order types, closes or simulated fills. A proposed external protocol
   specifies those observations. No new execution, TradingView export, customer
   browser, live integration or full-language/percentage compatibility is proved.
+
+### OBS-021 — Which records preserve the audit, and can missing writes be detected?
+
+- **Answer available:** The [information-ownership research and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/PARENT-REVIEW.md)
+  identify financial/recovery records, replay tails, learned state, unique review
+  evidence and reproducible source expansions by their actual producers/readers.
+  Their age, extension or a closed position alone does not prove disposability.
+- **Path and inspection:** State/TradeJournal reconstruction and visibility
+  failures; replay checkpoints and post-exit capture; learning saves; Mercury
+  source manifests, evidence and cost readers; PM2 capture versus application
+  file writers. The ownership matrix identifies each inspection surface and limit.
+- **Evidence:** December 12 source research and focused parent source checks,
+  followed by a comparison with the pending retention design. No files were
+  archived, deleted or restored and no runtime failure was injected.
+- **Limit:** Decision-ledger, TRAI and telemetry writers have identified failure-
+  reporting gaps. A successful socket send, append, rename or archive checksum
+  establishes different facts; none alone proves customer delivery, power-loss
+  durability or restored reader behavior. The proposed retention design remains
+  unimplemented. Financial-history migration is not needed for source-copy cleanup.
 
 ## Remaining inventory as the walk proceeds
 

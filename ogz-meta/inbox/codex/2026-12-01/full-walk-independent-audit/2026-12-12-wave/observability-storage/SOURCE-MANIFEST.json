@@ -1,0 +1,1132 @@
+{
+  "schema_version": 1,
+  "topic": "Independent observability and storage ownership",
+  "researcher": "/root/astra_research_c",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "scope": "Source and primary-document research; only observability-storage/ written; no diagnostic, production edit or activation.",
+  "source_baseline": {
+    "branch": "codex/archive-legacy-env",
+    "topic_start_head": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+    "earlier_alignment_head": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+    "later_parent_reported_document_delivery": "68cdbc97",
+    "latest_full_head_not_queried": "No further Git operations under assignment.",
+    "read_only_git_exception": "Topic entry repeated branch/HEAD/tracked-status metadata. No Git mutation; parent notified and acknowledged disclosure."
+  },
+  "alignment": {
+    "status": "Parent-verified full alignment carries forward; parent rechecked governing identities unchanged before release.",
+    "coverage": "Prior full alignment and exact cold-start worklog bounds remain in conversation; this packet does not claim a new full CHANGELOG read.",
+    "maintenance": "Observability catalog and provisional-register instructions carry forward; parent owns shared updates.",
+    "exposure": "Own frozen backtesting research, governing history and source comments. No pending storage plan, older technical reports or peer findings opened before independent freeze."
+  },
+  "coverage": {
+    "files": 44,
+    "complete_files_for_read_version": 17,
+    "unique_numbered_lines": 8425,
+    "routing_searches": "Additional bounded rg searches and direct source-directory name/size listings route reads only; they are not full-file coverage.",
+    "truncation": "No numbered local source range left truncated. One combined web result truncated navigation; relevant Node/Git passages subsequently retrieved. Primary pages read in relevant passages only.",
+    "read_errors": [
+      "Routing search foundation/ConfigSourceReceipt.js: absent; actual owner found in foundation/ConfigLoader.js.",
+      "Routing searches core/ProcessSupervisor.js and core/BotStartRequestStore.js: absent; actual ledger owner found in core/Supervisor.js."
+    ],
+    "baseline_metadata": {
+      "bytes": 4000,
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/BASELINE.json",
+      "read_form": "complete parsed JSON; not technical findings",
+      "sha256": "e9e90df17e17c62da9dc9c0f7b01b6916b3ecbc67343b318debc6cb8c17dd1be"
+    }
+  },
+  "identity_check_at_utc": "2026-12-12T12:46:35.089943+00:00",
+  "files": [
+    {
+      "path": "config/internals.json",
+      "read_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "read_version_total_lines": 2943,
+      "read_ranges": [
+        [
+          45,
+          160
+        ],
+        [
+          857,
+          887
+        ],
+        [
+          1050,
+          1092
+        ],
+        [
+          1238,
+          1275
+        ],
+        [
+          2930,
+          2943
+        ]
+      ],
+      "covered_lines": 242,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 103910,
+        "lines": 2943,
+        "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "config/settings.json",
+      "read_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "read_version_total_lines": 4185,
+      "read_ranges": [
+        [
+          1579,
+          1609
+        ],
+        [
+          4071,
+          4093
+        ]
+      ],
+      "covered_lines": 54,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 143522,
+        "lines": 4185,
+        "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "read_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "read_version_total_lines": 57,
+      "read_ranges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "covered_lines": 57,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 1724,
+        "lines": 57,
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "read_sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "read_version_total_lines": 181,
+      "read_ranges": [
+        [
+          1,
+          181
+        ]
+      ],
+      "covered_lines": 181,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 6379,
+        "lines": 181,
+        "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/CandleStore.js",
+      "read_sha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "read_version_total_lines": 382,
+      "read_ranges": [
+        [
+          1,
+          145
+        ],
+        [
+          285,
+          382
+        ]
+      ],
+      "covered_lines": 243,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 16395,
+        "lines": 382,
+        "sha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "read_sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "read_version_total_lines": 197,
+      "read_ranges": [
+        [
+          1,
+          197
+        ]
+      ],
+      "covered_lines": 197,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 7390,
+        "lines": 197,
+        "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "read_sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "read_version_total_lines": 81,
+      "read_ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "covered_lines": 81,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 2678,
+        "lines": 81,
+        "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "read_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "read_version_total_lines": 134,
+      "read_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "covered_lines": 134,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 3932,
+        "lines": 134,
+        "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "read_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "read_version_total_lines": 5890,
+      "read_ranges": [
+        [
+          150,
+          215
+        ]
+      ],
+      "covered_lines": 66,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 271230,
+        "lines": 5890,
+        "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "read_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "read_version_total_lines": 95,
+      "read_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "covered_lines": 95,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 2815,
+        "lines": 95,
+        "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "read_sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "read_version_total_lines": 492,
+      "read_ranges": [
+        [
+          1,
+          105
+        ]
+      ],
+      "covered_lines": 105,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 14713,
+        "lines": 492,
+        "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "read_sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+      "read_version_total_lines": 469,
+      "read_ranges": [
+        [
+          1,
+          469
+        ]
+      ],
+      "covered_lines": 469,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 16802,
+        "lines": 469,
+        "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "read_sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "read_version_total_lines": 629,
+      "read_ranges": [
+        [
+          1,
+          629
+        ]
+      ],
+      "covered_lines": 629,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 18361,
+        "lines": 629,
+        "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "read_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "read_version_total_lines": 5198,
+      "read_ranges": [
+        [
+          1240,
+          1288
+        ],
+        [
+          1665,
+          1705
+        ],
+        [
+          1880,
+          1918
+        ],
+        [
+          2599,
+          2634
+        ],
+        [
+          3953,
+          3990
+        ],
+        [
+          4308,
+          4435
+        ],
+        [
+          4700,
+          4740
+        ]
+      ],
+      "covered_lines": 372,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 213782,
+        "lines": 5198,
+        "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/Supervisor.js",
+      "read_sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "read_version_total_lines": 1066,
+      "read_ranges": [
+        [
+          780,
+          818
+        ],
+        [
+          888,
+          1066
+        ]
+      ],
+      "covered_lines": 218,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 47360,
+        "lines": 1066,
+        "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/Telemetry.js",
+      "read_sha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "read_version_total_lines": 232,
+      "read_ranges": [
+        [
+          1,
+          232
+        ]
+      ],
+      "covered_lines": 232,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 5773,
+        "lines": 232,
+        "sha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "read_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "read_version_total_lines": 335,
+      "read_ranges": [
+        [
+          1,
+          335
+        ]
+      ],
+      "covered_lines": 335,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 12247,
+        "lines": 335,
+        "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "read_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "read_version_total_lines": 1512,
+      "read_ranges": [
+        [
+          649,
+          1008
+        ],
+        [
+          1218,
+          1512
+        ]
+      ],
+      "covered_lines": 655,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 66712,
+        "lines": 1512,
+        "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "read_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "read_version_total_lines": 1767,
+      "read_ranges": [
+        [
+          445,
+          635
+        ],
+        [
+          1014,
+          1510
+        ],
+        [
+          1627,
+          1767
+        ]
+      ],
+      "covered_lines": 829,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 80566,
+        "lines": 1767,
+        "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "read_sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "read_version_total_lines": 436,
+      "read_ranges": [
+        [
+          1,
+          436
+        ]
+      ],
+      "covered_lines": 436,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 18812,
+        "lines": 436,
+        "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "read_sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "read_version_total_lines": 2317,
+      "read_ranges": [
+        [
+          630,
+          694
+        ],
+        [
+          2012,
+          2053
+        ]
+      ],
+      "covered_lines": 107,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 102227,
+        "lines": 2317,
+        "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/trai_core.js",
+      "read_sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "read_version_total_lines": 1089,
+      "read_ranges": [
+        [
+          60,
+          116
+        ],
+        [
+          652,
+          735
+        ]
+      ],
+      "covered_lines": 141,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 44812,
+        "lines": 1089,
+        "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "read_sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "read_version_total_lines": 1159,
+      "read_ranges": [
+        [
+          20,
+          106
+        ],
+        [
+          980,
+          1067
+        ]
+      ],
+      "covered_lines": 175,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 48003,
+        "lines": 1159,
+        "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "read_sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "read_version_total_lines": 1267,
+      "read_ranges": [
+        [
+          200,
+          265
+        ],
+        [
+          595,
+          833
+        ],
+        [
+          890,
+          940
+        ]
+      ],
+      "covered_lines": 356,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 51643,
+        "lines": 1267,
+        "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "ecosystem.config.js",
+      "read_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "read_version_total_lines": 103,
+      "read_ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "covered_lines": 103,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 4560,
+        "lines": 103,
+        "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "read_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "read_version_total_lines": 4758,
+      "read_ranges": [
+        [
+          2340,
+          2415
+        ]
+      ],
+      "covered_lines": 76,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 273351,
+        "lines": 4758,
+        "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/ASSIGNMENT.md",
+      "read_sha256": "22061184f8f14a0c1f39d54babdd1e14eb0685311ffb01f365fa975dea862931",
+      "read_version_total_lines": 41,
+      "read_ranges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "covered_lines": 41,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 3083,
+        "lines": 41,
+        "sha256": "22061184f8f14a0c1f39d54babdd1e14eb0685311ffb01f365fa975dea862931"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "read_sha256": "cc6e67a3250979e2898f1d9114b77be574a156bc7f12dde49a47005333c0de68",
+      "read_version_total_lines": 124,
+      "read_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "covered_lines": 124,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 10580,
+        "lines": 137,
+        "sha256": "c6a4654d5454c9070178dd1d8951c551acbaac03dc667d8ad155aa2406cea8e7"
+      },
+      "read_bytes_match_pre_freeze": false,
+      "difference": "Parent-owned wave delivery update; latest body not read before independent freeze. Original read-version coverage retained."
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "read_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "read_version_total_lines": 2393,
+      "read_ranges": [
+        [
+          2161,
+          2217
+        ]
+      ],
+      "covered_lines": 57,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 97289,
+        "lines": 2393,
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "package.json",
+      "read_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "read_version_total_lines": 85,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "covered_lines": 85,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 3014,
+        "lines": 85,
+        "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "read_sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "read_version_total_lines": 1006,
+      "read_ranges": [
+        [
+          775,
+          819
+        ]
+      ],
+      "covered_lines": 45,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 39610,
+        "lines": 1006,
+        "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "public/trade-journal.html",
+      "read_sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+      "read_version_total_lines": 1148,
+      "read_ranges": [
+        [
+          727,
+          803
+        ]
+      ],
+      "covered_lines": 77,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 53477,
+        "lines": 1148,
+        "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "read_sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "read_version_total_lines": 4019,
+      "read_ranges": [
+        [
+          107,
+          134
+        ],
+        [
+          2097,
+          2125
+        ]
+      ],
+      "covered_lines": 57,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 189919,
+        "lines": 4019,
+        "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "read_sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "read_version_total_lines": 575,
+      "read_ranges": [
+        [
+          33,
+          93
+        ]
+      ],
+      "covered_lines": 61,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 24816,
+        "lines": 575,
+        "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "read_sha256": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "read_version_total_lines": 197,
+      "read_ranges": [
+        [
+          25,
+          78
+        ]
+      ],
+      "covered_lines": 54,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 6614,
+        "lines": 197,
+        "sha256": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "tools/decision-autopsy-report.js",
+      "read_sha256": "353613d2cc7bacd42ebe7b8b10a17f5bb204ccd5c392d8a60560f9e0aae261fc",
+      "read_version_total_lines": 409,
+      "read_ranges": [
+        [
+          301,
+          372
+        ]
+      ],
+      "covered_lines": 72,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 14674,
+        "lines": 409,
+        "sha256": "353613d2cc7bacd42ebe7b8b10a17f5bb204ccd5c392d8a60560f9e0aae261fc"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "read_sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "read_version_total_lines": 243,
+      "read_ranges": [
+        [
+          1,
+          102
+        ],
+        [
+          200,
+          243
+        ]
+      ],
+      "covered_lines": 146,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 7639,
+        "lines": 243,
+        "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "read_sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202",
+      "read_version_total_lines": 2056,
+      "read_ranges": [
+        [
+          1036,
+          1065
+        ],
+        [
+          1280,
+          1326
+        ]
+      ],
+      "covered_lines": 77,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 93864,
+        "lines": 2056,
+        "sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "read_sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348",
+      "read_version_total_lines": 2986,
+      "read_ranges": [
+        [
+          392,
+          485
+        ],
+        [
+          681,
+          738
+        ]
+      ],
+      "covered_lines": 152,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 139482,
+        "lines": 2986,
+        "sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/mongo-store.js",
+      "read_sha256": "865c74976f56ab44eb0c546bf737b5519875f7c5ead900fdad7581a5dcc0e801",
+      "read_version_total_lines": 314,
+      "read_ranges": [
+        [
+          1,
+          314
+        ]
+      ],
+      "covered_lines": 314,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 11579,
+        "lines": 314,
+        "sha256": "865c74976f56ab44eb0c546bf737b5519875f7c5ead900fdad7581a5dcc0e801"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "read_sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31",
+      "read_version_total_lines": 1258,
+      "read_ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          402,
+          456
+        ],
+        [
+          1185,
+          1258
+        ]
+      ],
+      "covered_lines": 294,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 54746,
+        "lines": 1258,
+        "sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "read_sha256": "449a9273794ffcbac65f8583bff8203541d2018210c5f78dab81d2a024d1ba59",
+      "read_version_total_lines": 2406,
+      "read_ranges": [
+        [
+          1090,
+          1188
+        ],
+        [
+          1313,
+          1344
+        ]
+      ],
+      "covered_lines": 131,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 93092,
+        "lines": 2406,
+        "sha256": "449a9273794ffcbac65f8583bff8203541d2018210c5f78dab81d2a024d1ba59"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/repository-policy.js",
+      "read_sha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "read_version_total_lines": 90,
+      "read_ranges": [
+        [
+          50,
+          90
+        ]
+      ],
+      "covered_lines": 41,
+      "complete_for_read_version": false,
+      "pre_freeze_identity": {
+        "bytes": 3014,
+        "lines": 90,
+        "sha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde"
+      },
+      "read_bytes_match_pre_freeze": true
+    },
+    {
+      "path": "trai_brain/trai_core.js",
+      "read_sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "read_version_total_lines": 9,
+      "read_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "covered_lines": 9,
+      "complete_for_read_version": true,
+      "pre_freeze_identity": {
+        "bytes": 476,
+        "lines": 9,
+        "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55"
+      },
+      "read_bytes_match_pre_freeze": true
+    }
+  ],
+  "inherited_files": [
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "f2abb38fcdc33a455153e22b49b5a53652cdc6fa7aa0a446699a965bb05b78ff",
+      "pre_freeze_identity": {
+        "bytes": 2695245,
+        "lines": 14672,
+        "sha256": "1172f6dd68237bd7acc325c5247a4305b5e85615fc4a7bc770b388f77327c5cf"
+      },
+      "matches_baseline": false,
+      "note": "Parent-owned delivery additions; hash-only inspection in this topic, no content coverage or preservation-by-suffix claim."
+    },
+    {
+      "path": "config/settings.json",
+      "baseline_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "pre_freeze_identity": {
+        "bytes": 143522,
+        "lines": 4185,
+        "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseline_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "pre_freeze_identity": {
+        "bytes": 271230,
+        "lines": 5890,
+        "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "core/StateManager.js",
+      "baseline_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "pre_freeze_identity": {
+        "bytes": 213782,
+        "lines": 5198,
+        "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseline_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "pre_freeze_identity": {
+        "bytes": 273351,
+        "lines": 4758,
+        "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baseline_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "pre_freeze_identity": {
+        "bytes": 97289,
+        "lines": 2393,
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baseline_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "pre_freeze_identity": {
+        "bytes": 23185,
+        "lines": 323,
+        "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baseline_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "pre_freeze_identity": {
+        "bytes": 31470,
+        "lines": 759,
+        "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baseline_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "pre_freeze_identity": {
+        "bytes": 9715,
+        "lines": 232,
+        "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baseline_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "pre_freeze_identity": {
+        "bytes": 55088,
+        "lines": 1256,
+        "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+      },
+      "matches_baseline": true,
+      "note": "Inherited bytes match original baseline; hash-only check is not body-read coverage unless also listed above."
+    }
+  ],
+  "controls": {
+    "synthetic_diagnostics": 0,
+    "tests": 0,
+    "paid_model_or_broker_calls": 0,
+    "private_runtime_payloads_opened": 0,
+    "pm2_operations": 0,
+    "git_mutations": 0,
+    "source_mutations": 0,
+    "cleanup_compression_archive_transfer_operations": 0,
+    "nested_agents": 0,
+    "private_payload_size_or_hash_inventory": false
+  },
+  "limits": [
+    "Source findings are not runtime/browser or power-loss proof.",
+    "No actual disk-savings or incident-cause claim.",
+    "No installed Node/PM2/MongoDB/server/filesystem version established.",
+    "No general retention ages, byte budgets or archive location set.",
+    "Pending plan comparison is permitted only in a separate post-freeze addendum."
+  ],
+  "primary_references": [
+    "https://nodejs.org/api/fs.html#fsappendfilesyncpath-data-options",
+    "https://man7.org/linux/man-pages/man2/rename.2.html",
+    "https://man7.org/linux/man-pages/man2/fsync.2.html",
+    "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects",
+    "https://git-scm.com/docs/git-gc",
+    "https://github.com/websockets/ws/blob/8.18.3/doc/ws.md#websocketsenddata-options-callback",
+    "https://pm2.keymetrics.io/docs/usage/log-management/",
+    "https://www.mongodb.com/docs/manual/reference/command/renamecollection/"
+  ]
+}

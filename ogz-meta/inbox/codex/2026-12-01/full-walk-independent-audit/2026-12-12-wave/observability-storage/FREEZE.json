@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "phase": "independent_pre_comparison",
+  "frozen_at_utc": "2026-12-12T12:49:10.895786+00:00",
+  "researcher": "/root/astra_research_c",
+  "source_baseline": {
+    "branch": "codex/archive-legacy-env",
+    "topic_start_head": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+    "earlier_alignment_head": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+    "later_parent_reported_document_delivery": "68cdbc97",
+    "latest_full_head_not_queried": "No further Git operations under assignment.",
+    "read_only_git_exception": "Topic entry repeated branch/HEAD/tracked-status metadata. No Git mutation; parent notified and acknowledged disclosure."
+  },
+  "artifacts": [
+    {
+      "path": "ASSIGNMENT.md",
+      "sha256": "22061184f8f14a0c1f39d54babdd1e14eb0685311ffb01f365fa975dea862931",
+      "bytes": 3083,
+      "owner": "parent"
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "caad1c7b826c466edde5a6d980e98d46bcf559693e8d71c2186fe243d813987c",
+      "bytes": 16635,
+      "owner": "/root/astra_research_c"
+    },
+    {
+      "path": "OWNERSHIP-MATRIX.md",
+      "sha256": "34735d8696eec1edc6deccf91add77ffde2b2c07e91136f36a69621715a6a5f8",
+      "bytes": 15876,
+      "owner": "/root/astra_research_c"
+    },
+    {
+      "path": "ACCEPTANCE.md",
+      "sha256": "9f04cda4346e9c343fb9416fcc67f1a63a63bb5030284f9ddff928dd2f626542",
+      "bytes": 12452,
+      "owner": "/root/astra_research_c"
+    },
+    {
+      "path": "REFERENCES.md",
+      "sha256": "5bfa69b0c867dc701d6a4b2036c08258fe50cff41d5b36ac70b653fe67a41812",
+      "bytes": 4290,
+      "owner": "/root/astra_research_c"
+    },
+    {
+      "path": "CATALOG-HANDOFF.md",
+      "sha256": "1d591333e70f3e5859c61509dd699beb9c7749f97347c2db0a81235b263823a0",
+      "bytes": 7586,
+      "owner": "/root/astra_research_c"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "d699fb7a43a8eb272454eb729e97ad07267f7a25957de0667c4635deec1839ab",
+      "bytes": 34542,
+      "owner": "/root/astra_research_c"
+    }
+  ],
+  "artifact_bytes": 94464,
+  "coverage": {
+    "files": 44,
+    "complete_read_versions": 17,
+    "unique_numbered_lines": 8425
+  },
+  "source_identities_at_freeze": [
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "bytes": 103910
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "bytes": 143522
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "bytes": 6379
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "bytes": 16395
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "bytes": 7390
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "bytes": 2678
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "bytes": 3932
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "bytes": 271230
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "bytes": 14713
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+      "bytes": 16802
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "bytes": 18361
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "bytes": 213782
+    },
+    {
+      "path": "core/Supervisor.js",
+      "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "bytes": 47360
+    },
+    {
+      "path": "core/Telemetry.js",
+      "sha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "bytes": 5773
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "bytes": 66712
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "bytes": 80566
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "bytes": 18812
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "bytes": 102227
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "bytes": 44812
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "bytes": 48003
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "bytes": 51643
+    },
+    {
+      "path": "ecosystem.config.js",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "bytes": 4560
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "bytes": 273351
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/ASSIGNMENT.md",
+      "sha256": "22061184f8f14a0c1f39d54babdd1e14eb0685311ffb01f365fa975dea862931",
+      "bytes": 3083
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "sha256": "c6a4654d5454c9070178dd1d8951c551acbaac03dc667d8ad155aa2406cea8e7",
+      "bytes": 10580
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "bytes": 39610
+    },
+    {
+      "path": "public/trade-journal.html",
+      "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+      "bytes": 53477
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "bytes": 189919
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "bytes": 24816
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "sha256": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "bytes": 6614
+    },
+    {
+      "path": "tools/decision-autopsy-report.js",
+      "sha256": "353613d2cc7bacd42ebe7b8b10a17f5bb204ccd5c392d8a60560f9e0aae261fc",
+      "bytes": 14674
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "bytes": 7639
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202",
+      "bytes": 93864
+    },
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348",
+      "bytes": 139482
+    },
+    {
+      "path": "trai_brain/mercury-bridge/mongo-store.js",
+      "sha256": "865c74976f56ab44eb0c546bf737b5519875f7c5ead900fdad7581a5dcc0e801",
+      "bytes": 11579
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31",
+      "bytes": 54746
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "sha256": "449a9273794ffcbac65f8583bff8203541d2018210c5f78dab81d2a024d1ba59",
+      "bytes": 93092
+    },
+    {
+      "path": "trai_brain/repository-policy.js",
+      "sha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "bytes": 3014
+    },
+    {
+      "path": "trai_brain/trai_core.js",
+      "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "bytes": 476
+    }
+  ],
+  "drift_since_manifest_check": [],
+  "read_version_difference_note": "Wave README read-version cc6e67a3 (124 lines) differs from parent delivery version c6a4654d (137 lines). Both exact hashes are retained in SOURCE-MANIFEST.json; later body not opened before freeze.",
+  "inherited_file_check": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "1172f6dd68237bd7acc325c5247a4305b5e85615fc4a7bc770b388f77327c5cf",
+      "matches_original_baseline": false,
+      "note": "Parent-owned delivery additions; no agent edit or full current body-read claim."
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matches_original_baseline": true,
+      "note": "Inherited bytes rechecked unchanged."
+    }
+  ],
+  "document_verification": {
+    "citations_checked": 157,
+    "numbered_coverage_exception": "One explicitly labelled routing citation in OWNERSHIP-MATRIX.md: run-empire-v2.js:1551,1570. Exact matched source lines were seen through rg; surrounding bodies not claimed as read.",
+    "json_manifest_parsed": true
+  },
+  "no_pending_plan_or_peer_report_opened": true,
+  "synthetic_diagnostics_or_tests_run": false,
+  "source_or_runtime_mutation": false,
+  "git_metadata_exception": "Topic entry repeated branch/HEAD/tracked-status metadata. No Git mutation; parent notified and acknowledged disclosure.",
+  "next_phase": "Parent-authorized comparison only in a separate post-freeze addendum. Frozen originals must remain unchanged."
+}

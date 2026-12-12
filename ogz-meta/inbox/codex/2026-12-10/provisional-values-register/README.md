@@ -238,6 +238,14 @@ broker pricing or newly selected production values.
 
 ## December 12 research control inventory — no value changes
 
+The [storage ownership handoff](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/CATALOG-HANDOFF.md)
+records current memory/list/queue/capture limits, writer intervals and their exact
+owners. A list limit does not necessarily bound file reading or disk usage. The
+pending retention design's 256 MiB total, seven-day age, 8 MiB segment target and
+2 GiB engineering ceiling are proposals, not deployed controls or calibrated
+capacity. No existing value or customer-history retention changed. Conditions
+for source-copy cleanup are separate from any later protected-history migration.
+
 The [independent lifecycle wave](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md)
 adds source inventories for later calibration without declaring existing settings
 new provisional choices or selecting replacements:
