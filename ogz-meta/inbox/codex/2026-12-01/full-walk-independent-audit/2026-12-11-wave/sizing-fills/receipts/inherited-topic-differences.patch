@@ -1,0 +1,564 @@
+diff --git a/config/settings.json b/config/settings.json
+index e3b3ca4b..b19c4e0b 100644
+--- a/config/settings.json
++++ b/config/settings.json
+@@ -1586,6 +1586,7 @@
+     "unweightedResultWeight": 0.1,
+     "maxPatterns": 10000,
+     "dtwThreshold": 0.62,
++    "querySimilarityThreshold": 0.8,
+     "persistToDisk": true,
+     "saveIntervalMs": 300000,
+     "bank": {
+@@ -1599,12 +1600,12 @@
+       "promoteMinAvgR": 0.15,
+       "quarantineMaxWinRate": 0.45,
+       "maxPatterns": 10000
+-    },
+-    "querySimilarityThreshold": 0.8
++    }
+   },
+   "positionSizing": {
+     "basePositionSize": 0.01,
+     "maxPositionSize": 0.05,
++    "maxTotalExposure": 0.25,
+     "maxPositions": 3,
+     "confluenceMultipliers": {
+       "1": 1,
+@@ -1872,9 +1873,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "liquidity_absorbed"
+-      ],
++      "invalidationConditions": [],
+       "_validated": "2026-03-20"
+     },
+     "BreakRetest": {
+@@ -1956,9 +1955,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "break_retest_invalidated"
+-      ],
++      "invalidationConditions": [],
+       "rewardRiskRatio": 1.5,
+       "stopBufferAtrMultiplier": 0.2,
+       "_validated": null
+@@ -2126,9 +2123,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "sr_break"
+-      ],
++      "invalidationConditions": [],
+       "_validated": "2026-03-20"
+     },
+     "CandlePattern": {
+@@ -2210,9 +2205,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "pattern_invalidated"
+-      ]
++      "invalidationConditions": []
+     },
+     "MarketRegime": {
+       "profitManagement": {
+@@ -2457,10 +2450,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "fvg_filled",
+-        "or_break_reversal"
+-      ],
++      "invalidationConditions": [],
+       "stopBufferPct": 0.05,
+       "targetRR": 2
+     },
+@@ -2543,9 +2533,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "sweep_absorbed"
+-      ]
++      "invalidationConditions": []
+     },
+     "DonchianBreakout": {
+       "profitManagement": {
+@@ -2714,9 +2702,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "ema_pullback_invalidated"
+-      ],
++      "invalidationConditions": [],
+       "_validated": null
+     },
+     "EMATrendRetest": {
+@@ -2802,9 +2788,7 @@
+         "fraction": 0.5,
+         "remainderTrail": "atr"
+       },
+-      "invalidationConditions": [
+-        "ema_retest_failed"
+-      ],
++      "invalidationConditions": [],
+       "_validated": null
+     },
+     "RSI2MeanReversion": {
+@@ -3188,7 +3172,7 @@
+   "entryLogic": {
+     "warmupCandles": 15,
+     "sizing": {
+-      "absoluteCapPercent": 0.15,
++      "absoluteCapPercent": 0.075,
+       "stockShareRange": {
+         "enabled": true,
+         "minShares": 2,
+@@ -3902,14 +3886,14 @@
+     }
+   },
+   "fees": {
+-    "model": "per_share_minimum",
++    "model": "percent",
+     "makerFee": 0,
+     "takerFee": 0,
+-    "perShare": 0.005,
+-    "minOrderFee": 0.75,
++    "perShare": 0,
++    "minOrderFee": 0,
+     "slippage": 0.0005,
+-    "totalRoundTrip": 0.005,
+-    "safetyBuffer": 0.001
++    "totalRoundTrip": 0,
++    "safetyBuffer": 0
+   },
+   "filters": {
+     "atrEnabled": true,
+diff --git a/core/OrderExecutor.js b/core/OrderExecutor.js
+index 9adc10c9..7a7536d6 100644
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -19,6 +19,7 @@ const { getBrokerInfo } = require('../brokers/BrokerRegistry');
+ // Phase 4 REWRITE: FeatureFlagManager removed - AGGRESSIVE_LEARNING_MODE deleted
+ const { TradingProofLogger } = require('../ogz-meta/claudito-logger');
+ const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');  // CHANGE 2026-03-18: Unified pattern store
++
+ const { createTraceId, emitTrace } = require('./TraceSpine');
+ const { getNarrator } = require('./TradeNarrator');
+ const FeeModel = require('./FeeModel');
+@@ -2454,7 +2455,7 @@ class OrderExecutor {
+     return this._percentDistanceDecimal(exitContract.stopLossPercent, 'exitContract.stopLossPercent');
+   }
+ 
+-  _applyStockShareRange({ orderQuantity, price, exitContract, absoluteCapSizeUsd, capReason }) {
++  _applyStockShareRange({ orderQuantity, price, exitContract, entryBudgetUsd, absoluteCapSizeUsd, capReason }) {
+     const range = {
+       enabled: ConfigLoader.get('entryLogic.sizing.stockShareRange.enabled'),
+       minShares: ConfigLoader.get('entryLogic.sizing.stockShareRange.minShares'),
+@@ -2478,14 +2479,16 @@ class OrderExecutor {
+     }
+ 
+     const minShares = Math.ceil(configuredMinShares);
++    // A configured share minimum cannot enlarge an order beyond its already
++    // resolved sizing budget. Conflicting limits use the existing refusal.
+     // Resolve the dollar ceiling before a minimum can raise the quantity.
+     let absoluteCapShares = Math.floor(absoluteCapSizeUsd / price);
+     // Division can round up at a whole-share boundary; dollars remain binding.
+     if (absoluteCapShares * price > absoluteCapSizeUsd) {
+       absoluteCapShares -= 1;
+     }
+-    const caps = [absoluteCapShares];
+-    const reasons = [capReason];
++    const caps = [Math.floor(entryBudgetUsd / price), absoluteCapShares];
++    const reasons = ['entry_sizing_budget', capReason];
+ 
+     const configuredMaxShares = Number(range.maxShares);
+     if (Number.isFinite(configuredMaxShares) && configuredMaxShares > 0) {
+@@ -2628,34 +2631,43 @@ class OrderExecutor {
+     const scope = this._runtimeScope(symbol, { timeframe });
+     const capPercent = absoluteCapPercent ?? this._resolveAbsolutePositionCap();
+     const requestedSizeUsd = positionSize * sizingMultiplier;
+-    const absoluteCapSizeUsd = currentBalance * capPercent;
++    const absoluteCapSizeUsd = currentEquity * capPercent;
+     const maxPositionSizeUsd = currentBalance * ConfigLoader.get('positionSizing.maxPositionSize');
+     const cappedByAbsoluteCap = requestedSizeUsd > absoluteCapSizeUsd && absoluteCapSizeUsd <= maxPositionSizeUsd;
+     const cappedByPositionMaximum = requestedSizeUsd > maxPositionSizeUsd && maxPositionSizeUsd < absoluteCapSizeUsd;
+-    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd);
++    const pendingExposureUsd = [...this.pendingEntries].reduce((sum, [asset, value]) => (
++      stateManager.getTradesBySymbol(asset).length === 0
++        && !stateManager.getBrokerOrders().some(order => order.symbol === asset && !order.settled)
++        ? sum + value : sum
++    ), 0);
++    const openExposureUsd = Math.max(0, currentEquity - currentBalance);
++    const maxTotalExposure = ConfigLoader.get('positionSizing.maxTotalExposure');
++    const remainingExposureUsd = Math.max(0, currentEquity * maxTotalExposure - openExposureUsd - pendingExposureUsd);
++    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd, currentBalance, remainingExposureUsd);
+     if (cappedByAbsoluteCap) {
+       console.log(`Position absolute-capped final size: $${requestedSizeUsd.toFixed(2)} -> $${sizeUsd.toFixed(2)} (${(capPercent * 100).toFixed(2)}% ABSOLUTE_POSITION_CAP)`);
+     }
+     if (cappedByPositionMaximum) {
+-      console.log(`[POSITION_MAXIMUM] Requested ${requestedSizeUsd.toFixed(2)}, configured ceiling ${maxPositionSizeUsd.toFixed(2)}, planned ${sizeUsd.toFixed(2)}`);
++      console.log(`[POSITION_MAXIMUM] Requested $${requestedSizeUsd.toFixed(2)}, configured ceiling $${maxPositionSizeUsd.toFixed(2)}, planned $${sizeUsd.toFixed(2)}`);
+     }
+     const quantityUnit = this._orderQuantityUnit(scope);
+-    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, price, scope, { forceWholeShares });
++    const simulationSlippage = this.ctx.backtestMode || this.ctx.paperTrading ? ConfigLoader.get('fees.slippage') : 0;
++    const budgetPrice = price * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);
++    let orderQuantity = sizeUsd > 0
++      ? this._orderQuantityFromSizeUsd(sizeUsd, budgetPrice, scope, { forceWholeShares }) : 0;
+     let shareRange = null;
+     if (quantityUnit === 'shares') {
+       shareRange = this._applyStockShareRange({
+         orderQuantity,
+-        price,
++        price: budgetPrice,
+         exitContract,
++        entryBudgetUsd: sizeUsd,
+         absoluteCapSizeUsd: Math.min(absoluteCapSizeUsd, maxPositionSizeUsd),
+         capReason: maxPositionSizeUsd < absoluteCapSizeUsd ? 'configured_position_maximum' : 'absolute_position_cap',
+       });
+       orderQuantity = shareRange.orderQuantity;
+     }
+-    let plannedSizeUsd = sizeUsd;
+-    if (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted)) {
+-      plannedSizeUsd = orderQuantity * price;
+-    }
++    const plannedSizeUsd = orderQuantity * budgetPrice;
+ 
+     const entryPlan = {
+       traceId: decision.traceId || null,
+@@ -2676,8 +2688,10 @@ class OrderExecutor {
+       sessionRouterEpoch: decision.sessionRouterEpoch,
+       sessionRouterTransitionId: decision.sessionRouterTransitionId,
+       price,
++      budgetPrice,
+       accountBalance: currentBalance,
+       currentEquity,
++      configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),
+       baseSizeUsd: positionSize,
+       requestedSizeUsd,
+       sizeUsd: plannedSizeUsd,
+@@ -2686,9 +2700,12 @@ class OrderExecutor {
+       cappedByAbsoluteCap,
+       maxPositionSizeUsd,
+       cappedByPositionMaximum,
+-      configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),
++      maxTotalExposure,
++      openExposureUsd,
++      pendingExposureUsd,
++      remainingExposureUsd,
+       stockShareRange: shareRange?.bounds || null,
+-      stockShareRangeBlockReason: shareRange?.blockReason || null,
++      stockShareRangeBlockReason: remainingExposureUsd <= 0 ? 'max_total_exposure' : (shareRange?.blockReason || null),
+       confidence: decision.confidence,
+       tradeConfidence,
+       confidenceMultiplier,
+@@ -3304,6 +3321,8 @@ class OrderExecutor {
+         basePositionPercent = basePositionPercent * confidenceMultiplier;
+       }
+ 
++
++
+       // FIX 2026-03-06: ENFORCE MAX_POSITION_SIZE cap after confidence multiplier
+       const maxPositionPercent = ConfigLoader.get('positionSizing.maxPositionSize');
+       if (isEntryAction && basePositionPercent > maxPositionPercent) {
+@@ -3322,13 +3341,13 @@ class OrderExecutor {
+       }
+ 
+       // Phase 4 REWRITE: AGGRESSIVE_LEARNING_MODE removed - use ConfigLoader for all sizing
+-      const baseSizeUSD = isEntryAction ? currentBalance * basePositionPercent : 0;
++      const baseSizeUSD = isEntryAction ? currentEquity * basePositionPercent : 0;
+ 
+       // FIX 2026-03-28: Position size stays in USD (no BTC conversion for stocks)
+       const positionSize = baseSizeUSD;
+ 
+       if (isEntryAction) {
+-        console.log(`Position sizing: Balance=$${currentBalance.toFixed(2)}, Percent=${(basePositionPercent*100).toFixed(1)}%, USD=$${positionSize.toFixed(2)}`);
++        console.log(`Position sizing: Equity=$${currentEquity.toFixed(2)}, Available=$${currentBalance.toFixed(2)}, Percent=${(basePositionPercent*100).toFixed(1)}%, USD=$${positionSize.toFixed(2)}`);
+       }
+ 
+       // CHECKPOINT 2: Position sizing
+@@ -3427,6 +3446,7 @@ class OrderExecutor {
+           orderQuantity: entryPlan.orderQuantity,
+           side: 'entry',
+         });
++        this.pendingEntries.set(symbol, entryPlan.sizeUsd);
+         emitTrace(this.ctx, 'ORDER_PLAN', {
+           ...executionScope,
+           traceId,
+@@ -3442,6 +3462,10 @@ class OrderExecutor {
+           stockShareRange: entryPlan.stockShareRange,
+           entryStrategy: entryPlan.entryStrategy,
+           configuration: entryPlan.frozenExitPolicy.configuration,
++          budget: { equity: entryPlan.currentEquity, availableCapital: entryPlan.accountBalance,
++            absoluteCapPercent: entryPlan.absoluteCapPercent, maxTotalExposure: entryPlan.maxTotalExposure,
++            openExposureUsd: entryPlan.openExposureUsd, pendingExposureUsd: entryPlan.pendingExposureUsd,
++            remainingExposureUsd: entryPlan.remainingExposureUsd, price: entryPlan.budgetPrice },
+           riskGates: [],
+         });
+         const gateResult = await this._runPreOrderEntryGate(entryPlan);
+@@ -5067,6 +5091,8 @@ class OrderExecutor {
+             // Updates RiskManager's own-fill realized P&L ledger for Trey drawdown-law reporting.
+             const longResultPnlDollars = this._firstFiniteNumber(completeTradeResult.pnlDollars);
+             const longResultPnlPercent = this._firstFiniteNumber(completeTradeResult.pnl);
++
++
+             const longResultStrategy = this._firstNonEmptyString(buyTrade.entryStrategy, buyTrade.strategy);
+ 
+             if (this.ctx.riskManager && longResultPnlDollars !== null) {
+@@ -5094,6 +5120,8 @@ class OrderExecutor {
+               console.warn('[RISK] Skipped trade result update: missing finite P&L dollars');
+             }
+ 
++
++
+             const traiLearningIndicators = this._buildTraiLearningIndicators(buyTrade);
+             const traiLearningTrend = buyTrade.entryIndicators?.trend ?? buyTrade.indicators?.trend ?? null;
+             const traiLearningVolatility = this._firstFiniteNumber(
+@@ -5338,6 +5366,9 @@ class OrderExecutor {
+             exitReason: this._firstNonEmptyString(decision.exitReason)
+           };
+           const shortResultPnlDollars = this._firstFiniteNumber(completeTradeResult.pnlDollars);
++
++
++
+           const shortResultStrategy = this._firstNonEmptyString(shortTrade.entryStrategy, shortTrade.strategy);
+ 
+           // Record trade
+@@ -5710,6 +5741,8 @@ class OrderExecutor {
+             console.warn('[RISK] Skipped short trade result update: missing finite P&L dollars');
+           }
+ 
++
++
+           // TRAI learning — mirror SELL path for short trade outcomes
+           if (this.ctx.trai && this.pendingTraiDecisions?.has(shortTrade.orderId)) {
+             const traiDecisionData = this.pendingTraiDecisions.get(shortTrade.orderId);
+@@ -5849,9 +5882,6 @@ class OrderExecutor {
+         });
+       }
+ 
+-
+-
+-
+   }
+ 
+ 
+diff --git a/core/StateManager.js b/core/StateManager.js
+index c487ca99..1bbcfcf7 100644
+--- a/core/StateManager.js
++++ b/core/StateManager.js
+@@ -5011,7 +5011,8 @@ class StateManager {
+         tradeRevision: trade.tradeRevision,
+         operatorStop: trade.operatorStop ? clonePlain(trade.operatorStop) : null,
+         entryConfiguration: trade.frozenExitPolicy?.configuration ?? null,
+-        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null
++        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
++        strategyStopLossPercent: trade.exitContract?.stopLossPercent ?? null
+       };
+     });
+   }
+diff --git a/foundation/ConfigLoader.js b/foundation/ConfigLoader.js
+index f429bb50..6141ccff 100644
+--- a/foundation/ConfigLoader.js
++++ b/foundation/ConfigLoader.js
+@@ -410,7 +410,9 @@ function loadDotenvValues(envPath) {
+   }
+ }
+ 
+-const VALID_LAUNCH_MODES = Object.freeze(new Set(['live', 'paper', 'backtest']));
++// Launch profiles describe paper startup or file-backed backtesting, never
++// permission to activate live trading (Trey's walk, Part A10).
++const VALID_LAUNCH_MODES = Object.freeze(new Set(['paper', 'backtest']));
+ const VALID_DIRECTION_FILTERS = Object.freeze(new Set(['both', 'long_only', 'short_only']));
+ const VALID_SESSION_ROUTER_MODES = Object.freeze(new Set(['static', 'scheduled']));
+ const VALID_SESSION_ROUTER_STATIC_SESSIONS = Object.freeze(new Set(['stocks', 'crypto']));
+@@ -446,7 +448,7 @@ function resolveLaunchProfileName(sourceEnv, launchProfiles = requireLaunchProfi
+ function normalizeLaunchMode(profileName, profile) {
+   const mode = String(profile?.mode || '').trim().toLowerCase();
+   if (!VALID_LAUNCH_MODES.has(mode)) {
+-    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be live, paper, or backtest`);
++    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be paper or backtest; live activation is not a launch setting`);
+   }
+   if (typeof profile.confirmLive !== 'boolean') {
+     throw new Error(`[ConfigLoader] launchProfiles.${profileName}.confirmLive must be boolean`);
+@@ -1833,7 +1835,7 @@ function validate(config, sources = {}, opts = {}) {
+     errors.push('mode.launchProfile must resolve from PROFILE or config/settings.json launchProfiles.defaultProfile');
+   }
+   if (!VALID_LAUNCH_MODES.has(config.mode.execution)) {
+-    errors.push(`mode.execution must be live, paper, or backtest; got ${config.mode.execution || '(missing)'}`);
++    errors.push(`mode.execution must be paper or backtest at launch; got ${config.mode.execution || '(missing)'}`);
+   }
+   if (config.mode.backtest && !activeRunDescriptor) {
+     errors.push('backtest mode requires a typed BACKTEST_RUN_DESCRIPTOR_PATH');
+@@ -1900,11 +1902,6 @@ function validate(config, sources = {}, opts = {}) {
+     warnings.push(`minTradeConfidence very low (${config.confidence.minTradeConfidence}) — bot will enter on weak signals`);
+   }
+ 
+-  // Sizing
+-  if (config.positionSizing.maxPositionSize > 0.25) {
+-    errors.push(`maxPositionSize too high: ${config.positionSizing.maxPositionSize} (>25% of account per trade)`);
+-  }
+-
+   const feeModel = String(config.fees.model || '').trim().toLowerCase();
+   // Tiers must be above fees. Percent fees can be checked statically; per-share
+   // minimum fees require order quantity/notional and are enforced by FeeModel at runtime.
+@@ -1931,7 +1928,7 @@ function validate(config, sources = {}, opts = {}) {
+   if (!Number.isFinite(config.fees.totalRoundTrip) || config.fees.totalRoundTrip < 0) {
+     errors.push(`FEE_TOTAL_ROUNDTRIP out of range: ${config.fees.totalRoundTrip}`);
+   }
+-  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0) {
++  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0 || config.fees.slippage >= 1) {
+     errors.push(`FEE_SLIPPAGE out of range: ${config.fees.slippage}`);
+   }
+   if (!Number.isFinite(config.fees.safetyBuffer) || config.fees.safetyBuffer < 0) {
+@@ -2007,12 +2004,6 @@ function validate(config, sources = {}, opts = {}) {
+       errors.push(`LIVE_TRADING=true requires launchProfiles.<profile>.confidence.minTradeConfidence, got ${minTradeConfidenceSource || 'missing'}`);
+     }
+   }
+-  if (config.mode.liveTrading && config.evalRules.enabled !== true) {
+-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false because EvalRuleEngine fails open when disabled');
+-  }
+-  if (config.mode.liveTrading && config.evalRules.enabled === true && config.evalRules.ttp.enabled !== true) {
+-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false while eval rules are enabled because TTP rules fail open when disabled');
+-  }
+   if (config.mode.liveTrading && config.webhookOrders.enabled && !config.webhookOrders.webhookUrl) {
+     errors.push('LIVE_TRADING=true cannot run with WEBHOOK_ORDERS_ENABLED=true and missing SIGNALSTACK_WEBHOOK_URL');
+   }
+@@ -2667,11 +2658,6 @@ const ENTRY_CONFIRMATION_FIELDS = {
+ // This is the delivered hot-edit surface, not a list of every declared setting.
+ // Add fields only with their producer/consumer connection in the same change.
+ const EDITABLE_SETTINGS = deepFreeze({
+-  'strategyBehavior.regimeBoostMinConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Regime boost minimum confidence', effect: 'next_strategy_evaluation' },
+-  'orchestrator.minCandlesSmartMoneySweep': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep wrapper minimum candles', effect: 'next_strategy_evaluation' },
+-  'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },
+-  'fibonacci.minimumHistoryCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci minimum history candles', effect: 'next_fibonacci_analysis' },
+-  'entryLogic.warmupCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Global analysis warmup candles', effect: 'next_entry_evaluation' },
+   ...Object.fromEntries([
+     'EMASMACrossover', 'LiquiditySweep', 'BreakRetest', 'RSI', 'MADynamicSR',
+     'CandlePattern', 'MarketRegime', 'OGZTPO', 'OpeningRangeBreakout', 'SmartMoneySweep',
+@@ -2765,6 +2751,7 @@ const EDITABLE_SETTINGS = deepFreeze({
+   'exitContracts.RSI.stopLossPercent': { type: 'number', min: -100, max: 0, exclusiveMax: true, unit: 'percent', label: 'RSI base stop loss before ATR and volatility adjustments', effect: 'new_trades_only' },
+   'exitContracts.RSI.maxHoldTimeMinutes': { type: 'number', min: 0, exclusiveMin: true, max: Number.MAX_VALUE, unit: 'minutes', label: 'RSI maximum hold time', effect: 'new_trades_only' },
+   'exitContracts.RSI.minConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'RSI contract minimum confidence', effect: 'next_entry_evaluation' },
++  'strategyBehavior.regimeBoostMinConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Regime boost minimum confidence', effect: 'next_strategy_evaluation' },
+   'strategyBehavior.trendRegimeGate.enabled': { type: 'boolean', unit: 'boolean', label: 'Require trending regime for selected strategies', effect: 'next_strategy_evaluation' },
+   'strategyBehavior.trendRegimeGate.minConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Trending regime minimum confidence', effect: 'next_strategy_evaluation' },
+   'strategyBehavior.trendRegimeGate.strategies': { type: 'array', itemType: 'string', minItems: 0, label: 'Strategies requiring a trending regime', effect: 'next_strategy_evaluation' },
+@@ -2782,6 +2769,10 @@ const EDITABLE_SETTINGS = deepFreeze({
+   'orchestrator.mtfAdapter.indicatorPeriods.bollingerPeriod': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'MTF bollingerPeriod', effect: 'next_mtf_observation_and_decision_capture' },
+   'orchestrator.mtfAdapter.indicatorPeriods.bollingerStd': { type: 'number', unit: 'standard deviations', min: 0, max: Number.MAX_SAFE_INTEGER, label: 'MTF bollingerStd', effect: 'next_mtf_observation_and_decision_capture' },
+   'orchestrator.mtfAdapter.minCandlesForAnalysis': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'MTF minimum analysis candles', effect: 'next_mtf_observation_and_decision_capture' },
++  'entryLogic.warmupCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Global analysis warmup candles', effect: 'next_entry_evaluation' },
++  'fibonacci.minimumHistoryCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci minimum history candles', effect: 'next_fibonacci_analysis' },
++  'orchestrator.minCandlesSmartMoneySweep': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep wrapper minimum candles', effect: 'next_strategy_evaluation' },
++  'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },
+   'fibonacci.levels': { type: 'array', itemType: 'number', itemMin: 0, maxItems: Number.MAX_SAFE_INTEGER, minItems: 1, label: 'Fibonacci retracement levels', effect: 'next_fibonacci_analysis' },
+   'fibonacci.goldenZone': { type: 'array', itemType: 'number', itemMin: 0, maxItems: 2, minItems: 2, label: 'Fibonacci golden-zone bounds', effect: 'next_fibonacci_analysis' },
+   'fibonacci.lookbackCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci swing lookback', effect: 'next_fibonacci_analysis' },
+@@ -3066,6 +3057,27 @@ const EDITABLE_SETTINGS = deepFreeze({
+     type: 'string', unit: 'choice', values: ['tap', 'rejection'],
+     label: 'NoWick pending-level entry mode', effect: 'next_NoWick_pending_entry_evaluation',
+   },
++  ...Object.fromEntries([
++    ['confidenceBase', 'PropSafe base confidence'],
++    ['confidenceTrendBonus', 'PropSafe trend confidence contribution'],
++    ['confidencePullbackBonus', 'PropSafe pullback confidence contribution'],
++    ['confidenceConfirmationBonus', 'PropSafe confirmation confidence contribution'],
++    ['confidenceFreshCrossBonus', 'PropSafe fresh-cross confidence contribution'],
++    ['maxConfidence', 'PropSafe confidence ceiling'],
++  ].map(([key, label]) => [`strategies.PropSafeEMAPullback.${key}`, {
++    type: 'number', unit: 'fraction', min: 0, max: 1,
++    label, effect: 'next_entry_evaluation',
++  }])),
++  ...Object.fromEntries([
++    ['confidenceBase', 'EMA retest base confidence'],
++    ['confidenceSlopeBonus', 'EMA retest slope confidence contribution'],
++    ['confidenceRetestBonus', 'EMA retest quality confidence contribution'],
++    ['confidenceConfirmationBonus', 'EMA retest confirmation confidence contribution'],
++    ['maxConfidence', 'EMA retest confidence ceiling'],
++  ].map(([key, label]) => [`strategies.EMATrendRetest.${key}`, {
++    type: 'number', unit: 'fraction', min: 0, max: 1,
++    label, effect: 'next_entry_evaluation',
++  }])),
+   ...Object.fromEntries([
+     ['sessionLookback', 'BreakRetest level lookback', { unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true }],
+     ['minLevelTests', 'BreakRetest minimum level tests', { unit: 'tests', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true }],
+@@ -3148,27 +3160,6 @@ const EDITABLE_SETTINGS = deepFreeze({
+     type: 'boolean', unit: 'boolean', scope: 'active_launch_profile',
+     label: `Enable ${label} strategy`, effect: 'next_entry_evaluation',
+   }])),
+-  ...Object.fromEntries([
+-    ['confidenceBase', 'PropSafe base confidence'],
+-    ['confidenceTrendBonus', 'PropSafe trend confidence contribution'],
+-    ['confidencePullbackBonus', 'PropSafe pullback confidence contribution'],
+-    ['confidenceConfirmationBonus', 'PropSafe confirmation confidence contribution'],
+-    ['confidenceFreshCrossBonus', 'PropSafe fresh-cross confidence contribution'],
+-    ['maxConfidence', 'PropSafe confidence ceiling'],
+-  ].map(([key, label]) => [`strategies.PropSafeEMAPullback.${key}`, {
+-    type: 'number', unit: 'fraction', min: 0, max: 1,
+-    label, effect: 'next_entry_evaluation',
+-  }])),
+-  ...Object.fromEntries([
+-    ['confidenceBase', 'EMA retest base confidence'],
+-    ['confidenceSlopeBonus', 'EMA retest slope confidence contribution'],
+-    ['confidenceRetestBonus', 'EMA retest quality confidence contribution'],
+-    ['confidenceConfirmationBonus', 'EMA retest confirmation confidence contribution'],
+-    ['maxConfidence', 'EMA retest confidence ceiling'],
+-  ].map(([key, label]) => [`strategies.EMATrendRetest.${key}`, {
+-    type: 'number', unit: 'fraction', min: 0, max: 1,
+-    label, effect: 'next_entry_evaluation',
+-  }])),
+   'strategies.EMATrendRetest.emaPeriods': {
+     type: 'string', format: 'integer_list', unit: 'EMA periods in candles', itemMin: 1, itemExclusiveMin: true,
+     itemInteger: true, minItems: 1,
+@@ -3825,7 +3816,6 @@ const EDITABLE_SETTINGS = deepFreeze({
+     label: 'Minimum candle-pattern confidence',
+     effect: 'next_pattern_evaluation',
+   },
+-
+   'filters.atrEnabled': {
+     type: 'boolean', unit: 'boolean', label: 'ATR entry filter',
+     effect: 'next_strategy_evaluation',
+diff --git a/ogzprime-ssl-server.js b/ogzprime-ssl-server.js
+index 8d144d83..38f7f23a 100644
+--- a/ogzprime-ssl-server.js
++++ b/ogzprime-ssl-server.js
+@@ -1956,7 +1956,11 @@ wss.on('connection', (ws, req) => {
+       }
+ 
+       // Handle bot 
+-            if (data.type === 'identify' && data.source === 'trading_bot') {
++      if (data.type === 'identify' && data.source === 'trading_bot') {
++        if (!ws.botAuthenticated) {
++          ws.send(JSON.stringify({ type: 'error', message: 'Bot authentication required' }));
++          return;
++        }
+         console.log('[WS] Trading bot identified');
+         ws.clientType = 'bot';
+ 
+@@ -2091,6 +2095,7 @@ wss.on('connection', (ws, req) => {
+         console.log(`[WS] Dashboard asset_change ${asset} kept display-only; not relayed to bot runtime`);
+       }
+ 
++      // CHANGE 2026-02-10: RELAY Dashboard -> Bot (for journal/replay requests)
+       // Read all connected owners; a save addresses the exact returned ownerId.
+       // The connection identity is relay-owned, never accepted from a payload.
+       if (ws.clientType === 'dashboard' && (data.type === 'get_settings' || data.type === 'save_settings')) {
+@@ -2159,7 +2164,6 @@ wss.on('connection', (ws, req) => {
+         return;
+       }
+ 
+-      // CHANGE 2026-02-10: RELAY Dashboard -> Bot (for journal/replay requests)
+       if (ws.clientType === 'dashboard' && (
+           data.type.startsWith('request_journal') ||
+           data.type.startsWith('request_replay'))) {

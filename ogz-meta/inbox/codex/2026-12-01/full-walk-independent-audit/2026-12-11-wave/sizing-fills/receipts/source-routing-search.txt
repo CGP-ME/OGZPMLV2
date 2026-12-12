@@ -1,0 +1,63 @@
+COMMAND: ['rg', '-n', 'DynamicPositionSizer|PositionSizer|positionSizer|PositionTracker|positionTracker|openPosition\\(', 'run-empire-v2.js', 'core', 'modules', 'brokers', 'foundation']
+EXIT: 0
+run-empire-v2.js:472:const PositionTracker = require('./core/PositionTracker');
+run-empire-v2.js:704:    this.positionTracker = new PositionTracker();
+run-empire-v2.js:1075:    // DynamicPositionSizer NOT WIRED - needs tuning. Using inline confidence multiplier.
+run-empire-v2.js:1076:    // See core/DynamicPositionSizer.js for the module (curves need calibration).
+run-empire-v2.js:1077:    this.dynamicPositionSizer = null;
+run-empire-v2.js:1334:      // DynamicPositionSizer NOT WIRED - using inline confidence multiplier
+run-empire-v2.js:1444:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+core/StateManager.js:37: * await stateManager.openPosition(500, 100, {
+core/StateManager.js:1224:   * await stateManager.openPosition(500, 100, {
+core/StateManager.js:1289:  async openPosition(size, price, context = {}) {
+core/StateManager.js:2942:    const isFromPositionTracker = stack.includes('PositionTracker');
+core/StateManager.js:2943:    if (!isFromPositionTracker) {
+core/StateManager.js:2956:      console.warn(`[StateManager] BYPASS DETECTED: updateActiveTrade() called from outside PositionTracker`);
+core/StateManager.js:3017:    // openPosition() saves AFTER updating BOTH activeTrades AND position atomically
+core/StateManager.js:4159:   * Call this after backtest to see which code paths bypassed PositionTracker
+core/PerformanceValidator.js:37:      ['QuantumPositionSizer', { trades: [], enabled: true, profitability: 0 }],
+core/PositionSizer.js:2: * PositionSizer - Position Size Calculator
+core/PositionSizer.js:12: * @module core/PositionSizer
+core/PositionSizer.js:22:class PositionSizer {
+core/PositionSizer.js:31:      throw new Error(`[PS-CRIT-01] PositionSizer requires positive finite maxPositionPercent via options or ConfigLoader (got: options=${fromOptions}, config=${fromConfig})`);
+core/PositionSizer.js:40:    console.log('[PositionSizer] Initialized (Phase 13)');
+core/PositionSizer.js:57:      console.warn('[PositionSizer] Invalid balance:', balance);
+core/PositionSizer.js:62:      console.warn('[PositionSizer] Invalid price:', price);
+core/PositionSizer.js:77:      console.log(`[PositionSizer] Aggressive learning: ${learningMultiplier}x`);
+core/PositionSizer.js:188:module.exports = PositionSizer;
+core/DynamicPositionSizer.js:2: * DynamicPositionSizer.js — Intelligent Position Sizing Engine
+core/DynamicPositionSizer.js:23: *   const sizer = new DynamicPositionSizer();
+core/DynamicPositionSizer.js:35: *     const sizing = this.ctx.dynamicPositionSizer.calculate({ ... });
+core/DynamicPositionSizer.js:38: * @module core/DynamicPositionSizer
+core/DynamicPositionSizer.js:52:class DynamicPositionSizer {
+core/DynamicPositionSizer.js:121:    console.log(`[DynamicPositionSizer] Initialized — base=${(this.basePositionPercent * 100).toFixed(1)}%, max=${(this.maxPositionPercent * 100).toFixed(1)}%`);
+core/DynamicPositionSizer.js:132:    console.log('[DynamicPositionSizer] Pattern memory connected');
+core/DynamicPositionSizer.js:387:module.exports = DynamicPositionSizer;
+core/PositionTracker.js:2: * PositionTracker - Sole Writer to Trade Objects
+core/PositionTracker.js:10: * 1. entryStrategy is WRITE-ONCE. Set at openPosition(), immutable after.
+core/PositionTracker.js:15: * @module core/PositionTracker
+core/PositionTracker.js:58:class PositionTracker {
+core/PositionTracker.js:70:    console.log('[PositionTracker] Initialized (Phase 13 - immutability enforced, halt-on-mutation)');
+core/PositionTracker.js:92:    console.error(`[PositionTracker] INVARIANT VIOLATION: ${alert.message} by ${caller}`);
+core/PositionTracker.js:98:        console.error('[PositionTracker] Alert listener error:', err);
+core/PositionTracker.js:123:  async openPosition(params) {
+core/PositionTracker.js:126:      console.error(`[PositionTracker] NEW ENTRIES HALTED: ${this.haltReason}`);
+core/PositionTracker.js:158:      assertExplicitExitOwnership(exitContract, 'PositionTracker.openPosition');
+core/PositionTracker.js:173:      }, symbol ?? metadata.symbol, 'PositionTracker.openPosition scope');
+core/PositionTracker.js:226:    const result = await this.stateManager.openPosition(size, price, {
+core/PositionTracker.js:235:    console.log(`[PositionTracker] Position OPENED: ${side.toUpperCase()} ${size.toFixed(8)} @ $${price.toFixed(2)} | Strategy: ${entryStrategy}`);
+core/PositionTracker.js:275:        console.warn(`[PositionTracker] Unknown field '${field}' from ${caller} - rejecting`);
+core/PositionTracker.js:318:      'PositionTracker.closePosition scope'
+core/PositionTracker.js:446:    console.log(`[PositionTracker] Position CLOSED: ${pnlResult.grossPnLPercent >= 0 ? '+' : ''}${pnlResult.grossPnLPercent.toFixed(2)}% | $${pnlResult.netPnL.toFixed(2)} | Reason: ${exitReason}`);
+core/PositionTracker.js:452:        console.log('[PositionTracker] Now FLAT after halt - no new entries until restart');
+core/PositionTracker.js:509:    console.warn('[PositionTracker] HALT FLAG RESET - entries re-enabled');
+core/PositionTracker.js:566:module.exports = PositionTracker;
+core/ContractValidator.js:131:   * - ONLY PositionTracker can modify Trade objects
+core/BacktestRunner.js:823:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+core/FeatureFlagManager.js:152:      'quantumPositionSizer': 'PATTERN_BASED_SIZING'
+core/OrderExecutor.js:3263:      // NOTE: DynamicPositionSizer.js exists in core/ but is NOT WIRED - needs tuning first
+core/OrderExecutor.js:4052:        // openPosition() already adds trade to activeTrades atomically via updateState()
+core/OrderExecutor.js:4066:          console.log(`CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for ${decision.action}`);
+core/OrderExecutor.js:4143:          const positionResult = await stateManager.openPosition(adjustedPositionSize, price, {
+core/OrderExecutor.js:4195:          // CHANGE 2025-12-12: Validate StateManager.openPosition() success
+core/OrderExecutor.js:4419:          const positionResult = await stateManager.openPosition(adjustedPositionSize, price, {

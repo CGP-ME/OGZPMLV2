@@ -1,0 +1,741 @@
+{
+  "fixtureVersion": 2,
+  "scope": "Isolated real methods; synthetic upstream signals and broker/HTTP responses; not a live acceptance test",
+  "effectiveConfiguration": {
+    "receipt": {
+      "fingerprint": "061fe2b6a334a907bd2b5a081ce0ba5bbaef1e8dd20406a12ce3bc1ef387b19c",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "85242f03670ce0be1a41f45851f88294e2b624e2efea67dcfcf0df5a391e9e0e",
+      "internalsHash": "71ec9e851e68b6680e357b76c1f61f4072d98793ef32a5267e538306fc02d1cd"
+    },
+    "sizing": {
+      "basePositionSize": 0.01,
+      "maxPositionSize": 0.05,
+      "maxTotalExposure": 0.25,
+      "maxPositions": 3,
+      "confluenceMultipliers": {
+        "1": 1,
+        "2": 1.5,
+        "3": 2,
+        "4": 2.5
+      }
+    },
+    "fees": {
+      "model": "percent",
+      "makerFee": 0,
+      "takerFee": 0,
+      "perShare": 0,
+      "minOrderFee": 0,
+      "slippage": 0.0005,
+      "totalRoundTrip": 0,
+      "safetyBuffer": 0
+    },
+    "mode": {
+      "launchProfile": "paper",
+      "execution": "paper",
+      "confirmLive": false,
+      "backtest": false,
+      "paperTrading": true,
+      "liveTrading": false,
+      "confirmLiveTrading": false,
+      "testMode": false,
+      "candleSource": "live"
+    },
+    "absoluteCap": 0.075
+  },
+  "scenarios": [
+    {
+      "name": "paper_concurrent_and_reordered_gates",
+      "pending": [
+        [
+          "AAPL",
+          140.07
+        ],
+        [
+          "MSFT",
+          149.925
+        ],
+        [
+          "TSLA",
+          140.07
+        ]
+      ],
+      "duplicate": {
+        "success": false,
+        "reason": "asset_entry_in_progress",
+        "symbol": "AAPL",
+        "action": "SELL_SHORT",
+        "orderAccepted": false,
+        "stateMutationSucceeded": false
+      },
+      "fourth": {
+        "success": false,
+        "reason": "max_positions",
+        "traceId": "synthetic-decision-5-trace",
+        "signalId": "synthetic-decision-5-signal",
+        "decisionId": "synthetic-decision-5",
+        "symbol": "NVDA",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "occupied": 3,
+        "occupiedSymbols": [
+          "AAPL",
+          "MSFT",
+          "TSLA"
+        ],
+        "maxPositions": 3
+      },
+      "repeat": {
+        "success": false,
+        "reason": "asset_already_open",
+        "traceId": "synthetic-decision-6-trace",
+        "signalId": "synthetic-decision-6-signal",
+        "decisionId": "synthetic-decision-6",
+        "symbol": "AAPL",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "nextDirection": "long",
+        "existingDirection": "long",
+        "existingTradeId": "SIM_1797033105542_345ih9"
+      },
+      "final": {
+        "equity": 10000,
+        "available": 9710.005,
+        "realizedPnL": 0,
+        "tradeCount": 2,
+        "active": [
+          {
+            "id": "SIM_1797033105354_r7qfwu",
+            "symbol": "MSFT",
+            "direction": "short",
+            "entryStrategy": "RSI",
+            "entryPrice": 9.995000000000001,
+            "size": 149.925,
+            "sizeUsd": 149.925,
+            "entryOrderQuantity": 15,
+            "remainingOrderQuantity": 15,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "15m",
+            "currentStop": 10.07496,
+            "initialStop": 10.07496
+          },
+          {
+            "id": "SIM_1797033105542_345ih9",
+            "symbol": "AAPL",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10.004999999999999,
+            "size": 140.07,
+            "sizeUsd": 140.07,
+            "entryOrderQuantity": 14,
+            "remainingOrderQuantity": 14,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "15m",
+            "currentStop": 9.924959999999999,
+            "initialStop": 9.924959999999999
+          }
+        ],
+        "orders": []
+      },
+      "planned": [
+        {
+          "symbol": "AAPL",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 140.07,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": null,
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 0,
+          "remainingExposureUsd": 2500
+        },
+        {
+          "symbol": "MSFT",
+          "action": "SELL_SHORT",
+          "price": 10,
+          "budgetPrice": 9.995000000000001,
+          "sizeUsd": 149.925,
+          "orderQuantity": 15,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": null,
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 140.07,
+          "remainingExposureUsd": 2359.93
+        },
+        {
+          "symbol": "TSLA",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 140.07,
+          "orderQuantity": 14,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": null,
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 289.995,
+          "remainingExposureUsd": 2210.005
+        }
+      ]
+    },
+    {
+      "name": "broker_lost_response_partial_duplicate_stale_reload_full",
+      "observedDifferences": {
+        "actualPositionNotional": 163,
+        "ledgerFinalSizeUsd": 20,
+        "actualVwap": 10.866666666666667,
+        "ledgerEntryPrice": 10,
+        "actualQuantity": 15,
+        "initialStop": 9.92,
+        "currentStop": 9.92,
+        "reportedBrokerFee": 3,
+        "accountedEntryFee": 0,
+        "feeBasis": "configured_fee_estimate"
+      },
+      "duplicate": [
+        {
+          "success": false,
+          "reason": "broker_order_pending",
+          "pending": true,
+          "orderId": "synthetic-broker-7",
+          "orderAccepted": true,
+          "stateMutationSucceeded": false
+        }
+      ],
+      "first": [
+        {
+          "success": true,
+          "reason": null,
+          "traceId": "synthetic-decision-7-trace",
+          "signalId": "synthetic-decision-7-signal",
+          "decisionId": "synthetic-decision-7",
+          "symbol": "AAPL",
+          "action": "BUY",
+          "positionEffect": "open_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "15m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-broker-7",
+          "brokerOrderId": "synthetic-broker-7",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "partially_filled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10,
+          "amount": 20,
+          "orderQuantity": 2,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        }
+      ],
+      "stale": [
+        {
+          "success": false,
+          "pending": true,
+          "reason": "broker_execution_quantity_or_notional_inconsistent",
+          "error": null,
+          "orderAccepted": true,
+          "stateMutationSucceeded": false
+        }
+      ],
+      "afterFirst": {
+        "equity": 10000,
+        "available": 9850,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10,
+            "size": 20,
+            "sizeUsd": 20,
+            "entryOrderQuantity": 2,
+            "remainingOrderQuantity": 2,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "15m",
+            "currentStop": 9.92,
+            "initialStop": 9.92
+          }
+        ],
+        "orders": [
+          {
+            "clientOrderId": "aeb46a62-217f-46b5-8789-da510bc552f1",
+            "orderId": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "status": "partially_filled",
+            "settled": false,
+            "appliedQuantity": 2,
+            "appliedNotional": 20,
+            "appliedFee": 0
+          }
+        ]
+      },
+      "pending": {
+        "equity": 10000,
+        "available": 9850,
+        "realizedPnL": 0,
+        "tradeCount": 0,
+        "active": [],
+        "orders": [
+          {
+            "clientOrderId": "aeb46a62-217f-46b5-8789-da510bc552f1",
+            "orderId": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "status": "new",
+            "settled": false,
+            "appliedQuantity": 0,
+            "appliedNotional": 0,
+            "appliedFee": 0
+          }
+        ]
+      },
+      "beforeRestartContinue": {
+        "equity": 10000,
+        "available": 9850,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10,
+            "size": 20,
+            "sizeUsd": 20,
+            "entryOrderQuantity": 2,
+            "remainingOrderQuantity": 2,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "15m",
+            "currentStop": 9.92,
+            "initialStop": 9.92
+          }
+        ],
+        "orders": [
+          {
+            "clientOrderId": "aeb46a62-217f-46b5-8789-da510bc552f1",
+            "orderId": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "status": "partially_filled",
+            "settled": false,
+            "appliedQuantity": 2,
+            "appliedNotional": 20,
+            "appliedFee": 0
+          }
+        ]
+      },
+      "finalState": {
+        "equity": 10000,
+        "available": 9837,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "synthetic-broker-7",
+            "symbol": "AAPL",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10.866666666666667,
+            "size": 163,
+            "sizeUsd": 163,
+            "entryOrderQuantity": 15,
+            "remainingOrderQuantity": 15,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "15m",
+            "currentStop": 9.92,
+            "initialStop": 9.92
+          }
+        ],
+        "orders": []
+      },
+      "finalJournal": {
+        "event": "ENTRY_FILL",
+        "entryPrice": 10.866666666666667,
+        "size": 163,
+        "usdValue": 163,
+        "fees": 0,
+        "ledgerEntryPrice": 10,
+        "positionSizing": {
+          "basePercent": 0.01,
+          "confidenceMultiplier": 1.5,
+          "confidencePercent": 0.015,
+          "confluenceMultiplier": 1,
+          "sizingContributors": {
+            "synthetic": true
+          },
+          "entryConfirmation": {
+            "synthetic": true
+          },
+          "finalPercent": 0.002,
+          "accountBalance": 10000,
+          "accountEquity": 10000,
+          "finalSizeUsd": 20,
+          "formula": "1.0% base \u00d7 1.50 confidence \u00d7 1.00 combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: 0.20% of equity $10000 = $20.00"
+        }
+      },
+      "submission_count": 1
+    },
+    {
+      "name": "cancel_requested_during_order_read_then_terminal_partial_fill",
+      "reads": 3,
+      "cancels": 1,
+      "result": [
+        {
+          "success": true,
+          "reason": null,
+          "traceId": "synthetic-decision-8-trace",
+          "signalId": "synthetic-decision-8-signal",
+          "decisionId": "synthetic-decision-8",
+          "symbol": "MSFT",
+          "action": "BUY",
+          "positionEffect": "open_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-account",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "15m",
+          "executionRoute": "broker",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "synthetic-broker-8",
+          "brokerOrderId": "synthetic-broker-8",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": true,
+          "brokerFillStatus": "canceled",
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 10.1,
+          "amount": 30.3,
+          "orderQuantity": 3,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        }
+      ],
+      "final": {
+        "equity": 10000,
+        "available": 9969.7,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "synthetic-broker-8",
+            "symbol": "MSFT",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10.1,
+            "size": 30.3,
+            "sizeUsd": 30.3,
+            "entryOrderQuantity": 3,
+            "remainingOrderQuantity": 3,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "15m",
+            "currentStop": 10.0192,
+            "initialStop": 10.0192
+          }
+        ],
+        "orders": []
+      },
+      "submission_count": 1
+    },
+    {
+      "name": "webhook_202_acknowledgment_without_order_id_or_fill",
+      "conditionalRoute": true,
+      "transportCalls": 1,
+      "result": {
+        "success": true,
+        "reason": null,
+        "traceId": "synthetic-decision-9-trace",
+        "signalId": "synthetic-decision-9-signal",
+        "decisionId": "synthetic-decision-9",
+        "symbol": "TSLA",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "assetClass": "stocks",
+        "executionMode": "live",
+        "timeframe": "15m",
+        "executionRoute": "webhook",
+        "executionVenue": "signalstack_ttp",
+        "marketDataBrokerId": "alpaca",
+        "orderId": "WEBHOOK_PENDING_BUY_TSLA_synthetic-decision-9",
+        "brokerOrderId": null,
+        "webhookOrderIdMissing": true,
+        "webhookAcceptedWithoutOrderId": true,
+        "brokerFillConfirmed": false,
+        "brokerFillStatus": null,
+        "brokerFlatVerified": false,
+        "orderAccepted": true,
+        "stateMutationSucceeded": true,
+        "price": 10,
+        "amount": 150,
+        "orderQuantity": 15,
+        "quantityUnit": "shares",
+        "stockShareRangeFillViolation": null
+      },
+      "final": {
+        "equity": 10000,
+        "available": 9850,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "WEBHOOK_PENDING_BUY_TSLA_synthetic-decision-9",
+            "symbol": "TSLA",
+            "direction": "long",
+            "entryStrategy": "RSI",
+            "entryPrice": 10,
+            "size": 150,
+            "sizeUsd": 150,
+            "entryOrderQuantity": 15,
+            "remainingOrderQuantity": 15,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "15m",
+            "currentStop": 9.92,
+            "initialStop": 9.92
+          }
+        ],
+        "orders": []
+      }
+    },
+    {
+      "name": "real_plan_method_budget_rounding_boundaries",
+      "level": "method inputs synthetic; no full-loop reachability assertion",
+      "fullBudget": [
+        {
+          "symbol": "AAPL",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 490.24499999999995,
+          "orderQuantity": 49,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": null,
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 0,
+          "remainingExposureUsd": 2500
+        }
+      ],
+      "tooSmallForMinimum": [
+        {
+          "symbol": "AAPL",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 0,
+          "orderQuantity": 0,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=1",
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 0,
+          "remainingExposureUsd": 2500
+        }
+      ],
+      "nearBookCap": [
+        {
+          "symbol": "AAPL",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 0,
+          "orderQuantity": 0,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=0",
+          "openExposureUsd": 2400,
+          "pendingExposureUsd": 90,
+          "remainingExposureUsd": 10
+        }
+      ],
+      "exhausted": [
+        {
+          "symbol": "AAPL",
+          "action": "BUY",
+          "price": 10,
+          "budgetPrice": 10.004999999999999,
+          "sizeUsd": 0,
+          "orderQuantity": 0,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": "max_total_exposure",
+          "openExposureUsd": 2400,
+          "pendingExposureUsd": 100,
+          "remainingExposureUsd": 0
+        }
+      ],
+      "short": [
+        {
+          "symbol": "AAPL",
+          "action": "SELL_SHORT",
+          "price": 10,
+          "budgetPrice": 9.995000000000001,
+          "sizeUsd": 499.75000000000006,
+          "orderQuantity": 50,
+          "quantityUnit": "shares",
+          "stockShareRangeBlockReason": null,
+          "openExposureUsd": 0,
+          "pendingExposureUsd": 0,
+          "remainingExposureUsd": 2500
+        }
+      ]
+    },
+    {
+      "name": "actual_orb_fvg_limit_signal_consumed_as_immediate_paper_fill",
+      "boundary": "Actual ORB update and executor; strategy selection represented by a valid synthetic handoff, not a full TradingLoop replay",
+      "result": {
+        "success": true,
+        "reason": null,
+        "traceId": "synthetic-decision-11-trace",
+        "signalId": "synthetic-decision-11-signal",
+        "decisionId": "synthetic-decision-11",
+        "symbol": "AAPL",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "orderId": "SIM_1797033105652_31dmmt",
+        "brokerOrderId": "SIM_1797033105652_31dmmt",
+        "webhookOrderIdMissing": false,
+        "webhookAcceptedWithoutOrderId": false,
+        "brokerFillConfirmed": false,
+        "brokerFillStatus": null,
+        "brokerFlatVerified": false,
+        "orderAccepted": true,
+        "stateMutationSucceeded": true,
+        "price": 10.30515,
+        "amount": 103.05149999999999,
+        "orderQuantity": 10,
+        "quantityUnit": "shares",
+        "stockShareRangeFillViolation": null
+      },
+      "final": {
+        "equity": 10000,
+        "available": 9896.9485,
+        "realizedPnL": 0,
+        "tradeCount": 1,
+        "active": [
+          {
+            "id": "SIM_1797033105652_31dmmt",
+            "symbol": "AAPL",
+            "direction": "long",
+            "entryStrategy": "OpeningRangeBreakout",
+            "entryPrice": 10.30515,
+            "size": 103.05149999999999,
+            "sizeUsd": 103.05149999999999,
+            "entryOrderQuantity": 10,
+            "remainingOrderQuantity": 10,
+            "entryFee": 0,
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "15m",
+            "currentStop": 10.108322644319294,
+            "initialStop": 10.108322644319294
+          }
+        ],
+        "orders": []
+      },
+      "signal": {
+        "strategy": "OpeningRangeBreakout",
+        "direction": "buy",
+        "confidence": 0.65,
+        "entry": 10.21,
+        "stop": 10.014990000000001,
+        "target": 10.60002,
+        "risk": 0.1950099999999999,
+        "fvg": {
+          "gapHigh": 10.21,
+          "gapLow": 10.12,
+          "midpoint": 10.165,
+          "gapPercent": 0.8840864440078746
+        },
+        "openingRange": {
+          "high": 10,
+          "low": 9.9,
+          "timestamp": 1796913000000,
+          "windowStart": 1796913000000,
+          "windowEnd": 1796913900000,
+          "width": 0.09999999999999964
+        },
+        "orderType": "LIMIT",
+        "limitPrice": 10.21,
+        "exitContractHint": {
+          "strategyName": "OpeningRangeBreakout",
+          "stopLossPercent": -1.909990205680704,
+          "takeProfitPercent": 3.819980411361408,
+          "trailingStopPercent": 0.6,
+          "trailingActivation": 0.8,
+          "maxHoldTimeMinutes": 180,
+          "invalidationConditions": []
+        },
+        "timestamp": 1796915700000,
+        "reason": "ORB bullish | OR 10-10 | FVG 10-10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "schema": 2,
+  "head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "branch": "codex/archive-legacy-env",
+  "files": {
+    "core/OrderExecutor.js": {
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "total_lines": 5890,
+      "read_ranges": [
+        [
+          1,
+          299
+        ],
+        [
+          635,
+          680
+        ],
+        [
+          782,
+          906
+        ],
+        [
+          1011,
+          1068
+        ],
+        [
+          1165,
+          1188
+        ],
+        [
+          1775,
+          1909
+        ],
+        [
+          2309,
+          2337
+        ],
+        [
+          2421,
+          2795
+        ],
+        [
+          2897,
+          4608
+        ],
+        [
+          5730,
+          5797
+        ],
+        [
+          5805,
+          5855
+        ],
+        [
+          5860,
+          5890
+        ]
+      ],
+      "baseline_sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+      "current_head_sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+      "read_lines": 2953,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": true
+    },
+    "core/StateManager.js": {
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "total_lines": 5198,
+      "read_ranges": [
+        [
+          100,
+          135
+        ],
+        [
+          334,
+          350
+        ],
+        [
+          430,
+          505
+        ],
+        [
+          572,
+          760
+        ],
+        [
+          780,
+          910
+        ],
+        [
+          980,
+          1024
+        ],
+        [
+          1113,
+          1210
+        ],
+        [
+          1240,
+          1596
+        ],
+        [
+          2123,
+          2172
+        ],
+        [
+          2599,
+          2616
+        ],
+        [
+          4308,
+          4683
+        ],
+        [
+          4942,
+          5018
+        ],
+        [
+          5140,
+          5198
+        ]
+      ],
+      "baseline_sha256": "7c0b1281fa21a0a54535a7dc281480a0dd27405bf490d1c6678ef21cf5cc4953",
+      "current_head_sha256": "7c0b1281fa21a0a54535a7dc281480a0dd27405bf490d1c6678ef21cf5cc4953",
+      "read_lines": 1529,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": true
+    },
+    "core/OrderRouter.js": {
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f",
+      "total_lines": 663,
+      "read_ranges": [
+        [
+          1,
+          260
+        ]
+      ],
+      "baseline_sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f",
+      "current_head_sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f",
+      "read_lines": 260,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "brokers/AlpacaAdapter.js": {
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "total_lines": 1364,
+      "read_ranges": [
+        [
+          487,
+          657
+        ]
+      ],
+      "baseline_sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "current_head_sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "read_lines": 171,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "total_lines": 586,
+      "read_ranges": [
+        [
+          175,
+          295
+        ]
+      ],
+      "baseline_sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "current_head_sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "read_lines": 121,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "config/settings.json": {
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "total_lines": 4185,
+      "read_ranges": [
+        [
+          1,
+          120
+        ],
+        [
+          1590,
+          1640
+        ],
+        [
+          3168,
+          3200
+        ],
+        [
+          3885,
+          3904
+        ],
+        [
+          4148,
+          4185
+        ]
+      ],
+      "baseline_sha256": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+      "current_head_sha256": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+      "read_lines": 262,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": true,
+      "structured_read_receipt": "receipts/configuration-source-extract.json",
+      "structured_read_note": "Complete objects: confidence, positionSizing, execution, feeProfiles, regimeBoosts, entryLogic, fees, features, strategies.OpeningRangeBreakout; scalar startingBalance; selected launchProfiles/tuningProfiles fields in receipt. Not a whole-file numbered read."
+    },
+    "config/internals.json": {
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "total_lines": 2943,
+      "read_ranges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "baseline_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "current_head_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "read_lines": 18,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false,
+      "structured_reads": [
+        "confidenceSizing (complete object)"
+      ],
+      "structured_read_receipt": "receipts/configuration-source-extract.json"
+    },
+    "run-empire-v2.js": {
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "total_lines": 4019,
+      "read_ranges": [
+        [
+          760,
+          875
+        ],
+        [
+          930,
+          1024
+        ],
+        [
+          1238,
+          1358
+        ],
+        [
+          1425,
+          1458
+        ],
+        [
+          2053,
+          2081
+        ],
+        [
+          2550,
+          2585
+        ],
+        [
+          3270,
+          3310
+        ],
+        [
+          3368,
+          3394
+        ]
+      ],
+      "baseline_sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "current_head_sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "read_lines": 499,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "total_lines": 4758,
+      "read_ranges": [
+        [
+          1,
+          65
+        ],
+        [
+          405,
+          485
+        ],
+        [
+          940,
+          1025
+        ],
+        [
+          1170,
+          1220
+        ],
+        [
+          2288,
+          2331
+        ],
+        [
+          2549,
+          2598
+        ],
+        [
+          2978,
+          3006
+        ],
+        [
+          3254,
+          3278
+        ],
+        [
+          3358,
+          3383
+        ],
+        [
+          4249,
+          4288
+        ],
+        [
+          4294,
+          4385
+        ],
+        [
+          4460,
+          4505
+        ],
+        [
+          4570,
+          4758
+        ]
+      ],
+      "baseline_sha256": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+      "current_head_sha256": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+      "read_lines": 824,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": true
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "total_lines": 2980,
+      "read_ranges": [
+        [
+          438,
+          511
+        ],
+        [
+          705,
+          908
+        ],
+        [
+          1322,
+          1408
+        ],
+        [
+          1454,
+          2132
+        ],
+        [
+          2143,
+          2328
+        ],
+        [
+          2465,
+          2516
+        ],
+        [
+          2664,
+          2917
+        ]
+      ],
+      "baseline_sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "current_head_sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "read_lines": 1536,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/TradingLoop.js": {
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "total_lines": 2317,
+      "read_ranges": [
+        [
+          971,
+          1075
+        ],
+        [
+          1250,
+          1350
+        ],
+        [
+          1520,
+          1918
+        ]
+      ],
+      "baseline_sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "current_head_sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "read_lines": 605,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "kraken_adapter_simple.js": {
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "total_lines": 1480,
+      "read_ranges": [
+        [
+          498,
+          586
+        ],
+        [
+          820,
+          933
+        ]
+      ],
+      "baseline_sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "current_head_sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "read_lines": 203,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "total_lines": 114,
+      "read_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "baseline_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "current_head_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "read_lines": 114,
+      "coverage": "complete file",
+      "differs_from_baseline": false
+    },
+    "test/state-manager-open-position-scope.test.js": {
+      "sha256": "f34d434fda56c69a686db756a18d9c793ab9347a9a0b6e2c5cf55f25e622c3ff",
+      "total_lines": 2463,
+      "read_ranges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "baseline_sha256": "f34d434fda56c69a686db756a18d9c793ab9347a9a0b6e2c5cf55f25e622c3ff",
+      "current_head_sha256": "f34d434fda56c69a686db756a18d9c793ab9347a9a0b6e2c5cf55f25e622c3ff",
+      "read_lines": 140,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/FeeModel.js": {
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "total_lines": 174,
+      "read_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "baseline_sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "current_head_sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "read_lines": 174,
+      "coverage": "complete file",
+      "differs_from_baseline": false
+    },
+    "core/TradeJournalBridge.js": {
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "total_lines": 1767,
+      "read_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          206,
+          274
+        ],
+        [
+          445,
+          518
+        ],
+        [
+          580,
+          675
+        ],
+        [
+          715,
+          790
+        ]
+      ],
+      "baseline_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "current_head_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "read_lines": 445,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/TradeJournal.js": {
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "total_lines": 1512,
+      "read_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          142,
+          174
+        ],
+        [
+          649,
+          850
+        ]
+      ],
+      "baseline_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "current_head_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "read_lines": 365,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/PolicyBuilder.js": {
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "total_lines": 574,
+      "read_ranges": [
+        [
+          1,
+          320
+        ],
+        [
+          430,
+          574
+        ]
+      ],
+      "baseline_sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "current_head_sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "read_lines": 465,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/RiskManager.js": {
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "total_lines": 145,
+      "read_ranges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "baseline_sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "current_head_sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "read_lines": 125,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/WebhookOrderAdapter.js": {
+      "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "total_lines": 236,
+      "read_ranges": [
+        [
+          1,
+          236
+        ]
+      ],
+      "baseline_sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "current_head_sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "read_lines": 236,
+      "coverage": "complete file",
+      "differs_from_baseline": false
+    },
+    "core/dto/ExitContractOwnership.js": {
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "total_lines": 17,
+      "read_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "baseline_sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "current_head_sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "read_lines": 17,
+      "coverage": "complete file",
+      "differs_from_baseline": false
+    },
+    "core/ExitContractManager.js": {
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "total_lines": 1110,
+      "read_ranges": [
+        [
+          220,
+          251
+        ],
+        [
+          325,
+          439
+        ],
+        [
+          629,
+          720
+        ],
+        [
+          983,
+          1060
+        ],
+        [
+          1100,
+          1110
+        ]
+      ],
+      "baseline_sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "current_head_sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "read_lines": 328,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/TraceSpine.js": {
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "total_lines": 335,
+      "read_ranges": [
+        [
+          245,
+          267
+        ],
+        [
+          315,
+          335
+        ]
+      ],
+      "baseline_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "current_head_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "read_lines": 44,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/dto/DecisionLedgerSchema.js": {
+      "sha256": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "total_lines": 258,
+      "read_ranges": [
+        [
+          1,
+          252
+        ]
+      ],
+      "baseline_sha256": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "current_head_sha256": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "read_lines": 252,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "total_lines": 864,
+      "read_ranges": [
+        [
+          291,
+          335
+        ],
+        [
+          416,
+          445
+        ],
+        [
+          490,
+          550
+        ]
+      ],
+      "baseline_sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "current_head_sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "read_lines": 136,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "total_lines": 581,
+      "read_ranges": [
+        [
+          100,
+          154
+        ],
+        [
+          350,
+          541
+        ]
+      ],
+      "baseline_sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "current_head_sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "read_lines": 247,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "modules/FairValueGapDetector.js": {
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "total_lines": 233,
+      "read_ranges": [
+        [
+          1,
+          35
+        ],
+        [
+          120,
+          233
+        ]
+      ],
+      "baseline_sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "current_head_sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "read_lines": 149,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "total_lines": 2393,
+      "read_ranges": [
+        [
+          2101,
+          2162
+        ]
+      ],
+      "baseline_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "current_head_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "read_lines": 62,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": true
+    },
+    "public/js/panels/configuration-settings.js": {
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "total_lines": 657,
+      "read_ranges": [
+        [
+          23,
+          60
+        ],
+        [
+          347,
+          382
+        ],
+        [
+          510,
+          546
+        ]
+      ],
+      "baseline_sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "current_head_sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "read_lines": 111,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "total_lines": 527,
+      "read_ranges": [
+        [
+          136,
+          157
+        ],
+        [
+          316,
+          329
+        ]
+      ],
+      "baseline_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "current_head_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "read_lines": 36,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/ProfitExitPlanner.js": {
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "total_lines": 338,
+      "read_ranges": [
+        [
+          180,
+          224
+        ]
+      ],
+      "baseline_sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "current_head_sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "read_lines": 45,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "core/exit/StopLossChecker.js": {
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "total_lines": 86,
+      "read_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "baseline_sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "current_head_sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "read_lines": 86,
+      "coverage": "complete file",
+      "differs_from_baseline": false
+    },
+    "core/CandleProcessor.js": {
+      "sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "total_lines": 1376,
+      "read_ranges": [
+        [
+          1,
+          165
+        ]
+      ],
+      "baseline_sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "current_head_sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "read_lines": 165,
+      "coverage": "targeted numbered ranges",
+      "differs_from_baseline": false
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/README.md": {
+      "sha256": "593551e2e0f56866c5e2a440a185220befd2af13f44972666ecc21dbf5540acc",
+      "total_lines": 47,
+      "read_ranges": [
+        [
+          1,
+          47
+        ]
+      ],
+      "read_lines": 47,
+      "coverage": "complete file; dispatch instructions only"
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/BASELINE.json": {
+      "sha256": "6c5f1d74b24100e5bb4d5960ebd5423179cfc28471aa8f73f99c027bc4f54e29",
+      "total_lines": 99,
+      "read_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "read_lines": 99,
+      "coverage": "complete file; dispatch instructions only"
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/ASSIGNMENT.md": {
+      "sha256": "ab870aebe963e9d386527ccd361533e79a19355f083f0438a07813a5429750cd",
+      "total_lines": 13,
+      "read_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "read_lines": 13,
+      "coverage": "complete file; dispatch instructions only"
+    },
+    "core/PositionSizer.js": {
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "baseline_sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "total_lines": 188,
+      "read_ranges": [],
+      "search_match_lines": [
+        2,
+        12,
+        22,
+        31,
+        40,
+        57,
+        62,
+        77,
+        188
+      ],
+      "coverage": "search matches only; no full-body review",
+      "search_receipt": "receipts/source-routing-search.txt"
+    },
+    "core/DynamicPositionSizer.js": {
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "baseline_sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "total_lines": 387,
+      "read_ranges": [],
+      "search_match_lines": [
+        2,
+        23,
+        35,
+        38,
+        52,
+        121,
+        132,
+        387
+      ],
+      "coverage": "search matches only; no full-body review",
+      "search_receipt": "receipts/source-routing-search.txt"
+    },
+    "core/PositionTracker.js": {
+      "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "baseline_sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "total_lines": 566,
+      "read_ranges": [],
+      "search_match_lines": [
+        2,
+        10,
+        15,
+        58,
+        70,
+        92,
+        98,
+        123,
+        126,
+        158,
+        173,
+        226,
+        235,
+        275,
+        318,
+        446,
+        452,
+        509,
+        566
+      ],
+      "coverage": "search matches only; no full-body review",
+      "search_receipt": "receipts/source-routing-search.txt"
+    }
+  },
+  "updated_at_utc": "2026-12-11T23:59:37.580935+00:00",
+  "original_source_baseline": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "current_head_at_freeze_preparation": "03c585502445a6541e06b2c666665b052be676aa",
+  "head_advance_classification": "seven dispatch/index/changelog documentation paths only",
+  "source_recheck_all_match": true,
+  "source_state_receipt": "receipts/source-state-final.json",
+  "inherited_topic_patch": "receipts/inherited-topic-differences.patch",
+  "final_recheck_at_utc": "2026-12-12T00:05:13.377665+00:00"
+}

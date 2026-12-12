@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-12-11T23:59:17.412025+00:00",
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/fixtures/lifecycle-probe.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/fixtures/lifecycle-probe.cjs",
+  "fixture_sha256": "06cb9b1c34e24934a8d8589a3399e9f4718cea9fd377f7280e822e4268c7abc2",
+  "attempts": [
+    {
+      "receipt": "receipts/lifecycle-probe-attempt-1.txt",
+      "status": "blocked during ConfigLoader validation; synthetic dashboard token missing; no scenario completion"
+    },
+    {
+      "receipt": "receipts/lifecycle-probe-attempt-2.txt",
+      "fixture_version": 1,
+      "exit_code": 0,
+      "scenarios": 4
+    },
+    {
+      "receipt": "receipts/lifecycle-probe-attempt-3.txt",
+      "fixture_version": 2,
+      "exit_code": 0,
+      "scenarios": 6
+    }
+  ],
+  "summary_is_extraction_only": true,
+  "provider_connections": 0,
+  "full_runner_or_replay_executed": false,
+  "isolation": "Required launcher disposable source snapshot and namespaces. Synthetic fixture credentials only; isolated state/journals created and discarded. Broker/order responses are synthetic; WebhookOrderAdapter._post replaced with a synthetic HTTP result."
+}

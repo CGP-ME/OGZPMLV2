@@ -1,0 +1,384 @@
+{
+  "confidence": {
+    "minStrategyConfidence": 0.35,
+    "candlePatternMinConfidence": 0.7
+  },
+  "positionSizing": {
+    "basePositionSize": 0.01,
+    "maxPositionSize": 0.05,
+    "maxTotalExposure": 0.25,
+    "maxPositions": 3,
+    "confluenceMultipliers": {
+      "1": 1,
+      "2": 1.5,
+      "3": 2,
+      "4": 2.5
+    }
+  },
+  "execution": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": [
+      "TSLA",
+      "NVDA",
+      "COIN",
+      "MARA",
+      "RIOT"
+    ],
+    "candleTimeframe": "15m",
+    "candleSource": "live"
+  },
+  "feeProfiles": {
+    "defaultProfile": "zero",
+    "definitions": {
+      "ttp_real": {
+        "name": "ttp_real",
+        "description": "Trade The Pool venue economics confirmed 2026-07-01: $0.005/share, $0.75 minimum per filled order.",
+        "assetClasses": [
+          "stocks"
+        ],
+        "overrides": {
+          "fees.model": "per_share_minimum",
+          "fees.makerFee": 0,
+          "fees.takerFee": 0,
+          "fees.totalRoundTrip": 0,
+          "fees.safetyBuffer": 0,
+          "fees.perShare": 0.005,
+          "fees.minOrderFee": 0.75,
+          "fees.slippage": 0.0005
+        }
+      },
+      "zero": {
+        "name": "zero",
+        "description": "Fees omitted for stock and crypto backtests unless a fee profile is selected for the run; slippage remains separately configured.",
+        "assetClasses": [
+          "stocks",
+          "crypto"
+        ],
+        "overrides": {
+          "fees.model": "percent",
+          "fees.makerFee": 0,
+          "fees.takerFee": 0,
+          "fees.totalRoundTrip": 0,
+          "fees.safetyBuffer": 0,
+          "fees.perShare": 0,
+          "fees.minOrderFee": 0,
+          "fees.slippage": 0.0005
+        }
+      },
+      "crypto_placeholder": {
+        "name": "crypto_placeholder",
+        "description": "Trey-authorized temporary crypto backtest assumption, 2026-12-01: 0.50% maker and 0.50% taker. Arbitrary rates pending operator account fees; not verified Kraken costs.",
+        "assetClasses": [
+          "crypto"
+        ],
+        "overrides": {
+          "fees.model": "percent",
+          "fees.makerFee": 0.005,
+          "fees.takerFee": 0.005,
+          "fees.totalRoundTrip": 0.01,
+          "fees.safetyBuffer": 0,
+          "fees.perShare": 0,
+          "fees.minOrderFee": 0,
+          "fees.slippage": 0.0005
+        }
+      }
+    }
+  },
+  "regimeBoosts": {
+    "trending": {
+      "EMASMACrossover": 1.15,
+      "MADynamicSR": 1.15,
+      "RSI": 0.85,
+      "LiquiditySweep": 1,
+      "SmartMoneySweep": 1
+    },
+    "ranging": {
+      "EMASMACrossover": 0.85,
+      "MADynamicSR": 0.85,
+      "RSI": 1.15,
+      "LiquiditySweep": 1,
+      "SmartMoneySweep": 1.1
+    },
+    "volatile": {
+      "EMASMACrossover": 0.7,
+      "MADynamicSR": 0.7,
+      "RSI": 1.1,
+      "LiquiditySweep": 1.2,
+      "SmartMoneySweep": 1.15,
+      "_positionSizeMultiplier": 0.6
+    },
+    "dead": {
+      "EMASMACrossover": 0.6,
+      "MADynamicSR": 0.7,
+      "RSI": 0.7,
+      "LiquiditySweep": 0.5,
+      "SmartMoneySweep": 0.5,
+      "_positionSizeMultiplier": 0.5
+    }
+  },
+  "entryLogic": {
+    "warmupCandles": 15,
+    "sizing": {
+      "absoluteCapPercent": 0.075,
+      "stockShareRange": {
+        "enabled": true,
+        "minShares": 2,
+        "maxShares": 0,
+        "maxNotionalUsd": 5000,
+        "consistencyCapBuffer": 0.98,
+        "dailyLossRiskFraction": 1
+      }
+    }
+  },
+  "fees": {
+    "model": "percent",
+    "makerFee": 0,
+    "takerFee": 0,
+    "perShare": 0,
+    "minOrderFee": 0,
+    "slippage": 0.0005,
+    "totalRoundTrip": 0,
+    "safetyBuffer": 0
+  },
+  "features": {
+    "enableDynamicSizing": true,
+    "enableLearning": true
+  },
+  "startingBalance": 10000,
+  "launchProfiles_selected": {
+    "defaultProfile": "paper",
+    "production": {
+      "mode": "paper",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": true,
+      "enableMarketRegime": false,
+      "ttpEnabled": true,
+      "sessionRouter": {
+        "mode": "scheduled",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "paper": {
+      "mode": "paper",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": true,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "scheduled",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "backtest-all": {
+      "mode": "backtest",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": true,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "backtest-masr": {
+      "mode": "backtest",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": false,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "backtest-rsi": {
+      "mode": "backtest",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": false,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "backtest-ttp-5k-max": {
+      "mode": "backtest",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": true,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    },
+    "backtest-trey-spec": {
+      "mode": "backtest",
+      "confirmLive": false,
+      "minTradeConfidence": 0.5,
+      "enableORB": true,
+      "enableMarketRegime": false,
+      "ttpEnabled": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      }
+    }
+  },
+  "tuningProfiles_selected": {
+    "current-eval": {
+      "launchProfile": "backtest-all",
+      "overrides": {
+        "features.enableDynamicSizing": true,
+        "positionSizing.basePositionSize": 0.01,
+        "positionSizing.maxPositionSize": 0.05,
+        "entryLogic.sizing.absoluteCapPercent": 0.15,
+        "fees.slippage": 0.0005
+      }
+    },
+    "backtest-masr": {
+      "launchProfile": "backtest-masr",
+      "overrides": {}
+    },
+    "backtest-rsi": {
+      "launchProfile": "backtest-rsi",
+      "overrides": {}
+    },
+    "ttp-5k-max": {
+      "launchProfile": "backtest-ttp-5k-max",
+      "overrides": {
+        "features.enableDynamicSizing": true,
+        "positionSizing.basePositionSize": 0.01,
+        "positionSizing.maxPositionSize": 0.1,
+        "entryLogic.sizing.absoluteCapPercent": 1,
+        "entryLogic.sizing.stockShareRange.enabled": true,
+        "entryLogic.sizing.stockShareRange.minShares": 2,
+        "entryLogic.sizing.stockShareRange.maxShares": 0,
+        "entryLogic.sizing.stockShareRange.maxNotionalUsd": 5000,
+        "entryLogic.sizing.stockShareRange.consistencyCapBuffer": 0.98,
+        "entryLogic.sizing.stockShareRange.dailyLossRiskFraction": 1,
+        "fees.model": "per_share_minimum",
+        "fees.perShare": 0.005,
+        "fees.minOrderFee": 0.75,
+        "fees.slippage": 0.0005
+      }
+    },
+    "trey-spec": {
+      "launchProfile": "backtest-trey-spec",
+      "overrides": {
+        "features.enableDynamicSizing": true,
+        "positionSizing.basePositionSize": 0.01,
+        "positionSizing.maxPositionSize": 0.1,
+        "entryLogic.sizing.absoluteCapPercent": 1,
+        "entryLogic.sizing.stockShareRange.enabled": true,
+        "entryLogic.sizing.stockShareRange.minShares": 2,
+        "entryLogic.sizing.stockShareRange.maxShares": 0,
+        "entryLogic.sizing.stockShareRange.maxNotionalUsd": 5000,
+        "entryLogic.sizing.stockShareRange.consistencyCapBuffer": 0.98,
+        "entryLogic.sizing.stockShareRange.dailyLossRiskFraction": 1,
+        "fees.model": "per_share_minimum",
+        "fees.perShare": 0.005,
+        "fees.minOrderFee": 0.75,
+        "fees.slippage": 0.0005
+      }
+    },
+    "legacy-wide": {
+      "launchProfile": "backtest-all",
+      "overrides": {
+        "features.enableDynamicSizing": true,
+        "positionSizing.basePositionSize": 0.01,
+        "positionSizing.maxPositionSize": 0.05,
+        "entryLogic.sizing.absoluteCapPercent": 0.15,
+        "fees.slippage": 0.0005
+      }
+    }
+  },
+  "source_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+  "ORB_strategyPolicy": {
+    "entryConfirmation": {
+      "calibration": "provisional",
+      "timeframes": [
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "check": "trend_alignment",
+      "minimumConfirmations": 0,
+      "scoreBonusPerConfirmation": 0,
+      "baseSizeMultiplier": 1,
+      "sizeBonusPerConfirmation": 0,
+      "rsiBuyMax": 40,
+      "rsiSellMin": 60
+    },
+    "sessionOpenHourUTC": 14,
+    "sessionOpenET": "09:30",
+    "sessionTimeZone": "America/New_York",
+    "orDurationMinutes": 15,
+    "orMinWidthAtr": 0,
+    "fvgScanBars": 10,
+    "minFVGPercent": 0.05,
+    "maxFVGPercent": 2,
+    "entryLevel": "top",
+    "confluenceBoost": {
+      "enabled": false,
+      "weight": 0
+    }
+  },
+  "confidenceSizing": {
+    "minMultiplier": 0.5,
+    "maxMultiplier": 2.5,
+    "baseMultiplier": 0.5,
+    "confidencePivot": 0.5,
+    "multiplierSlope": 4.0
+  },
+  "internals_source_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c"
+}

@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-12-12T00:05:38.735911+00:00",
+  "wave": "2026-12-11",
+  "lane": "sizing-fills",
+  "independent_first_report": true,
+  "prior_or_peer_topic_report_read_before_freeze": false,
+  "historical_exposure_disclosed_in": "REPORT.md and COVERAGE.md",
+  "original_source_baseline": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "current_head": "03c585502445a6541e06b2c666665b052be676aa",
+  "branch": "codex/archive-legacy-env",
+  "source_bytes_rechecked": true,
+  "diagnostic_exit_code": 0,
+  "diagnostic_scenarios": 6,
+  "production_mutations": false,
+  "git_mutations": false,
+  "runtime_activation": false,
+  "provider_or_paid_calls": false,
+  "artifacts": [
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 20682,
+      "sha256": "30daf3312d7f819de6c4cc85cb94444c0c178c6fa65972dda615139a71ea2f4e"
+    },
+    {
+      "path": "COVERAGE.md",
+      "bytes": 13185,
+      "sha256": "3c5099caac7bf8f3f2f6ee22d0dfff44207b4502e3449cdfb58f2c704cb16c98"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 22512,
+      "sha256": "ba8fcd11c6d9ff19ac0e94c3ea869092b281130d41cce10c899d813251e9ead9"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 25307,
+      "sha256": "333a96ddeda0b22931a8a729c94dac5f9e6051ff2c222681699d0bc857e27d35"
+    },
+    {
+      "path": "fixtures/lifecycle-probe.cjs",
+      "bytes": 18560,
+      "sha256": "06cb9b1c34e24934a8d8589a3399e9f4718cea9fd377f7280e822e4268c7abc2"
+    },
+    {
+      "path": "receipts/DIAGNOSTIC-RUN.json",
+      "bytes": 1320,
+      "sha256": "74505f0daf54de64e2e8d49b69bcf57cddd3b03b668edce437c3cdd518fd2c75"
+    },
+    {
+      "path": "receipts/DIAGNOSTIC-SUMMARY.json",
+      "bytes": 22651,
+      "sha256": "e7df511925260850904585e53a615584ba0393c4ff838349037506b716b048bb"
+    },
+    {
+      "path": "receipts/configuration-source-extract.json",
+      "bytes": 10497,
+      "sha256": "a8e892c887256c693b87259b21d8e73c230fb18e023e613358ed4ca3481ac525"
+    },
+    {
+      "path": "receipts/inherited-topic-differences.patch",
+      "bytes": 29519,
+      "sha256": "fb76fa2d13473c4b9d3c59590abb976757b212b8a97f42843ab26202729223b4"
+    },
+    {
+      "path": "receipts/lifecycle-probe-attempt-1.txt",
+      "bytes": 1192,
+      "sha256": "64b49128e06c755bcb2631f85c352141852f59191a54eda267d827467c33157b"
+    },
+    {
+      "path": "receipts/lifecycle-probe-attempt-2.txt",
+      "bytes": 343872,
+      "sha256": "ccd8f5fb374e6a58876848fb501b0e0652b7cd93f416773e3d7d2abffa97c49d"
+    },
+    {
+      "path": "receipts/lifecycle-probe-attempt-3.txt",
+      "bytes": 430666,
+      "sha256": "41b2d36383571f87517c530acdfaf2c3ccd4cf1f16e4e672047a5e1c18c66af2"
+    },
+    {
+      "path": "receipts/lifecycle-probe.json",
+      "bytes": 414349,
+      "sha256": "8185dccbdcbbe35418d462f833774da09a2ee8168272aab5240a4ea26435d0d1"
+    },
+    {
+      "path": "receipts/source-routing-search.txt",
+      "bytes": 6228,
+      "sha256": "99a1d34efa6f5897965992be6211771140452295a6b463620b3e0f56ab5880da"
+    },
+    {
+      "path": "receipts/source-state-final.json",
+      "bytes": 4198,
+      "sha256": "3705d2612b43314d6f03fac251c9345b87cc7eb734e432f42a2aaabd8b339077"
+    }
+  ],
+  "self_hash_note": "This manifest excludes itself; its SHA-256 is supplied in the parent handoff."
+}
