@@ -1,0 +1,85 @@
+{
+  "recorded_utc": "2026-12-12T11:08:47.475248+00:00",
+  "head": "94f3356e0d6dbf2cbf26179895cc9e75a59a19b4",
+  "branch": "codex/archive-legacy-env",
+  "status": "DESIGN ONLY; execution and further cleanup require Trey approval",
+  "source_files": [
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "sha256": "3f33e1d264baff528e4c364a230134f5915ce7ce92d17929969e2235a8285348",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "sha256": "7ff34207fcbb00a93e87e68801b54d0db55e4ba5295757e6771adb1c68624202",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/run-ledger.js",
+      "sha256": "6af8d0517a7c0fa9a6508a0ee1213f3ae82326641f8ce02dc4bb645d51954f31",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "read_scope": "selected source paths/ranges; not a complete audit"
+    }
+  ],
+  "research_roster_observation": "Only /root active when collaboration.list_agents was called in this turn; no new wave launched. Earlier three reports are in 2026-12-11-wave. Other independent user sessions are outside this roster.",
+  "runtime_observation": "Bot remains stopped by prior explicit instruction; no PM2 action in this design task.",
+  "verification_performed": [
+    "Current source inspection",
+    "Prior storage receipts and closeout inspection",
+    "Existing research commit ancestry confirmed",
+    "Inherited ten modified-file bodies checked against recorded baseline"
+  ],
+  "verification_not_performed": [
+    "Retention implementation",
+    "Behavior fixture execution",
+    "Private PM2 rotation rehearsal",
+    "Customer browser acceptance",
+    "Archive migration or deletion",
+    "Independent design review"
+  ],
+  "official_reference": "https://pm2.keymetrics.io/docs/usage/log-management/"
+}

@@ -477,6 +477,12 @@ subsequent entries identify their own dated verification and activation evidence
 
 ## Remaining inventory as the walk proceeds
 
+Trey's December 12 requirement is to retain and display the complete sanitized
+customer audit while efficiently retiring developer output and redundant review
+working copies. The [storage retention design](../../2026-12-12/storage-retention-design/README.md)
+maps that requirement to these observable facts. It is proposed work awaiting
+review, not a new verified capability or permission to erase the source records.
+
 These areas need their own source-to-observation entries; listing them here does
 not assert that the entire capability is absent or defective:
 
