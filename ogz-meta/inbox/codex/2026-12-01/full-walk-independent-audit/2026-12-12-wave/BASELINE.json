@@ -1,0 +1,109 @@
+{
+  "recorded_at_utc": "2026-12-12T11:42:55.295883+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "upstream_tracking_ref": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "index_paths": [],
+  "inherited_tracked_files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f2abb38fcdc33a455153e22b49b5a53652cdc6fa7aa0a446699a965bb05b78ff"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ],
+  "governing_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4c3863e22b1e64698a8f22f5076ea31128fbc0c569a062c002f9b443cd6dc491"
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf"
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "6bff9a0763fda5f85b8abae6209300273b7439f23a21ded0427d12428a97d2a2"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+      "sha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+      "sha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+      "sha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a"
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840"
+    },
+    {
+      "path": "ogz-meta/claudememories.zip",
+      "sha256": "903dc7bd2172932b9ab158a2b19ea714a3ed3d2b27dabeec2b8041973ba7be6f"
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647"
+    }
+  ],
+  "walk": {
+    "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+    "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf"
+  },
+  "disk": {
+    "total_bytes": 351748014080,
+    "available_bytes": 24518692864,
+    "free_including_reserved_bytes": 39602737152
+  },
+  "scope": "Research only. Bot remains stopped by operator instruction. No production/config/runtime changes or destructive cleanup. Parent owns delivery; source manifests distinguish inherited dirty files."
+}

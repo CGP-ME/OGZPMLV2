@@ -1,5 +1,9 @@
 # Independent full-walk audit
 
+## Additional independent research — December 12, 2026
+
+Trey authorized another research wave after his subscription reset. The [current wave index](2026-12-12-wave/README.md) records three Astra Max assignments covering all strategy decisions, pattern/ML/PID lifecycle, and backtesting/Matrix/gauntlet truth, with source identities, alignment release status and the subsequent coverage queue. Prior reports are withheld until each initial report freezes. This is research only: the bot remains stopped following the disk emergency, and the storage-retention design still awaits Trey's implementation approval. The dated reports below remain historical evidence, not current certification.
+
 ## Fresh lifecycle research wave — December 11, 2026
 
 Trey authorized three new Astra Max investigations: sizing through filled-position creation, exits through reconciliation, and TRAI's complete evidence and decision path. The [wave index](2026-12-11-wave/README.md) records each assignment, its alignment/release state, source baseline and research boundaries. The investigators build their own current-source maps before receiving earlier findings. The older dated summaries below remain historical; this dispatch does not certify their present accuracy, implement a repair or close a walk stop.
