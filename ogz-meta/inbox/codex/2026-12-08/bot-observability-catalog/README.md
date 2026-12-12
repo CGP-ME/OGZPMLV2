@@ -32,7 +32,7 @@ status separate from the observable-mechanism evidence recorded here.
 
 ## Coverage and freshness
 
-The running inventory has **16 entries** covering paths already inspected or
+The running inventory has **19 entries** covering paths already inspected or
 exercised during the walk. It is a starting inventory, not an assertion that all
 observable behavior in the repository has been cataloged. The remaining inventory
 areas below stay visible as we reach them.
@@ -196,6 +196,10 @@ subsequent entries identify their own dated verification and activation evidence
 - **Limit:** The initial catalog has not verified every exit branch or the full
   customer presentation. An exit intention does not establish broker execution,
   successful flattening after a crash or complete crash protection.
+  [December 12 exit research](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md)
+  identifies missing regime transport, optional tier/target gaps and a separate
+  stop-persistence boundary (OBS-018). It supplies source and isolated evidence,
+  not new paper-runtime or browser acceptance for these branches.
 
 ### OBS-009 — Does the reported result include every partial exit and fee?
 
@@ -210,6 +214,14 @@ subsequent entries identify their own dated verification and activation evidence
 - **Limit:** The evidence is synthetic execution and historical replay for the
   identified builds, not all live-broker fills. Old ambiguous outcomes are not
   silently repaired. Correct arithmetic is not profitability.
+  [December 12 State/journal observations](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/REPORT.md)
+  again show correct completed-position and supplied-fee arithmetic. They also
+  show that journal `totalTrades`/win rate count closed fills: one losing position
+  with two opposite-result exits yields two fills and a 50% fill win rate. The
+  live-report labels do not establish completed-position statistics. Native
+  broker fees remain separate from configured accounting estimates; no actual
+  fee schedule or browser was checked. The optional TRAI first-leg discrepancy
+  requires a seeded association absent from the current observer path (OBS-019).
 
 ## Learning, experiments and delivery
 
@@ -402,6 +414,66 @@ subsequent entries identify their own dated verification and activation evidence
   transport proof is not browser rendering, full-gauntlet performance or whole-bot
   acceptance. The December 10 read-only Chromium attempt could not launch because
   a host library is missing; no browser Save round trip or live value edit is claimed.
+  [December 12 cumulative-fill research](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/REPORT.md)
+  qualifies the filled-ledger claim: on the retained conditional native route,
+  State/journal cumulative quantity and VWAP update while explanatory ledger
+  fields still describe the first fill. OBS-017 records that distinction.
+
+### OBS-017 — Was this order planned, accepted or actually filled, and for how much?
+
+- **Answer available:** Native order intent/progress, cumulative position facts and
+  journal entry/exit receipts distinguish submitted quantity, accepted-only state,
+  applied fills, remaining reservation and duplicate observations. Paper fills are
+  simulated; they are not exchange confirmations.
+- **Path and inspection:** OrderExecutor `ORDER_PLAN` and durable client intent ->
+  OrderRouter/broker evidence -> StateManager cumulative fill/progress ->
+  TradeJournalBridge/TradeJournal. Inspect raw plan, order status, cumulative
+  position and decision ledger together rather than one field labeled final.
+- **Evidence:** [December 12 sizing/fill packet](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/REPORT.md)
+  and [interface comparison](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md)
+  retain source plus isolated concurrent reservation, lost-response, duplicate,
+  partial-fill save/load and cancel-with-fill observations.
+- **Limit:** Native/webhook routes used synthetic live contexts; canonical startup
+  currently admits paper/backtest. Webhook entry acknowledgment is insufficient
+  fill proof, and its path nevertheless opens a position. Cumulative ledger
+  fields can remain first-fill snapshots. ORB limit intent is ignored by immediate
+  simulated fills. No actual venue, complete combined lifecycle or browser proof.
+
+### OBS-018 — Is the displayed stop saved, and would this position be managed after restart?
+
+- **Answer available:** Engineering inspection can compare the owned in-memory
+  stop/excursion state with State's persisted position and startup admission/monitor
+  receipts. A stop visible in memory alone does not prove durable protection.
+- **Path and inspection:** ExitContractManager mutates the owned trade -> later
+  StateManager save; SessionRouter broker REST admission -> runner startup ->
+  reconciliation worker and exit monitor. Compare those stages independently.
+- **Evidence:** [December 12 exit persistence and admission cases](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/REPORT.md)
+  reproduce a stop of 109.34 in memory while disk still holds 98. Seeded live
+  exposure blocks admission before the mapped management startup; flat live and
+  narrow simulated-paper restoration have positive method evidence.
+- **Limit:** Normal shutdown saves; the stop case did not kill a process. Live
+  recovery cases are conditional and do not establish current exposure or running
+  behavior. No new recovery/flatten policy or verified customer control is implied.
+
+### OBS-019 — Is TRAI explaining a real observation, a model response or an executed trade?
+
+- **Answer available:** Source and captured frames distinguish asynchronous
+  observer recommendations, HTTP answers and deterministic narration from actual
+  strategy/execution receipts. Current observer output has no order authority.
+- **Path and inspection:** TradingLoop `_runTRAI` -> TRAIDecisionModule -> history,
+  JSONL and `bot_thinking`; HTTP market/news -> product model client -> dashboard
+  answer/events. Inspect input evidence, identity, completion status and consumer
+  fields. Engineering Mercury's review/RAG is a separate path.
+- **Evidence:** [December 12 TRAI packet](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/REPORT.md)
+  and [outcome comparison](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/INTERFACE-COMPARISON.md)
+  provide source and nine isolated diagnostic groups. Execution receives null;
+  the conditional first-exit-leg learner requires a separately seeded association.
+- **Limit:** Missing candles can become invented RSI in HTTP prompts; incomplete
+  responses and rule fallback can lose their provenance. Observer IDs/scope/outcome
+  joins and log-write failure receipts are incomplete. Activity lights do not prove
+  provider health. Some external strings reach raw HTML; no script exploit/browser
+  run was performed. Actual providers, current banks, ingress and runtime remain
+  unverified. A displayed explanation is not yet an auditable executed-trade join.
 
 ## Remaining inventory as the walk proceeds
 

@@ -236,6 +236,29 @@ an invented upside number nor a claim that Stop 3 is closed. Optional fee assump
 experiment numbers remain labeled in the backtester guide; they are not established
 broker pricing or newly selected production values.
 
+## December 12 research control inventory — no value changes
+
+The [independent lifecycle wave](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md)
+adds source inventories for later calibration without declaring existing settings
+new provisional choices or selecting replacements:
+
+- [Sizing control ownership](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/ARCHITECTURE.md)
+  identifies equity versus available-capital units, confidence/confluence/regime
+  factors, share bounds, pending reservations and historical profile overrides.
+  The aggregate cap is consumed but absent from the current hot-edit allowlist.
+- [All sixteen exit-contract source settings](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/COVERAGE.md)
+  include exact configured values and strategy hint overrides. Base-contract tiering
+  is disabled; historical profiles can differ. Accepted ATR-target and remainder-trail metadata have incomplete
+  consumers. Do not calibrate a label as though its mechanism were already proved.
+- [TRAI controls and units](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/COVERAGE.md)
+  distinguish observer-only risk/confidence from executable sizing, requested
+  model/token settings from applied response evidence, and declared monitoring
+  fields from enforced limits. No current observer output sizes an actual order.
+
+These are pinned working-source observations, not runtime settings, broker fee
+facts, customer Save proofs or recommended defaults. No PV value, strategy exit
+policy, account fee assumption or calibration status changed in this wave.
+
 ## Replacement history
 
 No provisional value has been replaced by this change. Add dated, owner-specific

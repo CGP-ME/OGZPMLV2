@@ -1,14 +1,14 @@
 # December 11 lifecycle research wave
 
-Trey authorized dispatch on December 11, 2026: “ALRIGHT DISPATCH THEM NOW then”. Three Astra Max researchers were launched with fresh conversations. All three completed operating alignment, received parent verification and were explicitly released to independent research. This index records the assignments; it does not certify their results or close a walk stop.
+Trey authorized dispatch on December 11, 2026: “ALRIGHT DISPATCH THEM NOW then”. Three Astra Max researchers were launched with fresh conversations. All three completed operating alignment, received parent verification and were explicitly released to independent research. Their first reports are now frozen and delivered; the bounded interface comparison is complete. Read the [parent reconciliation](COMPARISON.md) for corrected reachability, evidence and remaining work. Research delivery does not close a walk stop or certify the running bot.
 
 ## Assignments
 
 | Agent | Complete topic | Technical assignment | State |
 |---|---|---|---|
-| `/root/astra_sizing_fills` | Sizing, reservations, order construction/submission and filled-position creation | [Sizing through fills](sizing-fills/ASSIGNMENT.md) | Alignment verified; independent research released |
-| `/root/astra_exits_reconciliation` | Strategy-owned position management, all exits, complete accounting and broker reconciliation | [Exits through reconciliation](exits-reconciliation/ASSIGNMENT.md) | Alignment verified; independent research released |
-| `/root/astra_trai_evidence` | TRAI context, retrieval, tools, model requests, decisions, consumers and displayed explanations | [TRAI evidence and decisions](trai/ASSIGNMENT.md) | Alignment verified; independent research released |
+| `/root/astra_sizing_fills` | Sizing, reservations, order construction/submission and filled-position creation | [Sizing through fills](sizing-fills/ASSIGNMENT.md) | [Report](sizing-fills/REPORT.md) frozen; [comparison](sizing-fills/INTERFACE-COMPARISON.md) complete |
+| `/root/astra_exits_reconciliation` | Strategy-owned position management, all exits, complete accounting and broker reconciliation | [Exits through reconciliation](exits-reconciliation/ASSIGNMENT.md) | [Report](exits-reconciliation/REPORT.md) frozen; [comparison](exits-reconciliation/INTERFACE-COMPARISON.md) complete |
+| `/root/astra_trai_evidence` | TRAI context, retrieval, tools, model requests, decisions, consumers and displayed explanations | [TRAI evidence and decisions](trai/ASSIGNMENT.md) | [Report](trai/REPORT.md) frozen; [comparison](trai/INTERFACE-COMPARISON.md) complete |
 
 The parent owns alignment verification, interface coordination, evidence checks, comparison and delivery. The existing learning repair remains separately owned by the parent. This dispatch does not reopen completed boot/configuration or market-data audits; a researcher follows an adjacent boundary far enough to establish its actual contract and reports any concrete new contradiction.
 

@@ -1,0 +1,145 @@
+{
+  "recorded_at_utc": "2026-12-12T00:22:02.983917+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head_before_comparison_delivery": "7af29aa21409b459c9830390aff9a7834bd88b82",
+  "original_source_head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "lanes": {
+    "sizing-fills": {
+      "frozen_at_utc": "2026-12-12T00:05:38.735911+00:00",
+      "freeze_file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/sizing-fills/receipts/FIRST-REPORT-FREEZE.json",
+      "freeze_sha256": "355a879b8e270b668e6faad74b0dedffcaac51a20321411c16db7b2288ab951f",
+      "frozen_artifacts_checked": 15,
+      "artifact_mismatches": [],
+      "interface_comparison_sha256": "1df5960acb6635f972b35a6412928b875d9c442ba6526a86d0128f2a85a35acf"
+    },
+    "exits-reconciliation": {
+      "frozen_at_utc": "2026-12-12T00:09:00.787349+00:00",
+      "freeze_file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/exits-reconciliation/receipts/FREEZE.json",
+      "freeze_sha256": "046c444b51ef3f20d8b9730ff8f8823c231101d6003104cdbc7d0ce8525b2d98",
+      "frozen_artifacts_checked": 16,
+      "artifact_mismatches": [],
+      "interface_comparison_sha256": "9386a48fa26b0cb8ec8a9e3391c508ba0616022918bd4e914b845f3240a2a5ab"
+    },
+    "trai": {
+      "frozen_at_utc": "2026-12-12T00:04:47.511017+00:00",
+      "freeze_file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/FREEZE.json",
+      "freeze_sha256": "6639eb400741ceebf28c3dbb7a4688a9201ca462cd979cdf250013d408da9583",
+      "frozen_artifacts_checked": 12,
+      "artifact_mismatches": [],
+      "interface_comparison_sha256": "396c120b8a06cd01a9b700570655dd149445a115d26e081d1a42e1c635c0546d"
+    }
+  },
+  "source_verification": {
+    "unique_manifest_files": 101,
+    "expected_changed_dispatch_index": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/README.md",
+    "other_source_drift": [],
+    "search_only_files_checked": 6,
+    "search_only_drift": [],
+    "meaning": "Byte verification is not a claim of full reads or runtime activation."
+  },
+  "inherited_non_changelog": [
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches_dispatch": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches_dispatch": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches_dispatch": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches_dispatch": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matches_dispatch": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matches_dispatch": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matches_dispatch": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matches_dispatch": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matches_dispatch": true
+    }
+  ],
+  "inherited_changelog": {
+    "body_sha256": "4cbeca874f9f6f59921e7da5197963a642328e510696c15bf60dec0e704e6f79",
+    "matches_dispatch": true,
+    "method": "Remove parent research prefixes only; retain entire original inherited body."
+  },
+  "delivery_checked": {
+    "sizing": "2083409e30256379ee9f1d2a2eec7b64b854e8d3",
+    "exits": "db890949a13ac1bf61fc27bcf046991ee69d5c49",
+    "trai": "7af29aa21409b459c9830390aff9a7834bd88b82",
+    "remote_confirmation": "Each SHA returned by git ls-remote after its separate successful push.",
+    "production_paths_changed_by_deliveries": []
+  },
+  "artifact_review": {
+    "limited_secret_scan_files": 56,
+    "limited_secret_scan_bytes": 1838839,
+    "patterns": [
+      "provider_token",
+      "private_key",
+      "github_token",
+      "slack_token",
+      "bearer_value"
+    ],
+    "hits": [],
+    "scope_limit": "Selected token patterns only, not a whole-repo security audit. Synthetic logs and inherited diff inspected.",
+    "local_links_checked": 160,
+    "missing_local_links": [],
+    "whitespace_check": "Sizing flagged only context whitespace inside preserved inherited patch; all other staged files passed. Exit and TRAI delivery checks passed.",
+    "receipt_assembly_note": "Initial link check ran before this receipt existed; rerun allows only its own output, then checks all links after writing."
+  },
+  "parent_review": {
+    "diagnostics_rerun": false,
+    "synthetic_fixtures_read": 4,
+    "source_scope": "Selected ORB/strategy output, executor, State, policy/planner, TRAI/client/server/display and PerformanceAnalyzer boundaries; not a second complete audit.",
+    "result_scope": "Material recorded outcomes inspected, not every finding independently reproduced.",
+    "not_established": [
+      "current paper runtime",
+      "actual broker/provider behavior",
+      "real bank acceptance",
+      "browser execution/rendering",
+      "combined entry-to-exit restart lifecycle",
+      "profitability calibration"
+    ]
+  },
+  "parent_document_hashes": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md": "abbde1076e342fae91557420f123e8db67797a36188ad24dd88f911a0292fec2",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/README.md": "b87e4d302fe4df18296801732619018097ba050614b9dac4c47f0d9ff23cb462",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": "b50cd3d5188ef94a246899b666ab347d0ba69d611b2ed5fbd39674cf6a0fd732",
+    "ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md": "748d61fa5a7951fb952f0610e9108e06fc73bcd6f1b71ddb8f4869dab714336b"
+  },
+  "production_edits": false,
+  "runtime_actions": false,
+  "paid_provider_calls": false,
+  "independent_document_review": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/PARENT-DOC-REVIEW.md",
+    "sha256": "906332c6fe55b5975c135bc33c7c4293af81590667fdafbc2f6410d8ea3b6bcd",
+    "result": "No material overstatement or contradiction in reviewed consolidation and register diffs.",
+    "scope": "Documentation consistency only; no production approval, vote or repeated behavioral verification."
+  }
+}
