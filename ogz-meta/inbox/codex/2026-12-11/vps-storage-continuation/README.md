@@ -1,5 +1,33 @@
 # Remaining Mercury archive transfer and live-log preservation
 
+**CANCELED at 2026-12-12 06:11:48 UTC. Do not run the previous PowerShell transfer command.**
+
+Preparing this entire batch on the nearly full source disk made the capacity
+problem worse. Trey ordered the bot stopped and emergency deletion. All 305 newly
+staged compressed snapshot copies and the compressed log copy are now removed;
+the original snapshots and actual PM2 log remain intact. The two removals reclaimed
+15,147,298,816 allocated bytes (14.11 GiB). Immediately afterward, available space
+was 24,572,096,512 bytes (22.88 GiB), with filesystem usage 92.70%.
+See [EMERGENCY-CLEANUP.json](EMERGENCY-CLEANUP.json).
+
+PM2 confirms `ogz-prime-v2` stopped, PID 0. The supervisor, WebSocket and Stripe
+services remain online. No restart was performed. The private transfer catalog
+was renamed to `VOID-TRANSFER-CATALOG-original.json`, so the old helper cannot
+obtain its required catalog. The tracked catalogs, receipts and helper below are
+historical evidence, not an available transfer. No Q: receipt was received for this
+canceled batch. The separately completed eight-run transfer remains untouched.
+
+Before deletion, manifest identities and the original files' paths, types, sizes
+and modification times were checked for all 240,807 files. The log's original
+device, inode and minimum length were checked too. This was not a new content
+hash of every original. Parent reconciled the removal results against the catalog,
+confirmed all payloads absent and all 305 original directories present, and
+rechecked PM2/log identity. No independent emergency-deletion review or paid
+Mercury call is claimed. Ten inherited modified-file bodies and the stash remain
+preserved. Disk usage is still high; long-term retention remains unresolved.
+
+## Historical preparation record — superseded by cancellation above
+
 This is Trey's authorized continuation of the VPS storage cleanup, prepared on
 December 11 PST / December 12 UTC. The earlier eight-run batch is already verified
 on Q: and its original snapshots were removed; see the separate
@@ -35,7 +63,7 @@ The main PM2 stdout log was captured separately without changing its open file:
 snapshot and then the original captured bytes were hashed and compared. See
 [LOG-RECEIPT.json](LOG-RECEIPT.json). New writes continued during capture.
 
-## Verification and transfer sequence
+## Historical verification and canceled transfer sequence
 
 1. The unchanged, previously reviewed [archive preparation helper](../vps-storage-check/archive-preparation/prepare_batch.py)
    hashes every source entry, archives it with ownership/mode/timestamp metadata,
@@ -59,17 +87,9 @@ VPS. Its Windows execution and destination verification remain pending until Tre
 runs it. It stops on conflicts and retains partial transfers. Do not delete a
 partial destination to retry without inspecting it.
 
-Run this on the Windows PC where Q: is mounted. The script checks available Q:
-space before copying. It verifies every listed file, then uploads
-`WINDOWS-RECEIPT.json`. Source cleanup is a subsequent verified VPS operation.
-
-```powershell
-$archiveScript = Join-Path $env:TEMP 'OGZ-Copy-Remaining-Archives.ps1'
-scp 'linuxuser@45.76.11.192:/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-11/vps-storage-continuation/COPY-TO-Q.ps1' $archiveScript
-if ($LASTEXITCODE -ne 0) { throw 'Script download failed.' }
-if ((Get-FileHash -LiteralPath $archiveScript -Algorithm SHA256).Hash -ne 'c43088669226155bf4285eba185d4bd633c85a57420ee2a510cf734be19b80c4') { throw 'Script checksum mismatch.' }
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File $archiveScript -ExpectedCatalog '88b6244968c0b9b8970ea4d465616945d896cd424f156fd1ccebf9314b060e46'
-```
+The former runnable PowerShell instructions are withdrawn. The historical script
+and pinned catalog remain for review, but their compressed payloads no longer
+exist. Do not recreate the private catalog name or run the old copy instructions.
 
 Pinned [TRANSFER-CATALOG.json](TRANSFER-CATALOG.json) SHA-256:
 `88b6244968c0b9b8970ea4d465616945d896cd424f156fd1ccebf9314b060e46`.
@@ -93,11 +113,12 @@ removal; retained active offsets would shift by the exact removed length. The
 proposal also records the overlap rule needed to reconstruct a continuous log
 without duplicating records.
 
-## Remaining boundaries
+## Remaining boundaries after cancellation
 
-- This preparation temporarily consumes VPS space until originals can be removed.
-  Both capture helpers enforce an explicit staging reserve and retain originals
-  on failure.
+- Newly staged compressed payloads were deleted; compact manifests and receipts
+  remain. Whole-batch staging on the source disk is not to be repeated. The earlier
+  reserve checks did not prevent usage reaching approximately 98%.
+- The bot remains stopped by Trey's explicit instruction.
 - Larger October engineering evidence directories were previously inventoried but
   have not been classified for removal. They are not silently included here.
 - No automated retention policy was added. Future log and review-copy growth still

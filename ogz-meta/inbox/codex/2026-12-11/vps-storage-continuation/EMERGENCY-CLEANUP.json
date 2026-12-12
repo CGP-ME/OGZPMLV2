@@ -1,0 +1,82 @@
+{
+  "recorded_utc": "2026-12-12T06:15:05.450720+00:00",
+  "authorization": "Trey explicitly ordered the bot stopped and a chunk of oldest material deleted during the disk emergency.",
+  "cause": "Preparing this entire duplicate archive batch on the nearly full source filesystem consumed about 14.18 GiB before off-host transfer.",
+  "scope": "Remove only newly staged compressed duplicates in /opt/ogzprime/archives/2026-12-11-remaining-mercury; retain originals and metadata.",
+  "source_head": "114b299fa6e9218d0b71fdcc1bd5440b239ae2aa",
+  "first_removal_completed_utc": "2026-12-12T06:10:29Z",
+  "remaining_removal_completed_utc": "2026-12-12T06:11:48Z",
+  "mercury_duplicate_archives_removed": 305,
+  "compressed_log_copies_removed": 1,
+  "content_bytes_removed": 15146641303,
+  "allocated_bytes_removed": 15147298816,
+  "original_files_checked_before_removal": 240807,
+  "predeletion_original_verification": "Manifest SHA plus original file type, size and mtime; source path constraints and exact file counts. This operation did not rehash all original file contents.",
+  "original_run_directories_retained": 305,
+  "original_snapshots_removed": false,
+  "active_log_changed_by_cleanup": false,
+  "active_log_observation": {
+    "bytes": 44852199083,
+    "device": 64770,
+    "inode": 4708918
+  },
+  "old_private_transfer_catalog_renamed_to": "VOID-TRANSFER-CATALOG-original.json",
+  "old_transfer_instructions_status": "CANCELED: payloads removed; the private catalog name expected by COPY-TO-Q.ps1 no longer exists.",
+  "windows_receipt_for_this_batch_received": false,
+  "earlier_eight_run_archive_batch": "Untouched; separate verified Q: transfer and previous original removal remain valid.",
+  "available_bytes_before_cleanup": 9425334272,
+  "available_bytes_immediately_after_cleanup": 24572096512,
+  "available_bytes_at_final_check": 24569098240,
+  "filesystem_used_percent_at_final_check": 92.702,
+  "processes_at_final_check": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2270132,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2270133,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2270134,
+      "status": "online",
+      "restarts": 0
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped",
+      "restarts": 2
+    }
+  ],
+  "review": "Parent checked both deletion results against the retained catalog and plan, exact payload absence, original directory presence and live process/log identity. No independent review of this emergency deletion or paid Mercury call is claimed.",
+  "private_operation_receipts": [
+    {
+      "path": "/opt/ogzprime/archives/2026-12-11-remaining-mercury/EMERGENCY-DUPLICATE-REMOVAL-PLAN.json",
+      "sha256": "05b9052617e9dc741967837c92b5cf2437a49131d8868d33311e53c8fbcb349e"
+    },
+    {
+      "path": "/opt/ogzprime/archives/2026-12-11-remaining-mercury/EMERGENCY-DUPLICATE-REMOVAL-RESULT.json",
+      "sha256": "6f410e29e48d77a334bcbf4098bac3cec90a9f300f4604f9b718e797aa57bbf9"
+    },
+    {
+      "path": "/opt/ogzprime/archives/2026-12-11-remaining-mercury/EMERGENCY-REMAINING-DUPLICATES-PLAN.json",
+      "sha256": "97e707c3c1bcd93b67ef05a55bf2a8e7cb7c128d35e984b4bd246f47fa6d4fd1"
+    },
+    {
+      "path": "/opt/ogzprime/archives/2026-12-11-remaining-mercury/EMERGENCY-REMAINING-DUPLICATES-RESULT.json",
+      "sha256": "4a7cefc1ad16b039e5575a8227a003a868b2feb955c0cfa5babf34232206f91c"
+    }
+  ],
+  "limits": [
+    "Disk remains approximately 93 percent used; long-term retention is unresolved.",
+    "The actual 44.85 GB PM2 stdout log remains intact.",
+    "No restart or runtime correctness acceptance.",
+    "No fresh Windows transfer or restore verification for this canceled batch."
+  ]
+}
