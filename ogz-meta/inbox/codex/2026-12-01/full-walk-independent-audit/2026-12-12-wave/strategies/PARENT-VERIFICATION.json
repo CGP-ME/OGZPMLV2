@@ -1,0 +1,390 @@
+{
+  "verifiedAtUtc": "2026-12-12T12:30:56.757465+00:00",
+  "headAtVerification": "8e293bdcb87f2e51a1578322153030a7d68fe207",
+  "reviewPurpose": "Research artifact and source identity review, not production acceptance",
+  "freezeSha256": "ab916409fe762c0338960aa0e6c1090f59b09c9848d03db767c1a8623a824de0",
+  "frozenArtifacts": [
+    {
+      "path": "REPORT.md",
+      "sha256": "bfa72fb0b051b4c9a85503788509e393f2f89f300132d0a0017ba8f0029e9fd8",
+      "matchesFreeze": true
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "f5909a998827123f0b3439e7b617e464dbb381b51edf15e919b4b078d5eca51b",
+      "matchesFreeze": true
+    },
+    {
+      "path": "COVERAGE.md",
+      "sha256": "3fb57c6d9276487a44e7c878c8edec08bdd1e14ca6883780892312b212623ebc",
+      "matchesFreeze": true
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "754a022e355f3506305a2ba850c999bbad8a8f426e82200c23e1f729480c1a22",
+      "matchesFreeze": true
+    },
+    {
+      "path": "BREAK-RETEST-PROBE.json",
+      "sha256": "cc651189b8352957b996eecf82925c7e64d651027cb3f2e2bb27bf633ed4515e",
+      "matchesFreeze": true
+    },
+    {
+      "path": "fixtures/strategy-state-probe.cjs",
+      "sha256": "b13cbe6400db1bc024ecb86c51d1290c0c677f27ba5a0ce5792f4a09b83d9cf1",
+      "matchesFreeze": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "expected": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "current": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "matches": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "expected": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "current": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "matches": true
+    },
+    {
+      "path": "modules/RSIStrategy.js",
+      "expected": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "current": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "matches": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "expected": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "current": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "matches": true
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "expected": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "current": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "matches": true
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "expected": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "current": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "matches": true
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "expected": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "current": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "matches": true
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "expected": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "current": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "matches": true
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "expected": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "current": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "matches": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "expected": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "current": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "matches": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "expected": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "current": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "matches": true
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "expected": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "current": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "matches": true
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "expected": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "current": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "matches": true
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "expected": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "current": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "matches": true
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "expected": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "current": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "matches": true
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "expected": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+      "current": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+      "matches": true
+    },
+    {
+      "path": "core/ogzTwoPoleOscillator.js",
+      "expected": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "current": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "matches": true
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "expected": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "current": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "matches": true
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "expected": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "current": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "matches": true
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "expected": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "current": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "matches": true
+    },
+    {
+      "path": "config/settings.json",
+      "expected": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "current": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches": true
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "expected": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "current": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "matches": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "expected": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "current": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "matches": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "expected": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "current": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches": true
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "expected": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "current": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "matches": true
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "expected": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "current": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "matches": true
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "expected": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "current": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "matches": true
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "expected": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "current": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "matches": true
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "expected": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "current": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "matches": true
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "expected": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "current": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "matches": true
+    },
+    {
+      "path": "config/internals.json",
+      "expected": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "current": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "matches": true
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "expected": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "current": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "matches": true
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "expected": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "current": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "matches": true
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "expected": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "current": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "matches": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "expected": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "current": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "matches": true
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "expected": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "current": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "matches": true
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "expected": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "current": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "matches": true
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "expected": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "current": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "matches": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "expected": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "current": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches": true
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "expected": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "current": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "matches": true
+    },
+    {
+      "path": "core/FibonacciDetector.js",
+      "expected": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "current": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "matches": true
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "expected": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+      "current": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+      "matches": true
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "expected": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "current": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "matches": true
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "expected": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "current": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "matches": true
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "expected": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "current": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "matches": true
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "expected": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "current": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "matches": true
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "expected": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "current": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "matches": true
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "expected": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "current": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "matches": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "expected": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "current": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "matches": true
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "expected": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "current": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "matches": true
+    }
+  ],
+  "expectedDocumentationDrift": "Second-round dispatch changed only the parent-owned wave README after the independent freezes; original read/freeze identities remain retained. No technical source mismatch is accepted.",
+  "inheritedChecks": [
+    {
+      "path": "config/settings.json",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "matchesBaseline": true
+    }
+  ],
+  "runtimeAction": "none; bot remains deliberately stopped",
+  "verificationLimits": "Parent read narrative companions and fixtures/output; source spot-checks listed in PARENT-REVIEW. Researchers complete read ranges are their coverage records, not duplicate full reads by parent.",
+  "captureVerification": [
+    {
+      "artifact": "BREAK-RETEST-PROBE.json",
+      "originalToolChunk": "553eee",
+      "originalTimeUtc": "2026-12-12T12:02:55.726Z",
+      "comparison": "retained result.output equals original tool result.output byte for byte",
+      "artifactSha256": "013ca78045cad104c2e7c2a0adec48dba1cf3a732365b7829f33f24b187f5714"
+    }
+  ]
+}

@@ -170,6 +170,15 @@ subsequent entries identify their own dated verification and activation evidence
   order, explicitly labeled `candidate_order_unresolved_upside`; they do not establish
   a completed upside comparison. Confirmation counts use the owner's selected checks,
   not a calibrated probability or normalized quality score.
+- **December 12 producer review:** [All-strategy research and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/strategies/PARENT-REVIEW.md)
+  maps all sixteen owners and their emitted reasons/settings/exit contracts.
+  One isolated actual-method diagnostic shows BreakRetest can report three battle
+  candles after two distinct candles; its flag comparison also includes the current
+  extreme. Other source findings identify lost limit intent and missing inputs to
+  selected exit conditions. A persisted reason is therefore inspectable evidence,
+  not proof its producer counted or interpreted the setup correctly. No new natural
+  paper or customer-visible proof was collected; dormant/conditional routes remain
+  separately labeled in the research inventory.
 
 ### OBS-007 — Why did the bot hold or refuse an entry?
 

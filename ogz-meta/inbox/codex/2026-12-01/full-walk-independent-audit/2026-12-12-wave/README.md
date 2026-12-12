@@ -10,7 +10,7 @@ still awaits his review before implementation.
 
 | Researcher | Whole topic | Assignment | Status |
 | --- | --- | --- | --- |
-| Astra Max `/root/astra_research_a` | All strategies and the decision lifecycle | [Strategies](strategies/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
+| Astra Max `/root/astra_research_a` | All strategies and the decision lifecycle | [Report](strategies/REPORT.md), [parent review](strategies/PARENT-REVIEW.md) | Frozen and reviewed; delivered with its scoped changelog entry |
 | Astra Max `/root/astra_research_b` | Pattern memory, learning, PID and their consumers | [Learning](learning/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
 | Astra Max `/root/astra_research_c` | Backtesting, Matrix, the historical gauntlet and result truth | [Backtesting](backtesting/ASSIGNMENT.md) | Initial packet frozen; parent review/delivery in progress |
 

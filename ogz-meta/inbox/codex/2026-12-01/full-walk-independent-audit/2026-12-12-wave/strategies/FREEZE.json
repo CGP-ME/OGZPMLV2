@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "status": "Initial independent conclusions frozen before comparison",
+  "frozenAtUtc": "2026-12-12T12:26:41.397102+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "initialSourceHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "sourceIdentity": "SOURCE-MANIFEST.json pins actual working-tree hashes; commit alone does not identify inherited dirty inputs.",
+  "coverage": {
+    "sourceFiles": 50,
+    "completeFiles": 35,
+    "uniqueSourceLinesRead": 25329,
+    "registeredStrategyRoutes": 16,
+    "unresolvedSourceReadTruncations": 0
+  },
+  "artifacts": [
+    {
+      "path": "REPORT.md",
+      "sha256": "bfa72fb0b051b4c9a85503788509e393f2f89f300132d0a0017ba8f0029e9fd8",
+      "bytes": 34268,
+      "lines": 188
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "f5909a998827123f0b3439e7b617e464dbb381b51edf15e919b4b078d5eca51b",
+      "bytes": 16942,
+      "lines": 104
+    },
+    {
+      "path": "COVERAGE.md",
+      "sha256": "3fb57c6d9276487a44e7c878c8edec08bdd1e14ca6883780892312b212623ebc",
+      "bytes": 24072,
+      "lines": 95
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "754a022e355f3506305a2ba850c999bbad8a8f426e82200c23e1f729480c1a22",
+      "bytes": 21978,
+      "lines": 856
+    },
+    {
+      "path": "BREAK-RETEST-PROBE.json",
+      "sha256": "cc651189b8352957b996eecf82925c7e64d651027cb3f2e2bb27bf633ed4515e",
+      "bytes": 2806,
+      "lines": 15
+    },
+    {
+      "path": "fixtures/strategy-state-probe.cjs",
+      "sha256": "b13cbe6400db1bc024ecb86c51d1290c0c677f27ba5a0ce5792f4a09b83d9cf1",
+      "bytes": 3857,
+      "lines": 75
+    }
+  ],
+  "artifactBytes": 103923,
+  "ownership": "Parent owns shared files and all Git delivery. Researcher writes only this assigned directory.",
+  "activation": "Separate. No runtime operation performed; stopped state is parent-confirmed operational context.",
+  "followUpRule": "Keep these artifacts immutable; later peer/prior evidence belongs in a separate released follow-up."
+}

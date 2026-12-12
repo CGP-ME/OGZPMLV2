@@ -259,6 +259,14 @@ These are pinned working-source observations, not runtime settings, broker fee
 facts, customer Save proofs or recommended defaults. No PV value, strategy exit
 policy, account fee assumption or calibration status changed in this wave.
 
+The [December 12 all-strategy control census](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/strategies/COVERAGE.md)
+adds exact configured inputs, raw-score formulas, per-owner confirmation values,
+exit families and adjustment surfaces for all sixteen registered strategies.
+These are inspected existing values, not newly selected defaults. It identifies
+inactive exposed OGZTPO vote controls, differing paper/backtest EMA behavior and
+missing exit inputs; a saved value is not proof its mechanism operates. No value
+or calibration status changed in that research.
+
 ## Replacement history
 
 No provisional value has been replaced by this change. Add dated, owner-specific

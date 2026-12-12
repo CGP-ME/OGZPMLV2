@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-12",
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/strategies/fixtures/strategy-state-probe.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/strategies/fixtures/strategy-state-probe.cjs",
+  "authorization": "Parent explicitly released this single diagnostic after coordinating the isolation slot.",
+  "measuredSourceSnapshotBytes": 17241065,
+  "attempt": 1,
+  "scope": "Synthetic state machine only. No broker, real state, banks, network, credentials, replay, profitability or production activation evidence.",
+  "result": {
+    "chunk_id": "553eee",
+    "wall_time_seconds": 0.482980661,
+    "exit_code": 0,
+    "original_token_count": 457,
+    "output": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)\n[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone\n[BreakRetest] Bar 3: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 3 bars, 2 defending wicks, strong_bullish, S/R tested 1x\n[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)\n[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone\n{\n  \"diagnostic\": \"BreakRetest synthetic state transitions; no execution or profitability proof\",\n  \"config\": {\n    \"minBattleCandles\": 3,\n    \"minimumDefendingWicks\": 2,\n    \"keyLevelRefreshBars\": 10,\n    \"breakConfirmPct\": 0.15,\n    \"retestZonePct\": 0.3,\n    \"strongCandleAtrMultiplier\": 0.5\n  },\n  \"seededLevels\": [\n    {\n      \"price\": 100,\n      \"type\": \"high\",\n      \"tests\": 1,\n      \"source\": \"session_high\"\n    },\n    {\n      \"price\": 99,\n      \"type\": \"low\",\n      \"tests\": 1,\n      \"source\": \"session_low\"\n    }\n  ],\n  \"firstState\": {\n    \"direction\": \"neutral\",\n    \"breakBar\": 2,\n    \"retestBar\": 2,\n    \"storedCandles\": 2,\n    \"distinctCandles\": 1\n  },\n  \"second\": {\n    \"direction\": \"buy\",\n    \"confidence\": 0.58,\n    \"battleCandles\": 3,\n    \"distinctCandlesSinceBreak\": 2,\n    \"defendingWicks\": 2,\n    \"reason\": \"BREAK_RETEST LONG: Broke 100, retested 3 bars, 2 defending wicks, strong_bullish, S/R tested 1x\"\n  },\n  \"flagAlternative\": {\n    \"fixtureMinimumDefendingWicks\": 999,\n    \"priorFlagHigh\": 101.2,\n    \"current\": {\n      \"t\": 1700001860000,\n      \"o\": 101,\n      \"h\": 102.2,\n      \"l\": 100.8,\n      \"c\": 102,\n      \"v\": 100\n    },\n    \"storedFlagHigh\": 102.2,\n    \"closeExceedsPriorFlag\": true,\n    \"closeExceedsStoredFlag\": false,\n    \"direction\": \"neutral\"\n  }\n}\n"
+  }
+}
