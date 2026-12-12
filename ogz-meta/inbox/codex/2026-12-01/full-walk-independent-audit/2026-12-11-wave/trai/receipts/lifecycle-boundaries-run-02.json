@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/fixtures/lifecycle-boundaries.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/fixtures/lifecycle-boundaries.cjs"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.666,
+  "fixture_sha256": "b51047ca9438d3936234f09be8d20e27c9b23cff2cccc6cc694bdd4b929e6bd3",
+  "log_sha256": "0072b47e5b01ef6f6b5d16aee203cb9f98980cf42c18d6c79b74bc9f7c4de898",
+  "reason_for_repeat": "One additional reachable producer-consumer mismatch discovered: current whale_trade frame versus brain panel."
+}

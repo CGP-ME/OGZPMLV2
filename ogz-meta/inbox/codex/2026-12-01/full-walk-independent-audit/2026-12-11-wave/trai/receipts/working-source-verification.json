@@ -1,0 +1,81 @@
+{
+  "verified_at_utc": "2026-12-12T00:03:54.957423+00:00",
+  "original_source_head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "observed_head": "03c585502445a6541e06b2c666665b052be676aa",
+  "branch": "codex/archive-legacy-env",
+  "status": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "inherited_tracked_files": [
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "4cbeca874f9f6f59921e7da5197963a642328e510696c15bf60dec0e704e6f79",
+      "observed_sha256": "6766aa9b1b1ec58cde88de0fb9e7b391bc65f5b953e14f8cc2a55bba2cafd0d2",
+      "unchanged": false,
+      "authorized_parent_dispatch_prefix_bytes": 2558,
+      "body_after_prefix_sha256": "4cbeca874f9f6f59921e7da5197963a642328e510696c15bf60dec0e704e6f79",
+      "inherited_body_unchanged_after_prefix": true
+    },
+    {
+      "path": "config/settings.json",
+      "baseline_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "observed_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "unchanged": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseline_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "observed_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "unchanged": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "baseline_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "observed_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseline_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "observed_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "unchanged": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baseline_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "observed_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baseline_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "observed_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "unchanged": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baseline_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "observed_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "unchanged": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baseline_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "observed_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baseline_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "observed_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "unchanged": true
+    }
+  ],
+  "index_paths": [],
+  "source_drift": [],
+  "changelog_reconciliation": "Nine whole files unchanged; CHANGELOG whole-file difference is the authorized parent 2558-byte dispatch prefix; removing it independently reproduces original body hash.",
+  "coverage_counts": {
+    "numbered_read_files": 55,
+    "fully_read_files": 20,
+    "partially_read_files": 35,
+    "search_only_inventory_files": 6
+  }
+}

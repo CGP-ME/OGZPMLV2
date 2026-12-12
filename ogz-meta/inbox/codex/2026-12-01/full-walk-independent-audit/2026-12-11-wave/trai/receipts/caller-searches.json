@@ -1,0 +1,81 @@
+{
+  "recorded_utc": "2026-12-11T23:56:54.890952+00:00",
+  "scope": "Current production source/frontend only; no historical reports",
+  "searches": [
+    {
+      "command": [
+        "rg",
+        "-n",
+        "recordTradeOutcome|updateOutcome|recordTradeResult|runReadOnlyTool|integrateWithBot|new TRAIDecisionModule|analyzeBacktestResults",
+        "core",
+        "foundation",
+        "modules",
+        "server",
+        "run-empire-v2.js",
+        "ogzprime-ssl-server.js",
+        "--glob",
+        "*.js"
+      ],
+      "exit_code": 0,
+      "stdout": "run-empire-v2.js:1462:      this._trai = new TRAIDecisionModule({\ncore/TRAIDecisionModule.js:953:  updateOutcome(decisionId, outcome) {\ncore/TRAIDecisionModule.js:1103:  recordTradeOutcome(tradeData) {\ncore/TRAIDecisionModule.js:1110:      const recorded = this.traiCore.recordTradeResult(tradeData);\ncore/EnhancedPatternRecognition.js:447:  recordTradeResult(features, result) {\ncore/BacktestRunner.js:800:      if (this.ctx.trai && this.ctx.trai.analyzeBacktestResults) {\ncore/BacktestRunner.js:803:          const traiAnalysis = await this.ctx.trai.analyzeBacktestResults(report);\ncore/RiskManager.js:23:  recordTradeResult(trade = {}) {\ncore/trai_core.js:31: *   - recordTradeResult(trade): Pattern learning from outcomes\ncore/trai_core.js:32: *   - runReadOnlyTool(name, args): Repo search, log tail, bot status\ncore/trai_core.js:755:  recordTradeResult(trade) {\ncore/trai_core.js:794:      console.error('[TRAI-HIGH-01] recordTradeResult failed:', error.message);\ncore/trai_core.js:830:  runReadOnlyTool(name, args = {}) {\ncore/trai_core.js:845:  integrateWithBot(bot) {\ncore/PatternMemoryBank.js:44:     * memory.recordTradeOutcome(scopedTrade);\ncore/PatternMemoryBank.js:459:    recordTradeOutcome(trade) {\ncore/OrderExecutor.js:5099:\t              this.ctx.riskManager.recordTradeResult({\ncore/OrderExecutor.js:5216:            // recordTradeOutcome() takes ONE arg. extractPattern() needs .indicators and .trend\ncore/OrderExecutor.js:5220:              const traiRecorded = this.ctx.trai.recordTradeOutcome({\ncore/OrderExecutor.js:5720:\t            this.ctx.riskManager.recordTradeResult({\ncore/OrderExecutor.js:5756:            const traiRecorded = this.ctx.trai.recordTradeOutcome({\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "rg",
+        "-n",
+        "decision-ledger\\.jsonl|decisionLedgerPath",
+        "core",
+        "foundation",
+        "server",
+        "config",
+        "run-empire-v2.js",
+        "ogzprime-ssl-server.js",
+        "--glob",
+        "*.js",
+        "--glob",
+        "*.json"
+      ],
+      "exit_code": 0,
+      "stdout": "ogzprime-ssl-server.js:1074:      const ledgerPath = path.resolve(__dirname, dashboardRuntimeConfig.dashboard.decisionLedgerPath);\nfoundation/ConfigLoader.js:1511:    requireRoleString(errors, config, 'dashboard.decisionLedgerPath');\nconfig/internals.json:1114:    \"decisionLedgerPath\": \"data/decision-ledger.jsonl\",\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "rg",
+        "-n",
+        "/api/trai/(analyze|status|search|events|regime|session-context|trade-summary|whales)",
+        "public",
+        "--glob",
+        "*.js",
+        "--glob",
+        "*.html"
+      ],
+      "exit_code": 0,
+      "stdout": "public/trai-widget.js:327:      const response = await fetch('/api/trai/status');\npublic/trai-widget.js:477:      const response = await fetch('/api/trai/analyze', {\npublic/snapshot.html:431:        const response = await fetch('/api/trai/analyze', {\npublic/snapshot.html:489:        const response = await fetch('/api/trai/analyze', {\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:2180:      fetch('/api/trai/status').then(r => r.ok ? r.json() : null).then(d => {\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:14085: * /css/panels/news-ticker.css. Polls /api/trai/events and also listens for\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:14102: *   REST /api/trai/events?symbol=X returns real Tavily + TRAI extracted events\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:14129:  // TRAI events REST poll \u2014 /api/trai/events?symbol=X returns Tavily-searched +\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:14133:  const TRAI_EVENTS_ENDPOINT = '/api/trai/events';\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:14710:        // Start REST poll loop against /api/trai/events\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:17838:  // holidays, update BOTH files (or wire to /api/trai/session-context).\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:20928: *   POST /api/trai/analyze { prompt, maxTokens } \u2192 { response, provider, latency }\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:20929: *   GET /api/trai/status \u2192 { ready, providerName, model }\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:20937: *   askTRAI(query) \u2014 Submit a query to /api/trai/analyze, display response\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:20980:  const STATUS_CHECK_INTERVAL_MS = 30000; // Check /api/trai/status every 30s\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:21735:      // POST to /api/trai/analyze\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:21736:      const response = await fetch('/api/trai/analyze', {\npublic/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:21871:            const response = await fetch('/api/trai/status');\npublic/js/core.js:108:            fetch('/api/trai/status').then(r => r.ok ? r.json() : null).then(d => {\npublic/js/panels/news-ticker.js:8: * /css/panels/news-ticker.css. Polls /api/trai/events and also listens for\npublic/js/panels/news-ticker.js:25: *   REST /api/trai/events?symbol=X returns real Tavily + TRAI extracted events\npublic/js/panels/news-ticker.js:53:    // TRAI events REST poll \u2014 /api/trai/events?symbol=X returns Tavily-searched +\npublic/js/panels/news-ticker.js:57:    const TRAI_EVENTS_ENDPOINT = '/api/trai/events';\npublic/js/panels/news-ticker.js:682:                // Start REST poll loop against /api/trai/events\npublic/js/panels/trai-brain.js:43: *   POST /api/trai/analyze { prompt, maxTokens } \u2192 { response, provider, latency }\npublic/js/panels/trai-brain.js:44: *   GET /api/trai/status \u2192 { ready, providerName, model }\npublic/js/panels/trai-brain.js:52: *   askTRAI(query) \u2014 Submit a query to /api/trai/analyze, display response\npublic/js/panels/trai-brain.js:95:    const STATUS_CHECK_INTERVAL_MS = 30000; // Check /api/trai/status every 30s\npublic/js/panels/trai-brain.js:882:            // POST to /api/trai/analyze\npublic/js/panels/trai-brain.js:883:            const response = await fetch('/api/trai/analyze', {\npublic/js/panels/trai-brain.js:1008:                        const response = await fetch('/api/trai/status');\npublic/js/panels/session-phase.js:24:    // holidays, update BOTH files (or wire to /api/trai/session-context).\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "rg",
+        "-n",
+        "inference_server|mock_inference|inference\\.py|TradeIntelligenceEngine|research_mode",
+        "core",
+        "foundation",
+        "modules",
+        "server",
+        "run-empire-v2.js",
+        "ogzprime-ssl-server.js",
+        "ecosystem.config.js",
+        "package.json",
+        "--glob",
+        "*.js",
+        "--glob",
+        "*.json"
+      ],
+      "exit_code": 0,
+      "stdout": "core/TradeIntelligenceEngine.js:2: * @fileoverview TradeIntelligenceEngine - Intelligent Trade Management System\ncore/TradeIntelligenceEngine.js:36: * @module core/TradeIntelligenceEngine\ncore/TradeIntelligenceEngine.js:46:class TradeIntelligenceEngine extends EventEmitter {\ncore/TradeIntelligenceEngine.js:1378:module.exports = TradeIntelligenceEngine;\n",
+      "stderr": ""
+    }
+  ]
+}

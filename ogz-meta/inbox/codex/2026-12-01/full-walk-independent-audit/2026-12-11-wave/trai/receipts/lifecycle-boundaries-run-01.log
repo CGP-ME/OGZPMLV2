@@ -1,0 +1,50 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+CASE product_completion_vs_metadata_control: {"plainAcceptedLengthStop":true,"rejected":{"message":"Provider response terminated before completion","termination":"length"},"positiveControl":"stop","configuredModel":"mercury-3","appliedModel":"synthetic-applied-model"}
+CASE missing_candles_labeled_real_rsi: {"candleCount":0,"rsi":"65.0","source":"polygon.io","marketDataUsed":true,"measurementTimestampPresent":false,"promptCallsItReal":true}
+CASE research_pack_consumer_compatibility: {"producerPatterns":1,"matches":0,"missingDimensionKeys":["strategy","confidenceTier","exitType"],"normalizedConfidenceTier":"low","antiOnlyIgnored":true,"compatiblePositiveControlMatched":true}
+[TRAI-CHECKPOINT-1] processDecision START
+[TRAI-CHECKPOINT-2] Input - action: BUY, confidence: 0.5
+[TRAI-CHECKPOINT-3] Decision initialized - originalConfidence: 0.5
+[TRAI-CHECKPOINT-4] Calling analyzeMarketConditions
+[TRAI-CHECKPOINT-1] processDecision START
+[TRAI-CHECKPOINT-2] Input - action: SELL, confidence: 0.6
+[TRAI-CHECKPOINT-3] Decision initialized - originalConfidence: 0.6
+[TRAI-CHECKPOINT-4] Calling analyzeMarketConditions
+[TRAI-CHECKPOINT-5] Market analysis - volatility: 0.01, trend: upward
+[TRAI-CHECKPOINT-6] Calling calculateConfidence
+[TRAI-CALC-1] calculateConfidence START
+[TRAI-CALC-2] Input - signal.action: BUY, signal.confidence: 0.5
+[DEBUG] calculateConfidence called with signal.action: BUY, signal.confidence: 0.5
+[TRAI-CALC-3] Checking UnifiedPatternMemory
+[TRAI-CALC-4] Pattern memory lookup skipped: synthetic_no_bank
+[TRAI-CALC-8] Checking action: BUY
+[TRAI-CALC-9] Action is BUY
+[TRAI-CALC-10] Initial confidence from signal: 0.5 (raw: 0.5)
+[TRAI-CALC-15] Scoring indicators
+[TRAI-CALC-16] Indicator score: 0.25
+[TRAI-CALC-17] Confidence after indicators: 0.525
+[TRAI-CALC-FINAL] Returning confidence: 0.555
+[TRAI-CHECKPOINT-5] Market analysis - volatility: 0.01, trend: upward
+[TRAI-CHECKPOINT-6] Calling calculateConfidence
+[TRAI-CALC-1] calculateConfidence START
+[TRAI-CALC-2] Input - signal.action: SELL, signal.confidence: 0.6
+[DEBUG] calculateConfidence called with signal.action: SELL, signal.confidence: 0.6
+[TRAI-CALC-3] Checking UnifiedPatternMemory
+[TRAI-CALC-4] Pattern memory lookup skipped: synthetic_no_bank
+[TRAI-CALC-8] Checking action: SELL
+[TRAI-CALC-9] Action is SELL
+[TRAI-CALC-10] Initial confidence from signal: 0.6 (raw: 0.6)
+[TRAI-CALC-15] Scoring indicators
+[TRAI-CALC-16] Indicator score: 0.15000000000000002
+[TRAI-CALC-17] Confidence after indicators: 0.615
+[TRAI-CALC-FINAL] Returning confidence: 0.645
+[TRAI-CHECKPOINT-7] TRAI confidence calculated: 0.555
+[TRAI-CHECKPOINT-7] TRAI confidence calculated: 0.645
+[TRAI] LLM reasoning failed: synthetic provider unavailable
+[TRAI] LLM reasoning failed: synthetic provider unavailable
+CASE observer_failure_correlation_and_recording: {"twoDecisionIds":[1800000000000,1800000000000],"cycleIds":[2,2],"providerFailureFlagPresent":false,"ruleFallback":"Buy signal: 50.0% base -> 50.0% final (TRAI observed 55.5%). Risk: 10.0%. Favorable conditions detected. Market: RSI 55.0, upward trend, 0.010 volatility.","accountRetainedInFrame":"synthetic-A","accountRetainedInLog":false,"frameDecisionIdPresent":false,"sourceEventTimeRetained":false,"diskErrorPropagated":false,"strongSellExplanation":"Holding: 90.0% confidence (base 50.0%, TRAI observed 55.5%), 10.0% risk. Waiting for clearer setup. Market: RSI 55.0, upward trend, 0.010 volatility.","executionInvoked":false}
+CASE journal_scope_and_provenance_loss: {"appendedIdPresent":true,"appendedTimestampPresent":true,"scopeRecorded":false,"differentScopeOptionStillRetrieves":true,"returnedIdAndTimestamp":false}
+CASE news_validator_to_html_sink: {"validatedTitle":"<em data-proof=\"synthetic\">Headline</em>","websocketHeadline":"<em data-proof=\"synthetic\">Headline</em>","rawMarkupAssignedToInnerHTML":true,"browserScriptExecutionTested":false}
+CASE cache_parallel_refresh_and_stale_failure: {"concurrentColdFetches":2,"finalEvidence":"older","expiredOnFailureReturned":{"evidence":"old","fetchedAt":"2000-01-01"},"staleFlagPresent":false}
+CASE failed_shared_initialization_remains_cached: {"initializationAttempts":1,"secondCallReturnedNotReadyClient":true}
+RESULT_JSON {"evidenceLevel":"isolated-real-methods-with-synthetic-inputs","providerCalls":0,"brokerCalls":0,"realBanksLoaded":0,"cases":[{"name":"product_completion_vs_metadata_control","status":"observed","detail":{"plainAcceptedLengthStop":true,"rejected":{"message":"Provider response terminated before completion","termination":"length"},"positiveControl":"stop","configuredModel":"mercury-3","appliedModel":"synthetic-applied-model"}},{"name":"missing_candles_labeled_real_rsi","status":"observed","detail":{"candleCount":0,"rsi":"65.0","source":"polygon.io","marketDataUsed":true,"measurementTimestampPresent":false,"promptCallsItReal":true}},{"name":"research_pack_consumer_compatibility","status":"observed","detail":{"producerPatterns":1,"matches":0,"missingDimensionKeys":["strategy","confidenceTier","exitType"],"normalizedConfidenceTier":"low","antiOnlyIgnored":true,"compatiblePositiveControlMatched":true}},{"name":"observer_failure_correlation_and_recording","status":"observed","detail":{"twoDecisionIds":[1800000000000,1800000000000],"cycleIds":[2,2],"providerFailureFlagPresent":false,"ruleFallback":"Buy signal: 50.0% base -> 50.0% final (TRAI observed 55.5%). Risk: 10.0%. Favorable conditions detected. Market: RSI 55.0, upward trend, 0.010 volatility.","accountRetainedInFrame":"synthetic-A","accountRetainedInLog":false,"frameDecisionIdPresent":false,"sourceEventTimeRetained":false,"diskErrorPropagated":false,"strongSellExplanation":"Holding: 90.0% confidence (base 50.0%, TRAI observed 55.5%), 10.0% risk. Waiting for clearer setup. Market: RSI 55.0, upward trend, 0.010 volatility.","executionInvoked":false}},{"name":"journal_scope_and_provenance_loss","status":"observed","detail":{"appendedIdPresent":true,"appendedTimestampPresent":true,"scopeRecorded":false,"differentScopeOptionStillRetrieves":true,"returnedIdAndTimestamp":false}},{"name":"news_validator_to_html_sink","status":"observed","detail":{"validatedTitle":"<em data-proof=\"synthetic\">Headline</em>","websocketHeadline":"<em data-proof=\"synthetic\">Headline</em>","rawMarkupAssignedToInnerHTML":true,"browserScriptExecutionTested":false}},{"name":"cache_parallel_refresh_and_stale_failure","status":"observed","detail":{"concurrentColdFetches":2,"finalEvidence":"older","expiredOnFailureReturned":{"evidence":"old","fetchedAt":"2000-01-01"},"staleFlagPresent":false}},{"name":"failed_shared_initialization_remains_cached","status":"observed","detail":{"initializationAttempts":1,"secondCallReturnedNotReadyClient":true}}],"sourceFragments":[{"file":"ogzprime-ssl-server.js","start":412,"end":503,"sha256":"443f1b0a7a3ccf064e89f78062ac8a09a1e6c8a0e37042f884b685f6c4aea723"},{"file":"ogzprime-ssl-server.js","start":505,"end":633,"sha256":"9b0735648fc7506b940db13e6ebb594a275733b4d58413a82143bc8700174577"},{"file":"tools/harvest-pattern-pack.js","start":198,"end":258,"sha256":"dae5d0fcab3165ec6c3e7b4dad1fb7268d4cfe224788db9b5e36e55bdc0e986f"},{"file":"ogzprime-ssl-server.js","start":725,"end":748,"sha256":"171c9fdb4f918e549637c3b6410dd07b1724b3db41b36d55cef98ef8ea2e5484"},{"file":"ogzprime-ssl-server.js","start":1286,"end":1335,"sha256":"1f6e679709081e52d88f1fd58c64c54c53d7aac8e14bb9c36bcb8e6e4906e539"},{"file":"public/js/panels/trai-brain.js","start":602,"end":640,"sha256":"2f8c04f1b81d85d0d1ff89ce2b5fba1068e9789ade14306d52243bd8e7be6742"},{"file":"ogzprime-ssl-server.js","start":711,"end":717,"sha256":"cf6b5fb039fe5698911c83f760e5836556d974c0c01b0616b39edc05726795ba"},{"file":"ogzprime-ssl-server.js","start":799,"end":822,"sha256":"d2387fcb374c3d6ecfecc0e782789df4d9aff84ed78fd45f2f18d67d323cd84c"},{"file":"ogzprime-ssl-server.js","start":357,"end":366,"sha256":"c6dafc6732d5ca161d38079ba046b7e8f58766f9255a9a4067a144f72ae5f02d"}]}

@@ -1,0 +1,112 @@
+{
+  "frozen_at_utc": "2026-12-12T00:04:47.511017+00:00",
+  "version": "first independent research report",
+  "branch": "codex/archive-legacy-env",
+  "original_source_head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "observed_documentation_only_head": "03c585502445a6541e06b2c666665b052be676aa",
+  "source_drift": [],
+  "coverage_counts": {
+    "numbered_read_files": 55,
+    "fully_read_files": 20,
+    "partially_read_files": 35,
+    "search_only_inventory_files": 6
+  },
+  "independence": {
+    "peer_findings_read": false,
+    "prior_topic_audit_packets_read": false,
+    "mandatory_governing_historical_exposure": "Disclosed in COVERAGE.md; not used as present evidence. Historical collection root README was not read.",
+    "parent_owns_comparison_and_delivery": true
+  },
+  "verification": {
+    "isolated_groups": 9,
+    "last_run_exit_code": 0,
+    "last_run_elapsed_seconds": 0.666,
+    "command_receipt": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/lifecycle-boundaries-run-02.json",
+    "provider_calls": 0,
+    "broker_calls": 0,
+    "real_state_or_banks_loaded": false,
+    "artifact_json_links_and_diagnostic_hashes_checked": true
+  },
+  "unverified_boundaries": [
+    "Deployed process/environment, feature activation and provider credentials",
+    "Actual provider/market/news responses, applied model, cost and output truth",
+    "Real bank, pattern pack, brain, journal, log, cache and outcome contents",
+    "Browser rendering/script execution, CSP, proxy/ingress exposure and current customer page",
+    "Standalone Python inference/ingestion and generated design-system bundle beyond search inventory",
+    "All adjacent trading/indicator/learning algorithms beyond named contracts; statistical calibration"
+  ],
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/REPORT.md",
+      "bytes": 33067,
+      "lines": 156,
+      "sha256": "8614a27d7b4f8be694f0bb8b27019d379ea4998548708a33dafa8a64fb941437"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/ARCHITECTURE.md",
+      "bytes": 18854,
+      "lines": 114,
+      "sha256": "b68c71baa851fccbd93692f5a03bf659b12b4648f5eb4b4403c7e2617bf9df24"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/COVERAGE.md",
+      "bytes": 23862,
+      "lines": 155,
+      "sha256": "4cbe6f398d5d114d5f4799f9163cdb9578633e815da2faa29198cb63da2e9751"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/SOURCE-MANIFEST.json",
+      "bytes": 40254,
+      "lines": 1822,
+      "sha256": "5024b44124bf110e9a3bfdabc832be1867dbdff2d532ea11b8143d674b14d847"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/fixtures/lifecycle-boundaries.cjs",
+      "bytes": 15935,
+      "lines": 248,
+      "sha256": "b51047ca9438d3936234f09be8d20e27c9b23cff2cccc6cc694bdd4b929e6bd3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/caller-searches.json",
+      "bytes": 8284,
+      "lines": 81,
+      "sha256": "0ec693f8cbc2cddf53f4d15c4cd2cb7c43572b7368b9d4298f95bcee0334fd38"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/lifecycle-boundaries-run-01.json",
+      "bytes": 570,
+      "lines": 15,
+      "sha256": "522c287125ad6af6e9cae5dfd41acef5dd1685b61d205b5e65a2e55b7f7d858d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/lifecycle-boundaries-run-01.log",
+      "bytes": 8041,
+      "lines": 50,
+      "sha256": "ae3c0b0d4cdff7bcd1ab30c8f46cdecabd00f47180ec1fa7f44abc7ddbb03ff0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/lifecycle-boundaries-run-02.json",
+      "bytes": 706,
+      "lines": 16,
+      "sha256": "a40c95327324c8773cc054504d940108cafc2a3e7de007ff6ffaf826ee04a148"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/lifecycle-boundaries-run-02.log",
+      "bytes": 8821,
+      "lines": 51,
+      "sha256": "0072b47e5b01ef6f6b5d16aee203cb9f98980cf42c18d6c79b74bc9f7c4de898"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/synthetic-results.json",
+      "bytes": 5751,
+      "lines": 194,
+      "sha256": "837e3669bf98b9270041ab2beae243ced6b413256c2b28c5388f15d5fa689556"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/receipts/working-source-verification.json",
+      "bytes": 3971,
+      "lines": 81,
+      "sha256": "8f9ee1eb079b956cafc18eed583af5d9606a5f26538542550171ab95f533e6f5"
+    }
+  ]
+}

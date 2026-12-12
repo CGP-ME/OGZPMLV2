@@ -1,0 +1,1822 @@
+{
+  "head": "b5a0e5d936b5da06fe21492626b0f113c06c9fae",
+  "branch": "codex/archive-legacy-env",
+  "files": {
+    "core/TRAIDecisionModule.js": {
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "total_lines": 1159,
+      "head_sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          1159
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          620
+        ],
+        [
+          621,
+          900
+        ],
+        [
+          901,
+          1159
+        ],
+        [
+          1,
+          110
+        ],
+        [
+          185,
+          245
+        ],
+        [
+          280,
+          445
+        ],
+        [
+          775,
+          865
+        ],
+        [
+          922,
+          1060
+        ],
+        [
+          444,
+          560
+        ],
+        [
+          618,
+          780
+        ],
+        [
+          125,
+          184
+        ]
+      ]
+    },
+    "core/trai_llm_config.js": {
+      "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "total_lines": 85,
+      "head_sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          85
+        ]
+      ]
+    },
+    "trai_brain/trai_core.js": {
+      "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "total_lines": 9,
+      "head_sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    "trai_brain/persistent_llm_client.js": {
+      "sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "total_lines": 5,
+      "head_sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "run-empire-v2.js": {
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "total_lines": 4019,
+      "head_sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1450,
+          1488
+        ],
+        [
+          3375,
+          3405
+        ],
+        [
+          3638,
+          3767
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1450,
+          1488
+        ],
+        [
+          3638,
+          3767
+        ],
+        [
+          3375,
+          3405
+        ],
+        [
+          1452,
+          1488
+        ],
+        [
+          3659,
+          3767
+        ]
+      ]
+    },
+    "config/settings.json": {
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "total_lines": 4185,
+      "head_sha256": "fdf21b48d1782c09c5d88eab16da66a0040d58f768b7876eff8b9256fab4f4ac",
+      "differs_from_head": true,
+      "complete_read_ranges": [
+        [
+          4037,
+          4110
+        ],
+        [
+          4150,
+          4160
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          4071,
+          4106
+        ],
+        [
+          4037,
+          4110
+        ],
+        [
+          4150,
+          4160
+        ]
+      ]
+    },
+    "core/trai_core.js": {
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "total_lines": 1089,
+      "head_sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          1089
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          550
+        ],
+        [
+          551,
+          830
+        ],
+        [
+          831,
+          1089
+        ],
+        [
+          441,
+          495
+        ],
+        [
+          587,
+          705
+        ],
+        [
+          705,
+          754
+        ],
+        [
+          47,
+          108
+        ],
+        [
+          997,
+          1089
+        ],
+        [
+          380,
+          442
+        ],
+        [
+          122,
+          153
+        ],
+        [
+          260,
+          330
+        ],
+        [
+          755,
+          845
+        ]
+      ]
+    },
+    "core/TradingLoop.js": {
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "total_lines": 2317,
+      "head_sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          720,
+          766
+        ],
+        [
+          1440,
+          1510
+        ],
+        [
+          1885,
+          1924
+        ],
+        [
+          1980,
+          2026
+        ],
+        [
+          2150,
+          2179
+        ],
+        [
+          2192,
+          2285
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1440,
+          1510
+        ],
+        [
+          2150,
+          2179
+        ],
+        [
+          1885,
+          1924
+        ],
+        [
+          720,
+          766
+        ],
+        [
+          2192,
+          2285
+        ],
+        [
+          1482,
+          1502
+        ],
+        [
+          1896,
+          1922
+        ],
+        [
+          1980,
+          2026
+        ]
+      ]
+    },
+    "core/persistent_llm_client.js": {
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "total_lines": 828,
+      "head_sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          828
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          330
+        ],
+        [
+          331,
+          620
+        ],
+        [
+          621,
+          828
+        ],
+        [
+          35,
+          155
+        ],
+        [
+          180,
+          288
+        ],
+        [
+          485,
+          552
+        ],
+        [
+          630,
+          665
+        ],
+        [
+          302,
+          395
+        ]
+      ]
+    },
+    "trai_brain/read_only_tools.js": {
+      "sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "total_lines": 127,
+      "head_sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          127
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          127
+        ],
+        [
+          1,
+          127
+        ]
+      ]
+    },
+    "trai_brain/memory_store.js": {
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "total_lines": 243,
+      "head_sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          243
+        ],
+        [
+          1,
+          170
+        ]
+      ]
+    },
+    "trai_brain/prompt_schemas.js": {
+      "sha256": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "total_lines": 52,
+      "head_sha256": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          52
+        ]
+      ]
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "total_lines": 527,
+      "head_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          340,
+          378
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          340,
+          378
+        ]
+      ]
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "total_lines": 2393,
+      "head_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "differs_from_head": true,
+      "complete_read_ranges": [
+        [
+          60,
+          1204
+        ],
+        [
+          1280,
+          1343
+        ],
+        [
+          1988,
+          2027
+        ],
+        [
+          2125,
+          2270
+        ],
+        [
+          2285,
+          2315
+        ],
+        [
+          2320,
+          2350
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          334,
+          630
+        ],
+        [
+          631,
+          960
+        ],
+        [
+          961,
+          1204
+        ],
+        [
+          60,
+          180
+        ],
+        [
+          1988,
+          2027
+        ],
+        [
+          181,
+          334
+        ],
+        [
+          1280,
+          1340
+        ],
+        [
+          2125,
+          2270
+        ],
+        [
+          350,
+          505
+        ],
+        [
+          505,
+          647
+        ],
+        [
+          695,
+          824
+        ],
+        [
+          2285,
+          2315
+        ],
+        [
+          1283,
+          1343
+        ],
+        [
+          2320,
+          2350
+        ],
+        [
+          826,
+          958
+        ],
+        [
+          1064,
+          1156
+        ],
+        [
+          95,
+          145
+        ],
+        [
+          181,
+          214
+        ],
+        [
+          284,
+          322
+        ],
+        [
+          961,
+          1061
+        ],
+        [
+          1159,
+          1204
+        ]
+      ]
+    },
+    "core/TRAIWebContext.js": {
+      "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "total_lines": 303,
+      "head_sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          303
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          303
+        ]
+      ]
+    },
+    "core/TRAIPatternIntegration.js": {
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "total_lines": 243,
+      "head_sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          243
+        ],
+        [
+          17,
+          210
+        ]
+      ]
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "total_lines": 5890,
+      "head_sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+      "differs_from_head": true,
+      "complete_read_ranges": [
+        [
+          435,
+          463
+        ],
+        [
+          4060,
+          4096
+        ],
+        [
+          5210,
+          5278
+        ],
+        [
+          5740,
+          5810
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          435,
+          463
+        ],
+        [
+          4060,
+          4096
+        ],
+        [
+          5210,
+          5278
+        ],
+        [
+          5740,
+          5810
+        ],
+        [
+          435,
+          458
+        ],
+        [
+          4062,
+          4092
+        ]
+      ]
+    },
+    "public/trai-widget.js": {
+      "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "total_lines": 641,
+      "head_sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          641
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          340
+        ],
+        [
+          341,
+          641
+        ],
+        [
+          352,
+          414
+        ]
+      ]
+    },
+    "public/js/panels/trai-brain.js": {
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "total_lines": 1079,
+      "head_sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          506,
+          1079
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          506,
+          857
+        ],
+        [
+          858,
+          1079
+        ],
+        [
+          590,
+          640
+        ],
+        [
+          835,
+          930
+        ],
+        [
+          764,
+          807
+        ],
+        [
+          940,
+          987
+        ],
+        [
+          1010,
+          1055
+        ],
+        [
+          730,
+          765
+        ],
+        [
+          987,
+          1013
+        ]
+      ]
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "total_lines": 114,
+      "head_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          114
+        ],
+        [
+          1,
+          114
+        ]
+      ]
+    },
+    "trai_brain/research_mode.js": {
+      "sha256": "76a7d97cce1e866305a507d8c73300462f9796d2225052ea0b190881e10ef61a",
+      "total_lines": 187,
+      "head_sha256": "76a7d97cce1e866305a507d8c73300462f9796d2225052ea0b190881e10ef61a",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          187
+        ]
+      ]
+    },
+    "core/DecisionLedgerLogger.js": {
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "total_lines": 134,
+      "head_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          134
+        ],
+        [
+          1,
+          134
+        ]
+      ]
+    },
+    "core/OutputPaths.js": {
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "total_lines": 95,
+      "head_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          95
+        ],
+        [
+          1,
+          95
+        ]
+      ]
+    },
+    "config/internals.json": {
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "total_lines": 2943,
+      "head_sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          65,
+          330
+        ],
+        [
+          1092,
+          1119
+        ],
+        [
+          1150,
+          1203
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          126,
+          330
+        ],
+        [
+          1098,
+          1119
+        ],
+        [
+          1150,
+          1203
+        ],
+        [
+          65,
+          150
+        ],
+        [
+          1092,
+          1118
+        ],
+        [
+          126,
+          330
+        ],
+        [
+          1150,
+          1203
+        ]
+      ]
+    },
+    "test/helpers/require-isolation.cjs": {
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "total_lines": 17,
+      "head_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    "core/NewsSearchProvider.js": {
+      "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "total_lines": 579,
+      "head_sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          579
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          360
+        ],
+        [
+          361,
+          579
+        ]
+      ]
+    },
+    "core/trai_symbol_extractor.js": {
+      "sha256": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+      "total_lines": 35,
+      "head_sha256": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "fully_read": true,
+      "read_event_ranges": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    "tools/harvest-pattern-pack.js": {
+      "sha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "total_lines": 414,
+      "head_sha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          65
+        ],
+        [
+          110,
+          263
+        ],
+        [
+          375,
+          414
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          110,
+          255
+        ],
+        [
+          375,
+          414
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          198,
+          252
+        ],
+        [
+          44,
+          65
+        ],
+        [
+          244,
+          263
+        ]
+      ]
+    },
+    "core/BacktestRecorder.js": {
+      "sha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "total_lines": 814,
+      "head_sha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          300,
+          410
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          300,
+          360
+        ],
+        [
+          350,
+          410
+        ]
+      ]
+    },
+    "core/TradeNarrator.js": {
+      "sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+      "total_lines": 960,
+      "head_sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          105
+        ],
+        [
+          273,
+          385
+        ],
+        [
+          820,
+          960
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1,
+          105
+        ],
+        [
+          273,
+          385
+        ],
+        [
+          855,
+          960
+        ],
+        [
+          820,
+          860
+        ]
+      ]
+    },
+    "public/js/core.js": {
+      "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "total_lines": 361,
+      "head_sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          220,
+          355
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          220,
+          355
+        ]
+      ]
+    },
+    "public/js/panels/news-ticker.js": {
+      "sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "total_lines": 783,
+      "head_sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          193,
+          254
+        ],
+        [
+          491,
+          660
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          491,
+          660
+        ],
+        [
+          193,
+          254
+        ]
+      ]
+    },
+    "core/TradeIntelligenceEngine.js": {
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "total_lines": 1378,
+      "head_sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1,
+          95
+        ]
+      ]
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "total_lines": 4758,
+      "head_sha256": "5d91f12c42b4c8e74d537c4e2facdfcb48d4612cbf6f284104f9558f61d96fb8",
+      "differs_from_head": true,
+      "complete_read_ranges": [
+        [
+          520,
+          580
+        ],
+        [
+          2667,
+          2683
+        ],
+        [
+          2880,
+          2912
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          520,
+          580
+        ],
+        [
+          2667,
+          2683
+        ],
+        [
+          2880,
+          2912
+        ]
+      ]
+    },
+    "core/WhaleFilings.js": {
+      "sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "total_lines": 282,
+      "head_sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          1,
+          66
+        ],
+        [
+          263,
+          282
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          1,
+          66
+        ],
+        [
+          263,
+          282
+        ]
+      ]
+    },
+    "core/CryptoMarketFeed.js": {
+      "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+      "total_lines": 322,
+      "head_sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          165,
+          210
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          165,
+          210
+        ]
+      ]
+    },
+    "public/snapshot.html": {
+      "sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+      "total_lines": 565,
+      "head_sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          425,
+          510
+        ],
+        [
+          526,
+          553
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          425,
+          510
+        ],
+        [
+          526,
+          553
+        ]
+      ]
+    },
+    "core/PipelineSnapshot.js": {
+      "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "total_lines": 492,
+      "head_sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          351,
+          372
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          351,
+          372
+        ]
+      ]
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "total_lines": 864,
+      "head_sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          790,
+          817
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          790,
+          817
+        ]
+      ]
+    },
+    "core/UnifiedPatternMemory.js": {
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "total_lines": 1267,
+      "head_sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          255,
+          273
+        ],
+        [
+          319,
+          450
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          319,
+          450
+        ],
+        [
+          255,
+          273
+        ]
+      ]
+    },
+    "core/StateManager.js": {
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "total_lines": 5198,
+      "head_sha256": "7c0b1281fa21a0a54535a7dc281480a0dd27405bf490d1c6678ef21cf5cc4953",
+      "differs_from_head": true,
+      "complete_read_ranges": [
+        [
+          3948,
+          3978
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          3948,
+          3978
+        ]
+      ]
+    },
+    "core/indicators/IndicatorEngine.js": {
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "total_lines": 1726,
+      "head_sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "differs_from_head": false,
+      "complete_read_ranges": [
+        [
+          422,
+          444
+        ],
+        [
+          615,
+          645
+        ]
+      ],
+      "fully_read": false,
+      "read_event_ranges": [
+        [
+          422,
+          444
+        ],
+        [
+          615,
+          645
+        ]
+      ]
+    },
+    "public/unified-dashboard-v2.html": {
+      "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "total_lines": 1221,
+      "head_sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          1124,
+          1145
+        ],
+        [
+          1178,
+          1187
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          1124,
+          1145
+        ],
+        [
+          1178,
+          1187
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/unified-dashboard.html": {
+      "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "total_lines": 3467,
+      "head_sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          1090,
+          1110
+        ],
+        [
+          3350,
+          3363
+        ],
+        [
+          3457,
+          3467
+        ],
+        [
+          3304,
+          3315
+        ],
+        [
+          3364,
+          3378
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          1090,
+          1110
+        ],
+        [
+          3304,
+          3315
+        ],
+        [
+          3350,
+          3378
+        ],
+        [
+          3457,
+          3467
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/websocket.js": {
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "total_lines": 541,
+      "head_sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          402,
+          460
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          402,
+          460
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/chain-of-thought.js": {
+      "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "total_lines": 732,
+      "head_sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          614,
+          678
+        ],
+        [
+          443,
+          479
+        ],
+        [
+          491,
+          553
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          443,
+          479
+        ],
+        [
+          491,
+          553
+        ],
+        [
+          614,
+          678
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/live-report.js": {
+      "sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "total_lines": 1226,
+      "head_sha256": "d70e3d139dfa9e301d469f85cfb48db3c646f66a1044ff1fd5322fdeadd7a820",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          400,
+          440
+        ],
+        [
+          934,
+          978
+        ],
+        [
+          753,
+          778
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          400,
+          440
+        ],
+        [
+          753,
+          778
+        ],
+        [
+          934,
+          978
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/header-strip.js": {
+      "sha256": "020013fca272b2a0677bccc64abbeb0aef6dea3c97a7e818a85e60984d934431",
+      "total_lines": 1094,
+      "head_sha256": "020013fca272b2a0677bccc64abbeb0aef6dea3c97a7e818a85e60984d934431",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          888,
+          911
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          888,
+          911
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/system-health.js": {
+      "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "total_lines": 827,
+      "head_sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          770,
+          785
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          770,
+          785
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/size-preview.js": {
+      "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "total_lines": 311,
+      "head_sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          270,
+          295
+        ],
+        [
+          152,
+          185
+        ],
+        [
+          250,
+          263
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          152,
+          185
+        ],
+        [
+          250,
+          263
+        ],
+        [
+          270,
+          295
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/confidence-heatbar.js": {
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "total_lines": 383,
+      "head_sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          310,
+          351
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          310,
+          351
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/bot-intelligence.js": {
+      "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "total_lines": 65,
+      "head_sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "fully_read": true
+    },
+    "public/js/panels/celebration.js": {
+      "sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+      "total_lines": 551,
+      "head_sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          363,
+          425
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          363,
+          425
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/panels/ambient-fx.js": {
+      "sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+      "total_lines": 309,
+      "head_sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          238,
+          251
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          238,
+          251
+        ]
+      ],
+      "fully_read": false
+    },
+    "public/js/run-frontend-empire-v2.js": {
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "total_lines": 709,
+      "head_sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "differs_from_head": false,
+      "read_event_ranges": [
+        [
+          95,
+          130
+        ],
+        [
+          375,
+          505
+        ]
+      ],
+      "complete_read_ranges": [
+        [
+          95,
+          130
+        ],
+        [
+          375,
+          505
+        ]
+      ],
+      "fully_read": false
+    }
+  },
+  "updated_at_utc": "2026-12-12T00:03:54.957423+00:00",
+  "observed_head_at_completion": "03c585502445a6541e06b2c666665b052be676aa",
+  "head_advance_note": "Parent dispatch documentation only; original production source baseline retained.",
+  "source_drift_at_completion": [],
+  "inherited_tracked_verification": [
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "4cbeca874f9f6f59921e7da5197963a642328e510696c15bf60dec0e704e6f79",
+      "observed_sha256": "6766aa9b1b1ec58cde88de0fb9e7b391bc65f5b953e14f8cc2a55bba2cafd0d2",
+      "unchanged": false,
+      "authorized_parent_dispatch_prefix_bytes": 2558,
+      "body_after_prefix_sha256": "4cbeca874f9f6f59921e7da5197963a642328e510696c15bf60dec0e704e6f79",
+      "inherited_body_unchanged_after_prefix": true
+    },
+    {
+      "path": "config/settings.json",
+      "baseline_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "observed_sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "unchanged": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseline_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "observed_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "unchanged": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "baseline_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "observed_sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseline_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "observed_sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "unchanged": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baseline_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "observed_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baseline_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "observed_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "unchanged": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baseline_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "observed_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "unchanged": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baseline_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "observed_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baseline_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "observed_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "unchanged": true
+    }
+  ],
+  "baseline_unchanged_all": false,
+  "index_paths_at_completion": [],
+  "research_artifact_scope": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai",
+  "environment_verification_utc": "2026-12-12T00:03:54.957423+00:00",
+  "search_only_inventory": [
+    {
+      "path": "trai_brain/inference.py",
+      "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "total_lines": 61,
+      "coverage": "Filename and matching-line inventory only; not complete content read; no execution."
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "total_lines": 211,
+      "coverage": "Filename and matching-line inventory only; not complete content read; no execution."
+    },
+    {
+      "path": "trai_brain/inference_server_gguf.py",
+      "sha256": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+      "total_lines": 134,
+      "coverage": "Filename and matching-line inventory only; not complete content read; no execution."
+    },
+    {
+      "path": "trai_brain/mock_inference_server.py",
+      "sha256": "365ddfa8181a371919dd9996158907f9cf11012a3e7066f8efae2235bcea9d94",
+      "total_lines": 43,
+      "coverage": "Filename and matching-line inventory only; not complete content read; no execution."
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "total_lines": 867,
+      "coverage": "Filename and matching-line inventory only; not complete content read; no execution."
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js",
+      "sha256": "d5ff8be603ad482d08f093dc5deec49e15d2fb5b8eb68850b9a3df2f34019ce0",
+      "total_lines": 27256,
+      "coverage": "Generated design-system bundle; matching TRAI route lines only, no complete read or runtime loading proof."
+    }
+  ],
+  "inherited_body_verification_note": "Nine whole files unchanged; CHANGELOG whole-file difference is the authorized parent 2558-byte dispatch prefix; removing it independently reproduces original body hash.",
+  "coverage_counts": {
+    "numbered_read_files": 55,
+    "fully_read_files": 20,
+    "partially_read_files": 35,
+    "search_only_inventory_files": 6
+  },
+  "inherited_body_unchanged_all": true
+}

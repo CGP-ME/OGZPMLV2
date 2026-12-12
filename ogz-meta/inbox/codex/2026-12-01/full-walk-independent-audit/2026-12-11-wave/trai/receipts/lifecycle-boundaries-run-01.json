@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/fixtures/lifecycle-boundaries.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-11-wave/trai/fixtures/lifecycle-boundaries.cjs"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.886,
+  "fixture_sha256": "a1f40b65e5e380ffe19d701eabc849ef5087502459640d5ece8084398e946539",
+  "log_sha256": "ae3c0b0d4cdff7bcd1ab30c8f46cdecabd00f47180ec1fa7f44abc7ddbb03ff0"
+}
