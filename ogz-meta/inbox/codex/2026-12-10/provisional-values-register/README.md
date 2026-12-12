@@ -267,6 +267,25 @@ inactive exposed OGZTPO vote controls, differing paper/backtest EMA behavior and
 missing exit inputs; a saved value is not proof its mechanism operates. No value
 or calibration status changed in that research.
 
+The [December 12 learning control handoff](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/OBSERVABILITY-VALUES-HANDOFF.md)
+records exact existing controls, owners, descriptors and calibration gaps. Selected
+active `config/settings.json` owners are inventoried here; these are not newly
+chosen values or a claim that each existing setting was originally provisional:
+
+| Owner | Existing value | Effect and remaining evidence |
+| --- | --- | --- |
+| `patternMemory.minSamples` | 10 nonflat outcomes | Score/status qualification; independent sample meaning and calibration unresolved |
+| `patternMemory.successThreshold` / `failureThreshold` | 0.65 / 0.35 | Promotion/quarantine labels; no current sizing authority or profitable threshold proof |
+| `patternMemory.decayHalflifeDays` / `recentResultCount` / `unweightedResultWeight` | 30 days / 100 outcomes / 0.1 | Relative recency and rate blend; not validated absolute confidence decay |
+| `patternMemory.maxAgeDays` / `maxPatterns` | 90 days / 10,000 records | Existing retention; cap comparator defect precedes any calibration |
+| `patternMemory.dtwThreshold` | 0.62 | Fuzzy matching; representation/label correspondence must be resolved before tuning |
+| `patternMemory.persistToDisk` / `saveIntervalMs` | true / 300,000 ms | Persistence cadence; acknowledgment/durability limits remain source findings |
+
+The linked handoff also inventories measurement scales, dormant PID gains/targets,
+optional exit controls, maturity labels and TRAI settings, with exact owner and
+customer-descriptor limits. Dormant values are not active decision controls.
+No bank, setting, calibration status or trading policy changed in this research.
+
 ## Replacement history
 
 No provisional value has been replaced by this change. Add dated, owner-specific

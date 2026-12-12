@@ -1,0 +1,148 @@
+{
+  "packet": "Independent pattern memory / ML / PID research",
+  "researcher": "/root/astra_research_b",
+  "frozenAtUtc": "2026-12-12T12:28:50.137765+00:00",
+  "independentInitialPacket": true,
+  "historicalOrPeerComparisonRead": false,
+  "branch": "codex/archive-legacy-env",
+  "startingHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "currentHead": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "headQualification": "Parent documentation-only advance, no production source change attributed to researcher",
+  "coverage": {
+    "files": 55,
+    "uniqueLinesRead": 15383,
+    "fullFiles": 27
+  },
+  "sourceHashesUnchanged": true,
+  "trackedDirtyPreserved": [
+    {
+      "path": "CHANGELOG.md",
+      "status": " M",
+      "sha256": "2ab6eaec6c6a571f7ee2029bdecef74b97c37071ce69934b0b4e3e517952b638",
+      "unchanged": true
+    },
+    {
+      "path": "config/settings.json",
+      "status": " M",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "unchanged": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "status": " M",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "unchanged": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "status": " M",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "status": " M",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "unchanged": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "status": " M",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "status": " M",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "unchanged": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "status": " M",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "unchanged": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "status": " M",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "status": " M",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "unchanged": true
+    }
+  ],
+  "trackedStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "diagnosticAuthority": "L1-original-tool-result.json",
+  "captureCorrection": "L1-capture-comparison.json; original transcript preserved",
+  "artifacts": [
+    {
+      "path": "ASSIGNMENT.md",
+      "bytes": 2675,
+      "sha256": "2ec450225c29bc206a5c56d7bf4548de2039d399ee85401c252536248ba70c0d"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 40048,
+      "sha256": "01d59fae43f3c87d2e01c962cc963904b0889bdd9a7dd11dea3ac0bf1f1196a3"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 20475,
+      "sha256": "41e7112b2df5ec324814ec11af9041be15e0011525fe8a15186adc91a29f972d"
+    },
+    {
+      "path": "COVERAGE.md",
+      "bytes": 14871,
+      "sha256": "78d94ce14dd3bca5dbb54346f408b854be2eba6ef12417dcc1fb66ca45d0f47b"
+    },
+    {
+      "path": "SOURCE-READS.json",
+      "bytes": 59779,
+      "sha256": "475ee47df7edb7c56155ed174e3598e38f66b7e23bd7fb888aaedaa79d0c7384"
+    },
+    {
+      "path": "CONSUMER-SEARCH.txt",
+      "bytes": 21016,
+      "sha256": "317d0593aea5407e13ebc4dfe405fdd9c15225e979ee4a3b6d53fefa0f0e3d31"
+    },
+    {
+      "path": "fixtures/pattern-contract-probe.cjs",
+      "bytes": 7402,
+      "sha256": "325083e39aa96f8e7d27911cf9eb195702498125618744003840f61129d02b55"
+    },
+    {
+      "path": "L1-original-tool-result.json",
+      "bytes": 8267,
+      "sha256": "0f0356d88a06c25cbe3a01eb666fb63ed4b29437e68abe9c302673c0a787de86"
+    },
+    {
+      "path": "L1-capture-comparison.json",
+      "bytes": 704,
+      "sha256": "2a94c77db806eb9d74dcd54bbf6666fd082e942b6161948411dc388138a1b4e6"
+    },
+    {
+      "path": "L1-attempt-1.txt",
+      "bytes": 8608,
+      "sha256": "64530e0eb5123768a5929de42122fc1f38080de08793503b7d86ffde18c03df5"
+    },
+    {
+      "path": "OBSERVABILITY-VALUES-HANDOFF.md",
+      "bytes": 13475,
+      "sha256": "c30730443f01645415a0cd6fb9956e66c442ebddaeb313933dafc938379d103d"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 8329,
+      "sha256": "ab00f3e93a88a12fed767cf6bd72a5db3e150a5f9b120dc02f819062be189ab7"
+    }
+  ],
+  "totalArtifactBytes": 205649,
+  "runtimeActivation": "None; stopped according to active parent instruction",
+  "gitMutationByResearcher": false,
+  "sharedDocumentationMutationByResearcher": false
+}

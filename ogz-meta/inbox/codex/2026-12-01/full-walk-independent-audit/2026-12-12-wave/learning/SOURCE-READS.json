@@ -1,0 +1,2563 @@
+{
+  "startingHead": "61399b21b0f70b26c462f5d3b5158f81d2b1bc2a",
+  "branch": "codex/archive-legacy-env",
+  "proofLevel": "Source inspection and one isolated actual-method diagnostic using synthetic ConfigLoader, features and outcomes; no production runtime execution",
+  "reads": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "sha256": "cc6e67a3250979e2898f1d9114b77be574a156bc7f12dde49a47005333c0de68",
+      "lineCount": 124,
+      "ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "readType": "full"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/ASSIGNMENT.md",
+      "sha256": "2ec450225c29bc206a5c56d7bf4548de2039d399ee85401c252536248ba70c0d",
+      "lineCount": 38,
+      "ranges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "readType": "full"
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lineCount": 266,
+      "ranges": [
+        [
+          1,
+          266
+        ]
+      ],
+      "readType": "full"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "lineCount": 548,
+      "ranges": [
+        [
+          1,
+          280
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          1,
+          200
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "lineCount": 548,
+      "ranges": [
+        [
+          281,
+          548
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          201,
+          361
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          1,
+          270
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "lineCount": 93,
+      "ranges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "lineCount": 95,
+      "ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          271,
+          560
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          561,
+          840
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          841,
+          1060
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          1061,
+          1267
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "lineCount": 378,
+      "ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "lineCount": 378,
+      "ranges": [
+        [
+          211,
+          378
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "lineCount": 387,
+      "ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "lineCount": 387,
+      "ranges": [
+        [
+          211,
+          387
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1930,
+          2105
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          380,
+          560
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1350,
+          1435
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          2140,
+          2230
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          2020,
+          2210
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          3250,
+          3365
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4000,
+          4105
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5060,
+          5095
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5205,
+          5275
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5705,
+          5725
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5740,
+          5808
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "lineCount": 5198,
+      "ranges": [
+        [
+          180,
+          265
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "lineCount": 5198,
+      "ranges": [
+        [
+          3850,
+          4005
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          125,
+          165
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          735,
+          825
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          1080,
+          1135
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lineCount": 114,
+      "ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "test/pattern-memory-scope.test.js",
+      "sha256": "4bad646c965a349fb848558227fab543cd254b2f7ef4d7628212b281e7cc03e4",
+      "lineCount": 1060,
+      "ranges": [
+        [
+          1,
+          105
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          117,
+          145
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          1579,
+          1720
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          3946,
+          4005
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          1244,
+          1295
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          2659,
+          2675
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "lineCount": 17,
+      "ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "lineCount": 209,
+      "ranges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/EMACalibrator.js",
+      "sha256": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+      "lineCount": 211,
+      "ranges": [
+        [
+          1,
+          211
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          185,
+          350
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          481,
+          623
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          908,
+          982
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "lineCount": 104,
+      "ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/ContractValidator.js",
+      "sha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "lineCount": 374,
+      "ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "lineCount": 335,
+      "ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          1450,
+          1485
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "lineCount": 243,
+      "ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "lineCount": 1181,
+      "ranges": [
+        [
+          1,
+          300
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "lineCount": 1181,
+      "ranges": [
+        [
+          301,
+          560
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "lineCount": 1181,
+      "ranges": [
+        [
+          561,
+          850
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "lineCount": 1181,
+      "ranges": [
+        [
+          851,
+          1181
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "lineCount": 529,
+      "ranges": [
+        [
+          1,
+          270
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          725,
+          775
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "lineCount": 2032,
+      "ranges": [
+        [
+          1010,
+          1105
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "lineCount": 529,
+      "ranges": [
+        [
+          271,
+          529
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4300,
+          4335
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4570,
+          4605
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          3404,
+          3515
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          3560,
+          3600
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "lineCount": 414,
+      "ranges": [
+        [
+          1,
+          230
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          1700,
+          1775
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          2210,
+          2290
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "lineCount": 414,
+      "ranges": [
+        [
+          231,
+          414
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "lineCount": 814,
+      "ranges": [
+        [
+          345,
+          480
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "lineCount": 243,
+      "ranges": [
+        [
+          145,
+          243
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/MemoryManager.js",
+      "sha256": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+      "lineCount": 254,
+      "ranges": [
+        [
+          1,
+          254
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "lineCount": 243,
+      "ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          45,
+          125
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          151,
+          326
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          592,
+          738
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "trai_brain/inference.py",
+      "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "lineCount": 61,
+      "ranges": [
+        [
+          1,
+          61
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "lineCount": 211,
+      "ranges": [
+        [
+          1,
+          211
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "lineCount": 867,
+      "ranges": [
+        [
+          1,
+          82
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "lineCount": 867,
+      "ranges": [
+        [
+          733,
+          867
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          418,
+          475
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1005,
+          1054
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1266,
+          1368
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          91,
+          145
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          218,
+          244
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "lineCount": 5198,
+      "ranges": [
+        [
+          3590,
+          3650
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "lineCount": 5198,
+      "ranges": [
+        [
+          3800,
+          3875
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1984,
+          2079
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "lineCount": 85,
+      "ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          860,
+          910
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "lineCount": 492,
+      "ranges": [
+        [
+          295,
+          305
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "lineCount": 492,
+      "ranges": [
+        [
+          355,
+          372
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "lineCount": 1195,
+      "ranges": [
+        [
+          600,
+          652
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "lineCount": 1195,
+      "ranges": [
+        [
+          956,
+          1017
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "lineCount": 548,
+      "ranges": [
+        [
+          330,
+          357
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          252,
+          270
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "lineCount": 1368,
+      "ranges": [
+        [
+          1082,
+          1130
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          4067,
+          4185
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          2806,
+          2819
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          2860,
+          2886
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "lineCount": 378,
+      "ranges": [
+        [
+          1,
+          180
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "lineCount": 548,
+      "ranges": [
+        [
+          447,
+          495
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "lineCount": 864,
+      "ranges": [
+        [
+          611,
+          635
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "lineCount": 828,
+      "ranges": [
+        [
+          149,
+          241
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "lineCount": 1089,
+      "ranges": [
+        [
+          411,
+          493
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          1200,
+          1285
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          2585,
+          2605
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          4550,
+          4570
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          436,
+          460
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1885,
+          1924
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          2155,
+          2197
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          1285,
+          1347
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          43,
+          85
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          48,
+          80
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          538,
+          647
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          1168,
+          1201
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          205,
+          266
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          649,
+          737
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          999,
+          1058
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          635,
+          661
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          702,
+          722
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          1068,
+          1083
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          1100,
+          1122
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          3920,
+          3946
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          620,
+          687
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          35,
+          90
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          173,
+          220
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          224,
+          244
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          285,
+          347
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          319,
+          397
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          3990,
+          4056
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          928,
+          999
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          739,
+          840
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          146,
+          217
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "lineCount": 95,
+      "ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          78,
+          149
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "lineCount": 378,
+      "ranges": [
+        [
+          183,
+          320
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          1579,
+          1720
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "lineCount": 814,
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "sha256": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "lineCount": 197,
+      "ranges": [
+        [
+          150,
+          197
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "lineCount": 258,
+      "ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          304,
+          375
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "lineCount": 258,
+      "ranges": [
+        [
+          120,
+          258
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "public/js/core.js",
+      "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "lineCount": 361,
+      "ranges": [
+        [
+          250,
+          281
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "lineCount": 825,
+      "ranges": [
+        [
+          640,
+          664
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          55,
+          120
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          177,
+          302
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          703,
+          840
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5037,
+          5089
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5800,
+          5830
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "lineCount": 1378,
+      "ranges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "lineCount": 1378,
+      "ranges": [
+        [
+          859,
+          920
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          1018,
+          1083
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4920,
+          4975
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5620,
+          5665
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          1018,
+          1083
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4920,
+          4975
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5620,
+          5665
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/AdaptiveTimeframeSelector.js",
+      "sha256": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+      "lineCount": 256,
+      "ranges": [
+        [
+          1,
+          256
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "lineCount": 599,
+      "ranges": [
+        [
+          1,
+          139
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "lineCount": 311,
+      "ranges": [
+        [
+          1,
+          170
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "lineCount": 311,
+      "ranges": [
+        [
+          171,
+          311
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "lineCount": 599,
+      "ranges": [
+        [
+          139,
+          244
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4710,
+          4790
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5330,
+          5405
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          177,
+          210
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4645,
+          4685
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5070,
+          5095
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          5795,
+          5822
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          310,
+          405
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          500,
+          565
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          600,
+          730
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          805,
+          840
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          199,
+          310
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          1015,
+          1098
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          4685,
+          4710
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          34,
+          105
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "lineCount": 2317,
+      "ranges": [
+        [
+          1983,
+          2100
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lineCount": 361,
+      "ranges": [
+        [
+          105,
+          213
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "lineCount": 1267,
+      "ranges": [
+        [
+          1230,
+          1267
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          3926,
+          3938
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "lineCount": 1175,
+      "ranges": [
+        [
+          967,
+          1016
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "lineCount": 4019,
+      "ranges": [
+        [
+          3840,
+          3874
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "lineCount": 5890,
+      "ranges": [
+        [
+          2075,
+          2170
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "lineCount": 2980,
+      "ranges": [
+        [
+          453,
+          517
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "lineCount": 1159,
+      "ranges": [
+        [
+          480,
+          522
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          2755,
+          2784
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          443,
+          466
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "lineCount": 1726,
+      "ranges": [
+        [
+          869,
+          909
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          117,
+          145
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          1579,
+          1608
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          1682,
+          1712
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          2802,
+          2825
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "lineCount": 4758,
+      "ranges": [
+        [
+          2870,
+          2893
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          130,
+          169
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          1202,
+          1288
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "lineCount": 2943,
+      "ranges": [
+        [
+          2740,
+          2754
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "lineCount": 4185,
+      "ranges": [
+        [
+          4071,
+          4095
+        ]
+      ],
+      "readType": "range"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "lineCount": 95,
+      "ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "readType": "range"
+    }
+  ],
+  "documentationOnlyHeadAdvance": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "headAdvanceEvidence": "Parent reports commit and remote confirmation; production/test bytes unchanged.",
+  "currentHeadVerified": "dd34597f3977ec7d073f4d1399bf7b6828af66e7",
+  "currentBranchVerified": "codex/archive-legacy-env",
+  "trackedDirtyAtFreezePreparation": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "2ab6eaec6c6a571f7ee2029bdecef74b97c37071ce69934b0b4e3e517952b638"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ],
+  "sourceChangesDuringReading": [],
+  "freezePreparationUtc": "2026-12-12T12:27:17.380037+00:00",
+  "trackedStatusAtFreeze": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/settings.json\n M core/OrderExecutor.js\n M core/StateManager.js\n M foundation/ConfigLoader.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "trackedDirtyAtFreeze": [
+    {
+      "status": " M",
+      "path": "CHANGELOG.md",
+      "sha256": "2ab6eaec6c6a571f7ee2029bdecef74b97c37071ce69934b0b4e3e517952b638"
+    },
+    {
+      "status": " M",
+      "path": "config/settings.json",
+      "sha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c"
+    },
+    {
+      "status": " M",
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec"
+    },
+    {
+      "status": " M",
+      "path": "core/StateManager.js",
+      "sha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf"
+    },
+    {
+      "status": " M",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+    },
+    {
+      "status": " M",
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "status": " M",
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "status": " M",
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "status": " M",
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "status": " M",
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ],
+  "inheritedPreservationAtFreeze": [
+    {
+      "path": "CHANGELOG.md",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "config/settings.json",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "unchangedSinceEarlierResearchCheck": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "unchangedSinceEarlierResearchCheck": true
+    }
+  ],
+  "coverageTotals": {
+    "files": 55,
+    "uniqueLinesRead": 15383,
+    "fullFiles": 27
+  },
+  "captureIntegrity": {
+    "authority": "L1-original-tool-result.json",
+    "comparison": "L1-capture-comparison.json",
+    "preservedMistakenTranscript": "L1-attempt-1.txt",
+    "onlyParsedDifference": "matching.featureDefinition.normalization.signatureQuantizationSteps:10 added in transcript",
+    "modeCaveat": "rawStats for flat/duplicate queried after synthetic ConfigLoader switched to backtest; captured score objects predate switch"
+  },
+  "independenceDisclosure": "Required operating context exposed historical claims. Final consumer grep incidentally exposed seven prior question strings, not answers, in tools/run-audit-revised.js and tools/run-audit-revised-part2.js; excluded as evidence. No earlier reports, Hermes answers, repair receipts or peer findings opened before freeze. Parent supplied policy clarification, original-tool extraction, and a helper-name citation correction, not peer research."
+}

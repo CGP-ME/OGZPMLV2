@@ -271,6 +271,15 @@ subsequent entries identify their own dated verification and activation evidence
   warmup can still lack Bollinger history; malformed/missing inputs stay unavailable.
   No historical live-bank repair, new natural completed cycle or customer browser
   display of the partial definition is established by the isolated repair receipts.
+- **December 12 learning research:** [Frozen lifecycle report and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/PARENT-REVIEW.md)
+  adds source maps of persistence, restore, pruning, score populations and reporting.
+  An isolated method probe finds perfect DTW similarity between differently labeled
+  feature values, promoted-before-neutral pruning reversed at a synthetic cap, and
+  different flat-outcome denominators. Scope/schema negative controls still reject
+  transfer. Source shows accepted-in-memory is not a durable-save acknowledgment,
+  and some dashboard fields use obsolete names or omit score meaning. No private
+  bank loss, current corruption or browser failure was observed. The original tool
+  output and a corrected manual-capture discrepancy are preserved explicitly.
 
 ### OBS-011 — Did historical success originate a new buy or sell?
 
@@ -284,6 +293,11 @@ subsequent entries identify their own dated verification and activation evidence
 - **Limit:** The decisive adverse cases are isolated behavior evidence; activation
   did not reproduce that exact setup naturally. Configurable history-based sizing
   is a separate unfinished mechanism, not a feature promised by this entry.
+- **December 12 source status:** Current learning snapshots remain shadow/applied=false;
+  PID has no active caller in the bounded inventory and DynamicPositionSizer is
+  disconnected. [Active and optional consumer map](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/ARCHITECTURE.md)
+  distinguishes those facts from enabled-looking settings. Optional learned-exit
+  evaluation is not authorized by this inventory. There is no new runtime proof.
 
 ### OBS-012 — Can a historical experiment explain selection and reconcile results?
 

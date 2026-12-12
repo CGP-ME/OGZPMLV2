@@ -1,0 +1,185 @@
+Date: 2026-12-12T12:09:16.191812+00:00
+Read-only active-source consumer inventory. Comments are leads, not runtime proof. No peer reports, banks, journals or copied archives are in this search.
+Command argv: ["rg", "-n", "FeatureExtractor|UnifiedPatternMemory|PatternMemoryBank|PIDController|getPIDController|onTradeClose\\(|getPositionMultiplier|getRegimeBoostAdjustment|getTrailMultiplier|DynamicPositionSizer|PatternQualityScoring|EMACalibrator|patternExitModel|learningSnapshot", "core", "modules", "foundation", "brokers", "server", "src", "backtest", "tools", "scripts", "run-empire-v2.js", "trai_brain/research_mode.js", "trai_brain/memory_store.js", "trai_brain/trai_core.js", "trai_brain/prompt_schemas.js", "trai_brain/read_only_tools.js", "trai_brain/persistent_llm_client.js", "trai_brain/repository-policy.js", "-g", "*.js", "-g", "*.cjs", "-g", "*.py", "-g", "!**/fixtures/**", "-g", "!**/archive/**"]
+Exit: 0
+STDOUT:
+run-empire-v2.js:344:// REFACTOR Phase 4: FeatureExtractor + PatternMemoryStore
+run-empire-v2.js:345:// CHANGE 2026-03-18: PatternMemoryStore deleted - replaced by UnifiedPatternMemory
+run-empire-v2.js:711:    this.patternExitModel = null;
+run-empire-v2.js:714:      this.patternExitModel = new PatternBasedExitModel(featureFlags.features.PATTERN_EXIT_MODEL.settings);
+run-empire-v2.js:1075:    // DynamicPositionSizer NOT WIRED - needs tuning. Using inline confidence multiplier.
+run-empire-v2.js:1076:    // See core/DynamicPositionSizer.js for the module (curves need calibration).
+run-empire-v2.js:1313:      patternExitModel: this.patternExitModel,
+run-empire-v2.js:1334:      // DynamicPositionSizer NOT WIRED - using inline confidence multiplier
+run-empire-v2.js:1444:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+tools/run-audit-revised-part2.js:49:    'Does pattern memory (PatternMemoryBank or UnifiedPatternMemory) namespace patterns by asset, or are all patterns mixed in one store? Trace the save/load path. Cite file:line.',
+tools/run-audit-revised-part2.js:67:    'Trace the pipeline from a closed trade to a pattern saved in PatternMemoryBank or UnifiedPatternMemory. Cite every hop file:line.',
+tools/run-audit-revised-part2.js:85:    'Does core/PIDController.js exist? If yes, where do the clamp ranges (outputMin/outputMax for each loop) come from — hardcoded constants, ConfigLoader values, or a pid.envelopes lookup? Cite file:line for each clamp.',
+tools/run-audit-revised-part2.js:87:    'Is PIDController instantiated and called anywhere in the trading loop today, or is it built-but-unwired? Cite file:line of instantiation or state NOT FOUND.',
+core/UnifiedPatternMemory.js:2: * UnifiedPatternMemory.js - Single Source of Truth for Pattern Learning
+core/UnifiedPatternMemory.js:22: *   │  TradingLoop     │────▶│  UnifiedPatternMemory │
+core/UnifiedPatternMemory.js:54: * @module core/UnifiedPatternMemory
+core/UnifiedPatternMemory.js:136:    throw new Error(`[UnifiedPatternMemory] patternMemory.${key} must be a finite number`);
+core/UnifiedPatternMemory.js:139:    throw new Error(`[UnifiedPatternMemory] patternMemory.${key} must be an integer`);
+core/UnifiedPatternMemory.js:142:    throw new Error(`[UnifiedPatternMemory] patternMemory.${key} must be >= ${rule.min}`);
+core/UnifiedPatternMemory.js:145:    throw new Error(`[UnifiedPatternMemory] patternMemory.${key} must be <= ${rule.max}`);
+core/UnifiedPatternMemory.js:152:    throw new Error('[UnifiedPatternMemory] ConfigLoader.patternMemory is required');
+core/UnifiedPatternMemory.js:162:    throw new Error('[UnifiedPatternMemory] patternMemory.persistToDisk must be boolean');
+core/UnifiedPatternMemory.js:183:    throw new Error('[SESSION-HIGH-02] UnifiedPatternMemory: ConfigLoader did not resolve an asset class');
+core/UnifiedPatternMemory.js:202:class UnifiedPatternMemory {
+core/UnifiedPatternMemory.js:242:    console.log(`[UnifiedPatternMemory] Initialized: ${patternCount} patterns, mode=${mode}, persist=${this.config.persistToDisk}`);
+core/UnifiedPatternMemory.js:290:    const scope = this._normalizeScope(metadata, 'UnifiedPatternMemory.recordObservation');
+core/UnifiedPatternMemory.js:333:    const scope = this._normalizeScope(outcome, 'UnifiedPatternMemory.recordOutcome');
+core/UnifiedPatternMemory.js:412:    const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getConfidence');
+core/UnifiedPatternMemory.js:643:      console.log(`[UnifiedPatternMemory] Pruned ${pruned} patterns. Remaining: ${Object.keys(this.#patterns).length}`);
+core/UnifiedPatternMemory.js:653:      throw new Error(`[UnifiedPatternMemory] prune failed to enforce maxPatterns cap: ${patternCount} > ${this.config.maxPatterns}`);
+core/UnifiedPatternMemory.js:676:      console.error(`[UnifiedPatternMemory] Save failed: ${err.message}`);
+core/UnifiedPatternMemory.js:722:      console.warn(`[UnifiedPatternMemory] Skipped backup snapshot because primary pattern bank is invalid; preserving existing backup: ${error.message}`);
+core/UnifiedPatternMemory.js:745:      console.error(`[UnifiedPatternMemory] Load failed: ${err.message}`);
+core/UnifiedPatternMemory.js:754:      console.log('[UnifiedPatternMemory] Backtest harvest-only policy: bank loading and learned decision reads disabled');
+core/UnifiedPatternMemory.js:764:      console.warn(`[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at ${storagePath}`);
+core/UnifiedPatternMemory.js:779:      console.warn(`[UnifiedPatternMemory] Primary pattern bank missing; backup loaded: ${backupPath}; primaryWritten=${this.config.persistToDisk}`);
+core/UnifiedPatternMemory.js:782:      throw new Error(`UnifiedPatternMemory primary pattern bank missing and backup failed: ${backupError.message}`);
+core/UnifiedPatternMemory.js:789:      throw new Error(`UnifiedPatternMemory primary load failed and no backup exists at ${backupPath}: ${primaryError.message}`);
+core/UnifiedPatternMemory.js:795:      console.warn(`[UnifiedPatternMemory] Backup loaded: ${backupPath}; primaryWritten=${this.config.persistToDisk}`);
+core/UnifiedPatternMemory.js:798:      throw new Error(`UnifiedPatternMemory primary and backup pattern banks both failed. primary=${primaryError.message}; backup=${backupError.message}`);
+core/UnifiedPatternMemory.js:813:    console.log(`[UnifiedPatternMemory] Loaded ${Object.keys(this.#patterns).length} patterns from disk`);
+core/UnifiedPatternMemory.js:821:      throw new Error(`UnifiedPatternMemory incompatible pattern bank at ${storagePath}`);
+core/UnifiedPatternMemory.js:841:    const scope = this._requireScope(scopeInput, 'UnifiedPatternMemory.switchSessionScope');
+core/UnifiedPatternMemory.js:902:        console.log(`[UnifiedPatternMemory] forceBackup skipped: ${this.storagePath} does not exist (nothing to back up)`);
+core/UnifiedPatternMemory.js:919:      console.log(`[UnifiedPatternMemory] forceBackup (${reason}): ${srcMB} MB -> ${dstMB} MB gzipped at ${backupPath}`);
+core/UnifiedPatternMemory.js:922:      console.error(`[UnifiedPatternMemory] forceBackup failed: ${err.message}`);
+core/UnifiedPatternMemory.js:1061:  // These methods adapt the old PatternMemorySystem API to the new UnifiedPatternMemory
+core/UnifiedPatternMemory.js:1132:    const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getPatternStats');
+core/UnifiedPatternMemory.js:1204:    const scope = this._normalizeScope(featuresOrQuery, 'UnifiedPatternMemory.findSimilarPatterns');
+core/UnifiedPatternMemory.js:1246:      console.log(`[UnifiedPatternMemory] Cleanup complete. Persistence disabled; ${Object.keys(this.#patterns).length} patterns retained in memory.`);
+core/UnifiedPatternMemory.js:1249:    console.log(`[UnifiedPatternMemory] Cleanup complete. ${Object.keys(this.#patterns).length} patterns saved.`);
+core/UnifiedPatternMemory.js:1262:    _instance = new UnifiedPatternMemory();
+core/UnifiedPatternMemory.js:1267:module.exports = { UnifiedPatternMemory, getInstance, computeSignature };
+tools/run-audit-revised.js:50:    'In core/UnifiedPatternMemory.js recordOutcome, is the call per-exit-event or per-parent-trade? Does any dedupe by tradeId exist? Cite file:line.',
+tools/run-audit-revised.js:95:    'Is DynamicPositionSizer instantiated and wired, or is it still null per run-empire-v2.js:615? Cite file:line.',
+tools/run-audit-revised.js:99:    'Is PIDController.js created as a module yet, or does only the spec exist? Cite file path or confirm NOT FOUND.',
+core/trai_core.js:21: *   Uses UnifiedPatternMemory singleton — one store for pipeline writes + TRAI reads.
+core/trai_core.js:35: *   - UnifiedPatternMemory from core/ (replaces old PatternMemoryBank)
+core/trai_core.js:44: * @requires ./UnifiedPatternMemory
+core/trai_core.js:55:const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');
+core/trai_core.js:113:    // Pattern memory — UnifiedPatternMemory singleton
+core/trai_core.js:148:    return ConfigLoader.get('features.enableLearning') ? getUnifiedPatternMemory() : null;
+core/trai_core.js:734:  // PATTERN MEMORY (UnifiedPatternMemory)
+core/trai_core.js:775:      // hashed into PatternMemoryBank — those upstream fields don't pollute it.
+core/trai_core.js:799:  // News correlation placeholder (not in UnifiedPatternMemory)
+core/TRAIDecisionModule.js:27:const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');  // CHANGE 2026-03-18: Unified pattern store
+core/TRAIDecisionModule.js:488:    // PRIORITY 1: Check UnifiedPatternMemory for learned patterns
+core/TRAIDecisionModule.js:489:    // CHANGE 2026-03-18: Direct call to UnifiedPatternMemory instead of traiCore
+core/TRAIDecisionModule.js:490:    console.log('[TRAI-CALC-3] Checking UnifiedPatternMemory');
+core/TRAIDecisionModule.js:497:        const learnedPattern = getUnifiedPatternMemory().getConfidence(featureRecord.features, {
+core/AtomicWrite.js:14: *   PatternMemoryBank, KillSwitch, etc.
+core/PatternMemoryBank.js:2: * @fileoverview PatternMemoryBank - TRAI Pattern Learning & Memory System
+core/PatternMemoryBank.js:9: * PatternMemoryBank is the "long-term memory" of TRAI. It stores patterns seen
+core/PatternMemoryBank.js:33: * @module core/PatternMemoryBank
+core/PatternMemoryBank.js:40: * const PatternMemoryBank = require('./core/PatternMemoryBank');
+core/PatternMemoryBank.js:41: * const memory = new PatternMemoryBank({ featureFlags });
+core/PatternMemoryBank.js:106:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be a finite number`);
+core/PatternMemoryBank.js:109:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be an integer`);
+core/PatternMemoryBank.js:112:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be >= ${rule.min}`);
+core/PatternMemoryBank.js:115:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be <= ${rule.max}`);
+core/PatternMemoryBank.js:128:        throw new Error('[PatternMemoryBank] ConfigLoader.patternMemory is required');
+core/PatternMemoryBank.js:131:        throw new Error('[PatternMemoryBank] ConfigLoader.patternMemory.bank is required');
+core/PatternMemoryBank.js:171:        throw new Error('[PatternMemoryBank] paths.dataDir must be a non-empty string');
+core/PatternMemoryBank.js:177:class PatternMemoryBank {
+core/PatternMemoryBank.js:186:        const constructorScope = normalizePatternScope(config, 'PatternMemoryBank.constructor');
+core/PatternMemoryBank.js:218:            this.dbPath = assertJsonPathInsideRoot(`${basePath}.${mode}${scopeSuffix}.json`, dataDir, 'PatternMemoryBank.dbPath');
+core/PatternMemoryBank.js:219:            this.backupPath = assertJsonPathInsideRoot(`${basePath}.${mode}${scopeSuffix}.backup.json`, dataDir, 'PatternMemoryBank.backupPath');
+core/PatternMemoryBank.js:221:            this.dbPath = assertJsonPathInsideRoot(memoryFile, dataDir, 'PatternMemoryBank.memoryFile');
+core/PatternMemoryBank.js:222:            this.backupPath = assertJsonPathInsideRoot(memoryFile.replace(/\.json$/, '.backup.json'), dataDir, 'PatternMemoryBank.backupPath');
+core/PatternMemoryBank.js:256:        throw new Error('PatternMemoryBank.memory is read-only; use importMemory() for validated replacements');
+core/PatternMemoryBank.js:383:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing immutable scope field(s): ${missingFields.join(', ')}`);
+core/PatternMemoryBank.js:393:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} mismatched immutable scope field(s): ${mismatches.join(', ')}`);
+core/PatternMemoryBank.js:397:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid status: ${record.status}`);
+core/PatternMemoryBank.js:400:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing valid name`);
+core/PatternMemoryBank.js:403:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing valid data`);
+core/PatternMemoryBank.js:408:                    throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid nonnegative integer field: ${field}`);
+core/PatternMemoryBank.js:412:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} inconsistent outcome counters`);
+core/PatternMemoryBank.js:417:                    throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid finite numeric field: ${field}`);
+core/PatternMemoryBank.js:567:            // Ground truth for PatternMemoryBank learning evaluation
+core/PatternMemoryBank.js:789:            const scope = normalizePatternScope(trade, 'PatternMemoryBank.extractPattern');
+core/PatternMemoryBank.js:804:            // wrote 'unknown' / phantom buckets that poisoned PatternMemoryBank
+core/PatternMemoryBank.js:1180:module.exports = PatternMemoryBank;
+core/BacktestRunner.js:823:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+core/DynamicPositionSizer.js:2: * DynamicPositionSizer.js — Intelligent Position Sizing Engine
+core/DynamicPositionSizer.js:12: *   patternMultiplier  = from UnifiedPatternMemory status
+core/DynamicPositionSizer.js:23: *   const sizer = new DynamicPositionSizer();
+core/DynamicPositionSizer.js:38: * @module core/DynamicPositionSizer
+core/DynamicPositionSizer.js:52:class DynamicPositionSizer {
+core/DynamicPositionSizer.js:94:    // PATTERN MULTIPLIER — from UnifiedPatternMemory status
+core/DynamicPositionSizer.js:121:    console.log(`[DynamicPositionSizer] Initialized — base=${(this.basePositionPercent * 100).toFixed(1)}%, max=${(this.maxPositionPercent * 100).toFixed(1)}%`);
+core/DynamicPositionSizer.js:125:   * Inject the UnifiedPatternMemory reference.
+core/DynamicPositionSizer.js:128:   * @param {Object} patternMemory - Instance of UnifiedPatternMemory
+core/DynamicPositionSizer.js:132:    console.log('[DynamicPositionSizer] Pattern memory connected');
+core/DynamicPositionSizer.js:387:module.exports = DynamicPositionSizer;
+core/EMACalibrator.js:2: * EMACalibrator.js - Find which EMAs the market respects
+core/EMACalibrator.js:12:class EMACalibrator {
+core/EMACalibrator.js:203:  const calibrator = new EMACalibrator();
+core/EMACalibrator.js:211:module.exports = EMACalibrator;
+core/EnhancedPatternRecognition.js:14: * - FeatureExtractor.js: One shared feature definition supplied by TradingLoop
+core/EnhancedPatternRecognition.js:19: * See FeatureExtractor.labels(); featureSchema identifies the layout and normalization.
+core/EnhancedPatternRecognition.js:28: * @requires ./UnifiedPatternMemory
+core/EnhancedPatternRecognition.js:33:const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');
+core/EnhancedPatternRecognition.js:136:// CHANGE 2026-03-18: PatternMemorySystem class removed - replaced by UnifiedPatternMemory
+core/EnhancedPatternRecognition.js:147:    // Initialize pattern memory system - uses UnifiedPatternMemory singleton
+core/EnhancedPatternRecognition.js:148:    // CHANGE 2026-03-18: Replaced PatternMemorySystem with UnifiedPatternMemory
+core/EnhancedPatternRecognition.js:150:    this.memory = getUnifiedPatternMemory();
+core/EnhancedPatternRecognition.js:543:// CHANGE 2026-03-18: PatternMemorySystem removed - replaced by UnifiedPatternMemory
+core/TradingLoop.js:26:const FeatureExtractor = require('./FeatureExtractor');
+core/TradingLoop.js:256:    if (!result?.learningSnapshot) return null;
+core/TradingLoop.js:258:      ...result.learningSnapshot,
+core/TradingLoop.js:320:      learningSnapshot: this._ledgerLearningSnapshot(result, 'candidate'),
+core/TradingLoop.js:340:      learningSnapshot: this._ledgerLearningSnapshot(result, index === winnerIndex ? 'winner' : 'competitor'),
+core/TradingLoop.js:354:      learningSnapshot: this._ledgerLearningSnapshot(result, 'filtered'),
+core/TradingLoop.js:1848:            learningSnapshot: winnerIndex !== null ? this._ledgerLearningSnapshot(allResults[winnerIndex], 'winner') : null,
+core/TradingLoop.js:1995:    const featureRecord = FeatureExtractor.extract({ indicators, candles: priceHistory });
+core/PatternQualityScoring.js:7:class PatternQualityScoring {
+core/PatternQualityScoring.js:209:module.exports = PatternQualityScoring;
+core/PIDController.js:2: * PIDController.js — Adaptive Parameter Optimization
+core/PIDController.js:22: * @module core/PIDController
+core/PIDController.js:124:class PIDController {
+core/PIDController.js:193:  onTradeClose(trade) {
+core/PIDController.js:291:  getPositionMultiplier() {
+core/PIDController.js:301:  getRegimeBoostAdjustment(strategyName) {
+core/PIDController.js:311:  getTrailMultiplier() {
+core/PIDController.js:365:function getPIDController() {
+core/PIDController.js:367:    instance = new PIDController();
+core/PIDController.js:372:function resetPIDController() {
+core/PIDController.js:378:module.exports = { PIDController, PIDLoop, getPIDController, resetPIDController };
+core/FeatureExtractor.js:2: * FeatureExtractor - Phase 4 of Modular Architecture Refactor
+core/FeatureExtractor.js:25: * FeatureExtractor - Pure stateless feature extraction
+core/FeatureExtractor.js:27:class FeatureExtractor {
+core/FeatureExtractor.js:35:      labels: FeatureExtractor.labels(),
+core/FeatureExtractor.js:39:    console.error(`[FeatureExtractor] FEATURE_VECTOR_UNAVAILABLE: ${reason}`);
+core/FeatureExtractor.js:155:        unavailableFields.push(FeatureExtractor.labels()[i]);
+core/FeatureExtractor.js:159:        unavailableFields.push(FeatureExtractor.labels()[i]);
+core/FeatureExtractor.js:198:      console.log('[FeatureExtractor] FEATURE_VECTOR_PARTIAL: priceAction undefined on zero-range candle; eight measured coordinates retained');
+core/FeatureExtractor.js:350:      console.warn('[FeatureExtractor] Invalid features for signature');
+core/FeatureExtractor.js:361:module.exports = FeatureExtractor;
+scripts/telemetry-report.js:162:// Pattern memory check. UnifiedPatternMemory owns one primary bank per
+core/dto/DecisionLedgerSchema.js:36:  learningSnapshot: LearningSnapshotSchema.nullable().optional(),
+core/dto/DecisionLedgerSchema.js:51:  learningSnapshot: LearningSnapshotSchema.nullable().optional(),
+core/dto/DecisionLedgerSchema.js:59:    learningSnapshot: LearningSnapshotSchema.nullable().optional(),
+scripts/session-handoff-rehearsal/worker.js:31:const memory = require(root + '/core/UnifiedPatternMemory').getInstance();
+core/OrderExecutor.js:21:const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');  // CHANGE 2026-03-18: Unified pattern store
+core/OrderExecutor.js:3263:      // NOTE: DynamicPositionSizer.js exists in core/ but is NOT WIRED - needs tuning first
+core/OrderExecutor.js:4311:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4312:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:4580:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4581:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:5214:            // 5. TRAI learning — feed PatternMemoryBank for promotion/quarantine
+core/OrderExecutor.js:5215:            // FIX 2026-02-14: Pass complete trade object matching PatternMemoryBank schema
+core/OrderExecutor.js:5272:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:5273:            this.ctx.patternExitModel.stopTracking({
+core/OrderExecutor.js:5807:          if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {
+core/OrderExecutor.js:5808:            this.ctx.patternExitModel.stopTracking({
+scripts/session-handoff-rehearsal/executor-context.js:125:    patternExitModel: null,
+core/StrategyOrchestrator.js:2237:              learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+core/StrategyOrchestrator.js:2263:            learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+
+STDERR:

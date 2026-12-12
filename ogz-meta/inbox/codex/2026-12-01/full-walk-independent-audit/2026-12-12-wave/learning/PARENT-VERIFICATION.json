@@ -1,0 +1,447 @@
+{
+  "verifiedAtUtc": "2026-12-12T12:30:56.779299+00:00",
+  "headAtVerification": "8e293bdcb87f2e51a1578322153030a7d68fe207",
+  "reviewPurpose": "Research artifact and source identity review, not production acceptance",
+  "freezeSha256": "cd0fece34fc93083f34098eb05b1ef694c1d7d25a3c8753351666e94a0378c2c",
+  "frozenArtifacts": [
+    {
+      "path": "ASSIGNMENT.md",
+      "sha256": "2ec450225c29bc206a5c56d7bf4548de2039d399ee85401c252536248ba70c0d",
+      "matchesFreeze": true
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "01d59fae43f3c87d2e01c962cc963904b0889bdd9a7dd11dea3ac0bf1f1196a3",
+      "matchesFreeze": true
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "sha256": "41e7112b2df5ec324814ec11af9041be15e0011525fe8a15186adc91a29f972d",
+      "matchesFreeze": true
+    },
+    {
+      "path": "COVERAGE.md",
+      "sha256": "78d94ce14dd3bca5dbb54346f408b854be2eba6ef12417dcc1fb66ca45d0f47b",
+      "matchesFreeze": true
+    },
+    {
+      "path": "SOURCE-READS.json",
+      "sha256": "475ee47df7edb7c56155ed174e3598e38f66b7e23bd7fb888aaedaa79d0c7384",
+      "matchesFreeze": true
+    },
+    {
+      "path": "CONSUMER-SEARCH.txt",
+      "sha256": "317d0593aea5407e13ebc4dfe405fdd9c15225e979ee4a3b6d53fefa0f0e3d31",
+      "matchesFreeze": true
+    },
+    {
+      "path": "fixtures/pattern-contract-probe.cjs",
+      "sha256": "325083e39aa96f8e7d27911cf9eb195702498125618744003840f61129d02b55",
+      "matchesFreeze": true
+    },
+    {
+      "path": "L1-original-tool-result.json",
+      "sha256": "0f0356d88a06c25cbe3a01eb666fb63ed4b29437e68abe9c302673c0a787de86",
+      "matchesFreeze": true
+    },
+    {
+      "path": "L1-capture-comparison.json",
+      "sha256": "2a94c77db806eb9d74dcd54bbf6666fd082e942b6161948411dc388138a1b4e6",
+      "matchesFreeze": true
+    },
+    {
+      "path": "L1-attempt-1.txt",
+      "sha256": "64530e0eb5123768a5929de42122fc1f38080de08793503b7d86ffde18c03df5",
+      "matchesFreeze": true
+    },
+    {
+      "path": "OBSERVABILITY-VALUES-HANDOFF.md",
+      "sha256": "c30730443f01645415a0cd6fb9956e66c442ebddaeb313933dafc938379d103d",
+      "matchesFreeze": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "ab00f3e93a88a12fed767cf6bd72a5db3e150a5f9b120dc02f819062be189ab7",
+      "matchesFreeze": true
+    }
+  ],
+  "sourceChecks": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/README.md",
+      "expected": "cc6e67a3250979e2898f1d9114b77be574a156bc7f12dde49a47005333c0de68",
+      "current": "fda70639793c37f3999c00938f3bce4c30c161b66a5a47ca4329a644915c28bc",
+      "matches": false
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/ASSIGNMENT.md",
+      "expected": "2ec450225c29bc206a5c56d7bf4548de2039d399ee85401c252536248ba70c0d",
+      "current": "2ec450225c29bc206a5c56d7bf4548de2039d399ee85401c252536248ba70c0d",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "expected": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "current": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "matches": true
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "expected": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "current": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "matches": true
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "expected": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "current": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "matches": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "expected": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "current": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "matches": true
+    },
+    {
+      "path": "core/PatternScope.js",
+      "expected": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "current": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "matches": true
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "expected": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "current": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "matches": true
+    },
+    {
+      "path": "core/PIDController.js",
+      "expected": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "current": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "matches": true
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "expected": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "current": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "matches": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "expected": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "current": "b4c0a12592dba50128ea62123936bd22a7b8de7c413b8ae62553fc5465e675f3",
+      "matches": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "expected": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "current": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "matches": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "expected": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "current": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matches": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "expected": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "current": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "matches": true
+    },
+    {
+      "path": "core/trai_core.js",
+      "expected": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "current": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+      "matches": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "expected": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "current": "0a288f0ee0273cac089de9727db2dfdfc6733377d36db8b023cbc052c55c1655",
+      "matches": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "expected": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "current": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "matches": true
+    },
+    {
+      "path": "test/pattern-memory-scope.test.js",
+      "expected": "4bad646c965a349fb848558227fab543cd254b2f7ef4d7628212b281e7cc03e4",
+      "current": "4bad646c965a349fb848558227fab543cd254b2f7ef4d7628212b281e7cc03e4",
+      "matches": true
+    },
+    {
+      "path": "config/settings.json",
+      "expected": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "current": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "matches": true
+    },
+    {
+      "path": "config/internals.json",
+      "expected": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "current": "6a98f4cfdeca4a26039b9681086461892ab5fe52efb0011d2549abded4de9f8c",
+      "matches": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "expected": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "current": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "matches": true
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "expected": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "current": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "matches": true
+    },
+    {
+      "path": "core/EMACalibrator.js",
+      "expected": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+      "current": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+      "matches": true
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "expected": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "current": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "matches": true
+    },
+    {
+      "path": "core/ContractValidator.js",
+      "expected": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "current": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "matches": true
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "expected": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "current": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "matches": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "expected": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "current": "ed07be9a56a21823e9c4bb27c170d229d4414c5c9b320da9f136d9c5a221739e",
+      "matches": true
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "expected": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "current": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "matches": true
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "expected": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "current": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "matches": true
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "expected": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "current": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "matches": true
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "expected": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "current": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "matches": true
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "expected": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "current": "859a2ae5defc16e120e610d070f16520f00fce9cc522503e2a8ef3863fd7af56",
+      "matches": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "expected": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "current": "9495406b3788429c587bf0bd963aa28220b483919150735763c07f2d67345b9c",
+      "matches": true
+    },
+    {
+      "path": "core/MemoryManager.js",
+      "expected": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+      "current": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+      "matches": true
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "expected": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "current": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "matches": true
+    },
+    {
+      "path": "trai_brain/inference.py",
+      "expected": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "current": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "matches": true
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "expected": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "current": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "matches": true
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "expected": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "current": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "matches": true
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "expected": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "current": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "matches": true
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "expected": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "current": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "matches": true
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "expected": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "current": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "matches": true
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "expected": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "current": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "matches": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "expected": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "current": "b536bde7515e96555b24704082ec539e07e2eb7cdbdb8a1d21362d2870e009d7",
+      "matches": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "expected": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "current": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "matches": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "expected": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "current": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+      "matches": true
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "expected": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "current": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "matches": true
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "expected": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "current": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "matches": true
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "expected": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "current": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888",
+      "matches": true
+    },
+    {
+      "path": "public/js/core.js",
+      "expected": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "current": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "matches": true
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "expected": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "current": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "matches": true
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "expected": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "current": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "matches": true
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "expected": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "current": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "matches": true
+    },
+    {
+      "path": "core/AdaptiveTimeframeSelector.js",
+      "expected": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+      "current": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+      "matches": true
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "expected": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "current": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "matches": true
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "expected": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "current": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "matches": true
+    }
+  ],
+  "expectedDocumentationDrift": "Second-round dispatch changed only the parent-owned wave README after the independent freezes; original read/freeze identities remain retained. No technical source mismatch is accepted.",
+  "inheritedChecks": [
+    {
+      "path": "config/settings.json",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "matchesBaseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "matchesBaseline": true
+    }
+  ],
+  "runtimeAction": "none; bot remains deliberately stopped",
+  "verificationLimits": "Parent read narrative companions and fixtures/output; source spot-checks listed in PARENT-REVIEW. Researchers complete read ranges are their coverage records, not duplicate full reads by parent.",
+  "captureVerification": {
+    "originalToolChunk": "619703",
+    "authority": "L1-original-tool-result.json",
+    "comparison": "L1-capture-comparison.json",
+    "qualification": "Original recovered from public tool output only; first transcript added one signatureQuantizationSteps property; late synthetic mode labels remain qualified. No rerun."
+  }
+}

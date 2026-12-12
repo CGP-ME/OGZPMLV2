@@ -1,0 +1,15 @@
+{
+  "source": "Exact original public tool result, chunk 619703, 2026-12-12T12:02:23.909Z",
+  "originalFile": "L1-original-tool-result.json",
+  "originalSha256": "0f0356d88a06c25cbe3a01eb666fb63ed4b29437e68abe9c302673c0a787de86",
+  "transcriptFile": "L1-attempt-1.txt",
+  "transcriptSha256": "64530e0eb5123768a5929de42122fc1f38080de08793503b7d86ffde18c03df5",
+  "parsedResultDifferences": [
+    {
+      "path": "matching.featureDefinition.normalization.signatureQuantizationSteps",
+      "kind": "added_in_transcript",
+      "transcript": 10
+    }
+  ],
+  "limit": "Compares the parsed LEARNING_CONTRACT_RESULT object; fixture configuration-mode caveat remains. Original transcript preserved unchanged."
+}
