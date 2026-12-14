@@ -8,6 +8,7 @@ Linux collapse-range support; an unsupported filesystem leaves the file intact.
 """
 import argparse
 import ctypes
+import errno
 import fcntl
 import gzip
 import hashlib
@@ -131,6 +132,16 @@ def release(receipt_path):
         fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if completed.exists():
             return {'status': 'already_released', 'receipt': str(completed)}
+        try:
+            os.getxattr(fd, 'user.ogz_diagnostic_retention')
+        except OSError as error:
+            if error.errno != errno.ENODATA:
+                raise
+        else:
+            # One owner advances a stream's prefix cursor. Archival capture is
+            # still available, but cannot invalidate automatic retention ages.
+            return {'status': 'blocked', 'reason': 'prefix_owned_by_diagnostic_retention',
+                    'source': r['source'], 'sourcePreserved': True, 'archivePreserved': True}
         intent_path = Path(str(receipt_path) + '.release-intent.json')
         if intent_path.exists():
             raise ValueError('previous release intent has no completion; inspect before any retry')
@@ -181,6 +192,8 @@ def main():
     try:
         result = capture(args.source, args.archive) if args.command == 'capture' else release(args.receipt)
         print(json.dumps(result, indent=2))
+        if result.get('status') == 'blocked':
+            return 1
     except (OSError, ValueError, KeyError) as error:
         print(json.dumps({'status': 'blocked', 'errorType': type(error).__name__, 'reason': str(error)}), file=sys.stderr)
         return 1

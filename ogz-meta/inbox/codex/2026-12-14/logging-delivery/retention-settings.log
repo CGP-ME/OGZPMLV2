@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{"status":"verified","candidateTree":"2731e95f2018bc13725b4002e3df99acc237f23a","customerFieldsEditable":3,"actualCanonicalSaveConsumedByMaintenance":true,"policy":{"maxBytes":2097152,"maxAgeDays":3,"fullPolicy":"expire_old_diagnostics"},"source":{"settingsRevision":27,"internalsRevision":16,"settingsFileSha256":"81ec6c316191f52473c47ef6b68c6ba83e5b3e97face907eaf4e24cb85fd05ee","owner":"config/settings.json:observability.diagnostics"}}

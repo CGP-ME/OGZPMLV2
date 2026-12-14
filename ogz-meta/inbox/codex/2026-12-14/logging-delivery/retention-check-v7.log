@@ -1,0 +1,12 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+Traceback (most recent call last):
+  File "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-diagnostic-retention.py", line 114, in <module>
+    try:race_result=mod.maintain(race,anchor)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/opt/ogzprime/OGZPMLV2/scripts/diagnostic-retention.py", line 91, in maintain
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-diagnostic-retention.py", line 109, in interleave
+    if not interleaved and os.readlink('/proc/self/fd/'+str(fd))==str(rf):
+                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: "/proc/self/fd/<_io.TextIOWrapper name='/opt/ogzprime/OGZPMLV2/retention-rehearsal/adoption-race/data/diagnostic-retention/maintenance.lock' mode='a' encoding='UTF-8'>"

@@ -1,3 +1,11 @@
+## 2026-12-14 — Give classified PM2 console diagnostics one permanent retention owner
+
+- Problem: optional console output could consume the VPS indefinitely; manual archive release and automatic age tracking must not independently shift the same inode's prefix.
+- Change: a separate maintenance service owns only eight named PM2 stdout/stderr streams. Canonical settings expose 268435456-byte combined cleanup target, seven-day observed-prefix age and explicit expire_old_diagnostics policy. In-place collapse preserves O_APPEND writers, with synced intents, compact expiry receipts and explicit unknown totals on incomplete measurement. The inode marker gives this owner sole prefix removal; archive capture remains available, archive release refuses adopted logs, and first observations are measured under the shared lock. No trading control or deletion of state/journals/banks/review evidence.
+- Verification: actual disposable ext4, eight append descriptors, six turnovers, exact retained suffixes, protected-record hash, age boundaries, size reasons, skipped-file totals, interrupted-intent preservation, external shrink/regrowth and supported archive/first-adoption interleaving. Actual ConfigLoader save plus maintenance reader proves canonical configurability. [Operations and receipts](ogz-meta/inbox/codex/2026-12-14/logging-delivery/RETENTION-OPERATIONS.md).
+- Review: independent aligned Astra identified and rechecked rounding, receipt, measurement and ownership defects. Final tree c88fef1c47c9ddb72114fe8fe1df937c0c1fe7a2 is no_break_found under Trey's unpaid-Mercury exception. Complete answers and failed/corrected attempts retained.
+- Limits/activation: periodic target, not a filesystem quota; writes between checks, errors and final blocks can exceed it. Metadata/expiry receipts are outside the console target. Linux xattr/collapse support and current cooperating helpers are required. Source delivered first; live maintenance installation receives separate receipts. Bot remains deliberately stopped and no PM2 restart is part of installation.
+
 ## 2026-12-14 — Retire completed Mercury source copies with exact reconstruction custody
 
 - Problem: completed pinned reviews could retain redundant expanded repository copies indefinitely. Source/peer readers needed explicit ownership before safe reclamation.

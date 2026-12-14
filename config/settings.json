@@ -1,8 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 25,
+  "revision": 26,
   "observability": {
-    "evalTraceEnabled": false
+    "evalTraceEnabled": false,
+    "diagnostics": {
+      "maxBytes": 268435456,
+      "maxAgeDays": 7,
+      "fullPolicy": "expire_old_diagnostics"
+    }
   },
   "confidence": {
     "minStrategyConfidence": 0.35,

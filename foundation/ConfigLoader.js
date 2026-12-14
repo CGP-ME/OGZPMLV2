@@ -1213,6 +1213,7 @@ function buildConfig() {
     observability: {
       ...internal('observability'),
       evalTraceEnabled: setting('observability.evalTraceEnabled'),
+      diagnostics: setting('observability.diagnostics'),
     },
     dataFeed: internal('dataFeed'),
     confidence: {
@@ -2670,6 +2671,18 @@ const ENTRY_CONFIRMATION_FIELDS = {
 // This is the delivered hot-edit surface, not a list of every declared setting.
 // Add fields only with their producer/consumer connection in the same change.
 const EDITABLE_SETTINGS = deepFreeze({
+  'observability.diagnostics.maxBytes': {
+    type: 'number', unit: 'bytes', integer: true, min: 1048576, max: Number.MAX_SAFE_INTEGER,
+    label: 'Combined developer console cleanup target', effect: 'next_storage_check_not_filesystem_quota',
+  },
+  'observability.diagnostics.maxAgeDays': {
+    type: 'number', unit: 'days', min: 1, max: 365,
+    label: 'Developer console observed-prefix retention', effect: 'next_storage_check_customer_records_protected',
+  },
+  'observability.diagnostics.fullPolicy': {
+    type: 'string', unit: 'policy', values: ['expire_old_diagnostics'],
+    label: 'Full console storage policy', effect: 'retire_classified_console_with_receipt_archive_not_required',
+  },
   'observability.evalTraceEnabled': {
     type: 'boolean', unit: 'boolean', label: 'Developer console trace detail',
     effect: 'next_trace_event_customer_audit_unchanged',

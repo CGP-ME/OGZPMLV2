@@ -1,0 +1,18 @@
+[Unit]
+Description=Retain bounded OGZ developer console diagnostics without trading control
+
+[Service]
+Type=oneshot
+User=linuxuser
+Group=linuxuser
+WorkingDirectory=/opt/ogzprime/OGZPMLV2
+ExecStart=/usr/bin/python3 /opt/ogzprime/OGZPMLV2/scripts/diagnostic-retention.py
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/linuxuser/.pm2/logs /opt/ogzprime/OGZPMLV2/data/diagnostic-retention
+PrivateTmp=true
+StandardOutput=null
+StandardError=journal
+TimeoutStartSec=45

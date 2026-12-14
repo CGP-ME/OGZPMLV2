@@ -1,0 +1,30 @@
+{
+  "reviewTree": "c88fef1c47c9ddb72114fe8fe1df937c0c1fe7a2",
+  "base": "f7d29264d562e147e9feae5a4158c507611b392d",
+  "files": {
+    "scripts/diagnostic-retention.py": {
+      "blob": "de2422d85ea9edc2e796dc2d4e41e64d695185cd",
+      "sha256": "15e7b586a3600413c3ebcdc0efbeb0248a80d90bd830f448a44c39d76e8d1e7a"
+    },
+    "scripts/archive-diagnostic.py": {
+      "blob": "36ef1982d0786363612ff22c8945d28617769726",
+      "sha256": "19f26f22d1b9c84f8c35bf2b3ee9cb38871b8f100e7f56f16557e0fbda355c4e"
+    },
+    "scripts/systemd/ogz-diagnostic-retention.service": {
+      "blob": "37e992eb009fabacc85a09f7ff65addce19d7bbc",
+      "sha256": "13fcb98ae24d50913845e55771b161a91802c6ca974bc6f9a17ef1fae5ca0fb5"
+    },
+    "scripts/systemd/ogz-diagnostic-retention.timer": {
+      "blob": "ae220c3e73674f832f231b46ec1e6168bef961b4",
+      "sha256": "d37a5614ed3f92827c370913153bb9f2b5f5ed55169a97f1a163ca9b49174f52"
+    },
+    "config/settings.json": {
+      "blob": "5f05564a144265ba1d3804e1f56ba1fd3e171ce5",
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    "foundation/ConfigLoader.js": {
+      "blob": "60b90f738a99a70ac99ff905bc791de5cc3266da",
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Check the canonical OGZ diagnostic retention policy every ten seconds
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=10s
+AccuracySec=1s
+Unit=ogz-diagnostic-retention.service
+
+[Install]
+WantedBy=timers.target
