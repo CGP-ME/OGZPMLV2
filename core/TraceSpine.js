@@ -267,6 +267,47 @@ function subscribeTrace(listener) {
   };
 }
 
+// Failure details remain private; only this explicit contract goes to the dashboard.
+const AUTOPSY_PUBLIC_FAILURES = Object.freeze({
+  DECISION_AUTOPSY_WRITE_FAILED: 'decision_record_write_failed',
+  DECISION_AUTOPSY_FAILED: 'decision_record_processing_failed',
+});
+const AUTOPSY_PUBLIC_ERROR_CODES = new Set([
+  ...Object.keys(require('node:os').constants.errno),
+  'DECISION_AUTOPSY_PERSIST_FAILED', 'INVALID_AUTOPSY_RECORD',
+  'ERR_INVALID_ARG_TYPE', 'ERR_OUT_OF_RANGE',
+]);
+
+function customerTracePayload(payload) {
+  if (!Object.prototype.hasOwnProperty.call(AUTOPSY_PUBLIC_FAILURES, payload.event)) return payload;
+  const privateFields = payload.fields;
+  const errorCode = AUTOPSY_PUBLIC_ERROR_CODES.has(privateFields.errorCode)
+    ? privateFields.errorCode
+    : null;
+  const reason = AUTOPSY_PUBLIC_FAILURES[payload.event];
+  const publicFields = {
+    traceId: payload.traceId,
+    signalId: payload.signalId,
+    decisionId: payload.decisionId,
+    symbol: payload.symbol,
+    timeframe: payload.timeframe,
+    brokerId: payload.brokerId,
+    accountId: payload.accountId,
+    assetClass: payload.assetClass,
+    executionMode: payload.executionMode,
+    scopeKey: payload.scopeKey,
+    action: payload.action,
+    status: 'failed',
+    reason: errorCode === null ? reason + ': error code unavailable' : reason + ': ' + errorCode,
+    errorCode,
+    errorCodeAvailable: errorCode !== null,
+    privateDetailsOmitted: true,
+    persisted: payload.event === 'DECISION_AUTOPSY_WRITE_FAILED'
+      || errorCode === 'DECISION_AUTOPSY_PERSIST_FAILED' ? false : null,
+  };
+  return { ...payload, fields: publicFields };
+}
+
 function emitTraceEventToDashboard(ctx, event, fields, fieldsCoerced = false) {
   try {
     emitTraceEventToDashboardUnsafe(ctx, event, fields, fieldsCoerced);
@@ -303,7 +344,7 @@ function emitTraceEventToDashboardUnsafe(ctx, event, fields, fieldsCoerced = fal
     return;
   }
 
-  const payload = buildTraceEventPayload(ctx, event, fields, fieldsCoerced);
+  const payload = customerTracePayload(buildTraceEventPayload(ctx, event, fields, fieldsCoerced));
 
   try {
     ws.send(JSON.stringify(payload));

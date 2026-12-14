@@ -36,7 +36,7 @@ function writeAutopsy(record) {
     return { success: true, persisted: false, skipped: true, reason: 'disabled' };
   }
   if (!record || typeof record !== 'object') {
-    return { success: false, persisted: false, skipped: false, reason: 'invalid_record' };
+    return { success: false, persisted: false, skipped: false, reason: 'invalid_record', errorCode: 'INVALID_AUTOPSY_RECORD' };
   }
   const cloned = safeJsonClone(record) || {};
   const originalSymbol = cloned.originalSymbol || record.originalSymbol || record.symbol || null;
@@ -69,6 +69,7 @@ function writeAutopsy(record) {
         persisted: false,
         skipped: false,
         reason: fallbackError.message,
+        errorCode: typeof fallbackError.code === 'string' ? fallbackError.code : null,
       };
     }
   }

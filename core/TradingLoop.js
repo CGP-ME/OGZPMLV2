@@ -653,7 +653,7 @@ class TradingLoop {
         timeframe: record.timeframe,
         persisted: autopsyWrite.persisted === true,
         skipped: autopsyWrite.skipped === true,
-        skipWriteReason: autopsyWrite.reason || null,
+        skipWriteReason: autopsyWrite.skipped === true ? autopsyWrite.reason : null,
         status: record.status,
         action: record.decision.action,
         skipReason: record.skipReason,
@@ -672,6 +672,7 @@ class TradingLoop {
           action: record.decision.action,
           skipReason: record.skipReason,
           reason: autopsyWrite.reason || 'primary and fallback writes failed',
+          errorCode: autopsyWrite.errorCode ?? null,
         });
         const persistError = new Error('[DecisionAutopsyLogger] failed to persist decision autopsy after primary and fallback writes');
         persistError.code = 'DECISION_AUTOPSY_PERSIST_FAILED';
@@ -686,6 +687,7 @@ class TradingLoop {
         traceId,
         symbol,
         reason: error.message,
+        errorCode: typeof error.code === 'string' ? error.code : null,
       });
       if (error.code === 'DECISION_AUTOPSY_PERSIST_FAILED') {
         throw error;
