@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-14T20:34:36.942233+00:00",
+  "source": "scripts/systemd/pm2-linuxuser.service.d/10-preserve-stop-intent.conf",
+  "installed": "/etc/systemd/system/pm2-linuxuser.service.d/10-preserve-stop-intent.conf",
+  "sha256": "f87297a80ee6072389d0277262e0044d5014d765debaf9566fe868dc410ecf80",
+  "unit": {
+    "DropInPaths": "/etc/systemd/system/pm2-linuxuser.service.d/10-preserve-stop-intent.conf",
+    "ActiveEnterTimestamp": "Sun 2026-12-13 06:26:21 UTC",
+    "Restart": "on-failure",
+    "TimeoutStopUSec": "1min 30s",
+    "MainPID": "3002727",
+    "KillMode": "mixed",
+    "KillSignal": "15"
+  },
+  "exec_stop_dbus": "a(sasbttttuii) 0",
+  "apps": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "started_ms": 1797143181477,
+      "restarts": 0
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "started_ms": 1797143181487,
+      "restarts": 0
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "started_ms": 1797143181507,
+      "restarts": 0
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3002742,
+      "status": "online",
+      "started_ms": 1797143181508,
+      "restarts": 0
+    }
+  ],
+  "no_app_or_daemon_restart": true,
+  "baseline": "Source identity and pre-install process receipt ff8f49: daemon 3002727 and four app PIDs/start timestamps remain identical.",
+  "scope": "Reviewed drop-in installed and systemd configuration reloaded. Loaded-configuration evidence; no production service restart rehearsal.",
+  "receipt_setup_correction": "Install/reload succeeded on the first attempt. Two receipt attempts then failed on KeyError: ExecStop, because systemctl omits the empty command array even with --all. Direct D-Bus property inspection now establishes its typed zero-length array. No second install/reload or app action occurred."
+}

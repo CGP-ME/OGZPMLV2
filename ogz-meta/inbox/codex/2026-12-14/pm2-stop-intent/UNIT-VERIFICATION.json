@@ -1,0 +1,22 @@
+{
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "scope": "Installed systemd parser, representative disposable unit plus exact proposed drop-in; no service started.",
+  "candidate_sha256": "f87297a80ee6072389d0277262e0044d5014d765debaf9566fe868dc410ecf80",
+  "preliminary_attempts": [
+    {
+      "outcome": "launcher rejected unsupported explicit fixture location/suffix",
+      "executed": false
+    },
+    {
+      "outcome": "staged .conf excluded by launcher source suffix filter; verification did not reach systemd",
+      "executed": true
+    },
+    {
+      "outcome": "launcher rejected .conf fixture suffix",
+      "executed": false
+    }
+  ],
+  "resolution": "Exact proposed text and its SHA-256 are carried in the permitted JSON fixture. Isolation implementation and policy unchanged."
+}

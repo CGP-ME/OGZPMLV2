@@ -556,6 +556,13 @@ subsequent entries identify their own dated verification and activation evidence
 
 ### OBS-022 — Did my control reach the intended owner and actually take effect?
 
+- **December 14 operator-stop evidence:** [PM2 stop-intent repair](../../2026-12-14/pm2-stop-intent/README.md)
+  traces systemd -> daemon snapshot -> resurrect/prepare. Installed-PM2 isolated
+  behavior preserves deliberate stops and ordinary app-crash recovery; the loaded
+  host drop-in is verified without restarting apps. Inspect the unit's effective
+  settings, the saved app status and actual PM2 process state separately. This
+  engineering surface is not a customer UI or protection against failed snapshot
+  writes, power loss or independent start commands.
 - **Answer available:** Settings and fixed-stop source paths expose request/owner,
   revision, persistence and effect receipts. A socket send alone does not answer
   this question; the inspected pause/resume palette path is dropped by the relay,

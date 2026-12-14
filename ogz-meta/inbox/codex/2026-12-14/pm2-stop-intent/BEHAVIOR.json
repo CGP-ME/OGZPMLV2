@@ -1,0 +1,149 @@
+{
+  "pm2Version": "7.0.3",
+  "scenarios": [
+    {
+      "name": "baseline",
+      "stopMethod": "cli-kill",
+      "initialSaved": [
+        {
+          "name": "operator-stopped",
+          "status": "online"
+        },
+        {
+          "name": "running-peer",
+          "status": "online"
+        }
+      ],
+      "before": [
+        {
+          "name": "operator-stopped",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 50,
+          "status": "online",
+          "restarts": 0
+        }
+      ],
+      "savedAfterShutdown": [
+        {
+          "name": "operator-stopped",
+          "status": "online"
+        },
+        {
+          "name": "running-peer",
+          "status": "online"
+        }
+      ],
+      "restored": [
+        {
+          "name": "operator-stopped",
+          "pid": 109,
+          "status": "online",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 110,
+          "status": "online",
+          "restarts": 0
+        }
+      ]
+    },
+    {
+      "name": "candidate",
+      "stopMethod": "daemon-sigterm",
+      "initialSaved": [
+        {
+          "name": "operator-stopped",
+          "status": "online"
+        },
+        {
+          "name": "running-peer",
+          "status": "online"
+        }
+      ],
+      "before": [
+        {
+          "name": "operator-stopped",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 186,
+          "status": "online",
+          "restarts": 0
+        }
+      ],
+      "savedAfterShutdown": [
+        {
+          "name": "operator-stopped",
+          "status": "stopped"
+        },
+        {
+          "name": "running-peer",
+          "status": "online"
+        }
+      ],
+      "restored": [
+        {
+          "name": "operator-stopped",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 238,
+          "status": "online",
+          "restarts": 0
+        }
+      ],
+      "crashRecovery": [
+        {
+          "name": "operator-stopped",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 262,
+          "status": "online",
+          "restarts": 1
+        }
+      ],
+      "allStoppedSaved": [
+        {
+          "name": "operator-stopped",
+          "status": "stopped"
+        },
+        {
+          "name": "running-peer",
+          "status": "stopped"
+        }
+      ],
+      "allStoppedRestored": [
+        {
+          "name": "operator-stopped",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 0
+        },
+        {
+          "name": "running-peer",
+          "pid": 0,
+          "status": "stopped",
+          "restarts": 1
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "scope": "Installed PM2 with disposable quiet apps and separate PM2 homes inside mandatory isolation. No production daemon, bot, credentials, journals or logs mounted."
+}

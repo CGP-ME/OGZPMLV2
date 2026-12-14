@@ -1,0 +1,5 @@
+{
+  "source": "scripts/systemd/pm2-linuxuser.service.d/10-preserve-stop-intent.conf",
+  "sha256": "f87297a80ee6072389d0277262e0044d5014d765debaf9566fe868dc410ecf80",
+  "dropin": "[Service]\n# Let PM2 save its current process states before stopping its children.\n# The generated `pm2 kill` ExecStop deletes the list before daemon shutdown.\nExecStop=\nKillMode=mixed\nKillSignal=SIGTERM\n"
+}

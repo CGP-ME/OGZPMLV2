@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-14T20:21:50.883539+00:00",
+  "head": "f6e0b8bd9bd599f409919c1d6b3594f73aa3525b",
+  "branch": "codex/archive-legacy-env",
+  "source_sha256": {
+    "/etc/systemd/system/pm2-linuxuser.service": "77395cc48936ba5884adff727771ffa2e2684125644c99d5f41b9f666cf32fcd",
+    "/usr/local/lib/node_modules/pm2/lib/Daemon.js": "c4e27c6a2b0f380c9846e298b7a1ef4c745c8f33f00bbd61d9a10eee19ee2fb9",
+    "/usr/local/lib/node_modules/pm2/lib/God.js": "f598e5113890418827e31dd52fc3538e8f19287fad212cafd9388b0216fe500d",
+    "/usr/local/lib/node_modules/pm2/lib/God/ActionMethods.js": "4fc5442ff948a0e61d147629e8ff584de417b7fa6ba013791c7ada706ba2f96e",
+    "/usr/local/lib/node_modules/pm2/lib/API.js": "2a9153c1d61c1dab0471a01044fe1154db4d7425d447314470c3312a16435cf7",
+    "/usr/local/lib/node_modules/pm2/lib/API/Startup.js": "b6cd94841ac0648d1f8755beb3e5ff7ed95ef10963852d727eb4d3791a73dab4",
+    "scripts/systemd/pm2-linuxuser.service.d/10-preserve-stop-intent.conf": "f87297a80ee6072389d0277262e0044d5014d765debaf9566fe868dc410ecf80",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "ogz-meta/inbox/codex/2026-12-14/pm2-stop-intent/fixtures/pm2-stop-intent.cjs": "5175b044848400f2d024b950a9f7ff6777eaece64ce849887fc4781745c567f0",
+    "ogz-meta/inbox/codex/2026-12-14/pm2-stop-intent/fixtures/verify-unit.py": "f68b5198e41fe22e8a9bae8906e3201aececef3d264a659f776a79ec70894268",
+    "ogz-meta/inbox/codex/2026-12-14/pm2-stop-intent/fixtures/unit-input.json": "55b6a1720db916f252c3890dd8219a03e5ae06de12fae277ac1c882d9f67d3ae"
+  },
+  "inherited_technical_matches": {
+    "config/settings.json": true,
+    "core/OrderExecutor.js": true,
+    "core/StateManager.js": true,
+    "foundation/ConfigLoader.js": true,
+    "ogzprime-ssl-server.js": true,
+    "test/mercury-astra-challenger.test.js": true,
+    "test/session-router-fail-safe.test.js": true,
+    "test/trade-replay-capture-contract.test.js": true,
+    "trai_brain/mercury-bridge/react-loop.js": true
+  },
+  "production_service": [
+    "ActiveEnterTimestamp=Sun 2026-12-13 06:26:21 UTC",
+    "MainPID=3002727"
+  ],
+  "review_base": "f6e0b8bd9bd599f409919c1d6b3594f73aa3525b",
+  "review_tree": "a76a6660fc24c501eb41a271ee286e1af674f2a4"
+}
