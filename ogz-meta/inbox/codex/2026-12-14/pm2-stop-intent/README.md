@@ -22,8 +22,8 @@ systemd stop timeout and final process-group cleanup remain in effect. The
 describes the main-process-first behavior of `mixed`.
 
 This fixes the shutdown producer rather than adding a bot wrapper, a second
-supervisor or a late restart veto. The separate package-maintenance restart
-decision is a distinct change and has its own receipt.
+supervisor or a late restart veto. The separate [package-maintenance restart
+decision](MAINTENANCE.md) is a distinct change and has its own receipt.
 
 ## What actually ran
 

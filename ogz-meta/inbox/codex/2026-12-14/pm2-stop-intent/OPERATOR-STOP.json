@@ -1,0 +1,175 @@
+{
+  "utc": "2026-12-14T20:38:50.683479+00:00",
+  "authorization": "Restore Trey\u2019s explicit deliberate bot stop after the unrequested unattended-maintenance resurrection; no new start or flatten instruction.",
+  "before": {
+    "apps": [
+      {
+        "name": "ogz-supervisor",
+        "pid": 3002739,
+        "status": "online",
+        "started_ms": 1797143181477,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-websocket",
+        "pid": 3002740,
+        "status": "online",
+        "started_ms": 1797143181487,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-stripe",
+        "pid": 3002741,
+        "status": "online",
+        "started_ms": 1797143181507,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-prime-v2",
+        "pid": 3002742,
+        "status": "online",
+        "started_ms": 1797143181508,
+        "restarts": 0
+      }
+    ],
+    "saved_main": {
+      "name": "dump.pm2",
+      "sha256": "bf8840e1c29cc51904fc60973e9bcfb5dcbc23f367651d60234f3a94cecaad3c",
+      "mtime_utc": "2026-11-10T02:55:53.394023+00:00",
+      "apps": [
+        {
+          "name": "ogz-supervisor",
+          "status": "online"
+        },
+        {
+          "name": "ogz-websocket",
+          "status": "online"
+        },
+        {
+          "name": "ogz-stripe",
+          "status": "online"
+        },
+        {
+          "name": "ogz-prime-v2",
+          "status": "online"
+        }
+      ]
+    },
+    "paper_state": {
+      "path": "data/state-paper.json",
+      "sha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+      "active_positions": 2,
+      "position_identity_quantity_sha256": "7a540fe42abe658530f5e7fb01820605f91f04a5c28d129c554bf67b64d21108",
+      "execution_modes": [
+        "paper"
+      ],
+      "execution_routes": [
+        "simulated"
+      ]
+    }
+  },
+  "after": {
+    "apps": [
+      {
+        "name": "ogz-supervisor",
+        "pid": 3002739,
+        "status": "online",
+        "started_ms": 1797143181477,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-websocket",
+        "pid": 3002740,
+        "status": "online",
+        "started_ms": 1797143181487,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-stripe",
+        "pid": 3002741,
+        "status": "online",
+        "started_ms": 1797143181507,
+        "restarts": 0
+      },
+      {
+        "name": "ogz-prime-v2",
+        "pid": 0,
+        "status": "stopped",
+        "started_ms": 1797143181508,
+        "restarts": 0
+      }
+    ],
+    "saved_main": {
+      "name": "dump.pm2",
+      "sha256": "c88d7c5ed9eea38634c62ffab9e6dc0e874db8144fad0c2c9bd92ff1ff25dcb5",
+      "mtime_utc": "2026-12-14T20:38:50.164470+00:00",
+      "apps": [
+        {
+          "name": "ogz-supervisor",
+          "status": "online"
+        },
+        {
+          "name": "ogz-websocket",
+          "status": "online"
+        },
+        {
+          "name": "ogz-stripe",
+          "status": "online"
+        },
+        {
+          "name": "ogz-prime-v2",
+          "status": "stopped"
+        }
+      ]
+    },
+    "saved_backup": {
+      "name": "dump.pm2.bak",
+      "sha256": "2beddd550a1fa2993bf735633f94da0f2cd002f3a90f410bc7dfa163e571e738",
+      "mtime_utc": "2026-12-14T20:38:50.164470+00:00",
+      "apps": [
+        {
+          "name": "ogz-supervisor",
+          "status": "online"
+        },
+        {
+          "name": "ogz-websocket",
+          "status": "online"
+        },
+        {
+          "name": "ogz-stripe",
+          "status": "online"
+        },
+        {
+          "name": "ogz-prime-v2",
+          "status": "stopped"
+        }
+      ]
+    },
+    "paper_state": {
+      "path": "data/state-paper.json",
+      "sha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+      "active_positions": 2,
+      "position_identity_quantity_sha256": "7a540fe42abe658530f5e7fb01820605f91f04a5c28d129c554bf67b64d21108",
+      "execution_modes": [
+        "paper"
+      ],
+      "execution_routes": [
+        "simulated"
+      ]
+    }
+  },
+  "second_save": true,
+  "second_save_reason": "The first native save backs up the older online list. A second native save makes the backup agree with the verified stopped main list, because PM2 can read that backup during resurrect.",
+  "shutdown_lines": [
+    "[SHUTDOWN] Complete | exitCode=0 completed=pipeline_snapshot_stop,timer_tradingInterval,timer_livenessCheckInterval,timer_heartbeatInterval,timer_dataWatchdogInterval,timer_botStateInterval,dashboard_depth_coalescer,trace_notifier_unsubscribe,session_router_stop,runtime_operations,native_history_persistence,legacy_market_socket,broker_disconnect_kraken,broker_disconnect_alpaca,dashboard_service,strategy_ema_crossover,strategy_ma_dynamic_sr,strategy_liquidity_sweep,strategy_trai_core,strategy_risk_manager,state_persistence,pattern_persistence,journal_persistence,singleton_lock failures=none"
+  ],
+  "log_offsets_before": {
+    "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log": 49888154242,
+    "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log": 360206653
+  },
+  "log_bytes_after": {
+    "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log": 49888158662,
+    "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log": 360206728
+  },
+  "scope": "Only ogz-prime-v2 stopped. Other app PIDs/start times unchanged. Saved main and backup contain stopped bot, online peers. Saved paper positions retained; no broker flatten, deletion or live service restart."
+}

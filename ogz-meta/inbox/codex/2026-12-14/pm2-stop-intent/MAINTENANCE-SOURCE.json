@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-14T20:37:28.528620+00:00",
+  "base": "7a9d668db703416290f67d108ff78ee24e9eb640",
+  "candidate_tree": "6eb0a2592a63a1b4a3f3eb671143496e669e8b16",
+  "sha256": {
+    "scripts/needrestart/ogzprime-pm2.conf": "8daf14968febe491c8cfbc305d6ac94cbec35270e191b828d9daa2df7d25e8db",
+    "/usr/sbin/needrestart": "435b429bd1751a90d2eb8b23d26f6d467f763dfcfd39969aa0b521c5a3a51782",
+    "/etc/needrestart/needrestart.conf": "2e59d16530d30f36f4d06874ae5d37c4d52580b69d431be52c14d891477958b8",
+    "/etc/apt/apt.conf.d/99needrestart": "d453d945957bf2fb33a26cb74eacd38244291919715a1bb1d6179d0290c95c52",
+    "/usr/lib/needrestart/apt-pinvoke": "6aa701a3d8766035b515a40cc06dda73434108fa0adfc1eb82f4adf1fa6c1f94",
+    "ogz-meta/inbox/codex/2026-12-14/pm2-stop-intent/fixtures/verify-maintenance.py": "34240699968ad8b5ea3cc30ec84803f0435359c0da04f16f22f035ed8360c30a",
+    "ogz-meta/inbox/codex/2026-12-14/pm2-stop-intent/fixtures/maintenance-input.json": "75392356fc70cdab30e123c109f5320c9e758d6efb035e1884f21f670e991573"
+  },
+  "dropins_before": []
+}

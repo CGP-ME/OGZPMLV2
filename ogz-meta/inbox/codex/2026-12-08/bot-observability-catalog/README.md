@@ -556,6 +556,12 @@ subsequent entries identify their own dated verification and activation evidence
 
 ### OBS-022 — Did my control reach the intended owner and actually take effect?
 
+- **December 14 restart-authority follow-through:** [Maintenance and stop receipts](../../2026-12-14/pm2-stop-intent/MAINTENANCE.md)
+  show the exact needrestart exclusion installed, the bot deliberately stopped,
+  both PM2 saved lists agreeing with that stop, and the other three services
+  retaining their process identities. The native shutdown reported no cleanup
+  failures and two simulated paper positions remained saved. Deferred package
+  restarts still require operator maintenance; no actual host restart was rehearsed.
 - **December 14 operator-stop evidence:** [PM2 stop-intent repair](../../2026-12-14/pm2-stop-intent/README.md)
   traces systemd -> daemon snapshot -> resurrect/prepare. Installed-PM2 isolated
   behavior preserves deliberate stops and ordinary app-crash recovery; the loaded

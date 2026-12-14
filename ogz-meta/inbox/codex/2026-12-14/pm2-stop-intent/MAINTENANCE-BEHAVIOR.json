@@ -1,0 +1,23 @@
+{
+  "before": {
+    "selected": [
+      "pm2-another-user.service",
+      "pm2-linuxuser.service",
+      "redis-server.service"
+    ],
+    "deferred": []
+  },
+  "after": {
+    "selected": [
+      "pm2-another-user.service",
+      "redis-server.service"
+    ],
+    "deferred": [
+      "pm2-linuxuser.service"
+    ]
+  },
+  "installed_source_sha256": "435b429bd1751a90d2eb8b23d26f6d467f763dfcfd39969aa0b521c5a3a51782",
+  "selection_sha256": "6125316fb0ff4043df58b4da00e2384c3493ab8f41e8b03c1c9fff6494297336",
+  "candidate_sha256": "8daf14968febe491c8cfbc305d6ac94cbec35270e191b828d9daa2df7d25e8db",
+  "scope": "Actual installed needrestart selection block and current public base config, with synthetic service candidates/cgroup/refusal inputs. No package operations or service control executed."
+}
