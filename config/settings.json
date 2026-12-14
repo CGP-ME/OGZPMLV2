@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 24,
+  "revision": 25,
+  "observability": {
+    "evalTraceEnabled": false
+  },
   "confidence": {
     "minStrategyConfidence": 0.35,
     "candlePatternMinConfidence": 0.7

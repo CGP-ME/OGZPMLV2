@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 15,
+  "revision": 16,
   "confidenceSizing": {
     "minMultiplier": 0.5,
     "maxMultiplier": 2.5,
@@ -859,7 +859,6 @@
     "sentryTracesSampleRate": 0.1
   },
   "observability": {
-    "evalTraceEnabled": true,
     "evalTraceBacktest": false,
     "traceEventMaxBufferedBytes": 1048576,
     "strategyDiagnostics": false,

@@ -1,0 +1,3 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{"candidateTree":"99b1a4d9f94625a471bf4fce68e9c9e33b402ff4"}
+{"status":"verified","source":"config:settings.json:observability.evalTraceEnabled","customerField":"Developer console trace detail","initialConsole":false,"afterHotEdit":true,"noInternalsDuplicate":true,"actualRunnerGetter":true,"configurationReceipt":{"fingerprint":"9b5838366350859aee04f111de05414e581780984dd22b22b3faa98202e4a867","role":"bot","settings":26,"internals":16,"settingsHash":"e8adec51f228d7540431d17b59686b0e11f5e59682758e6f2ef801bb551ae119","internalsHash":"419119a28de4614c544d131c3f3da5c5f21f5ec79591f83fff121141d0014363"}}

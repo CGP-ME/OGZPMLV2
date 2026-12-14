@@ -337,3 +337,7 @@ research does not authorize moving them into a new configuration owner.
 No provisional value has been replaced by this change. Add dated, owner-specific
 old -> new entries here with the evidence and delivery/activation status when that
 actually happens; retain the initial snapshot above as history.
+
+## 2026-12-14 — Developer console detail control
+
+`config/settings.json:observability.evalTraceEnabled = false` now owns optional detailed console trace output. The existing customer settings panel exposes **Developer console trace detail** as a boolean; acknowledged changes reach the next trace event through the current snapshot getter. Structured subscribers/dashboard delivery do not depend on this value. This is an operational storage choice, not a trading calibration or universal logging switch. Exact-source isolated save/getter verification and independent review are retained in [logging-delivery](../../2026-12-14/logging-delivery/CONSOLE-SETTING-REVIEW.md). Bot stopped; no runtime application claimed. Earlier internal `true` owner is removed, not silently shadowed.

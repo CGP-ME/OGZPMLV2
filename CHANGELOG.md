@@ -1,3 +1,10 @@
+## 2026-12-14 — Make developer console trace detail a canonical customer setting
+
+- **Problem/change:** The detailed trace switch was internal-only and copied at boot. Move its sole owner to `config/settings.json:observability.evalTraceEnabled=false`, expose the boolean through the existing customer settings panel, and read the current acknowledged snapshot through the runner getter. Structured customer delivery and subscribers remain independent. No trading rules changed.
+- **Verification:** Mandatory-isolation fixture loads the actual ConfigLoader, saves through its real revision/hash-checked writer and executes the exact runner getter. A second run replaces all four relevant disposable files with pinned tree `99b1a4d9f94625a471bf4fce68e9c9e33b402ff4`, proving initial false, canonical ownership, editable field, persisted true and immediate getter true without an internals duplicate. [Receipt](ogz-meta/inbox/codex/2026-12-14/logging-delivery/console-setting-pinned.log). Source bundle is reconstructible from that tree's four file blobs; it contains no runtime state.
+- **Independent review:** Aligned Astra inspected that exact tree against `7fc9d72ebd57ec3c577d481059fc69af80ca42d7`; no new actionable defect. [Complete review](ogz-meta/inbox/codex/2026-12-14/logging-delivery/CONSOLE-SETTING-REVIEW.md). Mercury absent under Trey's exception.
+- **Limits/activation:** This is not a universal console switch, a disk quota or proof of browser/runtime activation. Storage failure rejects a save; lost acknowledgment remains unknown in the UI. Existing empty-context emitters and the separately queued autopsy correction are not cleared here. The bot remains deliberately stopped; the new boot setting is not claimed active. Inherited settings/ConfigLoader edits were excluded from this commit.
+
 ## 2026-12-14 — Publish truthful customer-safe decision-record failures
 
 - **Problem:** Raw filesystem errors escaped through both autopsy failure events and the earlier ordinary event's skip reason. A customer failure frame could expose private host details instead of a bounded reason.

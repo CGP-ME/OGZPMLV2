@@ -1210,7 +1210,10 @@ function buildConfig() {
       ...internal('monitoring'),
       sentryDsn: credential('monitoring.sentryDsn', 'SENTRY_DSN'),
     },
-    observability: internal('observability'),
+    observability: {
+      ...internal('observability'),
+      evalTraceEnabled: setting('observability.evalTraceEnabled'),
+    },
     dataFeed: internal('dataFeed'),
     confidence: {
       ...setting('confidence'),
@@ -2667,6 +2670,10 @@ const ENTRY_CONFIRMATION_FIELDS = {
 // This is the delivered hot-edit surface, not a list of every declared setting.
 // Add fields only with their producer/consumer connection in the same change.
 const EDITABLE_SETTINGS = deepFreeze({
+  'observability.evalTraceEnabled': {
+    type: 'boolean', unit: 'boolean', label: 'Developer console trace detail',
+    effect: 'next_trace_event_customer_audit_unchanged',
+  },
   'strategyBehavior.regimeBoostMinConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Regime boost minimum confidence', effect: 'next_strategy_evaluation' },
   'orchestrator.minCandlesSmartMoneySweep': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep wrapper minimum candles', effect: 'next_strategy_evaluation' },
   'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },

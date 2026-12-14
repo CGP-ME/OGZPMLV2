@@ -629,3 +629,8 @@ found no introduced defect and identified a separate existing StateManager empty
 context producer gap. Transport remains best effort; no live paper or actual browser
 acceptance is claimed. The bot is deliberately stopped. Required financial records
 remain under their existing owners; this is not a retention or complete audit claim.
+
+## 2026-12-14 — Optional developer trace detail under customer control
+
+Operator question: can I reduce console detail without losing structured trace delivery?
+Canonical owner: `config/settings.json:observability.evalTraceEnabled=false`; existing settings panel labels it **Developer console trace detail**. ConfigLoader save acknowledgment replaces the runtime snapshot; the runner getter feeds TraceSpine on the next event. No internals duplicate remains. [Pinned isolated save/getter receipt](../../2026-12-14/logging-delivery/console-setting-pinned.log) and [independent source review](../../2026-12-14/logging-delivery/CONSOLE-SETTING-REVIEW.md) establish this mechanism. Actual browser and stopped-bot activation remain unproved. Other console statements, empty-context producers and socket delivery limitations remain outside this flag.

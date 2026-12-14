@@ -1273,7 +1273,7 @@ class OGZPrimeV14Bot {
       assetClass: resolvedConfig.config.execution.assetClass,
       executionMode: enableBacktestMode ? 'backtest' : (enableLiveTrading ? 'live' : 'paper'),
       timeframe: this.candleTimeframe,
-      evalTraceEnabled: resolvedConfig.config.observability.evalTraceEnabled,
+      get evalTraceEnabled() { return resolvedConfig.config.observability.evalTraceEnabled; },
       evalTraceBacktest: resolvedConfig.config.observability.evalTraceBacktest,
       traceEventMaxBufferedBytes: resolvedConfig.config.observability.traceEventMaxBufferedBytes,
       dataFeed: resolvedConfig.config.dataFeed,
