@@ -302,6 +302,7 @@ function customerTracePayload(payload) {
     errorCode,
     errorCodeAvailable: errorCode !== null,
     privateDetailsOmitted: true,
+    protectiveExitNotBlocked: privateFields.protectiveExitNotBlocked === true,
     persisted: payload.event === 'DECISION_AUTOPSY_WRITE_FAILED'
       || errorCode === 'DECISION_AUTOPSY_PERSIST_FAILED' ? false : null,
   };

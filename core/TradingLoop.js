@@ -664,16 +664,23 @@ class TradingLoop {
         failedRiskGateCount: failedRiskGates.length,
       });
       if (autopsyWrite.success !== true) {
+        const effect = positionEffectFromAction(decision.action);
+        const protectiveExitNotBlocked = effect === 'close_long' || effect === 'close_short';
         emitTrace(this.ctx, 'DECISION_AUTOPSY_WRITE_FAILED', {
           traceId,
           symbol,
+          timeframe: record.timeframe,
           source,
           status: record.status,
           action: record.decision.action,
           skipReason: record.skipReason,
           reason: autopsyWrite.reason || 'primary and fallback writes failed',
           errorCode: autopsyWrite.errorCode ?? null,
+          protectiveExitNotBlocked,
         });
+        // Required accounting remains owned by execution/state. A diagnostic
+        // write cannot veto protection of an existing position.
+        if (protectiveExitNotBlocked) return autopsyWrite;
         const persistError = new Error('[DecisionAutopsyLogger] failed to persist decision autopsy after primary and fallback writes');
         persistError.code = 'DECISION_AUTOPSY_PERSIST_FAILED';
         throw persistError;
@@ -686,6 +693,7 @@ class TradingLoop {
       emitTrace(this.ctx, 'DECISION_AUTOPSY_FAILED', {
         traceId,
         symbol,
+        timeframe,
         reason: error.message,
         errorCode: typeof error.code === 'string' ? error.code : null,
       });
@@ -1773,7 +1781,7 @@ class TradingLoop {
       skipReason: decision.action === 'HOLD'
         ? (decision.blockReason || (finalDirection === 'hold' ? 'hold_direction' : (confidence < minConfidence ? 'below_min_confidence' : 'not_entry_candidate')))
         : null,
-      timeframe: analysisTimeframe,
+      timeframe: selectedExitContext === null ? analysisTimeframe : selectedExitContext.exitTimeframe,
     });
 
     // ─── STORE STATE ───

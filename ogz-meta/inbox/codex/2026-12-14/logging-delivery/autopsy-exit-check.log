@@ -1,0 +1,13 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[DecisionAutopsyLogger] write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/output/ledger'
+[DecisionAutopsyLogger] fallback write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/fallback'
+[DecisionAutopsyLogger] write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/output/ledger'
+[DecisionAutopsyLogger] fallback write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/fallback'
+[DecisionAutopsyLogger] write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/output/ledger'
+[DecisionAutopsyLogger] fallback write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/fallback'
+[DecisionAutopsyLogger] write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/output/ledger'
+[DecisionAutopsyLogger] fallback write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/fallback'
+[DecisionAutopsyLogger] write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/output/ledger'
+[DecisionAutopsyLogger] fallback write failed: ENOTDIR: not a directory, mkdir '/opt/ogzprime/OGZPMLV2/autopsy-exit-fixture/blocked/fallback'
+[DecisionAutopsyLogger] autopsy persist failed: [DecisionAutopsyLogger] failed to persist decision autopsy after primary and fallback writes
+{"status":"verified","protectiveExitHandoffs":4,"normalAndConsistencyLongAndShort":true,"actualFilesystemFailure":"ENOTDIR","entryPersistenceRefusalPreserved":true,"allFailureFramesKeepOperationTimeframe":true,"noBrokerOrRuntimeTouched":true}
