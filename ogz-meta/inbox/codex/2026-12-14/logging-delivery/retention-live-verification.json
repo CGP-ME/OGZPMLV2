@@ -1,0 +1,198 @@
+{
+  "utc": "2026-12-14T22:18:16.841823+00:00",
+  "sourceCommit": "4c146819468e3823636a2986faee442d6748e542",
+  "installedUnitMatchesCommittedSource": true,
+  "service": [
+    "ActiveState=inactive",
+    "SubState=dead",
+    "Result=success",
+    "ExecMainStartTimestamp=Mon 2026-12-14 22:18:14 UTC",
+    "ExecMainStatus=0"
+  ],
+  "timer": [
+    "ActiveState=active",
+    "UnitFileState=enabled",
+    "NextElapseUSecMonotonic=2month 2w 3d 18h 43min 37.443341s",
+    "LastTriggerUSec=Mon 2026-12-14 22:18:14 UTC"
+  ],
+  "status": {
+    "status": "ok",
+    "utc": "2026-12-14T22:18:14.420689+00:00",
+    "policy": {
+      "maxBytes": 268435456,
+      "maxAgeDays": 7,
+      "fullPolicy": "expire_old_diagnostics"
+    },
+    "configuration": {
+      "settingsRevision": 26,
+      "internalsRevision": 16,
+      "settingsFileSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "owner": "config/settings.json:observability.diagnostics"
+    },
+    "measurementComplete": true,
+    "unmeasuredFiles": [],
+    "absentFiles": [],
+    "consoleBytesBefore": 268434584,
+    "consoleBytesAfter": 268434584,
+    "overTargetBytes": 0,
+    "maintainedFilesBytesBefore": 268434584,
+    "maintainedFilesBytesAfter": 268434584,
+    "retiredThisCheckBytes": 0,
+    "retiredThisCheck": [],
+    "errors": [],
+    "limit": "periodic cleanup target; growth between checks and a final filesystem block per file can exceed target",
+    "ageLimit": "observed prefix age; checkpoint coalescing adds up to one minute plus scheduler delay; partial eligible blocks are retained until the whole block qualifies",
+    "protected": "all files outside the eight named PM2 stdout/stderr paths; no trading authority",
+    "archiveRequiredForRoutineExpiry": false
+  },
+  "dailyExpiry": {
+    "dateUtc": "2026-12-14",
+    "files": {
+      "ogz-websocket-out.log:64770:4708956": {
+        "file": "ogz-websocket-out.log",
+        "identity": [
+          64770,
+          4708956
+        ],
+        "from": 0,
+        "to": 431542272,
+        "operations": 1,
+        "firstUtc": "2026-12-14T22:17:52.709516+00:00",
+        "lastUtc": "2026-12-14T22:17:52.709516+00:00",
+        "policyTotals": {
+          "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5": {
+            "policy": {
+              "maxBytes": 268435456,
+              "maxAgeDays": 7,
+              "fullPolicy": "expire_old_diagnostics"
+            },
+            "settingsRevision": 26,
+            "reasonBytes": {
+              "age": 0,
+              "size": 431542272
+            },
+            "operations": 1
+          }
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "file": "ogz-prime-v2-out.log",
+      "identityUnchanged": true,
+      "bytesBefore": 966,
+      "bytesAfter": 966,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 966,
+      "previousTailSha256": "5968798e65c9646d49636b8299cce171da8cc7bb0dfe24418e0231e3ad89a838",
+      "actualTailSha256": "5968798e65c9646d49636b8299cce171da8cc7bb0dfe24418e0231e3ad89a838",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-prime-v2-error.log",
+      "identityUnchanged": true,
+      "bytesBefore": 392,
+      "bytesAfter": 392,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 392,
+      "previousTailSha256": "87297d0bf49a7d9fcd20bba492f4e0dc3d5b1723b2fad3f1c2b4508d60c4ac62",
+      "actualTailSha256": "87297d0bf49a7d9fcd20bba492f4e0dc3d5b1723b2fad3f1c2b4508d60c4ac62",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-supervisor-out.log",
+      "identityUnchanged": true,
+      "bytesBefore": 468608,
+      "bytesAfter": 471150,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 65536,
+      "previousTailSha256": "0f09f65e4f7ae9400f9948321b4959ddb9757428ee4c82ff4a7eed6fdb96bfe7",
+      "actualTailSha256": "0f09f65e4f7ae9400f9948321b4959ddb9757428ee4c82ff4a7eed6fdb96bfe7",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-supervisor-error.log",
+      "identityUnchanged": true,
+      "bytesBefore": 105531,
+      "bytesAfter": 105531,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 65536,
+      "previousTailSha256": "5bc48965eda7ac69a47f548bbf6978eb74eb3f26314042db3347c8ec1651e7ee",
+      "actualTailSha256": "5bc48965eda7ac69a47f548bbf6978eb74eb3f26314042db3347c8ec1651e7ee",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-websocket-out.log",
+      "identityUnchanged": true,
+      "bytesBefore": 698635930,
+      "bytesAfter": 267097327,
+      "releasedByRetentionBytes": 431542272,
+      "retainedPreviousTailBytes": 65536,
+      "previousTailSha256": "0d853ee16582c4e86483ed1558e22998501517662a4c14af6eaafe817e5d37ea",
+      "actualTailSha256": "0d853ee16582c4e86483ed1558e22998501517662a4c14af6eaafe817e5d37ea",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-websocket-error.log",
+      "identityUnchanged": true,
+      "bytesBefore": 756227,
+      "bytesAfter": 757361,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 65536,
+      "previousTailSha256": "3545c86db272e4b04d14e45db7325e3764d0f47b991c7bcd8ae5ae3d75bc58bd",
+      "actualTailSha256": "3545c86db272e4b04d14e45db7325e3764d0f47b991c7bcd8ae5ae3d75bc58bd",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-stripe-out.log",
+      "identityUnchanged": true,
+      "bytesBefore": 1857,
+      "bytesAfter": 1857,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 1857,
+      "previousTailSha256": "2f58e7042e4c853274dab3c09f5919be7f20854a43c3ae99200f8e9d36aaf08b",
+      "actualTailSha256": "2f58e7042e4c853274dab3c09f5919be7f20854a43c3ae99200f8e9d36aaf08b",
+      "previousTailMatches": true
+    },
+    {
+      "file": "ogz-stripe-error.log",
+      "identityUnchanged": true,
+      "bytesBefore": 0,
+      "bytesAfter": 0,
+      "releasedByRetentionBytes": 0,
+      "retainedPreviousTailBytes": 0,
+      "previousTailSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actualTailSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "previousTailMatches": true
+    }
+  ],
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped"
+    }
+  ],
+  "processesUnchanged": true,
+  "disk": {
+    "totalBytes": 351748014080,
+    "availableBytes": 142327857152,
+    "usedBytes": 194336112640
+  }
+}

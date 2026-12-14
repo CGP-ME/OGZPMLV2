@@ -1,7 +1,10 @@
 # Logging closeout after the automatic-restart repair
 
-December 14, 2026. **Plan for Trey review; no logging policy or production logger
-has been changed.** The restart repairs are installed and pushed through
+December 14, 2026. **Original pre-implementation plan, preserved as history.**
+Trey subsequently authorized completing this list. The [delivered implementation,
+actual maintenance/cleanup receipts and activation limits](../logging-delivery/README.md)
+now supersede the proposed-only status below. The bot remains deliberately stopped.
+At the time this plan was written, no logging policy or production logger had changed. The restart repairs are installed and pushed through
 `8242e2a1a194df0d7c09cb59ba47b0a0112c52a1`. The bot is deliberately stopped,
 its two simulated paper positions remain saved, and the other three services
 remain online. See the [restart and stop receipts](../pm2-stop-intent/MAINTENANCE.md).

@@ -1,0 +1,187 @@
+{
+  "utc": "2026-12-14T21:49:32.665415+00:00",
+  "head": "f7d29264d562e147e9feae5a4158c507611b392d",
+  "trackedBlobBytes": 807873469,
+  "trackedFiles": 11155,
+  "byRoot": {
+    "ogz-meta": {
+      "files": 10172,
+      "bytes": 583474779
+    },
+    "tuning": {
+      "files": 101,
+      "bytes": 205532089
+    },
+    "public": {
+      "files": 183,
+      "bytes": 6085195
+    },
+    "[root files]": {
+      "files": 30,
+      "bytes": 3419392
+    },
+    "core": {
+      "files": 122,
+      "bytes": 2791164
+    },
+    "test": {
+      "files": 221,
+      "bytes": 2710551
+    },
+    "trai_brain": {
+      "files": 56,
+      "bytes": 950154
+    },
+    "tools": {
+      "files": 37,
+      "bytes": 627980
+    },
+    "pine-transpiler": {
+      "files": 53,
+      "bytes": 351632
+    },
+    "foundation": {
+      "files": 6,
+      "bytes": 343571
+    },
+    "modules": {
+      "files": 15,
+      "bytes": 285540
+    },
+    "config": {
+      "files": 7,
+      "bytes": 252344
+    },
+    "brokers": {
+      "files": 14,
+      "bytes": 244639
+    },
+    "scripts": {
+      "files": 36,
+      "bytes": 206470
+    },
+    "data": {
+      "files": 5,
+      "bytes": 184263
+    },
+    ".claude": {
+      "files": 55,
+      "bytes": 138952
+    },
+    "backtester": {
+      "files": 8,
+      "bytes": 60514
+    },
+    "backtest": {
+      "files": 4,
+      "bytes": 43182
+    },
+    "server": {
+      "files": 8,
+      "bytes": 36143
+    },
+    "pinescript": {
+      "files": 1,
+      "bytes": 35030
+    },
+    "tests": {
+      "files": 2,
+      "bytes": 31114
+    },
+    "utils": {
+      "files": 3,
+      "bytes": 30059
+    },
+    "src": {
+      "files": 1,
+      "bytes": 12614
+    },
+    ".github": {
+      "files": 6,
+      "bytes": 8062
+    },
+    "ogz-ledger": {
+      "files": 1,
+      "bytes": 5871
+    },
+    ".devtools": {
+      "files": 4,
+      "bytes": 4709
+    },
+    "devtools": {
+      "files": 1,
+      "bytes": 3879
+    },
+    "deploy": {
+      "files": 1,
+      "bytes": 2568
+    },
+    ".vscode": {
+      "files": 2,
+      "bytes": 1009
+    }
+  },
+  "largestTrackedFiles": [
+    {
+      "bytes": 92829219,
+      "file": "ogz-meta/inbox/codex/2026-09-30/reviewer-supervision-removal/tapes/focused-results.jsonl.gz"
+    },
+    {
+      "bytes": 50425019,
+      "file": "tuning/tsla-1m-4y.json"
+    },
+    {
+      "bytes": 26379626,
+      "file": "tuning/nvda-1m-2y.json"
+    },
+    {
+      "bytes": 25597636,
+      "file": "tuning/spy-1m-2y.json"
+    },
+    {
+      "bytes": 25385347,
+      "file": "tuning/tsla-1m-2y.json"
+    },
+    {
+      "bytes": 24946077,
+      "file": "tuning/qqq-1m-2y.json"
+    },
+    {
+      "bytes": 17604562,
+      "file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/EVIDENCE.tar.gz"
+    },
+    {
+      "bytes": 15640086,
+      "file": "ogz-meta/inbox/astra/STOP1-CONFIG-EVIDENCE.csv"
+    },
+    {
+      "bytes": 14304061,
+      "file": "ogz-meta/inbox/codex/2026-09-29/ema-crossover-confidence/tapes/ledger.jsonl.gz"
+    },
+    {
+      "bytes": 14301161,
+      "file": "ogz-meta/inbox/codex/2026-09-30/reviewer-supervision-removal/tapes/ledger.jsonl.gz"
+    },
+    {
+      "bytes": 13286642,
+      "file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/EVIDENCE.tar.gz"
+    },
+    {
+      "bytes": 12276419,
+      "file": "ogz-meta/inbox/codex/2026-09-29/ema-crossover-confidence/tapes/host/final-review-result.json.gz"
+    },
+    {
+      "bytes": 12103980,
+      "file": "ogz-meta/inbox/codex/2026-09-29/ema-crossover-confidence/tapes/host/review-result.json.gz"
+    },
+    {
+      "bytes": 11300421,
+      "file": "ogz-meta/inbox/codex/2026-10-01/stop1-ma-confidence/tapes/cbbbf529688157bfc9cfdf47fe64131f0ea8e3682ef5c2300157b269ac2f6a95.utf8.gz"
+    },
+    {
+      "bytes": 10598605,
+      "file": "tuning/tsla-1m-2y-months-1-18.json"
+    }
+  ],
+  "limit": "Git tree blob bytes, not .git history, installed dependencies, runtime data or customer installation measurement"
+}

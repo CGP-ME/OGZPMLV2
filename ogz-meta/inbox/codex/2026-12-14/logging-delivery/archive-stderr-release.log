@@ -1,0 +1,26 @@
+{
+  "status": "verified_prefix_released",
+  "utc": "2026-12-14T21:46:03.751819+00:00",
+  "archiveReceipt": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-error.log.gz.receipt.json",
+  "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+  "before": {
+    "device": 64770,
+    "inode": 4708920,
+    "bytes": 360206728,
+    "mtimeNs": 1797280728513458583,
+    "allocatedBytes": 360247296
+  },
+  "releasePrefixBytes": 360206336,
+  "retainedOriginalOffset": 360206336,
+  "firstRetainedLineMayBePartial": true,
+  "finishedUtc": "2026-12-14T21:46:03.785111+00:00",
+  "after": {
+    "device": 64770,
+    "inode": 4708920,
+    "bytes": 392,
+    "mtimeNs": 1797284763755544774,
+    "allocatedBytes": 12288
+  },
+  "archivePreserved": true,
+  "appendedTailPreserved": true
+}

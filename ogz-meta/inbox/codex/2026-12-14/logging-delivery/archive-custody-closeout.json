@@ -1,0 +1,121 @@
+{
+  "observedUtc": "2026-12-14T22:16:50.054046+00:00",
+  "records": [
+    {
+      "stream": "out",
+      "capture": {
+        "status": "archive_verified",
+        "utc": "2026-12-14T21:27:39.517341+00:00",
+        "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+        "sourceIdentity": {
+          "device": 64770,
+          "inode": 4708918,
+          "bytes": 49888158662,
+          "mtimeNs": 1797280728888461180,
+          "allocatedBytes": 49888210944
+        },
+        "archive": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-out.log.gz",
+        "decodedBytes": 49888158662,
+        "decodedSha256": "175f4fdfef9f156140067d6bfd84729e204c41715951b6e7a8d22d6462af9bda",
+        "archiveBytes": 2829658022,
+        "archiveSha256": "898c5bf638657222d2b2334cd7a050bdb85ee1d275f83d9898f69fc35af855ad",
+        "scope": "diagnostic console only; no financial record deletion"
+      },
+      "release": {
+        "status": "verified_prefix_released",
+        "utc": "2026-12-14T21:43:12.908603+00:00",
+        "archiveReceipt": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-out.log.gz.receipt.json",
+        "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+        "before": {
+          "device": 64770,
+          "inode": 4708918,
+          "bytes": 49888158662,
+          "mtimeNs": 1797280728888461180,
+          "allocatedBytes": 49888210944
+        },
+        "releasePrefixBytes": 49888157696,
+        "retainedOriginalOffset": 49888157696,
+        "firstRetainedLineMayBePartial": true,
+        "finishedUtc": "2026-12-14T21:43:13.213972+00:00",
+        "after": {
+          "device": 64770,
+          "inode": 4708918,
+          "bytes": 966,
+          "mtimeNs": 1797284592954355583,
+          "allocatedBytes": 12288
+        },
+        "archivePreserved": true,
+        "appendedTailPreserved": true
+      },
+      "observedSource": {
+        "device": 64770,
+        "inode": 4708918,
+        "bytes": 966,
+        "allocatedBytes": 12288
+      },
+      "archiveStillPresent": true,
+      "archiveCurrentBytes": 2829658022,
+      "archiveBytesMatchCapture": true
+    },
+    {
+      "stream": "error",
+      "capture": {
+        "status": "archive_verified",
+        "utc": "2026-12-14T21:45:17.719767+00:00",
+        "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+        "sourceIdentity": {
+          "device": 64770,
+          "inode": 4708920,
+          "bytes": 360206728,
+          "mtimeNs": 1797280728513458583,
+          "allocatedBytes": 360247296
+        },
+        "archive": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-error.log.gz",
+        "decodedBytes": 360206728,
+        "decodedSha256": "8ca9783b8af984c93d797d9f6f58a0d83f50ff33a3b292279cded16a22760624",
+        "archiveBytes": 9516276,
+        "archiveSha256": "d16e351fb0ca02f9b3c947874991fe356f63a919b5734ae67ff83792e2e66da2",
+        "scope": "diagnostic console only; no financial record deletion"
+      },
+      "release": {
+        "status": "verified_prefix_released",
+        "utc": "2026-12-14T21:46:03.751819+00:00",
+        "archiveReceipt": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-error.log.gz.receipt.json",
+        "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+        "before": {
+          "device": 64770,
+          "inode": 4708920,
+          "bytes": 360206728,
+          "mtimeNs": 1797280728513458583,
+          "allocatedBytes": 360247296
+        },
+        "releasePrefixBytes": 360206336,
+        "retainedOriginalOffset": 360206336,
+        "firstRetainedLineMayBePartial": true,
+        "finishedUtc": "2026-12-14T21:46:03.785111+00:00",
+        "after": {
+          "device": 64770,
+          "inode": 4708920,
+          "bytes": 392,
+          "mtimeNs": 1797284763755544774,
+          "allocatedBytes": 12288
+        },
+        "archivePreserved": true,
+        "appendedTailPreserved": true
+      },
+      "observedSource": {
+        "device": 64770,
+        "inode": 4708920,
+        "bytes": 392,
+        "allocatedBytes": 12288
+      },
+      "archiveStillPresent": true,
+      "archiveCurrentBytes": 9516276,
+      "archiveBytesMatchCapture": true
+    }
+  ],
+  "totalReleasedPrefixBytes": 50248364032,
+  "allocatedBytesFreedByReleases": 50248433664,
+  "completeNewArchivesLocation": "VPS only; no new Q transfer receipt",
+  "archiveContentVerification": "full decode and SHA-256 at captured/released UTC; current observation checks continued presence and size, not a new full rehash"
+}

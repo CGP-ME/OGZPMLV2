@@ -1,0 +1,46 @@
+{
+  "utc": "2026-12-14T22:14:58.839711+00:00",
+  "checkedProtectedFiles": 3661,
+  "unchanged": 3660,
+  "changed": [
+    {
+      "path": "data/supervisor-ledger.jsonl",
+      "beforeBytes": 1290529,
+      "afterBytes": 1318393,
+      "beforeSha256": "f2751ec442787affb8f32c3b47b7b9c1ffca5ac23b02a13104429854180f663e",
+      "afterSha256": "ca631f0e86818df925b9ddb37822259d4a28419f1292534981b4fd9a2c4c590c",
+      "originalPrefixUnchanged": true,
+      "newBytesAppended": 27864,
+      "explanation": "original bytes preserved; active owner appended records"
+    }
+  ],
+  "missing": [],
+  "disk": {
+    "totalBytes": 351748014080,
+    "availableBytes": 141905698816,
+    "usedBytes": 194758270976
+  },
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped"
+    }
+  ],
+  "verification": "read each original protected file once through its initial observed length; compare full and original prefix SHA-256; no contents published"
+}

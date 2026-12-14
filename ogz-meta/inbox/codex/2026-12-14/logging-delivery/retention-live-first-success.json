@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "utc": "2026-12-14T22:17:52.709516+00:00",
+  "policy": {
+    "maxBytes": 268435456,
+    "maxAgeDays": 7,
+    "fullPolicy": "expire_old_diagnostics"
+  },
+  "configuration": {
+    "settingsRevision": 26,
+    "internalsRevision": 16,
+    "settingsFileSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "owner": "config/settings.json:observability.diagnostics"
+  },
+  "measurementComplete": true,
+  "unmeasuredFiles": [],
+  "absentFiles": [],
+  "consoleBytesBefore": 699976497,
+  "consoleBytesAfter": 268434225,
+  "overTargetBytes": 0,
+  "maintainedFilesBytesBefore": 699976497,
+  "maintainedFilesBytesAfter": 268434225,
+  "retiredThisCheckBytes": 431542272,
+  "retiredThisCheck": [
+    {
+      "file": "ogz-websocket-out.log",
+      "identity": [
+        64770,
+        4708956
+      ],
+      "from": 0,
+      "to": 431542272,
+      "timeUtc": "2026-12-14T22:17:52.709516+00:00",
+      "policy": {
+        "maxBytes": 268435456,
+        "maxAgeDays": 7,
+        "fullPolicy": "expire_old_diagnostics"
+      },
+      "reason": "size",
+      "ageEligibleBytes": 0,
+      "sizePressureBytes": 431541041
+    }
+  ],
+  "errors": [],
+  "limit": "periodic cleanup target; growth between checks and a final filesystem block per file can exceed target",
+  "ageLimit": "observed prefix age; checkpoint coalescing adds up to one minute plus scheduler delay; partial eligible blocks are retained until the whole block qualifies",
+  "protected": "all files outside the eight named PM2 stdout/stderr paths; no trading authority",
+  "archiveRequiredForRoutineExpiry": false
+}

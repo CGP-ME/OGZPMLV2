@@ -22,3 +22,9 @@ The final mandatory-isolation rehearsal used a disposable ext4 source snapshot v
 ## Current full stdout capture
 
 The complete stopped bot stdout was captured to `/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-out.log.gz`: 49,888,158,662 decoded bytes, 2,829,658,022 compressed bytes. Decoded SHA-256 `175f4fdfef9f156140067d6bfd84729e204c41715951b6e7a8d22d6462af9bda`; compressed SHA-256 `898c5bf638657222d2b2334cd7a050bdb85ee1d275f83d9898f69fc35af855ad`. Full decode and unchanged-source checks completed at 2026-12-14T21:27:39Z. The older Q: copy covered only 44,852,199,083 bytes; this new archive includes the subsequent tail. This capture remains on the VPS; no new Q: transfer is claimed. No source prefix had been released when this helper delivery was recorded. Operational release will receive its own receipt.
+
+## Dated release completion
+
+The pre-release statement above records the helper-delivery stage. Actual stdout release completed at 21:43:13 UTC and stderr release at 21:46:03 UTC on December 14. Together they released 50,248,364,032 original prefix bytes while retaining both complete verified archives locally and preserving the original inodes/suffixes. [Exact custody and current metadata](archive-custody-closeout.json), [stdout release](archive-release.log), [stderr release](archive-stderr-release.log). These are diagnostic archives, not complete repository backups; no new Q: transfer is claimed.
+
+The retention owner subsequently adopted the eight PM2 log inodes. Manual archive capture remains possible, but this helper now refuses release on an adopted inode so it cannot invalidate retention's logical offsets. Use the existing owner/status rather than a second truncation path.

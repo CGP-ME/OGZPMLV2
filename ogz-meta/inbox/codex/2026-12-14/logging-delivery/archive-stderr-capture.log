@@ -1,0 +1,18 @@
+{
+  "status": "archive_verified",
+  "utc": "2026-12-14T21:45:17.719767+00:00",
+  "source": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+  "sourceIdentity": {
+    "device": 64770,
+    "inode": 4708920,
+    "bytes": 360206728,
+    "mtimeNs": 1797280728513458583,
+    "allocatedBytes": 360247296
+  },
+  "archive": "/opt/ogzprime/archives/2026-12-14-pm2-logs/ogz-prime-v2-error.log.gz",
+  "decodedBytes": 360206728,
+  "decodedSha256": "8ca9783b8af984c93d797d9f6f58a0d83f50ff33a3b292279cded16a22760624",
+  "archiveBytes": 9516276,
+  "archiveSha256": "d16e351fb0ca02f9b3c947874991fe356f63a919b5734ae67ff83792e2e66da2",
+  "scope": "diagnostic console only; no financial record deletion"
+}

@@ -1,0 +1,73 @@
+{
+  "utc": "2026-12-14T22:18:58.568564+00:00",
+  "base": "855abab1e0ea9ac41f9c44e8fd3119fac02f4fcd",
+  "head": "4c146819468e3823636a2986faee442d6748e542",
+  "files": [
+    {
+      "file": "config/settings.json",
+      "baselineSha256": "8c3500dfd3b6eb19b52bc4f1e6dc5278cfe0c6953d54bf3753b1b039fa3b189c",
+      "currentSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "verification": "reverse only delivered HEAD versus baseline source delta in memory with exact unique context, then compare original hash",
+      "inheritedBytesPreserved": true
+    },
+    {
+      "file": "core/OrderExecutor.js",
+      "baselineSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "currentSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    },
+    {
+      "file": "core/StateManager.js",
+      "baselineSha256": "f401ef19dc7637fc3e4338f7b0edf9c65394379f8ff7fc20fbff38f56412febf",
+      "currentSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "verification": "reverse only delivered HEAD versus baseline source delta in memory with exact unique context, then compare original hash",
+      "inheritedBytesPreserved": true
+    },
+    {
+      "file": "foundation/ConfigLoader.js",
+      "baselineSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e",
+      "currentSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "verification": "reverse only exact unique changed source blocks from delivered HEAD versus baseline in memory; context excluded because inherited adjacent setting descriptors moved",
+      "inheritedBytesPreserved": true,
+      "reconstructedBaselineSha256": "adfce7759c6ad0b7a4be7353ff094d340fc933dfd22b8df0d59698545df5499e"
+    },
+    {
+      "file": "ogzprime-ssl-server.js",
+      "baselineSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    },
+    {
+      "file": "test/mercury-astra-challenger.test.js",
+      "baselineSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    },
+    {
+      "file": "test/session-router-fail-safe.test.js",
+      "baselineSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    },
+    {
+      "file": "test/trade-replay-capture-contract.test.js",
+      "baselineSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    },
+    {
+      "file": "trai_brain/mercury-bridge/react-loop.js",
+      "baselineSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "inheritedBytesPreserved": true,
+      "verification": "file byte-for-byte unchanged"
+    }
+  ],
+  "allInheritedSourcePreserved": true,
+  "methodLimit": "Checks the nine recorded inherited source files only; no worktree mutation or Git reset occurred."
+}

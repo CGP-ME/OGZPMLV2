@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-14T22:23:17.973414+00:00",
+  "branch": "codex/archive-legacy-env",
+  "sourceHead": "4c146819468e3823636a2986faee442d6748e542",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped"
+    }
+  ],
+  "disk": {
+    "totalBytes": 351748014080,
+    "availableBytes": 142325854208,
+    "usedBytes": 194338115584
+  },
+  "retentionStatus": {
+    "status": "ok",
+    "utc": "2026-12-14T22:23:10.431256+00:00",
+    "policy": {
+      "maxBytes": 268435456,
+      "maxAgeDays": 7,
+      "fullPolicy": "expire_old_diagnostics"
+    },
+    "configuration": {
+      "settingsRevision": 26,
+      "internalsRevision": 16,
+      "settingsFileSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "owner": "config/settings.json:observability.diagnostics"
+    },
+    "measurementComplete": true,
+    "unmeasuredFiles": [],
+    "absentFiles": [],
+    "consoleBytesBefore": 268433963,
+    "consoleBytesAfter": 268433963,
+    "overTargetBytes": 0,
+    "maintainedFilesBytesBefore": 268433963,
+    "maintainedFilesBytesAfter": 268433963,
+    "retiredThisCheckBytes": 0,
+    "retiredThisCheck": [],
+    "errors": [],
+    "limit": "periodic cleanup target; growth between checks and a final filesystem block per file can exceed target",
+    "ageLimit": "observed prefix age; checkpoint coalescing adds up to one minute plus scheduler delay; partial eligible blocks are retained until the whole block qualifies",
+    "protected": "all files outside the eight named PM2 stdout/stderr paths; no trading authority",
+    "archiveRequiredForRoutineExpiry": false
+  },
+  "dailyExpiry": {
+    "dateUtc": "2026-12-14",
+    "files": {
+      "ogz-websocket-out.log:64770:4708956": {
+        "file": "ogz-websocket-out.log",
+        "identity": [
+          64770,
+          4708956
+        ],
+        "from": 0,
+        "to": 431546368,
+        "operations": 2,
+        "firstUtc": "2026-12-14T22:17:52.709516+00:00",
+        "lastUtc": "2026-12-14T22:19:31.447034+00:00",
+        "policyTotals": {
+          "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5": {
+            "policy": {
+              "maxBytes": 268435456,
+              "maxAgeDays": 7,
+              "fullPolicy": "expire_old_diagnostics"
+            },
+            "settingsRevision": 26,
+            "reasonBytes": {
+              "age": 0,
+              "size": 431546368
+            },
+            "operations": 2
+          }
+        }
+      }
+    }
+  },
+  "retentionTimer": [
+    "ActiveState=active",
+    "SubState=waiting",
+    "UnitFileState=enabled",
+    "LastTriggerUSec=Mon 2026-12-14 22:23:10 UTC"
+  ],
+  "retentionService": [
+    "Result=success",
+    "ExecMainStartTimestamp=Mon 2026-12-14 22:23:10 UTC",
+    "ExecMainStatus=0"
+  ]
+}

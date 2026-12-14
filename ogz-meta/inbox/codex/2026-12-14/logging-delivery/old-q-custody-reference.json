@@ -1,0 +1,15 @@
+{
+  "source": "ogz-meta/inbox/codex/2026-12-13/log-routing-isolated/PM2-CUTOFF-READ-RECEIPT.json",
+  "sourceSha256": "335686a95a29389924417e22dd0c3dbc4bce55b972d1e724b11345f7671b127f",
+  "custodyReportedByPreviousVerifiedHandoff": {
+    "source_hash_supplied_by_handoff": "c4a32870b673727c051d355585cac84f9545ddc370773d76607c5db2a9cc0c42",
+    "compressed_archive_hash_supplied_by_handoff": "2205accd0469dc1f8cd43c6b42c1dca5ad2f7e814683d59ce2050b2625244a0a",
+    "limit": "Destination checksum and decoding verified by the handoff; this task has not directly read or decoded the Windows archive. Exact main-prefix approval is still pending.",
+    "destination_path_supplied_by_verified_handoff": "Q:\\Mercury Archive\\2026-12-12-verified-pm2-log\\ogz-prime-v2-out.log.gz",
+    "destination_receipt_supplied_by_verified_handoff": "Q:\\Mercury Archive\\2026-12-12-verified-pm2-log\\windows-log-receipt.json",
+    "compressed_bytes_supplied_by_handoff": 2565238492,
+    "windows_rehash_utc_supplied_by_handoff": "2026-12-13T04:43:00Z",
+    "decoded_bytes_supplied_by_handoff": 44852199083
+  },
+  "currentTurnLimit": "No direct Windows read/rehash or new transfer; this older custody report cannot cover later stdout bytes or the new complete stderr archive."
+}

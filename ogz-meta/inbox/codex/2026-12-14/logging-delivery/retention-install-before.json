@@ -1,0 +1,92 @@
+{
+  "utc": "2026-12-14T22:07:37.077197+00:00",
+  "sourceCommit": "7ebe959b38fa7fdf1f35234905106a0fcefd675c",
+  "files": [
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "device": 64770,
+      "inode": 4708918,
+      "bytes": 966,
+      "tailBytes": 966,
+      "tailSha256": "5968798e65c9646d49636b8299cce171da8cc7bb0dfe24418e0231e3ad89a838"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+      "device": 64770,
+      "inode": 4708920,
+      "bytes": 392,
+      "tailBytes": 392,
+      "tailSha256": "87297d0bf49a7d9fcd20bba492f4e0dc3d5b1723b2fad3f1c2b4508d60c4ac62"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-supervisor-out.log",
+      "device": 64770,
+      "inode": 4708960,
+      "bytes": 468608,
+      "tailBytes": 65536,
+      "tailSha256": "0f09f65e4f7ae9400f9948321b4959ddb9757428ee4c82ff4a7eed6fdb96bfe7"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-supervisor-error.log",
+      "device": 64770,
+      "inode": 4708961,
+      "bytes": 105531,
+      "tailBytes": 65536,
+      "tailSha256": "5bc48965eda7ac69a47f548bbf6978eb74eb3f26314042db3347c8ec1651e7ee"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-websocket-out.log",
+      "device": 64770,
+      "inode": 4708956,
+      "bytes": 698635930,
+      "tailBytes": 65536,
+      "tailSha256": "0d853ee16582c4e86483ed1558e22998501517662a4c14af6eaafe817e5d37ea"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-websocket-error.log",
+      "device": 64770,
+      "inode": 4708958,
+      "bytes": 756227,
+      "tailBytes": 65536,
+      "tailSha256": "3545c86db272e4b04d14e45db7325e3764d0f47b991c7bcd8ae5ae3d75bc58bd"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-stripe-out.log",
+      "device": 64770,
+      "inode": 4708824,
+      "bytes": 1857,
+      "tailBytes": 1857,
+      "tailSha256": "2f58e7042e4c853274dab3c09f5919be7f20854a43c3ae99200f8e9d36aaf08b"
+    },
+    {
+      "path": "/home/linuxuser/.pm2/logs/ogz-stripe-error.log",
+      "device": 64770,
+      "inode": 4708825,
+      "bytes": 0,
+      "tailBytes": 0,
+      "tailSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped"
+    }
+  ]
+}
