@@ -1,0 +1,6 @@
+Running as unit: ogz-retention-inspection-v3-20261214.service
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 103ms
+             CPU time consumed: 89ms
+                   Memory peak: 6M (swap: 0B)

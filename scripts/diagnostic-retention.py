@@ -271,7 +271,7 @@ def main():
             result['inspectionNote'] = 'Last recorded result; inspect service/timer state as well as this age.'
         else:
             result = maintain()
-        print(json.dumps(result, indent=2))
+        print(json.dumps(result, indent=2), file=sys.stdout if result['status'] == 'ok' else sys.stderr)
         return 0 if result['status'] == 'ok' else 1
     except (OSError, ValueError, KeyError) as error:
         failure = {'status': 'maintenance_failed', 'utc': datetime.now(timezone.utc).isoformat(),

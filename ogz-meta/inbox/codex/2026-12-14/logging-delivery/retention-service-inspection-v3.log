@@ -1,0 +1,64 @@
+{
+  "status": "verified",
+  "sameUidProcessesInspected": 86,
+  "matchingDescriptors": [
+    {
+      "file": "ogz-supervisor-out.log",
+      "pid": 3002727,
+      "fd": "3",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-websocket-out.log",
+      "pid": 3002727,
+      "fd": "25",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-supervisor-error.log",
+      "pid": 3002727,
+      "fd": "26",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-websocket-error.log",
+      "pid": 3002727,
+      "fd": "27",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-stripe-out.log",
+      "pid": 3002727,
+      "fd": "31",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-stripe-error.log",
+      "pid": 3002727,
+      "fd": "37",
+      "writable": true,
+      "append": true
+    }
+  ],
+  "errors": [],
+  "controlDenials": {
+    "socketCreation": 1,
+    "signalZeroSelf": 1,
+    "procMemoryWriteOpen": 30
+  },
+  "processSecurity": {
+    "CapEff": "0000000000080004",
+    "CapBnd": "0000000000080004",
+    "CapAmb": "0000000000080004",
+    "NoNewPrivs": "1",
+    "Seccomp": "2"
+  },
+  "logContentsRead": false,
+  "logBytesModified": 0,
+  "otherProcessesSignalled": 0
+}

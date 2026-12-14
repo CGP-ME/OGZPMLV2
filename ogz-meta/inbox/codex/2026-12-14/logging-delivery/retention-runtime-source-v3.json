@@ -1,0 +1,14 @@
+{
+  "tree": "4fd1b7d9426376fa11c03ee9d33099631ac4fddd",
+  "base": "7ebe959b38fa7fdf1f35234905106a0fcefd675c",
+  "files": {
+    "scripts/diagnostic-retention.py": {
+      "blob": "89915e48870c18b29e971d846b310091d22dd49a",
+      "sha256": "14a86e252e714457dc807502c11a95b89ffc1a33dc21dca293a6876f389305dc"
+    },
+    "scripts/systemd/ogz-diagnostic-retention.service": {
+      "blob": "05e74d6ec77c4ba6848e60aed65b503b4f056778",
+      "sha256": "7e2cb8798c4170e5295eebb24ffcbdb2ef6d8e7edae3a2d35856d595dedce711"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "failed",
+  "sameUidProcessesInspected": 86,
+  "matchingDescriptors": [
+    {
+      "file": "ogz-supervisor-out.log",
+      "pid": 3002727,
+      "fd": "3",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-websocket-out.log",
+      "pid": 3002727,
+      "fd": "25",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-supervisor-error.log",
+      "pid": 3002727,
+      "fd": "26",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-websocket-error.log",
+      "pid": 3002727,
+      "fd": "27",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-stripe-out.log",
+      "pid": 3002727,
+      "fd": "31",
+      "writable": true,
+      "append": true
+    },
+    {
+      "file": "ogz-stripe-error.log",
+      "pid": 3002727,
+      "fd": "37",
+      "writable": true,
+      "append": true
+    }
+  ],
+  "errors": [
+    {
+      "pid": 1674,
+      "reason": "writer_inspection_denied"
+    },
+    {
+      "pid": 2730859,
+      "reason": "writer_inspection_denied"
+    },
+    {
+      "pid": 2730916,
+      "reason": "writer_inspection_denied"
+    },
+    {
+      "pid": 2962026,
+      "reason": "writer_inspection_denied"
+    },
+    {
+      "pid": 3075279,
+      "reason": "writer_inspection_denied"
+    },
+    {
+      "pid": 3086977,
+      "reason": "writer_inspection_denied"
+    }
+  ],
+  "controlDenials": {
+    "socketCreation": 1,
+    "signalZeroSelf": 1,
+    "procMemoryWriteOpen": 30
+  },
+  "processSecurity": {
+    "CapEff": "0000000000080000",
+    "CapBnd": "0000000000080000",
+    "CapAmb": "0000000000080000",
+    "NoNewPrivs": "1",
+    "Seccomp": "2"
+  },
+  "logContentsRead": false,
+  "logBytesModified": 0,
+  "otherProcessesSignalled": 0
+}

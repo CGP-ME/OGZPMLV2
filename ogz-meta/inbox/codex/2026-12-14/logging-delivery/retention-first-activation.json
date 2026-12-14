@@ -1,0 +1,64 @@
+{
+  "observedUtc": "2026-12-14T22:11:18.382560+00:00",
+  "serviceSourceCommit": "7ebe959b38fa7fdf1f35234905106a0fcefd675c",
+  "firstActivation": "failed; timer stopped after reading persisted degraded status",
+  "status": {
+    "status": "degraded",
+    "utc": "2026-12-14T22:10:23.433894+00:00",
+    "policy": {
+      "maxBytes": 268435456,
+      "maxAgeDays": 7,
+      "fullPolicy": "expire_old_diagnostics"
+    },
+    "configuration": {
+      "settingsRevision": 26,
+      "internalsRevision": 16,
+      "settingsFileSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "owner": "config/settings.json:observability.diagnostics"
+    },
+    "measurementComplete": true,
+    "unmeasuredFiles": [],
+    "absentFiles": [],
+    "consoleBytesBefore": 699971171,
+    "consoleBytesAfter": 699971171,
+    "overTargetBytes": 431535715,
+    "maintainedFilesBytesBefore": 699971171,
+    "maintainedFilesBytesAfter": 699971171,
+    "retiredThisCheckBytes": 0,
+    "retiredThisCheck": [],
+    "errors": [
+      {
+        "file": "ogz-websocket-out.log",
+        "reason": "writer_inspection_denied",
+        "pid": 1661
+      },
+      {
+        "file": "ogz-websocket-error.log",
+        "reason": "writer_inspection_denied",
+        "pid": 1661
+      },
+      {
+        "file": "ogz-supervisor-out.log",
+        "reason": "writer_inspection_denied",
+        "pid": 1661
+      },
+      {
+        "file": "ogz-supervisor-error.log",
+        "reason": "writer_inspection_denied",
+        "pid": 1661
+      }
+    ],
+    "limit": "periodic cleanup target; growth between checks and a final filesystem block per file can exceed target",
+    "ageLimit": "observed prefix age; checkpoint coalescing adds up to one minute plus scheduler delay; partial eligible blocks are retained until the whole block qualifies",
+    "protected": "all files outside the eight named PM2 stdout/stderr paths; no trading authority",
+    "archiveRequiredForRoutineExpiry": false
+  },
+  "blockedProcess": {
+    "pid": 1661,
+    "comm": "systemd",
+    "uid": 1000,
+    "permittedCapabilities": "0000000800000000"
+  },
+  "botRuntimeAction": "none",
+  "retiredBytes": 0
+}

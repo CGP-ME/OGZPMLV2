@@ -1,4 +1,4 @@
-import hashlib, importlib.util, json, os, fcntl
+import hashlib, importlib.util, json, os, fcntl, contextlib, io, sys
 from pathlib import Path
 assert Path('/run/ogz-helper-isolation.json').is_file()
 spec=importlib.util.spec_from_file_location('retention','scripts/diagnostic-retention.py');mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
@@ -125,4 +125,12 @@ unchanged={n:(logs/n).read_bytes() for n in writers}
 blocked=mod.maintain(w,2000000000+86400+400)
 assert blocked['status']=='degraded' and 'unfinished' in blocked['reason']
 assert all((logs/n).read_bytes()==b for n,b in unchanged.items())
+# The actual CLI sends a degraded persisted result to the systemd error channel.
+mod.ROOT=w
+sys.argv=['diagnostic-retention.py','--status']
+out=io.StringIO();err=io.StringIO()
+with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+ assert mod.main()==1
+assert out.getvalue()=='' and json.loads(err.getvalue())['status']=='degraded'
+print(json.dumps({'degradedCliVisibleOnStderr':True,'stdoutRemainsQuiet':True}))
 print(json.dumps({'status':'verified','cleanupTargetBytes':1048576,'measuredPeakBeforeChecksBytes':peak,'lastSizeCheckBytes':results[-1]['consoleBytesAfter'],'afterAgeExpiryBytes':age['consoleBytesAfter'],'turnovers':6,'actualAppendFileDescriptors':8,'allRetainedSuffixesExact':True,'protectedTradeFileUnchanged':True,'pendingOperationVisibleAndPreserved':True,'continuousAppendAgeExpiryVerified':True,'freshBytesProtectedAtAgeBlockBoundary':True,'sizePressureReasonAndDailyTotalsCorrect':True,'skippedFileTotalsExplicitlyIncomplete':True,'singlePrefixOwnerEnforced':True,'archiveFirstAdoptionInterleavingVerified':True,'observedExternalShrinkRemainsInvalidAfterRegrowth':True,'limitation':'periodic target, not hard filesystem quota'}))
