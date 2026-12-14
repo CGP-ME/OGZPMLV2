@@ -1,3 +1,9 @@
+## 2026-12-14 — Deliver verified diagnostic archive and prefix-release operations
+
+- **Problem/change:** The stopped bot's 49.89 GB stdout still contained the previously archived prefix plus a later tail. Add explicit capture/release operations with complete gzip decode/hash verification, immutable archive/custody publication, unchanged-source generation checks, a locked durable release intent and inode-preserving block collapse. This is diagnostic-only maintenance, with no PM2/trading authority.
+- **Verification/review:** Actual disposable ext4 operations verified original contents, exact retained suffix, open append writer continuity, allocation reduction, corruption refusal and safe retries/competing publications. Review found retry, overlapping-generation and receipt-overwrite defects during development; all were repaired and the final exact source received independent Astra `no_break_found`. [Operations, limits and full review](ogz-meta/inbox/codex/2026-12-14/logging-delivery/ARCHIVE-OPERATIONS.md). No Mercury paid call.
+- **Custody/activation:** A full 49,888,158,662-byte stdout capture already decodes and hashes correctly to a 2,829,658,022-byte local archive. This delivery does not claim a source release or new Q: copy. Prefix release follows fresh process/writer/archive evidence and will have an operational receipt. Bot deliberately stopped; no restart. Financial records and unrelated work untouched.
+
 ## 2026-12-14 — Make developer console trace detail a canonical customer setting
 
 - **Problem/change:** The detailed trace switch was internal-only and copied at boot. Move its sole owner to `config/settings.json:observability.evalTraceEnabled=false`, expose the boolean through the existing customer settings panel, and read the current acknowledged snapshot through the runner getter. Structured customer delivery and subscribers remain independent. No trading rules changed.

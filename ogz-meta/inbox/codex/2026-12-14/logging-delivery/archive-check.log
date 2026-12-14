@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{"status": "verified", "decodedBytes": 2500000, "releasedBytes": 2498560, "retainedBytes": 1493, "inodePreserved": true, "appendBeforeAndAfterPreserved": true, "idempotentRelease": true, "changedPrefixRefused": true, "corruptArchiveRefused": true, "noProductionFilesOpened": true}

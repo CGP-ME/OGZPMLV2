@@ -1,0 +1,7 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+Traceback (most recent call last):
+  File "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-diagnostic-archive.py", line 16, in <module>
+    released=mod.release(str(a)+'.receipt.json')
+  File "/opt/ogzprime/OGZPMLV2/scripts/archive-diagnostic.py", line 147, in release
+    raise OSError(code, os.strerror(code))
+OSError: [Errno 95] Operation not supported
