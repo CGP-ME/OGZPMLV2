@@ -1,6 +1,7 @@
 'use strict';
 
 const config = require('./config');
+const { acquireReviewSource, releaseReviewSource } = require('./evidence-ingestion');
 const { responseStopReason } = require('../../core/persistent_llm_client');
 const { accountProviderAttempt } = require('./cost-accounting');
 const {
@@ -1019,7 +1020,7 @@ async function executeSourceReviewStage({
 }
 
 async function runPeerSourceReview({
-  reviewerId, query, reviewRoot, evidenceDirs = [], phase = 'independent', evidence = [],
+  reviewerId, query, reviewRoot, reviewSourceRoots = [], evidenceDirs = [], phase = 'independent', evidence = [],
   sourceContext = '', intentPrompt = null, reviewIntent = 'adversarial', createClient, persistRaw = () => null, evidenceSources = [],
 } = {}) {
   const started = Date.now();
@@ -1029,21 +1030,43 @@ async function runPeerSourceReview({
       path: `peer://${seat.id}/independent`, excerpt: seat.answer,
     })) : [])];
   const factory = createClient || (reviewerId === 'astra' ? createAstraChallengerClient : createFableTieBreakerClient);
-  const stage = await executeSourceReviewStage({
-    role: `${reviewerId}_peer`, repoRoot: reviewRoot, evidenceDirs, prompt, suppliedSources,
-    createClient: factory, persistRaw: (role, attempt, raw) => persistRaw(`${role}_${phase}`, attempt, raw), attemptNumber: 1,
-  });
-  const answer = stage.answer;
-  return {
-    mode: 'peer_review', phase, enabled: true, ok: stage.receipt.status === 'succeeded',
-    provider: stage.receipt.requested_provider, model: stage.receipt.requested_model,
-    appliedModel: stage.receipt.applied_model, latencyMs: Date.now() - started,
-    answer, parsed: parseAdversarialReviewAnswer(answer), attempts: [stage.receipt],
-    stageReceipt: stage.receipt, identityPosture: stage.receipt.identity_posture,
-    toolTelemetry: stage.receipt.tools, inputProvenance: stage.receipt.input_provenance,
-    quarantines: stage.receipt.identity_posture.status === 'identity_conflict'
-      ? [reviewQuarantine({ unit: 'identity', name: reviewerId, absence: 'identity_conflict', attempts: [stage.receipt] })] : [],
-  };
+  const leases = [];
+  const sourceLifecycle = [];
+  try {
+    // The capture producer supplies source roots explicitly. Evidence indexes
+    // and other review artifacts are not source manifests.
+    const roots = [reviewRoot || config.REPO_ROOT, ...reviewSourceRoots];
+    let sourceFailure = null;
+    for (const root of new Set(roots)) {
+      if (sourceFailure) break;
+      const acquired = await acquireReviewSource(root, { fallbackGitRepoRoot: config.REPO_ROOT });
+      if (!acquired.ok) sourceFailure = acquired;
+      else if (acquired.lease) leases.push(acquired.lease);
+    }
+    if (sourceFailure) {
+      sourceLifecycle.push(sourceFailure);
+      return { mode: 'peer_review', phase, enabled: true, ok: false, answer: '', sourceLifecycle,
+        quarantines: [reviewQuarantine({ unit: 'source', name: reviewerId,
+          absence: 'review_source_unavailable', error: sourceFailure.error || sourceFailure.reason })] };
+    }
+    const stage = await executeSourceReviewStage({
+      role: `${reviewerId}_peer`, repoRoot: reviewRoot, evidenceDirs, prompt, suppliedSources,
+      createClient: factory, persistRaw: (role, attempt, raw) => persistRaw(`${role}_${phase}`, attempt, raw), attemptNumber: 1,
+    });
+    const answer = stage.answer;
+    return {
+      mode: 'peer_review', phase, enabled: true, ok: stage.receipt.status === 'succeeded', sourceLifecycle,
+      provider: stage.receipt.requested_provider, model: stage.receipt.requested_model,
+      appliedModel: stage.receipt.applied_model, latencyMs: Date.now() - started,
+      answer, parsed: parseAdversarialReviewAnswer(answer), attempts: [stage.receipt],
+      stageReceipt: stage.receipt, identityPosture: stage.receipt.identity_posture,
+      toolTelemetry: stage.receipt.tools, inputProvenance: stage.receipt.input_provenance,
+      quarantines: stage.receipt.identity_posture.status === 'identity_conflict'
+        ? [reviewQuarantine({ unit: 'identity', name: reviewerId, absence: 'identity_conflict', attempts: [stage.receipt] })] : [],
+    };
+  } finally {
+    for (const lease of leases.reverse()) sourceLifecycle.push(await releaseReviewSource(lease));
+  }
 }
 
 function adversarialReviewFailure(err, { role = 'challenger', quarantines = null } = {}) {

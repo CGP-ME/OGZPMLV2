@@ -1,0 +1,14 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+1 !== 0
+
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/mercury-source-retention/fixtures/source-lifecycle.js:175:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

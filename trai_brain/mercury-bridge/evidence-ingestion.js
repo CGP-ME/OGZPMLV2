@@ -3,7 +3,7 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
-const { execFileSync } = require('child_process');
+const { execFileSync, spawn } = require('child_process');
 const { addedFourthShapeAdditions, assessReviewReport, MERCURY_DOCTRINE_PROMPT } = require('./doctrine-review');
 const { isPathIgnoredByMercury: isRepositoryPathIgnored, isExplicitIgnoredToolReadAllowed } = require('../repository-policy');
 
@@ -375,14 +375,15 @@ function buildExplicitTargetCorpus({
   };
 }
 
-function defaultGit(repoRoot, args, { allowDiffExit = false } = {}) {
+function defaultGit(repoRoot, args, { allowDiffExit = false, input } = {}) {
   try {
     return execFileSync('git', args, {
       cwd: repoRoot,
       env: { ...process.env, GIT_OPTIONAL_LOCKS: '0', GIT_LITERAL_PATHSPECS: '1' },
       encoding: null,
-      stdio: ['ignore', 'pipe', 'pipe'],
+      stdio: [input === undefined ? 'ignore' : 'pipe', 'pipe', 'pipe'],
       maxBuffer: 64 * 1024 * 1024,
+      input,
     });
   } catch (error) {
     if (allowDiffExit && error && error.status === 1 && Buffer.isBuffer(error.stdout)) return error.stdout;
@@ -425,6 +426,345 @@ function boundedEvidenceRanges(totalLines) {
   }));
 }
 
+// Expanded review files are a cache of immutable Git objects. The manifest and
+// supplied evidence remain permanent; only a verified, unowned expansion can go.
+// These helpers deliberately do not discover or reclaim historical directories.
+function sourceLifecyclePaths(sourceRoot) {
+  const root = path.resolve(sourceRoot);
+  return { root, manifest: `${root}.json`, state: `${root}.lifecycle.json`,
+    readers: `${root}.readers`, lock: `${root}.lock` };
+}
+
+function writeSourceState(filename, value) {
+  const temporary = `${filename}.tmp-${process.pid}-${crypto.randomBytes(8).toString('hex')}`;
+  let descriptor = fs.openSync(temporary, 'wx', 0o600);
+  try {
+    fs.writeFileSync(descriptor, JSON.stringify(value, null, 2) + '\n');
+    fs.fsyncSync(descriptor);
+    fs.closeSync(descriptor);
+    descriptor = null;
+    fs.renameSync(temporary, filename);
+  } catch (error) {
+    if (descriptor !== null) {
+      try { fs.closeSync(descriptor); }
+      catch (closeError) { error.stateCloseError = closeError.message; }
+    }
+    // Only the temporary file exclusively created by this attempt is ours.
+    // A failed reader update must not leave a temporary counted as another owner.
+    try { fs.unlinkSync(temporary); }
+    catch (cleanupError) { error.stateCleanupError = cleanupError.message; }
+    throw error;
+  }
+}
+
+function sourceReaderIdentity() {
+  const stat = fs.readFileSync('/proc/self/stat', 'utf8');
+  return { pid: process.pid, start: stat.slice(stat.lastIndexOf(')') + 2).split(' ')[19],
+    boot: fs.readFileSync('/proc/sys/kernel/random/boot_id', 'utf8').trim(),
+    namespace: fs.readlinkSync('/proc/self/ns/pid') };
+}
+
+function sourceReaderStatus(owner) {
+  if (!owner || !Number.isInteger(owner.pid) || owner.pid < 1 || !owner.start || !owner.boot || !owner.namespace) return 'unknown';
+  try {
+    const current = sourceReaderIdentity();
+    if (owner.boot !== current.boot) return 'dead';
+    if (owner.namespace !== current.namespace) return 'unknown';
+    let stat;
+    try { stat = fs.readFileSync(`/proc/${owner.pid}/stat`, 'utf8'); }
+    catch (error) { return error.code === 'ENOENT' ? 'dead' : 'unknown'; }
+    const fields = stat.slice(stat.lastIndexOf(')') + 2).split(' ');
+    return fields[19] !== owner.start || ['Z', 'X'].includes(fields[0]) ? 'dead' : 'live';
+  } catch (_) { return 'unknown'; }
+}
+
+function retainReviewTrees(repoRoot, tree, baseTree, git = defaultGit) {
+  const refs = [...new Set([tree, baseTree])].map(object => ({
+    ref: `refs/mercury/review-trees/${object}`, object,
+  }));
+  for (const entry of refs) git(repoRoot, ['update-ref', entry.ref, entry.object]);
+  return refs;
+}
+
+function sourceUnavailable(root, reason, error = null) {
+  return { ok: false, status: 'blocked', sourceRoot: root, reason,
+    ...(error ? { error: error.message || String(error) } : {}) };
+}
+
+function readReviewSource(sourceRoot, options = {}) {
+  const paths = sourceLifecyclePaths(sourceRoot);
+  try {
+    if (!fs.existsSync(paths.manifest)) {
+      return options.required || /^source-/.test(path.basename(paths.root))
+        ? sourceUnavailable(paths.root, 'source_manifest_missing') : { ok: true, status: 'unmanaged', paths };
+    }
+    if (!/^source-[A-Za-z0-9]+$/.test(path.basename(paths.root)) ||
+        fs.realpathSync(path.dirname(paths.root)) !== path.dirname(paths.root) ||
+        !fs.lstatSync(paths.manifest).isFile()) return sourceUnavailable(paths.root, 'unsafe_source_manifest_path');
+    const bytes = fs.readFileSync(paths.manifest);
+    const manifestSha256 = sha256(bytes);
+    const manifest = JSON.parse(bytes);
+    const state = fs.existsSync(paths.state) ? JSON.parse(fs.readFileSync(paths.state, 'utf8')) : null;
+    if ((options.manifestSha256 && options.manifestSha256 !== manifestSha256) ||
+        (state?.manifestSha256 && state.manifestSha256 !== manifestSha256)) {
+      return sourceUnavailable(paths.root, 'source_manifest_changed');
+    }
+    const objectId = /^[0-9a-f]{40}(?:[0-9a-f]{24})?$/;
+    if (!objectId.test(manifest.tree) || !objectId.test(manifest.baseTree) || !Array.isArray(manifest.files) ||
+        !Array.isArray(manifest.evidenceFiles || []) ||
+        (options.tree && options.tree !== manifest.tree) || (options.baseTree && options.baseTree !== manifest.baseTree)) {
+      return sourceUnavailable(paths.root, 'source_identity_invalid');
+    }
+    const explicit = new Set((manifest.evidenceFiles || []).map(entry => entry.file));
+    const seen = new Set();
+    for (const entry of manifest.files) {
+      if (typeof entry.file !== 'string' || !entry.file || entry.file.includes('\\') || entry.file.includes('\0') ||
+          path.posix.isAbsolute(entry.file) || entry.file.split('/').some(part => !part || part === '.' || part === '..') ||
+          seen.has(entry.file) || !objectId.test(entry.object) || !/^[0-9a-f]{64}$/.test(entry.sha256) ||
+          !Number.isSafeInteger(entry.bytes) || entry.bytes < 0) return sourceUnavailable(paths.root, 'source_inventory_invalid');
+      seen.add(entry.file);
+      if (isPathIgnoredByMercury(entry.file) && !(explicit.has(entry.file) &&
+          isExplicitIgnoredToolReadAllowed(entry.file) && !/^\.env(?:\.|$)/.test(path.posix.basename(entry.file)))) {
+        return sourceUnavailable(paths.root, `source_policy_blocks:${entry.file}`);
+      }
+    }
+    const gitRepoRoot = options.gitRepoRoot || state?.gitRepoRoot || options.fallbackGitRepoRoot;
+    if (!gitRepoRoot) return sourceUnavailable(paths.root, 'source_object_repository_unknown');
+    return { ok: true, paths, manifest, manifestSha256, state, gitRepoRoot: path.resolve(gitRepoRoot) };
+  } catch (error) { return sourceUnavailable(paths.root, 'source_metadata_unreadable', error); }
+}
+
+// flock locks the open file description shared with this process. The parent
+// keeps that descriptor until the operation finishes, even after flock exits;
+// a crashed process releases it in the kernel without an age-based lock guess.
+async function withReviewSourceLock(sourceRoot, operation) {
+  const paths = sourceLifecyclePaths(sourceRoot);
+  let descriptor;
+  try {
+    descriptor = fs.openSync(paths.lock, fs.constants.O_CREAT | fs.constants.O_RDWR | fs.constants.O_NOFOLLOW, 0o600);
+    const child = spawn('/usr/bin/flock', ['--exclusive', '3'],
+      { stdio: ['ignore', 'ignore', 'pipe', descriptor] });
+    let stderr = '';
+    child.stderr.on('data', chunk => { stderr += chunk.toString(); });
+    const acquired = await new Promise(resolve => {
+      child.once('error', error => resolve({ error: error.message }));
+      child.once('exit', code => resolve({ code }));
+    });
+    if (acquired.code !== 0) return sourceUnavailable(paths.root, 'source_lock_unavailable',
+      acquired.error || stderr || 'flock did not acquire ownership');
+    try { return await operation(paths); }
+    catch (error) {
+      const failure = sourceUnavailable(paths.root, 'source_lifecycle_io_failed', error);
+      try {
+        const state = JSON.parse(fs.readFileSync(paths.state, 'utf8'));
+        writeSourceState(paths.state, { ...state, ...failure, updatedAt: new Date().toISOString() });
+      } catch (receiptError) { failure.receiptError = receiptError.message; }
+      return failure;
+    }
+  } catch (error) { return sourceUnavailable(paths.root, 'source_lifecycle_io_failed', error); }
+  finally { if (descriptor !== undefined) fs.closeSync(descriptor); }
+}
+
+function reviewSourceReaders(info) {
+  const readers = [];
+  fs.mkdirSync(info.paths.readers, { recursive: true });
+  for (const name of fs.readdirSync(info.paths.readers)) {
+    const filename = path.join(info.paths.readers, name);
+    let reader;
+    try {
+      if (!/^[0-9a-f]{32}\.json$/.test(name) || !fs.lstatSync(filename).isFile()) {
+        readers.push({ token: name, status: 'unknown' }); continue;
+      }
+      reader = JSON.parse(fs.readFileSync(filename, 'utf8'));
+    } catch (_) { readers.push({ token: name, status: 'unknown' }); continue; }
+    const status = reader.manifestSha256 === info.manifestSha256 ? sourceReaderStatus(reader.owner) : 'unknown';
+    // A dead launcher can leave a source-reading subprocess alive. Without a
+    // matching release receipt, preserve its lease instead of guessing that all
+    // descendants have exited. Later migration gets an explicit interrupted row.
+    readers.push({ token: reader.token, owner: reader.owner, status: status === 'dead' ? 'interrupted' : status });
+  }
+  return readers;
+}
+
+function createSourceReader(info) {
+  const token = crypto.randomBytes(16).toString('hex');
+  const lease = { sourceRoot: info.paths.root, token, manifestSha256: info.manifestSha256,
+    owner: sourceReaderIdentity(), gitRepoRoot: info.gitRepoRoot };
+  fs.mkdirSync(info.paths.readers, { recursive: true });
+  const filename = path.join(info.paths.readers, `${token}.json`);
+  // Acquire the unique name before writing, so a failed write cannot leave an
+  // unowned partial reader that blocks finalization indefinitely.
+  let descriptor = fs.openSync(filename, 'wx', 0o600);
+  try {
+    fs.writeFileSync(descriptor, JSON.stringify(lease) + '\n');
+    fs.fsyncSync(descriptor);
+    fs.closeSync(descriptor);
+    descriptor = null;
+  } catch (error) {
+    if (descriptor !== null) {
+      try { fs.closeSync(descriptor); }
+      catch (closeError) { error.readerCloseError = closeError.message; }
+    }
+    try { fs.unlinkSync(filename); }
+    catch (cleanupError) { error.readerCleanupError = cleanupError.message; }
+    throw error;
+  }
+  return lease;
+}
+
+function verifyReviewObjects(info) {
+  const { manifest, gitRepoRoot } = info;
+  const records = defaultGit(gitRepoRoot, ['ls-tree', '-r', '-z', manifest.tree]).toString().split('\0').filter(Boolean);
+  const treeFiles = new Map(records.map(record => {
+    const tab = record.indexOf('\t');
+    const [mode, type, object] = record.slice(0, tab).split(' ');
+    return [record.slice(tab + 1), { mode, type, object }];
+  }));
+  for (const entry of manifest.files) {
+    const selected = treeFiles.get(entry.file);
+    if (!selected || selected.type !== 'blob' || selected.mode === '120000' || selected.object !== entry.object) {
+      return sourceUnavailable(info.paths.root, `source_object_identity_mismatch:${entry.file}`);
+    }
+  }
+  // Verify the entire source and baseline object closures, including excluded
+  // paths, without exposing any excluded bytes in a reconstructed view.
+  const objects = defaultGit(gitRepoRoot, ['rev-list', '--objects', manifest.tree, manifest.baseTree]).toString()
+    .split('\n').filter(Boolean).map(line => line.split(' ')[0]);
+  const checked = defaultGit(gitRepoRoot, ['cat-file', '--batch-check=%(objectname) %(objecttype)'],
+    { input: objects.join('\n') + '\n' }).toString().trim().split('\n');
+  if (checked.length !== objects.length || checked.some(line => / missing$/.test(line))) {
+    return sourceUnavailable(info.paths.root, 'source_or_baseline_objects_missing');
+  }
+  return { ok: true };
+}
+
+function verifyExpandedReviewSource(info) {
+  if (!fs.existsSync(info.paths.root)) return { ok: true, present: false };
+  const expected = new Map(info.manifest.files.map(entry => [entry.file, entry]));
+  const pending = [''];
+  while (pending.length) {
+    const relative = pending.pop();
+    const absolute = path.join(info.paths.root, relative);
+    const stat = fs.lstatSync(absolute);
+    if (stat.isDirectory()) {
+      for (const name of fs.readdirSync(absolute)) pending.push(relative ? `${relative}/${name}` : name);
+    } else {
+      const entry = expected.get(relative);
+      if (!stat.isFile() || !entry || sha256(fs.readFileSync(absolute)) !== entry.sha256 || stat.size !== entry.bytes) {
+        return sourceUnavailable(info.paths.root, `unique_or_changed_source_bytes:${relative}`);
+      }
+      expected.delete(relative);
+    }
+  }
+  if (expected.size) return sourceUnavailable(info.paths.root, `expanded_source_missing:${expected.keys().next().value}`);
+  return { ok: true, present: true };
+}
+
+function writeReviewLifecycle(info, result) {
+  info.state = { ...info.state, version: 1, gitRepoRoot: info.gitRepoRoot,
+    manifestSha256: info.manifestSha256, tree: info.manifest.tree, baseTree: info.manifest.baseTree,
+    ...result, updatedAt: new Date().toISOString() };
+  writeSourceState(info.paths.state, info.state);
+  return { ...result, sourceRoot: info.paths.root, manifestPath: info.paths.manifest,
+    manifestSha256: info.manifestSha256, receiptPath: info.paths.state };
+}
+
+function retireReviewSource(info) {
+  const readers = reviewSourceReaders(info);
+  if (readers.length) return writeReviewLifecycle(info, { ok: true, status: 'deferred_readers', readers });
+  const verified = verifyReviewObjects(info);
+  if (!verified.ok) return writeReviewLifecycle(info, verified);
+  const expanded = verifyExpandedReviewSource(info);
+  if (!expanded.ok) return writeReviewLifecycle(info, expanded);
+  // Reading each retained blob and matching its hash proves every expanded byte
+  // can be reconstructed before releasing it. Extra or changed bytes block this.
+  for (const entry of info.manifest.files) {
+    const bytes = defaultGit(info.gitRepoRoot, ['cat-file', 'blob', entry.object]);
+    if (bytes.length !== entry.bytes || sha256(bytes) !== entry.sha256) {
+      return writeReviewLifecycle(info, sourceUnavailable(info.paths.root, `retained_blob_mismatch:${entry.file}`));
+    }
+  }
+  if (expanded.present) fs.rmSync(info.paths.root, { recursive: true });
+  return writeReviewLifecycle(info, { ok: true, status: 'released', readers: [],
+    reconstructionVerifiedAt: new Date().toISOString(), reconstructedFiles: info.manifest.files.length });
+}
+
+async function acquireReviewSource(sourceRoot, options = {}) {
+  const initial = readReviewSource(sourceRoot, options);
+  if (!initial.ok || initial.status === 'unmanaged') return initial;
+  return withReviewSourceLock(sourceRoot, async () => {
+    const info = readReviewSource(sourceRoot, options);
+    if (!info.ok) return info;
+    const retentionRefs = retainReviewTrees(info.gitRepoRoot, info.manifest.tree, info.manifest.baseTree);
+    let reconstructed = false;
+    if (!fs.existsSync(info.paths.root)) {
+      const verified = verifyReviewObjects(info);
+      if (!verified.ok) return writeReviewLifecycle(info, verified);
+      const temporary = fs.mkdtempSync(`${info.paths.root}.reconstruct-`);
+      // Preserve a failed partial reconstruction with its explicit path. It has
+      // never been published as readable source and must not be silently used.
+      writeReviewLifecycle(info, { ok: true, status: 'reconstructing', reconstructionPath: temporary,
+        finalizeRequested: true, retentionRefs });
+      for (const entry of info.manifest.files) {
+        const bytes = defaultGit(info.gitRepoRoot, ['cat-file', 'blob', entry.object]);
+        if (bytes.length !== entry.bytes || sha256(bytes) !== entry.sha256) {
+          return writeReviewLifecycle(info, sourceUnavailable(info.paths.root, `retained_blob_mismatch:${entry.file}`));
+        }
+        const filename = path.join(temporary, entry.file);
+        fs.mkdirSync(path.dirname(filename), { recursive: true });
+        fs.writeFileSync(filename, bytes, { flag: 'wx', mode: 0o444 });
+      }
+      fs.renameSync(temporary, info.paths.root);
+      reconstructed = true;
+    }
+    if (!info.state || reconstructed || ['blocked', 'capturing', 'reconstructing', 'released', 'legacy_preserved'].includes(info.state.status)) {
+      if (!reconstructed) {
+        const verified = verifyReviewObjects(info);
+        if (!verified.ok) return writeReviewLifecycle(info, verified);
+      }
+      const expanded = verifyExpandedReviewSource(info);
+      if (!expanded.ok) return writeReviewLifecycle(info, expanded);
+    }
+    // Publish fallible lifecycle metadata before transferring reader ownership.
+    // The source lock prevents retirement between this receipt and the lease.
+    const receipt = writeReviewLifecycle(info, { ok: true, status: 'expanded', retentionRefs,
+      finalizeRequested: info.state?.finalizeRequested === true || reconstructed, reconstructionPath: null });
+    const lease = createSourceReader(info);
+    return { ...receipt, lease, reconstructed };
+  });
+}
+
+async function finalizeReviewSource(sourceRoot, options = {}) {
+  return withReviewSourceLock(sourceRoot, async () => {
+    const info = readReviewSource(sourceRoot, { ...options, required: true });
+    if (!info.ok) return info;
+    const retentionRefs = retainReviewTrees(info.gitRepoRoot, info.manifest.tree, info.manifest.baseTree);
+    writeReviewLifecycle(info, { ok: true, status: 'finalization_requested', finalizeRequested: true, retentionRefs });
+    return retireReviewSource(info);
+  });
+}
+
+async function releaseReviewSource(lease) {
+  if (!lease) return { ok: true, status: 'unmanaged' };
+  return withReviewSourceLock(lease.sourceRoot, async paths => {
+    if (!/^[0-9a-f]{32}$/.test(lease.token)) return sourceUnavailable(paths.root, 'reader_token_invalid');
+    const info = readReviewSource(lease.sourceRoot, { gitRepoRoot: lease.gitRepoRoot, manifestSha256: lease.manifestSha256, required: true });
+    const filename = path.join(paths.readers, `${lease.token}.json`);
+    if (fs.existsSync(filename)) {
+      const reader = JSON.parse(fs.readFileSync(filename, 'utf8'));
+      if (reader.token !== lease.token || JSON.stringify(reader.owner) !== JSON.stringify(lease.owner)) {
+        return sourceUnavailable(paths.root, 'reader_ownership_changed');
+      }
+      fs.unlinkSync(filename);
+    }
+    // Failed capture/metadata validation cannot authorize source deletion, but
+    // it must not strand a reader whose exact ownership was returned to us.
+    if (!info.ok) return { ...info, readerReleased: true };
+    return info.state?.finalizeRequested ? retireReviewSource(info)
+      : writeReviewLifecycle(info, { ok: true, status: 'legacy_preserved', readers: reviewSourceReaders(info) });
+  });
+}
+
 // A read-only evidence view, not a checkout: no .git, executable loading, or
 // working-tree copies. Both revisions are resolved before any source is read.
 function captureGitReviewView({ repoRoot, ref, baseRef, outputDir, evidencePaths = [], git = defaultGit }) {
@@ -438,41 +778,58 @@ function captureGitReviewView({ repoRoot, ref, baseRef, outputDir, evidencePaths
   }
   const tree = git(repoRoot, ['rev-parse', '--verify', '--end-of-options', `${ref}^{tree}`]).toString().trim();
   const baseTree = git(repoRoot, ['rev-parse', '--verify', '--end-of-options', `${baseRef}^{tree}`]).toString().trim();
+  const retentionRefs = retainReviewTrees(repoRoot, tree, baseTree, git);
   fs.mkdirSync(outputDir, { recursive: true });
   const sourceRoot = fs.mkdtempSync(path.join(outputDir, 'source-'));
-  const files = [];
-  const excluded = [];
-  const records = git(repoRoot, ['ls-tree', '-r', '-z', tree]).toString().split('\0').filter(Boolean);
-  for (const record of records) {
-    const tab = record.indexOf('\t');
-    const [mode, type, object] = record.slice(0, tab).split(' ');
-    const file = normalizeExplicitPaths([record.slice(tab + 1)])[0];
-    if ((isPathIgnoredByMercury(file) && !requestedEvidence.has(file)) || type !== 'blob' || mode === '120000') {
-      excluded.push({ file, mode, type });
-      continue;
+  const paths = sourceLifecyclePaths(sourceRoot);
+  const lease = createSourceReader({ paths, manifestSha256: null, gitRepoRoot: path.resolve(repoRoot) });
+  const captureState = { version: 1, gitRepoRoot: path.resolve(repoRoot), tree, baseTree, retentionRefs,
+    finalizeRequested: true, status: 'capturing', manifestSha256: null, updatedAt: new Date().toISOString() };
+  try {
+    writeSourceState(paths.state, captureState);
+    const files = [];
+    const excluded = [];
+    const records = git(repoRoot, ['ls-tree', '-r', '-z', tree]).toString().split('\0').filter(Boolean);
+    for (const record of records) {
+      const tab = record.indexOf('\t');
+      const [mode, type, object] = record.slice(0, tab).split(' ');
+      const file = normalizeExplicitPaths([record.slice(tab + 1)])[0];
+      if ((isPathIgnoredByMercury(file) && !requestedEvidence.has(file)) || type !== 'blob' || mode === '120000') {
+        excluded.push({ file, mode, type });
+        continue;
+      }
+      const bytes = git(repoRoot, ['cat-file', 'blob', object]);
+      const destination = path.join(sourceRoot, file);
+      fs.mkdirSync(path.dirname(destination), { recursive: true });
+      fs.writeFileSync(destination, bytes, { mode: 0o444 });
+      files.push({ file, object, sha256: sha256(bytes), bytes: bytes.length });
     }
-    const bytes = git(repoRoot, ['cat-file', 'blob', object]);
-    const destination = path.join(sourceRoot, file);
-    fs.mkdirSync(path.dirname(destination), { recursive: true });
-    fs.writeFileSync(destination, bytes, { mode: 0o444 });
-    files.push({ file, object, sha256: sha256(bytes), bytes: bytes.length });
+    const evidenceFiles = [...requestedEvidence].map(file => {
+      const captured = files.find(entry => entry.file === file);
+      if (!captured) throw new Error(`Explicit review evidence missing from captured tree: ${file}`);
+      const destination = path.join(sourceRoot, file);
+      const bytes = fs.readFileSync(destination);
+      if (sha256(bytes) !== captured.sha256) throw new Error(`Captured evidence hash mismatch: ${file}`);
+      const text = new (require('util').TextDecoder)('utf-8', { fatal: true }).decode(bytes);
+      const lines = text.split('\n');
+      if (text.endsWith('\n')) lines.pop();
+      if (!lines.length || !text.trim()) throw new Error(`Captured evidence is empty: ${file}`);
+      return { ...captured, total_lines: lines.length, read_ranges: boundedEvidenceRanges(lines.length) };
+    });
+    const manifest = { tree, baseTree, files, excluded, evidenceFiles };
+    const manifestPath = path.join(outputDir, path.basename(sourceRoot) + '.json');
+    fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
+    const manifestSha256 = sha256(fs.readFileSync(manifestPath));
+    lease.manifestSha256 = manifestSha256;
+    writeSourceState(path.join(paths.readers, `${lease.token}.json`), lease);
+    writeSourceState(paths.state, { ...captureState, status: 'expanded', manifestSha256 });
+    return { ...manifest, sourceRoot, manifestPath, manifestSha256, lease };
+  } catch (error) {
+    error.sourceViewLease = lease;
+    try { writeSourceState(paths.state, { ...captureState, ...sourceUnavailable(sourceRoot, 'capture_incomplete', error) }); }
+    catch (receiptError) { error.sourceLifecycleReceiptError = receiptError.message; }
+    throw error;
   }
-  const evidenceFiles = [...requestedEvidence].map(file => {
-    const captured = files.find(entry => entry.file === file);
-    if (!captured) throw new Error(`Explicit review evidence missing from captured tree: ${file}`);
-    const destination = path.join(sourceRoot, file);
-    const bytes = fs.readFileSync(destination);
-    if (sha256(bytes) !== captured.sha256) throw new Error(`Captured evidence hash mismatch: ${file}`);
-    const text = new (require('util').TextDecoder)('utf-8', { fatal: true }).decode(bytes);
-    const lines = text.split('\n');
-    if (text.endsWith('\n')) lines.pop();
-    if (!lines.length || !text.trim()) throw new Error(`Captured evidence is empty: ${file}`);
-    return { ...captured, total_lines: lines.length, read_ranges: boundedEvidenceRanges(lines.length) };
-  });
-  const manifest = { tree, baseTree, files, excluded, evidenceFiles };
-  const manifestPath = path.join(outputDir, path.basename(sourceRoot) + '.json');
-  fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
-  return { ...manifest, sourceRoot, manifestPath, manifestSha256: sha256(fs.readFileSync(manifestPath)) };
 }
 
 function collectExplicitTargetCorpus({
@@ -2956,6 +3313,9 @@ async function runExplicitTargetReview({
 module.exports = {
   boundedEvidenceRanges,
   captureGitReviewView,
+  acquireReviewSource,
+  releaseReviewSource,
+  finalizeReviewSource,
   MAP_SYSTEM_PROMPT,
   REDUCE_SYSTEM_PROMPT,
   FINAL_SYSTEM_PROMPT,

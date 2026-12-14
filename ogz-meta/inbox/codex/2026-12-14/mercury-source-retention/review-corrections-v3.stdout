@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": [
+    "ordinary completion retires only expansion; manifest, unique evidence and idempotence preserved",
+    "uncommitted candidate and exact baseline survive reflog expiry/Git GC and reconstruct byte-for-byte",
+    "lifecycle receipt I/O refusal adds no unowned reader and later cleanup succeeds",
+    "initial capture-state I/O failure returns its lease and removes only that ownership",
+    "old manifest resumes through real file/search/reference/AST/Git tools without working-tree fallback",
+    "two independent reader processes retain the source until the last exact owner releases it",
+    "interrupted reader is reported and retained; no age/PID-only deletion guess",
+    "unknown and modified bytes block retirement and remain intact",
+    "modified-only source blocks deletion and resumed tool reads; unverifiable owners independently prevent deletion",
+    "existing legacy expansions are preserved unless explicitly finalized",
+    "peer session reconstructs and owns both candidate and baseline through asynchronous reader completion",
+    "peer provider failure releases both exact source owners in finally",
+    "changed manifest stops the source consumer before any provider client is constructed",
+    "real ask.js Astra dispatch passes evidence index and explicit candidate/base roots to the real peer stage",
+    "real ask.js completion and preparation-error paths release capture ownership and record lifecycle receipts"
+  ],
+  "paidCalls": 0,
+  "scope": "isolated disposable Git repositories and source copies only",
+  "limitations": [
+    "interrupted or unknown owners remain preserved for explicit later resolution",
+    "no host archives reclaimed, no production review/model dispatch or service operation performed"
+  ]
+}

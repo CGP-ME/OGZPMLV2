@@ -1,3 +1,11 @@
+## 2026-12-14 — Retire completed Mercury source copies with exact reconstruction custody
+
+- Problem: completed pinned reviews could retain redundant expanded repository copies indefinitely. Source/peer readers needed explicit ownership before safe reclamation.
+- Change: retain exact candidate/base Git objects, admitted-file manifest and per-reader ownership; bind actual ask/tool/peer consumers to that lifetime; verify unchanged bytes and zero readers before removing only an expansion. Reconstruct exact admitted blobs for later reads. Preserve unique, legacy and interrupted evidence explicitly.
+- Verification: 17 isolated behavior groups with actual disposable Git/GC, file/AST tools, independent reader processes and real ask/peer orchestration using provider doubles. Includes failed writes/close/rename, actual evidence-index dispatch, reconstruction and final-reader removal. Zero paid calls. [Evidence and exact source](ogz-meta/inbox/codex/2026-12-14/mercury-source-retention/README.md).
+- Review: aligned independent Astra found and rechecked peer evidence-index misclassification, ownership handoff and unsuccessful publication. Final tree 62667f6d167e874bc0708add5ef5da1299359a1f is clean under Trey's Mercury exception. Every complete answer and failed/corrected verification attempt is retained.
+- Limits/activation: no historical migration, paid review, RAG rebuild or bot operation. Interrupted/unknown owners remain deferred; local custom refs require separate backup. Inherited react-loop edits remain excluded; no whole-harness approval or fresh Mercury index claim.
+
 ## 2026-12-14 — Connect state-integrity outcomes through the customer trace consumer
 
 - Problem: thirteen StateManager emissions passed an empty TraceSpine context, bypassing its owned authenticated socket and current observability settings. Raw persistence/ledger exception detail also needed an explicit customer boundary.

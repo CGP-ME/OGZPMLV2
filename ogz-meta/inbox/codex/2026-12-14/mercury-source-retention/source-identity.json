@@ -1,0 +1,28 @@
+{
+  "reviewTree": "62667f6d167e874bc0708add5ef5da1299359a1f",
+  "reviewBase": "f7d29264d562e147e9feae5a4158c507611b392d",
+  "files": {
+    "trai_brain/mercury-bridge/evidence-ingestion.js": {
+      "gitBlob": "a3081dea5ff1c77e1362259f2ee90a2f5d66e4c5",
+      "sha256": "584f7513d541d5a173e13246c360db41af2a35fec4e5f36c5abdf9ebfcbbc460"
+    },
+    "trai_brain/mercury-bridge/ask.js": {
+      "gitBlob": "5ba52de364cd9da5ed38faccf91adf35e502cb90",
+      "sha256": "ece943cdeaac9d66ef92947b2134d517b5031d412abbddb60c765ce1178763a6"
+    },
+    "trai_brain/mercury-bridge/tool-adapter.js": {
+      "gitBlob": "bf269d47cd592497a6eb883f2b93f8f3eea995a7",
+      "sha256": "e55146ad00090831f657b346ea228a8e47729f6e123ed5510c28240dbb13f6dd"
+    },
+    "trai_brain/mercury-bridge/adversarial-review.js": {
+      "gitBlob": "15bfae4c0c82695798f4c156520ddcd6c1423971",
+      "sha256": "9d70f1fe5197f871b3512e3ce7fa50a66ae62f717d47107ed8eb7aebcc08d252"
+    }
+  },
+  "inheritedHarnessContext": {
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+    "scope": "inherited file preserved and excluded from delivery; provider behavior was doubled in the isolated orchestration check"
+  },
+  "behaviorVerifiedTree": "1735ab12cf81778e805ee53cfd3ea34684cc5e0f",
+  "finalDelta": "two unused built-in imports removed; independent source comparison confirms no other change"
+}

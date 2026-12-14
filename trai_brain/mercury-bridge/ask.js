@@ -48,7 +48,8 @@ const config = require('./config');
 const { ask } = require('./searcher');
 const { runReactLoop, formatToolTelemetry, mergeCandidateSetRechecks } = require('./react-loop');
 const { createToolAdapter } = require('./tool-adapter');
-const { normalizeExplicitPaths, collectExplicitTargetCorpus, buildExplicitReviewCorpus, runExplicitTargetReview, captureGitReviewView } = require('./evidence-ingestion');
+const { normalizeExplicitPaths, collectExplicitTargetCorpus, buildExplicitReviewCorpus, runExplicitTargetReview,
+  captureGitReviewView, releaseReviewSource } = require('./evidence-ingestion');
 const { scanRepo: scanSerenaSymbols } = require('../../tools/serena-symbol-scanner');
 const { routeQuery, hasAttackCommand } = require('./query-router');
 const { createMercuryLlmClient } = require('./llm-client');
@@ -1042,6 +1043,12 @@ async function runAgentic(query, opts) {
   let indexFreshness = null;
   let queryEmbedding;
   let retrieval = { method: explicitTargetReview ? 'source_snapshot' : 'not_started', embedding: { status: 'not_requested', error: null } };
+  const sourceLeases = [];
+  const sourceLifecycle = [];
+  async function closeReviewSources() {
+    for (const lease of sourceLeases.splice(0).reverse()) sourceLifecycle.push(await releaseReviewSource(lease));
+    return sourceLifecycle;
+  }
 
   try {
     const reviewView = pinnedReviewRequested ? captureGitReviewView({
@@ -1049,6 +1056,7 @@ async function runAgentic(query, opts) {
       evidencePaths: (opts.evidenceSources || []).map(descriptor => parseEvidenceSourceDescriptor(descriptor).path),
       outputDir: path.join(config.REPO_ROOT, RUN_LEDGER_DIR, rawRunId),
     }) : null;
+    if (reviewView?.lease) sourceLeases.push(reviewView.lease);
     const reviewRoot = reviewView ? reviewView.sourceRoot : config.REPO_ROOT;
     evidenceSources = resolveEvidenceSources({
       repoRoot: reviewRoot, query, descriptors: opts.evidenceSources || [],
@@ -1139,7 +1147,7 @@ async function runAgentic(query, opts) {
     const toolAdapter = createToolAdapter({
       repoRoot: reviewRoot,
       gitRepoRoot: config.REPO_ROOT,
-      reviewSource: reviewView && { tree: reviewView.tree, baseTree: reviewView.baseTree },
+      reviewSource: reviewView && { tree: reviewView.tree, baseTree: reviewView.baseTree, manifestSha256: reviewView.manifestSha256 },
       mongoStore: store,
     });
 
@@ -1278,6 +1286,7 @@ async function runAgentic(query, opts) {
 
     let peerSourceContext = '';
     const peerEvidenceDirs = [];
+    const peerSourceRoots = [];
     if (reviewerSelection.selected.some(id => id === 'astra' || id === 'fable')) {
       const directory = path.join(config.REPO_ROOT, RUN_LEDGER_DIR, rawRunId, 'peer-evidence');
       fs.mkdirSync(directory, { recursive: true });
@@ -1296,6 +1305,8 @@ async function runAgentic(query, opts) {
       });
       const baseline = reviewView ? captureGitReviewView({ repoRoot: config.REPO_ROOT,
         ref: reviewView.baseTree, baseRef: reviewView.baseTree, outputDir: directory }) : null;
+      if (baseline?.lease) sourceLeases.push(baseline.lease);
+      if (baseline?.sourceRoot) peerSourceRoots.push(baseline.sourceRoot);
       const currentFiles = new Map((reviewView?.files || []).map(file => [file.file, file.object]));
       const baselineFiles = new Map((baseline?.files || []).map(file => [file.file, file.object]));
       fs.writeFileSync(evidenceFile, JSON.stringify({
@@ -1388,7 +1399,7 @@ async function runAgentic(query, opts) {
 
         const output = await runPeerSourceReview({
           reviewerId: reviewer.id, reviewRoot, query, intentPrompt: mercuryQuery, reviewIntent, phase, evidence,
-          sourceContext: peerSourceContext, evidenceDirs: peerEvidenceDirs,
+          sourceContext: peerSourceContext, evidenceDirs: peerEvidenceDirs, reviewSourceRoots: peerSourceRoots,
           persistRaw: persistReviewRaw, evidenceSources,
         });
         if (output.ok !== true) {
@@ -1535,6 +1546,7 @@ async function runAgentic(query, opts) {
       }
     }
 
+    result.sourceLifecycle = await closeReviewSources();
     const ledgerEntry = buildRunLedgerEntry({
       repoRoot: config.REPO_ROOT,
       query,
@@ -1551,6 +1563,7 @@ async function runAgentic(query, opts) {
       evidenceSources,
       inputProvenance,
     });
+    ledgerEntry.source_lifecycle = result.sourceLifecycle;
     ledgerEntry.alert = await notifyRunAlerts(ledgerEntry);
     result.runLedger = writeRunLedgerEntry({
       repoRoot: config.REPO_ROOT,
@@ -1564,6 +1577,8 @@ async function runAgentic(query, opts) {
     return result;
 
   } catch (err) {
+    if (err.sourceViewLease) sourceLeases.push(err.sourceViewLease);
+    await closeReviewSources();
     if (err.retrieval) {
       retrieval = err.retrieval;
       indexFreshness = retrieval.index;
@@ -1587,6 +1602,7 @@ async function runAgentic(query, opts) {
       evidenceSources,
       inputProvenance,
     });
+    ledgerEntry.source_lifecycle = sourceLifecycle;
     ledgerEntry.alert = await notifyRunAlerts(ledgerEntry);
     err.mercuryRunLedger = writeRunLedgerEntry({
       repoRoot: config.REPO_ROOT,
@@ -1594,6 +1610,7 @@ async function runAgentic(query, opts) {
     });
     throw err;
   } finally {
+    await closeReviewSources();
     if (storeConnected) {
       await store.disconnect();
     }
@@ -1617,6 +1634,9 @@ function printDispatchReceipt(result) {
   console.log('═══ RECEIPT ═══');
   console.log(`verdict:         ${entry.verdict || 'unknown'}`);
   console.log(`cost:            run=${formatCost(entry.run_cost)} | today=${formatCost(entry.daily_cost_total)} | month=${formatCost(entry.monthly_cost_total)}`);
+  for (const source of entry.source_lifecycle || []) {
+    console.log(`source storage:  ${source.status}${source.reason ? ` (${source.reason})` : ''}; manifest=${source.manifestPath || source.sourceRoot}; receipt=${source.receiptPath || 'unavailable'}`);
+  }
   const panel = entry.reviewer_panel;
   if (panel) {
     const synthesis = ['architecture', 'planning'].includes(panel.reviewIntent);
