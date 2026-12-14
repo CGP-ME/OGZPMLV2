@@ -537,6 +537,12 @@ subsequent entries identify their own dated verification and activation evidence
 
 ### OBS-021 — Which records preserve the audit, and can missing writes be detected?
 
+- **December 14 logging boundary:** [Current closeout plan](../../2026-12-14/logging-closeout-plan/README.md)
+  identifies the console/dashboard enablement coupling in TraceSpine and the
+  dominant EVAL-TRACE prefix in one bounded log sample. The bot is now deliberately
+  stopped under the separately delivered restart repair. Diagnostic retention and
+  complete customer-history delivery remain proposed/unverified; no logging or
+  audit-deletion policy was activated by that restart repair.
 - **Answer available:** The [information-ownership research and parent review](../../2026-12-01/full-walk-independent-audit/2026-12-12-wave/observability-storage/PARENT-REVIEW.md)
   identify financial/recovery records, replay tails, learned state, unique review
   evidence and reproducible source expansions by their actual producers/readers.

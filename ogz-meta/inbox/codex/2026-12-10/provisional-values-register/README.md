@@ -259,6 +259,12 @@ pending retention design's 256 MiB total, seven-day age, 8 MiB segment target an
 capacity. No existing value or customer-history retention changed. Conditions
 for source-copy cleanup are separate from any later protected-history migration.
 
+December 14: the [logging closeout plan](../../2026-12-14/logging-closeout-plan/README.md)
+retains the proposed 256 MiB total and seven-day window. Full-budget behavior while
+Q: is offline remains an operator decision: expire old classified diagnostics or
+pause new optional diagnostic writes. No storage value is installed or calibrated;
+protected customer history and trading settings are unchanged.
+
 The [independent lifecycle wave](../../2026-12-01/full-walk-independent-audit/2026-12-11-wave/COMPARISON.md)
 adds source inventories for later calibration without declaring existing settings
 new provisional choices or selecting replacements:
