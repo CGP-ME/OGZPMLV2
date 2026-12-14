@@ -1,0 +1,4 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+ReferenceError: packet is not defined
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-current-trace-routing.cjs:66:26)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

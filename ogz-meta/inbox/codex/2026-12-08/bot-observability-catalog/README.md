@@ -618,3 +618,14 @@ For a future public docsheet, derive each statement from a supported entry and
 show a curated example on the actual customer surface. Keep engineering-only
 inspection procedures distinct from features customers can directly access.
 Recheck the evidence against the release being sold and retain unresolved limits.
+
+### December 14 delivery update — Console detail versus structured trace
+
+The [isolated delivery receipt](../../2026-12-14/logging-delivery/trace-routing.log)
+shows actual TraceSpine events reaching a loopback dashboard socket with console
+detail disabled, with and without subscribers. Console enablement no longer owns
+that delivery path. [Independent source review](../../2026-12-14/logging-delivery/TRACE-ROUTING-REVIEW.md)
+found no introduced defect and identified a separate existing StateManager empty-
+context producer gap. Transport remains best effort; no live paper or actual browser
+acceptance is claimed. The bot is deliberately stopped. Required financial records
+remain under their existing owners; this is not a retention or complete audit claim.

@@ -314,14 +314,17 @@ function emitTraceEventToDashboardUnsafe(ctx, event, fields, fieldsCoerced = fal
 
 function emitTrace(ctx, event, fields = {}) {
   const traceEnabled = isTraceEnabled(ctx);
-  if (!traceEnabled && traceSubscribers.size === 0) return;
+  const dashboardConnected = ctx?.dashboardWs?.readyState === 1;
+  if (!traceEnabled && traceSubscribers.size === 0 && !dashboardConnected) return;
   const traceFields = coerceTraceFields(ctx, fields);
   notifyTraceSubscribers(ctx, event, traceFields, true);
-  if (!traceEnabled) return;
-  const parts = safeTraceEntries(ctx, traceFields)
-    .filter(([, value]) => value !== undefined)
-    .map(([key, value]) => `${key}=${renderTraceValue(value)}`);
-  console.log(`[EVAL-TRACE][${event}] ${parts.join(' ')}`);
+  if (traceEnabled) {
+    const parts = safeTraceEntries(ctx, traceFields)
+      .filter(([, value]) => value !== undefined)
+      .map(([key, value]) => `${key}=${renderTraceValue(value)}`);
+    console.log(`[EVAL-TRACE][${event}] ${parts.join(' ')}`);
+  }
+  // Structured decision visibility is independent of optional console detail.
   emitTraceEventToDashboard(ctx, event, traceFields, true);
 }
 
