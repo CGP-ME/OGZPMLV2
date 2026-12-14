@@ -568,6 +568,16 @@ function requireNonNegativeInteger(value, field, caller) {
 }
 
 class StateManager {
+  // TraceSpine consumes the current canonical observability settings and the
+  // socket this owner already maintains. Do not invent a candle/account scope
+  // for an integrity event that may describe a different restored position.
+  get config() {
+    return {
+      ...ConfigLoader.get('observability'),
+      enableBacktestMode: ConfigLoader.get('mode.backtest'),
+    };
+  }
+
   /**
    * Creates a new StateManager instance.
    * Initializes default state, sets up listeners, and loads persisted state.
@@ -781,7 +791,7 @@ class StateManager {
         }
       : null;
     if (initialBalanceIssue) {
-      emitTrace({}, 'EQUITY_INTEGRITY_UNTRUSTED', {
+      emitTrace(this, 'EQUITY_INTEGRITY_UNTRUSTED', {
         code: initialBalanceIssue.code,
         reason: initialBalanceIssue.reason,
         fallbackEquity: initialBalanceIssue.fallbackEquity,
@@ -905,7 +915,7 @@ class StateManager {
     if (!(activeTrades instanceof Map)) {
       const reason = `[StateManager] activeTrades exposure invariant failed: expected Map, got ${Object.prototype.toString.call(activeTrades)}`;
       console.error(reason);
-      emitTrace({}, 'DIRECTION_INTEGRITY_ACTIVE_TRADES_CONTAINER_REFUSAL', {
+      emitTrace(this, 'DIRECTION_INTEGRITY_ACTIVE_TRADES_CONTAINER_REFUSAL', {
         code: DIRECTION_INTEGRITY_EXIT_REFUSAL,
         reason,
         manualReconciliationRequired: true,
@@ -949,7 +959,7 @@ class StateManager {
     if (!(activeTrades instanceof Map)) {
       const reason = `[StateManager] activeTrades signed exposure invariant failed: expected Map, got ${Object.prototype.toString.call(activeTrades)}`;
       console.error(reason);
-      emitTrace({}, 'DIRECTION_INTEGRITY_ACTIVE_TRADES_CONTAINER_REFUSAL', {
+      emitTrace(this, 'DIRECTION_INTEGRITY_ACTIVE_TRADES_CONTAINER_REFUSAL', {
         code: DIRECTION_INTEGRITY_EXIT_REFUSAL,
         reason,
         manualReconciliationRequired: true,
@@ -1060,7 +1070,7 @@ class StateManager {
       });
     }
 
-    emitTrace({}, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', {
+    emitTrace(this, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', {
       code: saveResult.code || 'STATE_PERSIST_FAILED',
       action,
       symbol: haltResult.symbol || symbol || null,
@@ -1105,7 +1115,7 @@ class StateManager {
     };
 
     this.state.statePersistenceIntegrity = failure;
-    emitTrace({}, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', failure);
+    emitTrace(this, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', failure);
     console.error(`[StateManager] STATE PERSISTENCE FAILED during ${source}: ${errorMessage}`);
     return failure;
   }
@@ -1175,7 +1185,7 @@ class StateManager {
         this.state = snapshot;
       }
       console.error('[StateManager] Update failed:', error);
-      emitTrace({}, 'STATE_UPDATE_FAILED', {
+      emitTrace(this, 'STATE_UPDATE_FAILED', {
         action: context.action || 'STATE_UPDATE',
         tradeId: context.tradeId || context.orderId || null,
         fillId: context.fillId || null,
@@ -1681,7 +1691,7 @@ class StateManager {
     const tradeId = firstNonEmptyString(ledgerToWrite?.tradeId, ledgerToWrite?.orderId, outcome.tradeId);
     const symbol = firstNonEmptyString(ledgerToWrite?.symbol, outcome.symbol);
     console.error('[LEDGER] Failed to persist decision ledger:', reason);
-    emitTrace({}, 'DECISION_LEDGER_RECONCILIATION_REQUIRED', {
+    emitTrace(this, 'DECISION_LEDGER_RECONCILIATION_REQUIRED', {
       tradeId,
       symbol,
       reason,
@@ -2268,7 +2278,7 @@ class StateManager {
       }),
     }, 'StateManager.directionIntegrityHalt');
 
-    emitTrace({}, 'DIRECTION_INTEGRITY_SYMBOL_HALT', {
+    emitTrace(this, 'DIRECTION_INTEGRITY_SYMBOL_HALT', {
       symbol: normalized,
       code: DIRECTION_INTEGRITY_EXIT_REFUSAL,
       reason,
@@ -2363,7 +2373,7 @@ class StateManager {
       quarantineStatus: 'quarantined',
     });
 
-    emitTrace({}, 'DIRECTION_INTEGRITY_TRADE_QUARANTINED', {
+    emitTrace(this, 'DIRECTION_INTEGRITY_TRADE_QUARANTINED', {
       symbol,
       tradeId: resolvedTradeId,
       source,
@@ -2411,7 +2421,7 @@ class StateManager {
           reason: brokerUnverifiableLane.reason,
         };
         preservedEvidenceRecords.push(preserved);
-        emitTrace({}, 'BROKER_UNVERIFIABLE_EVIDENCE_PRESERVED', {
+        emitTrace(this, 'BROKER_UNVERIFIABLE_EVIDENCE_PRESERVED', {
           ...preserved,
           source,
           manualReconciliationRequired: true,
@@ -2591,7 +2601,7 @@ class StateManager {
       affectedLanes,
     };
 
-    emitTrace({}, 'BROKER_UNVERIFIABLE', this.state.brokerVerificationIntegrity);
+    emitTrace(this, 'BROKER_UNVERIFIABLE', this.state.brokerVerificationIntegrity);
     console.error(`[StateManager] BROKER_UNVERIFIABLE: ${affectedLanes.map(lane => `${lane.brokerId}:${lane.executionMode}:${lane.actualKeyPrefix}->${lane.expectedKeyPrefix}`).join(', ')}`);
     return true;
   }
@@ -3179,7 +3189,7 @@ class StateManager {
         persistence: getConfigValue('mode.backtest') ? 'backtest_memory_only' : 'state_file',
         effectiveAt: 'next_exit_evaluation',
       };
-      emitTrace({}, 'TRADE_STOP_UPDATED', receipt);
+      emitTrace(this, 'TRADE_STOP_UPDATED', receipt);
       return receipt;
     } finally {
       this.releaseLock();
@@ -4357,7 +4367,7 @@ class StateManager {
     } catch (error) {
       console.error('[StateManager] Failed to save state:', error);
       if (!options || options.suppressPersistenceFailureTrace !== true) {
-        emitTrace({}, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', {
+        emitTrace(this, 'STATE_PERSISTENCE_RECONCILIATION_REQUIRED', {
           code: 'STATE_PERSIST_FAILED',
           error: error.message,
           persistenceSucceeded: false,

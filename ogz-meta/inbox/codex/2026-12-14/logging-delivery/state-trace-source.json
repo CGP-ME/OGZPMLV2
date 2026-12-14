@@ -1,0 +1,30 @@
+{
+  "reviewTree": "0c0fae11972870d8fe35c7b2e73b3e63da031639",
+  "base": "f7d29264d562e147e9feae5a4158c507611b392d",
+  "files": {
+    "core/StateManager.js": {
+      "blob": "9313fd0f3697aafb2774ae2e65b9c251eaadf842",
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    "core/TraceSpine.js": {
+      "blob": "65c6c86074660c18daed2205b9b794c7d37ed37c",
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f"
+    },
+    "public/js/panels/live-report.js": {
+      "blob": "bf09d2430fff16221f0b736d38a90155c4aedbcb",
+      "sha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef"
+    },
+    "foundation/ConfigLoader.js": {
+      "blob": "081e2799df231760991117421c2c6fe65899db2a",
+      "sha256": "f24f2e9ce94a1743506e7b4c1a06a2e81cb901e042db2210ee163a90ea1537e6"
+    },
+    "config/settings.json": {
+      "blob": "e5990ebea1c8b29303fb3b9cebd2a6a3305e3a07",
+      "sha256": "7f3cac0d111dd39b1f45f8af203458edda07f23f08d89bece769c6f9e8df1050"
+    },
+    "config/internals.json": {
+      "blob": "6966eb7776717a9f28ee67fc2837da0a82ed4042",
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] STATE PERSISTENCE FAILED during synthetic: /private/synthetic-credential-file
+[LEDGER] Failed to persist decision ledger: /private/synthetic-credential-file
+[StateManager] activeTrades exposure invariant failed: expected Map, got [object Object]
+[StateManager] activeTrades signed exposure invariant failed: expected Map, got [object Object]
+[StateManager] Update failed: Error: /private/synthetic-credential-file
+    at Object.get [as fixture] (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-state-trace.cjs:21:80)
+    at StateManager._applyStateUpdatesLocked (/opt/ogzprime/OGZPMLV2/core/StateManager.js:1129:31)
+    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-14/logging-delivery/fixtures/check-state-trace.cjs:22:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+{"status":"verified","candidateTree":"86a9024a27b73b709f24ca460c2f83e833c18653","actualStateManagerProducerEvents":5,"realLoopbackFrames":5,"consoleDetailDisabled":true,"rawFailureDetailsPrivate":true,"financialFailureFlagsPreserved":true,"missingScopeNotInvented":true,"scope":"isolated direct producer methods, not full financial execution or authenticated browser"}

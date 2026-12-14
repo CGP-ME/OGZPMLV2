@@ -1,3 +1,11 @@
+## 2026-12-14 — Connect state-integrity outcomes through the customer trace consumer
+
+- Problem: thirteen StateManager emissions passed an empty TraceSpine context, bypassing its owned authenticated socket and current observability settings. Raw persistence/ledger exception detail also needed an explicit customer boundary.
+- Change: use the existing owner/socket and canonical configuration getter; preserve supplied identity and financial failure flags while bounding three private error classes. Complete the loaded live-report vocabulary for all ten affected events and display persistence/mutation/journal/trust/reconciliation outcomes, including false values. No financial calculation, halt/reset behavior or trading rule changed.
+- Verification: five actual producer calls, real isolated loopback WebSocket delivery and actual panel rendering with DOM doubles; exact source/configuration blobs pinned. Customer text preserves unjournaled versus failed execution and real reconciliation flags; raw synthetic private details remain private. [Receipt and source identity](ogz-meta/inbox/codex/2026-12-14/logging-delivery/STATE-TRACE-OPERATIONS.md).
+- Review: independent aligned Astra first found the missing consumer vocabulary; producer/consumer correction received no_break_found on tree 0c0fae11972870d8fe35c7b2e73b3e63da031639 under Trey's unpaid-Mercury exception. Complete reviews retained.
+- Limits/activation: transient delivery and latest-event display, no durable trace replay or complete scope guarantee. Bot remains deliberately stopped; no live financial execution or authenticated browser proof claimed. Inherited StateManager strategyStopLossPercent edit remains excluded.
+
 ## 2026-12-14 — Remove diagnostic-write authority over selected protective exits
 
 - **Problem:** When both decision-autopsy destinations failed, TradingLoop threw before handing an already requested exit to execution. Independent review reproduced the reachable source path; this was a pre-existing diagnostic veto over protective closes.

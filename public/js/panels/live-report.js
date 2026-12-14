@@ -78,6 +78,16 @@
         'ORDER_EXECUTE_START',
         'ORDER_PLAN',
         'REST_RECOVERY_SCOPE_REJECTED',
+        'BROKER_UNVERIFIABLE',
+        'BROKER_UNVERIFIABLE_EVIDENCE_PRESERVED',
+        'DECISION_LEDGER_RECONCILIATION_REQUIRED',
+        'DIRECTION_INTEGRITY_ACTIVE_TRADES_CONTAINER_REFUSAL',
+        'DIRECTION_INTEGRITY_SYMBOL_HALT',
+        'DIRECTION_INTEGRITY_TRADE_QUARANTINED',
+        'EQUITY_INTEGRITY_UNTRUSTED',
+        'STATE_PERSISTENCE_RECONCILIATION_REQUIRED',
+        'STATE_UPDATE_FAILED',
+        'TRADE_STOP_UPDATED',
         'STATE_MUTATION',
         'STRATEGY_DECISION',
         'STRATEGY_HISTORY',
@@ -1076,6 +1086,25 @@
                 if (fields[key] != null) bits.push(key + ' ' + eventText(fields[key]));
             }
         }
+        // Display supplied outcomes even when false. An absent field is unknown,
+        // never evidence that state was saved, a close filled or a halt cleared.
+        for (const [key, label] of [
+            ['tradeId', 'trade'], ['fillId', 'fill'],
+            ['persistenceSucceeded', 'state saved'], ['stateMutationSucceeded', 'state changed'],
+            ['journalStatus', 'journal'], ['trustStatus', 'trust'],
+            ['symbolHalted', 'symbol halted'], ['haltStanding', 'existing halt'], ['haltCreated', 'new halt'],
+            ['manualReconciliationRequired', 'reconciliation required'], ['operatorActionRequired', 'operator action required'],
+            ['brokerFlatVerified', 'broker flat verified'], ['protectiveExitNotBlocked', 'protective exit not blocked'],
+            ['applied', 'applied'], ['persistence', 'persistence'], ['effectiveAt', 'effective at'],
+        ]) {
+            if (fields[key] != null) bits.push(label + ' ' + eventText(fields[key]));
+        }
+        if (normalizedName === 'TRADE_STOP_UPDATED' && fields.operatorStop) {
+            if (fields.operatorStop.price != null) bits.push('stop price ' + eventText(fields.operatorStop.price));
+            if (fields.operatorStop.previousPrice != null) bits.push('previous stop ' + eventText(fields.operatorStop.previousPrice));
+        }
+        const reconciliationRequired = fields.manualReconciliationRequired === true;
+        const operatorActionRequired = fields.operatorActionRequired === true;
         if (skipReason != null) bits.push('skip ' + eventText(skipReason));
         if (confidencePct != null) bits.push('confidence ' + (confidencePctText || eventText(confidencePct)));
         else if (confidenceRaw != null) bits.push('confidence ' + (confidenceRawText || eventText(confidenceRaw)));
@@ -1113,7 +1142,9 @@
             actionRequired: !hasEventName
                 ? 'action required fix trace payload schema'
                 : (!knownEvent ? 'action required add trace vocabulary'
-                    : (autopsyPayloadMissing || autopsyPayloadMalformed ? 'action required fix trace payload schema' : null)),
+                    : (autopsyPayloadMissing || autopsyPayloadMalformed ? 'action required fix trace payload schema'
+                        : reconciliationRequired ? 'action required reconcile recorded integrity failure'
+                            : operatorActionRequired ? 'action required inspect recorded failure' : null)),
             receivedAt: Date.now(),
             eventAt,
             knownEvent

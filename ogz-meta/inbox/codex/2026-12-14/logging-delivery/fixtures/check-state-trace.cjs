@@ -1,0 +1,44 @@
+'use strict';
+require(process.cwd()+'/test/helpers/require-isolation.cjs')();
+const fs=require('fs'),assert=require('assert/strict'),vm=require('vm');
+const bundle=JSON.parse(fs.readFileSync(process.argv[2]));for(const[n,s]of Object.entries(bundle.files))fs.writeFileSync(n,s);
+fs.writeFileSync(__dirname+'/state-trace.env','ALPACA_API_KEY=fixture\nALPACA_API_SECRET=fixture\nKRAKEN_API_KEY=fixture\nKRAKEN_API_SECRET=fixture\nWEBSOCKET_AUTH_TOKEN=fixture\n');process.env.PROFILE='paper';process.env.DOTENV_CONFIG_PATH=__dirname+'/state-trace.env';
+const Config=require(process.cwd()+'/foundation/ConfigLoader');Config.load({role:'bot',silent:true});
+const {StateManager}=require(process.cwd()+'/core/StateManager');
+const {subscribeTrace}=require(process.cwd()+'/core/TraceSpine');const {WebSocket,WebSocketServer}=require('ws');
+const privateFrames=[],frames=[];const unsubscribe=subscribeTrace(f=>privateFrames.push(f));
+const server=new WebSocketServer({host:'127.0.0.1',port:0});
+(async()=>{
+ await new Promise(resolve=>server.once('listening',resolve));
+ const arrived=new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(new Error('missing integrity frames')),3000);server.once('connection',socket=>socket.on('message',bytes=>{frames.push(JSON.parse(bytes));if(frames.length===5){clearTimeout(timeout);resolve();}}));});
+ const socket=new WebSocket('ws://127.0.0.1:'+server.address().port);await new Promise(resolve=>socket.once('open',resolve));
+ const owner=Object.create(StateManager.prototype);owner.state={activeTrades:new Map()};owner.dashboardWs=socket;
+ assert.equal(owner.config.evalTraceEnabled,false);assert.equal(owner.config.traceEventMaxBufferedBytes,Config.get('observability.traceEventMaxBufferedBytes'));
+ const marker='/private/synthetic-credential-file';
+ owner._recordStatePersistenceBoundaryFailure({code:'STATE_PERSIST_FAILED',error:marker},'synthetic');
+ owner._routeDecisionLedgerWriteFailure(new Error(marker),{tradeId:'fixture-trade',symbol:'SYNTHETIC'},'synthetic');
+ owner._getActiveTradeExposureUsd({});owner._getActiveTradeSignedExposureUsd({});
+ const bad={};Object.defineProperty(bad,'fixture',{enumerable:true,get(){throw new Error(marker);}});
+ const update=owner._applyStateUpdatesLocked(bad,{action:'fixture',tradeId:'fixture-trade'});assert.equal(update.success,false);
+ await arrived;
+ assert.equal(frames.length,5);assert(!JSON.stringify(frames).includes(marker));assert(JSON.stringify(privateFrames).includes(marker));
+ for(const f of frames){assert.equal(f.type,'trace_event');assert.equal(f.timeframe,null);assert.equal(f.accountId,null);}
+ const persistence=frames.find(f=>f.event==='STATE_PERSISTENCE_RECONCILIATION_REQUIRED');assert.equal(persistence.fields.persistenceSucceeded,false);assert.equal(persistence.fields.manualReconciliationRequired,true);assert.equal(persistence.fields.status,'untrusted');
+ const ledger=frames.find(f=>f.event==='DECISION_LEDGER_RECONCILIATION_REQUIRED');assert.equal(ledger.fields.tradeId,'fixture-trade');assert.equal(ledger.fields.journalStatus,'unjournaled');
+ assert.equal(frames.find(f=>f.event==='STATE_UPDATE_FAILED').fields.stateMutationSucceeded,false);
+ const refs=new Map(),handlers={};let panel;
+ const element=()=>({textContent:'',innerHTML:'',style:{},dataset:{},classList:{add(){},remove(){}},appendChild(){},addEventListener(){},removeEventListener(){},querySelector(){return null;}});
+ const mount=element();mount.querySelector=selector=>{const m=selector.match(/data-k="([^"]+)"/);if(!m)return null;if(!refs.has(m[1]))refs.set(m[1],element());return refs.get(m[1]);};
+ const browser={console,localStorage:{getItem(){return null;}},setInterval(){return 1;},clearInterval(){},setTimeout(){},document:{getElementById(id){return id==='liveReport'?mount:null;},createElement:element,createDocumentFragment:element,addEventListener(){},head:{appendChild(){}}},window:{OGZ:{get(name){return name==='Socket'?{registerHandler(name,handler){handlers[name]=handler;}}:null;},register(name,value){if(name==='LiveReport')panel=value;}}}};
+ vm.runInNewContext(fs.readFileSync('public/js/panels/live-report.js','utf8'),browser);panel.init();assert.equal(panel._compute().mounted,true);
+ const displayed=[];
+ for(const frame of frames){handlers.trace_event(frame);const text=refs.get('trace').textContent,meta=refs.get('traceMeta').textContent;assert(text.includes(frame.event));assert(!text.includes('UNMAPPED_TRACE_EVENT'));assert(!meta.includes('add trace vocabulary'));assert(!text.includes(marker));if(frame.fields.manualReconciliationRequired===true)assert(meta.includes('reconcile recorded integrity failure'));displayed.push({event:frame.event,text,meta});}
+ assert(displayed.find(f=>f.event==='DECISION_LEDGER_RECONCILIATION_REQUIRED').text.includes('journal unjournaled'));
+ assert(displayed.find(f=>f.event==='STATE_PERSISTENCE_RECONCILIATION_REQUIRED').text.includes('state saved false'));
+ assert(displayed.find(f=>f.event==='STATE_UPDATE_FAILED').text.includes('state changed false'));
+ handlers.trace_event({event:'STATE_UPDATE_FAILED',fields:{manualReconciliationRequired:false,persistenceSucceeded:false}});assert(!refs.get('traceMeta').textContent.includes('action required'));assert(refs.get('trace').textContent.includes('state saved false'));
+ handlers.trace_event({event:'FIXTURE_UNKNOWN',fields:{}});assert(refs.get('trace').textContent.includes('UNMAPPED_TRACE_EVENT'));
+ console.log(JSON.stringify({customerPanelActualSummaries:displayed}));panel.teardown();
+ unsubscribe();socket.close();await new Promise(resolve=>server.close(resolve));
+ console.log(JSON.stringify({status:'verified',candidateTree:bundle.tree,actualStateManagerProducerEvents:5,realLoopbackFrames:frames.length,consoleDetailDisabled:true,rawFailureDetailsPrivate:true,financialFailureFlagsPreserved:true,missingScopeNotInvented:true,customerConsumerRenderedOutcomes:true,scope:'isolated actual producer methods, real loopback WebSocket and actual panel with DOM doubles; not full financial execution or authenticated browser'}));
+})().catch(error=>{console.error(error);server.close();process.exitCode=1;});

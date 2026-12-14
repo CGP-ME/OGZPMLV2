@@ -278,7 +278,28 @@ const AUTOPSY_PUBLIC_ERROR_CODES = new Set([
   'ERR_INVALID_ARG_TYPE', 'ERR_OUT_OF_RANGE',
 ]);
 
+const STATE_PUBLIC_FAILURES = Object.freeze({
+  STATE_PERSISTENCE_RECONCILIATION_REQUIRED: 'state_persistence_failed',
+  STATE_UPDATE_FAILED: 'state_update_failed',
+  DECISION_LEDGER_RECONCILIATION_REQUIRED: 'decision_ledger_write_failed',
+});
+
 function customerTracePayload(payload) {
+  if (Object.prototype.hasOwnProperty.call(STATE_PUBLIC_FAILURES, payload.event)) {
+    const fields = {};
+    // Keep the actual financial-integrity outcome and identities. Free-form
+    // filesystem errors and caller metadata remain on the private trace path.
+    for (const key of ['traceId', 'signalId', 'decisionId', ...TRACE_SCOPE_KEYS,
+      'action', 'tradeId', 'fillId', 'brokerOrderId', 'persistenceSucceeded',
+      'stateMutationSucceeded', 'symbolHalted', 'manualReconciliationRequired',
+      'operatorActionRequired', 'journalStatus', 'trustStatus']) {
+      if (Object.prototype.hasOwnProperty.call(payload.fields, key)) fields[key] = payload.fields[key];
+    }
+    fields.status = payload.fields.status === 'untrusted' ? 'untrusted' : 'failed';
+    fields.reason = STATE_PUBLIC_FAILURES[payload.event];
+    fields.privateDetailsOmitted = true;
+    return { ...payload, fields };
+  }
   if (!Object.prototype.hasOwnProperty.call(AUTOPSY_PUBLIC_FAILURES, payload.event)) return payload;
   const privateFields = payload.fields;
   const errorCode = AUTOPSY_PUBLIC_ERROR_CODES.has(privateFields.errorCode)
