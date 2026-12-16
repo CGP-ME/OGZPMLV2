@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-16T10:24:02.574976+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "head": "366a2f144066740c6a7000477c525acb7849750d",
+  "registeredWorktrees": "worktree /opt/ogzprime/OGZPMLV2\nHEAD 366a2f144066740c6a7000477c525acb7849750d\nbranch refs/heads/codex/archive-legacy-env\n\n",
+  "processes": [
+    {
+      "pid": 3597167,
+      "present": true,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "executable": "/usr/bin/node",
+      "argv": [
+        "node /opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+      ]
+    },
+    {
+      "pid": 3002740,
+      "present": true,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "executable": "/usr/bin/node",
+      "argv": [
+        "node /opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js"
+      ]
+    }
+  ],
+  "limit": "Two identified running process working directories and registered Git checkouts only; not an exhaustive VPS directory census or proof of loaded module bytes."
+}

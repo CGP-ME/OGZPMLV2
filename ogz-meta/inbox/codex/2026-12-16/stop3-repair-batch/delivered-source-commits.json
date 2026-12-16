@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-16T12:02:48.724735+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "698d840758873207810c96da12e6853063db88ef",
+  "confirmedRemote": "698d840758873207810c96da12e6853063db88ef",
+  "commits": [
+    {
+      "sha": "35a19be7732c79bb0b114b62161e986b5e93550c",
+      "subject": "fix(strategy): preserve BreakRetest candle chronology"
+    },
+    {
+      "sha": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "subject": "fix(strategy): consume canonical candle-pattern trend values"
+    },
+    {
+      "sha": "0162e08f302dd3c724f61f564d557402b4851f35",
+      "subject": "fix(strategy): form BreakRetest levels from preceding candles"
+    },
+    {
+      "sha": "366a2f144066740c6a7000477c525acb7849750d",
+      "subject": "fix(indicators): reset SuperTrend bands after crossed closes"
+    },
+    {
+      "sha": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+      "subject": "fix(session): restore saved owner before scheduled startup handoff"
+    },
+    {
+      "sha": "e8dcbcc4d29a1f9f61c4d8fac99b3a31e8cd9d8c",
+      "subject": "fix(strategy): supply native daily history to LiquiditySweep"
+    },
+    {
+      "sha": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+      "subject": "fix(calendar): derive Black Friday as a civil date"
+    },
+    {
+      "sha": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+      "subject": "fix(execution): preserve strategy limit intent through settlement"
+    },
+    {
+      "sha": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+      "subject": "fix(strategy): require native coverage for the ORB opening range"
+    },
+    {
+      "sha": "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe",
+      "subject": "fix(exits): preserve strategy-owned EMA reversal evidence"
+    },
+    {
+      "sha": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+      "subject": "fix(exits): connect saved regime measurements to strategy exits"
+    },
+    {
+      "sha": "698d840758873207810c96da12e6853063db88ef",
+      "subject": "fix(strategy): measure the configured native SmartMoneySweep window"
+    }
+  ],
+  "runtimeActivation": "none in this batch",
+  "limits": "Git ancestry and remote identity do not prove running module bytes or whole Stop 3 acceptance."
+}

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-16T11:33:41.567207+00:00",
+  "processes": [
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3597167,
+      "present": true,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "executable": "/usr/bin/node",
+      "processStart": "Wed Dec 16 00:40:40 2026"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "present": true,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "executable": "/usr/bin/node",
+      "processStart": "Sun Dec 13 06:26:21 2026"
+    }
+  ],
+  "gitWorktrees": "worktree /opt/ogzprime/OGZPMLV2\nHEAD bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe\nbranch refs/heads/codex/archive-legacy-env\n\n",
+  "scope": "Only previously identified bot/WebSocket PIDs and registered Git worktrees; no whole-VPS directory census or loaded Node-source proof. No PM2 command or runtime mutation."
+}

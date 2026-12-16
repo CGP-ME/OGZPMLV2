@@ -1,0 +1,64 @@
+{
+  "source": "Initial read-only cold-start git/hash inventory retained privately during this authorized repair batch",
+  "initialHead": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "branch": "codex/archive-legacy-env",
+  "indexTree": "0f5e182aa8d91c62ca69ec10f11d4c08528ebb78",
+  "inheritedTrackedFiles": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "826d3b79acd82949eeb64c15ee390a10c7a7cdd9f50993d03552c237728b768a",
+      "bytes": 2761750
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "bytes": 143703
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "bytes": 271230
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "bytes": 214189
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "bytes": 274370
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "sha256": "3febab97fd018a232fef3eebe44d447b86e5abef710b23d002ab56ed90274cc2",
+      "bytes": 58900
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "bytes": 23185
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "bytes": 31470
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "bytes": 9715
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "bytes": 55088
+    }
+  ],
+  "limits": "Hashes identify inherited source only. No private source, credentials, saved positions, journals or unrelated untracked piles are included."
+}

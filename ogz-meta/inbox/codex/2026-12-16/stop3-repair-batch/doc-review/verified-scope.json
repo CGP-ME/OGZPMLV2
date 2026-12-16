@@ -1,0 +1,230 @@
+{
+  "checkedAt": "2026-12-16T11:51:11.820001+00:00",
+  "reviewedHead": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+  "currentHead": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+  "branch": "codex/archive-legacy-env",
+  "remoteBranch": "aee62f6a58e57dd4b2fc22cd665d523e67454c61\trefs/heads/codex/archive-legacy-env",
+  "registeredWorktrees": "worktree /opt/ogzprime/OGZPMLV2\nHEAD aee62f6a58e57dd4b2fc22cd665d523e67454c61\nbranch refs/heads/codex/archive-legacy-env\n\n",
+  "trackedStatus": [
+    " M CHANGELOG.md",
+    " M config/settings.json",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/SmartMoneySweep.js",
+    " M ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    " M ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/README.md",
+    " M ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/delivery-manifest.json",
+    " M ogzprime-ssl-server.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M tools/strategy-parity.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "targetFiles": {
+    "README.md": {
+      "sha256": "2d8ea9cf45a1d3d2c87e27e297756c45e43803ac0adb084713f6977f0681ab3d",
+      "bytes": 8073,
+      "lines": 45
+    },
+    "inherited-preservation.json": {
+      "sha256": "4e33470b6d862e4f1d957d8e8cfec117fccfc4022a89c22a99d019809c999c80",
+      "bytes": 5856,
+      "lines": 99
+    },
+    "checkout-process-identity-final.json": {
+      "sha256": "5bcbe4d1fb0bb56a44df2d26413975e0dbdbcef1951fb35549997b40b3dd2948",
+      "bytes": 835,
+      "lines": 23
+    }
+  },
+  "namedCommits": [
+    {
+      "ref": "60728955",
+      "commit": "6072895577050ebae3249df25729edfea325b63b",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "80fc0e1d",
+      "commit": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "35a19be7",
+      "commit": "35a19be7732c79bb0b114b62161e986b5e93550c",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "0162e08f",
+      "commit": "0162e08f302dd3c724f61f564d557402b4851f35",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "0374364a",
+      "commit": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "366a2f14",
+      "commit": "366a2f144066740c6a7000477c525acb7849750d",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "e8dcbcc4",
+      "commit": "e8dcbcc4d29a1f9f61c4d8fac99b3a31e8cd9d8c",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "e25b6c4f",
+      "commit": "e25b6c4fd205d8d8e5cd189e0aa57044b2a2000c",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "5e9327ab",
+      "commit": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "b96e0e4a",
+      "commit": "b96e0e4aeb195d40f46de8c1c99d27693af373fa",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "0d71d26d",
+      "commit": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "14ddf443",
+      "commit": "14ddf4430736eddcd22e277e42d7b017dbd6ae56",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "bbfcac26",
+      "commit": "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "aee62f6a",
+      "commit": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+      "ancestorOfReviewedHead": true
+    },
+    {
+      "ref": "0ecb0459",
+      "commit": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+      "ancestorOfReviewedHead": true
+    }
+  ],
+  "preservation": [
+    {
+      "path": "CHANGELOG.md",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "10bc49af2bed5a1d87b74375c2bdf22bc34c2bf4d8af4ba40f8d666c0f8c5cb2",
+      "initialContentIsExactCurrentSuffix": true
+    },
+    {
+      "path": "config/settings.json",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "inheritedAdditionsMatchRecordedAdaptations": true,
+      "changedSubtractionsAreCommittedBaseSubstitutions": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "d2a628e1b46ac10061550b983c68412b1a128f33afc4ec31c77aa1a45b088577",
+      "initialContentIsExactCurrentPrefix": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "byteIdenticalToInitialSnapshot": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "initialSnapshotMatchesRecordedHash": true,
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "byteIdenticalToInitialSnapshot": true
+    }
+  ],
+  "threeRequestedRecordsActionableCorrections": [],
+  "supportingReceiptWording": {
+    "file": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/README.md",
+    "sha256": "252b0e8475f7aa277e6a5bc69fa0df13d8e34b761570d4c599c56f5e0cb2b45c",
+    "line": 31,
+    "textAtReview": "| Actual detector definition and observation | [RegimeDetector.js:50](/opt/ogzprime/OGZPMLV2/core/RegimeDetector.js:50): records the configured classifier, actual directional minimum, timeframe, the last supplied row's `etime`, history length and result. Entry capture and current exit history have their existing separate update rules; this change does not establish a completed-candle-only exit policy. Insufficient input remains explicitly unavailable. |",
+    "status": "Corrected by parent and independently verified; no outstanding correction",
+    "originalTextAtCommittedLine31": "| Actual detector definition and observation | [RegimeDetector.js:50](/opt/ogzprime/OGZPMLV2/core/RegimeDetector.js:50): records the configured classifier, actual directional minimum, timeframe, last closed-candle time, history length and result. Insufficient input remains explicitly unavailable. |",
+    "originalCommit": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+    "originalSha256": "2284abdbf77d38703f5f82f8870539f52f3ef3f72d3f5b912ce1ef25f0aa9f6d",
+    "currentManifestEntry": {
+      "bytes": 13825,
+      "sha256": "252b0e8475f7aa277e6a5bc69fa0df13d8e34b761570d4c599c56f5e0cb2b45c"
+    },
+    "previousManifestEntry": {
+      "bytes": 13667,
+      "sha256": "2284abdbf77d38703f5f82f8870539f52f3ef3f72d3f5b912ce1ef25f0aa9f6d"
+    },
+    "currentManifestMatches": true,
+    "previousManifestMatchesCommittedReadme": true,
+    "correctionOnlyInWorkingDocumentation": true,
+    "productionBehaviorReaudited": false
+  },
+  "limits": [
+    "No source repair re-audit or helper execution",
+    "No process memory or PM2 inspection; process statements checked against dated receipts only",
+    "No unrelated VPS directory or untracked-pile inventory",
+    "No secrets, shared source/doc/index mutations, runtime changes or dispatches"
+  ],
+  "completedAt": "2026-12-16T11:54:03.614454+00:00",
+  "currentHeadAtCompletion": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+  "recordScope": {
+    "readCompletely": [
+      "../README.md (45 lines, 8073 bytes)",
+      "../inherited-preservation.json (99 lines, 5856 bytes)",
+      "../checkout-process-identity-final.json (23 lines, 835 bytes)"
+    ],
+    "referencedReceipts": "Compared relevant lineage, verification and limitation sections, source-history metadata, the inherited byte-preservation records, and prior independent regime review. Any needed truncated output was recovered in bounded reads. This was not a fresh production source or runtime audit.",
+    "smsStatus": "Pending in reviewed draft; later delivery update is outside this frozen review.",
+    "runtimeIdentity": "Dated records for two named processes and registered git worktrees only; no fresh process inspection, process-memory verification or VPS directory census."
+  }
+}

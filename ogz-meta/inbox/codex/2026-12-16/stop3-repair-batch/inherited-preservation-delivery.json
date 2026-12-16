@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-16T12:02:48.708908+00:00",
+  "initialHead": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "currentHead": "698d840758873207810c96da12e6853063db88ef",
+  "inherited": [
+    {
+      "path": "CHANGELOG.md",
+      "baselineWorkingSha256": "826d3b79acd82949eeb64c15ee390a10c7a7cdd9f50993d03552c237728b768a",
+      "currentWorkingSha256": "2bbb1819a71a9011c911a81ddea41136401954881743313dfdebe61488611113",
+      "verification": "Original working content retained as exact suffix; scoped changelog entries prepended.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "config/settings.json",
+      "baselineWorkingSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "currentWorkingSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baselineWorkingSha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "currentWorkingSha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "verification": "Inherited sizing/exposure delta retained, with explicitly recorded overlap adaptation to the new LIMIT price path; not byte-identical.",
+      "preservedWithQualification": true,
+      "workingIntegrationChanges": [
+        {
+          "before": "+    const simulationSlippage = this.ctx.backtestMode || this.ctx.paperTrading ? ConfigLoader.get('fees.slippage') : 0;",
+          "after": "+    const simulationSlippage = orderType === 'market' && (this.ctx.backtestMode || this.ctx.paperTrading)\n+      ? ConfigLoader.get('fees.slippage') : 0;"
+        },
+        {
+          "before": "+    const budgetPrice = price * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);",
+          "after": "+    const budgetPrice = orderPrice * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);"
+        }
+      ],
+      "qualification": "These overlap lines remain in the uncommitted inherited sizing/slippage path. Exact reviewed LIMIT delivery excludes that inherited path; it is not verified combined runtime source. No deletion or acceptance of inherited sizing work is claimed.",
+      "comparison": "All other added/removed inherited source lines match; minus-line substitutions only account for newly committed LIMIT source."
+    },
+    {
+      "path": "core/StateManager.js",
+      "baselineWorkingSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "currentWorkingSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baselineWorkingSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "currentWorkingSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "baselineWorkingSha256": "3febab97fd018a232fef3eebe44d447b86e5abef710b23d002ab56ed90274cc2",
+      "currentWorkingSha256": "7122413b422f5d7c8ddacc6acdc876c99b55bfce13bb954238b668ec9ac3fefb",
+      "verification": "Original working content retained as exact prefix; scoped capability entries appended.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baselineWorkingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "currentWorkingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baselineWorkingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "currentWorkingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baselineWorkingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "currentWorkingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baselineWorkingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "currentWorkingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baselineWorkingSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "currentWorkingSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "verification": "Byte-identical to initial inherited file.",
+      "preservedWithQualification": true
+    }
+  ],
+  "firstComparison": "An initial exact changed-line comparison rejected the Executor difference; investigation identified the explicit LIMIT overlap adaptations above. No source was changed by this check.",
+  "untrackedPiles": "Not inventoried or modified by this comparison; unrelated piles not staged.",
+  "runtimeActivation": "none",
+  "reviewBoundary": "Prior comparison and independent review remain unchanged in inherited-preservation.json and doc-review/. This is the parent delivery refresh; the Executor working hash matches that independently reviewed comparison."
+}

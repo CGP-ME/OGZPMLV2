@@ -3,8 +3,8 @@
   "date": "2026-12-16",
   "files": {
     "README.md": {
-      "bytes": 13667,
-      "sha256": "2284abdbf77d38703f5f82f8870539f52f3ef3f72d3f5b912ce1ef25f0aa9f6d"
+      "bytes": 13825,
+      "sha256": "252b0e8475f7aa277e6a5bc69fa0df13d8e34b761570d4c599c56f5e0cb2b45c"
     },
     "MANIFEST.md": {
       "bytes": 3289,
@@ -95,5 +95,13 @@
       "sha256": "ad25e5152f2c48effbb7139de4671be4767c0db80e1d5f8cd2b61f0c3c49db04"
     }
   },
-  "limits": "Author actual disk custody proof uses identified inherited working dependencies; separate independent clean-tree review is required. Original warning attempt retained. No runtime activation."
+  "limits": "Author actual disk custody proof uses identified inherited working dependencies; separate independent clean-tree review is required. Original warning attempt retained. No runtime activation.",
+  "documentationCorrection": {
+    "date": "2026-12-16",
+    "previousReadme": {
+      "bytes": 13667,
+      "sha256": "2284abdbf77d38703f5f82f8870539f52f3ef3f72d3f5b912ce1ef25f0aa9f6d"
+    },
+    "reason": "Independent documentation review corrected last closed-candle time to last supplied row etime; no completed-only exit policy is established by this repair. Source and behavior receipts unchanged. Prior wording retained in git commit aee62f6a."
+  }
 }
