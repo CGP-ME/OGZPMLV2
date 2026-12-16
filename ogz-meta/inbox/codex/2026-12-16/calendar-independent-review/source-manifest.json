@@ -1,0 +1,31 @@
+{
+  "candidateTree": "a3ad6c7a7db3241ae200217753c3134948a56642",
+  "base": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "sha256": {
+    "foundation/MarketCalendar.js": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "core/EvalRuleEngine.js": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+    "core/CandleProcessor.js": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "baseline/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386"
+  },
+  "sourceBytes": {
+    "foundation/MarketCalendar.js": 16494,
+    "core/SessionRouter.js": 91377,
+    "core/EvalRuleEngine.js": 26552,
+    "core/CandleProcessor.js": 62219,
+    "config/settings.json": 144004,
+    "config/internals.json": 103880,
+    "baseline/MarketCalendar.js": 16481
+  },
+  "sourceLines": {
+    "foundation/MarketCalendar.js": 539,
+    "core/SessionRouter.js": 2145,
+    "core/EvalRuleEngine.js": 752,
+    "core/CandleProcessor.js": 1376,
+    "config/settings.json": 4209,
+    "config/internals.json": 2942,
+    "baseline/MarketCalendar.js": 540
+  }
+}

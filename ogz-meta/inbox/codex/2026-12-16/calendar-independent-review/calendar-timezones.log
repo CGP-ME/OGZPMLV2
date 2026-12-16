@@ -1,0 +1,440 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{
+  "candidateTree": "a3ad6c7a7db3241ae200217753c3134948a56642",
+  "base": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "results": [
+    {
+      "processTimezone": "UTC",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-27",
+        "rthCloseMinute": 780,
+        "windDownMinutesAt1255": 5,
+        "inLiquidationWindowAt1255": true
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "America/New_York",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-26",
+        "rthCloseMinute": 960,
+        "windDownMinutesAt1255": 185,
+        "inLiquidationWindowAt1255": false
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "America/Chicago",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-26",
+        "rthCloseMinute": 960,
+        "windDownMinutesAt1255": 185,
+        "inLiquidationWindowAt1255": false
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "America/Los_Angeles",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-26",
+        "rthCloseMinute": 960,
+        "windDownMinutesAt1255": 185,
+        "inLiquidationWindowAt1255": false
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "Europe/London",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-27",
+        "rthCloseMinute": 780,
+        "windDownMinutesAt1255": 5,
+        "inLiquidationWindowAt1255": true
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "Asia/Tokyo",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-27",
+        "rthCloseMinute": 780,
+        "windDownMinutesAt1255": 5,
+        "inLiquidationWindowAt1255": true
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "Australia/Sydney",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-27",
+        "rthCloseMinute": 780,
+        "windDownMinutesAt1255": 5,
+        "inLiquidationWindowAt1255": true
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    },
+    {
+      "processTimezone": "Pacific/Kiritimati",
+      "calendarTimezone": "America/New_York",
+      "baseline2026": {
+        "blackFridayDate": "2026-11-27",
+        "rthCloseMinute": 780,
+        "windDownMinutesAt1255": 5,
+        "inLiquidationWindowAt1255": true
+      },
+      "candidate": [
+        {
+          "date": "2026-11-27",
+          "blackFridayDate": "2026-11-27",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2027-11-26",
+          "blackFridayDate": "2027-11-26",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        },
+        {
+          "date": "2028-11-24",
+          "blackFridayDate": "2028-11-24",
+          "rthCloseMinute": 780,
+          "cutoffMinute": 770,
+          "entryBlockMinute": 740,
+          "windDownMinutesAt1255": 5,
+          "phases": [
+            "premarket",
+            "regular",
+            "regular",
+            "closed"
+          ]
+        }
+      ]
+    }
+  ],
+  "boundaries": "Exact calendar classes from base and candidate; exact SessionRouter countdown and EvalRuleEngine market-time-state consumer. Fresh sandbox child process per TZ. No live clock change, runner boot, venue call, order expiry, forced liquidation or state persistence."
+}

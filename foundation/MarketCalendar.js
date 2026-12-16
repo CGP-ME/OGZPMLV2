@@ -167,9 +167,8 @@ class MarketCalendar {
     });
 
     // Black Friday (day after Thanksgiving - half day)
-    const thanksgivingDate = new Date(thanksgiving);
-    const blackFriday = new Date(thanksgivingDate);
-    blackFriday.setDate(blackFriday.getDate() + 1);
+    const [holidayYear, holidayMonth, holidayDay] = thanksgiving.split('-').map(Number);
+    const blackFriday = new Date(holidayYear, holidayMonth - 1, holidayDay + 1);
     holidays.push({
       date: this._formatDate(blackFriday),
       name: 'Black Friday',

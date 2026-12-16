@@ -1,0 +1,10 @@
+{
+  "base": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "tree": "a3ad6c7a7db3241ae200217753c3134948a56642",
+  "files": {
+    "foundation/MarketCalendar.js": {
+      "blob": "62e2666259e702f336f0ac144a9d325bb7306293",
+      "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c"
+    }
+  }
+}
