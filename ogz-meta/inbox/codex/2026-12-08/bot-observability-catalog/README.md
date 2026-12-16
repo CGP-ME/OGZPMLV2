@@ -682,3 +682,21 @@ The source path and dated transition events are linked in the receipt; no recove
 record was cleared. Source delivery, runtime loading and operational acceptance
 remain separate facts. Bank snapshot timestamps changed, while all stored pattern
 records and outcome counts matched the prestart snapshot via its retained backup.
+
+## December 15 — Whole Stop 3 acceptance boundary
+
+[The whole-stop inventory](../../2026-12-15/stop3-whole-review/README.md)
+reconciles OBS-006, OBS-007, OBS-010, OBS-011, OBS-012 and OBS-016 with current
+source and retained evidence. Original-score attribution, per-owner confirmation,
+actual winner selection and explicit pending upside are present. Source identity
+and bounded historical replay evidence do not certify every strategy producer.
+The inventory includes all sixteen registered owners and the existing research
+findings, with source/isolated/runtime limits kept distinct.
+
+Current no-signal dashboard rows still use zero-confidence placeholders without
+full producer reasons. Historical learning remains shadow-only, and cold-start
+indicator history can omit a completed learning outcome. These are explicit
+limits on what an operator can know or rely upon, not silently accepted features.
+Normal paper decision/fill proof is currently blocked by the startup session
+ownership hold documented above. Calibration and profitable defaults remain
+separate from proving these mechanisms.
