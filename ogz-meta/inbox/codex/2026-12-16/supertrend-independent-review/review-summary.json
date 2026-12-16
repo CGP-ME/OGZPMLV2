@@ -1,0 +1,647 @@
+{
+  "candidate": "c3bb6dd6d88aa46900dcbb75a8bc25cb1b2b6341",
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "checked": 23,
+  "passed": 23,
+  "failed": [],
+  "checks": [
+    {
+      "name": "steady-direction-false-0",
+      "pass": true,
+      "actual": [
+        "down"
+      ],
+      "expected": [
+        "down"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-false-0",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-direction-false-1",
+      "pass": true,
+      "actual": [
+        "down"
+      ],
+      "expected": [
+        "down"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-false-1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-padding-preserves-confidence-false",
+      "pass": true,
+      "actual": 0.6500000000000142,
+      "expected": 0.6500000000000142
+    },
+    {
+      "name": "steady-padding-preserves-admission-false",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "steady-direction-true-0",
+      "pass": true,
+      "actual": [
+        "up"
+      ],
+      "expected": [
+        "up"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-true-0",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-direction-true-1",
+      "pass": true,
+      "actual": [
+        "up"
+      ],
+      "expected": [
+        "up"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-true-1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-padding-preserves-confidence-true",
+      "pass": true,
+      "actual": 0.6500000000000142,
+      "expected": 0.6500000000000142
+    },
+    {
+      "name": "steady-padding-preserves-admission-true",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "configured-capacity-stream-equivalence",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "configured-capacity-reached-actual-rollover",
+      "pass": true,
+      "actual": [
+        2000,
+        3,
+        2000
+      ],
+      "expected": [
+        2000,
+        3,
+        2000
+      ]
+    },
+    {
+      "name": "multiple-retained-rollovers-match-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    },
+    {
+      "name": "latest-candle-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      }
+    },
+    {
+      "name": "repeated-latest-candle-is-idempotent",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      }
+    },
+    {
+      "name": "retained-older-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      }
+    },
+    {
+      "name": "historical-batch-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      }
+    },
+    {
+      "name": "duplicate-hydration-is-idempotent",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      }
+    },
+    {
+      "name": "batch-reset-discards-old-band-state",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      },
+      "expected": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      }
+    },
+    {
+      "name": "empty-batch-reset-clears-trend",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": null,
+          "lower": null,
+          "trend": null,
+          "value": null
+        },
+        "publishedDirection": null,
+        "publishedValue": null
+      },
+      "expected": {
+        "bands": {
+          "upper": null,
+          "lower": null,
+          "trend": null,
+          "value": null
+        },
+        "publishedDirection": null,
+        "publishedValue": null
+      }
+    },
+    {
+      "name": "late-missing-retained-candle-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    }
+  ],
+  "counterexamples": [
+    {
+      "name": "original-counterexample",
+      "outcomes": [
+        {
+          "extra_steady_bars": 0,
+          "steady_directions": [
+            "down"
+          ],
+          "confidence": 0.6500000000000142,
+          "admitted": false,
+          "final": {
+            "bands": {
+              "upper": 103.91125460380825,
+              "lower": 102.10874539619174,
+              "trend": "down",
+              "value": 103.91125460380825
+            },
+            "publishedDirection": "down",
+            "publishedValue": 103.91125460380825
+          }
+        },
+        {
+          "extra_steady_bars": 1,
+          "steady_directions": [
+            "down"
+          ],
+          "confidence": 0.6500000000000142,
+          "admitted": false,
+          "final": {
+            "bands": {
+              "upper": 103.88650026621843,
+              "lower": 102.13349973378155,
+              "trend": "down",
+              "value": 103.88650026621843
+            },
+            "publishedDirection": "down",
+            "publishedValue": 103.88650026621843
+          }
+        }
+      ]
+    },
+    {
+      "name": "mirrored-counterexample",
+      "outcomes": [
+        {
+          "extra_steady_bars": 0,
+          "steady_directions": [
+            "up"
+          ],
+          "confidence": 0.6500000000000142,
+          "admitted": false,
+          "final": {
+            "bands": {
+              "upper": 97.89125460380826,
+              "lower": 96.08874539619175,
+              "trend": "up",
+              "value": 96.08874539619175
+            },
+            "publishedDirection": "up",
+            "publishedValue": 96.08874539619175
+          }
+        },
+        {
+          "extra_steady_bars": 1,
+          "steady_directions": [
+            "up"
+          ],
+          "confidence": 0.6500000000000142,
+          "admitted": false,
+          "final": {
+            "bands": {
+              "upper": 97.86650026621845,
+              "lower": 96.11349973378157,
+              "trend": "up",
+              "value": 96.11349973378157
+            },
+            "publishedDirection": "up",
+            "publishedValue": 96.11349973378157
+          }
+        }
+      ]
+    }
+  ],
+  "other_cases": [
+    {
+      "name": "configured-capacity-rollover",
+      "configuredCapacity": 2000,
+      "controlFixtureOnlyCapacity": 2010,
+      "candles": 2003,
+      "boundary": [
+        {
+          "index": 1998,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.26160832438171,
+              "trend": "up",
+              "value": 100.26160832438171
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.26160832438171
+          }
+        },
+        {
+          "index": 1999,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.43733376408869,
+              "trend": "up",
+              "value": 100.43733376408869
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.43733376408869
+          }
+        },
+        {
+          "index": 2000,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.64449198358459,
+              "trend": "up",
+              "value": 100.64449198358459
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.64449198358459
+          }
+        },
+        {
+          "index": 2001,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.81879848332737,
+              "trend": "up",
+              "value": 100.81879848332737
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.81879848332737
+          }
+        },
+        {
+          "index": 2002,
+          "state": {
+            "bands": {
+              "upper": 103.25459182631417,
+              "lower": 100.9625450452894,
+              "trend": "up",
+              "value": 100.9625450452894
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.9625450452894
+          }
+        }
+      ]
+    },
+    {
+      "name": "multiple-retained-rollovers-match-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "retainedChunks": [
+        64,
+        13
+      ]
+    },
+    {
+      "name": "latest-candle-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "retainedChunks": [
+        64,
+        13
+      ]
+    },
+    {
+      "name": "retained-older-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      },
+      "retainedChunks": [
+        13,
+        64
+      ]
+    },
+    {
+      "name": "historical-batch-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "retainedChunks": [
+        13,
+        64
+      ]
+    },
+    {
+      "name": "batch-reset-discards-old-band-state",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 100,
+      "state": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      },
+      "retainedChunks": [
+        64,
+        36
+      ]
+    },
+    {
+      "name": "late-missing-retained-candle",
+      "delayedIndex": 230,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    }
+  ],
+  "loaded_sources": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/fixtures/review.cjs",
+      "sha256": "194fd69f06870550cd5608b5e83f845dcbe3d2fbe1ae8a5caa69568d84ee85e5"
+    },
+    {
+      "file": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+    },
+    {
+      "file": "foundation/ConfigLoader.js",
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c"
+    },
+    {
+      "file": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+    },
+    {
+      "file": "core/indicators/IndicatorEngine.js",
+      "sha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca"
+    },
+    {
+      "file": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    {
+      "file": "core/dto/IndicatorSnapshotDTO.js",
+      "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e"
+    },
+    {
+      "file": "core/ogzTwoPoleOscillator.js",
+      "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1"
+    },
+    {
+      "file": "core/CandlePatternDetector.js",
+      "sha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114"
+    }
+  ],
+  "settings_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+  "config_loader_sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+  "fixture_sha256": "194fd69f06870550cd5608b5e83f845dcbe3d2fbe1ae8a5caa69568d84ee85e5"
+}

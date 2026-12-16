@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/fixtures/review.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/fixtures/review.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "started_at": "2026-12-16T10:02:59.907282+00:00",
+  "fixture_sha256": "194fd69f06870550cd5608b5e83f845dcbe3d2fbe1ae8a5caa69568d84ee85e5",
+  "candidate": "c3bb6dd6d88aa46900dcbb75a8bc25cb1b2b6341",
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "ended_at": "2026-12-16T10:03:14.408197+00:00",
+  "exit_code": 0,
+  "log": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/review.log",
+  "log_bytes": 37862,
+  "log_sha256": "62120ef18a5f786ec6da1295e43d3516223102fabf0cb7e5216d86dcfb8fa512"
+}

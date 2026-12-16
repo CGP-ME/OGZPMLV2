@@ -1,0 +1,1334 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[IndicatorEngine] OGZ TPO module loaded successfully
+SUPERTREND_INDEPENDENT_REVIEW={
+  "candidate": "c3bb6dd6d88aa46900dcbb75a8bc25cb1b2b6341",
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "pinnedSources": {
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "core/CandlePatternDetector.js": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/dto/IndicatorSnapshotDTO.js": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+    "core/ogzTwoPoleOscillator.js": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+  },
+  "formulaReference": "https://www.tradingview.com/support/solutions/43000634738-supertrend/",
+  "verification": "Actual public engine/detector methods; independent counterexamples and lifecycle equivalence; no replacement of methods or state.",
+  "fixtureSha256": "194fd69f06870550cd5608b5e83f845dcbe3d2fbe1ae8a5caa69568d84ee85e5",
+  "settingsSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+  "configLoaderSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+  "settings": {
+    "engine": {
+      "smaPeriods": [
+        20,
+        50,
+        200
+      ],
+      "emaPeriods": [
+        20,
+        50,
+        200
+      ],
+      "bbPeriod": 20,
+      "bbStdDev": 2,
+      "atrPeriod": 14,
+      "rsiPeriod": 14,
+      "stochRsiPeriod": 14,
+      "stochRsiK": 3,
+      "stochRsiD": 3,
+      "adxPeriod": 14,
+      "superTrendPeriod": 10,
+      "superTrendMultiplier": 3,
+      "keltnerPeriod": 20,
+      "keltnerMultiplier": 1.5,
+      "donchianPeriod": 20,
+      "macdFast": 12,
+      "macdSlow": 26,
+      "macdSignal": 9,
+      "mfiPeriod": 14,
+      "twoPolePeriod": 20,
+      "twoPoleNormalizeByATR": true,
+      "ogzTpoEnabled": true,
+      "ogzTpoLength": 20,
+      "ogzTpoNormLength": 25,
+      "ogzTpoVolLength": 20,
+      "ogzTpoLagBars": 4,
+      "ogzTpoEmitMarkers": true,
+      "ichimokuTenkan": 9,
+      "ichimokuKijun": 26,
+      "ichimokuSenkouB": 52,
+      "ichimokuDisplacement": 26,
+      "pivotLeft": 3,
+      "pivotRight": 3,
+      "srClusterPct": 0.0025,
+      "maxSRLevels": 12,
+      "trendMinPivots": 3,
+      "trendMaxLookback": 200
+    },
+    "patternFloor": 0.7
+  },
+  "checks": [
+    {
+      "name": "steady-direction-false-0",
+      "pass": true,
+      "actual": [
+        "down"
+      ],
+      "expected": [
+        "down"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-false-0",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-direction-false-1",
+      "pass": true,
+      "actual": [
+        "down"
+      ],
+      "expected": [
+        "down"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-false-1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-padding-preserves-confidence-false",
+      "pass": true,
+      "actual": 0.6500000000000142,
+      "expected": 0.6500000000000142
+    },
+    {
+      "name": "steady-padding-preserves-admission-false",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "steady-direction-true-0",
+      "pass": true,
+      "actual": [
+        "up"
+      ],
+      "expected": [
+        "up"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-true-0",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-direction-true-1",
+      "pass": true,
+      "actual": [
+        "up"
+      ],
+      "expected": [
+        "up"
+      ]
+    },
+    {
+      "name": "pattern-remains-detected-true-1",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "steady-padding-preserves-confidence-true",
+      "pass": true,
+      "actual": 0.6500000000000142,
+      "expected": 0.6500000000000142
+    },
+    {
+      "name": "steady-padding-preserves-admission-true",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "configured-capacity-stream-equivalence",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "configured-capacity-reached-actual-rollover",
+      "pass": true,
+      "actual": [
+        2000,
+        3,
+        2000
+      ],
+      "expected": [
+        2000,
+        3,
+        2000
+      ]
+    },
+    {
+      "name": "multiple-retained-rollovers-match-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    },
+    {
+      "name": "latest-candle-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      }
+    },
+    {
+      "name": "repeated-latest-candle-is-idempotent",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      }
+    },
+    {
+      "name": "retained-older-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      }
+    },
+    {
+      "name": "historical-batch-revision-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      }
+    },
+    {
+      "name": "duplicate-hydration-is-idempotent",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      }
+    },
+    {
+      "name": "batch-reset-discards-old-band-state",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      },
+      "expected": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      }
+    },
+    {
+      "name": "empty-batch-reset-clears-trend",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": null,
+          "lower": null,
+          "trend": null,
+          "value": null
+        },
+        "publishedDirection": null,
+        "publishedValue": null
+      },
+      "expected": {
+        "bands": {
+          "upper": null,
+          "lower": null,
+          "trend": null,
+          "value": null
+        },
+        "publishedDirection": null,
+        "publishedValue": null
+      }
+    },
+    {
+      "name": "late-missing-retained-candle-matches-fresh-batch",
+      "pass": true,
+      "actual": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "expected": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "original-counterexample",
+      "outcomes": [
+        {
+          "extraSteadyBars": 0,
+          "steady": [
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797373800000
+              },
+              "bands": {
+                "upper": 104.2752140885527,
+                "lower": 105.34207713540478,
+                "trend": "down",
+                "value": 104.2752140885527
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.2752140885527
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797374700000
+              },
+              "bands": {
+                "upper": 104.22698451079894,
+                "lower": 101.77301548920106,
+                "trend": "down",
+                "value": 104.22698451079894
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.22698451079894
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797375600000
+              },
+              "bands": {
+                "upper": 104.18219990288472,
+                "lower": 101.81780009711528,
+                "trend": "down",
+                "value": 104.18219990288472
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.18219990288472
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797376500000
+              },
+              "bands": {
+                "upper": 104.14061419553582,
+                "lower": 101.85938580446418,
+                "trend": "down",
+                "value": 104.14061419553582
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.14061419553582
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797377400000
+              },
+              "bands": {
+                "upper": 104.10199889585468,
+                "lower": 101.89800110414532,
+                "trend": "down",
+                "value": 104.10199889585468
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.10199889585468
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797378300000
+              },
+              "bands": {
+                "upper": 104.06614183186505,
+                "lower": 101.93385816813495,
+                "trend": "down",
+                "value": 104.06614183186505
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.06614183186505
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797379200000
+              },
+              "bands": {
+                "upper": 104.03284598673184,
+                "lower": 101.96715401326816,
+                "trend": "down",
+                "value": 104.03284598673184
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.03284598673184
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797380100000
+              },
+              "bands": {
+                "upper": 104.00192841625099,
+                "lower": 101.99807158374901,
+                "trend": "down",
+                "value": 104.00192841625099
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.00192841625099
+            }
+          ],
+          "final": {
+            "bands": {
+              "upper": 103.91125460380825,
+              "lower": 102.10874539619174,
+              "trend": "down",
+              "value": 103.91125460380825
+            },
+            "publishedDirection": "down",
+            "publishedValue": 103.91125460380825
+          },
+          "pattern": {
+            "name": "bearish_engulfing",
+            "confidence": 0.6500000000000142,
+            "direction": "sell",
+            "description": "Bearish engulfing — red candle 1.5x previous green"
+          },
+          "admitted": false
+        },
+        {
+          "extraSteadyBars": 1,
+          "steady": [
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797373800000
+              },
+              "bands": {
+                "upper": 104.2752140885527,
+                "lower": 105.34207713540478,
+                "trend": "down",
+                "value": 104.2752140885527
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.2752140885527
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797374700000
+              },
+              "bands": {
+                "upper": 104.22698451079894,
+                "lower": 101.77301548920106,
+                "trend": "down",
+                "value": 104.22698451079894
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.22698451079894
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797375600000
+              },
+              "bands": {
+                "upper": 104.18219990288472,
+                "lower": 101.81780009711528,
+                "trend": "down",
+                "value": 104.18219990288472
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.18219990288472
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797376500000
+              },
+              "bands": {
+                "upper": 104.14061419553582,
+                "lower": 101.85938580446418,
+                "trend": "down",
+                "value": 104.14061419553582
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.14061419553582
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797377400000
+              },
+              "bands": {
+                "upper": 104.10199889585468,
+                "lower": 101.89800110414532,
+                "trend": "down",
+                "value": 104.10199889585468
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.10199889585468
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797378300000
+              },
+              "bands": {
+                "upper": 104.06614183186505,
+                "lower": 101.93385816813495,
+                "trend": "down",
+                "value": 104.06614183186505
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.06614183186505
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797379200000
+              },
+              "bands": {
+                "upper": 104.03284598673184,
+                "lower": 101.96715401326816,
+                "trend": "down",
+                "value": 104.03284598673184
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.03284598673184
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797380100000
+              },
+              "bands": {
+                "upper": 104.00192841625099,
+                "lower": 101.99807158374901,
+                "trend": "down",
+                "value": 104.00192841625099
+              },
+              "publishedDirection": "down",
+              "publishedValue": 104.00192841625099
+            },
+            {
+              "candle": {
+                "o": 103,
+                "h": 103.1,
+                "l": 102.9,
+                "c": 103,
+                "v": 100,
+                "t": 1797381000000
+              },
+              "bands": {
+                "upper": 103.97321924366163,
+                "lower": 102.02678075633837,
+                "trend": "down",
+                "value": 103.97321924366163
+              },
+              "publishedDirection": "down",
+              "publishedValue": 103.97321924366163
+            }
+          ],
+          "final": {
+            "bands": {
+              "upper": 103.88650026621843,
+              "lower": 102.13349973378155,
+              "trend": "down",
+              "value": 103.88650026621843
+            },
+            "publishedDirection": "down",
+            "publishedValue": 103.88650026621843
+          },
+          "pattern": {
+            "name": "bearish_engulfing",
+            "confidence": 0.6500000000000142,
+            "direction": "sell",
+            "description": "Bearish engulfing — red candle 1.5x previous green"
+          },
+          "admitted": false
+        }
+      ]
+    },
+    {
+      "name": "mirrored-counterexample",
+      "outcomes": [
+        {
+          "extraSteadyBars": 0,
+          "steady": [
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797373800000
+              },
+              "bands": {
+                "upper": 94.65792286459522,
+                "lower": 95.7247859114473,
+                "trend": "up",
+                "value": 95.7247859114473
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.7247859114473
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797374700000
+              },
+              "bands": {
+                "upper": 98.22698451079894,
+                "lower": 95.77301548920106,
+                "trend": "up",
+                "value": 95.77301548920106
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.77301548920106
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797375600000
+              },
+              "bands": {
+                "upper": 98.18219990288472,
+                "lower": 95.81780009711528,
+                "trend": "up",
+                "value": 95.81780009711528
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.81780009711528
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797376500000
+              },
+              "bands": {
+                "upper": 98.14061419553582,
+                "lower": 95.85938580446418,
+                "trend": "up",
+                "value": 95.85938580446418
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.85938580446418
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797377400000
+              },
+              "bands": {
+                "upper": 98.10199889585468,
+                "lower": 95.89800110414532,
+                "trend": "up",
+                "value": 95.89800110414532
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.89800110414532
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797378300000
+              },
+              "bands": {
+                "upper": 98.06614183186505,
+                "lower": 95.93385816813495,
+                "trend": "up",
+                "value": 95.93385816813495
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.93385816813495
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797379200000
+              },
+              "bands": {
+                "upper": 98.03284598673184,
+                "lower": 95.96715401326816,
+                "trend": "up",
+                "value": 95.96715401326816
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.96715401326816
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797380100000
+              },
+              "bands": {
+                "upper": 98.00192841625099,
+                "lower": 95.99807158374901,
+                "trend": "up",
+                "value": 95.99807158374901
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.99807158374901
+            }
+          ],
+          "final": {
+            "bands": {
+              "upper": 97.89125460380826,
+              "lower": 96.08874539619175,
+              "trend": "up",
+              "value": 96.08874539619175
+            },
+            "publishedDirection": "up",
+            "publishedValue": 96.08874539619175
+          },
+          "pattern": {
+            "name": "bullish_engulfing",
+            "confidence": 0.6500000000000142,
+            "direction": "buy",
+            "description": "Bullish engulfing — green candle 1.5x previous red"
+          },
+          "admitted": false
+        },
+        {
+          "extraSteadyBars": 1,
+          "steady": [
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797373800000
+              },
+              "bands": {
+                "upper": 94.65792286459522,
+                "lower": 95.7247859114473,
+                "trend": "up",
+                "value": 95.7247859114473
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.7247859114473
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797374700000
+              },
+              "bands": {
+                "upper": 98.22698451079894,
+                "lower": 95.77301548920106,
+                "trend": "up",
+                "value": 95.77301548920106
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.77301548920106
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797375600000
+              },
+              "bands": {
+                "upper": 98.18219990288472,
+                "lower": 95.81780009711528,
+                "trend": "up",
+                "value": 95.81780009711528
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.81780009711528
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797376500000
+              },
+              "bands": {
+                "upper": 98.14061419553582,
+                "lower": 95.85938580446418,
+                "trend": "up",
+                "value": 95.85938580446418
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.85938580446418
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797377400000
+              },
+              "bands": {
+                "upper": 98.10199889585468,
+                "lower": 95.89800110414532,
+                "trend": "up",
+                "value": 95.89800110414532
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.89800110414532
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797378300000
+              },
+              "bands": {
+                "upper": 98.06614183186505,
+                "lower": 95.93385816813495,
+                "trend": "up",
+                "value": 95.93385816813495
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.93385816813495
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797379200000
+              },
+              "bands": {
+                "upper": 98.03284598673184,
+                "lower": 95.96715401326816,
+                "trend": "up",
+                "value": 95.96715401326816
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.96715401326816
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797380100000
+              },
+              "bands": {
+                "upper": 98.00192841625099,
+                "lower": 95.99807158374901,
+                "trend": "up",
+                "value": 95.99807158374901
+              },
+              "publishedDirection": "up",
+              "publishedValue": 95.99807158374901
+            },
+            {
+              "candle": {
+                "o": 97,
+                "h": 97.1,
+                "l": 96.9,
+                "c": 97,
+                "v": 100,
+                "t": 1797381000000
+              },
+              "bands": {
+                "upper": 97.97321924366163,
+                "lower": 96.02678075633837,
+                "trend": "up",
+                "value": 96.02678075633837
+              },
+              "publishedDirection": "up",
+              "publishedValue": 96.02678075633837
+            }
+          ],
+          "final": {
+            "bands": {
+              "upper": 97.86650026621845,
+              "lower": 96.11349973378157,
+              "trend": "up",
+              "value": 96.11349973378157
+            },
+            "publishedDirection": "up",
+            "publishedValue": 96.11349973378157
+          },
+          "pattern": {
+            "name": "bullish_engulfing",
+            "confidence": 0.6500000000000142,
+            "direction": "buy",
+            "description": "Bullish engulfing — green candle 1.5x previous red"
+          },
+          "admitted": false
+        }
+      ]
+    },
+    {
+      "name": "configured-capacity-rollover",
+      "configuredCapacity": 2000,
+      "controlFixtureOnlyCapacity": 2010,
+      "candles": 2003,
+      "boundary": [
+        {
+          "index": 1998,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.26160832438171,
+              "trend": "up",
+              "value": 100.26160832438171
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.26160832438171
+          }
+        },
+        {
+          "index": 1999,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.43733376408869,
+              "trend": "up",
+              "value": 100.43733376408869
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.43733376408869
+          }
+        },
+        {
+          "index": 2000,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.64449198358459,
+              "trend": "up",
+              "value": 100.64449198358459
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.64449198358459
+          }
+        },
+        {
+          "index": 2001,
+          "state": {
+            "bands": {
+              "upper": 101.98764318446791,
+              "lower": 100.81879848332737,
+              "trend": "up",
+              "value": 100.81879848332737
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.81879848332737
+          }
+        },
+        {
+          "index": 2002,
+          "state": {
+            "bands": {
+              "upper": 103.25459182631417,
+              "lower": 100.9625450452894,
+              "trend": "up",
+              "value": 100.9625450452894
+            },
+            "publishedDirection": "up",
+            "publishedValue": 100.9625450452894
+          }
+        }
+      ]
+    },
+    {
+      "name": "multiple-retained-rollovers-match-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      },
+      "retainedChunks": [
+        64,
+        13
+      ]
+    },
+    {
+      "name": "latest-candle-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.32373019889445,
+          "trend": "up",
+          "value": 102.32373019889445
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.32373019889445
+      },
+      "retainedChunks": [
+        64,
+        13
+      ]
+    },
+    {
+      "name": "retained-older-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.67303954966968,
+          "lower": 102.3210490175136,
+          "trend": "up",
+          "value": 102.3210490175136
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.3210490175136
+      },
+      "retainedChunks": [
+        13,
+        64
+      ]
+    },
+    {
+      "name": "historical-batch-revision-matches-fresh-batch",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 269,
+      "state": {
+        "bands": {
+          "upper": 103.77347843881402,
+          "lower": 102.24637609183546,
+          "trend": "up",
+          "value": 102.24637609183546
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.24637609183546
+      },
+      "retainedChunks": [
+        13,
+        64
+      ]
+    },
+    {
+      "name": "batch-reset-discards-old-band-state",
+      "fixtureOnlyCapacity": 64,
+      "referenceCapacity": 2000,
+      "candleCount": 100,
+      "state": {
+        "bands": {
+          "upper": 101.54250434135508,
+          "lower": 99.22993280207629,
+          "trend": "down",
+          "value": 101.54250434135508
+        },
+        "publishedDirection": "down",
+        "publishedValue": 101.54250434135508
+      },
+      "retainedChunks": [
+        64,
+        36
+      ]
+    },
+    {
+      "name": "late-missing-retained-candle",
+      "delayedIndex": 230,
+      "state": {
+        "bands": {
+          "upper": 103.66943322412342,
+          "lower": 102.13515877032302,
+          "trend": "up",
+          "value": 102.13515877032302
+        },
+        "publishedDirection": "up",
+        "publishedValue": 102.13515877032302
+      }
+    }
+  ],
+  "checked": 23,
+  "passed": 23,
+  "loadedSources": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/fixtures/review.cjs",
+      "sha256": "194fd69f06870550cd5608b5e83f845dcbe3d2fbe1ae8a5caa69568d84ee85e5"
+    },
+    {
+      "file": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+    },
+    {
+      "file": "foundation/ConfigLoader.js",
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c"
+    },
+    {
+      "file": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+    },
+    {
+      "file": "core/indicators/IndicatorEngine.js",
+      "sha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca"
+    },
+    {
+      "file": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    {
+      "file": "core/dto/IndicatorSnapshotDTO.js",
+      "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e"
+    },
+    {
+      "file": "core/ogzTwoPoleOscillator.js",
+      "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1"
+    },
+    {
+      "file": "core/CandlePatternDetector.js",
+      "sha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114"
+    }
+  ]
+}

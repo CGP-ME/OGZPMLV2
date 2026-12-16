@@ -722,3 +722,11 @@ separate from proving these mechanisms.
 - **Inspection:** Module event/signal metadata and [before/after receipts](../../2026-12-16/breakretest-level-chronology/README.md); [independent caller/module review](../../2026-12-16/startup-ownership/independent-breakretest-level-review/README.md). The dated packet is `ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/`.
 - **Evidence:** Before current-bar extrema can suppress first/refresh-bar breaks; after exactly 96 preceding rows determine the configured levels, with both directions and retained chronology verified. Independent five-case module proof also passes.
 - **Limit:** Source and isolated module evidence only. No fresh paper-runtime, browser visibility, calibrated thresholds or profitability acceptance; existing configurable values remain unchanged.
+
+### 2026-12-16 — SuperTrend direction and candle-confidence evidence
+
+- **Operator question:** Does the trend bonus reflect the candle sequence, or can unchanged candles flip the vote because stale indicator bands were retained?
+- **Path:** Native symbol/timeframe IndicatorEngine → final SuperTrend bands and published direction → captured TradingLoop snapshot → CandlePatternDetector trend bonus → eligible strategy candidate.
+- **Inspection:** [Source/behavior receipt](../../2026-12-16/supertrend-band-state/README.md) and [independent review](../../2026-12-16/supertrend-independent-review/README.md) retain engine state, candle sequences, confidence, configured floor, source hashes and lifecycle evidence.
+- **Evidence:** Both-direction steady-candle counterexamples no longer alternate; matching final patterns have stable confidence/admission. Independent checks cover actual configured storage rollover, update/revision, hydration and reset.
+- **Limit:** No new dashboard surface or natural paper observation. Existing numeric choices remain provisional, complete TradingView parity is not claimed, and temporary band crossing after a gap is possible under the retained convention. Customer profitability is outside this mechanical proof.

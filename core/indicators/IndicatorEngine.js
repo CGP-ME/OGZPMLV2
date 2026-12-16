@@ -885,9 +885,14 @@ class IndicatorEngine {
     const prevUpper = this.superTrendState.upper;
     const prevLower = this.superTrendState.lower;
     const prevTrend = this.superTrendState.trend; // 'up'|'down'|null
+    const previousClose = _c(this.candles[this.candles.length - 2]);
 
-    const upper = (prevUpper == null) ? basicUpper : (basicUpper < prevUpper ? basicUpper : prevUpper);
-    const lower = (prevLower == null) ? basicLower : (basicLower > prevLower ? basicLower : prevLower);
+    // Reset a band once the preceding close crossed it. Lifetime extrema can
+    // invert the bands and alternate direction on otherwise steady candles.
+    const upper = prevUpper == null || basicUpper < prevUpper || previousClose > prevUpper
+      ? basicUpper : prevUpper;
+    const lower = prevLower == null || basicLower > prevLower || previousClose < prevLower
+      ? basicLower : prevLower;
 
     let trend = prevTrend;
     if (trend == null) trend = 'up';
