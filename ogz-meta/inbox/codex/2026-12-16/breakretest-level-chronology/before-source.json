@@ -1,0 +1,131 @@
+{
+  "recorded_at": "2026-12-16T09:50:39.914030+00:00",
+  "base": "35a19be7732c79bb0b114b62161e986b5e93550c",
+  "head_at_preparation": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "branch": "codex/archive-legacy-env",
+  "source_manifest": [
+    {
+      "path": "modules/BreakAndRetest.js",
+      "bytes": 27807,
+      "lines": 673,
+      "working_sha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+      "base_sha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+      "working_equals_base": true
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "bytes": 3845,
+      "lines": 104,
+      "working_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "base_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "working_equals_base": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "bytes": 133710,
+      "lines": 2982,
+      "working_sha256": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442",
+      "base_sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "working_equals_base": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "bytes": 103059,
+      "lines": 2330,
+      "working_sha256": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81",
+      "base_sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+      "working_equals_base": false
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 143703,
+      "lines": 4193,
+      "working_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "base_sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "working_equals_base": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "bytes": 6207,
+      "lines": 114,
+      "working_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "base_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "working_equals_base": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs",
+      "bytes": 13641,
+      "lines": 268,
+      "working_sha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc",
+      "base_sha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc",
+      "working_equals_base": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs",
+      "bytes": 10193,
+      "lines": 190,
+      "working_sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb"
+    }
+  ],
+  "production_change_scope": [
+    "modules/BreakAndRetest.js"
+  ],
+  "configuration_changed": false,
+  "configuration": {
+    "entryConfirmation": {
+      "calibration": "provisional",
+      "timeframes": [
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "check": "trend_alignment",
+      "minimumConfirmations": 0,
+      "scoreBonusPerConfirmation": 0,
+      "baseSizeMultiplier": 1,
+      "sizeBonusPerConfirmation": 0,
+      "rsiBuyMax": 40,
+      "rsiSellMin": 60
+    },
+    "sessionLookback": 96,
+    "srZonePct": 0.5,
+    "minLevelTests": 2,
+    "swingLookback": 5,
+    "breakConfirmPct": 0.15,
+    "minBreakerBodyRatio": 0.4,
+    "retestZonePct": 0.3,
+    "maxRetestWait": 20,
+    "minBattleCandles": 3,
+    "maxBattleCandles": 15,
+    "ntzMaxRangePct": 2,
+    "minimumHistoryBars": 30,
+    "recentBufferExtraBars": 50,
+    "atrPeriod": 14,
+    "keyLevelRefreshBars": 10,
+    "minimumLevelHistoryBars": 20,
+    "maxKeyLevels": 10,
+    "wickProximityFraction": 0.002,
+    "strongCandleAtrMultiplier": 0.5,
+    "minimumDefendingWicks": 2,
+    "secondaryTargetRiskMultiplier": 2.5,
+    "baseConfidence": 0.35,
+    "wickConfidencePerCount": 0.05,
+    "wickConfidenceMax": 0.15,
+    "engulfingConfidenceBoost": 0.15,
+    "strongCandleConfidenceBoost": 0.05,
+    "battleConfidenceOffsetBars": 2,
+    "battleConfidencePerBar": 0.03,
+    "battleConfidenceMax": 0.15,
+    "levelTestConfidencePerCount": 0.05,
+    "levelTestConfidenceMax": 0.1,
+    "maxConfidence": 0.9,
+    "invalidationThresholdMultiplier": 2,
+    "fibDistance": 0.5,
+    "fibBoostNormal": 0.08,
+    "fibBoostGolden": 0.12,
+    "confluenceBoost": {
+      "enabled": false,
+      "weight": 0
+    }
+  }
+}

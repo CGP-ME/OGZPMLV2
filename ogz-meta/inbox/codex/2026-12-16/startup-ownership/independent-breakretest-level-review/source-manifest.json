@@ -1,0 +1,90 @@
+{
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "candidate": {
+    "path": "modules/BreakAndRetest.js",
+    "gitBlob": "9cb3d55f6815a9c8f2a9da3aea28a157c7804fb4",
+    "sha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+    "lines": 675,
+    "verifiedBy": "working file SHA256 and git hash-object; full bytes pinned in fixture"
+  },
+  "baselineModuleSha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+  "callerAndConfigSources": {
+    "core/StrategyOrchestrator.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97"
+    },
+    "core/TradingLoop.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2"
+    },
+    "core/BacktestRunner.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61"
+    },
+    "run-empire-v2.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970"
+    },
+    "core/SymbolTradingContext.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2"
+    },
+    "core/CandleStore.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3"
+    },
+    "core/ReplayClosedCandleBoundary.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e"
+    },
+    "core/CandleHelper.js": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    "config/settings.json": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    "config/internals.json": {
+      "ref": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    }
+  },
+  "independence": "Author fixtures/results/expected outcomes were not read; source inspection preceded independent fixture design.",
+  "outcome": "no actionable defect identified in bounded level-history followup",
+  "verification": {
+    "exitCode": 0,
+    "cases": 5,
+    "actualNetworkCalls": 0,
+    "launcher": "scripts/test-isolated.py",
+    "limits": [
+      "synthetic OHLC",
+      "whole module behavior; no full orchestrator or runner execution",
+      "no real broker acceptance",
+      "no profitability or calibration claim",
+      "no runtime activation"
+    ]
+  },
+  "artifacts": {
+    "README.md": {
+      "sha256": "695206a214341cd83d67195b76988e105bc836ca78a76fe64ff0177bba0300cb",
+      "bytes": 7376
+    },
+    "fixtures/pinned-source.json": {
+      "sha256": "312596f09d2e34fb81eda5d5691b732944fd2b52abb8430688d2a426f5996eab",
+      "bytes": 72591
+    },
+    "fixtures/level-history.cjs": {
+      "sha256": "69f665e79820fe846ba645e1bc6cd8cec32eecc7c98018c59b99156f197706ff",
+      "bytes": 6133
+    },
+    "probe.log": {
+      "sha256": "ff11387b8754650b04c291fc57545557b1d0e0190b3a7ceee7167c040223a025",
+      "bytes": 2780
+    },
+    "result.json": {
+      "sha256": "a2216b520e0c2dcd317b50c5f45bff6d65a3404e8731f39a3df56bf2a42edefa",
+      "bytes": 3299
+    }
+  }
+}

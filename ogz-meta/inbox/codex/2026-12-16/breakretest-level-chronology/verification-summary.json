@@ -1,0 +1,1751 @@
+{
+  "before": {
+    "source_sha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+    "fixture_sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb",
+    "settings_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "candle_helper_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "desired_checks": 128,
+    "desired_passed": 92,
+    "failed_names": [
+      "long:break-at-10:prior-level-break",
+      "long:break-at-10:break-direction",
+      "long:break-at-10:first-retest-single-count",
+      "long:break-at-10:later-confirmation-direction",
+      "long:break-at-10:later-confirmation-confidence",
+      "long:break-at-20:prior-level-break",
+      "long:break-at-20:break-direction",
+      "long:break-at-20:first-retest-single-count",
+      "long:break-at-20:later-confirmation-direction",
+      "long:break-at-20:later-confirmation-confidence",
+      "long:first-eligible-break:prior-level-break",
+      "long:first-eligible-break:first-retest-single-count",
+      "long:first-eligible-break:later-confirmation-direction",
+      "long:first-eligible-break:later-confirmation-confidence",
+      "long:full-preceding-lookback:exact-session-extremes",
+      "long:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+      "long:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+      "long:minimum-prior-level-history:nineteen-prior-bars-not-twenty",
+      "short:break-at-10:prior-level-break",
+      "short:break-at-10:break-direction",
+      "short:break-at-10:first-retest-single-count",
+      "short:break-at-10:later-confirmation-direction",
+      "short:break-at-10:later-confirmation-confidence",
+      "short:break-at-20:prior-level-break",
+      "short:break-at-20:break-direction",
+      "short:break-at-20:first-retest-single-count",
+      "short:break-at-20:later-confirmation-direction",
+      "short:break-at-20:later-confirmation-confidence",
+      "short:first-eligible-break:prior-level-break",
+      "short:first-eligible-break:first-retest-single-count",
+      "short:first-eligible-break:later-confirmation-direction",
+      "short:first-eligible-break:later-confirmation-confidence",
+      "short:full-preceding-lookback:exact-session-extremes",
+      "short:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+      "short:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+      "short:minimum-prior-level-history:nineteen-prior-bars-not-twenty"
+    ],
+    "scheduled_refresh_misses": 4,
+    "bootstrap_misses": 2,
+    "sequences": [
+      {
+        "name": "long:break-at-9",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 9,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:break-at-10",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 101,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      },
+      {
+        "name": "long:break-at-11",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 11,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:break-at-20",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 101,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      },
+      {
+        "name": "long:first-eligible-break",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 101,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      },
+      {
+        "name": "short:break-at-9",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 9,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-10",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 99,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      },
+      {
+        "name": "short:break-at-11",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 11,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-20",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 99,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      },
+      {
+        "name": "short:first-eligible-break",
+        "active_at_break": null,
+        "levels_at_break": [
+          {
+            "price": 99,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "neutral",
+        "final_confidence": 0
+      }
+    ],
+    "all_boundary_checks": [
+      {
+        "name": "long:full-preceding-lookback:exact-session-extremes",
+        "pass": false,
+        "actual": [
+          80,
+          120
+        ],
+        "expected": [
+          98,
+          105
+        ],
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-early-refresh",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-refresh-before-boundary",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:completed-extreme-enters-on-schedule",
+        "pass": true,
+        "actual": true,
+        "expected": true,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:repeated-boundary-unchanged",
+        "pass": true,
+        "actual": {
+          "keyLevels": [
+            {
+              "price": 98,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            },
+            {
+              "price": 104,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 99,
+              "h": 104,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "expected": {
+          "keyLevels": [
+            {
+              "price": 98,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            },
+            {
+              "price": 104,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 99,
+              "h": 104,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-refresh-next-bar",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+        "pass": false,
+        "actual": 2,
+        "expected": 1,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+        "pass": false,
+        "expected": "session_high",
+        "actual_field_omitted": true
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:previously-completed-confirmation-counted-later",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:minimum-prior-level-history:nineteen-prior-bars-not-twenty",
+        "pass": false,
+        "actual": 2,
+        "expected": 0,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:minimum-prior-level-history:configured-prior-count-is-enough",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:full-preceding-lookback:exact-session-extremes",
+        "pass": false,
+        "actual": [
+          80,
+          120
+        ],
+        "expected": [
+          95,
+          102
+        ],
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-early-refresh",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-refresh-before-boundary",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:completed-extreme-enters-on-schedule",
+        "pass": true,
+        "actual": true,
+        "expected": true,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:repeated-boundary-unchanged",
+        "pass": true,
+        "actual": {
+          "keyLevels": [
+            {
+              "price": 102,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            },
+            {
+              "price": 96,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 96,
+              "c": 101,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "expected": {
+          "keyLevels": [
+            {
+              "price": 102,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            },
+            {
+              "price": 96,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 96,
+              "c": 101,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-refresh-next-bar",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+        "pass": false,
+        "actual": 2,
+        "expected": 1,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+        "pass": false,
+        "expected": "session_low",
+        "actual_field_omitted": true
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:previously-completed-confirmation-counted-later",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:minimum-prior-level-history:nineteen-prior-bars-not-twenty",
+        "pass": false,
+        "actual": 2,
+        "expected": 0,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:minimum-prior-level-history:configured-prior-count-is-enough",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      }
+    ],
+    "existing_chronology": {
+      "source": {
+        "modules/BreakAndRetest.js": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+        "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+      },
+      "checked": 86,
+      "passed": 86,
+      "failed": []
+    }
+  },
+  "after": {
+    "source_sha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+    "fixture_sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb",
+    "settings_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "candle_helper_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "desired_checks": 128,
+    "desired_passed": 128,
+    "failed_names": [],
+    "scheduled_refresh_misses": 0,
+    "bootstrap_misses": 0,
+    "sequences": [
+      {
+        "name": "long:break-at-9",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 9,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:break-at-10",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 10,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:break-at-11",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 11,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:break-at-20",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 20,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "long:first-eligible-break",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bullish",
+          "breakBar": 1,
+          "breakoutHigh": 101,
+          "levelTests": 1,
+          "source": "session_high"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 98,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "buy",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-9",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 9,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-10",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 10,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-11",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 11,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          },
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:break-at-20",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 20,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      },
+      {
+        "name": "short:first-eligible-break",
+        "active_at_break": {
+          "level": 100,
+          "direction": "bearish",
+          "breakBar": 1,
+          "breakoutLow": 99,
+          "levelTests": 1,
+          "source": "session_low"
+        },
+        "levels_at_break": [
+          {
+            "price": 100,
+            "type": "low",
+            "tests": 1,
+            "source": "session_low"
+          },
+          {
+            "price": 102,
+            "type": "high",
+            "tests": 1,
+            "source": "session_high"
+          }
+        ],
+        "final_direction": "sell",
+        "final_confidence": 0.53
+      }
+    ],
+    "all_boundary_checks": [
+      {
+        "name": "long:full-preceding-lookback:exact-session-extremes",
+        "pass": true,
+        "actual": [
+          98,
+          105
+        ],
+        "expected": [
+          98,
+          105
+        ],
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-early-refresh",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-refresh-before-boundary",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:completed-extreme-enters-on-schedule",
+        "pass": true,
+        "actual": true,
+        "expected": true,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:repeated-boundary-unchanged",
+        "pass": true,
+        "actual": {
+          "keyLevels": [
+            {
+              "price": 98,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            },
+            {
+              "price": 104,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 99,
+              "h": 104,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "expected": {
+          "keyLevels": [
+            {
+              "price": 98,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            },
+            {
+              "price": 104,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 99,
+              "h": 104,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 99,
+              "h": 100,
+              "l": 98,
+              "c": 99,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:refresh-cadence:no-refresh-next-bar",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+        "pass": true,
+        "actual": 1,
+        "expected": 1,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+        "pass": true,
+        "actual": "session_high",
+        "expected": "session_high",
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:swing-confirmation-is-prior:previously-completed-confirmation-counted-later",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:minimum-prior-level-history:nineteen-prior-bars-not-twenty",
+        "pass": true,
+        "actual": 0,
+        "expected": 0,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "long:minimum-prior-level-history:configured-prior-count-is-enough",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:full-preceding-lookback:exact-session-extremes",
+        "pass": true,
+        "actual": [
+          95,
+          102
+        ],
+        "expected": [
+          95,
+          102
+        ],
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-early-refresh",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-refresh-before-boundary",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:completed-extreme-enters-on-schedule",
+        "pass": true,
+        "actual": true,
+        "expected": true,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:repeated-boundary-unchanged",
+        "pass": true,
+        "actual": {
+          "keyLevels": [
+            {
+              "price": 102,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            },
+            {
+              "price": 96,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 96,
+              "c": 101,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "expected": {
+          "keyLevels": [
+            {
+              "price": 102,
+              "type": "high",
+              "tests": 1,
+              "source": "session_high"
+            },
+            {
+              "price": 96,
+              "type": "low",
+              "tests": 1,
+              "source": "session_low"
+            }
+          ],
+          "activeBreak": null,
+          "battleZone": null,
+          "ntz": null,
+          "barCount": 10,
+          "lastCandleTime": 1797327000000,
+          "atr": 2.2857142857142856,
+          "recentCandles": [
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797318900000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 96,
+              "c": 101,
+              "v": 100,
+              "t": 1797319800000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797320700000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797321600000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797322500000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797323400000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797324300000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797325200000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797326100000
+            },
+            {
+              "o": 101,
+              "h": 102,
+              "l": 100,
+              "c": 101,
+              "v": 100,
+              "t": 1797327000000
+            }
+          ],
+          "signalLog": []
+        },
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:refresh-cadence:no-refresh-next-bar",
+        "pass": true,
+        "actual": false,
+        "expected": false,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:current-bar-not-a-confirming-test",
+        "pass": true,
+        "actual": 1,
+        "expected": 1,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:unconfirmed-zone-remains-session-level",
+        "pass": true,
+        "actual": "session_low",
+        "expected": "session_low",
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:swing-confirmation-is-prior:previously-completed-confirmation-counted-later",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:minimum-prior-level-history:nineteen-prior-bars-not-twenty",
+        "pass": true,
+        "actual": 0,
+        "expected": 0,
+        "actual_field_omitted": false
+      },
+      {
+        "name": "short:minimum-prior-level-history:configured-prior-count-is-enough",
+        "pass": true,
+        "actual": 2,
+        "expected": 2,
+        "actual_field_omitted": false
+      }
+    ],
+    "existing_chronology": {
+      "source": {
+        "modules/BreakAndRetest.js": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+        "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+      },
+      "checked": 86,
+      "passed": 86,
+      "failed": []
+    }
+  }
+}

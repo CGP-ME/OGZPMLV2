@@ -1,0 +1,15 @@
+diff --git a/modules/BreakAndRetest.js b/modules/BreakAndRetest.js
+index ce90b6fc..9cb3d55f 100644
+--- a/modules/BreakAndRetest.js
++++ b/modules/BreakAndRetest.js
+@@ -178,7 +178,9 @@ class BreakAndRetest {
+     const config = this.configProvider();
+     if (this.barCount % config.keyLevelRefreshBars !== 0 && this.keyLevels.length > 0) return;
+ 
+-    const candles = priceHistory.slice(-config.sessionLookback);
++    // The newest candle is being tested for a break, so its OHLC must not
++    // create or confirm the prior levels against which that break is measured.
++    const candles = priceHistory.slice(-config.sessionLookback - 1, -1);
+     if (candles.length < config.minimumLevelHistoryBars) return;
+ 
+     // Find swing highs and lows

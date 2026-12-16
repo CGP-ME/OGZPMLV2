@@ -1,0 +1,57 @@
+{
+  "recorded_at": "2026-12-16T09:53:54.397423+00:00",
+  "base": "35a19be7732c79bb0b114b62161e986b5e93550c",
+  "head_at_handoff": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "branch": "codex/archive-legacy-env",
+  "production_paths": [
+    "modules/BreakAndRetest.js"
+  ],
+  "module_git_blob": "9cb3d55f6815a9c8f2a9da3aea28a157c7804fb4",
+  "files": {
+    "modules/BreakAndRetest.js": {
+      "bytes": 27970,
+      "sha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de"
+    },
+    "core/CandleHelper.js": {
+      "bytes": 3845,
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    "config/settings.json": {
+      "bytes": 143703,
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5"
+    },
+    "scripts/test-isolated.py": {
+      "bytes": 6207,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs": {
+      "bytes": 10193,
+      "sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": {
+      "bytes": 13641,
+      "sha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+    }
+  },
+  "patch_sha256": "5179d6bf282640b141fa0cbc9a341535c1623db90604d52f6ffbb95519f4e92c",
+  "diff_check": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "verification": {
+    "level_boundaries": {
+      "passed": 128,
+      "checked": 128
+    },
+    "retained_chronology": {
+      "passed": 86,
+      "checked": 86
+    }
+  },
+  "limits": [
+    "Independent source review still required before parent delivery.",
+    "Synthetic real-method module proof, not full runner/orchestrator/broker or profitability proof.",
+    "No production settings, process, state or environment changes; no staging or commit by author."
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "path": "before.log.gz",
+    "bytes": 29393,
+    "sha256": "33e5f22070fa41fab4249182cb35212d7da2d5bd0cd5b9c5df30488287605bb6",
+    "expandedBytes": 1105995,
+    "expandedSha256": "925db61673ecff9e0237369b6bddcecede8f419ee44d3a24686329f0b9b9a3dc"
+  },
+  {
+    "path": "after.log.gz",
+    "bytes": 30601,
+    "sha256": "7615307cdffdbc132bb47b5cc1d61ed274364708ad6fdd72c8e7e9d9dd0a5a1f",
+    "expandedBytes": 1141653,
+    "expandedSha256": "ed4e450cb19721224d22cc7eb888b4cf43ef920d459e728679a84b21477c4453"
+  }
+]

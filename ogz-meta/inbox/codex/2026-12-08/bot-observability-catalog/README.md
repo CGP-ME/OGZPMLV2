@@ -714,3 +714,11 @@ separate from proving these mechanisms.
 - **Producer/consumer:** IndicatorEngine `superTrendDirection` → captured TradingLoop trend → CandlePatternDetector → inclusion floor and strategy competition. The detector now reads canonical `up/down`; null or unknown values receive no trend contribution.
 - **Inspection/evidence:** [Four actual engine/detector/gathering before/after cases](../../2026-12-16/candle-pattern-trend-input/README.md) and [independent pinned-source review](../../2026-12-16/candle-pattern-trend-review/README.md), December 16. Both retain exact source identities and numeric observations; existing 0.15 bonus is unchanged.
 - **Remaining limits:** Source/isolated proof of the vocabulary connection only. Independent review reproduced an inherited SuperTrend producer defect that can alternate direction on steady bars. That repair remains open; this entry does not certify trend accuracy, natural paper selection, profitability or customer rendering, and this batch is not activated.
+
+### 2026-12-16 — BreakRetest preceding-level provenance
+
+- **Operator question:** Did the setup break a previously established level, or did the same candle create the level used to judge itself?
+- **Path:** Native completed-candle capture → TradingLoop captured symbol/timeframe history → scoped BreakAndRetest instance → `_updateKeyLevels` uses the preceding configured history → later break/retest/battle signal and structural exit geometry.
+- **Inspection:** Module event/signal metadata and [before/after receipts](../../2026-12-16/breakretest-level-chronology/README.md); [independent caller/module review](../../2026-12-16/startup-ownership/independent-breakretest-level-review/README.md). The dated packet is `ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/`.
+- **Evidence:** Before current-bar extrema can suppress first/refresh-bar breaks; after exactly 96 preceding rows determine the configured levels, with both directions and retained chronology verified. Independent five-case module proof also passes.
+- **Limit:** Source and isolated module evidence only. No fresh paper-runtime, browser visibility, calibrated thresholds or profitability acceptance; existing configurable values remain unchanged.

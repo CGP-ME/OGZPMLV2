@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs",
+    "before"
+  ],
+  "started_at": "2026-12-16T09:51:57.641861+00:00",
+  "ended_at": "2026-12-16T09:51:58.558520+00:00",
+  "exit_code": 0,
+  "log_bytes": 1105995,
+  "log_sha256": "925db61673ecff9e0237369b6bddcecede8f419ee44d3a24686329f0b9b9a3dc",
+  "fixture_sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb",
+  "timeout": null,
+  "output_truncated": false
+}

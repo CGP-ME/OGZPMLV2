@@ -1,0 +1,110 @@
+[
+  {
+    "commit": "35a19be7732c79bb0b114b62161e986b5e93550c",
+    "author_date": "2026-12-16T09:44:51Z",
+    "subject": "fix(strategy): preserve BreakRetest candle chronology",
+    "sha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+    "level_history_slices": [
+      {
+        "line": 181,
+        "source": "const candles = priceHistory.slice(-config.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "5d5a6cfb68486e7536ee5b94327f36cce09d46f9",
+    "author_date": "2026-10-08T01:45:30Z",
+    "subject": "Fixed BreakRetest exit geometry settings ownership",
+    "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+    "level_history_slices": [
+      {
+        "line": 178,
+        "source": "const candles = priceHistory.slice(-config.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "b29605cf1ade61c82e8ea1de5ecbf4cd67d45dbb",
+    "author_date": "2026-10-06T15:07:59Z",
+    "subject": "Connect canonical BreakRetest controls",
+    "sha256": "7393b0b3b9e852d54719c6278c4ab84eba783b5369ac7a3aedea515c973211db",
+    "level_history_slices": [
+      {
+        "line": 174,
+        "source": "const candles = priceHistory.slice(-config.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "c54a769ca3796926ce35d5863fc0ab1bfa5fe6ea",
+    "author_date": "2026-10-06T11:52:01Z",
+    "subject": "Connect canonical strategy switches with observation continuity",
+    "sha256": "529a5bd252cf1c32ac3d74e79025f5f357ec9dd054f93ef865b3aaf3574644d2",
+    "level_history_slices": [
+      {
+        "line": 234,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "44a3fd32b3ddc18bee984a17329db9797615f757",
+    "author_date": "2026-09-21T20:34:01Z",
+    "subject": "STOP1: inject runtime config into strategy construction",
+    "sha256": "78c714a3f88de2893195df2923644c37da6c340327aeaa044d0ae017e80f3883",
+    "level_history_slices": [
+      {
+        "line": 230,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "3549ac25fe61063786c559062eb6c818b2ea877d",
+    "author_date": "2026-09-21T20:17:58Z",
+    "subject": "Revert \"STOP1: consolidate canonical config and typed backtest launches\"",
+    "sha256": "4db9aed5b05e88208f1531b273bc8e8b0d455b3dcf295f435a45bdd3ec733ac8",
+    "level_history_slices": [
+      {
+        "line": 208,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "d8096a0d885a5d6b49ad2db9e99c0b9602a8a85b",
+    "author_date": "2026-09-20T20:34:16Z",
+    "subject": "STOP1: consolidate canonical config and typed backtest launches",
+    "sha256": "78c714a3f88de2893195df2923644c37da6c340327aeaa044d0ae017e80f3883",
+    "level_history_slices": [
+      {
+        "line": 230,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "df993299053c2b19ae28b01054a31fd4b1c8714b",
+    "author_date": "2026-07-10T13:59:00Z",
+    "subject": "Fixed structural exit geometry producers",
+    "sha256": "4db9aed5b05e88208f1531b273bc8e8b0d455b3dcf295f435a45bdd3ec733ac8",
+    "level_history_slices": [
+      {
+        "line": 208,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  },
+  {
+    "commit": "37509dc38e1ebb2c7198ca7d7c447c7fe880ed05",
+    "author_date": "2026-02-23T10:20:21Z",
+    "subject": "feat: Add BacktestRecorder + BreakAndRetest strategy",
+    "sha256": "620270b2bce5dc486c37d1190565f89aa7cddae89d6766637e8247415f4d0fdd",
+    "level_history_slices": [
+      {
+        "line": 197,
+        "source": "const candles = priceHistory.slice(-this.sessionLookback);"
+      }
+    ]
+  }
+]
