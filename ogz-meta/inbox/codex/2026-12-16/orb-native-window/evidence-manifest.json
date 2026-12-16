@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16T10:59:55.697047+00:00",
+  "sourceScope": [
+    "modules/OpeningRangeBreakout.js",
+    "core/StrategyOrchestrator.js (only ORB callback)"
+  ],
+  "deliveryFiles": {
+    "README.md": {
+      "sha256": "d58931f283ccf90790a6f50def67dc15d7ac0636ab7057e273a477398a5a4c96",
+      "bytes": 13918
+    },
+    "MANIFEST.md": {
+      "sha256": "d1669b6465fb986563a06e6d648df7102f88818c8598abb6a942424c846007a3",
+      "bytes": 1440
+    },
+    "baseline-source-identity.json": {
+      "sha256": "cb4e2e758a199bf16aab70820ca256a397e3d4b0415f145c624a3272b71d812c",
+      "bytes": 695
+    },
+    "edit-source-identity.json": {
+      "sha256": "7a89af1c330904f044644d9f7335f95110b6885e3dd5620bff739449689366fb",
+      "bytes": 2319
+    },
+    "orb-native-window.delta.patch": {
+      "sha256": "514c947ccdfc854de463feb57c1d23bb771b64eb76671235da8c83d8dd7a12c1",
+      "bytes": 9389
+    },
+    "fixtures/window.cjs": {
+      "sha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d",
+      "bytes": 13028
+    },
+    "verification-compact.json": {
+      "sha256": "1a7f1b31ce071afafe855483699ab3cc8196d56e123c29708cb6adc3fc4c2e93",
+      "bytes": 22655
+    },
+    "compression-manifest.json": {
+      "sha256": "432f19fe810fc27e5d088f1e0dfaf2c1d12f5e49eae2899e2f6d80d289587845",
+      "bytes": 2088
+    },
+    "before.log.gz": {
+      "sha256": "b0019d96d3e97bd9c6f95c4d1137175f97b54fd0b90a71a7d7af389e19ba35eb",
+      "bytes": 4084
+    },
+    "before-summary.json.gz": {
+      "sha256": "5bb456f4ba9350544680acf1d76c9c394c15de54f295d0083397ac2378ab23f5",
+      "bytes": 3443
+    },
+    "after.log.gz": {
+      "sha256": "696cc3159f98af1bb6f1226c0048ffbf2bd600004f8c8a2a8db063ca757556c8",
+      "bytes": 5399
+    },
+    "after-summary.json.gz": {
+      "sha256": "09e1d44831f9765c2ef44ce61d65bf85961670ddeda98d545549691add8829db",
+      "bytes": 5504
+    },
+    "after-final.log.gz": {
+      "sha256": "f38b98ef33260ec719bc5774523b253b5ba4ee359de94128e12e4a7414261424",
+      "bytes": 5601
+    },
+    "after-final-summary.json.gz": {
+      "sha256": "fd63738860fa55048f6d8b13690890f34fb57f374e6a2d7cfcd55d6c97e51095",
+      "bytes": 5697
+    }
+  },
+  "alsoDeliver": "evidence-manifest.json",
+  "localOnlyExpandedEvidence": [
+    "before.log",
+    "before-summary.json",
+    "after.log",
+    "after-summary.json",
+    "after-final.log",
+    "after-final-summary.json"
+  ],
+  "sourcePatch": "orb-native-window.delta.patch",
+  "independentReview": "pending parent",
+  "runtimeActivation": "none"
+}

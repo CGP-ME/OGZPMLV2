@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16T11:23:37.274015+00:00",
+  "reviewBase": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "reviewTree": "5de93ff14bd66cbda1e3f7f7dd1e47623d12c685",
+  "deliveryBase": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+  "deliveryTree": "38cadfa5254618fd5e95882e82af2ab5945befdd",
+  "files": {
+    "modules/OpeningRangeBreakout.js": {
+      "blob": "3dd44a634b0a037074b5d3772e6e423dc5eba451",
+      "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "37bb7b755b30bd822725199c1cb3128c3096ad89",
+      "sha256": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7"
+    }
+  },
+  "reviewedAddedRemovedLinesIdentical": true,
+  "preservedEarlierLimitDelivery": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+  "runtimeActivation": "none"
+}

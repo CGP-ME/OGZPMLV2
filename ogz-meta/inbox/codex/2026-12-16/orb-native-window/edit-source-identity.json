@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16T10:50:59.270705+00:00",
+  "head": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "scope": "ORB module and only registered ORB callback; inherited shared changes preserved",
+  "files": {
+    "modules/OpeningRangeBreakout.js": {
+      "before": {
+        "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+        "bytes": 20376
+      },
+      "after": {
+        "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+        "bytes": 22028
+      }
+    },
+    "core/StrategyOrchestrator.js": {
+      "before": {
+        "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+        "bytes": 133783
+      },
+      "after": {
+        "sha256": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7",
+        "bytes": 133817
+      }
+    }
+  },
+  "initialAfterRun": {
+    "sourceSha256": "a8e7572c84c319126864b624726e267c9a6ef653a5d3fcd9e011c945a1f7a486",
+    "fixtureSha256": "830472517debfb2bde190572f9220709aca6bdbf707e7f188465864d01707dc7",
+    "log": "after.log",
+    "totals": {
+      "checked": 149,
+      "passed": 149,
+      "failed": 0
+    },
+    "qualification": "Initial candidate before preserving width-filter evaluation at first outside entry close. Full output retained."
+  },
+  "finalAdjustment": {
+    "date": "2026-12-16T10:52:53.569659+00:00",
+    "reason": "Preserve existing width-filter evaluation timing; no policy value changes."
+  },
+  "fixtureAfter": {
+    "sha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d",
+    "bytes": 13028
+  },
+  "finalVerification": {
+    "fixtureSha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d",
+    "totals": {
+      "checked": 154,
+      "passed": 154,
+      "failed": 0
+    },
+    "loadedModule": {
+      "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+      "bytes": 22028
+    },
+    "loadedSharedOrchestrator": {
+      "sha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+      "bytes": 134050
+    },
+    "qualification": "Parent integrated the separate EMA winner-timeframe hunk after this writer finished SO. The final loaded SO hash therefore differs from the immediate own-delta result. Only the two ORB callback calls belong to this patch."
+  }
+}

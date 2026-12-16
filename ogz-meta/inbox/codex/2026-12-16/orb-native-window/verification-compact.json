@@ -1,0 +1,727 @@
+{
+  "scope": "ORB native opening-window coverage only",
+  "baselineInterpretation": "64 diagnostic assertions verify the old defects; they are not correctness acceptance.",
+  "runs": [
+    {
+      "phase": "before",
+      "exitCode": 0,
+      "totals": {
+        "checked": 64,
+        "passed": 64,
+        "failed": 0
+      },
+      "storedCaseRecords": 18,
+      "fixtureSha256": "830472517debfb2bde190572f9220709aca6bdbf707e7f188465864d01707dc7",
+      "loadedSource": {
+        "modules/OpeningRangeBreakout.js": {
+          "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+          "bytes": 20376
+        },
+        "modules/FairValueGapDetector.js": {
+          "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+          "bytes": 6684
+        },
+        "core/StrategyOrchestrator.js": {
+          "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+          "bytes": 133783
+        },
+        "modules/MultiTimeframeAdapter.js": {
+          "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+          "bytes": 21568
+        },
+        "core/CandleProcessor.js": {
+          "sha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "bytes": 62080
+        },
+        "core/TradingLoop.js": {
+          "sha256": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+          "bytes": 102876
+        },
+        "core/BacktestRunner.js": {
+          "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "bytes": 47948
+        },
+        "run-empire-v2.js": {
+          "sha256": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+          "bytes": 188839
+        },
+        "foundation/ConfigLoader.js": {
+          "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+          "bytes": 274370
+        },
+        "config/settings.json": {
+          "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+          "bytes": 143703
+        },
+        "config/internals.json": {
+          "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+          "bytes": 103880
+        },
+        "scripts/test-isolated.py": {
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+          "bytes": 6207
+        },
+        "test/helpers/require-isolation.cjs": {
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+          "bytes": 853
+        }
+      },
+      "rawLog": "before.log.gz",
+      "fullSummary": "before-summary.json.gz"
+    },
+    {
+      "phase": "after",
+      "exitCode": 0,
+      "totals": {
+        "checked": 149,
+        "passed": 149,
+        "failed": 0
+      },
+      "storedCaseRecords": 18,
+      "fixtureSha256": "830472517debfb2bde190572f9220709aca6bdbf707e7f188465864d01707dc7",
+      "loadedSource": {
+        "modules/OpeningRangeBreakout.js": {
+          "sha256": "a8e7572c84c319126864b624726e267c9a6ef653a5d3fcd9e011c945a1f7a486",
+          "bytes": 21945
+        },
+        "modules/FairValueGapDetector.js": {
+          "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+          "bytes": 6684
+        },
+        "core/StrategyOrchestrator.js": {
+          "sha256": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7",
+          "bytes": 133817
+        },
+        "modules/MultiTimeframeAdapter.js": {
+          "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+          "bytes": 21568
+        },
+        "core/CandleProcessor.js": {
+          "sha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "bytes": 62080
+        },
+        "core/TradingLoop.js": {
+          "sha256": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+          "bytes": 102876
+        },
+        "core/BacktestRunner.js": {
+          "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "bytes": 47948
+        },
+        "run-empire-v2.js": {
+          "sha256": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+          "bytes": 188839
+        },
+        "foundation/ConfigLoader.js": {
+          "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+          "bytes": 274370
+        },
+        "config/settings.json": {
+          "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+          "bytes": 143703
+        },
+        "config/internals.json": {
+          "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+          "bytes": 103880
+        },
+        "scripts/test-isolated.py": {
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+          "bytes": 6207
+        },
+        "test/helpers/require-isolation.cjs": {
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+          "bytes": 853
+        }
+      },
+      "rawLog": "after.log.gz",
+      "fullSummary": "after-summary.json.gz"
+    },
+    {
+      "phase": "after-final",
+      "exitCode": 0,
+      "totals": {
+        "checked": 154,
+        "passed": 154,
+        "failed": 0
+      },
+      "storedCaseRecords": 19,
+      "fixtureSha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d",
+      "loadedSource": {
+        "modules/OpeningRangeBreakout.js": {
+          "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+          "bytes": 22028
+        },
+        "modules/FairValueGapDetector.js": {
+          "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+          "bytes": 6684
+        },
+        "core/StrategyOrchestrator.js": {
+          "sha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+          "bytes": 134050
+        },
+        "modules/MultiTimeframeAdapter.js": {
+          "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+          "bytes": 21568
+        },
+        "core/CandleProcessor.js": {
+          "sha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "bytes": 62080
+        },
+        "core/TradingLoop.js": {
+          "sha256": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+          "bytes": 102876
+        },
+        "core/BacktestRunner.js": {
+          "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "bytes": 47948
+        },
+        "run-empire-v2.js": {
+          "sha256": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+          "bytes": 188839
+        },
+        "foundation/ConfigLoader.js": {
+          "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+          "bytes": 274370
+        },
+        "config/settings.json": {
+          "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+          "bytes": 143703
+        },
+        "config/internals.json": {
+          "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+          "bytes": 103880
+        },
+        "scripts/test-isolated.py": {
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+          "bytes": 6207
+        },
+        "test/helpers/require-isolation.cjs": {
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+          "bytes": 853
+        }
+      },
+      "rawLog": "after-final.log.gz",
+      "fullSummary": "after-final-summary.json.gz"
+    }
+  ],
+  "allInitial149CheckRecordsExactlyEqualInFinal": true,
+  "additionalFinalChecks": [
+    {
+      "name": "width-filter-boundary: complete native coverage",
+      "pass": true,
+      "actual": "ready",
+      "expected": "ready"
+    },
+    {
+      "name": "width-filter-boundary: waits for outside entry close",
+      "pass": true,
+      "actual": "COLLECTING_OR",
+      "expected": "COLLECTING_OR"
+    },
+    {
+      "name": "width-filter-boundary: unchanged width",
+      "pass": true,
+      "actual": 10,
+      "expected": 10
+    },
+    {
+      "name": "width-filter-boundary: includes first outside bar in existing mean",
+      "pass": true,
+      "actual": "DONE",
+      "expected": "DONE"
+    },
+    {
+      "name": "width-filter-boundary: failed width emits no entry",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    }
+  ],
+  "distinctOutcomes": [
+    {
+      "case": "normal-5m-complete-1m",
+      "beforeRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "late-inside-window",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "late-after-window",
+      "beforeRange": null,
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "missing-head",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "missing-interior",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "missing-tail",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "incomplete-native-rows",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "other-account-native-rows",
+      "beforeRange": {
+        "high": 101,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 6
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "future-native-rows-excluded",
+      "beforeRange": {
+        "high": 101,
+        "low": 99,
+        "timestamp": 1797431700000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 2
+      },
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "window_not_closed",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432000000,
+      "signalDirection": null
+    },
+    {
+      "case": "coarse-entry-starts-inside-window",
+      "beforeRange": {
+        "high": 200,
+        "low": 50,
+        "timestamp": 1797431400000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 150
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797435000000,
+      "signalDirection": null
+    },
+    {
+      "case": "coarse-entry-straddles-open",
+      "beforeRange": null,
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797433200000,
+      "signalDirection": null
+    },
+    {
+      "case": "late-restart-exact-retained-15m-no-opening-1m",
+      "beforeRange": null,
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797431400000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "15m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797438600000,
+      "signalDirection": null
+    },
+    {
+      "case": "exact-native-5m-sequence",
+      "beforeRange": null,
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_BREAK",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "5m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797436800000,
+      "signalDirection": null
+    },
+    {
+      "case": "oversized-native-cannot-fill-window",
+      "beforeRange": null,
+      "afterRange": null,
+      "afterPhase": "COLLECTING_OR",
+      "coverageStatus": "unavailable",
+      "coverageReason": "native_window_incomplete",
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": null,
+      "coveredMilliseconds": 0,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797436800000,
+      "signalDirection": null
+    },
+    {
+      "case": "entry-FVG-long-observe",
+      "beforeRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_FVG",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "entry-FVG-long-entries",
+      "beforeRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "DONE",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": "buy",
+      "order": {
+        "orderTypeHint": "LIMIT",
+        "limitPrice": 107
+      },
+      "geometry": {
+        "entry": 107,
+        "stop": 98.9505,
+        "target": 123.09899999999999,
+        "risk": 8.049499999999995
+      }
+    },
+    {
+      "case": "entry-FVG-short-observe",
+      "beforeRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "WATCHING_FOR_FVG",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null
+    },
+    {
+      "case": "entry-FVG-short-entries",
+      "beforeRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432000000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "DONE",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": "sell",
+      "order": {
+        "orderTypeHint": "LIMIT",
+        "limitPrice": 93
+      },
+      "geometry": {
+        "entry": 93,
+        "stop": 101.0505,
+        "target": 76.899,
+        "risk": 8.0505
+      }
+    },
+    {
+      "case": "width-filter-boundary",
+      "beforeRange": null,
+      "afterRange": {
+        "high": 105,
+        "low": 95,
+        "timestamp": 1797432240000,
+        "windowStart": 1797431400000,
+        "windowEnd": 1797432300000,
+        "width": 10
+      },
+      "afterPhase": "DONE",
+      "coverageStatus": "ready",
+      "coverageReason": null,
+      "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+      "timeframe": "1m",
+      "coveredMilliseconds": 900000,
+      "windowStart": 1797431400000,
+      "windowEnd": 1797432300000,
+      "cutoff": 1797432600000,
+      "signalDirection": null,
+      "fixtureOnlyWidthMultiplier": 1
+    }
+  ],
+  "currentPolicyUnchangedAcrossRuns": true,
+  "runtimeActivation": "none",
+  "independentReview": "parent pending",
+  "delivery": "parent owns; author did not stage, commit or push"
+}

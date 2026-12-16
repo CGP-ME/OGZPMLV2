@@ -1,0 +1,20 @@
+{
+  "head": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "branch": "codex/archive-legacy-env",
+  "files": {
+    "modules/OpeningRangeBreakout.js": {
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+      "bytes": 133783
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/fixtures/window.cjs": {
+      "sha256": "830472517debfb2bde190572f9220709aca6bdbf707e7f188465864d01707dc7",
+      "bytes": 11783
+    }
+  },
+  "productionEdits": "none yet",
+  "execution": "awaiting parent serial helper slot"
+}

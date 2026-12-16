@@ -1,0 +1,227 @@
+diff --git a/core/StrategyOrchestrator.js b/core/StrategyOrchestrator.js
+index 2576b05b..37bb7b75 100644
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -1856,10 +1856,10 @@ class StrategyOrchestrator {
+           )
+         );
+         if (ctx.entriesEnabled === false) {
+-          scopedOrb.observe(latestCandle);
++          scopedOrb.observe(latestCandle, ctx.extras?.mtf);
+           return null;
+         }
+-        const signal = scopedOrb.update(latestCandle);
++        const signal = scopedOrb.update(latestCandle, ctx.extras?.mtf);
+ 
+         // DIAGNOSTIC: Log every call
+         if (this.strategyDiagnostics) {
+diff --git a/modules/OpeningRangeBreakout.js b/modules/OpeningRangeBreakout.js
+index 4c4bfb55..3dd44a63 100644
+--- a/modules/OpeningRangeBreakout.js
++++ b/modules/OpeningRangeBreakout.js
+@@ -13,7 +13,7 @@ const ConfigLoader = require('../foundation/ConfigLoader');
+  *
+  * STATE MACHINE:
+  * 1. WAITING_FOR_OPEN → Wait for session open
+- * 2. COLLECTING_OR → Accumulate high/low across the configured opening window
++ * 2. COLLECTING_OR → Wait for complete native coverage of the configured opening window
+  * 3. WATCHING_FOR_BREAK → OR defined. Watch for breakout (close beyond OR high/low)
+  * 4. WATCHING_FOR_FVG → Breakout detected. Scan for FVG in breakout direction
+  * 5. SIGNAL_READY → FVG found. Return signal with LIMIT entry hint
+@@ -137,6 +137,7 @@ class OpeningRangeBreakout {
+     this.state = STATES.WAITING_FOR_OPEN;
+     this.currentSessionDate = null;
+     this.openingRange = null;     // { high, low, timestamp }
++    this.openingRangeCoverage = null;
+     this.orWindowStartMs = null;
+     this.orWindowEndMs = null;
+     this.breakoutDirection = null; // 'bullish' or 'bearish'
+@@ -163,6 +164,7 @@ class OpeningRangeBreakout {
+   reset() {
+     this.state = STATES.WAITING_FOR_OPEN;
+     this.openingRange = null;
++    this.openingRangeCoverage = null;
+     this.orWindowStartMs = null;
+     this.orWindowEndMs = null;
+     this.breakoutDirection = null;
+@@ -175,14 +177,15 @@ class OpeningRangeBreakout {
+   /**
+    * Main update - feed each new candle through the state machine.
+    *
+-   * @param {Object} candle - OHLCV candle { o, h, l, c, v, t }
++   * @param {Object} candle - Native entry candle { o, h, l, c, v, t, etime }
++   * @param {Object} nativeSnapshot - Same-scope completed native MTF decision capture
+    * @returns {Object|null} Signal if ready, null otherwise
+    */
+-  update(candle) { return this._update(candle, true); }
++  update(candle, nativeSnapshot) { return this._update(candle, true, nativeSnapshot); }
+ 
+-  observe(candle) { return this._update(candle, false); }
++  observe(candle, nativeSnapshot) { return this._update(candle, false, nativeSnapshot); }
+ 
+-  _update(candle, emitEntries) {
++  _update(candle, emitEntries, nativeSnapshot) {
+     if (!candle || !_t(candle)) return null;
+ 
+     const timestamp = _t(candle);
+@@ -208,10 +211,8 @@ class OpeningRangeBreakout {
+     // State machine dispatch
+     switch (this.state) {
+       case STATES.WAITING_FOR_OPEN:
+-        return this._handleWaitingForOpen(candle, candleDate);
+-
+       case STATES.COLLECTING_OR:
+-        return this._handleCollectingOpeningRange(candle, candleDate, emitEntries);
++        return this._captureOpeningRange(candle, candleDate, nativeSnapshot, emitEntries);
+ 
+       case STATES.WATCHING_FOR_BREAK:
+         return this._handleWatchingForBreak(candle, emitEntries);
+@@ -232,18 +233,6 @@ class OpeningRangeBreakout {
+     }
+   }
+ 
+-  /**
+-   * Check if this candle marks the session open.
+-   * @private
+-   */
+-  _handleWaitingForOpen(candle, candleDate) {
+-    if (this._isInsideOpeningRangeWindow(candleDate)) {
+-      this._startOpeningRange(candle, candleDate);
+-    }
+-
+-    return null;
+-  }
+-
+   _applySessionConfig(config) {
+     this.sessionOpenHourUTC = Number(config.sessionOpenHourUTC);
+     this.sessionOpenET = config.sessionOpenET.trim();
+@@ -283,48 +272,78 @@ class OpeningRangeBreakout {
+   }
+ 
+   /**
+-   * Accumulate the configured opening window before breakout logic can run.
++   * Use one captured native sequence covering the exact opening interval.
++   * Entry candles remain untouched for breakout and FVG detection.
+    * @private
+    */
+-  _handleCollectingOpeningRange(candle, candleDate, emitEntries) {
+-    if (this._isInsideOpeningRangeWindow(candleDate)) {
+-      this._extendOpeningRange(candle);
++  _captureOpeningRange(candle, candleDate, nativeSnapshot, emitEntries) {
++    const minuteStart = _t(candle) - candleDate.getUTCSeconds() * 1000 - candleDate.getUTCMilliseconds();
++    const clockMinutes = this._getSessionClockMinutes(candleDate) % (24 * 60);
++    this.orWindowStartMs = minuteStart - (clockMinutes - this._getSessionOpenMinutes()) * 60 * 1000;
++    this.orWindowEndMs = this.orWindowStartMs + this.orDurationMinutes * 60 * 1000;
++    const cutoff = nativeSnapshot?.candleEndTime;
++    const coverage = {
++      status: 'unavailable',
++      source: 'MultiTimeframeAdapter.captureDecisionSnapshot',
++      cutoff: Number.isFinite(cutoff) ? cutoff : null,
++      windowStart: this.orWindowStartMs,
++      windowEnd: this.orWindowEndMs,
++      timeframe: null,
++      coveredMilliseconds: 0,
++      frames: [],
++    };
++    this.openingRangeCoverage = coverage;
++    if (!Number.isFinite(cutoff) || !nativeSnapshot?.candles) {
++      coverage.reason = 'native_capture_unavailable';
+       return null;
+     }
+ 
+-    if (!this._finalizeOpeningRange()) {
+-      return null;
++    this.state = cutoff <= this.orWindowStartMs ? STATES.WAITING_FOR_OPEN : STATES.COLLECTING_OR;
++    let selected = null;
++    // Capture order is the configured native frame order. Never combine frames.
++    for (const [timeframe, history] of Object.entries(nativeSnapshot.candles)) {
++      const rows = history.filter(row => row.historyComplete === true
++        && _t(row) >= this.orWindowStartMs
++        && row.etime <= this.orWindowEndMs
++        && row.etime <= cutoff);
++      const intervals = rows.map(row => ({ start: _t(row), end: row.etime }));
++      const gaps = [];
++      let cursor = this.orWindowStartMs;
++      let coveredMilliseconds = 0;
++      let overlaps = false;
++      for (const interval of intervals) {
++        if (interval.start > cursor) gaps.push({ start: cursor, end: interval.start });
++        if (interval.start < cursor) overlaps = true;
++        coveredMilliseconds += Math.max(0, interval.end - Math.max(cursor, interval.start));
++        cursor = Math.max(cursor, interval.end);
++      }
++      if (cursor < this.orWindowEndMs) gaps.push({ start: cursor, end: this.orWindowEndMs });
++      const complete = intervals.length > 0 && gaps.length === 0 && !overlaps;
++      coverage.frames.push({ timeframe, candleCount: rows.length, intervals, gaps, overlaps, coveredMilliseconds });
++      if (!selected && complete) selected = { timeframe, rows, coveredMilliseconds };
+     }
+ 
+-    return this._handleWatchingForBreak(candle, emitEntries);
+-  }
+-
+-  _startOpeningRange(candle, candleDate) {
+-    const clockMinutes = this._getSessionClockMinutes(candleDate);
+-    const openMinutes = this._getSessionOpenMinutes();
+-    const elapsedMinutes = Math.max(0, clockMinutes - openMinutes);
++    if (cutoff < this.orWindowEndMs || !selected) {
++      coverage.reason = cutoff < this.orWindowEndMs ? 'window_not_closed' : 'native_window_incomplete';
++      return null;
++    }
+ 
+-    this.orWindowStartMs = _t(candle) - (elapsedMinutes * 60 * 1000);
+-    this.orWindowEndMs = this.orWindowStartMs + (this.orDurationMinutes * 60 * 1000);
++    coverage.status = 'ready';
++    coverage.timeframe = selected.timeframe;
++    coverage.coveredMilliseconds = selected.coveredMilliseconds;
++    const high = Math.max(...selected.rows.map(row => _h(row)));
++    const low = Math.min(...selected.rows.map(row => _l(row)));
+     this.openingRange = {
+-      high: _h(candle),
+-      low: _l(candle),
+-      timestamp: _t(candle),
++      high,
++      low,
++      timestamp: _t(selected.rows[selected.rows.length - 1]),
+       windowStart: this.orWindowStartMs,
+       windowEnd: this.orWindowEndMs,
+-      width: _h(candle) - _l(candle),
++      width: high - low,
+     };
+-    this.state = STATES.COLLECTING_OR;
+-    console.log(`[ORB] Opening Range collection started: high=${this.openingRange.high.toFixed(2)}, low=${this.openingRange.low.toFixed(2)}`);
+-  }
+-
+-  _extendOpeningRange(candle) {
+-    if (!this.openingRange) return;
+-
+-    this.openingRange.high = Math.max(this.openingRange.high, _h(candle));
+-    this.openingRange.low = Math.min(this.openingRange.low, _l(candle));
+-    this.openingRange.timestamp = _t(candle);
+-    this.openingRange.width = this.openingRange.high - this.openingRange.low;
++    // Preserve width-filter timing: the next entry close must be past the window.
++    if (candle.etime <= this.orWindowEndMs || !this._finalizeOpeningRange()) return null;
++    return this._handleWatchingForBreak(candle, emitEntries);
+   }
+ 
+   _finalizeOpeningRange() {
+@@ -370,12 +389,6 @@ class OpeningRangeBreakout {
+     return (targetHour * 60) + targetMinute;
+   }
+ 
+-  _isInsideOpeningRangeWindow(candleDate) {
+-    const clockMinutes = this._getSessionClockMinutes(candleDate);
+-    const openMinutes = this._getSessionOpenMinutes();
+-    return clockMinutes >= openMinutes && clockMinutes < openMinutes + this.orDurationMinutes;
+-  }
+-
+   /**
+    * Watch for price to close beyond OR high/low.
+    * @private
+@@ -567,6 +580,7 @@ class OpeningRangeBreakout {
+       state: this.state,
+       sessionDate: this.currentSessionDate,
+       openingRange: this.openingRange,
++      openingRangeCoverage: this.openingRangeCoverage,
+       orWindowStartMs: this.orWindowStartMs,
+       orWindowEndMs: this.orWindowEndMs,
+       breakoutDirection: this.breakoutDirection,

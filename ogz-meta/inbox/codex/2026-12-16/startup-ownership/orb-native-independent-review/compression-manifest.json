@@ -1,0 +1,47 @@
+[
+  {
+    "original": "first-probe-partial.json",
+    "archive": "first-probe-partial.json.gz",
+    "bytes": 57422,
+    "sha256": "3eb2be235c36e2c3e0bfe06bb11f3ad0a7faa51bcfea385c83f024ad4f7cd0b7",
+    "compressedBytes": 2351,
+    "compressedSha256": "f804e7fc84de660e88173f774029e4a0bbcf5e4443822dce53ad674dc82c7b98",
+    "roundTrip": true
+  },
+  {
+    "original": "first-probe.log",
+    "archive": "first-probe.log.gz",
+    "bytes": 37179,
+    "sha256": "b05f53e1670ca46acc22cd2dc9a998f8787225687b72f2ebabf13c3f7fe3afea",
+    "compressedBytes": 3166,
+    "compressedSha256": "5f20617a4c8b0c82f940e7f65352574921a4d3b6e697012578506f58c18ba30b",
+    "roundTrip": true
+  },
+  {
+    "original": "probe.log",
+    "archive": "probe.log.gz",
+    "bytes": 45084,
+    "sha256": "fc227bc6a198041aa10bdfcfd3f03066f194ce4531d74f728b9e05f07a50a35b",
+    "compressedBytes": 5713,
+    "compressedSha256": "72d6510b2478afeab122e25a10be9956a82603fe0cc782c27aac68d3016c4b28",
+    "roundTrip": true
+  },
+  {
+    "original": "result.json",
+    "archive": "result.json.gz",
+    "bytes": 71439,
+    "sha256": "fe4533d4f27cb171aab5a6f20637005bc45cd95b36f77ce4790097e9e01d36fb",
+    "compressedBytes": 5414,
+    "compressedSha256": "6bf7260fe52a2e0a0efb0028e1803c98bc795329a6ee381e62c13fabbb9307c4",
+    "roundTrip": true
+  },
+  {
+    "original": "fixtures/pinned-source.json",
+    "archive": "fixtures/pinned-source.json.gz",
+    "bytes": 2029417,
+    "sha256": "9d01efe2c0a35abcfc02b6f8559c5af8d1b458475450ff3dfa9880876e22cc54",
+    "compressedBytes": 384571,
+    "compressedSha256": "da75193481c4a1e7213ac047a5b55afa4b9e4591fdb03cf7bfb7c867fc1eb1fe",
+    "roundTrip": true
+  }
+]

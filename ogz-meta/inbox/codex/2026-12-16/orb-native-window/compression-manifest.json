@@ -1,0 +1,62 @@
+[
+  {
+    "raw": "before.log",
+    "gzip": "before.log.gz",
+    "rawBytes": 41791,
+    "rawLines": 232,
+    "rawSha256": "7ce0fa177bc42767772fc04067e3e26d7042edba10a944ff3dc125a9bee545f4",
+    "gzipBytes": 4084,
+    "gzipSha256": "b0019d96d3e97bd9c6f95c4d1137175f97b54fd0b90a71a7d7af389e19ba35eb",
+    "gzipRoundTripVerified": true
+  },
+  {
+    "raw": "before-summary.json",
+    "gzip": "before-summary.json.gz",
+    "rawBytes": 35780,
+    "rawLines": 1468,
+    "rawSha256": "fb035eb607e9b4ab354ecaa3513fe690fd3370e38c87159dcc91b1664bfd6441",
+    "gzipBytes": 3443,
+    "gzipSha256": "5bb456f4ba9350544680acf1d76c9c394c15de54f295d0083397ac2378ab23f5",
+    "gzipRoundTripVerified": true
+  },
+  {
+    "raw": "after.log",
+    "gzip": "after.log.gz",
+    "rawBytes": 81517,
+    "rawLines": 222,
+    "rawSha256": "62f8efec7a49d656de6bdd3f2add486f888851797fc8bc724cdb86c79d1f5928",
+    "gzipBytes": 5399,
+    "gzipSha256": "696cc3159f98af1bb6f1226c0048ffbf2bd600004f8c8a2a8db063ca757556c8",
+    "gzipRoundTripVerified": true
+  },
+  {
+    "raw": "after-summary.json",
+    "gzip": "after-summary.json.gz",
+    "rawBytes": 123100,
+    "rawLines": 4592,
+    "rawSha256": "a24622a79f5fa8b6ead02b22cd4bdd79c45b9291f92ef23c6d1c5b35bebebdcb",
+    "gzipBytes": 5504,
+    "gzipSha256": "09e1d44831f9765c2ef44ce61d65bf85961670ddeda98d545549691add8829db",
+    "gzipRoundTripVerified": true
+  },
+  {
+    "raw": "after-final.log",
+    "gzip": "after-final.log.gz",
+    "rawBytes": 83664,
+    "rawLines": 224,
+    "rawSha256": "1b68c04b4a0dfcad688ba743cd96f9d6fa752002cb1b9d7284420b01d8012dbc",
+    "gzipBytes": 5601,
+    "gzipSha256": "f38b98ef33260ec719bc5774523b253b5ba4ee359de94128e12e4a7414261424",
+    "gzipRoundTripVerified": true
+  },
+  {
+    "raw": "after-final-summary.json",
+    "gzip": "after-final-summary.json.gz",
+    "rawBytes": 126927,
+    "rawLines": 4727,
+    "rawSha256": "0b445277e93b66cc86e567aa63e6bdb3ac560923cfd268c00443ebbe6c4f3270",
+    "gzipBytes": 5697,
+    "gzipSha256": "fd63738860fa55048f6d8b13690890f34fb57f374e6a2d7cfcd55d6c97e51095",
+    "gzipRoundTripVerified": true
+  }
+]

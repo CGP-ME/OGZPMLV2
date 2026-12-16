@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "reviewer": "startup_ownership_repair, independent read-only review",
+  "question": "How can the current ORB opening-window input path fail or cost money in production?",
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "candidateTree": "5de93ff14bd66cbda1e3f7f7dd1e47623d12c685",
+  "candidateSha256": {
+    "brokers/AlpacaAdapter.js": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+    "brokers/KrakenIBrokerAdapter.js": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "core/BacktestRunner.js": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+    "core/OrderRouter.js": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f",
+    "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+    "core/StrategyOrchestrator.js": "f2665f587ffa61dfdfb1859b6e2d12242e98155aac9540944f77290e10ffab61",
+    "core/TradingLoop.js": "c8aa3f8ad9bd6731733eda0464113ed7925ee7b8a7285c3f63b37b3376a778f5",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "modules/EMASMACrossoverSignal.js": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+    "run-empire-v2.js": "7369ace0312f14ae9ed1a3cc9de527a6bea65280125f9a42141519ebc5af07b5",
+    "core/CandleProcessor.js": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+    "modules/OpeningRangeBreakout.js": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+    "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+    "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+    "foundation/ohlc-normalize.js": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+  },
+  "method": "Within mandatory disposable snapshot only, replace the listed source paths with exact git-tree bytes before any trading/config module import. Host checkout remains unchanged.",
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/orb-native-independent.cjs --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/pinned-source.json -- node ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/orb-native-independent.cjs",
+  "exitCode": 0,
+  "completedCases": 11,
+  "firstAttemptExitCode": 1,
+  "firstAttemptBoundary": "Fixture asserted final top-level LIMIT fields which are absent in both base and ORB-only tree; separate entry-intent repair excluded. Corrected fixture asserts callback fields and explicitly records the omission.",
+  "sourceChangesByReviewer": [],
+  "artifacts": {
+    "fixtures/orb-native-independent.cjs": {
+      "bytes": 11131,
+      "sha256": "7a2cae8afea74cb66fc2983cf291fd134afaea9830f0ffff8159e7b5cd754340"
+    },
+    "fixtures/pinned-source.json": {
+      "bytes": 2029417,
+      "sha256": "9d01efe2c0a35abcfc02b6f8559c5af8d1b458475450ff3dfa9880876e22cc54"
+    },
+    "probe.log": {
+      "bytes": 45084,
+      "sha256": "fc227bc6a198041aa10bdfcfd3f03066f194ce4531d74f728b9e05f07a50a35b"
+    },
+    "result.json": {
+      "bytes": 71439,
+      "sha256": "fe4533d4f27cb171aab5a6f20637005bc45cd95b36f77ce4790097e9e01d36fb"
+    },
+    "fixtures/first-probe-fixture.cjs": {
+      "bytes": 10542,
+      "sha256": "b6f6662652a18d39119db94c26765e3b348e61d3c82a019a8bd4e6a1fdcd9e7b"
+    },
+    "first-probe.log": {
+      "bytes": 37179,
+      "sha256": "b05f53e1670ca46acc22cd2dc9a998f8787225687b72f2ebabf13c3f7fe3afea"
+    },
+    "first-probe-partial.json": {
+      "bytes": 57422,
+      "sha256": "3eb2be235c36e2c3e0bfe06bb11f3ad0a7faa51bcfea385c83f024ad4f7cd0b7"
+    }
+  }
+}

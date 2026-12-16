@@ -1,0 +1,142 @@
+{
+  "files": {
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/README.md": {
+      "bytes": 13918,
+      "sha256": "d58931f283ccf90790a6f50def67dc15d7ac0636ab7057e273a477398a5a4c96"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/MANIFEST.md": {
+      "bytes": 1440,
+      "sha256": "d1669b6465fb986563a06e6d648df7102f88818c8598abb6a942424c846007a3"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/baseline-source-identity.json": {
+      "bytes": 695,
+      "sha256": "cb4e2e758a199bf16aab70820ca256a397e3d4b0415f145c624a3272b71d812c"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/edit-source-identity.json": {
+      "bytes": 2319,
+      "sha256": "7a89af1c330904f044644d9f7335f95110b6885e3dd5620bff739449689366fb"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/orb-native-window.delta.patch": {
+      "bytes": 9389,
+      "sha256": "514c947ccdfc854de463feb57c1d23bb771b64eb76671235da8c83d8dd7a12c1"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/fixtures/window.cjs": {
+      "bytes": 13028,
+      "sha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/verification-compact.json": {
+      "bytes": 22655,
+      "sha256": "1a7f1b31ce071afafe855483699ab3cc8196d56e123c29708cb6adc3fc4c2e93"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/compression-manifest.json": {
+      "bytes": 2088,
+      "sha256": "432f19fe810fc27e5d088f1e0dfaf2c1d12f5e49eae2899e2f6d80d289587845"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/before.log.gz": {
+      "bytes": 4084,
+      "sha256": "b0019d96d3e97bd9c6f95c4d1137175f97b54fd0b90a71a7d7af389e19ba35eb"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/before-summary.json.gz": {
+      "bytes": 3443,
+      "sha256": "5bb456f4ba9350544680acf1d76c9c394c15de54f295d0083397ac2378ab23f5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after.log.gz": {
+      "bytes": 5399,
+      "sha256": "696cc3159f98af1bb6f1226c0048ffbf2bd600004f8c8a2a8db063ca757556c8"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after-summary.json.gz": {
+      "bytes": 5504,
+      "sha256": "09e1d44831f9765c2ef44ce61d65bf85961670ddeda98d545549691add8829db"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after-final.log.gz": {
+      "bytes": 5601,
+      "sha256": "f38b98ef33260ec719bc5774523b253b5ba4ee359de94128e12e4a7414261424"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after-final-summary.json.gz": {
+      "bytes": 5697,
+      "sha256": "fd63738860fa55048f6d8b13690890f34fb57f374e6a2d7cfcd55d6c97e51095"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/evidence-manifest.json": {
+      "bytes": 2518,
+      "sha256": "8f6034d47736bb6e25807e80ec600837c10b5c06d26aebadef01fefd973e7ac4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/candidate-source-identity.json": {
+      "bytes": 503,
+      "sha256": "5c50f12c317194c9b7d727478df889ea21d5da8950475ea583b42bcc38703e8a"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/delivery-source-identity.json": {
+      "bytes": 841,
+      "sha256": "5c80479406828f75e0daa7fd427f52f8aeaa4d190666dcb8df54a90dc1235df8"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/reviewed-source.patch": {
+      "bytes": 9832,
+      "sha256": "028f37a519f0e16b8666303ce4419bf5391fab150bff009c471b2e9f4a53306b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/MANIFEST.md": {
+      "bytes": 1627,
+      "sha256": "d1a3d4ca57c48518a87ee40b73093b9e595680f74fc044b7f11672b49536041b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/README.md": {
+      "bytes": 10568,
+      "sha256": "dedb46aede01f2708e6742c4be34651087ca44087d56985072317ff6d7e14896"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/source-manifest.json": {
+      "bytes": 4535,
+      "sha256": "5031ea55cebbab0f8db1682025d89f66a92c5b7c5420c457e9632084f0982c0b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/compression-manifest.json": {
+      "bytes": 1659,
+      "sha256": "24f8ae9a61b225b3c1e04e00614e33fd5abc05ece4ec727d431359dfc9759027"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/first-probe-fixture.cjs": {
+      "bytes": 10542,
+      "sha256": "b6f6662652a18d39119db94c26765e3b348e61d3c82a019a8bd4e6a1fdcd9e7b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/orb-native-independent.cjs": {
+      "bytes": 11131,
+      "sha256": "7a2cae8afea74cb66fc2983cf291fd134afaea9830f0ffff8159e7b5cd754340"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/first-probe-partial.json.gz": {
+      "bytes": 2351,
+      "sha256": "f804e7fc84de660e88173f774029e4a0bbcf5e4443822dce53ad674dc82c7b98"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/first-probe.log.gz": {
+      "bytes": 3166,
+      "sha256": "5f20617a4c8b0c82f940e7f65352574921a4d3b6e697012578506f58c18ba30b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/probe.log.gz": {
+      "bytes": 5713,
+      "sha256": "72d6510b2478afeab122e25a10be9956a82603fe0cc782c27aac68d3016c4b28"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/result.json.gz": {
+      "bytes": 5414,
+      "sha256": "6bf7260fe52a2e0a0efb0028e1803c98bc795329a6ee381e62c13fabbb9307c4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/fixtures/pinned-source.json.gz": {
+      "bytes": 384571,
+      "sha256": "da75193481c4a1e7213ac047a5b55afa4b9e4591fdb03cf7bfb7c867fc1eb1fe"
+    }
+  },
+  "source": {
+    "date": "2026-12-16T11:23:37.274015+00:00",
+    "reviewBase": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+    "reviewTree": "5de93ff14bd66cbda1e3f7f7dd1e47623d12c685",
+    "deliveryBase": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+    "deliveryTree": "38cadfa5254618fd5e95882e82af2ab5945befdd",
+    "files": {
+      "modules/OpeningRangeBreakout.js": {
+        "blob": "3dd44a634b0a037074b5d3772e6e423dc5eba451",
+        "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85"
+      },
+      "core/StrategyOrchestrator.js": {
+        "blob": "37bb7b755b30bd822725199c1cb3128c3096ad89",
+        "sha256": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7"
+      }
+    },
+    "reviewedAddedRemovedLinesIdentical": true,
+    "preservedEarlierLimitDelivery": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+    "runtimeActivation": "none"
+  },
+  "independentReview": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/README.md",
+  "runtimeActivation": "none"
+}
