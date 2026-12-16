@@ -1,0 +1,380 @@
+{
+  "observedAtUtc": "2026-12-16T00:35:04.877837+00:00",
+  "observedAtPacific": "2026-12-15T16:35:04.877837-08:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "1ec011e9cd12a90a3a51572377f6fdfb152dc6d2",
+  "remoteHead": "1ec011e9cd12a90a3a51572377f6fdfb152dc6d2",
+  "localRemoteMatch": true,
+  "deliveredCommits": [
+    {
+      "commit": "7a9d668db703416290f67d108ff78ee24e9eb640",
+      "presentInHead": true
+    },
+    {
+      "commit": "8242e2a1a194df0d7c09cb59ba47b0a0112c52a1",
+      "presentInHead": true
+    },
+    {
+      "commit": "96d165efaef3b41d973f24c076753c4e1241c166",
+      "presentInHead": true
+    },
+    {
+      "commit": "7fc9d72ebd57ec3c577d481059fc69af80ca42d7",
+      "presentInHead": true
+    },
+    {
+      "commit": "117c60f2442826c679090600dfa7543459b19bf4",
+      "presentInHead": true
+    },
+    {
+      "commit": "aefa1bb46b22484e93dcc13af4845a0456e55278",
+      "presentInHead": true
+    },
+    {
+      "commit": "f7d29264d562e147e9feae5a4158c507611b392d",
+      "presentInHead": true
+    },
+    {
+      "commit": "8c53f1e74ab090686345c673c1780ad944b7e03b",
+      "presentInHead": true
+    },
+    {
+      "commit": "38277daf9551b000056221a68edfac56f7c5c654",
+      "presentInHead": true
+    },
+    {
+      "commit": "7ebe959b38fa7fdf1f35234905106a0fcefd675c",
+      "presentInHead": true
+    },
+    {
+      "commit": "4c146819468e3823636a2986faee442d6748e542",
+      "presentInHead": true
+    },
+    {
+      "commit": "1ec011e9cd12a90a3a51572377f6fdfb152dc6d2",
+      "presentInHead": true
+    }
+  ],
+  "deliveredSourceFiles": [
+    {
+      "path": "config/internals.json",
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "headSha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "matchesHead": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "headSha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "matchesHead": false
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "sha256": "654a99b8e88e15d648a2eb39498a6826ade988ee9feba11a99271b631c40fe7c",
+      "headSha256": "654a99b8e88e15d648a2eb39498a6826ade988ee9feba11a99271b631c40fe7c",
+      "matchesHead": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "headSha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "matchesHead": false
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "headSha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "matchesHead": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+      "headSha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+      "matchesHead": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "headSha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "matchesHead": false
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+      "headSha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+      "matchesHead": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+      "headSha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+      "matchesHead": true
+    },
+    {
+      "path": "scripts/archive-diagnostic.py",
+      "sha256": "19f26f22d1b9c84f8c35bf2b3ee9cb38871b8f100e7f56f16557e0fbda355c4e",
+      "headSha256": "19f26f22d1b9c84f8c35bf2b3ee9cb38871b8f100e7f56f16557e0fbda355c4e",
+      "matchesHead": true
+    },
+    {
+      "path": "scripts/diagnostic-retention.py",
+      "sha256": "14a86e252e714457dc807502c11a95b89ffc1a33dc21dca293a6876f389305dc",
+      "headSha256": "14a86e252e714457dc807502c11a95b89ffc1a33dc21dca293a6876f389305dc",
+      "matchesHead": true
+    },
+    {
+      "path": "scripts/systemd/ogz-diagnostic-retention.service",
+      "sha256": "7e2cb8798c4170e5295eebb24ffcbdb2ef6d8e7edae3a2d35856d595dedce711",
+      "headSha256": "7e2cb8798c4170e5295eebb24ffcbdb2ef6d8e7edae3a2d35856d595dedce711",
+      "matchesHead": true
+    },
+    {
+      "path": "scripts/systemd/ogz-diagnostic-retention.timer",
+      "sha256": "d37a5614ed3f92827c370913153bb9f2b5f5ed55169a97f1a163ca9b49174f52",
+      "headSha256": "d37a5614ed3f92827c370913153bb9f2b5f5ed55169a97f1a163ca9b49174f52",
+      "matchesHead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/adversarial-review.js",
+      "sha256": "9d70f1fe5197f871b3512e3ce7fa50a66ae62f717d47107ed8eb7aebcc08d252",
+      "headSha256": "9d70f1fe5197f871b3512e3ce7fa50a66ae62f717d47107ed8eb7aebcc08d252",
+      "matchesHead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/ask.js",
+      "sha256": "ece943cdeaac9d66ef92947b2134d517b5031d412abbddb60c765ce1178763a6",
+      "headSha256": "ece943cdeaac9d66ef92947b2134d517b5031d412abbddb60c765ce1178763a6",
+      "matchesHead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "sha256": "584f7513d541d5a173e13246c360db41af2a35fec4e5f36c5abdf9ebfcbbc460",
+      "headSha256": "584f7513d541d5a173e13246c360db41af2a35fec4e5f36c5abdf9ebfcbbc460",
+      "matchesHead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/tool-adapter.js",
+      "sha256": "e55146ad00090831f657b346ea228a8e47729f6e123ed5510c28240dbb13f6dd",
+      "headSha256": "e55146ad00090831f657b346ea228a8e47729f6e123ed5510c28240dbb13f6dd",
+      "matchesHead": true
+    }
+  ],
+  "inheritedWorkingFiles": [
+    {
+      "path": "config/settings.json",
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesDeliveryWorkingHash": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesDeliveryWorkingHash": true
+    }
+  ],
+  "sourceComparisonToDecember10Activation": {
+    "fileCount": 854,
+    "changed": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/DecisionAutopsyLogger.js",
+      "core/StateManager.js",
+      "core/TraceSpine.js",
+      "core/TradingLoop.js",
+      "foundation/ConfigLoader.js",
+      "public/js/panels/live-report.js",
+      "run-empire-v2.js",
+      "trai_brain/mercury-bridge/adversarial-review.js",
+      "trai_brain/mercury-bridge/ask.js",
+      "trai_brain/mercury-bridge/evidence-ingestion.js",
+      "trai_brain/mercury-bridge/tool-adapter.js"
+    ],
+    "missing": [],
+    "limit": "Compared the recorded 854-file set; newly added files outside that set are covered only where listed separately."
+  },
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181477,
+      "environmentEvidence": "running launch environment",
+      "canonicalMismatchKeys": [],
+      "alternateOverrideKeys": [],
+      "scriptMatches": true,
+      "cwdMatches": true
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181487,
+      "environmentEvidence": "running launch environment",
+      "canonicalMismatchKeys": [],
+      "alternateOverrideKeys": [],
+      "scriptMatches": true,
+      "cwdMatches": true
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181507,
+      "environmentEvidence": "running launch environment",
+      "canonicalMismatchKeys": [],
+      "alternateOverrideKeys": [],
+      "scriptMatches": true,
+      "cwdMatches": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped",
+      "restartCount": 0,
+      "startedAtMs": 1797143181508,
+      "environmentEvidence": "stored launch metadata only",
+      "canonicalMismatchKeys": [],
+      "alternateOverrideKeys": [],
+      "scriptMatches": true,
+      "cwdMatches": true
+    }
+  ],
+  "launchConfiguration": {
+    "profile": "paper",
+    "mode": "paper",
+    "confirmLive": false,
+    "evalTraceEnabled": false,
+    "settingsSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "internalsSha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "limit": "File and launch metadata verification, not a running bot resolved snapshot."
+  },
+  "savedPaperState": {
+    "matchesDeliberateStopHash": true,
+    "activePositions": 2,
+    "executionModes": [
+      "paper"
+    ],
+    "pauseReason": "SessionRouter wind-down soft_stop: 22 min until crypto",
+    "symbolHalts": [
+      {
+        "symbol": "MARA",
+        "code": "native_feed_unavailable"
+      },
+      {
+        "symbol": "COIN",
+        "code": "native_feed_unavailable"
+      }
+    ]
+  },
+  "savedSession": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "stocks"
+  },
+  "installedFiles": [
+    {
+      "source": "scripts/systemd/ogz-diagnostic-retention.service",
+      "installed": "/etc/systemd/system/ogz-diagnostic-retention.service",
+      "sha256": "7e2cb8798c4170e5295eebb24ffcbdb2ef6d8e7edae3a2d35856d595dedce711",
+      "matchesCommittedSource": true
+    },
+    {
+      "source": "scripts/systemd/ogz-diagnostic-retention.timer",
+      "installed": "/etc/systemd/system/ogz-diagnostic-retention.timer",
+      "sha256": "d37a5614ed3f92827c370913153bb9f2b5f5ed55169a97f1a163ca9b49174f52",
+      "matchesCommittedSource": true
+    },
+    {
+      "source": "scripts/needrestart/ogzprime-pm2.conf",
+      "installed": "/etc/needrestart/conf.d/ogzprime-pm2.conf",
+      "sha256": "8daf14968febe491c8cfbc305d6ac94cbec35270e191b828d9daa2df7d25e8db",
+      "matchesCommittedSource": true
+    }
+  ],
+  "retentionStatus": {
+    "status": "ok",
+    "utc": "2026-12-16T00:35:02.638209+00:00",
+    "policy": {
+      "maxBytes": 268435456,
+      "maxAgeDays": 7,
+      "fullPolicy": "expire_old_diagnostics"
+    },
+    "configuration": {
+      "settingsRevision": 26,
+      "internalsRevision": 16,
+      "settingsFileSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "owner": "config/settings.json:observability.diagnostics"
+    },
+    "measurementComplete": true,
+    "unmeasuredFiles": [],
+    "absentFiles": [],
+    "consoleBytesBefore": 268434918,
+    "consoleBytesAfter": 268434918,
+    "overTargetBytes": 0,
+    "maintainedFilesBytesBefore": 268434918,
+    "maintainedFilesBytesAfter": 268434918,
+    "retiredThisCheckBytes": 0,
+    "retiredThisCheck": [],
+    "errors": [],
+    "limit": "periodic cleanup target; growth between checks and a final filesystem block per file can exceed target",
+    "ageLimit": "observed prefix age; checkpoint coalescing adds up to one minute plus scheduler delay; partial eligible blocks are retained until the whole block qualifies",
+    "protected": "all files outside the eight named PM2 stdout/stderr paths; no trading authority",
+    "archiveRequiredForRoutineExpiry": false,
+    "statusAgeSeconds": 4.992159366607666,
+    "inspectionNote": "Last recorded result; inspect service/timer state as well as this age."
+  },
+  "maintenanceUnits": {
+    "ogz-diagnostic-retention.timer": "Id=ogz-diagnostic-retention.timer\nActiveState=active\nSubState=waiting\nUnitFileState=enabled\nLastTriggerUSec=Wed 2026-12-16 00:35:02 UTC\nResult=success",
+    "ogz-diagnostic-retention.service": "Id=ogz-diagnostic-retention.service\nActiveState=inactive\nSubState=dead\nUnitFileState=static\nResult=success\nExecMainExitTimestamp=Wed 2026-12-16 00:35:02 UTC\nExecMainStatus=0"
+  },
+  "disk": {
+    "availableBytes": 142393434112,
+    "usedBytes": 194270535680
+  },
+  "activationPerformed": false,
+  "sourceEditsPerformed": false,
+  "historyDeletionPerformed": false,
+  "limits": [
+    "No bot startup, restart, broker call or trading-module import occurred.",
+    "Saved session and halt records are historical stopped-state observations, not current feed availability.",
+    "No new behavior probe, full historical-storage cleanup, browser acceptance or Stop 3 closure is claimed."
+  ]
+}
