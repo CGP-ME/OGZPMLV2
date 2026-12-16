@@ -1,0 +1,201 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[IndicatorEngine] OGZ TPO module loaded successfully
+[Narrator] Enabled mode=USER seed=ogzprime…
+[FeatureFlagManager] Initialized: mode=paper, tier=ml
+[FeatureFlagManager] Enabled features: [ 'PATTERN_EXIT_MODEL', 'TRAI_INFERENCE', 'OGZ_TPO' ]
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+CANDLE_PATTERN_TREND_RECEIPT={
+  "phase": "after",
+  "inputKind": "synthetic valid OHLCV",
+  "threshold": 0.7,
+  "sourceSha256": {
+    "core/CandlePatternDetector.js": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+    "core/indicators/IndicatorEngine.js": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+    "core/TradingLoop.js": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+    "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+    "core/RegimeDetector.js": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/fixtures/trend-contract.cjs": "fc45a60454a9a580b33f0f3eabd8eab7728bbce4af2aa97cdfbf438c963913c1"
+  },
+  "rows": [
+    {
+      "pattern": "hammer",
+      "candleCount": 260,
+      "producerTrend": "down",
+      "rsi": 17.434620174346193,
+      "confidence": 0.9428571428571428,
+      "unavailableTrendConfidence": 0.7928571428571428,
+      "oppositeTrendConfidence": 0.7928571428571428,
+      "actualBonus": 0.15000000000000002,
+      "configuredBonus": 0.15,
+      "includedByRealGather": true,
+      "featureVectorAvailable": true,
+      "direction": "buy",
+      "lastTwoCandles": [
+        {
+          "o": 102,
+          "h": 102.5,
+          "l": 99.5,
+          "c": 100,
+          "v": 1258,
+          "t": 1796098680000,
+          "etime": 1796098740000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        },
+        {
+          "o": 100,
+          "h": 101.2,
+          "l": 97,
+          "c": 101,
+          "v": 1259,
+          "t": 1796098740000,
+          "etime": 1796098800000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        }
+      ]
+    },
+    {
+      "pattern": "shooting_star",
+      "candleCount": 260,
+      "producerTrend": "up",
+      "rsi": 70.30752916224814,
+      "confidence": 0.9428571428571428,
+      "unavailableTrendConfidence": 0.7928571428571428,
+      "oppositeTrendConfidence": 0.7928571428571428,
+      "actualBonus": 0.15000000000000002,
+      "configuredBonus": 0.15,
+      "includedByRealGather": true,
+      "featureVectorAvailable": true,
+      "direction": "sell",
+      "lastTwoCandles": [
+        {
+          "o": 100,
+          "h": 102.5,
+          "l": 99.5,
+          "c": 102,
+          "v": 1258,
+          "t": 1796098680000,
+          "etime": 1796098740000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        },
+        {
+          "o": 101,
+          "h": 104,
+          "l": 99.8,
+          "c": 100,
+          "v": 1259,
+          "t": 1796098740000,
+          "etime": 1796098800000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        }
+      ]
+    },
+    {
+      "pattern": "bullish_engulfing",
+      "candleCount": 260,
+      "producerTrend": "down",
+      "rsi": 24.717514124293785,
+      "confidence": 0.8,
+      "unavailableTrendConfidence": 0.65,
+      "oppositeTrendConfidence": 0.65,
+      "actualBonus": 0.15000000000000002,
+      "configuredBonus": 0.15,
+      "includedByRealGather": true,
+      "featureVectorAvailable": true,
+      "direction": "buy",
+      "lastTwoCandles": [
+        {
+          "o": 101,
+          "h": 101.2,
+          "l": 99.8,
+          "c": 100,
+          "v": 1258,
+          "t": 1796098680000,
+          "etime": 1796098740000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        },
+        {
+          "o": 99.75,
+          "h": 101.5,
+          "l": 99.5,
+          "c": 101.25,
+          "v": 1259,
+          "t": 1796098740000,
+          "etime": 1796098800000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        }
+      ]
+    },
+    {
+      "pattern": "bearish_engulfing",
+      "candleCount": 260,
+      "producerTrend": "up",
+      "rsi": 75.28248587570621,
+      "confidence": 0.8,
+      "unavailableTrendConfidence": 0.65,
+      "oppositeTrendConfidence": 0.65,
+      "actualBonus": 0.15000000000000002,
+      "configuredBonus": 0.15,
+      "includedByRealGather": true,
+      "featureVectorAvailable": true,
+      "direction": "sell",
+      "lastTwoCandles": [
+        {
+          "o": 100,
+          "h": 101.2,
+          "l": 99.8,
+          "c": 101,
+          "v": 1258,
+          "t": 1796098680000,
+          "etime": 1796098740000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        },
+        {
+          "o": 101.25,
+          "h": 101.5,
+          "l": 99.5,
+          "c": 99.75,
+          "v": 1259,
+          "t": 1796098740000,
+          "etime": 1796098800000,
+          "symbol": "SYNTH",
+          "timeframe": "1m",
+          "brokerId": "synthetic-fixture",
+          "historyComplete": true
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "limits": "Isolated producer/gather/detector behavior only; no broker, order, profit, live activation, or browser proof."
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/fixtures/producer.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/fixtures/producer.cjs"
+  ],
+  "started_at": "2026-12-16T09:44:00.324624+00:00",
+  "ended_at": "2026-12-16T09:44:01.376008+00:00",
+  "exit_code": 0,
+  "log_bytes": 72020,
+  "log_sha256": "b04d2b530d55fc9178f589ce6c3cf4b21441237e6ae10e2d9989b46359275069",
+  "fixture_sha256": "95ac7617a2c8848f40e87874e3927bd3d08102cf335658bc3ffbcf08ab2dd876",
+  "timeout": null,
+  "output_truncated": false
+}

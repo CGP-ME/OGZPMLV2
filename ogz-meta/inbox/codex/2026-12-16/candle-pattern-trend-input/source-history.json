@@ -1,0 +1,80 @@
+{
+  "branch": "codex/archive-legacy-env",
+  "headAtInvestigation": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "finding": "learning L-11, December 12 source-supported report; not previously executed in that report",
+  "findingPath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/2026-12-12-wave/learning/REPORT.md:134-142",
+  "commitsExamined": [
+    {
+      "sha": "431bec0e02ab9cb3e46996aa4395f515756c5f00",
+      "authoredAt": "2026-02-14T04:46:22Z",
+      "subject": "feat: Deep forensic audit fixes + CandlePatternDetector + SignalGenerator"
+    },
+    {
+      "sha": "546e9cc769c309f396216c20814876f3f640ea1b",
+      "authoredAt": "2026-03-19T11:36:53Z",
+      "subject": "fix: Wire CandlePatternDetector into TradingLoop"
+    },
+    {
+      "sha": "55c2804acfce569c5570d2edfc5c098535217af9",
+      "authoredAt": "2026-03-19T11:41:20Z",
+      "subject": "fix: Add trend field to indicator DTO backward compat"
+    },
+    {
+      "sha": "c9a6e5122e786f9f88ec282693d95d68aac82540",
+      "authoredAt": "2026-05-04T06:57:02Z",
+      "subject": "fix(candlepattern): re-enable rawCandlePatterns + bound pattern memory keys"
+    },
+    {
+      "sha": "2739504581b042cf19be848593526672b63fc26a",
+      "authoredAt": "2026-05-06T03:35:38Z",
+      "subject": "refactor(indicators): warmup-honest DTO + null fallbacks across pipeline"
+    },
+    {
+      "sha": "1d9ae6864826828f3a5e70cd61edd98eb6355888",
+      "authoredAt": "2026-10-28T21:03:59Z",
+      "subject": "config: centralize candle-pattern policy"
+    },
+    {
+      "sha": "add73a699fdec0631636d796e5ad59b075055a5a",
+      "authoredAt": "2025-12-22T22:44:49Z",
+      "subject": "feat: Empire V2 architecture with BrokerFactory and comprehensive IndicatorEngine"
+    }
+  ],
+  "classification": "Available tracked history supports an unresolved producer/consumer integration mismatch. No prior canonical up/down detector comparison fix was found in this file history; no later reversal is demonstrated.",
+  "currentPath": [
+    "IndicatorEngine._updateSuperTrend:869-906",
+    "IndicatorEngine.getSnapshot:456-457",
+    "TradingLoop.captureDecisionInput:1054",
+    "TradingLoop._gatherData:1999-2029",
+    "CandlePatternDetector.detect:33-124; four trend bonuses:148,170,209,230",
+    "StrategyOrchestrator CandlePattern wrapper:1705-1728"
+  ],
+  "baselineReceipt": "before.log",
+  "candidateDetectorSha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+  "queries": [
+    {
+      "command": [
+        "git",
+        "log",
+        "--all",
+        "-G",
+        "trendBonus|downtrend|uptrend",
+        "--format=%H %ad %s",
+        "--date=iso-strict",
+        "--",
+        "core/CandlePatternDetector.js"
+      ],
+      "output": "1d9ae6864826828f3a5e70cd61edd98eb6355888 2026-10-28T21:03:59Z config: centralize candle-pattern policy\n904f11f4052112b0abf13abf0cf078e8b7b88d9f 2026-03-06T12:47:01Z fix: Restore core-dead files for safe re-evaluation\n9d9de8beeee2d5c16084a27379556c7d6afa544e 2026-03-05T16:56:25Z chore: Archive dead code, historical docs, and test files\n431bec0e02ab9cb3e46996aa4395f515756c5f00 2026-02-14T04:46:22Z feat: Deep forensic audit fixes + CandlePatternDetector + SignalGenerator\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--",
+        "core/CandlePatternDetector.js"
+      ],
+      "output": "diff --git a/core/CandlePatternDetector.js b/core/CandlePatternDetector.js\nindex 3e23169c..ec76ac3a 100644\n--- a/core/CandlePatternDetector.js\n+++ b/core/CandlePatternDetector.js\n@@ -27,7 +27,7 @@ class CandlePatternDetector {\n   /**\n    * Main entry: scan candles and return all detected patterns\n    * @param {Array} candles - OHLCV candles [{o, h, l, c, v, t}, ...]\n-   * @param {Object} indicators - {rsi, trend, macd, volume}\n+   * @param {Object} indicators - {rsi, trend, macd, volume}; trend is IndicatorEngine's 'up'/'down', or unavailable\n    * @returns {Array} detected patterns [{name, confidence, direction, description}, ...]\n    */\n   detect(candles, indicators = {}) {\n@@ -145,7 +145,7 @@ class CandlePatternDetector {\n     // Hammer: small body at top, long lower wick (2x+ body), tiny upper wick\n     if (lowerWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && upperWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {\n       // More confident if in downtrend\n-      const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;\n+      const trendBonus = indicators.trend === 'down' ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;\n       const rsiBonus = (indicators.rsi && indicators.rsi < ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;\n       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (lowerWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));\n \n@@ -167,7 +167,7 @@ class CandlePatternDetector {\n \n     // Shooting star: small body at bottom, long upper wick, tiny lower wick\n     if (upperWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && lowerWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {\n-      const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;\n+      const trendBonus = indicators.trend === 'up' ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;\n       const rsiBonus = (indicators.rsi && indicators.rsi > ConfigLoader.getInternalsFileValue('candlePatterns.single.shootingRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;\n       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (upperWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));\n \n@@ -206,7 +206,7 @@ class CandlePatternDetector {\n     // Current green candle completely covers previous red candle\n     if (o(curr) <= c(prev) && c(curr) >= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {\n       const ratio = currBody / prevBody;\n-      const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;\n+      const trendBonus = indicators.trend === 'down' ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;\n       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));\n \n       return {\n@@ -227,7 +227,7 @@ class CandlePatternDetector {\n \n     if (o(curr) >= c(prev) && c(curr) <= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {\n       const ratio = currBody / prevBody;\n-      const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;\n+      const trendBonus = indicators.trend === 'up' ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;\n       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));\n \n       return {\n"
+    }
+  ],
+  "limits": "Source history and isolated methods only. No fresh PM2 process inspection, process source identity, live event, order, profitability or runtime activation claim."
+}

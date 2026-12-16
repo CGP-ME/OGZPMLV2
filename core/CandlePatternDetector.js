@@ -27,7 +27,7 @@ class CandlePatternDetector {
   /**
    * Main entry: scan candles and return all detected patterns
    * @param {Array} candles - OHLCV candles [{o, h, l, c, v, t}, ...]
-   * @param {Object} indicators - {rsi, trend, macd, volume}
+   * @param {Object} indicators - {rsi, trend, macd, volume}; trend is IndicatorEngine's 'up'/'down', or unavailable
    * @returns {Array} detected patterns [{name, confidence, direction, description}, ...]
    */
   detect(candles, indicators = {}) {
@@ -145,7 +145,7 @@ class CandlePatternDetector {
     // Hammer: small body at top, long lower wick (2x+ body), tiny upper wick
     if (lowerWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && upperWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {
       // More confident if in downtrend
-      const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;
+      const trendBonus = indicators.trend === 'down' ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;
       const rsiBonus = (indicators.rsi && indicators.rsi < ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;
       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (lowerWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));
 
@@ -167,7 +167,7 @@ class CandlePatternDetector {
 
     // Shooting star: small body at bottom, long upper wick, tiny lower wick
     if (upperWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && lowerWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {
-      const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;
+      const trendBonus = indicators.trend === 'up' ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;
       const rsiBonus = (indicators.rsi && indicators.rsi > ConfigLoader.getInternalsFileValue('candlePatterns.single.shootingRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;
       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (upperWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));
 
@@ -206,7 +206,7 @@ class CandlePatternDetector {
     // Current green candle completely covers previous red candle
     if (o(curr) <= c(prev) && c(curr) >= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {
       const ratio = currBody / prevBody;
-      const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;
+      const trendBonus = indicators.trend === 'down' ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;
       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));
 
       return {
@@ -227,7 +227,7 @@ class CandlePatternDetector {
 
     if (o(curr) >= c(prev) && c(curr) <= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {
       const ratio = currBody / prevBody;
-      const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;
+      const trendBonus = indicators.trend === 'up' ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;
       const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));
 
       return {

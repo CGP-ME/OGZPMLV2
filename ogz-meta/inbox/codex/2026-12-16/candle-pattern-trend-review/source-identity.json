@@ -1,0 +1,169 @@
+{
+  "recorded_at": "2026-12-16T09:43:15.550286+00:00",
+  "base": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "candidate_tree": "a0a37a3564477d888171b3258613034eba22541a",
+  "candidate_diff": "5\t5\tcore/CandlePatternDetector.js\n",
+  "sources": [
+    {
+      "path": "core/CandlePatternDetector.js",
+      "candidate_bytes": 29641,
+      "candidate_lines": 599,
+      "candidate_sha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+      "base_sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "working_sha256_at_fixture_preparation": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+      "candidate_equals_base": false,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "candidate_bytes": 59855,
+      "candidate_lines": 1726,
+      "candidate_sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "base_sha256": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "working_sha256_at_fixture_preparation": "6888556b86b41ccc08ce4cbdf5d8aa38ec455b34d4450925438a787d756532a9",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "candidate_bytes": 62219,
+      "candidate_lines": 1376,
+      "candidate_sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "base_sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "working_sha256_at_fixture_preparation": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "candidate_bytes": 7587,
+      "candidate_lines": 138,
+      "candidate_sha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "base_sha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "working_sha256_at_fixture_preparation": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidate_bytes": 102905,
+      "candidate_lines": 2327,
+      "candidate_sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+      "base_sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+      "working_sha256_at_fixture_preparation": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "candidate_bytes": 133630,
+      "candidate_lines": 2980,
+      "candidate_sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "base_sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+      "working_sha256_at_fixture_preparation": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": false
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "candidate_bytes": 3180,
+      "candidate_lines": 85,
+      "candidate_sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "base_sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "working_sha256_at_fixture_preparation": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "candidate_bytes": 3845,
+      "candidate_lines": 104,
+      "candidate_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "base_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "working_sha256_at_fixture_preparation": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "core/ogzTwoPoleOscillator.js",
+      "candidate_bytes": 12327,
+      "candidate_lines": 349,
+      "candidate_sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "base_sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "working_sha256_at_fixture_preparation": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "config/settings.json",
+      "candidate_bytes": 144004,
+      "candidate_lines": 4209,
+      "candidate_sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "base_sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "working_sha256_at_fixture_preparation": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": false
+    },
+    {
+      "path": "config/internals.json",
+      "candidate_bytes": 103880,
+      "candidate_lines": 2942,
+      "candidate_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "base_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "working_sha256_at_fixture_preparation": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "candidate_bytes": 274885,
+      "candidate_lines": 4788,
+      "candidate_sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "base_sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "working_sha256_at_fixture_preparation": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "candidate_bytes": 189936,
+      "candidate_lines": 4019,
+      "candidate_sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+      "base_sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+      "working_sha256_at_fixture_preparation": "0fe8512f290f604967d0c3dc5200747277644d0e911c5c1217eeb3968111d01e",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "candidate_bytes": 6207,
+      "candidate_lines": 114,
+      "candidate_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "base_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "working_sha256_at_fixture_preparation": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "candidate_bytes": 853,
+      "candidate_lines": 17,
+      "candidate_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "base_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "working_sha256_at_fixture_preparation": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "candidate_equals_base": true,
+      "candidate_equals_working_at_fixture_preparation": true
+    }
+  ],
+  "relevant_settings_match_working": {
+    "indicators": true,
+    "confidence": true
+  },
+  "fixture_execution": "Two parent-authorized isolated attempts completed; bootstrap token omission corrected inside fixture; inherited producer concern reproduced. See producer-run.json and producer-bootstrap-failure-run.json.",
+  "scope": "Independent source review of four trend comparisons plus one bounded inherited-producer concern; no author reports used.",
+  "fixture_sha256_at_preparation": "caa28535545bb8433a503b9c632d313cb335c8f116de59728d7ec6cff6288414",
+  "fixture_sha256_executed": "95ac7617a2c8848f40e87874e3927bd3d08102cf335658bc3ffbcf08ab2dd876",
+  "review_completed_at": "2026-12-16T09:46:03.678991+00:00",
+  "candidate_outcome": "No defect found introduced by four trend-label comparisons.",
+  "separate_inherited_finding": "P2: IndicatorEngine 889-890 lifetime band clamps cross and alternate trend on steady bars; actual-method reproduction crosses 0.70 candle-pattern admission floor."
+}
