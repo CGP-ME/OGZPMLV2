@@ -1,0 +1,176 @@
+{
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "candidate": "5d95efb7be47179ef6f9e0a5ec4e2d849d785024",
+  "files": {
+    "modules/EMASMACrossoverSignal.js": {
+      "sha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+      "bytes": 25154,
+      "lines": 674,
+      "blob": "c5dca3eea48b63d8d8d4acb1693f3e8db9ffd2bc"
+    },
+    "core/PolicyBuilder.js": {
+      "sha256": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+      "bytes": 24003,
+      "lines": 575,
+      "blob": "86d31065fd05591701f9d10c21e735b658bdb306"
+    },
+    "core/ExitContractManager.js": {
+      "sha256": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+      "bytes": 50103,
+      "lines": 1146,
+      "blob": "bf02f76ddd2d29cd600dd5f4e4b631417dd34acc"
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "0fdab6ed72170aaa5fe822166693d422e609f23327a7cf1f8c7ff66519bd3bdc",
+      "bytes": 133936,
+      "lines": 2987,
+      "blob": "7db0c4cd23f48dcb788455368d99b22ef7de357a"
+    },
+    "core/TradingLoop.js": {
+      "sha256": "c8aa3f8ad9bd6731733eda0464113ed7925ee7b8a7285c3f63b37b3376a778f5",
+      "bytes": 102722,
+      "lines": 2325,
+      "blob": "8a36e26e1c889bf5d7931325b7e8703cee75ed53"
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+      "bytes": 269521,
+      "lines": 5860,
+      "blob": "9adc10c912c33957f4305f95dd7719b49a57bcbe"
+    },
+    "core/StateManager.js": {
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "bytes": 214111,
+      "lines": 5207,
+      "blob": "9313fd0f3697aafb2774ae2e65b9c251eaadf842"
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "bytes": 274885,
+      "lines": 4788,
+      "blob": "60b90f738a99a70ac99ff905bc791de5cc3266da"
+    },
+    "core/CandleHelper.js": {
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "bytes": 3845,
+      "lines": 104,
+      "blob": "56dbc05a3bcb40037cc0a6432b0abfc0d477d843"
+    },
+    "core/dto/FrozenExitPolicy.js": {
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "bytes": 1475,
+      "lines": 70,
+      "blob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7"
+    },
+    "core/dto/ExitContractOwnership.js": {
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "bytes": 661,
+      "lines": 17,
+      "blob": "f6954522a2b16d92edee3893e9c601ecefca2ad0"
+    },
+    "core/exit/StopLossChecker.js": {
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "bytes": 3244,
+      "lines": 86,
+      "blob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5"
+    },
+    "core/exit/MaxHoldChecker.js": {
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "bytes": 1830,
+      "lines": 55,
+      "blob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8"
+    },
+    "core/exit/BreakEvenManager.js": {
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "bytes": 2726,
+      "lines": 90,
+      "blob": "d22602f350ceae2e105d852939752d861c5716a2"
+    },
+    "core/exit/TakeProfitChecker.js": {
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "bytes": 1130,
+      "lines": 38,
+      "blob": "1255b1285523e10977075562f5475e25cfe902a5"
+    },
+    "core/ProfitExitPlanner.js": {
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "lines": 338,
+      "blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb"
+    },
+    "core/FeeModel.js": {
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "blob": "7fd28afa389811f7849277d85a9344261bb49130"
+    },
+    "core/PositionEffect.js": {
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250,
+      "lines": 50,
+      "blob": "a37c22375049178cfd8abadbd071c235adc42bcf"
+    },
+    "config/settings.json": {
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "bytes": 144004,
+      "lines": 4209,
+      "blob": "5f05564a144265ba1d3804e1f56ba1fd3e171ce5"
+    },
+    "config/internals.json": {
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880,
+      "lines": 2942,
+      "blob": "6966eb7776717a9f28ee67fc2837da0a82ed4042"
+    }
+  },
+  "baseline": {
+    "modules/EMASMACrossoverSignal.js": {
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "bytes": 24349,
+      "lines": 651,
+      "blob": "d7ca12c3cffd93fe6182c7275224ca6f9dcead19"
+    }
+  },
+  "sourceBundle": {
+    "path": "fixtures/pinned-source.json",
+    "bytes": 1465233,
+    "sha256": "2b8cbded407e99bf843f028709f534f00bb3c649362df4a15ded2ec476d90334"
+  },
+  "independentProbe": {
+    "exitCode": 0,
+    "receiptGroups": 13,
+    "logReadRanges": [
+      [
+        1,
+        300
+      ],
+      [
+        301,
+        600
+      ],
+      [
+        601,
+        886
+      ]
+    ],
+    "files": {
+      "fixtures/review.cjs": {
+        "bytes": 17242,
+        "lines": 285,
+        "sha256": "5ae00d7f979a5af7d990b7f42340bd37f0834e637775518477603c5018859334"
+      },
+      "review.log": {
+        "bytes": 31987,
+        "lines": 886,
+        "sha256": "ee247ac008a8cb37d88276dc87ebac26073fe0a91b0bbfaa6e1237b7dd33ecaf"
+      },
+      "README.md": {
+        "bytes": 10836,
+        "lines": 54,
+        "sha256": "0d4aabc4b777695e92b80a7441861ee886e5b0fc8cccd67afdb75a09a950aced"
+      }
+    }
+  },
+  "workspaceBranch": "codex/archive-legacy-env",
+  "productionEditsByReviewer": false
+}

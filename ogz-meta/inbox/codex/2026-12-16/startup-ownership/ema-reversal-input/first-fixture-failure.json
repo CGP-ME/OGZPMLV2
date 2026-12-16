@@ -1,0 +1,35 @@
+{
+  "complete": false,
+  "activeCase": {
+    "name": "before-long-owner-chain"
+  },
+  "completedCaseCount": 0,
+  "receipts": [],
+  "candidateSha256": {
+    "modules/EMASMACrossoverSignal.js": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+    "core/PolicyBuilder.js": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+    "core/ExitContractManager.js": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+    "core/StrategyOrchestrator.js": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+    "core/OrderExecutor.js": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/TradingLoop.js": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+    "core/TraceSpine.js": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+    "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+    "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+    "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+    "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+    "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+  },
+  "error": {
+    "message": "Cannot read properties of undefined (reading 'confluence')",
+    "stack": "TypeError: Cannot read properties of undefined (reading 'confluence')\n    at StrategyOrchestrator._getMtfConfluenceForEvaluation (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:925:57)\n    at StrategyOrchestrator.evaluate (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:2645:12)\n    at findActualWinner (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/ema-reversal-input.cjs:90:33)\n    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/ema-reversal-input.cjs:202:24)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/ema-reversal-input.cjs:340:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)"
+  }
+}

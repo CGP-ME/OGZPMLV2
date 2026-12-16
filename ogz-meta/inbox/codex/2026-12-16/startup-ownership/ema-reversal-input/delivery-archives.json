@@ -1,0 +1,74 @@
+[
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/source-pin.json",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/source-pin.json.gz",
+    "sha256": "69d271bc8d18029a0ecc7a373905931551356d12ac69deaf4f9c62a37b24239a",
+    "bytes": 241306,
+    "compressedSha256": "a0bcbd6654c6ed8dcce1ee07b742142c2720983ba43534696f9b2b7af48ce236",
+    "compressedBytes": 51193,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/result.json",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/result.json.gz",
+    "sha256": "1b32b70328dd36a9d64c4a5903f6665db55b1b923f62833b82f112293aaef029",
+    "bytes": 50591,
+    "compressedSha256": "4f6df6b9f53f874aa0c7fec90d0bd550938a0f05c6d6e46fe75cb478224116cf",
+    "compressedBytes": 6904,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/probe.log",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/probe.log.gz",
+    "sha256": "eabe8be5c790a2efacd2e6e30e129717bb23be230cf65462cb13d9f1bc4b6846",
+    "bytes": 74769,
+    "compressedSha256": "37904b70117d38ed684797d783bdfec9fb06904503065b46dde2acf3116b585d",
+    "compressedBytes": 8989,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure-probe.log",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure-probe.log.gz",
+    "sha256": "fadb03a239bc987776f0a236aa99e0f1007c1ccbea64faa7384378afe4da06ba",
+    "bytes": 5092,
+    "compressedSha256": "fbe7e85452c79019233164ec0f96c0de9d8d98222b52aecad772c664aa20ceac",
+    "compressedBytes": 2452,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-verification.log",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-verification.log.gz",
+    "sha256": "36ce5fe9e761b5d3f8788b93a0191387508b412f95650d7cb9c5867b697c5f54",
+    "bytes": 75161,
+    "compressedSha256": "4a2ed9b68cd598542bda3522b2a863a39da88ca8b9c1d0e3891fee718a2e40f3",
+    "compressedBytes": 9138,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-result.json",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-result.json.gz",
+    "sha256": "5b27d64fc5cb4d90eace9cab01135c6598a3fbaaaa431b5b21a396985f5daa43",
+    "bytes": 50937,
+    "compressedSha256": "2a89a40a7fa65e86fb95b61b71e6f79dc47f69ec55e9027ee97b0279a9821bfd",
+    "compressedBytes": 7001,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/pinned-source.json",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/pinned-source.json.gz",
+    "sha256": "2b8cbded407e99bf843f028709f534f00bb3c649362df4a15ded2ec476d90334",
+    "bytes": 1465233,
+    "compressedSha256": "583e3fd2fd9afef8807e54f263270a8e4bce40c73fe1b6a572e39feb6a37fab5",
+    "compressedBytes": 257035,
+    "lossless": true
+  },
+  {
+    "original": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review.log",
+    "archive": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review.log.gz",
+    "sha256": "ee247ac008a8cb37d88276dc87ebac26073fe0a91b0bbfaa6e1237b7dd33ecaf",
+    "bytes": 31987,
+    "compressedSha256": "e4745c9a64b9088fb0bf68e933edf026f6d4a076cb433b64641d7ac4088f20bf",
+    "compressedBytes": 3235,
+    "lossless": true
+  }
+]

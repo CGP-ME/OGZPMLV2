@@ -1,0 +1,124 @@
+{
+  "files": {
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/MANIFEST.md": {
+      "bytes": 2262,
+      "sha256": "1c2bb2cfcb3a09ee4a8c99a492d912658a443ae7f4bbac755c77b388c5e511b0"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/PINNED-VERIFICATION.md": {
+      "bytes": 3309,
+      "sha256": "ffa9f1ebb923a08a0ace2159ea378f20285f1eab0604eff26cd6b5a21e20a2a4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/README.md": {
+      "bytes": 8687,
+      "sha256": "c4d1b7f92b1e26aeb4f90878d3d991431a880de0cec0eab7f2529451e3f8c592"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/candidate-source-identity.json": {
+      "bytes": 868,
+      "sha256": "77c357e35b0462c756b079cb3a91be97911b1423b12656d173129192068b936c"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/compression-manifest.json": {
+      "bytes": 1908,
+      "sha256": "242c190c44b745ebcda4bea7e99d1c9f2c8cb4b0700a95cd133b22b69fc8c0d8"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/delivery-source-identity.json": {
+      "bytes": 1200,
+      "sha256": "c5094bd1fe885ab29f0bc19bafa5685ef1380e921e6de4a10f9332fb68ab0243"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure-ema-reversal-input.cjs": {
+      "bytes": 20011,
+      "sha256": "cae9caacc8449b20d430dd457879dc598b788c18f56db1abc369dbcba13c8c35"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure-source-manifest.json": {
+      "bytes": 3206,
+      "sha256": "1e348709a2b00b3c7381d6ad661b91b7c11fc3e7673b507598d6ef9497b664bc"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure.json": {
+      "bytes": 3497,
+      "sha256": "66ffd710b0dd74cc4d0f43963fd95c9ad42f00d03d159645477bd88dce35e782"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/candidate-source.cjs": {
+      "bytes": 578199,
+      "sha256": "f620c9467930785a65ce705cfb82f161724f5b52746ed87f148b0d3867e37e83"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/ema-reversal-input.cjs": {
+      "bytes": 20120,
+      "sha256": "1cad920ebd2b713ba162db91ab78ac4b0114b61ba40aa035ee96786721cc00a5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/pinned-run.cjs": {
+      "bytes": 544,
+      "sha256": "2f96f6178c1ca5e4cd0e252b56feb564f903d4b806afa37d0e5a615d51de6e40"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/orchestrator-handoff.json": {
+      "bytes": 548,
+      "sha256": "9a69905be0eb66f2ea0e7261132cea3446823ffd7d0e441b6cd48188ab6309d4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/orchestrator-handoff.patch": {
+      "bytes": 689,
+      "sha256": "07876a943038ea84e1896962253141ec7ae46772c5d2310651f29380075b3023"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/owned-change.patch": {
+      "bytes": 10758,
+      "sha256": "c2c75fad8d0be11ad14929258b05d8b48f6add8697a68d23799d12b6d2fd3960"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/reviewed-source.patch": {
+      "bytes": 11642,
+      "sha256": "f47f8345f2cf666cc342c70321441c58f5a91ff62f13cafddb68f37f48a70c40"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/source-manifest.json": {
+      "bytes": 4065,
+      "sha256": "469f63cb3f21a5d16d774bd13c809b9ade10497b0242224e1b4117df24eb5a80"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/delivery-archives.json": {
+      "bytes": 3758,
+      "sha256": "124ed752c2c90787cc69d99058d66fdfc24ea07264984197a4ad6710e04f814b"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/README.md": {
+      "bytes": 11376,
+      "sha256": "c480d45c93f6a40ad0fe63f14afeb2ea8e7fd26507760d922d7bd04385765ae6"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review-source-identity.json": {
+      "bytes": 5873,
+      "sha256": "6b927b74980100366327d150188a6cbcb9e1920c49703089986b35338a18ae82"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/review.cjs": {
+      "bytes": 17242,
+      "sha256": "5ae00d7f979a5af7d990b7f42340bd37f0834e637775518477603c5018859334"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/fixtures/source-pin.json.gz": {
+      "bytes": 51193,
+      "sha256": "a0bcbd6654c6ed8dcce1ee07b742142c2720983ba43534696f9b2b7af48ce236"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/result.json.gz": {
+      "bytes": 6904,
+      "sha256": "4f6df6b9f53f874aa0c7fec90d0bd550938a0f05c6d6e46fe75cb478224116cf"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/probe.log.gz": {
+      "bytes": 8989,
+      "sha256": "37904b70117d38ed684797d783bdfec9fb06904503065b46dde2acf3116b585d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/first-fixture-failure-probe.log.gz": {
+      "bytes": 2452,
+      "sha256": "fbe7e85452c79019233164ec0f96c0de9d8d98222b52aecad772c664aa20ceac"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-verification.log.gz": {
+      "bytes": 9138,
+      "sha256": "4a2ed9b68cd598542bda3522b2a863a39da88ca8b9c1d0e3891fee718a2e40f3"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-result.json.gz": {
+      "bytes": 7001,
+      "sha256": "2a89a40a7fa65e86fb95b61b71e6f79dc47f69ec55e9027ee97b0279a9821bfd"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/pinned-source.json.gz": {
+      "bytes": 257035,
+      "sha256": "583e3fd2fd9afef8807e54f263270a8e4bce40c73fe1b6a572e39feb6a37fab5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review.log.gz": {
+      "bytes": 3235,
+      "sha256": "e4745c9a64b9088fb0bf68e933edf026f6d4a076cb433b64641d7ac4088f20bf"
+    }
+  },
+  "review": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/README.md",
+  "reviewOriginalReadmeSha256": "0d4aabc4b777695e92b80a7441861ee886e5b0fc8cccd67afdb75a09a950aced",
+  "reviewVerdict": "no actionable defect in scoped exact-source contract; limits retained",
+  "runtimeActivation": "none"
+}

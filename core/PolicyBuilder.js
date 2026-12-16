@@ -235,6 +235,7 @@ function normalizeContract(strategyName, contract) {
     tsmEntryTrailingReturn: hasOwn(contract, 'tsmEntryTrailingReturn') ? contract.tsmEntryTrailingReturn : null,
     ...(hasOwn(contract, 'rsiPeriod') ? { rsiPeriod: contract.rsiPeriod } : {}),
     ...(hasOwn(contract, 'rsiExitLong') ? { rsiExitLong: contract.rsiExitLong } : {}),
+    ...(hasOwn(contract, 'emaCrossReversal') ? { emaCrossReversal: structuredClone(contract.emaCrossReversal) } : {}),
     validatedAt: hasOwn(contract, '_validated') ? contract._validated : null,
   };
 }

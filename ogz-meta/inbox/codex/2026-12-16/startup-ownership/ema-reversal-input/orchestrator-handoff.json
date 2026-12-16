@@ -1,0 +1,6 @@
+{
+  "baseSha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+  "addition": "    if (winner.strategyName === 'EMASMACrossover' && winner.signalData?.emaCrossReversal) {\n      signalOverrides.emaCrossReversal = {\n        ...winner.signalData.emaCrossReversal,\n        timeframe: winnerTimeframe,\n      };\n    }\n",
+  "anchor": "    const winnerTimeframe = normalizeTimeframeValue(winner.timeframe) || timeframe;\n",
+  "expectedSha256IfAppliedToBase": "370f2dc392ea7a4630de4c07c88bfb2fa6f2ca2d634a85b6059ff2225d49394d"
+}

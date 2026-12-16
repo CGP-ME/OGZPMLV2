@@ -1,0 +1,56 @@
+Independent EMA reversal input review, 2026-12-16.
+
+**Disposition: no actionable defect found in the reviewed strategy-owned EMA reversal input contract in this exact candidate, within the source and isolated boundaries below.** This verdict concerns the new entry measurement, winning strategy handoff, frozen policy and exit consumption. It does not certify full strategy selection, broker execution, runtime state, profitability or deployment.
+
+Question: “Can strategy-owned EMA reversal input fail or cost money across winner, saved policy and exit use?” Base `0ecb0459b3522d1e2a6bc832bc014eb2969047f2`; candidate tree `5d95efb7be47179ef6f9e0a5ec4e2d849d785024`. The complete four-file diff contains 79 additions and 13 removals. All source evidence below refers to this immutable candidate. Source and callers were examined before the independent fixture; no author report, fixture, result or proposed verdict was read.
+
+| Changed file | SHA256 |
+| --- | --- |
+| `modules/EMASMACrossoverSignal.js` | `a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb` |
+| `core/PolicyBuilder.js` | `ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039` |
+| `core/ExitContractManager.js` | `7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe` |
+| `core/StrategyOrchestrator.js` | `0fdab6ed72170aaa5fe822166693d422e609f23327a7cf1f8c7ff66519bd3bdc` |
+
+The [source identity](review-source-identity.json) records Git blobs, SHA256, byte counts and line counts for those four files and sixteen supporting source/config files. The [source bundle](fixtures/pinned-source.json.gz) also retains the baseline EMA module for an independent comparison of its calculations. Production imports execute only inside the mandatory isolation launcher.
+
+The strategy owns the definition and measurements. `modules/EMASMACrossoverSignal.js:29–38` defines the existing 9/20 pair, `CandleHelper.c` close input, first-period SMA seed and supplied-history calculation. Entry payload at lines 404–412 records both values, event time and history length. `_calculateAllMAs` at lines 427–451 calls the same calculation exposed at lines 453–465. Comparison with the baseline confirms that the calculation body was moved unchanged. There is no new global EMA9 indicator or conversion of another indicator's values.
+
+The registered callback keeps the complete signal at `core/StrategyOrchestrator.js:1463–1524`. Accepted candidates spread that result at lines 2257–2265; winner selection retains the candidate at lines 2676–2679. The new handoff at lines 2824–2830 attaches the winning timeframe and passes the input to the existing ECM contract builder at lines 2848–2852. Thus a 15m winner retains its 15m meaning even when the supplied fallback execution timeframe differs. ECM's permitted signal override at `core/ExitContractManager.js:1075–1095` preserves the input, and `core/PolicyBuilder.js:238` clones it into the normalized contract before `buildForTrade` freezes the policy at lines 525–568.
+
+The existing execution/persistence consumers were inspected separately from the fixture: Executor builds the policy at `core/OrderExecutor.js:2617–2627`, carries it in the plan at line 2704, and supplies it to the long and short position writers at lines 4135–4136 and 4411–4412. StateManager refreezes it at `core/StateManager.js:1373–1375` and retains it through the context spread at line 1393. Its active-trade update path refreezes the policy and checks hash immutability at lines 2995–3010. This is source evidence for those consumers; the independent fixture does not execute actual position persistence or a disk restart.
+
+Exit evaluation reads the frozen input at `core/ExitContractManager.js:496`, checks the known definition, finite entry values and matching trade/context timeframe at lines 497–509, and computes current values using the same strategy method at lines 510–511. Existing bullish/flat-to-bearish and bearish/flat-to-bullish conditions remain at lines 529–539. Contradictory values in the general indicator DTO do not override the strategy-owned measurements. Both real callers supply the trade's timeframe history: `core/TradingLoop.js:1092–1126`, exit-only at lines 1183–1203, and normal analysis at lines 1567–1587.
+
+The [independent fixture](fixtures/review.cjs) completed once with exit 0. Its thirteen receipt groups establish:
+
+| Boundary exercised | Observed result |
+| --- | --- |
+| Candidate and baseline entry calculations, long and short | All pre-existing returned fields matched at history lengths 1, 9, 10, 19, 20, 49, 50, 199, 200 and 220 under the exact paper strategy settings. Only the new input field was removed for this comparison. |
+| Real registration callback and exact winner-input handoff statements | Both directions produced selectable signals; the actual handoff retained winner timeframe `15m` over fallback `1m`. Full ranking and unrelated ATR override code were outside the executed segment. |
+| Real ECM contract builder, PolicyBuilder and freezePolicy | Nested definition/entry data were frozen; JSON serialization followed by real `freezePolicy` retained the complete policy and hash. Mutating the original signal afterward did not change either the contract copy or the frozen policy. |
+| Long reversal | Entry EMA9/20 were approximately 99.995/99.9895; later measurements were 99.915976/99.942557. ECM returned `invalidation` before the configured stop or maximum hold became due. |
+| Short reversal | Entry EMA9/20 were approximately 100.005/100.0105; later measurements were 100.084024/100.057443. ECM returned the corresponding short `invalidation`. |
+| Unchanged supplied history | Both directions held, with `available: true` and a real profit-planner `no_profit_exit`, despite contradictory generic EMA9/20 DTO values. |
+| Actual TradingLoop exit-only methods | The caller requested `SPY/15m` history, then dispatched `SELL` for the long and `COVER` for the short, each with `invalidation`, `15m` and the captured event time. State reads and final dispatch were explicit recorders. |
+| Missing input, unsupported definition, missing entry value, mismatched timeframe, fewer than 20 candles, and invalid close | Each produced its specific unavailable reason and an `EXIT_POLICY_ALARM`; no EMA exit was invented. Real profit-planner and managed-stop checks continued. These are deliberate consumer-boundary alterations, not demonstrations of six reachable production faults or valid persisted hash records. |
+| Missing EMA input with safety exit due | Existing stop loss returned `stop_loss` at a 1% loss against the configured 0.5% stop; existing maximum hold returned `max_hold_loser` at 301 minutes against 300. |
+
+The normal calculations used numeric OHLC candles and an explicit 15m history. The reversal moved price about 0.12% against each entry over 180 minutes, keeping it below the existing stop and maximum-hold thresholds so the EMA result was observable. No strategy thresholds, confidence weights, exit priorities or history magnitudes were tuned.
+
+Unavailable input is an explicit limit, not proof that every pre-existing trade becomes repairable. Legacy saved policies that never recorded this measurement cannot establish their original EMA pair from this patch. ECM emits the alarm and leaves EMA reversal unevaluated; stop loss and maximum hold run first at `core/ExitContractManager.js:368–374`, and other configured exits can still proceed. The patch does not migrate legacy state or fabricate entry values. The probe does not prove delivery of that alarm to a real operator surface: TraceSpine and autopsy delivery are recording boundaries. It confirms the actual calls and payloads only.
+
+The probe loads complete pinned EMA, PolicyBuilder, FrozenExitPolicy, ECM, ProfitExitPlanner, StopLossChecker, MaxHoldChecker, BreakEvenManager, TakeProfitChecker, FeeModel, CandleHelper and PositionEffect modules. It extracts the exact registered callback, three winner-handoff statements and seven TradingLoop methods through Acorn, with SHA256 checks before execution. Config reads use exact pinned settings/internals with the canonical paper EMA profile selected; live ConfigLoader initialization, environment precedence and runtime reload were not executed. The unused IndicatorCalculator boundary rejects any call, and none occurred. State reads, scoped indicator snapshots, trace/autopsy delivery and `executeTrade` are named recorders; neither broker orders nor real StateManager active-position accounting occurred.
+
+Source reading covered the complete EMA module (674 lines / 25,154 bytes), complete PolicyBuilder (575 lines / 24,003 bytes), complete changed ECM branches and contract construction, callback/candidate/winner handling, both exit callers, relevant Executor and StateManager policy consumers, full CandleHelper/FrozenExitPolicy and the invoked exit checkers/planner. Unrelated portions of the large orchestrator, runner, Executor and StateManager were not comprehensively reviewed. Truncated multi-file output was retrieved in smaller ranges; the final helper log was read in full as lines 1–300, 301–600 and 601–886, totaling 31,987 bytes. Log SHA256: `ee247ac008a8cb37d88276dc87ebac26073fe0a91b0bbfaa6e1237b7dd33ecaf`.
+
+Remaining boundaries are full ranking/selection and mode initialization, actual disk serialization/recovery, live native candle availability and freshness, normal-analysis execution as a whole, broker acceptance/fills, persisted exit accounting, other launch profiles, operator-facing alarm delivery, runtime activation and trading profitability. The JSON roundtrip and actual exit-only caller receipt must not be relabeled as a full runner or restart test. No new actionable defect was established within this one reviewed behavior.
+
+Exact command, run with the parent's serialized helper slot and released immediately after exit:
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/pinned-source.json --fixture ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/review.cjs -- node ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/fixtures/review.cjs
+```
+
+The complete output is [review.log](review.log.gz). There were no failed helper attempts in this review. Two earlier read-only configuration-inspection scripts had schema-assumption errors; they were corrected by inspecting the exact JSON structure, without importing production code or mutating configuration. No production source, shared documentation, index, commit, branch, PM2, environment, settings or runtime state was changed by this reviewer. No provider or broker calls occurred. Branch remained `codex/archive-legacy-env`, with inherited dirty work preserved. Parent owns delivery.
+
+Delivery packaging: complete expanded logs/results and JSON source pins are retained locally and delivered as lossless gzip files. [Archive identities](../startup-ownership/ema-reversal-input/delivery-archives.json) preserve original and compressed SHA256. Historical source manifests refer to the original bytes. Decompress a JSON source pin to its original `.json` filename before passing the recorded `--fixture` argument; the launcher does not accept `.gz` fixtures. Source overlays operate only inside its disposable namespace.

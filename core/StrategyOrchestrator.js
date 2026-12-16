@@ -2822,6 +2822,12 @@ class StrategyOrchestrator {
       throw new Error(`[HIGH-16] extras.timeframe missing or non-string (got ${typeof timeframe}: ${timeframe}) — TradingLoop must thread execution.candleTimeframe`);
     }
     const winnerTimeframe = normalizeTimeframeValue(winner.timeframe) || timeframe;
+    if (winner.strategyName === 'EMASMACrossover' && winner.signalData?.emaCrossReversal) {
+      signalOverrides.emaCrossReversal = {
+        ...winner.signalData.emaCrossReversal,
+        timeframe: winnerTimeframe,
+      };
+    }
     const atrContractOverrides = buildAtrContractOverrides({
       indicators,
       price,

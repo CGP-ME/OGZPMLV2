@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16T11:26:41.142587+00:00",
+  "reviewBase": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "reviewTree": "5d95efb7be47179ef6f9e0a5ec4e2d849d785024",
+  "deliveryBase": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+  "deliveryTree": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+  "files": {
+    "modules/EMASMACrossoverSignal.js": {
+      "blob": "c5dca3eea48b63d8d8d4acb1693f3e8db9ffd2bc",
+      "sha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb"
+    },
+    "core/PolicyBuilder.js": {
+      "blob": "86d31065fd05591701f9d10c21e735b658bdb306",
+      "sha256": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039"
+    },
+    "core/ExitContractManager.js": {
+      "blob": "bf02f76ddd2d29cd600dd5f4e4b631417dd34acc",
+      "sha256": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "f40f6e36f913989e0895ec751ec1aa9249017298",
+      "sha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1"
+    }
+  },
+  "reviewedAddedRemovedLinesIdentical": true,
+  "preservedDeliveries": [
+    "5e9327ab LIMIT",
+    "0d71d26d ORB"
+  ],
+  "runtimeActivation": "none"
+}

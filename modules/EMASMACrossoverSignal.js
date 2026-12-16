@@ -26,6 +26,17 @@
 const { c } = require('../core/CandleHelper');
 const ConfigLoader = require('../foundation/ConfigLoader');
 
+const EMA_REVERSAL_DEFINITION = Object.freeze({
+  source: 'EMASMACrossoverSignal.calculateEMA',
+  version: 1,
+  pair: 'ema9_20',
+  fastPeriod: 9,
+  slowPeriod: 20,
+  priceInput: 'CandleHelper.c',
+  seed: 'first_period_sma',
+  history: 'supplied_history',
+});
+
 const REQUIRED_NUMERIC_KEYS = [
   'decayBars',
   'decayMinMultiplier',
@@ -154,7 +165,8 @@ class EMASMACrossoverSignal {
     // MA pair definitions — period pairs + type
     const pairWeights = ConfigLoader.getInternalsFileValue('strategies.EMASMACrossover.pairWeights');
     this.pairs = [
-      { id: 'ema9_20',   fast: 9,   slow: 20,  type: 'ema', weight: pairWeights.ema9_20 },
+      { id: EMA_REVERSAL_DEFINITION.pair, fast: EMA_REVERSAL_DEFINITION.fastPeriod,
+        slow: EMA_REVERSAL_DEFINITION.slowPeriod, type: 'ema', weight: pairWeights.ema9_20 },
       { id: 'ema20_50',  fast: 20,  slow: 50,  type: 'ema', weight: pairWeights.ema20_50 },
       { id: 'ema50_200', fast: 50,  slow: 200, type: 'ema', weight: pairWeights.ema50_200 },
       { id: 'sma20_50',  fast: 20,  slow: 50,  type: 'sma', weight: pairWeights.sma20_50 },
@@ -389,6 +401,15 @@ class EMASMACrossoverSignal {
       confidenceMultipliers,
       diagnostics: funnel,
       maValues,              // expose raw MA values for dashboard
+      emaCrossReversal: {
+        definition: EMA_REVERSAL_DEFINITION,
+        entry: {
+          fastValue: maValues[`ema${EMA_REVERSAL_DEFINITION.fastPeriod}`],
+          slowValue: maValues[`ema${EMA_REVERSAL_DEFINITION.slowPeriod}`],
+          observedAtMs: candle.etime ?? null,
+          historyLength: closes.length,
+        },
+      },
       entryEventsOnly: this.entryEventsOnly,
       confirmBars: this.confirmBars,
       warmupBars: this.warmupBars
@@ -421,7 +442,7 @@ class EMASMACrossoverSignal {
       }
 
       if (type === 'ema') {
-        result[key] = this._ema(closes, period);
+        result[key] = EMASMACrossoverSignal.calculateEMA(closes, period);
       } else {
         result[key] = this._sma(closes, period);
       }
@@ -429,7 +450,7 @@ class EMASMACrossoverSignal {
     return result;
   }
 
-  _ema(closes, period) {
+  static calculateEMA(closes, period) {
     if (closes.length < period) return null;
     const k = 2 / (period + 1);
     // Seed with SMA of first `period` values
@@ -647,5 +668,7 @@ class EMASMACrossoverSignal {
     this.diagCounters = {};
   }
 }
+
+EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION = EMA_REVERSAL_DEFINITION;
 
 module.exports = EMASMACrossoverSignal;

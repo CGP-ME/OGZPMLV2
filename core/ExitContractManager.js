@@ -23,6 +23,8 @@ const { IndicatorCalculator } = require('./IndicatorCalculator');
 const PolicyBuilder = require('./PolicyBuilder');
 const ProfitExitPlanner = require('./ProfitExitPlanner');
 const { emitTrace } = require('./TraceSpine');
+const EMASMACrossoverSignal = require('../modules/EMASMACrossoverSignal');
+const { c: strategyCandleClose } = require('./CandleHelper');
 
 // Phase 10: Delegate to individual exit checkers
 const StopLossChecker = require('./exit/StopLossChecker');
@@ -372,8 +374,9 @@ class ExitContractManager {
     if (mhResult.shouldExit) return mhResult;
 
     // 5. Invalidation conditions (stays in ECM — strategy-specific)
+    let invalidation = null;
     if (contract.invalidationConditions && contract.invalidationConditions.length > 0) {
-      const invalidation = this.checkInvalidationConditions(
+      invalidation = this.checkInvalidationConditions(
         contract.invalidationConditions,
         trade,
         context.indicators || {},
@@ -384,7 +387,8 @@ class ExitContractManager {
           shouldExit: true,
           exitReason: 'invalidation',
           details: `${trade.entryStrategy || 'Strategy'} invalidated: ${invalidation.reason}`,
-          confidence: 90
+          confidence: 90,
+          ...(invalidation.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
         };
       }
     }
@@ -403,6 +407,7 @@ class ExitContractManager {
         details: `Profit planner skipped: ${plannerSnapshot.reason}`,
         profitPlannerSkipped: plannerSnapshot.reason,
         profitPlannerMissing: plannerSnapshot.missing || null,
+        ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
       };
     }
 
@@ -427,6 +432,7 @@ class ExitContractManager {
       details: `Holding: P&L ${pnlPercent.toFixed(2)}%, hold ${holdTimeMinutes.toFixed(0)} min`,
       profitPlanner: profitIntent,
       profitStopUpdate,
+      ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
     };
   }
 
@@ -439,6 +445,7 @@ class ExitContractManager {
    */
   checkInvalidationConditions(conditions, trade, indicators, context = {}) {
     const invalidation = ConfigLoader.get('internals.exitPolicy.invalidation');
+    let emaCrossReversal = null;
     for (const condition of conditions) {
       switch (condition) {
         case 'donchian_channel_reentry': {
@@ -486,22 +493,50 @@ class ExitContractManager {
           if (!direction) {
             return { triggered: false, reason: 'active_trade_direction_unknown', refused: true };
           }
-          const entryEma9 = finiteOrNull(trade.entryIndicators?.ema9);
-          const entryEma20 = finiteOrNull(trade.entryIndicators?.ema20);
-          const currentEma9 = finiteOrNull(indicators.ema9);
-          const currentEma20 = finiteOrNull(indicators.ema20);
-          if (entryEma9 === null || entryEma20 === null || currentEma9 === null || currentEma20 === null) {
+          const input = trade.frozenExitPolicy?.contract?.emaCrossReversal;
+          const definition = input?.definition;
+          const expectedDefinition = EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION;
+          const candles = Array.isArray(context.priceHistory) ? context.priceHistory : [];
+          const closes = candles.map(strategyCandleClose);
+          let unavailable = !input ? 'missing_entry_ema_reversal_input'
+            : !definition || Object.keys(expectedDefinition).some(key => definition[key] !== expectedDefinition[key])
+              ? 'unsupported_entry_ema_definition'
+              : !Number.isFinite(input.entry?.fastValue) || !Number.isFinite(input.entry?.slowValue)
+                ? 'missing_entry_ema_values'
+                : !input.timeframe || input.timeframe !== trade.timeframe || context.timeframe !== trade.timeframe
+                  ? 'ema_reversal_timeframe_mismatch'
+                  : closes.length < definition.slowPeriod ? 'insufficient_ema_reversal_history'
+                    : !closes.every(Number.isFinite) ? 'invalid_ema_reversal_history' : null;
+          const currentEma9 = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.fastPeriod);
+          const currentEma20 = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.slowPeriod);
+          if (!unavailable && (!Number.isFinite(currentEma9) || !Number.isFinite(currentEma20))) {
+            unavailable = 'invalid_ema_reversal_measurement';
+          }
+          emaCrossReversal = { available: unavailable === null, reason: unavailable,
+            definition: definition || null, entry: input?.entry || null, timeframe: input?.timeframe || null,
+            current: { fastValue: currentEma9, slowValue: currentEma20, historyLength: closes.length,
+              observedAtMs: candles.at(-1)?.etime ?? null } };
+          if (unavailable) {
+            console.error(`[EXIT-POLICY] trade ${trade.id || trade.orderId}: ${unavailable}; EMA reversal unevaluated, other exits remain active`);
+            emitTrace(context, 'EXIT_POLICY_ALARM', {
+              traceId: context.traceId, signalId: context.signalId,
+              tradeId: trade.id || trade.orderId, symbol: trade.symbol || context.symbol,
+              reason: unavailable, policyHash: trade.frozenExitPolicy?.policyHash,
+              operation: 'ema_cross_reversal', emaCrossReversal,
+            });
             break;
           }
+          const entryEma9 = input.entry.fastValue;
+          const entryEma20 = input.entry.slowValue;
           const enteredBullishOrFlat = entryEma9 >= entryEma20;
           const enteredBearishOrFlat = entryEma9 <= entryEma20;
           const currentBullish = currentEma9 > currentEma20;
           const currentBearish = currentEma9 < currentEma20;
           if (direction === 'long' && enteredBullishOrFlat && currentBearish) {
-            return { triggered: true, reason: 'EMA cross reversed against long (bullish/flat to bearish)' };
+            return { triggered: true, reason: 'EMA cross reversed against long (bullish/flat to bearish)', emaCrossReversal };
           }
           if (direction === 'short' && enteredBearishOrFlat && currentBullish) {
-            return { triggered: true, reason: 'EMA cross reversed against short (bearish/flat to bullish)' };
+            return { triggered: true, reason: 'EMA cross reversed against short (bearish/flat to bullish)', emaCrossReversal };
           }
           break;
         }
@@ -570,7 +605,7 @@ class ExitContractManager {
       }
     }
 
-    return { triggered: false, reason: null };
+    return { triggered: false, reason: null, ...(emaCrossReversal ? { emaCrossReversal } : {}) };
   }
 
   _checkChannelTrail(contract, trade, currentPrice, context = {}) {
@@ -1052,6 +1087,7 @@ class ExitContractManager {
       'donchianChannelLower',
       'tsmLookback',
       'tsmEntryTrailingReturn',
+      'emaCrossReversal',
     ]) {
       if (signal[field] !== undefined) {
         contract[field] = signal[field];

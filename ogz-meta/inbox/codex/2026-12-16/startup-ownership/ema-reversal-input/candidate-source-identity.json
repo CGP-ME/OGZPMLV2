@@ -1,0 +1,22 @@
+{
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "tree": "5d95efb7be47179ef6f9e0a5ec4e2d849d785024",
+  "files": {
+    "modules/EMASMACrossoverSignal.js": {
+      "blob": "c5dca3eea48b63d8d8d4acb1693f3e8db9ffd2bc",
+      "sha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb"
+    },
+    "core/PolicyBuilder.js": {
+      "blob": "86d31065fd05591701f9d10c21e735b658bdb306",
+      "sha256": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039"
+    },
+    "core/ExitContractManager.js": {
+      "blob": "bf02f76ddd2d29cd600dd5f4e4b631417dd34acc",
+      "sha256": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "7db0c4cd23f48dcb788455368d99b22ef7de357a",
+      "sha256": "0fdab6ed72170aaa5fe822166693d422e609f23327a7cf1f8c7ff66519bd3bdc"
+    }
+  }
+}

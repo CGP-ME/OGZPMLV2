@@ -1,0 +1,50 @@
+{
+  "beforeSha256": {
+    "modules/EMASMACrossoverSignal.js": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+    "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/StrategyOrchestrator.js": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7"
+  },
+  "candidateSha256": {
+    "modules/EMASMACrossoverSignal.js": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+    "core/PolicyBuilder.js": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+    "core/ExitContractManager.js": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+    "core/StrategyOrchestrator.js": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+    "core/OrderExecutor.js": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/TradingLoop.js": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+    "core/TraceSpine.js": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+    "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+    "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+    "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+    "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+    "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155"
+  },
+  "proofBaseHead": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "fixtureSha256": "1cad920ebd2b713ba162db91ab78ac4b0114b61ba40aa035ee96786721cc00a5",
+  "sourcePinSha256": "69d271bc8d18029a0ecc7a373905931551356d12ac69deaf4f9c62a37b24239a",
+  "ownedDeltaSha256": "c2c75fad8d0be11ad14929258b05d8b48f6add8697a68d23799d12b6d2fd3960",
+  "qualification": "Whole working sources include inherited and parent entry/ORB edits. Fixture isolates the EMA delta via captured before owners and the same current shared SO with only EMA handoff removed; fixed two-share completion does not test inherited sizing.",
+  "completedAtUtc": "2026-12-16T11:05:12.369537+00:00",
+  "helperExitCode": 0,
+  "completedCases": 19,
+  "runtimeLogReadCoverage": "probe.log lines 1-556 in full; line557 structured result including all19 cases and62 loaded source identities",
+  "resultSha256": "1b32b70328dd36a9d64c4a5903f6665db55b1b923f62833b82f112293aaef029",
+  "probeLogSha256": "eabe8be5c790a2efacd2e6e30e129717bb23be230cf65462cb13d9f1bc4b6846",
+  "firstAttempt": {
+    "exitCode": 1,
+    "completedCases": 0,
+    "reason": "fixture omitted actual caller extras.mtf; repaired using real ingestMarketCandle/captureDecisionMtf",
+    "receipt": "first-fixture-failure.json"
+  }
+}

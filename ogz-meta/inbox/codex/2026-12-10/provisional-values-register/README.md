@@ -367,3 +367,9 @@ console output disabled. The bot is held by a stock/crypto startup ownership
 mismatch, so normal trading-volume acceptance and browser save/render proof
 remain outstanding. This updates the earlier stopped-bot activation limitation;
 it does not change the periodic retention guarantee or calibrate a trading value.
+
+## December 16 — Existing EMA reversal definition and customer-control limit
+
+`EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION` records the strategy's existing fast period **9**, slow period **20**, first-period SMA seed, supplied-history calculation, and `CandleHelper.c` close source. The December 16 repair does not select or change these values: it carries the actual entry pair into the frozen strategy policy and uses the same calculation at exit. Generic `indicators.emaPeriods=[20,50,200]` is a separate owner and does not configure this pair.
+
+This is an existing source-owned definition, **not a calibrated recommendation and not currently a customer-adjustable period pair**. The customer strategy/exit controls remain distinct. No new period selector or hidden setting was added in the plumbing repair. Further authorized work must expose and verify an owner-specific setting before claiming customers can change these periods; parameter/performance evidence remains open. [Source and actual-owner verification](../../2026-12-16/startup-ownership/ema-reversal-input/README.md), [independent review](../../2026-12-16/ema-reversal-independent-review/README.md). No value replacement or paper-runtime activation occurred in this delivery.

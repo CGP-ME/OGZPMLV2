@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "file": "probe.log",
+      "rawSha256": "eabe8be5c790a2efacd2e6e30e129717bb23be230cf65462cb13d9f1bc4b6846",
+      "compressedFile": "probe.log.gz",
+      "compressedSha256": "37904b70117d38ed684797d783bdfec9fb06904503065b46dde2acf3116b585d",
+      "rawBytes": 74769,
+      "compressedBytes": 8989,
+      "roundTripVerified": true
+    },
+    {
+      "file": "result.json",
+      "rawSha256": "1b32b70328dd36a9d64c4a5903f6665db55b1b923f62833b82f112293aaef029",
+      "compressedFile": "result.json.gz",
+      "compressedSha256": "4f6df6b9f53f874aa0c7fec90d0bd550938a0f05c6d6e46fe75cb478224116cf",
+      "rawBytes": 50591,
+      "compressedBytes": 6904,
+      "roundTripVerified": true
+    },
+    {
+      "file": "first-fixture-failure-probe.log",
+      "rawSha256": "fadb03a239bc987776f0a236aa99e0f1007c1ccbea64faa7384378afe4da06ba",
+      "compressedFile": "first-fixture-failure-probe.log.gz",
+      "compressedSha256": "fbe7e85452c79019233164ec0f96c0de9d8d98222b52aecad772c664aa20ceac",
+      "rawBytes": 5092,
+      "compressedBytes": 2452,
+      "roundTripVerified": true
+    },
+    {
+      "file": "fixtures/source-pin.json",
+      "rawSha256": "69d271bc8d18029a0ecc7a373905931551356d12ac69deaf4f9c62a37b24239a",
+      "compressedFile": "fixtures/source-pin.json.gz",
+      "compressedSha256": "a0bcbd6654c6ed8dcce1ee07b742142c2720983ba43534696f9b2b7af48ce236",
+      "rawBytes": 241306,
+      "compressedBytes": 51193,
+      "roundTripVerified": true
+    },
+    {
+      "file": "pinned-verification.log",
+      "rawSha256": "36ce5fe9e761b5d3f8788b93a0191387508b412f95650d7cb9c5867b697c5f54",
+      "compressedFile": "pinned-verification.log.gz",
+      "compressedSha256": "4a2ed9b68cd598542bda3522b2a863a39da88ca8b9c1d0e3891fee718a2e40f3",
+      "rawBytes": 75161,
+      "compressedBytes": 9138,
+      "roundTripVerified": true
+    }
+  ],
+  "originalsRetainedLocally": true
+}
