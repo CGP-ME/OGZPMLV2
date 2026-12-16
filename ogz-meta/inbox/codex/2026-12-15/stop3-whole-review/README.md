@@ -10,6 +10,13 @@ This is the requested whole-stop reconciliation of requirements, current source,
 retained behavior evidence and unresolved work. It is not another whole-repo
 research campaign, an implementation, or a claim of profitable settings.
 
+**Branch checkpoint:** Trey reaffirmed that closing Stop 3 is the trigger to
+create and switch to `astra-lastwalk`, the exact name he previously selected.
+Complete verification and commit/push the closeout first; make the branch change
+before parameter-calibration backtesting. Continue on `codex/archive-legacy-env`
+until then, preserving unrelated work and using no worktree. This checkpoint
+does not mark Stop 3 closed or change the branch now.
+
 ## First: actual runtime boundary
 
 [Paper activation](../logging-paper-activation/README.md) loaded the delivered

@@ -1,3 +1,9 @@
+## 2026-12-15 — Preserve the branch checkpoint after Stop 3
+
+- **Operator instruction:** Trey reaffirmed branching once Stop 3 is closed; his previously named destination is exactly `astra-lastwalk`. Finish verification and commit/push the closeout before switching, then use that branch for parameter-calibration backtesting.
+- **Documentation:** Added the conditional instruction to the Alignment startup entry point and the current Stop 3 inventory. Current branch remains `codex/archive-legacy-env`; this does not certify Stop 3 completion or authorize an earlier switch.
+- **Verification/limits:** Checked the current branch and scoped diff against Trey's instructions. Documentation-only change; no production, runtime, configuration, branch or inherited-work mutation. Delivered as one atomic commit and push; no Mercury review required for prose.
+
 ## 2026-12-15 — Reconcile Stop 3 as a whole against current source and retained receipts
 
 - **Scope/result:** Completed the requested whole-stop review after paper startup verification. [One ordered inventory](ogz-meta/inbox/codex/2026-12-15/stop3-whole-review/README.md) covers every registered strategy, landed selection/confirmation/receipt mechanisms, remaining producer defects, adjacent execution/learning ownership and deferred calibration. Stop 3 remains open; ranking scores are not certified win probabilities.

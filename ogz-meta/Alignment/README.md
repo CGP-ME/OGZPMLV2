@@ -20,6 +20,14 @@ Trey selected `codex/archive-legacy-env` for the current recovery on 2026-11-09,
 superseding the older `astra-era` branch reference. Verify the checkout before
 delivery; do not switch branches or include unrelated work implicitly.
 
+**Next branch checkpoint — reaffirmed by Trey, 2026-12-15:** Once Stop 3 is
+closed with its verification and delivery complete, create and switch to the
+user-named branch `astra-lastwalk` before parameter-calibration backtesting.
+Until that checkpoint, continue on `codex/archive-legacy-env`. This is Trey's
+explicit conditional branch instruction; preserve unrelated work and use no
+worktree. The [Stop 3 inventory](../inbox/codex/2026-12-15/stop3-whole-review/README.md)
+records the remaining closeout work.
+
 ## Plumbing before parameter tuning — Trey, 2026-12-09
 
 For the remaining authorized walk work, build the selectable mechanism and use
