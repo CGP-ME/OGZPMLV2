@@ -1,0 +1,33 @@
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -133,15 +133,6 @@
+     const workItems = [];
+     for (const order of stateManager.getBrokerOrders()) {
+       if (symbol && order.symbol !== symbol) continue;
+-      if (cancelEntry && !order.settled && this._isEntryAction(order.context.decision.action)) {
+-        // The order worker owns cancellation even if it is already reading a
+-        // fill. Persist the exit's request before checking that worker's lock.
+-        const requested = await stateManager.updateBrokerOrder(order.clientOrderId, { cancelRequested: true });
+-        if (!requested.success && requested.reason !== 'broker_order_already_retired') {
+-          workItems.push(this._recordBrokerExecutionUnavailable(order, requested));
+-          continue;
+-        }
+-      }
+       const previous = this.brokerOrderWork.get(order.clientOrderId);
+       if (previous && !candle && !cancelEntry) {
+         workItems.push(previous);
+@@ -151,6 +142,14 @@
+       // worker instead of discarding it because a periodic poll owns the order.
+       const work = (async () => {
+         if (previous) await previous;
++        // Persist cancellation in this order's work queue. Earlier captured
++        // candle evidence must settle before a later cancellation can retire it.
++        if (cancelEntry && !order.settled && this._isEntryAction(order.context.decision.action)) {
++          const requested = await stateManager.updateBrokerOrder(order.clientOrderId, { cancelRequested: true });
++          if (!requested.success && requested.reason !== 'broker_order_already_retired') {
++            return this._recordBrokerExecutionUnavailable(order, requested);
++          }
++        }
+         return this._reconcileBrokerExecution(order.clientOrderId, { candle });
+       })().catch(error => this._recordBrokerExecutionUnavailable(order,
+         { reason: 'broker_execution_processing_failed', error: error.message }));

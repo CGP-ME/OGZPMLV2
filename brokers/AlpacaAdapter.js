@@ -1014,6 +1014,26 @@ class AlpacaAdapter extends IBrokerAdapter {
         return 1;
     }
 
+    getLimitPriceRules(symbol, requestedPrice) {
+        // This adapter routes US equities. Alpaca's documented equity limit
+        // increments differ above/below $1; crypto rules are not interchangeable.
+        // https://docs.alpaca.markets/us/docs/orders-at-alpaca#sub-penny-increments-for-limit-orders
+        return {
+            available: true,
+            priceIncrement: requestedPrice >= 1 ? '0.01' : '0.0001',
+            priceDecimals: requestedPrice >= 1 ? 2 : 4,
+            metadataSource: 'alpaca:us_equity_limit_price_rule',
+            metadataSymbol: this.toBrokerSymbol(symbol),
+            orderLifetime: {
+                timeInForce: ConfigLoader.getInternalsFileValue('broker.alpacaOrder.timeInForce'),
+                sessionPolicy: 'regular',
+                extendedHours: false,
+                source: 'config/internals.json:broker.alpacaOrder.timeInForce',
+                wireBehavior: 'explicit_time_in_force;extended_hours_omitted',
+            },
+        };
+    }
+
     getFees() {
         // Alpaca is commission-free for US equities
         return { maker: 0, taker: 0 };

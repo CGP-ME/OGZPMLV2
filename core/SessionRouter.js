@@ -574,6 +574,9 @@ class SessionRouter extends EventEmitter {
       activeTrades: this._activeTradeCount()
     });
     try {
+      // Entries are already paused. Settle captured symbol work before a later
+      // cancellation or flatten reads the accepted orders and their fills.
+      await this.ctx.tradingLoop.waitForPendingOperations();
       if (this._unsettledExecutionOrders().length > 0) {
         await this.ctx.orderExecutor.reconcileBrokerOrders({ cancelEntry: true });
         const pendingOrders = this._unsettledExecutionOrders();

@@ -1,0 +1,38 @@
+{
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "tree": "d117d97fb5f3d023251740abb2f558129187aa1e",
+  "files": {
+    "core/OrderExecutor.js": {
+      "blob": "1e9edcf10dd6eae85be1fc7740d1e9bc60588a85",
+      "sha256": "8995a21a7330f35caf8023abf09f9e78756907a874f0de97139bef1b9124e5f3"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "9c655e27689e9a22d223e81d7b6523b92f6966cf",
+      "sha256": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442"
+    },
+    "core/TradingLoop.js": {
+      "blob": "6c5bfbee8e260203d6d7234ccba68a021558f38c",
+      "sha256": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81"
+    },
+    "core/BacktestRunner.js": {
+      "blob": "23b65f06f439a23c2ec4b69a6c56dd3f6972af29",
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed"
+    },
+    "run-empire-v2.js": {
+      "blob": "e00b7004b5e9ae5c1d50ef007dcb5260b52faba6",
+      "sha256": "667a926ecdc8c2eb07ba89f87245edba8929c6e3f0afb0a36db9308857946d0b"
+    },
+    "core/OrderRouter.js": {
+      "blob": "9c651465e93bf36e820118b0639b2de202db9884",
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7"
+    },
+    "brokers/AlpacaAdapter.js": {
+      "blob": "72bbedc36991c86f49c1b549ed3c8249fba6f881",
+      "sha256": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0"
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "blob": "44578c13af04348c634350cdd79312544b4b91bc",
+      "sha256": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f"
+    }
+  }
+}

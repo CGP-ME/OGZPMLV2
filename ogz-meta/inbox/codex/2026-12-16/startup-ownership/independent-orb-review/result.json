@@ -1,0 +1,41 @@
+{
+  "tree": "6b77c783ce8b18af53a49fc1f74d91c834192df5",
+  "sources": {
+    "core/OrderExecutor.js": "cccc1b111d42ea4bacd03bd63e9aee58f78563a9a08405786d20d4f032bb7108",
+    "brokers/AlpacaAdapter.js": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+    "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd"
+  },
+  "assertions": "passed",
+  "receipts": [
+    {
+      "case": "serial_touch_control",
+      "fillQuantity": 2,
+      "fillNotional": 200,
+      "settled": true
+    },
+    {
+      "case": "touch_during_timer_write_is_lost",
+      "candleResults": [],
+      "laterReconciliations": 2,
+      "accountingCalls": 0,
+      "status": "open",
+      "settled": false,
+      "appliedQuantity": 0
+    },
+    {
+      "case": "supported_middle_entry_produces_subpenny_request",
+      "level": 100.005,
+      "requestBody": {
+        "symbol": "TSLA",
+        "qty": "2",
+        "side": "buy",
+        "type": "limit",
+        "time_in_force": "day",
+        "client_order_id": "fixture-price",
+        "limit_price": "100.005"
+      },
+      "actualNetworkCalls": 0,
+      "outcome": "request bytes verified; venue rejection established separately from official documentation"
+    }
+  ]
+}

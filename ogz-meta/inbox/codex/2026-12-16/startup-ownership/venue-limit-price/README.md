@@ -1,0 +1,40 @@
+# Venue limit-price producer correction
+
+Date: 2026-12-16. Owner: startup_ownership_repair subagent. This is the bounded follow-up to finding 2 in `../independent-orb-review/README.md`. Parent approved the interface and exact three production files before edits. Parent owns OrderExecutor integration, shared documentation, review, and delivery.
+
+The strategy's requested limit is now resolved through the registered broker's price rules before the executor sizes or saves an entry. A buy resolves downward to an allowed increment; a sell resolves upward. The requested value, executable numeric price, fixed decimal transport string, increment, decimal precision, and metadata provenance remain available in the same resolution receipt. A missing or unusable venue rule returns an explicit unavailable result; it never substitutes a market order or a default precision.
+
+Owned production files:
+
+- `core/OrderRouter.js`: `resolveLimitPrice({ symbol, side, requestedLimitPrice, brokerId })`, decimal coefficient arithmetic, and executable-rule recheck at Alpaca's $1 boundary.
+- `brokers/AlpacaAdapter.js`: exposes the documented US equity increment from the adapter that already declares `getAssetType() === 'stocks'`.
+- `brokers/KrakenIBrokerAdapter.js`: exposes `tick_size` and `pair_decimals` from the existing transport's loaded, pair-specific `assetPairs` map.
+
+The actual runtime route is `run-empire-v2.js` → `brokers/BrokerFactory.js` → the files named in `brokers/BrokerRegistry.js`. Kraken's registered owner is `brokers/KrakenIBrokerAdapter.js`, which uses `kraken_adapter_simple.js`. The older `core/KrakenAdapterV2.js` is not the registered owner and was not edited. The existing `kraken_adapter_simple.js:130-174` loads the provider AssetPairs response during connection; no new fetch, wrapper, constructor, registry fallback, or settings value was introduced.
+
+The inactive generic `foundation/Instrument.js` defaults (`priceIncrement` 0.01 and `pricePrecision` 2) and the display decimals in `core/AssetRegistry.js` are not used as venue price truth. AssetRegistry supplies only the existing symbol-to-Kraken-pair identity for the metadata lookup.
+
+Provider constraints were checked against primary documentation during this task. [Alpaca's order documentation](https://docs.alpaca.markets/us/docs/orders-at-alpaca#sub-penny-increments-for-limit-orders) permits two decimals for US equity limits at or above $1 and four below $1. [Kraken's AssetPairs reference](https://docs.kraken.com/api-reference/market-data/get-tradable-asset-pairs) publishes per-pair `tick_size` and `pair_decimals`; [Kraken's price-precision guidance](https://support.kraken.com/articles/4521313131540-price-decimal-precision) states that excessive price decimals reject the order and directs clients to AssetPairs for current values. These are venue constraints, not calibrated strategy thresholds.
+
+The API returns an available receipt with `requestedLimitPrice`, numeric `limitPrice`, fixed-point `limitPriceText`, `priceIncrement`, `priceDecimals`, `metadataSource`, `metadataSymbol`, broker, symbol and side. The executor integration, owned by the parent, calls it before quantity calculation, retains `limitPriceResolution`, uses the numeric price for sizing and simulation, and passes `limitPriceResolution.limitPriceText` to the existing broker submission. Existing Alpaca and Kraken serializers already preserve a string; neither transport was changed to round independently after sizing. This matters for tiny crypto prices: a numeric `1e-7` must not be silently serialized in place of its planned decimal representation.
+
+The arithmetic uses integer decimal coefficients rather than multiplying binary floating-point values by a precision factor. Already valid decimal prices therefore remain at the same tick. The executable result must be representable in the application's numeric price model, or it returns unavailable rather than supplying different numeric and transport prices. Alpaca's rules are checked again at the executable price, so a sell requested just below $1 that resolves to $1 reports the correct rule and sends a valid representation.
+
+Fourth Shape application: the original invalid price producer is corrected before sizing, reservation, persistence or submission. There are no new throws, catch-and-warn paths, runtime recovery controls, or blanket trading halts. Unknown/malformed external venue metadata and a requested buy below the venue's smallest positive increment produce an explicit unsubmitted-entry result for the parent's existing ORDER_BLOCKED path. No position is created by this resolver, and no existing position or order is modified by it.
+
+Verification command (parent-coordinated serial helper):
+
+```text
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/fixtures/venue-limit-price.cjs -- node ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/fixtures/venue-limit-price.cjs
+```
+
+Verification status: **passed, exit 0**, on 2026-12-16 after the parent granted the serial helper slot. The helper reported its disposable source snapshot and excluded host runtime, credentials and network. `git diff --check` passed for the three owned files. The fixture uses the actual whole source modules and methods for resolution, metadata lookup, order routing, Kraken order validation and both broker request builders. Dependencies for credentials/configuration and HTTP are explicit doubles. All 66 side-bound checks passed, with 27 explicit resolution/unavailable receipts and five captured broker request bodies. Full output is in `probe.log`; the extracted structured result is `result.json`. This proves source behavior against synthetic metadata and captured requests, not real broker acceptance or a full runner.
+
+The captured Alpaca payloads contain limit prices `100.00` for a requested buy maximum of `100.005` and `100.01` for the corresponding sell minimum. Kraken payloads contain `100.0` and `100.1` for a requested `100.05`, and `0.00000013` for a tiny SHIB sell requested at `0.000000123`; none changes to market type. The $1 crossing resolves an Alpaca sell requested at `0.999999` to `1.00` and reports the executable price's two-decimal rule. Already valid `1.01` prices remain unchanged. Non-power-of-ten and integer tick fixtures pass. Seven missing/malformed rule combinations and an unloaded pair map return unavailable; a buy below the smallest positive venue increment also returns unavailable. Actual network calls: zero.
+
+The file-only crypto replay boundary remains explicit: the runner can skip connecting Kraken, so its existing `assetPairs` map can be empty. Such a limit cannot be assigned provider precision from this data source and is returned unavailable. No network fetch was added to replay, and no static precision was fabricated. A future authorized replay metadata source must carry the venue rules with provenance. Live/paper connection uses the existing connection-loaded metadata snapshot; this change does not add continuous metadata refresh or claim a historical snapshot was valid on another trading date.
+
+Source hashes and owned paths are in `source-manifest.json`; the scoped production diff is `owned-change.patch`. No PM2, runtime activation, broker account operation, operator state or journal mutation, recovery-hold clearing, settings/fee/strategy-policy change, index, staging, commit, or paid review was performed by this subagent. Independent review and parent integration verification remain required before delivery, and delivery remains separate from activation.
+
+
+Delivery archive note: complete large source pins and logs are retained losslessly as `.gz` files. Original names, sizes and SHA256 values in this report describe the decompressed bytes. Before reproducing a historical command, decompress its named JSON fixture back to that original path; the isolation launcher itself does not accept `.gz` fixture arguments. The parent entry packet records the archive manifest.

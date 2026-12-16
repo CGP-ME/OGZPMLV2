@@ -414,6 +414,7 @@ class BacktestRunner {
       const exhaustedSymbols = new Set();
       const windowEndPositions = [];
       const closeExhaustedSymbol = async (closingSymbol, mark) => {
+        await this.ctx.reconcileBrokerOrders({ symbol: closingSymbol, cancelEntry: true });
         for (const trade of stateManager.getTradesBySymbol(closingSymbol)) {
           const tradeId = trade.orderId || trade.id;
           const tradeDirection = this._activeTradeDirectionForWindowEnd(trade);

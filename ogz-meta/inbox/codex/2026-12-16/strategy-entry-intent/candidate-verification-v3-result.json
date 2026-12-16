@@ -1,0 +1,134 @@
+{
+  "observedAt": "2026-12-16T10:47:34.903090+00:00",
+  "tree": "f607a941a3ed24dd430dc7da8db1317e1fe02f3c",
+  "exitCode": 0,
+  "log": "candidate-verification-v3-source.log.gz",
+  "logSha256": "c9fd12dd1505f695084eed6eb7b702c4e267f763442eaa917cf1220922aadb36",
+  "receipts": {
+    "ENTRY_INTENT_RECEIPT": {
+      "phase": "after",
+      "source": {
+        "core/StrategyOrchestrator.js": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+        "core/OrderExecutor.js": "ecdaad58cfae558914c32e24a7d3caab79f90d8b0f8902c1eaf49b52950bb4e2",
+        "modules/OpeningRangeBreakout.js": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+      },
+      "observations": [
+        {
+          "direction": "bullish",
+          "producer": {
+            "type": "LIMIT",
+            "price": 102
+          },
+          "selected": {
+            "orderTypeHint": "LIMIT",
+            "limitPrice": 102
+          },
+          "plan": {
+            "orderType": "limit",
+            "limitPrice": 102
+          },
+          "submitted": {
+            "type": "limit",
+            "price": "102.00"
+          },
+          "openPositions": 0
+        },
+        {
+          "direction": "bearish",
+          "producer": {
+            "type": "LIMIT",
+            "price": 101
+          },
+          "selected": {
+            "orderTypeHint": "LIMIT",
+            "limitPrice": 101
+          },
+          "plan": {
+            "orderType": "limit",
+            "limitPrice": 101
+          },
+          "submitted": {
+            "type": "limit",
+            "price": "101.00"
+          },
+          "openPositions": 0
+        }
+      ],
+      "limits": [
+        "Synthetic candles and candidate scheduling; actual ORB level producer, selector, planner and submission.",
+        "Recording router test double. No real order, paper fill, pending lifecycle or full strategy replay established."
+      ]
+    },
+    "LIMIT_LIFECYCLE_RECEIPT": {
+      "source": {
+        "core/OrderExecutor.js": "ecdaad58cfae558914c32e24a7d3caab79f90d8b0f8902c1eaf49b52950bb4e2",
+        "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+        "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+      },
+      "observations": [
+        {
+          "action": "BUY",
+          "acceptedPending": true,
+          "reservedCapital": 200,
+          "fillPrice": 100,
+          "fillTime": 1797433500000,
+          "shares": 2,
+          "strategy": "OpeningRangeBreakout",
+          "repeatedObservationDidNotDuplicate": true,
+          "reloadPreservedOrder": true
+        },
+        {
+          "action": "SELL_SHORT",
+          "acceptedPending": true,
+          "reservedCapital": 200,
+          "fillPrice": 100,
+          "fillTime": 1797433500000,
+          "shares": 2,
+          "strategy": "OpeningRangeBreakout",
+          "repeatedObservationDidNotDuplicate": true,
+          "reloadPreservedOrder": true
+        }
+      ],
+      "cancellationReleasedReservation": true,
+      "marketableLimitReceivedPriceImprovement": true,
+      "brokerCalls": 0,
+      "limits": [
+        "Synthetic native OHLC. Bar-based simulation is not exchange queue or intrabar fill evidence.",
+        "Actual executor, state, policy and journal methods; no full running bot activation."
+      ]
+    },
+    "ENTRY_WORKER_RECEIPT": {
+      "tree": "f607a941a3ed24dd430dc7da8db1317e1fe02f3c",
+      "sources": {
+        "core/OrderExecutor.js": "ecdaad58cfae558914c32e24a7d3caab79f90d8b0f8902c1eaf49b52950bb4e2"
+      },
+      "assertions": "passed",
+      "receipts": [
+        {
+          "case": "serial_touch_control",
+          "fillQuantity": 2,
+          "fillNotional": 200,
+          "settled": true
+        },
+        {
+          "case": "touch_and_following_candle_queue_behind_timer",
+          "accountingCalls": 1,
+          "settled": true,
+          "appliedQuantity": 2,
+          "appliedNotional": 200,
+          "remainingWorkers": 0
+        },
+        {
+          "case": "cancel_while_timer_active",
+          "status": "canceled",
+          "settled": true,
+          "accountingCalls": 0
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Actual production owners with explicitly synthetic ports/data; not live runtime acceptance.",
+    "Lifetime-specific 23-case clean candidate proof and independent review remain separate."
+  ]
+}

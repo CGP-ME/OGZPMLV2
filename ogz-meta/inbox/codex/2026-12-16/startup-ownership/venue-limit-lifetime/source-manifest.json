@@ -1,0 +1,97 @@
+{
+  "recordedAtUtc": "2026-12-16T10:37:27.295676+00:00",
+  "branch": "codex/archive-legacy-env",
+  "headAtReceipt": "e8dcbcc4d29a1f9f61c4d8fac99b3a31e8cd9d8c",
+  "baselineCandidateTree": "d117d97fb5f3d023251740abb2f558129187aa1e",
+  "baselineExecutorSha256": "8995a21a7330f35caf8023abf09f9e78756907a874f0de97139bef1b9124e5f3",
+  "calendarCorrectionCandidateTree": "a3ad6c7a7db3241ae200217753c3134948a56642",
+  "firstRun": {
+    "exitCode": 1,
+    "sourceManifest": "first-failure-manifest.json",
+    "completedCasesBeforeFailure": 10
+  },
+  "finalRun": {
+    "exitCode": 0,
+    "assertions": "passed",
+    "cases": 23,
+    "actualNetworkCalls": 0,
+    "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/source-pin.json --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/venue-limit-lifetime.cjs -- node ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/venue-limit-lifetime.cjs"
+  },
+  "testedSources": {
+    "core/OrderExecutor.js": "3d92a665a2500ae3eb978c2dc436f5e2ead6db43b324e78a267af398f94e76f9",
+    "brokers/AlpacaAdapter.js": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+    "brokers/KrakenIBrokerAdapter.js": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "foundation/MarketCalendar.js": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+  },
+  "workingBeforeOwnedDeltaSha256": {
+    "core/OrderExecutor.js": "a54c3ad3a96fc3ea57fda3ab31a580d2c52026b53e31e3ffd049c922cef75f67",
+    "brokers/AlpacaAdapter.js": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0",
+    "brokers/KrakenIBrokerAdapter.js": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f"
+  },
+  "baselineVersusTestedSource": {
+    "core/OrderExecutor.js": {
+      "baselineCandidateSha256": "8995a21a7330f35caf8023abf09f9e78756907a874f0de97139bef1b9124e5f3",
+      "testedWorkingSha256": "3d92a665a2500ae3eb978c2dc436f5e2ead6db43b324e78a267af398f94e76f9"
+    },
+    "core/StateManager.js": {
+      "baselineCandidateSha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "testedWorkingSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7"
+    },
+    "foundation/MarketCalendar.js": {
+      "baselineCandidateSha256": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+      "testedWorkingSha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c"
+    }
+  },
+  "artifacts": {
+    "fixtures/source-pin.json": {
+      "sha256": "185e4ab4d2409326f2f0db8d21e2a8964673963b4257f98c9940e1382a51c039",
+      "bytes": 656035
+    },
+    "fixtures/venue-limit-lifetime.cjs": {
+      "sha256": "e64af0e52d535146f4d15f896f8b591be1d2878f45fed7227e6d575be3f4fda8",
+      "bytes": 18818
+    },
+    "owned-change.patch": {
+      "sha256": "12e58f08fa969aa98b3e7eb0dc67afd99d4cde18ab21b697da249302190de687",
+      "bytes": 10285
+    },
+    "probe.log": {
+      "sha256": "0305f36fbba6ed5732657424fb90cab780f5519c74e6ece79774b36d2cef55df",
+      "bytes": 58649
+    },
+    "result.json": {
+      "sha256": "66a051cf3e8fd1db73a8c3601d0b03ff36727080b8b4c5139137347e450d9132",
+      "bytes": 54455
+    },
+    "calendar-diagnostic.json": {
+      "sha256": "353a9e9e6359b43946bbe6c517e66081a91caf34116659c3e0697094ae2c7711",
+      "bytes": 786
+    },
+    "first-failure-manifest.json": {
+      "sha256": "20d5ad2dc9f14c866e832c1c8b3dcd8460265d70ab45485a7de00421c5dbdb53",
+      "bytes": 2171
+    },
+    "probe-first-failure.log": {
+      "sha256": "18be6ed35d7b3d58c69fba7f31c88c5dbc49d89c9ac040210690b81c80965500",
+      "bytes": 12914
+    },
+    "fixtures/venue-limit-lifetime-first.cjs": {
+      "sha256": "c2a6bf43cf870cee4ab8a4326e1b69195f5fd04ae31cf92d250e879e55e3049d",
+      "bytes": 17982
+    }
+  },
+  "qualifications": [
+    "Working Executor and StateManager include inherited changes beyond baseline candidate; fixed two-unit plans do not certify sizing.",
+    "Parent Calendar correction is required by the observed Black Friday case and was included by exact hash; its independent review and commit belong to parent.",
+    "Actual owners use disposable state and synthetic OHLC/provider responses; no operator environment, state, credentials or network.",
+    "No native market-exit code changed. No source deployment, PM2 action, broker request or operational recovery performed.",
+    "Final atomic candidate review, shared records and delivery belong to parent."
+  ]
+}

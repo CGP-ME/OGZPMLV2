@@ -1,0 +1,174 @@
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -14,6 +14,7 @@
+ const { randomUUID } = require('crypto');
+ const { getInstance: getStateManager } = require('./StateManager');
+ const ConfigLoader = require('../foundation/ConfigLoader');
++const { getInstance: getMarketCalendar } = require('../foundation/MarketCalendar');
+ const exitContractManager = require('./ExitContractManager');
+ const { getBrokerInfo } = require('../brokers/BrokerRegistry');
+ // Phase 4 REWRITE: FeatureFlagManager removed - AGGRESSIVE_LEARNING_MODE deleted
+@@ -82,6 +83,8 @@
+       feeModel: { ...FeeModel.fromTradingConfig() },
+       createdAtMs: Date.now(), status: 'submitted', settled: false,
+       appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
++      ...(plan.orderType === 'limit'
++        ? { lifetime: JSON.parse(JSON.stringify(plan.limitPriceResolution.orderLifetime)) } : {}),
+     };
+     const saved = await stateManager.saveBrokerOrder(order);
+     if (!saved.success) {
+@@ -99,6 +102,7 @@
+           price: plan.orderType === 'limit' ? plan.limitPriceResolution.limitPriceText : null,
+           traceId: context.traceId, signalId: context.signalId, decisionId: decision.decisionId,
+           options: { clientOrderId, brokerId: order.brokerId, accountId: order.accountId,
++            ...(order.lifetime ? { timeInForce: order.lifetime.timeInForce } : {}),
+             signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),
+             sizeUsd: plan.sizeUsd, quantityUnit: plan.quantityUnit },
+         });
+@@ -230,12 +234,48 @@
+   async _submitSimulatedLimit(context, plan) {
+     const clientOrderId = randomUUID();
+     const createdAtMs = this.ctx.backtestMode ? context.replayTimestamp : Date.now();
++    const rules = plan.limitPriceResolution?.orderLifetime;
++    let lifetime = rules ? { ...rules } : null;
++    let lifetimeIssue = !rules ? 'simulated_limit_lifetime_unavailable'
++      : !((rules.timeInForce === 'day' && rules.sessionPolicy === 'regular' && rules.extendedHours === false)
++        || (rules.timeInForce === 'GTC' && rules.sessionPolicy === 'continuous'))
++        ? 'simulated_limit_lifetime_unsupported' : null;
++    if (!Number.isFinite(createdAtMs)) lifetimeIssue = 'simulated_limit_creation_time_unavailable';
++    if (!lifetimeIssue && rules.timeInForce === 'day') {
++      const calendar = getMarketCalendar();
++      const submitted = calendar.getNYTimeParts(new Date(createdAtMs));
++      const [year, month, day] = submitted.date.split('-').map(Number);
++      let session = null;
++      for (let offset = 0; offset < calendar.maxOpenSearchDays; offset++) {
++        // Noon UTC identifies a New York civil date, not an execution deadline.
++        // Calendar remains the owner of holidays, regular hours and early closes.
++        const candidate = new Date(Date.UTC(year, month - 1, day + offset, 12));
++        const parts = calendar.getNYTimeParts(candidate);
++        const phase = calendar.getMarketPhase(candidate);
++        if (calendar.isWeekend(candidate) || calendar.checkHoliday(candidate).isHoliday
++            || (offset === 0 && submitted.minuteOfDay >= phase.rthCloseMinute)) continue;
++        session = { sessionDate: parts.date, timeZone: calendar.timezone,
++          regularOpenMinute: calendar.sessions.regular.start, regularCloseMinute: phase.rthCloseMinute,
++          calendarSource: 'foundation/MarketCalendar' };
++        break;
++      }
++      if (session) lifetime = { ...lifetime, ...session };
++      else lifetimeIssue = 'simulated_limit_session_unavailable';
++    }
++    if (lifetimeIssue) {
++      emitTrace(this.ctx, 'ORDER_BLOCKED', { ...context.executionScope, symbol: context.symbol,
++        traceId: context.traceId, signalId: context.signalId, decisionId: context.decision.decisionId,
++        reason: lifetimeIssue, orderType: 'limit', orderLifetime: lifetime, orderSubmitted: false });
++      return { success: false, reason: lifetimeIssue, orderLifetime: lifetime,
++        orderAccepted: false, stateMutationSucceeded: false };
++    }
+     const order = {
+       clientOrderId, orderId: `SIM_${clientOrderId}`, symbol: context.symbol, side: plan.side,
+       brokerId: context.executionScope.brokerId, accountId: context.executionScope.accountId,
+       requestedQuantity: plan.orderQuantity, quantityUnit: plan.quantityUnit,
+       context: JSON.parse(JSON.stringify(context)), feeModel: { ...FeeModel.fromTradingConfig() },
+       createdAtMs, status: 'accepted', settled: false, simulated: true,
++      lifetime,
+       appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
+     };
+     const saved = await stateManager.saveBrokerOrder(order);
+@@ -243,7 +283,7 @@
+       orderAccepted: false, stateMutationSucceeded: false };
+     emitTrace(this.ctx, 'SIMULATED_LIMIT_ACCEPTED', { symbol: order.symbol, clientOrderId,
+       orderId: order.orderId, limitPrice: plan.limitPrice, quantity: plan.orderQuantity,
+-      createdAtMs, fillModel: 'subsequent_native_candle', simulated: true });
++      createdAtMs, lifetime, fillModel: 'subsequent_native_candle', simulated: true });
+     const work = this._reconcileBrokerExecution(clientOrderId, {
+       submissionMark: { price: context.price, eventTimeMs: createdAtMs },
+     });
+@@ -264,14 +304,34 @@
+       eventTimeMs: order.createdAtMs, observedAtMs: Date.now(),
+       evidenceSource: 'simulated_limit_order', simulated: true };
+     if (evidence.terminal) return evidence;
++    const lifetime = order.lifetime;
++    const continuous = lifetime?.timeInForce === 'GTC' && lifetime.sessionPolicy === 'continuous';
++    const dayOrder = lifetime?.timeInForce === 'day' && lifetime.sessionPolicy === 'regular'
++      && typeof lifetime.sessionDate === 'string' && Number.isFinite(lifetime.regularOpenMinute)
++      && Number.isFinite(lifetime.regularCloseMinute);
++    if (!continuous && !dayOrder) {
++      return { available: false, reason: 'simulated_limit_lifetime_unavailable', orderLifetime: lifetime || null };
++    }
++    const calendar = dayOrder ? getMarketCalendar() : null;
++    if (dayOrder && calendar.timezone !== lifetime.timeZone) {
++      return { available: false, reason: 'simulated_limit_calendar_scope_changed', orderLifetime: lifetime };
++    }
++    const inSession = (timestamp) => {
++      if (continuous) return true;
++      const parts = calendar.getNYTimeParts(new Date(timestamp));
++      return parts.date === lifetime.sessionDate && parts.minuteOfDay >= lifetime.regularOpenMinute
++        && parts.minuteOfDay < lifetime.regularCloseMinute;
++    };
+     const limitPrice = order.context.entryPlan.limitPrice;
+     let fillPrice = null;
+-    if (submissionMark && (order.side === 'buy' ? submissionMark.price <= limitPrice : submissionMark.price >= limitPrice)) {
++    if (submissionMark && inSession(submissionMark.eventTimeMs)
++        && (order.side === 'buy' ? submissionMark.price <= limitPrice : submissionMark.price >= limitPrice)) {
+       fillPrice = submissionMark.price;
+       evidence.eventTimeMs = submissionMark.eventTimeMs;
+       evidence.evidenceSource = 'simulated_marketable_limit';
+     } else if (candle && candle.symbol === order.symbol && candle.brokerId === order.brokerId
+-        && candle.t >= order.createdAtMs && candle.etime > candle.t) {
++        && candle.t >= order.createdAtMs && candle.etime > candle.t
++        && inSession(candle.t) && inSession(candle.etime - 1)) {
+       // Never use a bar that began before submission: its range contains prices
+       // that were already in the past when the strategy placed this order.
+       const touched = order.side === 'buy' ? candle.l <= limitPrice : candle.h >= limitPrice;
+@@ -285,6 +345,18 @@
+     }
+     if (fillPrice !== null) Object.assign(evidence, { status: 'filled', terminal: true,
+       filledAmount: order.requestedQuantity, filledNotional: order.requestedQuantity * fillPrice });
++    else if (dayOrder && candle && candle.symbol === order.symbol && candle.brokerId === order.brokerId
++        && candle.etime > candle.t && candle.etime >= order.createdAtMs) {
++      const observed = calendar.getNYTimeParts(new Date(candle.etime));
++      if (observed.date > lifetime.sessionDate
++          || (observed.date === lifetime.sessionDate && observed.minuteOfDay >= lifetime.regularCloseMinute)) {
++        // Evaluate the final eligible bar first. Wall-clock polling cannot retire
++        // the order ahead of delayed closing-bar evidence; missing data retains
++        // the reservation until the existing candle reconciliation can settle it.
++        Object.assign(evidence, { status: 'expired', terminal: true, eventTimeMs: candle.etime,
++          evidenceSource: 'simulated_limit_day_expiry', orderLifetime: lifetime });
++      }
++    }
+     return evidence;
+   }
+ 
+--- a/brokers/AlpacaAdapter.js
++++ b/brokers/AlpacaAdapter.js
+@@ -1024,6 +1024,13 @@
+             priceDecimals: requestedPrice >= 1 ? 2 : 4,
+             metadataSource: 'alpaca:us_equity_limit_price_rule',
+             metadataSymbol: this.toBrokerSymbol(symbol),
++            orderLifetime: {
++                timeInForce: ConfigLoader.getInternalsFileValue('broker.alpacaOrder.timeInForce'),
++                sessionPolicy: 'regular',
++                extendedHours: false,
++                source: 'config/internals.json:broker.alpacaOrder.timeInForce',
++                wireBehavior: 'explicit_time_in_force;extended_hours_omitted',
++            },
+         };
+     }
+ 
+--- a/brokers/KrakenIBrokerAdapter.js
++++ b/brokers/KrakenIBrokerAdapter.js
+@@ -534,7 +534,13 @@
+       return { available: false, reason: 'kraken_pair_price_rules_invalid', ...metadata };
+     }
+     return { available: true, priceIncrement: pair.tick_size,
+-      priceDecimals: pair.pair_decimals, ...metadata };
++      priceDecimals: pair.pair_decimals, ...metadata,
++      // The existing AddOrder transport omits timeinforce. Kraken documents GTC
++      // as that wire contract's default; it has no equity-session expiry.
++      orderLifetime: { timeInForce: 'GTC', sessionPolicy: 'continuous',
++        source: 'kraken:POST /0/private/AddOrder timeinforce default',
++        wireBehavior: 'timeinforce_omitted_default_GTC' },
++    };
+   }
+ 
+   getFees() {

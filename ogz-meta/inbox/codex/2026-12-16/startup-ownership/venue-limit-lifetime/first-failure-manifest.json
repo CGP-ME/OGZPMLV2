@@ -1,0 +1,34 @@
+{
+  "recordedAtUtc": "2026-12-16T10:34:44.278003+00:00",
+  "exitCode": 1,
+  "reason": "Case 11 holiday_then_half_day: current MarketCalendar supplied 960 for 2026-11-27, expected authoritative half-day 780.",
+  "completedCaseCountBeforeFailure": 10,
+  "observationLimit": "Original fixture emits full structured observations only on success. Its first ten case assertions completed; raw logs retained. No original structured case result was emitted.",
+  "sources": {
+    "core/OrderExecutor.js": "3d92a665a2500ae3eb978c2dc436f5e2ead6db43b324e78a267af398f94e76f9",
+    "brokers/AlpacaAdapter.js": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+    "brokers/KrakenIBrokerAdapter.js": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "foundation/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+  },
+  "baselineTree": "d117d97fb5f3d023251740abb2f558129187aa1e",
+  "fixtureSha256": "c2a6bf43cf870cee4ab8a4326e1b69195f5fd04ae31cf92d250e879e55e3049d",
+  "logSha256": "18be6ed35d7b3d58c69fba7f31c88c5dbc49d89c9ac040210690b81c80965500",
+  "calendarConfiguration": {
+    "timezone": "America/New_York",
+    "premarketStartMinute": 240,
+    "regularStartMinute": 570,
+    "regularEndMinute": 960,
+    "afterhoursEndMinute": 1200,
+    "halfDayCloseMinute": 780,
+    "maxOpenSearchDays": 10
+  },
+  "isolationTimeZone": "America/New_York",
+  "primaryCalendarSource": "https://www.nyse.com/trade/hours-calendars"
+}

@@ -1396,6 +1396,7 @@ class OGZPrimeV14Bot {
       // ConfigLoader injection - mode flags
       backtestFast: resolvedConfig.config.backtest.fast,
       backtestMode: resolvedConfig.config.mode.backtest,
+      paperTrading: resolvedConfig.config.mode.paperTrading,
       testMode: resolvedConfig.config.mode.testMode,
       // HIGH-16: execution.candleTimeframe threaded into ctx for orchestrator validation
       candleTimeframe: this.candleTimeframe,
@@ -3265,15 +3266,6 @@ class OGZPrimeV14Bot {
       throw new Error(`runTradingCycle requires canonical symbol; got ${JSON.stringify(symbol)}`);
     }
     const cycleTraceId = traceId || createTraceId('candle');
-    const sessionEntryBlock = this._sessionRouterEntryBlock(analysisSymbol, cycleTraceId, 'ANALYZE_ENTRY');
-    if (sessionEntryBlock.blocked) {
-      return {
-        success: false,
-        reason: 'session_router_failed_safe_entry_block',
-        detail: sessionEntryBlock.reason,
-        symbol: analysisSymbol
-      };
-    }
     emitTrace(this, 'TRADING_CYCLE_TRIGGER', {
       traceId: cycleTraceId,
       symbol: analysisSymbol,
@@ -3599,6 +3591,7 @@ class OGZPrimeV14Bot {
     this.backtestRunner.ctx.captureDecisionInput = this.tradingLoop.captureDecisionInput.bind(this.tradingLoop);
     this.backtestRunner.ctx.runTradingCycle = this.runTradingCycle.bind(this);
     this.backtestRunner.ctx.checkExitsOnly = this.tradingLoop.checkExitsOnly.bind(this.tradingLoop);
+    this.backtestRunner.ctx.reconcileBrokerOrders = this.orderExecutor.reconcileBrokerOrders.bind(this.orderExecutor);
     const result = await this._trackRuntimeOperation(
       'backtest_run',
       () => this.backtestRunner.loadHistoricalDataAndBacktest()

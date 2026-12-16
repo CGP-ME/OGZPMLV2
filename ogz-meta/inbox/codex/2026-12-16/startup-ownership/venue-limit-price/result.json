@@ -1,0 +1,427 @@
+{
+  "assertions": "passed",
+  "sources": {
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "brokers/AlpacaAdapter.js": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+    "brokers/KrakenIBrokerAdapter.js": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f"
+  },
+  "boundChecks": 66,
+  "receipts": [
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 100.005,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 100,
+      "limitPriceText": "100.00"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "requestedLimitPrice": 100.005,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 100.01,
+      "limitPriceText": "100.01"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 1.01,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 1.01,
+      "limitPriceText": "1.01"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "requestedLimitPrice": 1.01,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 1.01,
+      "limitPriceText": "1.01"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 0.123456,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.0001",
+      "priceDecimals": 4,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 0.1234,
+      "limitPriceText": "0.1234"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "requestedLimitPrice": 0.123456,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.0001",
+      "priceDecimals": 4,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 0.1235,
+      "limitPriceText": "0.1235"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "requestedLimitPrice": 0.999999,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 1,
+      "limitPriceText": "1.00"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 1.000001,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.01",
+      "priceDecimals": 2,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 1,
+      "limitPriceText": "1.00"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 0.999999,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.0001",
+      "priceDecimals": 4,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 0.9999,
+      "limitPriceText": "0.9999"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "requestedLimitPrice": 1e-08,
+      "brokerId": "alpaca",
+      "available": true,
+      "priceIncrement": "0.0001",
+      "priceDecimals": 4,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "limitPrice": 0.0001,
+      "limitPriceText": "0.0001"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "buy",
+      "requestedLimitPrice": 1e-08,
+      "brokerId": "alpaca",
+      "available": false,
+      "priceIncrement": "0.0001",
+      "priceDecimals": 4,
+      "metadataSource": "alpaca:us_equity_limit_price_rule",
+      "metadataSymbol": "TSLA",
+      "reason": "limit_price_below_venue_increment"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "buy",
+      "requestedLimitPrice": 100.05,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.1",
+      "priceDecimals": 1,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 100,
+      "limitPriceText": "100.0"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "sell",
+      "requestedLimitPrice": 100.05,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.1",
+      "priceDecimals": 1,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 100.1,
+      "limitPriceText": "100.1"
+    },
+    {
+      "symbol": "SHIB-USD",
+      "side": "sell",
+      "requestedLimitPrice": 1.23e-07,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.00000001",
+      "priceDecimals": 8,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "SHIBUSD",
+      "limitPrice": 1.3e-07,
+      "limitPriceText": "0.00000013"
+    },
+    {
+      "symbol": "SHIB-USD",
+      "side": "buy",
+      "requestedLimitPrice": 1.23e-07,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.00000001",
+      "priceDecimals": 8,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "SHIBUSD",
+      "limitPrice": 1.2e-07,
+      "limitPriceText": "0.00000012"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "buy",
+      "requestedLimitPrice": 100.13,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.25",
+      "priceDecimals": 2,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 100,
+      "limitPriceText": "100.00"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "sell",
+      "requestedLimitPrice": 100.13,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "0.25",
+      "priceDecimals": 2,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 100.25,
+      "limitPriceText": "100.25"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "buy",
+      "requestedLimitPrice": 101,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "5",
+      "priceDecimals": 0,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 100,
+      "limitPriceText": "100"
+    },
+    {
+      "symbol": "BTC-USD",
+      "side": "sell",
+      "requestedLimitPrice": 101,
+      "brokerId": "kraken",
+      "available": true,
+      "priceIncrement": "5",
+      "priceDecimals": 0,
+      "metadataSource": "kraken:GET /0/public/AssetPairs",
+      "metadataSymbol": "XXBTZUSD",
+      "limitPrice": 105,
+      "limitPriceText": "105"
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_price_rules_invalid",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    },
+    {
+      "case": "invalid_venue_rules",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "priceIncrement": "0.25",
+        "priceDecimals": 1,
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD",
+        "reason": "limit_price_rules_invalid"
+      }
+    },
+    {
+      "case": "unloaded_replay_metadata",
+      "result": {
+        "symbol": "BTC-USD",
+        "side": "buy",
+        "requestedLimitPrice": 100.05,
+        "brokerId": "kraken",
+        "available": false,
+        "reason": "kraken_pair_metadata_unavailable",
+        "metadataSource": "kraken:GET /0/public/AssetPairs",
+        "metadataSymbol": "XXBTZUSD"
+      }
+    }
+  ],
+  "requests": [
+    {
+      "broker": "alpaca",
+      "body": {
+        "symbol": "TSLA",
+        "qty": "2",
+        "side": "buy",
+        "type": "limit",
+        "time_in_force": "day",
+        "client_order_id": "fixture-order",
+        "limit_price": "100.00"
+      }
+    },
+    {
+      "broker": "alpaca",
+      "body": {
+        "symbol": "TSLA",
+        "qty": "2",
+        "side": "sell",
+        "type": "limit",
+        "time_in_force": "day",
+        "client_order_id": "fixture-order",
+        "limit_price": "100.01"
+      }
+    },
+    {
+      "broker": "kraken",
+      "endpoint": "/0/private/AddOrder",
+      "body": {
+        "pair": "XXBTZUSD",
+        "type": "buy",
+        "ordertype": "limit",
+        "volume": "0.1",
+        "cl_ord_id": "fixture-order",
+        "price": "100.0"
+      }
+    },
+    {
+      "broker": "kraken",
+      "endpoint": "/0/private/AddOrder",
+      "body": {
+        "pair": "XXBTZUSD",
+        "type": "sell",
+        "ordertype": "limit",
+        "volume": "0.1",
+        "cl_ord_id": "fixture-order",
+        "price": "100.1"
+      }
+    },
+    {
+      "broker": "kraken",
+      "endpoint": "/0/private/AddOrder",
+      "body": {
+        "pair": "SHIBUSD",
+        "type": "sell",
+        "ordertype": "limit",
+        "volume": "10",
+        "cl_ord_id": "fixture-order",
+        "price": "0.00000013"
+      }
+    }
+  ],
+  "actualNetworkCalls": 0
+}

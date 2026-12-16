@@ -1,0 +1,38 @@
+{
+  "environmentTimeZone": "America/New_York",
+  "options": {
+    "timezone": "America/New_York",
+    "premarketStartMinute": 240,
+    "regularStartMinute": 570,
+    "regularEndMinute": 960,
+    "afterhoursEndMinute": 1200,
+    "halfDayCloseMinute": 780,
+    "maxOpenSearchDays": 10
+  },
+  "holidays": [
+    {
+      "date": "2026-11-26",
+      "name": "Thanksgiving Day",
+      "halfDay": false
+    },
+    {
+      "date": "2026-11-27",
+      "name": "Black Friday",
+      "halfDay": true
+    }
+  ],
+  "november27": {
+    "holiday": {
+      "isHoliday": false,
+      "name": "Black Friday",
+      "halfDay": true
+    },
+    "phase": {
+      "phase": "pre",
+      "isRTH": false,
+      "isOpen": true,
+      "nextTransition": "RTH opens 09:30 ET",
+      "rthCloseMinute": 780
+    }
+  }
+}

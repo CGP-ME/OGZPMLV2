@@ -1,0 +1,93 @@
+{
+  "tree": "bb0f0418bb33e2db5ca38ea0690a61e3dbbbedd9",
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "expandedBytes": 1992621,
+  "compressedBytes": 386834,
+  "expandedSha256": "abac3ec7121dfa9bd2af64a5b662ed69f2b7d21280238c1b7ab28f78716869c1",
+  "files": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7"
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0"
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+    }
+  ]
+}

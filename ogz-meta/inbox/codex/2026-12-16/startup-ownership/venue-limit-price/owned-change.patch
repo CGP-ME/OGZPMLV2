@@ -1,0 +1,144 @@
+diff --git a/brokers/AlpacaAdapter.js b/brokers/AlpacaAdapter.js
+index cee6df91..72bbedc3 100644
+--- a/brokers/AlpacaAdapter.js
++++ b/brokers/AlpacaAdapter.js
+@@ -1014,6 +1014,19 @@ class AlpacaAdapter extends IBrokerAdapter {
+         return 1;
+     }
+ 
++    getLimitPriceRules(symbol, requestedPrice) {
++        // This adapter routes US equities. Alpaca's documented equity limit
++        // increments differ above/below $1; crypto rules are not interchangeable.
++        // https://docs.alpaca.markets/us/docs/orders-at-alpaca#sub-penny-increments-for-limit-orders
++        return {
++            available: true,
++            priceIncrement: requestedPrice >= 1 ? '0.01' : '0.0001',
++            priceDecimals: requestedPrice >= 1 ? 2 : 4,
++            metadataSource: 'alpaca:us_equity_limit_price_rule',
++            metadataSymbol: this.toBrokerSymbol(symbol),
++        };
++    }
++
+     getFees() {
+         // Alpaca is commission-free for US equities
+         return { maker: 0, taker: 0 };
+diff --git a/brokers/KrakenIBrokerAdapter.js b/brokers/KrakenIBrokerAdapter.js
+index d03ef6f2..44578c13 100644
+--- a/brokers/KrakenIBrokerAdapter.js
++++ b/brokers/KrakenIBrokerAdapter.js
+@@ -519,6 +519,24 @@ class KrakenIBrokerAdapter extends IBrokerAdapter {
+     return minimums[symbol] || minimums.default;
+   }
+ 
++  getLimitPriceRules(symbol) {
++    const canonical = normalizeAssetSymbol(symbol);
++    const config = canonical ? ASSET_REGISTRY[canonical] : null;
++    const metadataSymbol = config?.broker === 'kraken' ? config.krakenRest : null;
++    // connect() already loads the venue's AssetPairs response in this transport.
++    // Registry display decimals are not an execution-precision fallback.
++    const pair = metadataSymbol ? this.kraken.assetPairs.get(metadataSymbol) : null;
++    const metadata = { metadataSource: 'kraken:GET /0/public/AssetPairs', metadataSymbol };
++    if (!pair) return { available: false, reason: 'kraken_pair_metadata_unavailable', ...metadata };
++    if (typeof pair.tick_size !== 'string' || !Number.isFinite(Number(pair.tick_size))
++        || Number(pair.tick_size) <= 0 || !Number.isSafeInteger(pair.pair_decimals)
++        || pair.pair_decimals < 0) {
++      return { available: false, reason: 'kraken_pair_price_rules_invalid', ...metadata };
++    }
++    return { available: true, priceIncrement: pair.tick_size,
++      priceDecimals: pair.pair_decimals, ...metadata };
++  }
++
+   getFees() {
+     return {
+       maker: 0.0016,
+diff --git a/core/OrderRouter.js b/core/OrderRouter.js
+index 8861402e..9c651465 100644
+--- a/core/OrderRouter.js
++++ b/core/OrderRouter.js
+@@ -27,6 +27,29 @@ const OPEN_ORDERS_TRUTH_UNAVAILABLE = 'broker_open_orders_truth_unavailable';
+ const BALANCE_TRUTH_UNAVAILABLE = 'broker_balance_truth_unavailable';
+ const BROKER_TRUTH_UNAVAILABLE = 'broker_truth_unavailable';
+ 
++// Decimal coefficients keep a venue tick exact. Multiplying Number prices by
++// a precision factor can move an already valid price by one tick.
++function priceDecimal(value) {
++  if (!Number.isFinite(Number(value)) || Number(value) <= 0) return null;
++  const match = /^(\d+)(?:\.(\d+))?(?:e([+-]?\d+))?$/i.exec(String(value));
++  if (!match) return null;
++  const fraction = match[2] || '';
++  const exponent = Number(match[3] || 0) - fraction.length;
++  let coefficient = BigInt(match[1] + fraction);
++  if (exponent > 0) coefficient *= 10n ** BigInt(exponent);
++  let scale = Math.max(0, -exponent);
++  while (scale > 0 && coefficient % 10n === 0n) {
++    coefficient /= 10n;
++    scale--;
++  }
++  return { coefficient, scale };
++}
++
++function priceDecimalText(coefficient, scale) {
++  const digits = coefficient.toString().padStart(scale + 1, '0');
++  return scale === 0 ? digits : `${digits.slice(0, -scale)}.${digits.slice(-scale)}`;
++}
++
+ class OrderRouter extends EventEmitter {
+   constructor() {
+     super();
+@@ -135,6 +158,56 @@ class OrderRouter extends EventEmitter {
+     return normalized;
+   }
+ 
++  resolveLimitPrice({ symbol, side, requestedLimitPrice, brokerId }) {
++    const scope = { symbol, side, requestedLimitPrice, brokerId };
++    const unavailable = (reason, metadata = {}) => ({ ...scope, ...metadata, available: false, reason });
++    const adapter = this.getBrokerForSymbol(symbol);
++    if (!adapter || this._normalizeBrokerName(adapter.getBrokerName()) !== brokerId) {
++      return unavailable('limit_price_broker_scope_mismatch');
++    }
++    if (typeof adapter.getLimitPriceRules !== 'function') {
++      return unavailable('limit_price_rules_unsupported');
++    }
++    const requested = priceDecimal(requestedLimitPrice);
++    if (!requested || (side !== 'buy' && side !== 'sell')) {
++      return unavailable('limit_price_request_invalid');
++    }
++    const resolve = (rules) => {
++      if (rules.available !== true) return unavailable(rules.reason, rules);
++      const increment = priceDecimal(rules.priceIncrement);
++      if (!increment || !Number.isSafeInteger(rules.priceDecimals) || rules.priceDecimals < increment.scale) {
++        return unavailable('limit_price_rules_invalid', rules);
++      }
++      const scale = Math.max(requested.scale, increment.scale);
++      const requestedUnits = requested.coefficient * 10n ** BigInt(scale - requested.scale);
++      const tickUnits = increment.coefficient * 10n ** BigInt(scale - increment.scale);
++      const ticks = side === 'buy'
++        ? requestedUnits / tickUnits
++        : (requestedUnits + tickUnits - 1n) / tickUnits;
++      if (ticks === 0n) return unavailable('limit_price_below_venue_increment', rules);
++      const units = ticks * increment.coefficient;
++      const limitPriceText = priceDecimalText(units, increment.scale);
++      const limitPrice = Number(limitPriceText);
++      const represented = priceDecimal(limitPrice);
++      if (!represented || represented.coefficient * 10n ** BigInt(Math.max(0, increment.scale - represented.scale))
++          !== units * 10n ** BigInt(Math.max(0, represented.scale - increment.scale))) {
++        return unavailable('limit_price_not_representable', rules);
++      }
++      return { ...scope, ...rules, available: true, limitPrice, limitPriceText };
++    };
++    let resolution = resolve(adapter.getLimitPriceRules(symbol, requestedLimitPrice));
++    if (!resolution.available) return resolution;
++    // Alpaca's equity increment changes at $1. A sell below $1 can resolve to
++    // exactly $1; expose and apply the rules for that executable price.
++    const executableRules = adapter.getLimitPriceRules(symbol, resolution.limitPrice);
++    if (executableRules.available !== true) return unavailable(executableRules.reason, executableRules);
++    if (executableRules.priceIncrement !== resolution.priceIncrement
++        || executableRules.priceDecimals !== resolution.priceDecimals) {
++      resolution = resolve(executableRules);
++    }
++    return resolution;
++  }
++
+   /**
+    * Send an order to the appropriate broker
+    * @param {Object} order - Order details

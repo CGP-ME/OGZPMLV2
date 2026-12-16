@@ -1,0 +1,1719 @@
+{
+  "assertions": "passed",
+  "baselineTree": "d117d97fb5f3d023251740abb2f558129187aa1e",
+  "baselineExecutorSha256": "8995a21a7330f35caf8023abf09f9e78756907a874f0de97139bef1b9124e5f3",
+  "sources": {
+    "core/OrderExecutor.js": "ecdaad58cfae558914c32e24a7d3caab79f90d8b0f8902c1eaf49b52950bb4e2",
+    "brokers/AlpacaAdapter.js": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+    "brokers/KrakenIBrokerAdapter.js": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "foundation/MarketCalendar.js": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+    "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+  },
+  "cases": [
+    {
+      "name": "baseline_next_day_fill",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_30d4eada-68f6-48ce-b0d1-22a8da47b0d7",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": null,
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "baseline_next_day_fill",
+              "signalId": "baseline_next_day_fill",
+              "decisionId": "baseline_next_day_fill",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_30d4eada-68f6-48ce-b0d1-22a8da47b0d7",
+              "brokerOrderId": "SIM_30d4eada-68f6-48ce-b0d1-22a8da47b0d7",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797518100000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "day_no_overnight_BUY",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_3b3499f7-30fa-4e8e-a20a-8627f48cabe5",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "reload": true,
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_3b3499f7-30fa-4e8e-a20a-8627f48cabe5",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "day_no_overnight_SELL_SHORT",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_e20917fc-4fba-4647-af6b-0702a31f9951",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "reload": true,
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_e20917fc-4fba-4647-af6b-0702a31f9951",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "closing_bar_fill_BUY",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_b876dc70-1975-4eac-a2d1-340c9cea4f2f",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797454500000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454500000,
+              "etime": 1797454800000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "closing_bar_fill_BUY",
+              "signalId": "closing_bar_fill_BUY",
+              "decisionId": "closing_bar_fill_BUY",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_b876dc70-1975-4eac-a2d1-340c9cea4f2f",
+              "brokerOrderId": "SIM_b876dc70-1975-4eac-a2d1-340c9cea4f2f",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797454800000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "closing_bar_fill_SELL_SHORT",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_17a9a0ae-8711-461c-a663-5e35acd1d0d1",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797454500000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454500000,
+              "etime": 1797454800000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "closing_bar_fill_SELL_SHORT",
+              "signalId": "closing_bar_fill_SELL_SHORT",
+              "decisionId": "closing_bar_fill_SELL_SHORT",
+              "symbol": "TSLA",
+              "action": "SELL_SHORT",
+              "positionEffect": "open_short",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_17a9a0ae-8711-461c-a663-5e35acd1d0d1",
+              "brokerOrderId": "SIM_17a9a0ae-8711-461c-a663-5e35acd1d0d1",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797454800000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "closing_bar_no_touch",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_a06e4917-6df4-444a-a60e-4ff7685d1d69",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797454500000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454500000,
+              "etime": 1797454800000,
+              "o": 105,
+              "h": 106,
+              "l": 103,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_a06e4917-6df4-444a-a60e-4ff7685d1d69",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "afterhours_touch_expired",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_c1456af0-1796-4523-a8d2-07a55be71f70",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454800000,
+              "etime": 1797455100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_c1456af0-1796-4523-a8d2-07a55be71f70",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "cross_close_candle_not_fill_evidence",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_d4f27037-a776-4602-9a6d-936d7ec41ba7",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454500000,
+              "etime": 1797455100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_d4f27037-a776-4602-9a6d-936d7ec41ba7",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "premarket_queued",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_6f78bc7a-8387-4228-9443-3d64bb75389e",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797426000000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797426000000,
+              "etime": 1797426300000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_6f78bc7a-8387-4228-9443-3d64bb75389e",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797431400000,
+              "etime": 1797431700000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "premarket_queued",
+              "signalId": "premarket_queued",
+              "decisionId": "premarket_queued",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_6f78bc7a-8387-4228-9443-3d64bb75389e",
+              "brokerOrderId": "SIM_6f78bc7a-8387-4228-9443-3d64bb75389e",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797431700000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "after_close_queued",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_61ad2911-08d3-4db4-8141-685ad587a65d",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-17",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797454800000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454800000,
+              "etime": 1797455100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_61ad2911-08d3-4db4-8141-685ad587a65d",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "after_close_queued",
+              "signalId": "after_close_queued",
+              "decisionId": "after_close_queued",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_61ad2911-08d3-4db4-8141-685ad587a65d",
+              "brokerOrderId": "SIM_61ad2911-08d3-4db4-8141-685ad587a65d",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797518100000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "holiday_then_half_day",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_8a1634ca-b45b-4636-8822-9301d776efe1",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-11-27",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 780,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1795644000000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1795705200000,
+              "etime": 1795705500000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_8a1634ca-b45b-4636-8822-9301d776efe1",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1795802100000,
+              "etime": 1795802400000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "holiday_then_half_day",
+              "signalId": "holiday_then_half_day",
+              "decisionId": "holiday_then_half_day",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_8a1634ca-b45b-4636-8822-9301d776efe1",
+              "brokerOrderId": "SIM_8a1634ca-b45b-4636-8822-9301d776efe1",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1795802400000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "half_day_after_close",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_ed96534b-6ac8-444c-ad2f-c2bf35fabccb",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-11-27",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 780,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1795791600000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1795802400000,
+              "etime": 1795802700000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_ed96534b-6ac8-444c-ad2f-c2bf35fabccb",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "summer_dst_close",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_a6d3bda6-bcb3-4c01-be71-7c8182272873",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-07-07",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1783454100000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1783454100000,
+              "etime": 1783454400000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "summer_dst_close",
+              "signalId": "summer_dst_close",
+              "decisionId": "summer_dst_close",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_a6d3bda6-bcb3-4c01-be71-7c8182272873",
+              "brokerOrderId": "SIM_a6d3bda6-bcb3-4c01-be71-7c8182272873",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1783454400000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spring_dst_weekend_queue",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_0c4c1620-0eaa-4a42-95dc-a991b56309ba",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-03-09",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1772834400000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1773062700000,
+              "etime": 1773063000000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_0c4c1620-0eaa-4a42-95dc-a991b56309ba",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1773063000000,
+              "etime": 1773063300000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "spring_dst_weekend_queue",
+              "signalId": "spring_dst_weekend_queue",
+              "decisionId": "spring_dst_weekend_queue",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_0c4c1620-0eaa-4a42-95dc-a991b56309ba",
+              "brokerOrderId": "SIM_0c4c1620-0eaa-4a42-95dc-a991b56309ba",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1773063300000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "delayed_final_paper_bar",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_e55d31fd-2908-43c9-919f-a27f4d975123",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797454500000,
+      "observations": [
+        {
+          "step": {
+            "now": "2026-12-16T21:05:00Z",
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_e55d31fd-2908-43c9-919f-a27f4d975123",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797454500000,
+              "etime": 1797454800000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "delayed_final_paper_bar",
+              "signalId": "delayed_final_paper_bar",
+              "decisionId": "delayed_final_paper_bar",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "fixture-alpaca",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "SIM_e55d31fd-2908-43c9-919f-a27f4d975123",
+              "brokerOrderId": "SIM_e55d31fd-2908-43c9-919f-a27f4d975123",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797454800000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "replay_ignores_wall_clock",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_29a9b219-d20e-49e8-a109-b332cbf76a1e",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2025-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1765897200000,
+      "observations": [
+        {
+          "step": {
+            "now": "2026-12-16T23:00:00Z",
+            "expect": "pending"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "SIM_29a9b219-d20e-49e8-a109-b332cbf76a1e",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1765918500000,
+              "etime": 1765918800000,
+              "o": 105,
+              "h": 106,
+              "l": 103,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_29a9b219-d20e-49e8-a109-b332cbf76a1e",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "frozen_day_after_config_change",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_d9d2facd-8e9d-42ef-9763-f04e10a9fc92",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted",
+        "sessionDate": "2026-12-16",
+        "timeZone": "America/New_York",
+        "regularOpenMinute": 570,
+        "regularCloseMinute": 960,
+        "calendarSource": "foundation/MarketCalendar"
+      },
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "configTif": "gtc",
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "expired"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_expired",
+              "pending": false,
+              "orderId": "SIM_d9d2facd-8e9d-42ef-9763-f04e10a9fc92",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "kraken_continuous_weekend",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_c274b315-bff9-418d-8bb8-9273072b9867",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "GTC",
+        "sessionPolicy": "continuous",
+        "source": "kraken:POST /0/private/AddOrder timeinforce default",
+        "wireBehavior": "timeinforce_omitted_default_GTC"
+      },
+      "createdAtMs": 1797627600000,
+      "observations": [
+        {
+          "step": {
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797652800000,
+              "etime": 1797653100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "filled"
+          },
+          "results": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "kraken_continuous_weekend",
+              "signalId": "kraken_continuous_weekend",
+              "decisionId": "kraken_continuous_weekend",
+              "symbol": "BTC-USD",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "kraken",
+              "accountId": "fixture-kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "timeframe": "5m",
+              "executionRoute": "simulated",
+              "executionVenue": "kraken",
+              "marketDataBrokerId": "kraken",
+              "orderId": "SIM_c274b315-bff9-418d-8bb8-9273072b9867",
+              "brokerOrderId": "SIM_c274b315-bff9-418d-8bb8-9273072b9867",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": false,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 100,
+              "amount": 200,
+              "orderQuantity": 2,
+              "quantityUnit": "base",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "openOrders": 0,
+          "positions": 1,
+          "availableCapital": 9799.25,
+          "trades": [
+            {
+              "entryPrice": 100,
+              "quantity": 2,
+              "entryTime": 1797653100000,
+              "executionMode": "paper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unsupported_configured_tif",
+      "accepted": {
+        "success": false,
+        "reason": "simulated_limit_lifetime_unsupported",
+        "orderLifetime": {
+          "timeInForce": "gtc",
+          "sessionPolicy": "regular",
+          "extendedHours": false,
+          "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+          "wireBehavior": "explicit_time_in_force;extended_hours_omitted"
+        },
+        "orderAccepted": false,
+        "stateMutationSucceeded": false
+      },
+      "observations": []
+    },
+    {
+      "name": "missing_venue_contract",
+      "accepted": {
+        "success": false,
+        "reason": "simulated_limit_lifetime_unavailable",
+        "orderLifetime": null,
+        "orderAccepted": false,
+        "stateMutationSucceeded": false
+      },
+      "observations": []
+    },
+    {
+      "name": "legacy_order_without_lifetime",
+      "accepted": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "SIM_3db3229d-f271-4d26-aa36-57f1efa2ca59",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": null,
+      "createdAtMs": 1797433200000,
+      "observations": [
+        {
+          "step": {
+            "upgrade": true,
+            "candle": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "timeframe": "5m",
+              "t": 1797517800000,
+              "etime": 1797518100000,
+              "o": 100,
+              "h": 106,
+              "l": 99,
+              "c": 105,
+              "v": 100,
+              "historyComplete": true
+            },
+            "expect": "pending",
+            "reason": "simulated_limit_lifetime_unavailable"
+          },
+          "results": [
+            {
+              "success": false,
+              "pending": true,
+              "reason": "simulated_limit_lifetime_unavailable",
+              "error": null,
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 1,
+          "positions": 0,
+          "availableCapital": 9800,
+          "trades": []
+        },
+        {
+          "step": {
+            "cancel": true,
+            "expect": "canceled"
+          },
+          "results": [
+            {
+              "success": false,
+              "reason": "broker_order_canceled",
+              "pending": false,
+              "orderId": "SIM_3db3229d-f271-4d26-aa36-57f1efa2ca59",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "openOrders": 0,
+          "positions": 0,
+          "availableCapital": 10000,
+          "trades": []
+        }
+      ]
+    },
+    {
+      "name": "native_wire_alpaca",
+      "result": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "native-alpaca",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "day",
+        "sessionPolicy": "regular",
+        "extendedHours": false,
+        "source": "config/internals.json:broker.alpacaOrder.timeInForce",
+        "wireBehavior": "explicit_time_in_force;extended_hours_omitted"
+      },
+      "request": {
+        "broker": "alpaca",
+        "body": {
+          "symbol": "TSLA",
+          "qty": "2",
+          "side": "buy",
+          "type": "limit",
+          "time_in_force": "day",
+          "client_order_id": "035a5ec5-714e-4296-8d75-876579ab6f03",
+          "limit_price": "100.00"
+        }
+      }
+    },
+    {
+      "name": "native_wire_kraken",
+      "result": {
+        "success": false,
+        "reason": "broker_order_pending",
+        "pending": true,
+        "orderId": "native-kraken",
+        "orderAccepted": true,
+        "stateMutationSucceeded": false
+      },
+      "lifetime": {
+        "timeInForce": "GTC",
+        "sessionPolicy": "continuous",
+        "source": "kraken:POST /0/private/AddOrder timeinforce default",
+        "wireBehavior": "timeinforce_omitted_default_GTC"
+      },
+      "request": {
+        "broker": "kraken",
+        "body": {
+          "pair": "XXBTZUSD",
+          "type": "buy",
+          "ordertype": "limit",
+          "volume": "2",
+          "cl_ord_id": "6547b22b-bdad-4e2c-becd-ff7f2be0f588",
+          "price": "100.0"
+        }
+      }
+    }
+  ],
+  "requests": [
+    {
+      "broker": "alpaca",
+      "body": {
+        "symbol": "TSLA",
+        "qty": "2",
+        "side": "buy",
+        "type": "limit",
+        "time_in_force": "day",
+        "client_order_id": "035a5ec5-714e-4296-8d75-876579ab6f03",
+        "limit_price": "100.00"
+      }
+    },
+    {
+      "broker": "kraken",
+      "body": {
+        "pair": "XXBTZUSD",
+        "type": "buy",
+        "ordertype": "limit",
+        "volume": "2",
+        "cl_ord_id": "6547b22b-bdad-4e2c-becd-ff7f2be0f588",
+        "price": "100.0"
+      }
+    }
+  ],
+  "actualNetworkCalls": 0,
+  "limits": [
+    "Real owner methods, StateManager persistence/accounting and TradeJournalBridge; synthetic OHLC and provider responses.",
+    "DAY expiry follows ordered candle evidence; absent final feed evidence retains a visible reservation.",
+    "Bar simulation is not exchange queue, intra-bar execution, actual provider acceptance or bot activation proof.",
+    "Working Executor includes inherited sizing edits; fixture plans use explicit synthetic quantity and do not certify sizing."
+  ],
+  "candidateTree": "f607a941a3ed24dd430dc7da8db1317e1fe02f3c",
+  "exitCode": 0,
+  "sourceQualification": "This parent rerun restored all source to the exact candidate, excluding inherited sizing/state/config edits. The fixture retains its original author-working-tree limitation sentence; that sentence does not describe this rerun. Explicit two-unit plans still do not certify sizing.",
+  "rawLogSha256": "112f2d73b0663ad7a9b1faf5b85441d75c7d2a1f9c0d9a56ac4e509e214c52ac"
+}

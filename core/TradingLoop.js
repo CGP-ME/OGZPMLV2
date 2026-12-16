@@ -1066,7 +1066,23 @@ class TradingLoop {
         `TradingLoop.analyzeAndTrade requires explicit non-empty string symbol; got ${JSON.stringify(symbol)}`
       );
     }
-    return this._enqueueSymbolOperation(symbol, () => this._analyze(symbol, traceId, timeframe, decisionInput));
+    return this._enqueueSymbolOperation(symbol, async () => {
+      // Accepted orders still consume captured fill evidence while new entries
+      // are paused. Keep both operations in the symbol's existing queue.
+      if (this.ctx.backtestMode || this.ctx.paperTrading) {
+        await this.ctx.orderExecutor.reconcileBrokerOrders({ symbol, candle: decisionInput.marketData });
+      }
+      const sessionEntryBlock = this.ctx.runner._sessionRouterEntryBlock(symbol, traceId, 'ANALYZE_ENTRY');
+      if (sessionEntryBlock.blocked) {
+        return {
+          success: false,
+          reason: 'session_router_failed_safe_entry_block',
+          detail: sessionEntryBlock.reason,
+          symbol,
+        };
+      }
+      return this._analyze(symbol, traceId, timeframe, decisionInput);
+    });
   }
 
   /**

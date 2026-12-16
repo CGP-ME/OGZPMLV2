@@ -14,6 +14,7 @@
 const { randomUUID } = require('crypto');
 const { getInstance: getStateManager } = require('./StateManager');
 const ConfigLoader = require('../foundation/ConfigLoader');
+const { getInstance: getMarketCalendar } = require('../foundation/MarketCalendar');
 const exitContractManager = require('./ExitContractManager');
 const { getBrokerInfo } = require('../brokers/BrokerRegistry');
 // Phase 4 REWRITE: FeatureFlagManager removed - AGGRESSIVE_LEARNING_MODE deleted
@@ -81,6 +82,8 @@ class OrderExecutor {
       feeModel: { ...FeeModel.fromTradingConfig() },
       createdAtMs: Date.now(), status: 'submitted', settled: false,
       appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
+      ...(plan.orderType === 'limit'
+        ? { lifetime: JSON.parse(JSON.stringify(plan.limitPriceResolution.orderLifetime)) } : {}),
     };
     const saved = await stateManager.saveBrokerOrder(order);
     if (!saved.success) {
@@ -93,9 +96,12 @@ class OrderExecutor {
       let acknowledgment;
       try {
         acknowledgment = await this.ctx.orderRouter.sendOrder({
-          symbol, side: plan.side, amount: plan.orderQuantity, type: 'market',
+          symbol, side: plan.side, amount: plan.orderQuantity,
+          type: plan.orderType === 'limit' ? 'limit' : 'market',
+          price: plan.orderType === 'limit' ? plan.limitPriceResolution.limitPriceText : null,
           traceId: context.traceId, signalId: context.signalId, decisionId: decision.decisionId,
           options: { clientOrderId, brokerId: order.brokerId, accountId: order.accountId,
+            ...(order.lifetime ? { timeInForce: order.lifetime.timeInForce } : {}),
             signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),
             sizeUsd: plan.sizeUsd, quantityUnit: plan.quantityUnit },
         });
@@ -118,28 +124,39 @@ class OrderExecutor {
     this.brokerOrderWork.set(clientOrderId, work);
     try { return await work; }
     catch (error) { return this._recordBrokerExecutionUnavailable(order, { reason: 'broker_execution_processing_failed', error: error.message }); }
-    finally { this.brokerOrderWork.delete(clientOrderId); }
+    finally {
+      if (this.brokerOrderWork.get(clientOrderId) === work) this.brokerOrderWork.delete(clientOrderId);
+    }
   }
 
-  async reconcileBrokerOrders({ symbol = null, cancelEntry = false } = {}) {
+  async reconcileBrokerOrders({ symbol = null, cancelEntry = false, candle = null } = {}) {
     const workItems = [];
     for (const order of stateManager.getBrokerOrders()) {
       if (symbol && order.symbol !== symbol) continue;
-      if (cancelEntry && !order.settled && this._isEntryAction(order.context.decision.action)) {
-        // The order worker owns cancellation even if it is already reading a
-        // fill. Persist the exit's request before checking that worker's lock.
-        const requested = await stateManager.updateBrokerOrder(order.clientOrderId, { cancelRequested: true });
-        if (!requested.success && requested.reason !== 'broker_order_already_retired') {
-          workItems.push(this._recordBrokerExecutionUnavailable(order, requested));
-          continue;
-        }
+      const previous = this.brokerOrderWork.get(order.clientOrderId);
+      if (previous && !candle && !cancelEntry) {
+        workItems.push(previous);
+        continue;
       }
-      if (this.brokerOrderWork.has(order.clientOrderId)) continue;
-      const work = this._reconcileBrokerExecution(order.clientOrderId);
+      // A candle is one-time fill evidence. Serialize it behind an active
+      // worker instead of discarding it because a periodic poll owns the order.
+      const work = (async () => {
+        if (previous) await previous;
+        // Persist cancellation in this order's work queue. Earlier captured
+        // candle evidence must settle before a later cancellation can retire it.
+        if (cancelEntry && !order.settled && this._isEntryAction(order.context.decision.action)) {
+          const requested = await stateManager.updateBrokerOrder(order.clientOrderId, { cancelRequested: true });
+          if (!requested.success && requested.reason !== 'broker_order_already_retired') {
+            return this._recordBrokerExecutionUnavailable(order, requested);
+          }
+        }
+        return this._reconcileBrokerExecution(order.clientOrderId, { candle });
+      })().catch(error => this._recordBrokerExecutionUnavailable(order,
+        { reason: 'broker_execution_processing_failed', error: error.message }));
       this.brokerOrderWork.set(order.clientOrderId, work);
-      workItems.push(work.catch(error => this._recordBrokerExecutionUnavailable(order,
-        { reason: 'broker_execution_processing_failed', error: error.message }))
-        .finally(() => this.brokerOrderWork.delete(order.clientOrderId)));
+      workItems.push(work.finally(() => {
+        if (this.brokerOrderWork.get(order.clientOrderId) === work) this.brokerOrderWork.delete(order.clientOrderId);
+      }));
     }
     return Promise.all(workItems);
   }
@@ -212,13 +229,144 @@ class OrderExecutor {
     if (remaining.length !== order.receipts.length) await stateManager.updateBrokerOrder(order.clientOrderId, { receipts: remaining });
   }
 
-  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false } = {}) {
+  async _submitSimulatedLimit(context, plan) {
+    const clientOrderId = randomUUID();
+    const createdAtMs = this.ctx.backtestMode ? context.replayTimestamp : Date.now();
+    const rules = plan.limitPriceResolution?.orderLifetime;
+    let lifetime = rules ? { ...rules } : null;
+    let lifetimeIssue = !rules ? 'simulated_limit_lifetime_unavailable'
+      : !((rules.timeInForce === 'day' && rules.sessionPolicy === 'regular' && rules.extendedHours === false)
+        || (rules.timeInForce === 'GTC' && rules.sessionPolicy === 'continuous'))
+        ? 'simulated_limit_lifetime_unsupported' : null;
+    if (!Number.isFinite(createdAtMs)) lifetimeIssue = 'simulated_limit_creation_time_unavailable';
+    if (!lifetimeIssue && rules.timeInForce === 'day') {
+      const calendar = getMarketCalendar();
+      const submitted = calendar.getNYTimeParts(new Date(createdAtMs));
+      const [year, month, day] = submitted.date.split('-').map(Number);
+      let session = null;
+      for (let offset = 0; offset < calendar.maxOpenSearchDays; offset++) {
+        // Noon UTC identifies a New York civil date, not an execution deadline.
+        // Calendar remains the owner of holidays, regular hours and early closes.
+        const candidate = new Date(Date.UTC(year, month - 1, day + offset, 12));
+        const parts = calendar.getNYTimeParts(candidate);
+        const phase = calendar.getMarketPhase(candidate);
+        if (calendar.isWeekend(candidate) || calendar.checkHoliday(candidate).isHoliday
+            || (offset === 0 && submitted.minuteOfDay >= phase.rthCloseMinute)) continue;
+        session = { sessionDate: parts.date, timeZone: calendar.timezone,
+          regularOpenMinute: calendar.sessions.regular.start, regularCloseMinute: phase.rthCloseMinute,
+          calendarSource: 'foundation/MarketCalendar' };
+        break;
+      }
+      if (session) lifetime = { ...lifetime, ...session };
+      else lifetimeIssue = 'simulated_limit_session_unavailable';
+    }
+    if (lifetimeIssue) {
+      emitTrace(this.ctx, 'ORDER_BLOCKED', { ...context.executionScope, symbol: context.symbol,
+        traceId: context.traceId, signalId: context.signalId, decisionId: context.decision.decisionId,
+        reason: lifetimeIssue, orderType: 'limit', orderLifetime: lifetime, orderSubmitted: false });
+      return { success: false, reason: lifetimeIssue, orderLifetime: lifetime,
+        orderAccepted: false, stateMutationSucceeded: false };
+    }
+    const order = {
+      clientOrderId, orderId: `SIM_${clientOrderId}`, symbol: context.symbol, side: plan.side,
+      brokerId: context.executionScope.brokerId, accountId: context.executionScope.accountId,
+      requestedQuantity: plan.orderQuantity, quantityUnit: plan.quantityUnit,
+      context: JSON.parse(JSON.stringify(context)), feeModel: { ...FeeModel.fromTradingConfig() },
+      createdAtMs, status: 'accepted', settled: false, simulated: true,
+      lifetime,
+      appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
+    };
+    const saved = await stateManager.saveBrokerOrder(order);
+    if (!saved.success) return { success: false, reason: saved.reason || saved.error,
+      orderAccepted: false, stateMutationSucceeded: false };
+    emitTrace(this.ctx, 'SIMULATED_LIMIT_ACCEPTED', { symbol: order.symbol, clientOrderId,
+      orderId: order.orderId, limitPrice: plan.limitPrice, quantity: plan.orderQuantity,
+      createdAtMs, lifetime, fillModel: 'subsequent_native_candle', simulated: true });
+    const work = this._reconcileBrokerExecution(clientOrderId, {
+      submissionMark: { price: context.price, eventTimeMs: createdAtMs },
+    });
+    this.brokerOrderWork.set(clientOrderId, work);
+    try { return await work; }
+    finally {
+      if (this.brokerOrderWork.get(clientOrderId) === work) this.brokerOrderWork.delete(clientOrderId);
+    }
+  }
+
+  _simulatedLimitEvidence(order, candle, submissionMark) {
+    // A saved fill remains the accounting source if reporting or processing is retried.
+    if (order.evidence?.terminal) return order.evidence;
+    const evidence = { available: true, clientOrderId: order.clientOrderId, orderId: order.orderId,
+      brokerId: order.brokerId, accountId: order.accountId, symbol: order.symbol, side: order.side,
+      orderQuantity: order.requestedQuantity, filledAmount: 0, filledNotional: 0,
+      status: order.cancelRequested ? 'canceled' : 'open', terminal: order.cancelRequested === true,
+      eventTimeMs: order.createdAtMs, observedAtMs: Date.now(),
+      evidenceSource: 'simulated_limit_order', simulated: true };
+    if (evidence.terminal) return evidence;
+    const lifetime = order.lifetime;
+    const continuous = lifetime?.timeInForce === 'GTC' && lifetime.sessionPolicy === 'continuous';
+    const dayOrder = lifetime?.timeInForce === 'day' && lifetime.sessionPolicy === 'regular'
+      && typeof lifetime.sessionDate === 'string' && Number.isFinite(lifetime.regularOpenMinute)
+      && Number.isFinite(lifetime.regularCloseMinute);
+    if (!continuous && !dayOrder) {
+      return { available: false, reason: 'simulated_limit_lifetime_unavailable', orderLifetime: lifetime || null };
+    }
+    const calendar = dayOrder ? getMarketCalendar() : null;
+    if (dayOrder && calendar.timezone !== lifetime.timeZone) {
+      return { available: false, reason: 'simulated_limit_calendar_scope_changed', orderLifetime: lifetime };
+    }
+    const inSession = (timestamp) => {
+      if (continuous) return true;
+      const parts = calendar.getNYTimeParts(new Date(timestamp));
+      return parts.date === lifetime.sessionDate && parts.minuteOfDay >= lifetime.regularOpenMinute
+        && parts.minuteOfDay < lifetime.regularCloseMinute;
+    };
+    const limitPrice = order.context.entryPlan.limitPrice;
+    let fillPrice = null;
+    if (submissionMark && inSession(submissionMark.eventTimeMs)
+        && (order.side === 'buy' ? submissionMark.price <= limitPrice : submissionMark.price >= limitPrice)) {
+      fillPrice = submissionMark.price;
+      evidence.eventTimeMs = submissionMark.eventTimeMs;
+      evidence.evidenceSource = 'simulated_marketable_limit';
+    } else if (candle && candle.symbol === order.symbol && candle.brokerId === order.brokerId
+        && candle.t >= order.createdAtMs && candle.etime > candle.t
+        && inSession(candle.t) && inSession(candle.etime - 1)) {
+      // Never use a bar that began before submission: its range contains prices
+      // that were already in the past when the strategy placed this order.
+      const touched = order.side === 'buy' ? candle.l <= limitPrice : candle.h >= limitPrice;
+      if (touched) {
+        fillPrice = order.side === 'buy' ? Math.min(candle.o, limitPrice) : Math.max(candle.o, limitPrice);
+        evidence.eventTimeMs = candle.etime;
+        evidence.evidenceSource = 'simulated_native_candle_limit';
+        evidence.candle = { t: candle.t, etime: candle.etime, timeframe: candle.timeframe,
+          o: candle.o, h: candle.h, l: candle.l, c: candle.c };
+      }
+    }
+    if (fillPrice !== null) Object.assign(evidence, { status: 'filled', terminal: true,
+      filledAmount: order.requestedQuantity, filledNotional: order.requestedQuantity * fillPrice });
+    else if (dayOrder && candle && candle.symbol === order.symbol && candle.brokerId === order.brokerId
+        && candle.etime > candle.t && candle.etime >= order.createdAtMs) {
+      const observed = calendar.getNYTimeParts(new Date(candle.etime));
+      if (observed.date > lifetime.sessionDate
+          || (observed.date === lifetime.sessionDate && observed.minuteOfDay >= lifetime.regularCloseMinute)) {
+        // Evaluate the final eligible bar first. Wall-clock polling cannot retire
+        // the order ahead of delayed closing-bar evidence; missing data retains
+        // the reservation until the existing candle reconciliation can settle it.
+        Object.assign(evidence, { status: 'expired', terminal: true, eventTimeMs: candle.etime,
+          evidenceSource: 'simulated_limit_day_expiry', orderLifetime: lifetime });
+      }
+    }
+    return evidence;
+  }
+
+  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false, candle = null, submissionMark = null } = {}) {
     let order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
     if (!order) return { success: true, settled: true };
     await this._recordBrokerExecutionReceipts(order);
     order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
     if (!order || order.settled) return { success: true, settled: true };
-    const evidence = await this.ctx.orderRouter.getExecutionOrder(order, { signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')) });
+    const evidence = order.simulated === true
+      ? this._simulatedLimitEvidence(order, candle, submissionMark)
+      : await this.ctx.orderRouter.getExecutionOrder(order, { signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')) });
     const issue = this._executionEvidenceIssue(order, evidence);
     if (issue) return this._recordBrokerExecutionUnavailable(order, { ...evidence, reason: issue });
     const saved = await stateManager.updateBrokerOrder(clientOrderId, { orderId: evidence.orderId, status: evidence.status, evidence, lastEvidenceIssue: null, lastEvidenceError: null });
@@ -228,7 +376,8 @@ class OrderExecutor {
     if (quantity > 0) {
       const notional = evidence.filledNotional - order.appliedNotional;
       if (!(notional > 0)) return this._recordBrokerExecutionUnavailable(order, { reason: 'broker_incremental_fill_notional_invalid' });
-      const context = { ...order.context, price: notional / quantity };
+      const context = { ...order.context, price: notional / quantity,
+        ...(order.simulated === true && this.ctx.backtestMode ? { replayTimestamp: evidence.eventTimeMs } : {}) };
       if (context.exitPlan) {
         const trade = stateManager.getState().activeTrades.get(context.exitPlan.tradeId);
         if (!trade?.pendingExitIntent || trade.pendingExitIntent.intentId !== context.exitIntent.intentId
@@ -251,11 +400,12 @@ class OrderExecutor {
         brokerFee: evidence.brokerFee, brokerFeeSource: evidence.feeSource,
         terminal: evidence.terminal, eventTimeMs: evidence.eventTimeMs,
         observedAtMs: evidence.observedAtMs, evidenceSource: evidence.evidenceSource,
+        simulated: order.simulated === true,
       };
       completion = await this._completeTradeExecution(context, {
         success: true, orderId: evidence.orderId, brokerOrderId: evidence.orderId,
         price: context.price, amount: notional, orderQuantity: quantity, quantityUnit: order.quantityUnit,
-        brokerFillConfirmed: true, brokerFillStatus: evidence.status, brokerExecution: execution,
+        brokerFillConfirmed: order.simulated !== true, brokerFillStatus: evidence.status, brokerExecution: execution,
       });
       order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
       if (!order || order.appliedQuantity !== evidence.filledAmount) {
@@ -279,6 +429,7 @@ class OrderExecutor {
       // or fill accounting. Only this worker can cancel this validated order.
       const current = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
       if (current?.cancelRequested) {
+        if (current.simulated === true) return this._reconcileBrokerExecution(clientOrderId, { afterCancellation: true });
         const cancel = await this.ctx.orderRouter.cancelExecutionOrder(current, {
           signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),
         });
@@ -291,7 +442,8 @@ class OrderExecutor {
     }
     emitTrace(this.ctx, 'BROKER_EXECUTION_RECONCILED', { symbol: order.symbol, clientOrderId,
       brokerOrderId: evidence.orderId, status: evidence.status, filledQuantity: evidence.filledAmount,
-      filledNotional: evidence.filledNotional, newlyAppliedQuantity: quantity, terminal: evidence.terminal });
+      filledNotional: evidence.filledNotional, newlyAppliedQuantity: quantity, terminal: evidence.terminal,
+      simulated: order.simulated === true, evidenceSource: evidence.evidenceSource });
     return completion || { success: false, reason: evidence.terminal ? `broker_order_${evidence.status}` : 'broker_order_pending',
       pending: !evidence.terminal, orderId: evidence.orderId, orderAccepted: true, stateMutationSucceeded: false };
   }
@@ -925,6 +1077,9 @@ class OrderExecutor {
     if (this.ctx.webhookAdapter?.dryRun !== false) {
       return 'webhook_dry_run';
     }
+    // This transport acknowledges submission but cannot read or cancel a
+    // resting entry. It cannot own a limit order's pending/fill lifecycle.
+    if (orderPlan.orderType === 'limit') return 'webhook_limit_execution_evidence_unavailable';
     const quantityReason = this._webhookQuantityBlockReason(orderPlan.orderQuantity, orderPlan.quantityUnit);
     return quantityReason ? `webhook_${quantityReason}` : null;
   }
@@ -939,7 +1094,8 @@ class OrderExecutor {
       symbol: orderPlan.symbol,
       quantity: orderPlan.orderQuantity,
       quantityUnit: orderPlan.quantityUnit,
-      orderType: 'market',
+      orderType: orderPlan.orderType === 'limit' ? 'limit' : 'market',
+      ...(orderPlan.orderType === 'limit' ? { limitPrice: orderPlan.limitPrice } : {}),
       ...(this._isExitAction(action) ? { bypassThrottle: true } : {}),
     };
   }
@@ -2640,12 +2796,23 @@ class OrderExecutor {
       console.log(`[POSITION_MAXIMUM] Requested ${requestedSizeUsd.toFixed(2)}, configured ceiling ${maxPositionSizeUsd.toFixed(2)}, planned ${sizeUsd.toFixed(2)}`);
     }
     const quantityUnit = this._orderQuantityUnit(scope);
-    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, price, scope, { forceWholeShares });
+    const orderType = orchResult.orderTypeHint === 'LIMIT' ? 'limit' : 'market';
+    const limitPriceResolution = orderType === 'limit' ? this.ctx.orderRouter.resolveLimitPrice({
+      symbol, side: this._entrySide(decision.action), requestedLimitPrice: orchResult.limitPrice,
+      brokerId: scope.brokerId,
+    }) : null;
+    if (limitPriceResolution?.available === false) {
+      return { available: false, reason: limitPriceResolution.reason, ...scope,
+        orderType, requestedLimitPrice: orchResult.limitPrice, limitPriceResolution };
+    }
+    const limitPrice = orderType === 'limit' ? limitPriceResolution.limitPrice : null;
+    const orderPrice = orderType === 'limit' ? limitPrice : price;
+    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, orderPrice, scope, { forceWholeShares });
     let shareRange = null;
     if (quantityUnit === 'shares') {
       shareRange = this._applyStockShareRange({
         orderQuantity,
-        price,
+        price: orderPrice,
         exitContract,
         absoluteCapSizeUsd: Math.min(absoluteCapSizeUsd, maxPositionSizeUsd),
         capReason: maxPositionSizeUsd < absoluteCapSizeUsd ? 'configured_position_maximum' : 'absolute_position_cap',
@@ -2653,8 +2820,8 @@ class OrderExecutor {
       orderQuantity = shareRange.orderQuantity;
     }
     let plannedSizeUsd = sizeUsd;
-    if (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted)) {
-      plannedSizeUsd = orderQuantity * price;
+    if (orderType === 'limit' || (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted))) {
+      plannedSizeUsd = orderQuantity * orderPrice;
     }
 
     const entryPlan = {
@@ -2676,6 +2843,9 @@ class OrderExecutor {
       sessionRouterEpoch: decision.sessionRouterEpoch,
       sessionRouterTransitionId: decision.sessionRouterTransitionId,
       price,
+      orderType,
+      limitPrice,
+      limitPriceResolution,
       accountBalance: currentBalance,
       currentEquity,
       baseSizeUsd: positionSize,
@@ -3085,7 +3255,7 @@ class OrderExecutor {
           };
         }
       }
-      if (!isWebhookExecutionRoute && !this.ctx.backtestMode && !this.ctx.paperTrading) {
+      if (!isWebhookExecutionRoute) {
         const pending = stateManager.getBrokerOrders().find(order => order.symbol === symbol && !order.settled);
         if (pending) {
           await this.reconcileBrokerOrders({ symbol, cancelEntry: isExitAction });
@@ -3382,6 +3552,15 @@ class OrderExecutor {
         absoluteCapPercent: absoluteCap,
         forceWholeShares: isWebhookExecutionRoute
       }) : null;
+      if (entryPlan?.available === false) {
+        emitTrace(this.ctx, 'ORDER_BLOCKED', {
+          ...executionScope, traceId, signalId, symbol, action: decision.action,
+          positionEffect, reason: entryPlan.reason, orderType: entryPlan.orderType,
+          requestedLimitPrice: entryPlan.requestedLimitPrice,
+          limitPriceResolution: entryPlan.limitPriceResolution, orderSubmitted: false,
+        });
+        return blockedReturn(entryPlan.reason, { limitPriceResolution: entryPlan.limitPriceResolution });
+      }
       if (entryPlan && entryPlan.orderQuantity <= 0) {
         const blockReason = entryPlan.stockShareRangeBlockReason || 'non_positive_order_quantity';
         console.warn(`[ENTRY-PLAN] Refusing ${entryPlan.action} for ${symbol}: planned ${entryPlan.quantityUnit} quantity=${entryPlan.orderQuantity} from sizeUsd=$${entryPlan.sizeUsd.toFixed(2)} at price=$${price.toFixed(2)} (${blockReason})`);
@@ -3435,6 +3614,9 @@ class OrderExecutor {
           action: entryPlan.action,
           positionEffect,
           side: entryPlan.side,
+          orderType: entryPlan.orderType,
+          limitPrice: entryPlan.limitPrice,
+          limitPriceResolution: entryPlan.limitPriceResolution,
           sizeUsd: entryPlan.sizeUsd,
           estimatedEntryFee: entryPlan.estimatedEntryFee,
           orderQuantity: entryPlan.orderQuantity,
@@ -3814,6 +3996,12 @@ class OrderExecutor {
             };
           }
         } else if (this.ctx.backtestMode || this.ctx.paperTrading) {
+          if (entryPlan?.orderType === 'limit') {
+            return await this._submitSimulatedLimit({ replayTimestamp, decision, symbol, exitPlan, entryPlan,
+              positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision,
+              tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute,
+              executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, entryPlan);
+          }
           // Backtest/Paper: Simulate trade execution with slippage
           if (this.ctx.paperTrading) console.log('PAPER MODE: Simulating order (no real execution)');
 

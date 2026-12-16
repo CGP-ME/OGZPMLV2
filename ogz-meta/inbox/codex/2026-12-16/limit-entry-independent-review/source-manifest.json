@@ -1,0 +1,152 @@
+{
+  "reviewDateUtc": "2026-12-16",
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "candidateTree": "d117d97fb5f3d023251740abb2f558129187aa1e",
+  "question": "How can a selected strategy LIMIT entry fail or cost money between selection, venue submission and recorded position?",
+  "reviewer": "independent Astra strategy_input_repair lane",
+  "verdict": "changes_required",
+  "findings": [
+    {
+      "id": "LIMIT-01",
+      "priority": "P2",
+      "title": "Simulated stock LIMIT orders outlive the native DAY time-in-force",
+      "file": "core/OrderExecutor.js",
+      "start": 272,
+      "end": 273,
+      "status": "open",
+      "scope": "new simulated LIMIT lifecycle; reproduced with exact candidate methods"
+    }
+  ],
+  "source": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "blob": "72bbedc36991c86f49c1b549ed3c8249fba6f881",
+      "sha256": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0",
+      "bytes": 62269,
+      "lines": 1377,
+      "currentWorkingSha256": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "blob": "44578c13af04348c634350cdd79312544b4b91bc",
+      "sha256": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f",
+      "bytes": 21105,
+      "lines": 604,
+      "currentWorkingSha256": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "blob": "23b65f06f439a23c2ec4b69a6c56dd3f6972af29",
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+      "bytes": 47948,
+      "lines": 865,
+      "currentWorkingSha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "blob": "1e9edcf10dd6eae85be1fc7740d1e9bc60588a85",
+      "sha256": "8995a21a7330f35caf8023abf09f9e78756907a874f0de97139bef1b9124e5f3",
+      "bytes": 276723,
+      "lines": 5977,
+      "currentWorkingSha256": "a54c3ad3a96fc3ea57fda3ab31a580d2c52026b53e31e3ffd049c922cef75f67"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "blob": "9c651465e93bf36e820118b0639b2de202db9884",
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+      "bytes": 27077,
+      "lines": 736,
+      "currentWorkingSha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "blob": "9c655e27689e9a22d223e81d7b6523b92f6966cf",
+      "sha256": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442",
+      "bytes": 133710,
+      "lines": 2982,
+      "currentWorkingSha256": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "blob": "6c5bfbee8e260203d6d7234ccba68a021558f38c",
+      "sha256": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81",
+      "bytes": 103059,
+      "lines": 2330,
+      "currentWorkingSha256": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "blob": "e00b7004b5e9ae5c1d50ef007dcb5260b52faba6",
+      "sha256": "667a926ecdc8c2eb07ba89f87245edba8929c6e3f0afb0a36db9308857946d0b",
+      "bytes": 190055,
+      "lines": 4020,
+      "currentWorkingSha256": "19f3b9eb3c4edab1fd6080c7109c338673dcd6220788e0d5b902d6a5ad1472f1"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "fixtures/pinned-source.json",
+      "sha256": "e16eb5a77773ac08fc3f90e6082208a65d57543e39bbe95cc2af34f466294d34",
+      "bytes": 1761206,
+      "lines": 40
+    },
+    {
+      "path": "fixtures/limit-contract.cjs",
+      "sha256": "9fcd5d361aeb127020286af12585c0506a49c57ec98c99a5f6c974a64c9dc10c",
+      "bytes": 14954,
+      "lines": 243
+    },
+    {
+      "path": "limit-contract.log",
+      "sha256": "21835436f17d6d8c0ecab1b7b89fd21ac5ecf670347242f45fbcb967983c179f",
+      "bytes": 18943,
+      "lines": 611
+    }
+  ],
+  "helperExitCode": 0,
+  "helperCommand": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/fixtures/pinned-source.json --fixture ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/fixtures/limit-contract.cjs -- node ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/fixtures/limit-contract.cjs",
+  "providerCalls": false,
+  "implementationMutations": false,
+  "runtimeActivation": false,
+  "supplementalCalendarSourceReads": [
+    {
+      "path": "foundation/MarketCalendar.js",
+      "sha256": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+      "bytes": 16481,
+      "lines": 540,
+      "readRanges": [
+        [
+          1,
+          540
+        ]
+      ],
+      "helperExecuted": false
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "lines": 2032,
+      "readRanges": [
+        [
+          295,
+          405
+        ]
+      ],
+      "helperExecuted": false
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "bytes": 62219,
+      "lines": 1376,
+      "readRanges": [
+        [
+          715,
+          765
+        ]
+      ],
+      "helperExecuted": false
+    }
+  ]
+}

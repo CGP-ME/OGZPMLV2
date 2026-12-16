@@ -1,0 +1,38 @@
+{
+  "source": {
+    "core/OrderExecutor.js": "946c0d0e4e5ddd74fe5e7da83400ab475dda0dc48ef3b0bb3c468bf05f7cfa56",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+  },
+  "observations": [
+    {
+      "action": "BUY",
+      "acceptedPending": true,
+      "reservedCapital": 200,
+      "fillPrice": 100,
+      "fillTime": 1797433500000,
+      "shares": 2,
+      "strategy": "OpeningRangeBreakout",
+      "repeatedObservationDidNotDuplicate": true,
+      "reloadPreservedOrder": true
+    },
+    {
+      "action": "SELL_SHORT",
+      "acceptedPending": true,
+      "reservedCapital": 200,
+      "fillPrice": 100,
+      "fillTime": 1797433500000,
+      "shares": 2,
+      "strategy": "OpeningRangeBreakout",
+      "repeatedObservationDidNotDuplicate": true,
+      "reloadPreservedOrder": true
+    }
+  ],
+  "cancellationReleasedReservation": true,
+  "marketableLimitReceivedPriceImprovement": true,
+  "brokerCalls": 0,
+  "limits": [
+    "Synthetic native OHLC. Bar-based simulation is not exchange queue or intrabar fill evidence.",
+    "Actual executor, state, policy and journal methods; no full running bot activation."
+  ]
+}

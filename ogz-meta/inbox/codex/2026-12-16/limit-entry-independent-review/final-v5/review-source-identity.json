@@ -1,0 +1,141 @@
+{
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "candidate": "bb0f0418bb33e2db5ca38ea0690a61e3dbbbedd9",
+  "sources": {
+    "core/OrderRouter.js": {
+      "gitBlob": "9c651465e93bf36e820118b0639b2de202db9884",
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+      "bytes": 27077,
+      "lines": 736
+    },
+    "core/OrderExecutor.js": {
+      "gitBlob": "60fe9044450add871a8844dd19ae1fe82577403e",
+      "sha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd",
+      "bytes": 281362,
+      "lines": 6048
+    },
+    "core/StateManager.js": {
+      "gitBlob": "9313fd0f3697aafb2774ae2e65b9c251eaadf842",
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "bytes": 214111,
+      "lines": 5207
+    },
+    "core/StrategyOrchestrator.js": {
+      "gitBlob": "2576b05bbcecd7312dee72f1a3b190b3f94f4a66",
+      "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+      "bytes": 133783,
+      "lines": 2983
+    },
+    "core/TradingLoop.js": {
+      "gitBlob": "48ca41af87740a77039c97b015dab507094702f6",
+      "sha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+      "bytes": 103409,
+      "lines": 2341
+    },
+    "core/BacktestRunner.js": {
+      "gitBlob": "23b65f06f439a23c2ec4b69a6c56dd3f6972af29",
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+      "bytes": 47948,
+      "lines": 865
+    },
+    "run-empire-v2.js": {
+      "gitBlob": "4e4f6f91c519efce9bd75b4b57d30779e3b63bf9",
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "bytes": 188570,
+      "lines": 3995
+    },
+    "brokers/AlpacaAdapter.js": {
+      "gitBlob": "d5fab85cc1bbec525c7d8e6fd0258849ce0bb6ee",
+      "sha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+      "bytes": 62651,
+      "lines": 1384
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "gitBlob": "d48193c651bb84c958fe12281bfc7665b9bf6968",
+      "sha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+      "bytes": 21468,
+      "lines": 610
+    },
+    "core/AssetRegistry.js": {
+      "gitBlob": "208cc01a6c405be45e1b5e22850cfd6f94dd7de8",
+      "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "bytes": 5756,
+      "lines": 74
+    },
+    "core/FeeModel.js": {
+      "gitBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174
+    },
+    "foundation/ConfigLoader.js": {
+      "gitBlob": "60b90f738a99a70ac99ff905bc791de5cc3266da",
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "bytes": 274885,
+      "lines": 4788
+    },
+    "config/settings.json": {
+      "gitBlob": "5f05564a144265ba1d3804e1f56ba1fd3e171ce5",
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "bytes": 144004,
+      "lines": 4209
+    },
+    "config/internals.json": {
+      "gitBlob": "6966eb7776717a9f28ee67fc2837da0a82ed4042",
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880,
+      "lines": 2942
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "gitBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "lines": 581
+    },
+    "kraken_adapter_simple.js": {
+      "gitBlob": "cdee22524bbe010fa11f615f5ce34403664af57f",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523,
+      "lines": 1480
+    },
+    "foundation/MarketCalendar.js": {
+      "gitBlob": "62e2666259e702f336f0ac144a9d325bb7306293",
+      "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "bytes": 16494,
+      "lines": 539
+    },
+    "core/SessionRouter.js": {
+      "gitBlob": "5e8db657efb431dd5ceb336e0ffd9e1b1a7654ac",
+      "sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+      "bytes": 91594,
+      "lines": 2148
+    }
+  },
+  "receipts": {
+    "fixtures/pinned-callers-v5.json": {
+      "sha256": "0caa00cce7ec2cdb5ad0fd80c1d1420abf08b9973aafe44ee2a8b6ff97a8e489",
+      "bytes": 1876671,
+      "lines": 44
+    },
+    "fixtures/wind-down-caller-v5.cjs": {
+      "sha256": "ae4d834539f522c64e1e5c2cb00a59df6de0563c1e5ed9eb90d12e205aa12efa",
+      "bytes": 16143,
+      "lines": 262
+    },
+    "wind-down-caller-v5.log": {
+      "sha256": "0b37e6f68660d4eedf03b6a664ffa6383091ab1c20390e006af88331d0d9dd64",
+      "bytes": 25699,
+      "lines": 887
+    },
+    "fixtures/wind-down-caller-v5-fixture-boundary-failed.cjs": {
+      "sha256": "55b25f41c30cce504cc421938b65cbf40a83ca5d71a0876e53296b1d098b0fe9",
+      "bytes": 15743,
+      "lines": 257
+    },
+    "wind-down-caller-v5-fixture-boundary-failed.log": {
+      "sha256": "6bf267ca73da28189a79a195f07e246ef2414ea0707ebf005b3ee949553f0f80",
+      "bytes": 1037,
+      "lines": 8
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "base": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "ownedProductionFiles": [
+    "core/OrderRouter.js",
+    "brokers/AlpacaAdapter.js",
+    "brokers/KrakenIBrokerAdapter.js"
+  ],
+  "sources": {
+    "core/OrderRouter.js": {
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+      "lines": 736
+    },
+    "brokers/AlpacaAdapter.js": {
+      "sha256": "8d96dec1e28f7057c0aefafad534dfd2b5d48d6a3409c5214ba910f03fcc61b0",
+      "lines": 1377
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "sha256": "36019e11224947a7e6bba5f01d827befe89644a55dadcb392d8572fb012de14f",
+      "lines": 604
+    },
+    "kraken_adapter_simple.js": {
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "lines": 1480
+    },
+    "core/AssetRegistry.js": {
+      "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "lines": 74
+    }
+  },
+  "fixture": "fixtures/venue-limit-price.cjs",
+  "verification": {
+    "date": "2026-12-16",
+    "exitCode": 0,
+    "launcher": "scripts/test-isolated.py",
+    "serialHelperSlot": "parent granted; released after completion",
+    "boundChecks": 66,
+    "resolutionReceipts": 27,
+    "capturedBrokerPayloads": 5,
+    "actualNetworkCalls": 0,
+    "limitations": [
+      "synthetic venue metadata",
+      "HTTP dependency doubles",
+      "not a full executor or runner integration test",
+      "not real broker acceptance",
+      "independent review pending"
+    ]
+  },
+  "runtimeActivation": "not performed or authorized by this change",
+  "artifacts": {
+    "fixtures/venue-limit-price.cjs": {
+      "sha256": "b267f6bddef0427e55afb1d64a9176435a024ba03a0c8f94fb2960a41819e564",
+      "bytes": 8114
+    },
+    "probe.log": {
+      "sha256": "2c557304d8979ffafe3da5539479c8c8f7b5578ed75ec2f3103077c7d522f121",
+      "bytes": 8947
+    },
+    "result.json": {
+      "sha256": "bc9a10edc2756dfca532ba9d9e01cb8118aca21fd4dd95f7ec579d67529bff93",
+      "bytes": 11826
+    },
+    "owned-change.patch": {
+      "sha256": "4044802fcf8ae401cd1e0a0677bf59749ac63c2b63ed7881b6f16cc71f60749a",
+      "bytes": 6983
+    },
+    "README.md": {
+      "sha256": "6790c0a5e197583fb8d1311ba9cf66b1e503ef6a6191aa8db5e5e2f7638f8198",
+      "bytes": 7639
+    }
+  }
+}

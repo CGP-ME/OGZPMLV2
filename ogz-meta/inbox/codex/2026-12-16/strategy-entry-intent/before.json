@@ -1,0 +1,54 @@
+{
+  "phase": "before",
+  "source": {
+    "core/StrategyOrchestrator.js": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97",
+    "core/OrderExecutor.js": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+    "modules/OpeningRangeBreakout.js": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+  },
+  "observations": [
+    {
+      "direction": "bullish",
+      "producer": {
+        "type": "LIMIT",
+        "price": 102
+      },
+      "selected": {
+        "orderTypeHint": null,
+        "limitPrice": null
+      },
+      "plan": {
+        "orderType": null,
+        "limitPrice": null
+      },
+      "submitted": {
+        "type": "market",
+        "price": null
+      },
+      "openPositions": 0
+    },
+    {
+      "direction": "bearish",
+      "producer": {
+        "type": "LIMIT",
+        "price": 101
+      },
+      "selected": {
+        "orderTypeHint": null,
+        "limitPrice": null
+      },
+      "plan": {
+        "orderType": null,
+        "limitPrice": null
+      },
+      "submitted": {
+        "type": "market",
+        "price": null
+      },
+      "openPositions": 0
+    }
+  ],
+  "limits": [
+    "Synthetic candles and candidate scheduling; actual ORB level producer, selector, planner and submission.",
+    "Recording router test double. No real order, paper fill, pending lifecycle or full strategy replay established."
+  ]
+}

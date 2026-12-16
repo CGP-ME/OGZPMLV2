@@ -519,6 +519,30 @@ class KrakenIBrokerAdapter extends IBrokerAdapter {
     return minimums[symbol] || minimums.default;
   }
 
+  getLimitPriceRules(symbol) {
+    const canonical = normalizeAssetSymbol(symbol);
+    const config = canonical ? ASSET_REGISTRY[canonical] : null;
+    const metadataSymbol = config?.broker === 'kraken' ? config.krakenRest : null;
+    // connect() already loads the venue's AssetPairs response in this transport.
+    // Registry display decimals are not an execution-precision fallback.
+    const pair = metadataSymbol ? this.kraken.assetPairs.get(metadataSymbol) : null;
+    const metadata = { metadataSource: 'kraken:GET /0/public/AssetPairs', metadataSymbol };
+    if (!pair) return { available: false, reason: 'kraken_pair_metadata_unavailable', ...metadata };
+    if (typeof pair.tick_size !== 'string' || !Number.isFinite(Number(pair.tick_size))
+        || Number(pair.tick_size) <= 0 || !Number.isSafeInteger(pair.pair_decimals)
+        || pair.pair_decimals < 0) {
+      return { available: false, reason: 'kraken_pair_price_rules_invalid', ...metadata };
+    }
+    return { available: true, priceIncrement: pair.tick_size,
+      priceDecimals: pair.pair_decimals, ...metadata,
+      // The existing AddOrder transport omits timeinforce. Kraken documents GTC
+      // as that wire contract's default; it has no equity-session expiry.
+      orderLifetime: { timeInForce: 'GTC', sessionPolicy: 'continuous',
+        source: 'kraken:POST /0/private/AddOrder timeinforce default',
+        wireBehavior: 'timeinforce_omitted_default_GTC' },
+    };
+  }
+
   getFees() {
     return {
       maker: 0.0016,

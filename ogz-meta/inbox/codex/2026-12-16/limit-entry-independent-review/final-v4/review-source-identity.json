@@ -1,0 +1,147 @@
+{
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "candidate": "6dc176856405d5d1c4a9509546b6c52435997b3d",
+  "scope": "Independent LIMIT entry contract review; complete candidate diff and named producer/consumer ranges, not every file read in full",
+  "sources": {
+    "core/OrderRouter.js": {
+      "gitBlob": "9c651465e93bf36e820118b0639b2de202db9884",
+      "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+      "bytes": 27077,
+      "lines": 736
+    },
+    "core/OrderExecutor.js": {
+      "gitBlob": "60fe9044450add871a8844dd19ae1fe82577403e",
+      "sha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd",
+      "bytes": 281362,
+      "lines": 6048
+    },
+    "core/StateManager.js": {
+      "gitBlob": "9313fd0f3697aafb2774ae2e65b9c251eaadf842",
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "bytes": 214111,
+      "lines": 5207
+    },
+    "core/StrategyOrchestrator.js": {
+      "gitBlob": "2576b05bbcecd7312dee72f1a3b190b3f94f4a66",
+      "sha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+      "bytes": 133783,
+      "lines": 2983
+    },
+    "core/TradingLoop.js": {
+      "gitBlob": "0cc80d58d1abf08fdd5e7861d4f1bbe6e84cc4f1",
+      "sha256": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+      "bytes": 102876,
+      "lines": 2328
+    },
+    "core/BacktestRunner.js": {
+      "gitBlob": "23b65f06f439a23c2ec4b69a6c56dd3f6972af29",
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+      "bytes": 47948,
+      "lines": 865
+    },
+    "run-empire-v2.js": {
+      "gitBlob": "7bfd58d3468dc8e2ae2a5451bbfdd6b6fe24d9ba",
+      "sha256": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+      "bytes": 188839,
+      "lines": 4003
+    },
+    "brokers/AlpacaAdapter.js": {
+      "gitBlob": "d5fab85cc1bbec525c7d8e6fd0258849ce0bb6ee",
+      "sha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+      "bytes": 62651,
+      "lines": 1384
+    },
+    "brokers/KrakenIBrokerAdapter.js": {
+      "gitBlob": "d48193c651bb84c958fe12281bfc7665b9bf6968",
+      "sha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+      "bytes": 21468,
+      "lines": 610
+    },
+    "core/AssetRegistry.js": {
+      "gitBlob": "208cc01a6c405be45e1b5e22850cfd6f94dd7de8",
+      "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "bytes": 5756,
+      "lines": 74
+    },
+    "core/FeeModel.js": {
+      "gitBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174
+    },
+    "foundation/ConfigLoader.js": {
+      "gitBlob": "60b90f738a99a70ac99ff905bc791de5cc3266da",
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "bytes": 274885,
+      "lines": 4788
+    },
+    "config/settings.json": {
+      "gitBlob": "5f05564a144265ba1d3804e1f56ba1fd3e171ce5",
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "bytes": 144004,
+      "lines": 4209
+    },
+    "config/internals.json": {
+      "gitBlob": "6966eb7776717a9f28ee67fc2837da0a82ed4042",
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880,
+      "lines": 2942
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "gitBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "lines": 581
+    },
+    "kraken_adapter_simple.js": {
+      "gitBlob": "cdee22524bbe010fa11f615f5ce34403664af57f",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523,
+      "lines": 1480
+    },
+    "foundation/MarketCalendar.js": {
+      "gitBlob": "62e2666259e702f336f0ac144a9d325bb7306293",
+      "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "bytes": 16494,
+      "lines": 539
+    },
+    "core/SessionRouter.js": {
+      "gitBlob": "6f4a06f5fad07aaca74cf2985f3c155d28ef7170",
+      "sha256": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+      "bytes": 91377,
+      "lines": 2145
+    }
+  },
+  "receipts": {
+    "fixtures/pinned-source-v4.json": {
+      "sha256": "250856a832672157adaed33fc4ef3e46eccf08e4050fe4e26834f0f07292dd86",
+      "bytes": 1782511,
+      "lines": 42
+    },
+    "fixtures/pinned-callers-v4.json": {
+      "sha256": "0a697f5efa2a797c6feace50b43291a45743070e2743c3c2986aff158ffe9611",
+      "bytes": 1876182,
+      "lines": 44
+    },
+    "fixtures/cancel-chronology-v4.cjs": {
+      "sha256": "19f88c30db5a5eb750550c66efb66f89293ea0e8be84cd7e758a80c67b780b2d",
+      "bytes": 12504,
+      "lines": 202
+    },
+    "cancel-chronology-v4.log": {
+      "sha256": "19be8c033209d6a63a246056e5be77f968ce095a715b2a9184f5c6284fce9508",
+      "bytes": 8009,
+      "lines": 279
+    },
+    "fixtures/wind-down-caller-v4.cjs": {
+      "sha256": "427690a8cf842bf0ed9903d7a721c817049ab103a67b6eb8267497106d357e6c",
+      "bytes": 11967,
+      "lines": 174
+    },
+    "wind-down-caller-v4.log": {
+      "sha256": "30f55050b4c33d5500e6d8022fa26c0b7e34ee826b5242e625a6d6bea20905bd",
+      "bytes": 42950,
+      "lines": 1271
+    }
+  }
+}

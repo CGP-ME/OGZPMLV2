@@ -2869,6 +2869,8 @@ class StrategyOrchestrator {
       confidence: publicWinnerConfidence * 100,
       winnerStrategy: winner.strategyName,
       timeframe: winnerTimeframe,
+      orderTypeHint: winner.orderTypeHint,
+      limitPrice: winner.limitPrice,
       marketCondition: detectedRegimeType,
       exitContract,
       sizingMultiplier,

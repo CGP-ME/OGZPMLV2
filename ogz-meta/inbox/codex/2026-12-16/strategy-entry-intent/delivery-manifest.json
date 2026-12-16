@@ -1,0 +1,476 @@
+{
+  "candidateTree": "bb0f0418bb33e2db5ca38ea0690a61e3dbbbedd9",
+  "base": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "files": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/MANIFEST.md",
+      "bytes": 1653,
+      "sha256": "c51cb78e9183175d44253d9b7df07dd67d61940b57c7f4bfbf1b338c82c7c363"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/README.md",
+      "bytes": 13906,
+      "sha256": "c790e0c47bdd8896ef5eb6a224797dc270e9284aca515a587b84bcde14abf376"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/CALLER-QUALIFICATION.md",
+      "bytes": 1718,
+      "sha256": "e2302d41183fa9bcc0a49ef362580f46d95477114c94bd9d85621cb90c71c7a3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/README.md",
+      "bytes": 12347,
+      "sha256": "7199db01ca24d90c191d2dabbc1e9a232499727dd6e05fdaa2feb51e4d212b14"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/cancel-chronology-reachable.log.gz",
+      "bytes": 1075,
+      "sha256": "07693453b99d651f3acb0ffd0c70dd93796cedc329ba0001d1a49892bb9fb73b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/fixtures/cancel-chronology-reachable.cjs",
+      "bytes": 7856,
+      "sha256": "f14d61f5df197e79bd016e97058caee5584bf27ee4c333c51c5571818c71ff96"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/fixtures/limit-contract-v3.cjs",
+      "bytes": 25035,
+      "sha256": "0a5534d685f1037200a57e46cf982c3260d1df2f9595fd6d9ac5c1a386804922"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/fixtures/pinned-source-v3.json.gz",
+      "bytes": 332611,
+      "sha256": "f741c9b8b693b55a2e226db79b7909f206743a0da0e56d753565f1c82ba7d378"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/probe-v3.log.gz",
+      "bytes": 4520,
+      "sha256": "086cbd58175619e5e4fcac6e1e6d8bd91e8b4e710a8ff8b7458aed2151a72ee0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/review-source-identity.json",
+      "bytes": 3356,
+      "sha256": "cef932dc38830b82b33f304d331244cfe38a0da26dce7446fbe351fba447dc9e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/README.md",
+      "bytes": 13227,
+      "sha256": "2c592624f4dc147bf333f365dd6ac8426382a91d1f39a40f51091303e2991e7e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/cancel-chronology-v4.log.gz",
+      "bytes": 1201,
+      "sha256": "df5751c7160050c4f0aedae6610349fc6502f3c01a1d22d9932d2a13ff0950ef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/fixtures/cancel-chronology-v4.cjs",
+      "bytes": 12504,
+      "sha256": "19f88c30db5a5eb750550c66efb66f89293ea0e8be84cd7e758a80c67b780b2d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/fixtures/pinned-callers-v4.json.gz",
+      "bytes": 350387,
+      "sha256": "b8c64bfefc96a3245e99bc88336b2e63ea4f2d1f54bc590a205d6fb326a065f8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/fixtures/pinned-source-v4.json.gz",
+      "bytes": 332626,
+      "sha256": "6b44a04f7e63c3b78d0d2ffecad40ab80ae02d08063cfc2c6e8485a1836cc259"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/fixtures/wind-down-caller-v4.cjs",
+      "bytes": 11967,
+      "sha256": "427690a8cf842bf0ed9903d7a721c817049ab103a67b6eb8267497106d357e6c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/review-source-identity.json",
+      "bytes": 5403,
+      "sha256": "82c058127e325d38815147f3531b7385f017bd7133eb54c557abb961d52f4a37"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/wind-down-caller-v4.log.gz",
+      "bytes": 4068,
+      "sha256": "e44c12d2db54bcbaac0a787b5a9c8f546a3e32cc189bf7da8808cd0a72f5c445"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/README.md",
+      "bytes": 11165,
+      "sha256": "8a7ef3096989a3af0c4fe7c8b4c8a914677dc376735424cbf85690b681a1490d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/fixtures/pinned-callers-v5.json.gz",
+      "bytes": 350586,
+      "sha256": "8b8fa1aee1bc596c4247cb5655d9cecdf4b3a178b5ef05a3f91abc57893f7f2a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/fixtures/wind-down-caller-v5-fixture-boundary-failed.cjs",
+      "bytes": 15743,
+      "sha256": "55b25f41c30cce504cc421938b65cbf40a83ca5d71a0876e53296b1d098b0fe9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/fixtures/wind-down-caller-v5.cjs",
+      "bytes": 16143,
+      "sha256": "ae4d834539f522c64e1e5c2cb00a59df6de0563c1e5ed9eb90d12e205aa12efa"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/review-source-identity.json",
+      "bytes": 5130,
+      "sha256": "9f105e734927c08978483e737e16de2407e8e53cfd5bddd1ff7bc431f8f00fda"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/wind-down-caller-v5-fixture-boundary-failed.log.gz",
+      "bytes": 483,
+      "sha256": "2f6e7f79a44f397d803c43bec2b4de3e380f05e3d2e4deb4a22015875470ea87"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/wind-down-caller-v5.log.gz",
+      "bytes": 2933,
+      "sha256": "74624b44d88c2e10467ed242d98314e94095fb6174458524703bfcc59b5322bb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/fixtures/limit-contract.cjs",
+      "bytes": 14954,
+      "sha256": "9fcd5d361aeb127020286af12585c0506a49c57ec98c99a5f6c974a64c9dc10c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/fixtures/pinned-source.json.gz",
+      "bytes": 326994,
+      "sha256": "088df17d8b6455d7728f416e78af663614def879217b4dfd5e56c7f361e77d2c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/limit-contract.log.gz",
+      "bytes": 2713,
+      "sha256": "e055e13c7df65d566b8383ac0124d617db544d9f694e6d1845d5761a2499c9e5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/source-manifest.json",
+      "bytes": 5389,
+      "sha256": "6f301e52882b130024ce48ab9c28104164c0b948eed96c9f9c01e61ec3760fe9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/README.md",
+      "bytes": 12021,
+      "sha256": "968acacd1f08b26018da1497e9cf43d2a5a73f6333c5ae1af8d31dc0ff471291"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/artifact-manifest.json",
+      "bytes": 636,
+      "sha256": "b0571c9bd3492f226c3bdd0ab0491d02fe15c83338010701e8277ecf64f2edc2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/fixtures/candidate-sources.json.gz",
+      "bytes": 67044,
+      "sha256": "3aab063c695819134a524b48b5d842175bddb9ccfa35cc61751f0ab83af1d9a3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/fixtures/orb-review.cjs",
+      "bytes": 7738,
+      "sha256": "851bb3f5850d282ddffbbf5519b440c8dfa410a90eaf3fb00b4ebefe1e56a6ce"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/probe.log.gz",
+      "bytes": 777,
+      "sha256": "dd30ada59640c9f38c7feec0f6c4b797a2bcc5db786b7bcec5b8fa01af3db086"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-orb-review/result.json",
+      "bytes": 1256,
+      "sha256": "24a578a4ac09d4288c54e21846ab38ad75c2b618e032dee81601f711285d0734"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/MANIFEST.md",
+      "bytes": 2531,
+      "sha256": "3c8953ffd3090b9d9cdd42f478c474ef324788a1806f3dc33cfe8a0d4f5cf7fa"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/README.md",
+      "bytes": 10559,
+      "sha256": "1d6ec2673a838aa39f58900aa7e881987e6fec758a6312253d6787355a250ff4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/calendar-diagnostic.json",
+      "bytes": 786,
+      "sha256": "353a9e9e6359b43946bbe6c517e66081a91caf34116659c3e0697094ae2c7711"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/first-failure-manifest.json",
+      "bytes": 2171,
+      "sha256": "20d5ad2dc9f14c866e832c1c8b3dcd8460265d70ab45485a7de00421c5dbdb53"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/source-pin.json.gz",
+      "bytes": 123050,
+      "sha256": "bb4769657df38f1b8b54b5550ae2a43103a03086634547885cdba14e834564f9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/venue-limit-lifetime-first.cjs",
+      "bytes": 17982,
+      "sha256": "c2a6bf43cf870cee4ab8a4326e1b69195f5fd04ae31cf92d250e879e55e3049d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/fixtures/venue-limit-lifetime.cjs",
+      "bytes": 18818,
+      "sha256": "e64af0e52d535146f4d15f896f8b591be1d2878f45fed7227e6d575be3f4fda8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/owned-change.patch",
+      "bytes": 10285,
+      "sha256": "12e58f08fa969aa98b3e7eb0dc67afd99d4cde18ab21b697da249302190de687"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/probe-first-failure.log.gz",
+      "bytes": 1656,
+      "sha256": "7f9a5b2bca8cbd13a2664a506e20882c7a34951cbea1d74ba3b9fc08ce6d1d08"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/probe.log.gz",
+      "bytes": 5705,
+      "sha256": "2a82943d1164980a2d363b9f35f96eafbcf08ed9a4e2554b656a960e01ecee01"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/result.json",
+      "bytes": 54455,
+      "sha256": "66a051cf3e8fd1db73a8c3601d0b03ff36727080b8b4c5139137347e450d9132"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-lifetime/source-manifest.json",
+      "bytes": 5254,
+      "sha256": "775bc864f5b48fba14cecf398edc3e855db350be98a938c647a90b4016cebcd1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/README.md",
+      "bytes": 8056,
+      "sha256": "1fe80d957a1c50f19eb1c7fb8fb40f6aa9d4ab2580fde47b632361590654e45b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/fixtures/venue-limit-price.cjs",
+      "bytes": 8114,
+      "sha256": "b267f6bddef0427e55afb1d64a9176435a024ba03a0c8f94fb2960a41819e564"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/owned-change.patch",
+      "bytes": 6983,
+      "sha256": "4044802fcf8ae401cd1e0a0677bf59749ac63c2b63ed7881b6f16cc71f60749a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/probe.log.gz",
+      "bytes": 1238,
+      "sha256": "24a2331a7f1308f8c78a8baa1c60ea026b9fd83aa0fa9cedda1ac944aabb6e3b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/result.json",
+      "bytes": 11826,
+      "sha256": "bc9a10edc2756dfca532ba9d9e01cb8118aca21fd4dd95f7ec579d67529bff93"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/venue-limit-price/source-manifest.json",
+      "bytes": 2265,
+      "sha256": "68073a7d856b7a0df23d05c9abbd8998a8ba116699403846253285732a1270b3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/README.md",
+      "bytes": 9897,
+      "sha256": "24be4582d7584f1ce4ba073605f2600a357b53c318819fc1b063304c952dc26f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/after-1.log.gz",
+      "bytes": 2523,
+      "sha256": "65caff2a9260408f56b1f2cfc1a9fae29fab3fe511caa8cd0e880786b36cb26e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/before-2.stderr.log.gz",
+      "bytes": 100,
+      "sha256": "e1d3810e7fd1e052ac88c75aebbdfde690ea6ac4fa101a76c172a4c3c0f734b0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/before-2.stdout.log.gz",
+      "bytes": 1904,
+      "sha256": "fc9ffc519f5443b26983eadfcf79b21e397d46a608b64956a0324be891c69ec9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/before.json",
+      "bytes": 1397,
+      "sha256": "9bf1a005289f0be83359ae828953e5bb8c615a5415a82a470a19d40a8084cb85"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/before.stderr.log.gz",
+      "bytes": 469,
+      "sha256": "fa6401370f9ffe124c6218c65a3b46405bfd3eabed81f6c56261cc34b4a22972"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/before.stdout.log.gz",
+      "bytes": 172,
+      "sha256": "9fd2dc1d00b27ae3104891945cb523d3cab98f7602e77039b0bdab5745b64cdf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/cancellation-ordering-v4.patch",
+      "bytes": 1946,
+      "sha256": "a693ab887e0989f384b515d0e7adb9cd0aa555cce30e70601c48d0ea1c8d7355"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-lifetime-v3-result.json",
+      "bytes": 54959,
+      "sha256": "9f028f805d5b68339827de8f7f8caac2518aaabad6e6a6c0b5c54bd6c539511d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-lifetime-v3.log.gz",
+      "bytes": 5762,
+      "sha256": "4aa2e070965ee33a3c7bd9765c5e8a82facf84a2a958e038c07bcfaea2e10b08"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-source-identity-v3.json",
+      "bytes": 1572,
+      "sha256": "fdb926492aaadc72a74ca8731eab27469328458bbd20139bfe5e6021b0363144"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-source-identity-v4.json",
+      "bytes": 1639,
+      "sha256": "8b4b51d49ad436b7c539077d3265042d8bfd23af3cdb03bcdc8f863dcc32f6a1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-source-identity-v5.json",
+      "bytes": 1818,
+      "sha256": "8f04b23ede234ad75c250ef9895e5476cdba203256f1842c2b127d04bebae9d9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-source-identity.json",
+      "bytes": 1572,
+      "sha256": "e622b77a9078baaaea2a9356eb2cd9558e4aec73c766b84de1318e9742826393"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v3-result.json",
+      "bytes": 4426,
+      "sha256": "5e3001914bcc719333de2c36fdfc14840158a98cfa9eae4a8964c931b8d2f511"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v3-source.log.gz",
+      "bytes": 3594,
+      "sha256": "93730dd328e89ceb01c3e15eb62e2e822076fe7dfab144b9793388832c7f8368"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v3.log.gz",
+      "bytes": 129,
+      "sha256": "b36ba059ecdc63b35d496cf6a82fb5b1f19dd94bb2267753bbd59034d6a698ad"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v4-result.json",
+      "bytes": 65867,
+      "sha256": "c7e1eca75fd735a7c656136849e31a06896e5fa45d5943c298312aaa105eadbb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v4.log.gz",
+      "bytes": 7969,
+      "sha256": "fdc4174a3ff2df4c313c4e2c8913eaaf595e060f1eface6af1fd9fd936891878"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v5-result.json",
+      "bytes": 65483,
+      "sha256": "8e89449c603b6f6047a25917669c5f4ca601e4ce7bb1a661415b47e49c58ac17"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v5.log.gz",
+      "bytes": 7971,
+      "sha256": "7502aea2fa4b48f2b7776b5aeee813ace614bfb7884ece8dead000cdf5ceac0b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/delivery-archives.json",
+      "bytes": 15962,
+      "sha256": "fd905aab80bbd11d1a84810152adb68e13f01929650356dbd042bbcf2512122d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/candidate-run-v5.cjs",
+      "bytes": 953,
+      "sha256": "cc687bd00a74a0f7d9cd91f053d7cdf21039034f26cd06392dc61777991a64f7"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/candidate-source-v5.cjs",
+      "bytes": 515899,
+      "sha256": "dd6f4e7e486d53834605cd6380fa2980c67ebfbb2009e4afe74251e6b6569a93"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/lifetime-source-pin-v5.cjs",
+      "bytes": 70717,
+      "sha256": "0d776911c64b9c67ae4bf3d7564a46f9dd2b9d1b9f6da51cf48b7c07c34b634d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/limit-lifecycle-v5.cjs",
+      "bytes": 8688,
+      "sha256": "0edc9244fa7873e0d0a5c319aef7a3040cdcaa6d25635096bdaf931a78130cd1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/observe-intent-v2.cjs",
+      "bytes": 6259,
+      "sha256": "c39e1a85d3cf741eb600880f7183c8faab84747229e9138225f8e9400da39d10"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/venue-limit-lifetime-v5.cjs",
+      "bytes": 18777,
+      "sha256": "5247c727086f425256637f217f50f1fa659d100c7ebba511eb0cc0fbc04e2eee"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/fixtures/worker-queue-v5.cjs",
+      "bytes": 8430,
+      "sha256": "3912234932ec8c6faa9ec2d2031d54032f1141299ef7c00772707bccd2713099"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/lifecycle-2.log.gz",
+      "bytes": 1855,
+      "sha256": "f6e576cad188578ff7969c0007f5fd4fd6126b435dc4864c6bcfc8f9fffea01e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/lifecycle.json",
+      "bytes": 1270,
+      "sha256": "663ed734daa835fd5363799bf93ce1c1338be086d5a99ed8d92d71403c48d5b9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/pinned-candidate-2.log.gz",
+      "bytes": 3388,
+      "sha256": "d3817972440fc78cf9afdb815039c0800241ea1499a20fc2e7731fcf1ff97447"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/pinned-candidate-v2-result.json",
+      "bytes": 3694,
+      "sha256": "92408f312cd7c9e4ef1fe9bcbed43959c0eda19e928e38e4bdb7947ff86b0f38"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/pinned-candidate-v2.log.gz",
+      "bytes": 3594,
+      "sha256": "43d3f370ee7df1c99c446b7ce597420f9149105b120b42a4b088ca1672b2cba0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/pinned-candidate.log.gz",
+      "bytes": 571,
+      "sha256": "a9802f5e57c033d8cc954c527725addea3c85b17ac484a7bf7832ba1ac336037"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/propagation-after.json",
+      "bytes": 1400,
+      "sha256": "5a8c90a353e31993e9ae7c829e3bf4a82f2190a1013dd06982fc43c9b5268050"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/reviewed-source.patch",
+      "bytes": 37273,
+      "sha256": "7b8de13a72929f2564e1e6a101571eb651847516cca11da257b1bf07480e25ca"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/source-overlay-package-v3.json",
+      "bytes": 3597,
+      "sha256": "534ef3f7818f3b639bdb68fd9033b4180b264841b3e2b865a90c7e77bd5c3bf7"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/source-overlay-package-v4.json",
+      "bytes": 3352,
+      "sha256": "a0ca87a06a9f530100ecec52982cbdfe5f7ac81308bffaaf3527a63c20915dc9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/source-overlay-package-v5.json",
+      "bytes": 3222,
+      "sha256": "522dd9a9549a3850a78404caeaf34766c33071d3ba44b0aeadb0e00fae5b8734"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/source-overlay-package.json",
+      "bytes": 228,
+      "sha256": "052c12b78a1810dfd0347d452dd0e49faff13b1afa244881b6c1d5e11e4e8e1b"
+    }
+  ]
+}
