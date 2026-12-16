@@ -1,0 +1,21 @@
+{
+  "head": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+  "files": {
+    "modules/SmartMoneySweep.js": {
+      "sha256": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+      "bytes": 46414
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+      "bytes": 134050
+    },
+    "tools/strategy-parity.js": {
+      "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+      "bytes": 9072
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/fixtures/window.cjs": {
+      "sha256": "a58c58f06d182519027621b1535444046cbd3b8aa46efe186d3b460a82612713",
+      "bytes": 14325
+    }
+  }
+}

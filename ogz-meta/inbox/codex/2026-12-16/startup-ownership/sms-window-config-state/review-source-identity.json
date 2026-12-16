@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16T11:43:02.433670+00:00",
+  "reviewBase": "2128742dbf5df5b1428a1d1d727138779c5e0dcf",
+  "reviewTree": "b5d2e0fc57d64697894db683d6ea45aecfd3a900",
+  "files": {
+    "modules/SmartMoneySweep.js": {
+      "blob": "cf9432f6ece585a5102a963d0f89277a53679a43",
+      "sha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537"
+    }
+  },
+  "scope": "Only the supported opening-window configuration/state handoff; existing native-window candidate retained",
+  "runtimeActivation": "none"
+}

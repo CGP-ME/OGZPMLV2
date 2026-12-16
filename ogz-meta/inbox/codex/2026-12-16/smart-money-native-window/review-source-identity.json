@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16T11:24:46.539605+00:00",
+  "base": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+  "tree": "2128742dbf5df5b1428a1d1d727138779c5e0dcf",
+  "files": {
+    "modules/SmartMoneySweep.js": {
+      "blob": "a9b414a48e9822a06ffe7fef78eed98943eb487d",
+      "sha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "a2ec1b291db38bf950f2e2c1e916bd1acd58de94",
+      "sha256": "4c8eed1f890a9f081c976ea3af44ecf843910a30f36ba5e9138033d6e3d12b8c"
+    },
+    "tools/strategy-parity.js": {
+      "blob": "8d52db2e5fa4b73c41086688c6060e0f55281085",
+      "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27"
+    }
+  },
+  "scope": "SMS native opening-window input and its existing parity consumer; exclude other shared working edits"
+}

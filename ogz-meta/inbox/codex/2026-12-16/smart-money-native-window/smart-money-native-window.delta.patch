@@ -1,0 +1,254 @@
+--- a/modules/SmartMoneySweep.js
++++ b/modules/SmartMoneySweep.js
+@@ -57,6 +57,7 @@
+     this.ivbLocked = false;
+     this.ivbBarCount = 0;
+     this.ivbDirection = 0;  // 0=none, 1=long, -1=short
++    this.ivbCoverage = null;
+     this.sessionDay = '';
+ 
+     this.cvd = 0;
+@@ -179,11 +180,11 @@
+     };
+   }
+ 
+-  update(candle, priceHistory, history) { return this._update(candle, priceHistory, true, history); }
+-
+-  observe(candle, priceHistory, history) { return this._update(candle, priceHistory, false, history); }
+-
+-  _update(candle, priceHistory, emitEntries, history) {
++  update(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, true, history, nativeSnapshot); }
++
++  observe(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, false, history, nativeSnapshot); }
++
++  _update(candle, priceHistory, emitEntries, history, nativeSnapshot) {
+     this._applyConfig(this.configProvider());
+     this.historyStatus = this.describeHistory(candle, history);
+     if (this.historyStatus.status !== 'ready') return null;
+@@ -198,7 +199,7 @@
+     if (!vp) return null;
+ 
+     // ─── Step 2: IVB ───
+-    this._updateIVB(candle, tfMinutes);
++    this._updateIVB(candle, nativeSnapshot);
+ 
+     // ─── Helpers ───
+     const volAvg = this._smaVolume(priceHistory, this.volAvgLen);
+@@ -333,6 +334,7 @@
+         ivbHigh: this.ivbHigh,
+         ivbLow: this.ivbLow,
+         ivbDirection: this.ivbDirection,
++        ivbCoverage: this.ivbCoverage,
+         profileBias: vp.profileBias,
+         conditionsMet: result.conditionsMet,
+         rawConfidence: result.rawConfidence,
+@@ -361,6 +363,7 @@
+     this.ivbLocked = false;
+     this.ivbBarCount = 0;
+     this.ivbDirection = 0;
++    this.ivbCoverage = null;
+     this.sessionDay = '';
+   }
+ 
+@@ -511,7 +514,7 @@
+   // IVB — Initial Volume Breakout (First 30 Min Range)
+   // ═══════════════════════════════════════════════════════════════════
+ 
+-  _updateIVB(candle, tfMinutes) {
++  _updateIVB(candle, nativeSnapshot) {
+     const candleTime = this._getCandleTime(candle);
+     if (!candleTime) return;
+ 
+@@ -521,28 +524,63 @@
+     const currentDay = candleTime.date.toISOString().slice(0, 10);
+ 
+ 
+-    // Detect this timeframe's new session; its IVB range remains local.
++    // Keep this strategy instance's session and first-breakout state local.
+     const newSession = currentDay !== this.sessionDay && inCash;
+     if (newSession) {
++      this.resetDaily();
+       this.sessionDay = currentDay;
+-      this.ivbHigh = h(candle);
+-      this.ivbLow = l(candle);
+-      this.ivbLocked = false;
+-      this.ivbBarCount = 1;
+-      this.ivbDirection = 0;
+-      return;
+-    }
+-
+-    // Build IVB during first N minutes
+-    const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);
++    }
++
++    // Measure the configured cash-open interval from one completed native frame.
++    // Calls, late first observations and entry-frame OHLC do not define its bounds.
+     if (inCash && !this.ivbLocked) {
+-      this.ivbBarCount++;
+-      const hi = h(candle);
+-      const lo = l(candle);
+-      if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;
+-      if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;
+-      if (this.ivbBarCount >= ivbBarsNeeded) {
++      const minuteStart = candleTime.timestamp - candleTime.date.getUTCSeconds() * 1000
++        - candleTime.date.getUTCMilliseconds();
++      const windowStart = minuteStart - (candleTime.minuteOfDay
++        - (this.cashSessionStart * 60 + this.cashSessionStartMin)) * 60000;
++      const windowEnd = windowStart + this.ivbMinutes * 60000;
++      const cutoff = nativeSnapshot?.candleEndTime;
++      const coverage = {
++        status: 'unavailable', source: 'MultiTimeframeAdapter.captureDecisionSnapshot',
++        cutoff: Number.isFinite(cutoff) ? cutoff : null,
++        windowStart, windowEnd, timeframe: null, coveredMilliseconds: 0, frames: [],
++      };
++      this.ivbCoverage = coverage;
++      let selected = null;
++      if (!Number.isFinite(cutoff) || !nativeSnapshot?.candles) {
++        coverage.reason = 'native_capture_unavailable';
++      } else {
++        // Capture order is configured native frame order; never combine frames.
++        for (const [timeframe, history] of Object.entries(nativeSnapshot.candles)) {
++          const rows = history.filter(row => row.historyComplete === true
++            && t(row) >= windowStart && row.etime <= windowEnd && row.etime <= cutoff);
++          const intervals = rows.map(row => ({ start: t(row), end: row.etime }));
++          const gaps = [];
++          let cursor = windowStart;
++          let coveredMilliseconds = 0;
++          let overlaps = false;
++          for (const interval of intervals) {
++            if (interval.start > cursor) gaps.push({ start: cursor, end: interval.start });
++            if (interval.start < cursor) overlaps = true;
++            coveredMilliseconds += Math.max(0, interval.end - Math.max(cursor, interval.start));
++            cursor = Math.max(cursor, interval.end);
++          }
++          if (cursor < windowEnd) gaps.push({ start: cursor, end: windowEnd });
++          const complete = intervals.length > 0 && gaps.length === 0 && !overlaps;
++          coverage.frames.push({ timeframe, candleCount: rows.length, intervals, gaps, overlaps, coveredMilliseconds });
++          if (!selected && complete) selected = { timeframe, rows, coveredMilliseconds };
++        }
++        coverage.reason = cutoff < windowEnd ? 'window_not_closed'
++          : !selected ? 'native_window_incomplete' : null;
++      }
++      if (!coverage.reason) {
++        this.ivbHigh = Math.max(...selected.rows.map(row => h(row)));
++        this.ivbLow = Math.min(...selected.rows.map(row => l(row)));
++        this.ivbBarCount = selected.rows.length;
+         this.ivbLocked = true;
++        coverage.status = 'ready';
++        coverage.timeframe = selected.timeframe;
++        coverage.coveredMilliseconds = selected.coveredMilliseconds;
+       }
+     }
+ 
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -1906,8 +1906,8 @@
+         );
+         const history = ctx.extras.strategyHistory;
+         const sig = ctx.entriesEnabled === false
+-          ? scopedSmartMoneySweep.observe(latestCandle, candles, history)
+-          : scopedSmartMoneySweep.update(latestCandle, candles, history);
++          ? scopedSmartMoneySweep.observe(latestCandle, candles, history, ctx.extras.mtf)
++          : scopedSmartMoneySweep.update(latestCandle, candles, history, ctx.extras.mtf);
+         const readiness = scopedSmartMoneySweep.historyStatus;
+         ctx.historyReadiness.push({ ...readiness });
+         if (readiness.status !== 'ready') return this._recordStrategyUnavailable({
+--- a/tools/strategy-parity.js
++++ b/tools/strategy-parity.js
+@@ -114,6 +114,31 @@
+ function runSmartMoneyPair(work, opts) {
+   const SmartMoneySweep = require(path.join(projectRoot, 'modules/SmartMoneySweep'));
+   const ConfigLoader = require(path.join(projectRoot, 'foundation/ConfigLoader'));
++  const MultiTimeframeAdapter = require(path.join(projectRoot, 'modules/MultiTimeframeAdapter'));
++  const { t } = require(path.join(projectRoot, 'core/CandleHelper'));
++  const minBar = opts.minBar != null ? opts.minBar : 200;
++  const scopeFields = ['symbol', 'brokerId', 'accountId', 'accountIdSource', 'assetClass', 'executionMode'];
++  const activeTimeframes = ConfigLoader.get('orchestrator.mtfTimeframes');
++  const invalidIndex = work.findIndex(candle => !Number.isFinite(t(candle))
++    || !Number.isFinite(candle.etime) || candle.etime <= t(candle)
++    || candle.historyComplete !== true || !activeTimeframes.includes(candle.timeframe)
++    || scopeFields.some(field => typeof candle[field] !== 'string' || !candle[field].trim()
++      || candle[field] !== work[0][field]));
++  if (!work.length || invalidIndex >= 0) {
++    return {
++      preset: 'smartmoney', status: 'unavailable', reason: 'native_input_metadata_incomplete',
++      compared: 0, mismatches: [], totalBars: work.length, minBar,
++      nativeInput: { source: 'parity_native_input', firstInvalidBar: invalidIndex,
++        required: ['native t and etime', 'historyComplete=true', 'configured native timeframe',
++          'one supplied symbol/broker/account/accountIdSource/assetClass/executionMode scope'] },
++    };
++  }
++  const serviceConfig = ConfigLoader.get('orchestrator.mtfConfluenceService');
++  const mtf = new MultiTimeframeAdapter({
++    baseTimeframe: activeTimeframes[0], activeTimeframes,
++    minReadyTimeframes: serviceConfig.minReadyTimeframes, weights: serviceConfig.weights,
++    maxCandlesByTimeframe: ConfigLoader.get('internals.multiTimeframe.maxCandlesByTimeframe'),
++  });
+   const pinePath = path.join(projectRoot, 'pine-transpiler/modules/SmartMoneySweep-v4.js');
+   clearModuleCache(pinePath);
+   const PineMod = require(pinePath);
+@@ -122,9 +147,10 @@
+     ...ConfigLoader.getConfigFileValue('strategies.SmartMoneySweep'),
+     debug: ConfigLoader.getInternalsFileValue('observability.smartMoneyDebug') === true,
+   }));
+-  const minBar = opts.minBar != null ? opts.minBar : 200;
+   const mismatches = [];
+   let compared = 0;
++  let unavailableBars = 0;
++  const unavailableReasons = {};
+   const fields = new Set(opts.fields);
+   const levelEps = 1e-6;
+   const confEps = 1e-9;
+@@ -132,14 +158,25 @@
+   for (let i = 0; i < work.length; i++) {
+     const slice = work.slice(0, i + 1);
+     const candle = work[i];
++    mtf.ingestCandle(candle, candle.timeframe);
++    const nativeSnapshot = mtf.captureDecisionSnapshot(candle);
+     const nSig = native.update(candle, slice, {
+       source: 'parity_native_input', symbol: candle.symbol, timeframe: candle.timeframe,
+-      cutoff: candle.etime ?? candle.timestamp, candles: slice,
+-    });
++      cutoff: candle.etime,
++      candles: slice.filter(row => t(row) <= t(candle) && row.etime <= candle.etime),
++    }, nativeSnapshot);
+     const pSig = PineMod.evaluate({ priceHistory: slice });
+ 
+     if (i < minBar) continue;
+     if (opts.sampleEvery > 1 && i % opts.sampleEvery !== 0) continue;
++
++    const unavailable = native.historyStatus.status !== 'ready' ? native.historyStatus.reason
++      : native.ivbCoverage?.status !== 'ready' ? native.ivbCoverage?.reason || 'native_window_unavailable' : null;
++    if (unavailable) {
++      unavailableBars++;
++      unavailableReasons[unavailable] = (unavailableReasons[unavailable] || 0) + 1;
++      continue;
++    }
+ 
+     compared++;
+     const row = { bar: i, timestamp: candle.timestamp };
+@@ -183,10 +220,14 @@
+ 
+   return {
+     preset: 'smartmoney',
++    status: unavailableBars ? 'incomplete' : compared ? 'complete' : 'unavailable',
+     compared,
+     mismatches,
+     totalBars: work.length,
+     minBar,
++    nativeInput: { source: 'MultiTimeframeAdapter.captureDecisionSnapshot', unavailableBars,
++      unavailableReasons, lastProfileHistory: native.historyStatus,
++      lastOpeningWindow: native.ivbCoverage },
+   };
+ }
+ 
+@@ -248,6 +289,9 @@
+   console.log('\n--- Strategy parity ---');
+   console.log(JSON.stringify(result, null, 2));
+ 
++  if (result.status !== 'complete') {
++    process.exit(2);
++  }
+   if (result.mismatches.length && args.exitOnDiff) {
+     process.exit(1);
+   }

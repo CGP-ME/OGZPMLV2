@@ -1,0 +1,146 @@
+{
+  "candidate": "b5d2e0fc57d64697894db683d6ea45aecfd3a900",
+  "base": "2128742dbf5df5b1428a1d1d727138779c5e0dcf",
+  "files": {
+    "modules/SmartMoneySweep.js": {
+      "sha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+      "bytes": 49355,
+      "lines": 1099,
+      "blob": "cf9432f6ece585a5102a963d0f89277a53679a43"
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "4c8eed1f890a9f081c976ea3af44ecf843910a30f36ba5e9138033d6e3d12b8c",
+      "bytes": 133849,
+      "lines": 2983,
+      "blob": "a2ec1b291db38bf950f2e2c1e916bd1acd58de94"
+    },
+    "tools/strategy-parity.js": {
+      "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+      "bytes": 11624,
+      "lines": 300,
+      "blob": "8d52db2e5fa4b73c41086688c6060e0f55281085"
+    },
+    "modules/MultiTimeframeAdapter.js": {
+      "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "bytes": 21568,
+      "lines": 520,
+      "blob": "978e04bc7332b278817965552feef079a88b119e"
+    },
+    "core/TradingLoop.js": {
+      "sha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+      "bytes": 103409,
+      "lines": 2341,
+      "blob": "48ca41af87740a77039c97b015dab507094702f6"
+    },
+    "run-empire-v2.js": {
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "bytes": 188570,
+      "lines": 3995,
+      "blob": "4e4f6f91c519efce9bd75b4b57d30779e3b63bf9"
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "bytes": 274885,
+      "lines": 4788,
+      "blob": "60b90f738a99a70ac99ff905bc791de5cc3266da"
+    },
+    "foundation/MarketCalendar.js": {
+      "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "bytes": 16494,
+      "lines": 539,
+      "blob": "62e2666259e702f336f0ac144a9d325bb7306293"
+    },
+    "core/IndicatorCalculator.js": {
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "bytes": 19723,
+      "lines": 518,
+      "blob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb"
+    },
+    "core/CandleHelper.js": {
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "bytes": 3845,
+      "lines": 104,
+      "blob": "56dbc05a3bcb40037cc0a6432b0abfc0d477d843"
+    },
+    "config/settings.json": {
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "bytes": 144004,
+      "lines": 4209,
+      "blob": "5f05564a144265ba1d3804e1f56ba1fd3e171ce5"
+    },
+    "config/internals.json": {
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880,
+      "lines": 2942,
+      "blob": "6966eb7776717a9f28ee67fc2837da0a82ed4042"
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "bytes": 19913,
+      "lines": 527,
+      "blob": "28aee4030d563b8965bb81167fe45a023b3cb4d6"
+    }
+  },
+  "baseline": {
+    "modules/SmartMoneySweep.js": {
+      "sha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "bytes": 48899,
+      "lines": 1091,
+      "blob": "a9b414a48e9822a06ffe7fef78eed98943eb487d"
+    }
+  },
+  "bundle": {
+    "bytes": 1212808,
+    "sha256": "70fe6673450957da7d669d0a5f6d8c065b3012a4656dec840153b038c9e1410f"
+  },
+  "review": {
+    "date": "2026-12-16",
+    "question": "How can applying a changed opening-window configuration to an existing strategy instance fail or alter trade decisions incorrectly in production?",
+    "status": "completed_no_actionable_defect_established_within_scope",
+    "initialFinding": "Resolved in examined producer/caller boundary; previous evidence remains unchanged in the initial packet.",
+    "helperExitCode": 0,
+    "receiptCount": 12,
+    "failedIndependentHelperAttempts": 0,
+    "helperSlotReleased": true,
+    "authorResultsRead": false,
+    "productionSourceEdits": false,
+    "runtimeOrProviderOperations": false,
+    "outputReadLines": [
+      1,
+      505
+    ],
+    "unrecoveredTruncation": false,
+    "unchangedSupportingSources": [
+      "core/StrategyOrchestrator.js",
+      "tools/strategy-parity.js",
+      "modules/MultiTimeframeAdapter.js",
+      "core/TradingLoop.js",
+      "run-empire-v2.js",
+      "foundation/ConfigLoader.js",
+      "foundation/MarketCalendar.js",
+      "core/IndicatorCalculator.js",
+      "core/CandleHelper.js",
+      "config/settings.json",
+      "config/internals.json",
+      "core/WebSocketManager.js"
+    ],
+    "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/fixtures/pinned-source.json --fixture ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/fixtures/review.cjs -- node ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/fixtures/review.cjs > ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/review.log 2>&1"
+  },
+  "artifacts": {
+    "README.md": {
+      "bytes": 12467,
+      "lines": 70,
+      "sha256": "632a791f828694844ae021a962c737d9abc1bc50414f6e24c7c545db80836f87"
+    },
+    "fixtures/review.cjs": {
+      "bytes": 16923,
+      "lines": 295,
+      "sha256": "3485af3e1a154efd9ee0dd19afe108d4916548d2cf23e6d528c93f25973c6985"
+    },
+    "review.log": {
+      "bytes": 14973,
+      "lines": 505,
+      "sha256": "20797b5f510a8c22a52c3f7abe823c043e8e00f6396d5470848ae58faaf278b2"
+    }
+  }
+}

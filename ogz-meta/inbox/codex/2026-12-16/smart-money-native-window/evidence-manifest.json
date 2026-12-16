@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "scope": "SmartMoneySweep native opening-window author evidence",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11934,
+      "sha256": "d276836588143e16631e285d352ee3ed8256c8609d1b2de94e30cc5dc242cd16"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1905,
+      "sha256": "f5435d26721bcb2f2baba14feef0c1330137972f5f8fb5c7934a8b123c6c6d9f"
+    },
+    {
+      "path": "baseline-source-identity.json",
+      "bytes": 1028,
+      "sha256": "8a4178537e4d553f1959307f7a03c6eff55f56e60df0f6f4bd18664360146b92"
+    },
+    {
+      "path": "edit-source-identity.json",
+      "bytes": 717,
+      "sha256": "f9c781ec99d08085c79f33191921a1ae2f9944793cb81daa6ce0f82c5aca31e0"
+    },
+    {
+      "path": "candidate-source-identity.json",
+      "bytes": 737,
+      "sha256": "9cccbbd7256d53a286e45b8251682487f92e406b60064ac4da1befdbc9cce434"
+    },
+    {
+      "path": "verified-source-identity.json",
+      "bytes": 2641,
+      "sha256": "5ac0b81e9182ee4c28b08c807ef30d22e84f6ea2a697b75e98b5033c678beccf"
+    },
+    {
+      "path": "review-source-identity.json",
+      "bytes": 841,
+      "sha256": "9271a094eb68aff5ea7d07132221c451de7d7cb64a70c12043c80c8a370ec625"
+    },
+    {
+      "path": "history-lineage.json",
+      "bytes": 10220,
+      "sha256": "9fb4499c3b4d01a88404b5c113854b7ea4392fe6eecaf10edcc0ca701d53345c"
+    },
+    {
+      "path": "smart-money-native-window.delta.patch",
+      "bytes": 11466,
+      "sha256": "7375a7fc07823a561ad79ee086b8d5b5702fe08d50b3bf8c3eee6935423746c3"
+    },
+    {
+      "path": "fixture-expectation-change.patch",
+      "bytes": 2704,
+      "sha256": "b636a1250f2aef516cad8314e888c7ee81a316e39714a3d722ec0d1023a621a7"
+    },
+    {
+      "path": "fixtures/window.cjs",
+      "bytes": 14554,
+      "sha256": "f21023338f0a6c717f25fb5f6e4ffc738180236bad3526ec8a1635d2e2a17c93"
+    },
+    {
+      "path": "verification-compact.json",
+      "bytes": 18846,
+      "sha256": "f69813ea6e2170a0c1dccc057b31883a0fe9b6cc27f70619c32dab70ba409093"
+    },
+    {
+      "path": "compression-manifest.json",
+      "bytes": 1341,
+      "sha256": "dc56765368b659928092903762515d40d88f62e03d01583943e0282e5b53d0f2"
+    },
+    {
+      "path": "before.log.gz",
+      "bytes": 5449,
+      "sha256": "8505d826a8df4c3555caefb88b6f893b7b8c561b6bfcad65b6040a8a45e15209"
+    },
+    {
+      "path": "before-summary.json.gz",
+      "bytes": 4427,
+      "sha256": "8dfde559f63e485d71c72b09aa3980ce10ed4abdc979a4407975e169cb342949"
+    },
+    {
+      "path": "after.log.gz",
+      "bytes": 7793,
+      "sha256": "c593c4a44ed0f7a4c6f1ec2cab35e4c069e03e43d3d62ca4dcda086b087cc6ea"
+    },
+    {
+      "path": "after-summary.json.gz",
+      "bytes": 6769,
+      "sha256": "4e59391591bb5905bca017644c321e7f806cc860edd0d3827621ed4d1af47cd1"
+    }
+  ],
+  "localOnlyExpandedEvidence": [
+    "before.log",
+    "before-summary.json",
+    "after.log",
+    "after-summary.json"
+  ],
+  "independentReviewPending": true,
+  "selfHashExcluded": true
+}

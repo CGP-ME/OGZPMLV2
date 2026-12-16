@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-16",
+  "scope": "One complete configured native SMS opening-window behavior, including the inherited setting/state correction found by independent review",
+  "files": {
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/README.md": {
+      "bytes": 11934,
+      "sha256": "d276836588143e16631e285d352ee3ed8256c8609d1b2de94e30cc5dc242cd16"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/MANIFEST.md": {
+      "bytes": 1905,
+      "sha256": "f5435d26721bcb2f2baba14feef0c1330137972f5f8fb5c7934a8b123c6c6d9f"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/baseline-source-identity.json": {
+      "bytes": 1028,
+      "sha256": "8a4178537e4d553f1959307f7a03c6eff55f56e60df0f6f4bd18664360146b92"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/edit-source-identity.json": {
+      "bytes": 717,
+      "sha256": "f9c781ec99d08085c79f33191921a1ae2f9944793cb81daa6ce0f82c5aca31e0"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/candidate-source-identity.json": {
+      "bytes": 737,
+      "sha256": "9cccbbd7256d53a286e45b8251682487f92e406b60064ac4da1befdbc9cce434"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/verified-source-identity.json": {
+      "bytes": 2641,
+      "sha256": "5ac0b81e9182ee4c28b08c807ef30d22e84f6ea2a697b75e98b5033c678beccf"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/review-source-identity.json": {
+      "bytes": 841,
+      "sha256": "9271a094eb68aff5ea7d07132221c451de7d7cb64a70c12043c80c8a370ec625"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/history-lineage.json": {
+      "bytes": 10220,
+      "sha256": "9fb4499c3b4d01a88404b5c113854b7ea4392fe6eecaf10edcc0ca701d53345c"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/smart-money-native-window.delta.patch": {
+      "bytes": 11466,
+      "sha256": "7375a7fc07823a561ad79ee086b8d5b5702fe08d50b3bf8c3eee6935423746c3"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/fixture-expectation-change.patch": {
+      "bytes": 2704,
+      "sha256": "b636a1250f2aef516cad8314e888c7ee81a316e39714a3d722ec0d1023a621a7"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/fixtures/window.cjs": {
+      "bytes": 14554,
+      "sha256": "f21023338f0a6c717f25fb5f6e4ffc738180236bad3526ec8a1635d2e2a17c93"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/verification-compact.json": {
+      "bytes": 18846,
+      "sha256": "f69813ea6e2170a0c1dccc057b31883a0fe9b6cc27f70619c32dab70ba409093"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/compression-manifest.json": {
+      "bytes": 1341,
+      "sha256": "dc56765368b659928092903762515d40d88f62e03d01583943e0282e5b53d0f2"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/before.log.gz": {
+      "bytes": 5449,
+      "sha256": "8505d826a8df4c3555caefb88b6f893b7b8c561b6bfcad65b6040a8a45e15209"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/before-summary.json.gz": {
+      "bytes": 4427,
+      "sha256": "8dfde559f63e485d71c72b09aa3980ce10ed4abdc979a4407975e169cb342949"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/after.log.gz": {
+      "bytes": 7793,
+      "sha256": "c593c4a44ed0f7a4c6f1ec2cab35e4c069e03e43d3d62ca4dcda086b087cc6ea"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/after-summary.json.gz": {
+      "bytes": 6769,
+      "sha256": "4e59391591bb5905bca017644c321e7f806cc860edd0d3827621ed4d1af47cd1"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/evidence-manifest.json": {
+      "bytes": 2984,
+      "sha256": "68eb6d8e9eb32fdda353bcd2e4a1a5823094279b9dddf27b99ff2fd6cc9b11ae"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/delivery-source-identity.json": {
+      "bytes": 1016,
+      "sha256": "79a35067b3442fbf6f7d1a5fb866aca879521d296cc054498bd6c250ff199117"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/reviewed-source.patch": {
+      "bytes": 12124,
+      "sha256": "dc02123173d18be7d5ed6ef21aca35a66ae85030c17bfc9c59dccf19031da63f"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/README.md": {
+      "bytes": 12601,
+      "sha256": "8f26d86035cbf72000b1d7e8ebe456efa212b8b27f846f4074182d77ab2b988c"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/review-source-identity.json": {
+      "bytes": 5153,
+      "sha256": "e1d85fcc7f0fac7d3d2150d5e252d294889b7e7ada6283c2cf3ffc7574c087f4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/fixtures/review.cjs": {
+      "bytes": 13712,
+      "sha256": "4e7b56ece3f03597342c3bd3caf55994d6d9f1e995337bb9f9dc43f9dab52e81"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/review.log.gz": {
+      "bytes": 4261,
+      "sha256": "26f775112ad1859e5ca72b91e3abeb63a0d3c6ad684a1e151e371d96afac8ab9"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/fixtures/pinned-source.json.gz": {
+      "bytes": 215961,
+      "sha256": "cd8922623ba05e914776e81dbf00e4586c5ff42b2b3de80c71ccd99ac24c0fec"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/compression-manifest.json": {
+      "bytes": 781,
+      "sha256": "8a024515f62b67d4770765c9121c216e3a0dc23363709d9222289702a697b894"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/PACKAGING.md": {
+      "bytes": 842,
+      "sha256": "0ba5c24d7422527d307e743ddcacbd60d2e5cda49633f3350ee332301bca0932"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/delivery-manifest.json": {
+      "bytes": 1152,
+      "sha256": "6441d8673006608419e7596f710cecd8a9d62d4ea507e781b873007997329695"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/README.md": {
+      "bytes": 12467,
+      "sha256": "632a791f828694844ae021a962c737d9abc1bc50414f6e24c7c545db80836f87"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/review-source-identity.json": {
+      "bytes": 5562,
+      "sha256": "458d7bfee1010a62bb7d40aeeec8aecb2097a89a05cdba251b2f96f8d9a91e6f"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/fixtures/review.cjs": {
+      "bytes": 16923,
+      "sha256": "3485af3e1a154efd9ee0dd19afe108d4916548d2cf23e6d528c93f25973c6985"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/review.log.gz": {
+      "bytes": 1907,
+      "sha256": "15e3100b305a095f7da1a939f8efa5034a62a34c05aea3b8241f1ff6c57f835d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/fixtures/pinned-source.json.gz": {
+      "bytes": 216752,
+      "sha256": "643d95ecc3afc3bf46bd9c7c91aa0a84a8bac842661d43b5cae322f26292f7e7"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/compression-manifest.json": {
+      "bytes": 781,
+      "sha256": "ebaedfc8b4b41a583ba78782546027911e6872333b318a2ecc6db9b6f23b3eb4"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/PACKAGING.md": {
+      "bytes": 620,
+      "sha256": "02fc0bccaa078fe2cd64bcdb97070516d497d031d57c0be5e697938e2987f453"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/delivery-manifest.json": {
+      "bytes": 1144,
+      "sha256": "05035a20a17a7f2b6e5478bbcb90b81076f4c8f0362a816d8e52583f7c23a730"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/DELIVERY.md": {
+      "bytes": 3532,
+      "sha256": "6e1dcf6247cca15dbda87e9f0609e036e350b417946419f8e4c40ae68adcf251"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/final-delivery-source-identity.json": {
+      "bytes": 1592,
+      "sha256": "76b743728ff7e8af419a9383dfc447f4e282d0cb70072bbb3ac72d464502a6ad"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/final-reviewed-source.patch": {
+      "bytes": 13266,
+      "sha256": "9192a7a10eef1a95d5464fc20b9d3f773deb4b4a69f149bc0e6ba57c1718f8fb"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/README.md": {
+      "bytes": 9496,
+      "sha256": "876034d0455f9387c35c2fec3d59125ec950c46971f01a89cf0be373896fbc6e"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/MANIFEST.md": {
+      "bytes": 3056,
+      "sha256": "e367e3afafa3c7064ce1d9b1da440c2c5e5cfb4f24a689cb3a83056536a70019"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/source-manifest.json": {
+      "bytes": 24655,
+      "sha256": "a3589ab8ecc077b36505588a5d7ff60ed3d82627659f7b033ec9250a2153a5d9"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/delivery-files.txt": {
+      "bytes": 1988,
+      "sha256": "3c7941df12a5559c2262c59598793de1590608c1ba7da9aa437e26d9cd5f1367"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/fixtures/config-state.cjs": {
+      "bytes": 16533,
+      "sha256": "671548b28b8344e5127e7391b5ac6dac48ae14d3c48334a93c5a4294109c8008"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/owned-change.patch": {
+      "bytes": 1178,
+      "sha256": "ffa05d6d8c288a7d057d0026df869a20146d67131f342c77fcc513e35cd46444"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/reviewed-source.patch": {
+      "bytes": 1303,
+      "sha256": "74105d10eedffe59bb0e9dfc89a804f4e19bfa0f29aaa90cd998089732c7decf"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/review-source-identity.json": {
+      "bytes": 520,
+      "sha256": "8e2f91c9ff53c0759c8ecd5307def5b2ad7380b9a4f0a0b114665a02e8e01df0"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/first-attempt/config-state.cjs": {
+      "bytes": 15300,
+      "sha256": "5d1cd6986edff6c10e95c8de7062db3539c47dd7a32a8be72e2a8da313f1412d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/first-attempt/receipt.json": {
+      "bytes": 1214,
+      "sha256": "4d165677c233f2e4e0285b27ae56e798b264134814a0b5e72130a799c887d56d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/second-attempt/config-state.cjs": {
+      "bytes": 15341,
+      "sha256": "1203a8fd6d9f657ac2daea4105b3d5bde3fa45b02e7ab2424113ab98956d3b63"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/second-attempt/receipt.json": {
+      "bytes": 2113,
+      "sha256": "d407a3f46b1112c1edb549ba133c5397b033808a7bffd4f33e44c9593d75b53c"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/verification-summary.json": {
+      "bytes": 1329,
+      "sha256": "db96d337136a4fb5e883f2cf1dac22f37bff6c05529041961b888a2283024cc5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/fixtures/source-pin.json.gz": {
+      "bytes": 454915,
+      "sha256": "77727e5eb22445209933c1e38241fa8c016b0198c717f852ef6ccf02b71621ed"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/fixtures/before-source.json.gz": {
+      "bytes": 11574,
+      "sha256": "7d2d0a3e33cadf385393223a2614369b2825f47e552b930f3b0aef738f89c81f"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/probe.log.gz": {
+      "bytes": 17809,
+      "sha256": "97c9ab232a58d9c2d8a6bc85095292bd8fbe63e71825d6a31f8e74c121e629ba"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/result.json.gz": {
+      "bytes": 39258,
+      "sha256": "4a73f1b02ad4aab03a856d9277e1f7a396af6e4e6985907108955d6c116dc995"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/first-attempt/probe.log.gz": {
+      "bytes": 17503,
+      "sha256": "4b57d9cf6c3d9ec14d1e7626fb454943ac73ce12bd9e30b59840e5e914bb7a7a"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/second-attempt/probe.log.gz": {
+      "bytes": 14489,
+      "sha256": "2be9ae40a06698c43d57fcf4f662493eb1c9364fabb63c649bcb89aa48b11e3e"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/second-attempt/before-partial.json.gz": {
+      "bytes": 13701,
+      "sha256": "251fd607c9642b7f454be6c1ea658b67fd7c948744754cea6ed3fe710da61141"
+    }
+  },
+  "sourceIdentity": "final-delivery-source-identity.json",
+  "runtimeActivation": "none"
+}

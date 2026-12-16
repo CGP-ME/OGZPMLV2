@@ -1,0 +1,754 @@
+{
+  "runs": {
+    "before": {
+      "exitCode": 1,
+      "passed": 58,
+      "total": 61,
+      "nativeChecks": 55,
+      "nativeChecksPassed": 55,
+      "failed": [
+        {
+          "name": "parity-missing-metadata: CLI completed",
+          "pass": false,
+          "actual": 1,
+          "expected": 0
+        },
+        {
+          "name": "parity-complete-native-window: CLI completed",
+          "pass": false,
+          "actual": 1,
+          "expected": 0
+        },
+        {
+          "name": "parity-incomplete-native-window: CLI completed",
+          "pass": false,
+          "actual": 1,
+          "expected": 0
+        }
+      ]
+    },
+    "after": {
+      "exitCode": 0,
+      "passed": 97,
+      "total": 97,
+      "nativeChecks": 88,
+      "nativeChecksPassed": 88,
+      "failed": []
+    }
+  },
+  "currentConfigUnchanged": true,
+  "distinctOutcomes": [
+    {
+      "name": "complete-window-normal-5m",
+      "before": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433200000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "late-start-inside-window",
+      "before": {
+        "range": [
+          130,
+          80
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433200000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "late-start-after-window",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433500000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "genuinely-incomplete-opening-window",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          null,
+          null
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 0,
+        "coverage": {
+          "status": "unavailable",
+          "reason": "native_window_incomplete",
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": null,
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797435000000,
+          "coveredMilliseconds": 0
+        }
+      }
+    },
+    {
+      "name": "repeated-same-first-bar",
+      "before": {
+        "range": [
+          105,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          null,
+          null
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 0,
+        "coverage": {
+          "status": "unavailable",
+          "reason": "window_not_closed",
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": null,
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797431700000,
+          "coveredMilliseconds": 0
+        }
+      }
+    },
+    {
+      "name": "coarse-entry-is-not-opening-evidence",
+      "before": {
+        "range": [
+          250,
+          40
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 2,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797436800000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "late-restart-exact-retained-15m",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 1,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 2,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "15m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797436800000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "other-account-window-excluded",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          null,
+          null
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 0,
+        "coverage": {
+          "status": "unavailable",
+          "reason": "native_window_incomplete",
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": null,
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797435000000,
+          "coveredMilliseconds": 0
+        }
+      }
+    },
+    {
+      "name": "profile-warmup",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 1,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433500000,
+          "coveredMilliseconds": 1800000
+        }
+      }
+    },
+    {
+      "name": "confidence-long",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": 1,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        },
+        "score": {
+          "conditionsMet": 3,
+          "rawConfidence": 20,
+          "details": [
+            "IVB\u2191",
+            "Init~",
+            "PriorVA\u2713",
+            "CVD\u2713"
+          ]
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433500000,
+          "coveredMilliseconds": 1800000
+        },
+        "score": {
+          "conditionsMet": 2,
+          "rawConfidence": 30,
+          "details": [
+            "IVB~",
+            "Init~",
+            "PriorVA\u2713",
+            "CVD\u2713"
+          ]
+        }
+      }
+    },
+    {
+      "name": "confidence-short",
+      "before": {
+        "range": [
+          101,
+          99
+        ],
+        "locked": true,
+        "ivbDirection": -1,
+        "ivbBarCount": 6,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        },
+        "score": {
+          "conditionsMet": 3,
+          "rawConfidence": 20,
+          "details": [
+            "IVB\u2193",
+            "Init~",
+            "PriorVA\u2713",
+            "CVD\u2713"
+          ]
+        }
+      },
+      "after": {
+        "range": [
+          105,
+          95
+        ],
+        "locked": true,
+        "ivbDirection": 0,
+        "ivbBarCount": 30,
+        "coverage": {
+          "status": "ready",
+          "reason": null,
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": "1m",
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433500000,
+          "coveredMilliseconds": 1800000
+        },
+        "score": {
+          "conditionsMet": 2,
+          "rawConfidence": 30,
+          "details": [
+            "IVB~",
+            "Init~",
+            "PriorVA\u2713",
+            "CVD\u2713"
+          ]
+        }
+      }
+    },
+    {
+      "name": "non-IVB-long-entry",
+      "before": {
+        "range": [
+          100.6,
+          100.1
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 1,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        },
+        "signal": {
+          "direction": "buy",
+          "confidence": 0.625,
+          "reason": "SMS BUY: 2/7 conditions, 35% progress | P-shape, Absorb\u2713, Init~, PriorVA~",
+          "overrideLevels": {
+            "stopLoss": 100.1985,
+            "takeProfit": 102.42142857142858
+          }
+        }
+      },
+      "after": {
+        "range": [
+          null,
+          null
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 0,
+        "coverage": {
+          "status": "unavailable",
+          "reason": "native_window_incomplete",
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": null,
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433200000,
+          "coveredMilliseconds": 0
+        },
+        "signal": {
+          "direction": "buy",
+          "confidence": 0.625,
+          "reason": "SMS BUY: 2/7 conditions, 35% progress | P-shape, Absorb\u2713, Init~, PriorVA~",
+          "overrideLevels": {
+            "stopLoss": 100.1985,
+            "takeProfit": 102.42142857142858
+          }
+        }
+      },
+      "entryAndExitUnchanged": true
+    },
+    {
+      "name": "non-IVB-short-entry",
+      "before": {
+        "range": [
+          99.9,
+          99.4
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 1,
+        "coverage": {
+          "status": null,
+          "reason": null,
+          "source": null,
+          "timeframe": null,
+          "windowStart": null,
+          "windowEnd": null,
+          "cutoff": null,
+          "coveredMilliseconds": null
+        },
+        "signal": {
+          "direction": "sell",
+          "confidence": 0.625,
+          "reason": "SMS SELL: 2/7 conditions, 35% progress | b-shape, Absorb\u2713, Init~, PriorVA~",
+          "overrideLevels": {
+            "stopLoss": 99.7985,
+            "takeProfit": 97.57857142857142
+          }
+        }
+      },
+      "after": {
+        "range": [
+          null,
+          null
+        ],
+        "locked": false,
+        "ivbDirection": 0,
+        "ivbBarCount": 0,
+        "coverage": {
+          "status": "unavailable",
+          "reason": "native_window_incomplete",
+          "source": "MultiTimeframeAdapter.captureDecisionSnapshot",
+          "timeframe": null,
+          "windowStart": 1797431400000,
+          "windowEnd": 1797433200000,
+          "cutoff": 1797433200000,
+          "coveredMilliseconds": 0
+        },
+        "signal": {
+          "direction": "sell",
+          "confidence": 0.625,
+          "reason": "SMS SELL: 2/7 conditions, 35% progress | b-shape, Absorb\u2713, Init~, PriorVA~",
+          "overrideLevels": {
+            "stopLoss": 99.7985,
+            "takeProfit": 97.57857142857142
+          }
+        }
+      },
+      "entryAndExitUnchanged": true
+    },
+    {
+      "name": "parity-missing-metadata",
+      "before": {
+        "exitCode": 1,
+        "result": null,
+        "pineRefused": true
+      },
+      "after": {
+        "exitCode": 2,
+        "result": {
+          "preset": "smartmoney",
+          "status": "unavailable",
+          "reason": "native_input_metadata_incomplete",
+          "compared": 0,
+          "mismatches": [],
+          "totalBars": 6,
+          "minBar": 0,
+          "nativeInput": {
+            "source": "parity_native_input",
+            "firstInvalidBar": 0,
+            "required": [
+              "native t and etime",
+              "historyComplete=true",
+              "configured native timeframe",
+              "one supplied symbol/broker/account/accountIdSource/assetClass/executionMode scope"
+            ]
+          }
+        },
+        "pineRefused": false
+      }
+    },
+    {
+      "name": "parity-complete-native-window",
+      "before": {
+        "exitCode": 1,
+        "result": null,
+        "pineRefused": true
+      },
+      "after": {
+        "exitCode": 1,
+        "result": null,
+        "pineRefused": true
+      }
+    },
+    {
+      "name": "parity-incomplete-native-window",
+      "before": {
+        "exitCode": 1,
+        "result": null,
+        "pineRefused": true
+      },
+      "after": {
+        "exitCode": 1,
+        "result": null,
+        "pineRefused": true
+      }
+    }
+  ],
+  "sourceFilesChangedBetweenRuns": {
+    "modules/SmartMoneySweep.js": {
+      "before": {
+        "sha256": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+        "bytes": 46414
+      },
+      "after": {
+        "sha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+        "bytes": 48899
+      }
+    },
+    "core/StrategyOrchestrator.js": {
+      "before": {
+        "sha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+        "bytes": 134050
+      },
+      "after": {
+        "sha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+        "bytes": 134243
+      }
+    },
+    "tools/strategy-parity.js": {
+      "before": {
+        "sha256": "195090aa64475a135ff9e57bcd85bd74ea3fd45e2f97507b633c0c3038526c19",
+        "bytes": 9072
+      },
+      "after": {
+        "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+        "bytes": 11624
+      }
+    },
+    "core/TradingLoop.js": {
+      "before": {
+        "sha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+        "bytes": 103409
+      },
+      "after": {
+        "sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+        "bytes": 103911
+      }
+    }
+  },
+  "parityLimit": "Actual complete-metadata CLI invocations remain blocked by inherited PINE_LOAD_REFUSED; full comparison is not verified.",
+  "compressionManifest": "compression-manifest.json"
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16T11:45:45.521271+00:00",
+  "initialNativeReviewTree": "2128742dbf5df5b1428a1d1d727138779c5e0dcf",
+  "configurationCorrectionReviewTree": "b5d2e0fc57d64697894db683d6ea45aecfd3a900",
+  "deliveryBase": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+  "deliveryTree": "509a21d2616c3ec09ddd0a938dfb47584bcc85ae",
+  "files": {
+    "modules/SmartMoneySweep.js": {
+      "blob": "cf9432f6ece585a5102a963d0f89277a53679a43",
+      "sha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "876187d17dee2e57097449cfe5975d74a7c5666b",
+      "sha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767"
+    },
+    "tools/strategy-parity.js": {
+      "blob": "8d52db2e5fa4b73c41086688c6060e0f55281085",
+      "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27"
+    }
+  },
+  "SMSAndParityByteIdenticalToFinalReview": true,
+  "orchestratorAddedRemovedLinesIdenticalToInitialReview": true,
+  "separateRegimeAndEmaDeliveriesPreserved": true,
+  "reviewStatus": "Initial independent native-window review retained its actionable inherited config-state finding; focused independent corrected-source review found no actionable defect in that handoff. Full boundaries are in both frozen reports.",
+  "runtimeActivation": "none",
+  "authorConfigurationProof": "Corrected isolated actual ConfigLoader publication/callback run completed before and after, 11 cases each; prior fixture transport failures retained separately.",
+  "finalizedAt": "2026-12-16T11:53:57.052589+00:00"
+}

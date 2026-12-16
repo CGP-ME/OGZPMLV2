@@ -1,0 +1,52 @@
+[
+  {
+    "commit": "14ddf4430736eddcd22e277e42d7b017dbd6ae56 2026-03-25T20:42:54Z feat: Add SmartMoneySweep strategy module",
+    "file": "modules/SmartMoneySweep.js",
+    "sha256": "3fa3ae35d04b946b93eed3385a73d982c7b6cee4f4b5c3203d3b2b8bc37a718c",
+    "ivbMethodLineRange": [
+      397,
+      436
+    ],
+    "ivbMethod": "397:   _updateIVB(candle, tfMinutes) {\n398:     const candleDate = this._getCandleDate(candle);\n399:     if (!candleDate) return;\n400: \n401:     const inCash = this._inCashSession(candleDate);\n402:     const currentDay = candleDate.getUTCDay();\n403: \n404:     // Detect new session\n405:     const newSession = currentDay !== this.sessionDay && inCash;\n406:     if (newSession) {\n407:       this.sessionDay = currentDay;\n408:       this.ivbHigh = h(candle);\n409:       this.ivbLow = l(candle);\n410:       this.ivbLocked = false;\n411:       this.ivbBarCount = 1;\n412:       this.ivbDirection = 0;\n413:       this.dailyLosses = 0; // Reset daily losses on new session\n414:       return;\n415:     }\n416: \n417:     // Build IVB during first N minutes\n418:     const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);\n419:     if (inCash && !this.ivbLocked) {\n420:       this.ivbBarCount++;\n421:       const hi = h(candle);\n422:       const lo = l(candle);\n423:       if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;\n424:       if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;\n425:       if (this.ivbBarCount >= ivbBarsNeeded) {\n426:         this.ivbLocked = true;\n427:       }\n428:     }\n429: \n430:     // IVB breakout direction (first breakout of the day)\n431:     if (this.ivbLocked && this.ivbDirection === 0) {\n432:       const close = c(candle);\n433:       if (close > this.ivbHigh) this.ivbDirection = 1;\n434:       else if (close < this.ivbLow) this.ivbDirection = -1;\n435:     }\n436:   }"
+  },
+  {
+    "commit": "7311b12ce8f3a7d1fa464377307588ea5cf85064 2026-12-07T15:05:19Z fix(smartmoney): preserve declared native timeframe",
+    "file": "modules/SmartMoneySweep.js",
+    "sha256": "bfc0d73a35f488bdd4b1f5b40d9038871f9821c83d6d2f7f6a1958be44e36377",
+    "ivbMethodLineRange": [
+      489,
+      530
+    ],
+    "ivbMethod": "489:   _updateIVB(candle, tfMinutes) {\n490:     const candleDate = this._getCandleDate(candle);\n491:     if (!candleDate) return;\n492: \n493:     const inCash = this._inCashSession(candleDate);\n494:     // FIX 2026-03-29: Use actual date string, not day-of-week (getUTCDay returns 0-6)\n495:     // This ensures daily reset happens per calendar day, not per weekday\n496:     const currentDay = candleDate.toISOString().slice(0, 10);\n497: \n498: \n499:     // Detect this timeframe's new session; its IVB range remains local.\n500:     const newSession = currentDay !== this.sessionDay && inCash;\n501:     if (newSession) {\n502:       this.sessionDay = currentDay;\n503:       this.ivbHigh = h(candle);\n504:       this.ivbLow = l(candle);\n505:       this.ivbLocked = false;\n506:       this.ivbBarCount = 1;\n507:       this.ivbDirection = 0;\n508:       return;\n509:     }\n510: \n511:     // Build IVB during first N minutes\n512:     const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);\n513:     if (inCash && !this.ivbLocked) {\n514:       this.ivbBarCount++;\n515:       const hi = h(candle);\n516:       const lo = l(candle);\n517:       if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;\n518:       if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;\n519:       if (this.ivbBarCount >= ivbBarsNeeded) {\n520:         this.ivbLocked = true;\n521:       }\n522:     }\n523: \n524:     // IVB breakout direction (first breakout of the day)\n525:     if (this.ivbLocked && this.ivbDirection === 0) {\n526:       const close = c(candle);\n527:       if (close > this.ivbHigh) this.ivbDirection = 1;\n528:       else if (close < this.ivbLow) this.ivbDirection = -1;\n529:     }\n530:   }"
+  },
+  {
+    "commit": "c7edec8ab603b2967ca4ba0b3060185b2f896853 2026-12-07T15:34:09Z fix(smartmoney): retain scoped native profile history",
+    "file": "modules/SmartMoneySweep.js",
+    "sha256": "530e0ce8ecc255bbdee0c9714bed031abe5c3c91aa1132ae7708f20e9640eb89",
+    "ivbMethodLineRange": [
+      512,
+      553
+    ],
+    "ivbMethod": "512:   _updateIVB(candle, tfMinutes) {\n513:     const candleDate = this._getCandleDate(candle);\n514:     if (!candleDate) return;\n515: \n516:     const inCash = this._inCashSession(candleDate);\n517:     // FIX 2026-03-29: Use actual date string, not day-of-week (getUTCDay returns 0-6)\n518:     // This ensures daily reset happens per calendar day, not per weekday\n519:     const currentDay = candleDate.toISOString().slice(0, 10);\n520: \n521: \n522:     // Detect this timeframe's new session; its IVB range remains local.\n523:     const newSession = currentDay !== this.sessionDay && inCash;\n524:     if (newSession) {\n525:       this.sessionDay = currentDay;\n526:       this.ivbHigh = h(candle);\n527:       this.ivbLow = l(candle);\n528:       this.ivbLocked = false;\n529:       this.ivbBarCount = 1;\n530:       this.ivbDirection = 0;\n531:       return;\n532:     }\n533: \n534:     // Build IVB during first N minutes\n535:     const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);\n536:     if (inCash && !this.ivbLocked) {\n537:       this.ivbBarCount++;\n538:       const hi = h(candle);\n539:       const lo = l(candle);\n540:       if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;\n541:       if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;\n542:       if (this.ivbBarCount >= ivbBarsNeeded) {\n543:         this.ivbLocked = true;\n544:       }\n545:     }\n546: \n547:     // IVB breakout direction (first breakout of the day)\n548:     if (this.ivbLocked && this.ivbDirection === 0) {\n549:       const close = c(candle);\n550:       if (close > this.ivbHigh) this.ivbDirection = 1;\n551:       else if (close < this.ivbLow) this.ivbDirection = -1;\n552:     }\n553:   }"
+  },
+  {
+    "commit": "6edd04c556a08755ddd3c86e26b618f9e7ad5b43 2026-12-08T18:53:19Z Fixed SmartMoneySweep Eastern session clock",
+    "file": "modules/SmartMoneySweep.js",
+    "sha256": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+    "ivbMethodLineRange": [
+      514,
+      555
+    ],
+    "ivbMethod": "514:   _updateIVB(candle, tfMinutes) {\n515:     const candleTime = this._getCandleTime(candle);\n516:     if (!candleTime) return;\n517: \n518:     const inCash = this._inCashSession(candleTime);\n519:     // FIX 2026-03-29: Use actual date string, not day-of-week (getUTCDay returns 0-6)\n520:     // This ensures daily reset happens per calendar day, not per weekday\n521:     const currentDay = candleTime.date.toISOString().slice(0, 10);\n522: \n523: \n524:     // Detect this timeframe's new session; its IVB range remains local.\n525:     const newSession = currentDay !== this.sessionDay && inCash;\n526:     if (newSession) {\n527:       this.sessionDay = currentDay;\n528:       this.ivbHigh = h(candle);\n529:       this.ivbLow = l(candle);\n530:       this.ivbLocked = false;\n531:       this.ivbBarCount = 1;\n532:       this.ivbDirection = 0;\n533:       return;\n534:     }\n535: \n536:     // Build IVB during first N minutes\n537:     const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);\n538:     if (inCash && !this.ivbLocked) {\n539:       this.ivbBarCount++;\n540:       const hi = h(candle);\n541:       const lo = l(candle);\n542:       if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;\n543:       if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;\n544:       if (this.ivbBarCount >= ivbBarsNeeded) {\n545:         this.ivbLocked = true;\n546:       }\n547:     }\n548: \n549:     // IVB breakout direction (first breakout of the day)\n550:     if (this.ivbLocked && this.ivbDirection === 0) {\n551:       const close = c(candle);\n552:       if (close > this.ivbHigh) this.ivbDirection = 1;\n553:       else if (close < this.ivbLow) this.ivbDirection = -1;\n554:     }\n555:   }"
+  },
+  {
+    "commit": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2 2026-12-16T10:41:20Z fix(calendar): derive Black Friday as a civil date",
+    "file": "modules/SmartMoneySweep.js",
+    "sha256": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c",
+    "ivbMethodLineRange": [
+      514,
+      555
+    ],
+    "ivbMethod": "514:   _updateIVB(candle, tfMinutes) {\n515:     const candleTime = this._getCandleTime(candle);\n516:     if (!candleTime) return;\n517: \n518:     const inCash = this._inCashSession(candleTime);\n519:     // FIX 2026-03-29: Use actual date string, not day-of-week (getUTCDay returns 0-6)\n520:     // This ensures daily reset happens per calendar day, not per weekday\n521:     const currentDay = candleTime.date.toISOString().slice(0, 10);\n522: \n523: \n524:     // Detect this timeframe's new session; its IVB range remains local.\n525:     const newSession = currentDay !== this.sessionDay && inCash;\n526:     if (newSession) {\n527:       this.sessionDay = currentDay;\n528:       this.ivbHigh = h(candle);\n529:       this.ivbLow = l(candle);\n530:       this.ivbLocked = false;\n531:       this.ivbBarCount = 1;\n532:       this.ivbDirection = 0;\n533:       return;\n534:     }\n535: \n536:     // Build IVB during first N minutes\n537:     const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);\n538:     if (inCash && !this.ivbLocked) {\n539:       this.ivbBarCount++;\n540:       const hi = h(candle);\n541:       const lo = l(candle);\n542:       if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;\n543:       if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;\n544:       if (this.ivbBarCount >= ivbBarsNeeded) {\n545:         this.ivbLocked = true;\n546:       }\n547:     }\n548: \n549:     // IVB breakout direction (first breakout of the day)\n550:     if (this.ivbLocked && this.ivbDirection === 0) {\n551:       const close = c(candle);\n552:       if (close > this.ivbHigh) this.ivbDirection = 1;\n553:       else if (close < this.ivbLow) this.ivbDirection = -1;\n554:     }\n555:   }"
+  }
+]

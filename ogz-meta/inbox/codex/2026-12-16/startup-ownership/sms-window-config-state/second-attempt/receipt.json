@@ -1,0 +1,32 @@
+{
+  "classification": "fixture_output_transport_failure",
+  "launcherExitCode": 1,
+  "productionSourceChanged": false,
+  "completedBaselineCases": 11,
+  "afterPhaseStarted": false,
+  "error": {
+    "message": "EAGAIN: resource temporarily unavailable, write",
+    "stack": "Error: EAGAIN: resource temporarily unavailable, write\n    at Object.writeFileSync (node:fs:2430:20)\n    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/fixtures/config-state.cjs:246:6)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/fixtures/config-state.cjs:249:7)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)"
+  },
+  "childDiagnostics": {
+    "status": null,
+    "signal": null,
+    "error": null,
+    "captureStatus": "Not recorded by this fixture version. No exact child field values are asserted."
+  },
+  "sourcePathEvidence": "The before child caught writeFileSync(1, phase JSON) EAGAIN at main line246, recorded all11 completed cases, then reached process.exit(1); parent exits on child.status at line25. This supports output failure, not a production assertion failure. Exact spawnSync fields were not printed.",
+  "artifacts": {
+    "before-partial.json": {
+      "bytes": 330955,
+      "sha256": "351b71a0fa2098c4f886bddec2f4e83444733e88eb93cc3496ff3535a07c4849"
+    },
+    "config-state.cjs": {
+      "bytes": 15341,
+      "sha256": "1203a8fd6d9f657ac2daea4105b3d5bde3fa45b02e7ab2424113ab98956d3b63"
+    },
+    "probe.log": {
+      "bytes": 298797,
+      "sha256": "007437b5c8eb956408ef688d1dd8088c2d487779f551e49f3c2d755ec9396312"
+    }
+  }
+}

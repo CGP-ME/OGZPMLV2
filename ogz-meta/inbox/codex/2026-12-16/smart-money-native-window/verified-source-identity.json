@@ -1,0 +1,75 @@
+{
+  "headAtVerification": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+  "loadedSource": {
+    "modules/SmartMoneySweep.js": {
+      "sha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "bytes": 48899
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+      "bytes": 134243
+    },
+    "tools/strategy-parity.js": {
+      "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+      "bytes": 11624
+    },
+    "modules/MultiTimeframeAdapter.js": {
+      "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "bytes": 21568
+    },
+    "core/CandleProcessor.js": {
+      "sha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+      "bytes": 62080
+    },
+    "core/TradingLoop.js": {
+      "sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "bytes": 103911
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+      "bytes": 47948
+    },
+    "run-empire-v2.js": {
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "bytes": 188570
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "bytes": 274370
+    },
+    "config/settings.json": {
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "bytes": 143703
+    },
+    "config/internals.json": {
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207
+    },
+    "pine-transpiler/modules/SmartMoneySweep-v4.js": {
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "bytes": 35675
+    },
+    "test/helpers/require-isolation.cjs": {
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853
+    }
+  },
+  "currentOwnedSource": {
+    "modules/SmartMoneySweep.js": {
+      "sha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "bytes": 48899
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+      "bytes": 134243
+    },
+    "tools/strategy-parity.js": {
+      "sha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+      "bytes": 11624
+    }
+  }
+}

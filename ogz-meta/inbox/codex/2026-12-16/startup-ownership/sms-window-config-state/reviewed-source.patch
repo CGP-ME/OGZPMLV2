@@ -1,0 +1,24 @@
+diff --git a/modules/SmartMoneySweep.js b/modules/SmartMoneySweep.js
+index a9b414a4..cf9432f6 100644
+--- a/modules/SmartMoneySweep.js
++++ b/modules/SmartMoneySweep.js
+@@ -78,11 +78,19 @@ class SmartMoneySweep {
+     this.lvnPctile = requireFiniteConfig(config, 'lvnPctile');
+ 
+     // ─── IVB Config ───
++    const ivbWindowChanged = this.ivbMinutes !== undefined && (
++      this.ivbMinutes !== config.ivbMinutes
++      || this.cashSessionStart !== config.cashSessionStartHour
++      || this.cashSessionStartMin !== config.cashSessionStartMinute
++    );
+     this.ivbMinutes = requireFiniteConfig(config, 'ivbMinutes');
+     this.cashSessionStart = requireFiniteConfig(config, 'cashSessionStartHour');
+     this.cashSessionStartMin = requireFiniteConfig(config, 'cashSessionStartMinute');
+     this.cashSessionEndHour = requireFiniteConfig(config, 'cashSessionEndHour');
+     this.cashSessionEndMin = requireFiniteConfig(config, 'cashSessionEndMinute');
++    // The retained range and first breakout belong to this configured interval.
++    // Rebuild only IVB state from the next native snapshot when its bounds change.
++    if (ivbWindowChanged) this.resetDaily();
+ 
+     // ─── Candle Classification Config ───
+     this.volAvgLen = requireFiniteConfig(config, 'volAvgLen');

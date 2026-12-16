@@ -373,3 +373,17 @@ it does not change the periodic retention guarantee or calibrate a trading value
 `EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION` records the strategy's existing fast period **9**, slow period **20**, first-period SMA seed, supplied-history calculation, and `CandleHelper.c` close source. The December 16 repair does not select or change these values: it carries the actual entry pair into the frozen strategy policy and uses the same calculation at exit. Generic `indicators.emaPeriods=[20,50,200]` is a separate owner and does not configure this pair.
 
 This is an existing source-owned definition, **not a calibrated recommendation and not currently a customer-adjustable period pair**. The customer strategy/exit controls remain distinct. No new period selector or hidden setting was added in the plumbing repair. Further authorized work must expose and verify an owner-specific setting before claiming customers can change these periods; parameter/performance evidence remains open. [Source and actual-owner verification](../../2026-12-16/startup-ownership/ema-reversal-input/README.md), [independent review](../../2026-12-16/ema-reversal-independent-review/README.md). No value replacement or paper-runtime activation occurred in this delivery.
+
+## 2026-12-16 — Existing SmartMoneySweep opening-window controls
+
+These are existing canonical values, unchanged by the native-window/settings-state repair. The working and committed settings agree on all five values. This records their provenance and mechanism evidence, not profitable calibration.
+
+| Configuration owner in `config/settings.json` | Exact stored value | Effect and existing customer surface |
+| --- | --- | --- |
+| `strategies.SmartMoneySweep.ivbMinutes` | `30` minutes | Duration measured from captured native candles; existing editable ConfigLoader descriptor applies on the next SMS observation/evaluation. |
+| `strategies.SmartMoneySweep.cashSessionStartHour` | `9` | Cash-opening hour in the strategy's existing Eastern-time convention; existing settings descriptor/session evaluation. |
+| `strategies.SmartMoneySweep.cashSessionStartMinute` | `30` | Cash-opening minute; changes the native window boundary and existing session evaluation. |
+| `strategies.SmartMoneySweep.cashSessionEndHour` | `16` | Existing cash-session end hour; unchanged by this repair. |
+| `strategies.SmartMoneySweep.cashSessionEndMinute` | `0` | Existing cash-session end minute; unchanged by this repair. |
+
+[The delivery packet](../../2026-12-16/smart-money-native-window/DELIVERY.md) links actual isolated ConfigLoader save/publication, retained caller and native-coverage evidence. Duration/start changes rebuild only their dependent IVB state; unrelated settings and consumed/CVD memory remain. The existing settings/WebSocket path is source-traced. Browser rendering, every cross-field calendar combination and natural paper application were not verified. These values have not been calibrated across the strategy gauntlet; synthetic 31/45/60-minute and shifted-start fixture values were never applied to operator configuration and are not recommended defaults.

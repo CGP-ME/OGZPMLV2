@@ -1,0 +1,47 @@
+{
+  "completed": true,
+  "launcherExitCode": 0,
+  "childDiagnostics": [
+    {
+      "phase": "before",
+      "status": 0,
+      "signal": null,
+      "error": null
+    },
+    {
+      "phase": "after",
+      "status": 0,
+      "signal": null,
+      "error": null
+    }
+  ],
+  "baselineCases": 11,
+  "candidateCases": 11,
+  "actualConfigPublicationsPerPhase": 18,
+  "ordinaryUnchangedControlEqual": true,
+  "publicationSequenceEqual": true,
+  "loadedRepositorySourcesPerPhase": 50,
+  "loadedFixtureFilesPerPhase": 1,
+  "pinnedSourceFiles": 64,
+  "readyCoverageReceiptOccurrencesChecked": 75,
+  "uniqueReadyNativeWindows": 4,
+  "unexpectedWarningOrErrorLines": [],
+  "existingSafetyLog": {
+    "count": 2,
+    "producer": "modules/SmartMoneySweep.js:1007 console.log",
+    "qualification": "One unchanged preexisting short-stop calculation diagnostic in each phase. No new stop policy is introduced by this patch."
+  },
+  "caseNames": [
+    "ordinary-unchanged-window",
+    "same-value-publication-keeps-cache",
+    "unrelated-config-keeps-cache",
+    "changed-window-preserves-consumed-and-cvd",
+    "30-to-45-real-callback",
+    "45-to-30-shorter-window",
+    "changed-start-minute",
+    "changed-start-hour",
+    "extended-window-waits-for-real-close",
+    "extended-window-native-gap",
+    "unlocked-window-config-change"
+  ]
+}

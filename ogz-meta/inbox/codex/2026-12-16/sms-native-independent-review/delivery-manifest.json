@@ -1,0 +1,33 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 12601,
+      "sha256": "8f26d86035cbf72000b1d7e8ebe456efa212b8b27f846f4074182d77ab2b988c"
+    },
+    "review-source-identity.json": {
+      "bytes": 5153,
+      "sha256": "e1d85fcc7f0fac7d3d2150d5e252d294889b7e7ada6283c2cf3ffc7574c087f4"
+    },
+    "fixtures/review.cjs": {
+      "bytes": 13712,
+      "sha256": "4e7b56ece3f03597342c3bd3caf55994d6d9f1e995337bb9f9dc43f9dab52e81"
+    },
+    "review.log.gz": {
+      "bytes": 4261,
+      "sha256": "26f775112ad1859e5ca72b91e3abeb63a0d3c6ad684a1e151e371d96afac8ab9"
+    },
+    "fixtures/pinned-source.json.gz": {
+      "bytes": 215961,
+      "sha256": "cd8922623ba05e914776e81dbf00e4586c5ff42b2b3de80c71ccd99ac24c0fec"
+    },
+    "compression-manifest.json": {
+      "bytes": 781,
+      "sha256": "8a024515f62b67d4770765c9121c216e3a0dc23363709d9222289702a697b894"
+    },
+    "PACKAGING.md": {
+      "bytes": 842,
+      "sha256": "0ba5c24d7422527d307e743ddcacbd60d2e5cda49633f3350ee332301bca0932"
+    }
+  },
+  "reviewOutcome": "actionable inherited ivbMinutes/configuration-state defect; no other actionable native-window defect found in stated boundary"
+}

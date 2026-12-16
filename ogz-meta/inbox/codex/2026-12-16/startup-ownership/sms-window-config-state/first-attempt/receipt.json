@@ -1,0 +1,18 @@
+{
+  "exitCode": 1,
+  "classification": "fixture_output_transport_failure",
+  "stage": "Parent JSON parse after baseline phase output; zero child status is inferred from the parent status check, not a recorded field.",
+  "sourceChanged": false,
+  "candidateSha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+  "evidence": "Before output reached complete:true, phase:before and caseCount:11. Parent then failed to parse a truncated JSON record. The child used console.log for the large JSON followed by immediate process.exit(0). No after child or child assertion-failure receipt appears. Exact child status/signal/error were not printed; the source path supports output transport failure.",
+  "files": {
+    "config-state.cjs": "5d1cd6986edff6c10e95c8de7062db3539c47dd7a32a8be72e2a8da313f1412d",
+    "probe.log": "1403015cc36d73720cebd7432e1c42653f41fe1db66678b62889f02da73ebc18"
+  },
+  "childDiagnostics": {
+    "status": null,
+    "signal": null,
+    "error": null,
+    "captureStatus": "Not recorded by this fixture version. Parent reached JSON.parse after its nonzero-status check; this supports a zero child status but is source-path inference, not a recorded spawnSync field."
+  }
+}

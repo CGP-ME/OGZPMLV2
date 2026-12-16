@@ -114,6 +114,31 @@ function clearModuleCache(absPath) {
 function runSmartMoneyPair(work, opts) {
   const SmartMoneySweep = require(path.join(projectRoot, 'modules/SmartMoneySweep'));
   const ConfigLoader = require(path.join(projectRoot, 'foundation/ConfigLoader'));
+  const MultiTimeframeAdapter = require(path.join(projectRoot, 'modules/MultiTimeframeAdapter'));
+  const { t } = require(path.join(projectRoot, 'core/CandleHelper'));
+  const minBar = opts.minBar != null ? opts.minBar : 200;
+  const scopeFields = ['symbol', 'brokerId', 'accountId', 'accountIdSource', 'assetClass', 'executionMode'];
+  const activeTimeframes = ConfigLoader.get('orchestrator.mtfTimeframes');
+  const invalidIndex = work.findIndex(candle => !Number.isFinite(t(candle))
+    || !Number.isFinite(candle.etime) || candle.etime <= t(candle)
+    || candle.historyComplete !== true || !activeTimeframes.includes(candle.timeframe)
+    || scopeFields.some(field => typeof candle[field] !== 'string' || !candle[field].trim()
+      || candle[field] !== work[0][field]));
+  if (!work.length || invalidIndex >= 0) {
+    return {
+      preset: 'smartmoney', status: 'unavailable', reason: 'native_input_metadata_incomplete',
+      compared: 0, mismatches: [], totalBars: work.length, minBar,
+      nativeInput: { source: 'parity_native_input', firstInvalidBar: invalidIndex,
+        required: ['native t and etime', 'historyComplete=true', 'configured native timeframe',
+          'one supplied symbol/broker/account/accountIdSource/assetClass/executionMode scope'] },
+    };
+  }
+  const serviceConfig = ConfigLoader.get('orchestrator.mtfConfluenceService');
+  const mtf = new MultiTimeframeAdapter({
+    baseTimeframe: activeTimeframes[0], activeTimeframes,
+    minReadyTimeframes: serviceConfig.minReadyTimeframes, weights: serviceConfig.weights,
+    maxCandlesByTimeframe: ConfigLoader.get('internals.multiTimeframe.maxCandlesByTimeframe'),
+  });
   const pinePath = path.join(projectRoot, 'pine-transpiler/modules/SmartMoneySweep-v4.js');
   clearModuleCache(pinePath);
   const PineMod = require(pinePath);
@@ -122,9 +147,10 @@ function runSmartMoneyPair(work, opts) {
     ...ConfigLoader.getConfigFileValue('strategies.SmartMoneySweep'),
     debug: ConfigLoader.getInternalsFileValue('observability.smartMoneyDebug') === true,
   }));
-  const minBar = opts.minBar != null ? opts.minBar : 200;
   const mismatches = [];
   let compared = 0;
+  let unavailableBars = 0;
+  const unavailableReasons = {};
   const fields = new Set(opts.fields);
   const levelEps = 1e-6;
   const confEps = 1e-9;
@@ -132,14 +158,25 @@ function runSmartMoneyPair(work, opts) {
   for (let i = 0; i < work.length; i++) {
     const slice = work.slice(0, i + 1);
     const candle = work[i];
+    mtf.ingestCandle(candle, candle.timeframe);
+    const nativeSnapshot = mtf.captureDecisionSnapshot(candle);
     const nSig = native.update(candle, slice, {
       source: 'parity_native_input', symbol: candle.symbol, timeframe: candle.timeframe,
-      cutoff: candle.etime ?? candle.timestamp, candles: slice,
-    });
+      cutoff: candle.etime,
+      candles: slice.filter(row => t(row) <= t(candle) && row.etime <= candle.etime),
+    }, nativeSnapshot);
     const pSig = PineMod.evaluate({ priceHistory: slice });
 
     if (i < minBar) continue;
     if (opts.sampleEvery > 1 && i % opts.sampleEvery !== 0) continue;
+
+    const unavailable = native.historyStatus.status !== 'ready' ? native.historyStatus.reason
+      : native.ivbCoverage?.status !== 'ready' ? native.ivbCoverage?.reason || 'native_window_unavailable' : null;
+    if (unavailable) {
+      unavailableBars++;
+      unavailableReasons[unavailable] = (unavailableReasons[unavailable] || 0) + 1;
+      continue;
+    }
 
     compared++;
     const row = { bar: i, timestamp: candle.timestamp };
@@ -183,10 +220,14 @@ function runSmartMoneyPair(work, opts) {
 
   return {
     preset: 'smartmoney',
+    status: unavailableBars ? 'incomplete' : compared ? 'complete' : 'unavailable',
     compared,
     mismatches,
     totalBars: work.length,
     minBar,
+    nativeInput: { source: 'MultiTimeframeAdapter.captureDecisionSnapshot', unavailableBars,
+      unavailableReasons, lastProfileHistory: native.historyStatus,
+      lastOpeningWindow: native.ivbCoverage },
   };
 }
 
@@ -248,6 +289,9 @@ Options:
   console.log('\n--- Strategy parity ---');
   console.log(JSON.stringify(result, null, 2));
 
+  if (result.status !== 'complete') {
+    process.exit(2);
+  }
   if (result.mismatches.length && args.exitOnDiff) {
     process.exit(1);
   }

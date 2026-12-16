@@ -57,6 +57,7 @@ class SmartMoneySweep {
     this.ivbLocked = false;
     this.ivbBarCount = 0;
     this.ivbDirection = 0;  // 0=none, 1=long, -1=short
+    this.ivbCoverage = null;
     this.sessionDay = '';
 
     this.cvd = 0;
@@ -77,11 +78,19 @@ class SmartMoneySweep {
     this.lvnPctile = requireFiniteConfig(config, 'lvnPctile');
 
     // ─── IVB Config ───
+    const ivbWindowChanged = this.ivbMinutes !== undefined && (
+      this.ivbMinutes !== config.ivbMinutes
+      || this.cashSessionStart !== config.cashSessionStartHour
+      || this.cashSessionStartMin !== config.cashSessionStartMinute
+    );
     this.ivbMinutes = requireFiniteConfig(config, 'ivbMinutes');
     this.cashSessionStart = requireFiniteConfig(config, 'cashSessionStartHour');
     this.cashSessionStartMin = requireFiniteConfig(config, 'cashSessionStartMinute');
     this.cashSessionEndHour = requireFiniteConfig(config, 'cashSessionEndHour');
     this.cashSessionEndMin = requireFiniteConfig(config, 'cashSessionEndMinute');
+    // The retained range and first breakout belong to this configured interval.
+    // Rebuild only IVB state from the next native snapshot when its bounds change.
+    if (ivbWindowChanged) this.resetDaily();
 
     // ─── Candle Classification Config ───
     this.volAvgLen = requireFiniteConfig(config, 'volAvgLen');
@@ -179,11 +188,11 @@ class SmartMoneySweep {
     };
   }
 
-  update(candle, priceHistory, history) { return this._update(candle, priceHistory, true, history); }
+  update(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, true, history, nativeSnapshot); }
 
-  observe(candle, priceHistory, history) { return this._update(candle, priceHistory, false, history); }
+  observe(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, false, history, nativeSnapshot); }
 
-  _update(candle, priceHistory, emitEntries, history) {
+  _update(candle, priceHistory, emitEntries, history, nativeSnapshot) {
     this._applyConfig(this.configProvider());
     this.historyStatus = this.describeHistory(candle, history);
     if (this.historyStatus.status !== 'ready') return null;
@@ -198,7 +207,7 @@ class SmartMoneySweep {
     if (!vp) return null;
 
     // ─── Step 2: IVB ───
-    this._updateIVB(candle, tfMinutes);
+    this._updateIVB(candle, nativeSnapshot);
 
     // ─── Helpers ───
     const volAvg = this._smaVolume(priceHistory, this.volAvgLen);
@@ -333,6 +342,7 @@ class SmartMoneySweep {
         ivbHigh: this.ivbHigh,
         ivbLow: this.ivbLow,
         ivbDirection: this.ivbDirection,
+        ivbCoverage: this.ivbCoverage,
         profileBias: vp.profileBias,
         conditionsMet: result.conditionsMet,
         rawConfidence: result.rawConfidence,
@@ -361,6 +371,7 @@ class SmartMoneySweep {
     this.ivbLocked = false;
     this.ivbBarCount = 0;
     this.ivbDirection = 0;
+    this.ivbCoverage = null;
     this.sessionDay = '';
   }
 
@@ -511,7 +522,7 @@ class SmartMoneySweep {
   // IVB — Initial Volume Breakout (First 30 Min Range)
   // ═══════════════════════════════════════════════════════════════════
 
-  _updateIVB(candle, tfMinutes) {
+  _updateIVB(candle, nativeSnapshot) {
     const candleTime = this._getCandleTime(candle);
     if (!candleTime) return;
 
@@ -521,28 +532,63 @@ class SmartMoneySweep {
     const currentDay = candleTime.date.toISOString().slice(0, 10);
 
 
-    // Detect this timeframe's new session; its IVB range remains local.
+    // Keep this strategy instance's session and first-breakout state local.
     const newSession = currentDay !== this.sessionDay && inCash;
     if (newSession) {
+      this.resetDaily();
       this.sessionDay = currentDay;
-      this.ivbHigh = h(candle);
-      this.ivbLow = l(candle);
-      this.ivbLocked = false;
-      this.ivbBarCount = 1;
-      this.ivbDirection = 0;
-      return;
     }
 
-    // Build IVB during first N minutes
-    const ivbBarsNeeded = Math.round(this.ivbMinutes / tfMinutes);
+    // Measure the configured cash-open interval from one completed native frame.
+    // Calls, late first observations and entry-frame OHLC do not define its bounds.
     if (inCash && !this.ivbLocked) {
-      this.ivbBarCount++;
-      const hi = h(candle);
-      const lo = l(candle);
-      if (this.ivbHigh === null || hi > this.ivbHigh) this.ivbHigh = hi;
-      if (this.ivbLow === null || lo < this.ivbLow) this.ivbLow = lo;
-      if (this.ivbBarCount >= ivbBarsNeeded) {
+      const minuteStart = candleTime.timestamp - candleTime.date.getUTCSeconds() * 1000
+        - candleTime.date.getUTCMilliseconds();
+      const windowStart = minuteStart - (candleTime.minuteOfDay
+        - (this.cashSessionStart * 60 + this.cashSessionStartMin)) * 60000;
+      const windowEnd = windowStart + this.ivbMinutes * 60000;
+      const cutoff = nativeSnapshot?.candleEndTime;
+      const coverage = {
+        status: 'unavailable', source: 'MultiTimeframeAdapter.captureDecisionSnapshot',
+        cutoff: Number.isFinite(cutoff) ? cutoff : null,
+        windowStart, windowEnd, timeframe: null, coveredMilliseconds: 0, frames: [],
+      };
+      this.ivbCoverage = coverage;
+      let selected = null;
+      if (!Number.isFinite(cutoff) || !nativeSnapshot?.candles) {
+        coverage.reason = 'native_capture_unavailable';
+      } else {
+        // Capture order is configured native frame order; never combine frames.
+        for (const [timeframe, history] of Object.entries(nativeSnapshot.candles)) {
+          const rows = history.filter(row => row.historyComplete === true
+            && t(row) >= windowStart && row.etime <= windowEnd && row.etime <= cutoff);
+          const intervals = rows.map(row => ({ start: t(row), end: row.etime }));
+          const gaps = [];
+          let cursor = windowStart;
+          let coveredMilliseconds = 0;
+          let overlaps = false;
+          for (const interval of intervals) {
+            if (interval.start > cursor) gaps.push({ start: cursor, end: interval.start });
+            if (interval.start < cursor) overlaps = true;
+            coveredMilliseconds += Math.max(0, interval.end - Math.max(cursor, interval.start));
+            cursor = Math.max(cursor, interval.end);
+          }
+          if (cursor < windowEnd) gaps.push({ start: cursor, end: windowEnd });
+          const complete = intervals.length > 0 && gaps.length === 0 && !overlaps;
+          coverage.frames.push({ timeframe, candleCount: rows.length, intervals, gaps, overlaps, coveredMilliseconds });
+          if (!selected && complete) selected = { timeframe, rows, coveredMilliseconds };
+        }
+        coverage.reason = cutoff < windowEnd ? 'window_not_closed'
+          : !selected ? 'native_window_incomplete' : null;
+      }
+      if (!coverage.reason) {
+        this.ivbHigh = Math.max(...selected.rows.map(row => h(row)));
+        this.ivbLow = Math.min(...selected.rows.map(row => l(row)));
+        this.ivbBarCount = selected.rows.length;
         this.ivbLocked = true;
+        coverage.status = 'ready';
+        coverage.timeframe = selected.timeframe;
+        coverage.coveredMilliseconds = selected.coveredMilliseconds;
       }
     }
 

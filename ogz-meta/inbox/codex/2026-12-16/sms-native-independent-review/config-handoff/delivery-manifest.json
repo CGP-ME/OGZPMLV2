@@ -1,0 +1,33 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 12467,
+      "sha256": "632a791f828694844ae021a962c737d9abc1bc50414f6e24c7c545db80836f87"
+    },
+    "review-source-identity.json": {
+      "bytes": 5562,
+      "sha256": "458d7bfee1010a62bb7d40aeeec8aecb2097a89a05cdba251b2f96f8d9a91e6f"
+    },
+    "fixtures/review.cjs": {
+      "bytes": 16923,
+      "sha256": "3485af3e1a154efd9ee0dd19afe108d4916548d2cf23e6d528c93f25973c6985"
+    },
+    "review.log.gz": {
+      "bytes": 1907,
+      "sha256": "15e3100b305a095f7da1a939f8efa5034a62a34c05aea3b8241f1ff6c57f835d"
+    },
+    "fixtures/pinned-source.json.gz": {
+      "bytes": 216752,
+      "sha256": "643d95ecc3afc3bf46bd9c7c91aa0a84a8bac842661d43b5cae322f26292f7e7"
+    },
+    "compression-manifest.json": {
+      "bytes": 781,
+      "sha256": "ebaedfc8b4b41a583ba78782546027911e6872333b318a2ecc6db9b6f23b3eb4"
+    },
+    "PACKAGING.md": {
+      "bytes": 620,
+      "sha256": "02fc0bccaa078fe2cd64bcdb97070516d497d031d57c0be5e697938e2987f453"
+    }
+  },
+  "reviewOutcome": "No actionable defect established in the focused corrected settings handoff; full scope and limits in unchanged report"
+}

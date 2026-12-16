@@ -1,0 +1,38 @@
+--- before-run/fixtures/window.cjs
++++ after-run/fixtures/window.cjs
+@@ -208,7 +208,7 @@
+   cases.push({ name, state: inspect(h.instance()), result });
+ }
+ 
+-function parityCase(name, rows, minBar, expectedAfterStatus) {
++function parityCase(name, rows, minBar, missingMetadata) {
+   const filename = path.join(temp, `${name}.json`);
+   // Aliases preserve the same native row values for the existing Pine input API.
+   fs.writeFileSync(filename, JSON.stringify(rows.map(row => ({ ...row, open: row.o, high: row.h,
+@@ -219,16 +219,20 @@
+   const marker = '\n--- Strategy parity ---\n';
+   const index = run.stdout.indexOf(marker);
+   const result = index < 0 ? null : JSON.parse(run.stdout.slice(index + marker.length));
+-  check(`${name}: CLI completed`, run.status, mode === 'before' || expectedAfterStatus === 'complete' ? 0 : 2);
+-  check(`${name}: explicit completeness`, result?.status ?? null, mode === 'before' ? null : expectedAfterStatus);
+-  if (mode === 'after') check(`${name}: compared qualified bars`, result.compared > 0, expectedAfterStatus === 'complete');
++  // The baseline exposed an existing Pine compiler refusal before comparison.
++  // Do not replace the Pine implementation or treat that failure as parity proof.
++  const metadataRefusal = mode === 'after' && missingMetadata;
++  check(`${name}: actual CLI outcome`, run.status, metadataRefusal ? 2 : 1);
++  check(`${name}: explicit completeness`, result?.status ?? null, metadataRefusal ? 'unavailable' : null);
++  if (metadataRefusal) check(`${name}: no claimed comparisons`, result.compared, 0);
++  else check(`${name}: inherited Pine refusal stays visible`, run.stderr.includes('PINE_LOAD_REFUSED'), true);
+   cases.push({ name, command, status: run.status, error: run.error?.message ?? null,
+     stdout: run.stdout, stderr: run.stderr, result });
+ }
+ const parityPrior = priorHistory('5m');
+-parityCase('parity-missing-metadata', late5m().map(({ etime, historyComplete, accountId, ...row }) => row), 0, 'unavailable');
+-parityCase('parity-complete-native-window', [...parityPrior, ...opening5m()], parityPrior.length + 5, 'complete');
+-parityCase('parity-incomplete-native-window', [...parityPrior, ...late5m()], parityPrior.length, 'incomplete');
++parityCase('parity-missing-metadata', late5m().map(({ etime, historyComplete, accountId, ...row }) => row), 0, true);
++parityCase('parity-complete-native-window', [...parityPrior, ...opening5m()], parityPrior.length + 5, false);
++parityCase('parity-incomplete-native-window', [...parityPrior, ...late5m()], parityPrior.length, false);
+ 
+ const failed = checks.filter(check => !check.pass);
+ console.log('SMS_NATIVE_WINDOW_SUMMARY=' + JSON.stringify({ mode, source, policy,

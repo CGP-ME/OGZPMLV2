@@ -1,0 +1,38 @@
+[
+  {
+    "raw": "before.log",
+    "delivered": "before.log.gz",
+    "rawBytes": 58790,
+    "compressedBytes": 5449,
+    "rawSha256": "92e3c3ee58fc070dc8e4a01ba79c03c1ff2b6513cb8a6e08e4509403ac257bc0",
+    "compressedSha256": "8505d826a8df4c3555caefb88b6f893b7b8c561b6bfcad65b6040a8a45e15209",
+    "losslessVerified": true
+  },
+  {
+    "raw": "before-summary.json",
+    "delivered": "before-summary.json.gz",
+    "rawBytes": 41549,
+    "compressedBytes": 4427,
+    "rawSha256": "ce32f0291c89bcf4843dfc5922c51ccaa5a6370dabb7774fcbe50fb3397225a9",
+    "compressedSha256": "8dfde559f63e485d71c72b09aa3980ce10ed4abdc979a4407975e169cb342949",
+    "losslessVerified": true
+  },
+  {
+    "raw": "after.log",
+    "delivered": "after.log.gz",
+    "rawBytes": 150506,
+    "compressedBytes": 7793,
+    "rawSha256": "7deba216c65207a21c61390ba6cddfd052a2faa564e05fe60ed0b5d9def246f2",
+    "compressedSha256": "c593c4a44ed0f7a4c6f1ec2cab35e4c069e03e43d3d62ca4dcda086b087cc6ea",
+    "losslessVerified": true
+  },
+  {
+    "raw": "after-summary.json",
+    "delivered": "after-summary.json.gz",
+    "rawBytes": 133247,
+    "compressedBytes": 6769,
+    "rawSha256": "d6a75a6e25eeba88cbcebaab0a0d61ef808e9de221df952608f422bca4cf66c6",
+    "compressedSha256": "4e59391591bb5905bca017644c321e7f806cc860edd0d3827621ed4d1af47cd1",
+    "losslessVerified": true
+  }
+]

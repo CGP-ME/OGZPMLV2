@@ -1,0 +1,17 @@
+# Configured native SmartMoneySweep opening-window delivery
+
+Date: 2026-12-16. Source: the frozen native-window author packet, independent source/caller review, separately attributed configuration-state correction and independent re-review. Why kept: identifies the complete delivered behavior without erasing the initial defect or treating an isolated result as runtime acceptance.
+
+The actual configured interval now uses one complete same-scope native frame from the captured MTF input. Both registered observation and entry callers pass that input. Late, coarse or incomplete entry candles no longer stand in for the opening interval. The module reports its interval, selected frame and coverage. No local candle construction or mixed-frame fabrication was added. Existing non-IVB scoring, stops, targets and consumed-setup ownership remain.
+
+The first independent review also reproduced an inherited settings-state omission: after a supported 30→45 minute setting change, a retained module scored its old 30-minute range. The separate eight-line correction uses the existing IVB lifecycle reset when the duration or cash-open boundary changes; the next native observation measures the new interval. CVD, consumed sweep identities and candle-time cache remain. Same-value and unrelated settings preserve the existing range. These required parts of the configured native-window contract are delivered together, with their separate deltas and evidence retained.
+
+- [Original native-window author receipt](README.md) and [compact before/after results](verification-compact.json). Native coverage checks passed; Pine completeness has the stated existing PINE_LOAD_REFUSED limitation, not a successful full parity result.
+- [Initial independent review](../sms-native-independent-review/README.md): actual retained-vs-fresh signal discrepancy, reproduced in the original base module; this was not a newly introduced native-input regression.
+- [Configuration-state author receipt](../startup-ownership/sms-window-config-state/README.md): real ConfigLoader save/publication, registered callback and native capture inside isolation. Prior output-transport failures are retained.
+- [Independent correction review](../sms-native-independent-review/config-handoff/README.md): 12 actual-method groups, unchanged controls, before/after/current-config comparison, exact source and explicit substitution limits.
+- [Final delivery identity](final-delivery-source-identity.json) and [complete production diff](final-reviewed-source.patch): SMS and parity source match the final review byte-for-byte; the orchestrator's two callback additions match the initial reviewed delta while preserving the separately delivered EMA and regime work.
+
+Current stored controls remain 30 minutes, cash start 09:30 and cash end 16:00 in the strategy's existing Eastern-time convention. No value was tuned or silently overridden. The provisional-values register records their owner, existing settings surface and remaining calibration/browser evidence.
+
+The existing non-IVB strategy conditions can still propose a trade while IVB evidence is unavailable; this repair does not invent a new entry gate. It does not reconstruct historical consumed setups or certify every cross-field calendar setting. Source and isolated actual-owner proof do not establish full arbitration, venue arrival, broker fills, paper runtime, dashboard rendering or profitability. No PM2, real settings, positions, banks, journals or recovery records were changed. Stop 3 remains open.

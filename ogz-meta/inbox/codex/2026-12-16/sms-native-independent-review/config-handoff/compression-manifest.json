@@ -1,0 +1,23 @@
+{
+  "files": [
+    {
+      "original": "review.log",
+      "archive": "review.log.gz",
+      "bytes": 14973,
+      "sha256": "20797b5f510a8c22a52c3f7abe823c043e8e00f6396d5470848ae58faaf278b2",
+      "compressedBytes": 1907,
+      "compressedSha256": "15e3100b305a095f7da1a939f8efa5034a62a34c05aea3b8241f1ff6c57f835d",
+      "roundTripVerified": true
+    },
+    {
+      "original": "fixtures/pinned-source.json",
+      "archive": "fixtures/pinned-source.json.gz",
+      "bytes": 1212808,
+      "sha256": "70fe6673450957da7d669d0a5f6d8c065b3012a4656dec840153b038c9e1410f",
+      "compressedBytes": 216752,
+      "compressedSha256": "643d95ecc3afc3bf46bd9c7c91aa0a84a8bac842661d43b5cae322f26292f7e7",
+      "roundTripVerified": true
+    }
+  ],
+  "rawOriginalsRetainedLocally": true
+}
