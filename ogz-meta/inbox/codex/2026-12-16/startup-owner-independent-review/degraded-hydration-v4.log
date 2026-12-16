@@ -1,0 +1,1807 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[CANDLE DATA] TSLA @ 1m unavailable: fixture REST unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Closed fixture-saved-position (TSLA); reference price=101 current=true; execution receipt price=unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[CANDLE DATA] TSLA @ 1m unavailable: fixture REST unavailable after fresh native observation
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Failed to close fixture-saved-position: fixture execution rejected
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: exit_reference_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] TSLA exit remains unclosed: current_exit_price_unavailable
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Closed fixture-saved-position (TSLA); reference price=100 current=false; execution receipt price=97
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Force-closing 1 stocks position(s)...
+{
+  "candidate": "16f06a35b4a6bc48212c76b94352c1fce9af665e",
+  "sourceSha256": {
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "run-empire-v2.js": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483",
+    "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "foundation/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "core/session-router/TransitionStore.js": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+  },
+  "methodBoundaryProbe": true,
+  "fullBrokerActivationExercised": false,
+  "realFillExercised": false,
+  "exactNativeSubmissionAndReconciliation": true,
+  "finalPositionAccountingSynthetic": true,
+  "startupChoice": {
+    "session": "stocks"
+  },
+  "restoration": {
+    "eligible": true,
+    "reason": "same_session_paper_restore",
+    "tradeIds": [
+      "fixture-saved-position"
+    ],
+    "pendingOrderIds": []
+  },
+  "beforeReadyBlock": {
+    "blocked": true,
+    "reason": "SessionRouter startup owner awaiting connection and reconciliation",
+    "activeSession": "stocks",
+    "source": "session_router_startup"
+  },
+  "originalStaleMark": {
+    "price": 100,
+    "eventTimeMs": 1797454800000
+  },
+  "hydration": {
+    "source": "boot_rest_hydration",
+    "hydrated": [],
+    "unavailable": [
+      {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "closed": false,
+            "orderId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "reason": "current_exit_price_unavailable",
+            "executionAttempted": false,
+            "currentPriceRequired": true,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            }
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    ],
+    "recovered": [],
+    "recoveryPending": [],
+    "status": "degraded",
+    "persistence": {
+      "success": true,
+      "fixture": true
+    }
+  },
+  "staleCompletion": {
+    "startupReady": true,
+    "attemptedExits": 0,
+    "retainedTrades": 1,
+    "activeSession": "stocks",
+    "failures": [
+      {
+        "orderId": "fixture-saved-position",
+        "closed": false,
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    ]
+  },
+  "durableAfterStale": {
+    "transitionId": "fixture-prior-activation",
+    "epoch": 1,
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "from": "startup",
+    "to": "stocks",
+    "activeSession": "stocks",
+    "brokerId": null,
+    "symbols": [],
+    "timeframe": null,
+    "runtimeScope": {
+      "brokerId": "alpaca",
+      "accountId": "fixture-paper-account",
+      "accountIdSource": "broker:fixture",
+      "executionMode": "paper",
+      "assetClass": "stocks",
+      "timeframe": "1m",
+      "symbol": "TSLA"
+    },
+    "runtimeScopeStatus": null,
+    "scopeComplete": false,
+    "safeModeReason": null,
+    "lastEvent": "SESSION_TARGET_ACTIVATED",
+    "lastEventAt": "2026-12-16T23:00:00.000Z",
+    "lastEventSeq": 1,
+    "updatedAt": "2026-12-16T23:00:00.000Z",
+    "recoveryRequired": false,
+    "lock": null,
+    "eventsCount": 1
+  },
+  "freshRetry": {
+    "ready": true,
+    "attemptedExits": 1,
+    "price": 101,
+    "retainedTrades": 0,
+    "flattenComplete": true,
+    "transitionLockAcquired": true,
+    "transitionContext": {
+      "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+      "epoch": 2,
+      "from": "stocks",
+      "to": "crypto",
+      "at": "2026-12-16T23:00:00.000Z",
+      "lockOwnerId": "independent-review-fixture",
+      "lockAcquiredAt": "2026-12-16T23:00:00.000Z",
+      "lockReleased": false
+    }
+  },
+  "unconfirmedStatus": {
+    "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+    "epoch": 2,
+    "state": "RECOVERY_REQUIRED",
+    "freezeNewEntries": true,
+    "from": "stocks",
+    "to": "crypto",
+    "activeSession": "stocks",
+    "brokerId": null,
+    "symbols": [],
+    "timeframe": null,
+    "runtimeScope": null,
+    "runtimeScopeStatus": null,
+    "scopeComplete": false,
+    "safeModeReason": null,
+    "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+    "lastEventAt": "2026-12-16T23:00:00.000Z",
+    "lastEventSeq": 2,
+    "updatedAt": "2026-12-16T23:00:00.000Z",
+    "recoveryRequired": true,
+    "lock": null,
+    "eventsCount": 2
+  },
+  "unconfirmedLock": {
+    "success": false,
+    "recoveryRequired": true,
+    "state": {
+      "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+      "epoch": 2,
+      "state": "RECOVERY_REQUIRED",
+      "freezeNewEntries": true,
+      "from": "stocks",
+      "to": "crypto",
+      "activeSession": "stocks",
+      "brokerId": null,
+      "symbols": [],
+      "timeframe": null,
+      "runtimeScope": null,
+      "runtimeScopeStatus": null,
+      "scopeComplete": false,
+      "safeModeReason": null,
+      "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+      "lastEventAt": "2026-12-16T23:00:00.000Z",
+      "lastEventSeq": 2,
+      "updatedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "error": "transition recovery required"
+  },
+  "thrownResult": {
+    "closed": [],
+    "failures": [
+      {
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "fixture execution rejected"
+      }
+    ]
+  },
+  "thrownStatus": {
+    "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+    "epoch": 2,
+    "state": "RECOVERY_REQUIRED",
+    "freezeNewEntries": true,
+    "from": "stocks",
+    "to": "crypto",
+    "activeSession": "stocks",
+    "brokerId": null,
+    "symbols": [],
+    "timeframe": null,
+    "runtimeScope": null,
+    "runtimeScopeStatus": null,
+    "scopeComplete": false,
+    "safeModeReason": null,
+    "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+    "lastEventAt": "2026-12-16T23:00:00.000Z",
+    "lastEventSeq": 2,
+    "updatedAt": "2026-12-16T23:00:00.000Z",
+    "recoveryRequired": true,
+    "lock": null,
+    "eventsCount": 2
+  },
+  "thrownLock": {
+    "success": false,
+    "recoveryRequired": true,
+    "state": {
+      "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+      "epoch": 2,
+      "state": "RECOVERY_REQUIRED",
+      "freezeNewEntries": true,
+      "from": "stocks",
+      "to": "crypto",
+      "activeSession": "stocks",
+      "brokerId": null,
+      "symbols": [],
+      "timeframe": null,
+      "runtimeScope": null,
+      "runtimeScopeStatus": null,
+      "scopeComplete": false,
+      "safeModeReason": null,
+      "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+      "lastEventAt": "2026-12-16T23:00:00.000Z",
+      "lastEventSeq": 2,
+      "updatedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "error": "transition recovery required"
+  },
+  "heldResult": {
+    "closed": [],
+    "failures": [
+      {
+        "orderId": "fixture-saved-position",
+        "closed": false,
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    ]
+  },
+  "heldAfterData": {
+    "transitionId": "fixture-existing-hold",
+    "epoch": 1,
+    "state": "RECOVERY_REQUIRED",
+    "recoveryRequired": true,
+    "freezeNewEntries": true,
+    "from": null,
+    "to": null,
+    "activeSession": null,
+    "brokerId": null,
+    "symbols": [],
+    "timeframe": null,
+    "runtimeScope": null,
+    "runtimeScopeStatus": null,
+    "scopeComplete": false,
+    "safeModeReason": "fixture prior operator reconciliation",
+    "lastEvent": "RECOVERY_REQUIRED",
+    "lastEventAt": "2026-12-16T23:00:00.000Z",
+    "lastEventSeq": 1,
+    "lock": null,
+    "eventsCount": 1
+  },
+  "heldLock": {
+    "success": false,
+    "recoveryRequired": true,
+    "state": {
+      "transitionId": "fixture-existing-hold",
+      "epoch": 1,
+      "state": "RECOVERY_REQUIRED",
+      "freezeNewEntries": true,
+      "safeModeReason": "fixture prior operator reconciliation",
+      "updatedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "error": "fixture prior operator reconciliation"
+  },
+  "priceCases": [
+    {
+      "name": "missing_timestamp",
+      "evidence": {
+        "price": 100,
+        "eventTimeMs": null,
+        "ageMs": null,
+        "current": false
+      },
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": null,
+          "ageMs": null,
+          "current": false
+        }
+      },
+      "dispatched": false
+    },
+    {
+      "name": "future_timestamp",
+      "evidence": {
+        "price": 100,
+        "eventTimeMs": 1797462000001,
+        "ageMs": -1,
+        "current": false
+      },
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797462000001,
+          "ageMs": -1,
+          "current": false
+        }
+      },
+      "dispatched": false
+    },
+    {
+      "name": "stale_by_one_ms",
+      "evidence": {
+        "price": 100,
+        "eventTimeMs": 1797461879999,
+        "ageMs": 120001,
+        "current": false
+      },
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797461879999,
+          "ageMs": 120001,
+          "current": false
+        }
+      },
+      "dispatched": false
+    },
+    {
+      "name": "at_freshness_boundary",
+      "evidence": {
+        "price": 100,
+        "eventTimeMs": 1797461880000,
+        "ageMs": 120000,
+        "current": true
+      },
+      "result": {
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 100,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797461880000,
+          "ageMs": 120000,
+          "current": true
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      },
+      "dispatched": true
+    },
+    {
+      "name": "fresh",
+      "evidence": {
+        "price": 101,
+        "eventTimeMs": 1797461999000,
+        "ageMs": 1000,
+        "current": true
+      },
+      "result": {
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 101,
+        "exitPriceEvidence": {
+          "price": 101,
+          "eventTimeMs": 1797461999000,
+          "ageMs": 1000,
+          "current": true
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      },
+      "dispatched": true
+    }
+  ],
+  "freshQuarantine": {
+    "brokerId": "alpaca",
+    "accountId": "fixture-paper-account",
+    "accountIdSource": "broker:fixture",
+    "executionMode": "paper",
+    "assetClass": "stocks",
+    "timeframe": "1m",
+    "symbol": "TSLA",
+    "traceId": "rest_hydration_unavailable:fixture:14",
+    "source": "boot_rest_hydration",
+    "code": "rest_hydration_unavailable",
+    "status": "unavailable",
+    "reason": "fixture REST unavailable after fresh native observation",
+    "entryBlockScope": "symbol",
+    "operatorActionRequired": true,
+    "manualReconciliationRequired": true,
+    "closedTrades": [],
+    "closeFailures": [
+      {
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 101,
+        "exitPriceEvidence": {
+          "price": 101,
+          "eventTimeMs": 1797461999000,
+          "ageMs": 1000,
+          "current": true
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      }
+    ],
+    "haltPersistenceSucceeded": true,
+    "haltError": null,
+    "symbolHalted": true,
+    "haltCode": "rest_hydration_unavailable",
+    "exitPriceEvidence": {
+      "price": 101,
+      "eventTimeMs": 1797461999000,
+      "ageMs": 1000,
+      "current": true
+    },
+    "remainingTradeIds": [
+      "fixture-saved-position"
+    ]
+  },
+  "freshBulk": {
+    "closed": [],
+    "failures": [
+      {
+        "orderId": "fixture-saved-position",
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 101,
+        "exitPriceEvidence": {
+          "price": 101,
+          "eventTimeMs": 1797461999000,
+          "ageMs": 1000,
+          "current": true
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      }
+    ]
+  },
+  "shortResult": {
+    "closed": false,
+    "tradeId": "fixture-saved-position",
+    "symbol": "TSLA",
+    "action": "COVER",
+    "reason": "source_exit_not_complete",
+    "executionAttempted": true,
+    "referencePrice": 101,
+    "exitPriceEvidence": {
+      "price": 101,
+      "eventTimeMs": 1797461999000,
+      "ageMs": 1000,
+      "current": true
+    },
+    "executionResult": {
+      "success": false,
+      "reason": "review_execution_sink_no_fill"
+    }
+  },
+  "disabled": {
+    "closed": [],
+    "failures": [
+      {
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "forceCloseOnSessionEnd disabled with active source position"
+      }
+    ]
+  },
+  "routeCases": [
+    {
+      "name": "native_live_stale_reference",
+      "result": {
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 100,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      }
+    },
+    {
+      "name": "native_live_no_reference",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "exit_reference_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": false,
+        "exitPriceEvidence": {
+          "price": null,
+          "eventTimeMs": null,
+          "ageMs": null,
+          "current": false
+        }
+      }
+    },
+    {
+      "name": "native_live_no_timestamp",
+      "result": {
+        "closed": false,
+        "tradeId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "action": "SELL",
+        "reason": "source_exit_not_complete",
+        "executionAttempted": true,
+        "referencePrice": 100,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": null,
+          "ageMs": null,
+          "current": false
+        },
+        "executionResult": {
+          "success": false,
+          "reason": "review_execution_sink_no_fill"
+        }
+      }
+    },
+    {
+      "name": "paper_position_stale",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "name": "runtime_paper_stale",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "name": "webhook_enabled_stale",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "name": "saved_webhook_route_stale",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "name": "unproven_executor_stale",
+      "result": {
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    }
+  ],
+  "nativeSubmissions": [
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "amount": 10,
+      "type": "market",
+      "suppliedPrice": null,
+      "options": {
+        "clientOrderId": "6de555a4-9297-494b-95e4-727f1bd520ac"
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "amount": 10,
+      "type": "market",
+      "suppliedPrice": null,
+      "options": {
+        "clientOrderId": "83e0aec7-d09b-4681-9e0d-0f9eb6569fa0"
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "amount": 10,
+      "type": "market",
+      "suppliedPrice": null,
+      "options": {
+        "clientOrderId": "d6b989ec-3638-4959-9758-85d62753067e"
+      }
+    }
+  ],
+  "nativeApplied": [
+    {
+      "referencePrice": 100,
+      "actualContextPrice": 97,
+      "resultPrice": 97,
+      "quantity": 10,
+      "brokerFillConfirmed": true
+    },
+    {
+      "referencePrice": 100,
+      "actualContextPrice": 97,
+      "resultPrice": 97,
+      "quantity": 4,
+      "brokerFillConfirmed": true
+    }
+  ],
+  "nativeResults": [
+    {
+      "filledQuantity": 10,
+      "result": {
+        "closed": [
+          {
+            "orderId": "fixture-saved-position",
+            "closed": true,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "referencePrice": 100,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            },
+            "executionResult": {
+              "success": true,
+              "price": 97,
+              "orderQuantity": 10,
+              "fixtureFinalAccounting": true
+            }
+          }
+        ],
+        "failures": []
+      },
+      "status": {
+        "transitionId": "fixture-native-owner-10",
+        "epoch": 1,
+        "state": "TARGET_ACTIVATED",
+        "freezeNewEntries": false,
+        "from": "startup",
+        "to": "stocks",
+        "activeSession": "stocks",
+        "brokerId": null,
+        "symbols": [],
+        "timeframe": null,
+        "runtimeScope": {
+          "brokerId": "alpaca",
+          "accountId": "fixture-paper-account",
+          "accountIdSource": "broker:fixture",
+          "executionMode": "live",
+          "assetClass": "stocks",
+          "timeframe": "1m",
+          "symbol": "TSLA"
+        },
+        "runtimeScopeStatus": null,
+        "scopeComplete": false,
+        "safeModeReason": null,
+        "lastEvent": "SESSION_TARGET_ACTIVATED",
+        "lastEventAt": "2026-12-16T23:00:00.000Z",
+        "lastEventSeq": 1,
+        "updatedAt": "2026-12-16T23:00:00.000Z",
+        "recoveryRequired": false,
+        "lock": null,
+        "eventsCount": 1
+      },
+      "request": {
+        "symbol": "TSLA",
+        "side": "sell",
+        "amount": 10,
+        "type": "market",
+        "suppliedPrice": null,
+        "options": {
+          "clientOrderId": "6de555a4-9297-494b-95e4-727f1bd520ac"
+        }
+      },
+      "remainingQuantity": 0,
+      "unresolvedOrders": 0
+    },
+    {
+      "filledQuantity": 0,
+      "result": {
+        "closed": [],
+        "failures": [
+          {
+            "orderId": "fixture-saved-position",
+            "closed": false,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "reason": "source_exit_not_complete",
+            "executionAttempted": true,
+            "referencePrice": 100,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            },
+            "executionResult": {
+              "success": false,
+              "reason": "broker_order_pending",
+              "pending": true,
+              "orderId": "fixture-native-2",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          }
+        ]
+      },
+      "status": {
+        "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+        "epoch": 2,
+        "state": "RECOVERY_REQUIRED",
+        "freezeNewEntries": true,
+        "from": "stocks",
+        "to": "crypto",
+        "activeSession": "stocks",
+        "brokerId": null,
+        "symbols": [],
+        "timeframe": null,
+        "runtimeScope": null,
+        "runtimeScopeStatus": null,
+        "scopeComplete": false,
+        "safeModeReason": null,
+        "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+        "lastEventAt": "2026-12-16T23:00:00.000Z",
+        "lastEventSeq": 2,
+        "updatedAt": "2026-12-16T23:00:00.000Z",
+        "recoveryRequired": true,
+        "lock": null,
+        "eventsCount": 2
+      },
+      "request": {
+        "symbol": "TSLA",
+        "side": "sell",
+        "amount": 10,
+        "type": "market",
+        "suppliedPrice": null,
+        "options": {
+          "clientOrderId": "83e0aec7-d09b-4681-9e0d-0f9eb6569fa0"
+        }
+      },
+      "remainingQuantity": 10,
+      "unresolvedOrders": 1
+    },
+    {
+      "filledQuantity": 4,
+      "result": {
+        "closed": [],
+        "failures": [
+          {
+            "orderId": "fixture-saved-position",
+            "closed": false,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "reason": "source_exit_not_complete",
+            "executionAttempted": true,
+            "referencePrice": 100,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            },
+            "executionResult": {
+              "success": true,
+              "price": 97,
+              "orderQuantity": 4,
+              "fixtureFinalAccounting": true
+            }
+          }
+        ]
+      },
+      "status": {
+        "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+        "epoch": 2,
+        "state": "RECOVERY_REQUIRED",
+        "freezeNewEntries": true,
+        "from": "stocks",
+        "to": "crypto",
+        "activeSession": "stocks",
+        "brokerId": null,
+        "symbols": [],
+        "timeframe": null,
+        "runtimeScope": null,
+        "runtimeScopeStatus": null,
+        "scopeComplete": false,
+        "safeModeReason": null,
+        "lastEvent": "SESSION_SOURCE_FLAT_FAILED",
+        "lastEventAt": "2026-12-16T23:00:00.000Z",
+        "lastEventSeq": 2,
+        "updatedAt": "2026-12-16T23:00:00.000Z",
+        "recoveryRequired": true,
+        "lock": null,
+        "eventsCount": 2
+      },
+      "request": {
+        "symbol": "TSLA",
+        "side": "sell",
+        "amount": 10,
+        "type": "market",
+        "suppliedPrice": null,
+        "options": {
+          "clientOrderId": "d6b989ec-3638-4959-9758-85d62753067e"
+        }
+      },
+      "remainingQuantity": 6,
+      "unresolvedOrders": 1
+    }
+  ],
+  "attempts": [
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "rest_hydration_unavailable"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "COVER",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "COVER",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 101,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    },
+    {
+      "decision": {
+        "action": "SELL",
+        "confidence": 100,
+        "tradeId": "fixture-saved-position",
+        "exitReason": "session_close"
+      },
+      "price": 100,
+      "symbol": "TSLA",
+      "timeframe": "1m"
+    }
+  ],
+  "traces": [
+    {
+      "event": "REST_HYDRATION_SYMBOL_ALARM",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "closed": false,
+            "orderId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "reason": "current_exit_price_unavailable",
+            "executionAttempted": false,
+            "currentPriceRequired": true,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            }
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:2",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "REST_HYDRATION_SYMBOL_HALT",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "closed": false,
+            "orderId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "reason": "current_exit_price_unavailable",
+            "executionAttempted": false,
+            "currentPriceRequired": true,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            }
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "REST_HYDRATION_COMPLETE",
+      "fields": {
+        "traceId": "rest_hydration:fixture:3",
+        "source": "boot_rest_hydration",
+        "hydrated": [],
+        "unavailable": [
+          {
+            "brokerId": "alpaca",
+            "accountId": "fixture-paper-account",
+            "accountIdSource": "broker:fixture",
+            "executionMode": "paper",
+            "assetClass": "stocks",
+            "timeframe": "1m",
+            "symbol": "TSLA",
+            "traceId": "rest_hydration_unavailable:fixture:1",
+            "source": "boot_rest_hydration",
+            "code": "rest_hydration_unavailable",
+            "status": "unavailable",
+            "reason": "fixture REST unavailable",
+            "entryBlockScope": "symbol",
+            "operatorActionRequired": true,
+            "manualReconciliationRequired": true,
+            "closedTrades": [],
+            "closeFailures": [
+              {
+                "closed": false,
+                "orderId": "fixture-saved-position",
+                "symbol": "TSLA",
+                "reason": "current_exit_price_unavailable",
+                "executionAttempted": false,
+                "currentPriceRequired": true,
+                "exitPriceEvidence": {
+                  "price": 100,
+                  "eventTimeMs": 1797454800000,
+                  "ageMs": 7200000,
+                  "current": false
+                }
+              }
+            ],
+            "haltPersistenceSucceeded": true,
+            "haltError": null,
+            "symbolHalted": true,
+            "haltCode": "rest_hydration_unavailable",
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            },
+            "remainingTradeIds": [
+              "fixture-saved-position"
+            ]
+          }
+        ],
+        "recovered": [],
+        "recoveryPending": [],
+        "status": "degraded",
+        "persistence": {
+          "success": true,
+          "fixture": true
+        }
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_SWITCH_BLOCKED_ACTIVE_TRADES",
+      "fields": {
+        "traceId": "session_router:fixture:4",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1,
+        "pendingOrders": 0,
+        "route": "session_router_boundary_switch_waiting_for_flat_source",
+        "manualReconciliationRequired": true
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_ATTEMPT",
+      "fields": {
+        "traceId": "session_router:fixture:5",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:6",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_PARTIAL",
+      "fields": {
+        "traceId": "session_router:fixture:7",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "closedCount": 0,
+        "failures": [
+          {
+            "orderId": "fixture-saved-position",
+            "closed": false,
+            "symbol": "TSLA",
+            "reason": "current_exit_price_unavailable",
+            "executionAttempted": false,
+            "currentPriceRequired": true,
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797454800000,
+              "ageMs": 7200000,
+              "current": false
+            }
+          }
+        ],
+        "remainingActiveTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_SWITCH_BLOCKED_ACTIVE_TRADES",
+      "fields": {
+        "traceId": "session_router:fixture:8",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1,
+        "pendingOrders": 0,
+        "route": "session_router_boundary_switch_waiting_for_flat_source",
+        "manualReconciliationRequired": true
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_ATTEMPT",
+      "fields": {
+        "traceId": "session_router:fixture:9",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_COMPLETE",
+      "fields": {
+        "traceId": "session_router:fixture:10",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "closedCount": 1,
+        "failures": [],
+        "remainingActiveTrades": 0
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:11",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": null,
+          "ageMs": null,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:12",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797462000001,
+          "ageMs": -1,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:13",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797461879999,
+          "ageMs": 120001,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "REST_HYDRATION_SYMBOL_ALARM",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:14",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable after fresh native observation",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "closed": false,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "reason": "source_exit_not_complete",
+            "executionAttempted": true,
+            "referencePrice": 101,
+            "exitPriceEvidence": {
+              "price": 101,
+              "eventTimeMs": 1797461999000,
+              "ageMs": 1000,
+              "current": true
+            },
+            "executionResult": {
+              "success": false,
+              "reason": "review_execution_sink_no_fill"
+            }
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 101,
+          "eventTimeMs": 1797461999000,
+          "ageMs": 1000,
+          "current": true
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "REST_HYDRATION_SYMBOL_HALT",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:14",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable after fresh native observation",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "closed": false,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "reason": "source_exit_not_complete",
+            "executionAttempted": true,
+            "referencePrice": 101,
+            "exitPriceEvidence": {
+              "price": 101,
+              "eventTimeMs": 1797461999000,
+              "ageMs": 1000,
+              "current": true
+            },
+            "executionResult": {
+              "success": false,
+              "reason": "review_execution_sink_no_fill"
+            }
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 101,
+          "eventTimeMs": 1797461999000,
+          "ageMs": 1000,
+          "current": true
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_ATTEMPT",
+      "fields": {
+        "traceId": "session_router:fixture:15",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_PARTIAL",
+      "fields": {
+        "traceId": "session_router:fixture:16",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "closedCount": 0,
+        "failures": [
+          {
+            "orderId": "fixture-saved-position",
+            "closed": false,
+            "tradeId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "action": "SELL",
+            "reason": "source_exit_not_complete",
+            "executionAttempted": true,
+            "referencePrice": 101,
+            "exitPriceEvidence": {
+              "price": 101,
+              "eventTimeMs": 1797461999000,
+              "ageMs": 1000,
+              "current": true
+            },
+            "executionResult": {
+              "success": false,
+              "reason": "review_execution_sink_no_fill"
+            }
+          }
+        ],
+        "remainingActiveTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:17",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:18",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "exit_reference_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": false,
+        "exitPriceEvidence": {
+          "price": null,
+          "eventTimeMs": null,
+          "ageMs": null,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:19",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:20",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:21",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:22",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+      "fields": {
+        "traceId": "session_router:fixture:23",
+        "closed": false,
+        "orderId": "fixture-saved-position",
+        "symbol": "TSLA",
+        "reason": "current_exit_price_unavailable",
+        "executionAttempted": false,
+        "currentPriceRequired": true,
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797454800000,
+          "ageMs": 7200000,
+          "current": false
+        }
+      }
+    },
+    {
+      "event": "BROKER_EXECUTION_RECONCILED",
+      "fields": {
+        "symbol": "TSLA",
+        "clientOrderId": "6de555a4-9297-494b-95e4-727f1bd520ac",
+        "brokerOrderId": "fixture-native-1",
+        "status": "filled",
+        "filledQuantity": 10,
+        "filledNotional": 970,
+        "newlyAppliedQuantity": 10,
+        "terminal": true
+      }
+    },
+    {
+      "event": "BROKER_EXECUTION_RECONCILED",
+      "fields": {
+        "symbol": "TSLA",
+        "clientOrderId": "83e0aec7-d09b-4681-9e0d-0f9eb6569fa0",
+        "brokerOrderId": "fixture-native-2",
+        "status": "open",
+        "filledQuantity": 0,
+        "filledNotional": 0,
+        "newlyAppliedQuantity": 0,
+        "terminal": false
+      }
+    },
+    {
+      "event": "BROKER_EXECUTION_RECONCILED",
+      "fields": {
+        "symbol": "TSLA",
+        "clientOrderId": "d6b989ec-3638-4959-9758-85d62753067e",
+        "brokerOrderId": "fixture-native-3",
+        "status": "open",
+        "filledQuantity": 4,
+        "filledNotional": 388,
+        "newlyAppliedQuantity": 4,
+        "terminal": false
+      }
+    }
+  ],
+  "stalePriceDispatchPrevented": true,
+  "unclosedResultsPreserved": true,
+  "freshPriceRetryAllowed": true,
+  "executionFailureRecoveryPreserved": true
+}

@@ -1,0 +1,68 @@
+{
+  "dateUtc": "2026-12-16",
+  "base": "366a2f144066740c6a7000477c525acb7849750d",
+  "candidateTree": "16f06a35b4a6bc48212c76b94352c1fce9af665e",
+  "question": "How can scheduled startup with saved execution state fail or cost money?",
+  "verdict": "no_actionable_defect_found_in_examined_boundaries",
+  "actionableFindings": [],
+  "resolvedPriorFindings": [
+    "v1 stale mark dispatched after hydration rejection",
+    "v2 no-dispatch price hold incorrectly created durable failed-liquidation recovery",
+    "v3 common freshness gate incorrectly blocked native live market exits using broker fill truth"
+  ],
+  "changedSources": [
+    {
+      "path": "core/SessionRouter.js",
+      "blob": "6f4a06f5fad07aaca74cf2985f3c155d28ef7170",
+      "sha256": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+      "bytes": 91377,
+      "lines": 2145
+    },
+    {
+      "path": "run-empire-v2.js",
+      "blob": "9d4923af30c23667df3703fede3d5d5fd6437758",
+      "sha256": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483",
+      "bytes": 189254,
+      "lines": 4011
+    }
+  ],
+  "pinnedDependencySha256": {
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "run-empire-v2.js": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483",
+    "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "foundation/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "core/session-router/TransitionStore.js": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+  },
+  "artifacts": [
+    {
+      "path": "fixtures/pinned-source-v4.json",
+      "sha256": "271b871fdd0d40feb06b953a617d1fd74e992dffae7b3194fbf6734532fd2b1d",
+      "bytes": 1389941,
+      "lines": 30
+    },
+    {
+      "path": "fixtures/degraded-hydration-v4.cjs",
+      "sha256": "cce9c1be3633905d91142cee2e36004a0ca2558ffb9fccac38ab00ba05416b8b",
+      "bytes": 28615,
+      "lines": 431
+    },
+    {
+      "path": "degraded-hydration-v4.log",
+      "sha256": "771827f7554f05b6dbddd152abfdda87b0ac367adf2dad19b3217b8fbe46f3c5",
+      "bytes": 52340,
+      "lines": 1807
+    }
+  ],
+  "helperExitCode": 0,
+  "helperCommand": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/fixtures/pinned-source-v4.json --fixture ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/fixtures/degraded-hydration-v4.cjs -- node ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/fixtures/degraded-hydration-v4.cjs",
+  "authorEvidenceReadBeforeConclusion": false,
+  "productionEdits": false,
+  "runtimeActivation": false,
+  "providerCalls": false
+}

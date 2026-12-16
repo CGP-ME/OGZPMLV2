@@ -1,0 +1,115 @@
+{
+  "candidateTree": "f6d30d68f86a947b18909a21c599c7cadad51c79",
+  "baseCommit": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "baseTree": "bbc005201c75e46d75de81e7c851e5f8142a96f6",
+  "changedPaths": [
+    "core/SessionRouter.js",
+    "run-empire-v2.js"
+  ],
+  "files": [
+    {
+      "path": "core/SessionRouter.js",
+      "bytes": 90264,
+      "lines": 2134,
+      "sha256": "d588b4de0eba47588541591698617f41b6271395747aecb8d3a0be849ad7cb60"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "bytes": 189539,
+      "lines": 4016,
+      "sha256": "82aaef44b73dc49428a2945fd4eecce9fa2455a5445ba03302b75f14aaecc0a3"
+    },
+    {
+      "path": "core/StateManager.js",
+      "bytes": 214111,
+      "lines": 5207,
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 274885,
+      "lines": 4788,
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "bytes": 16481,
+      "lines": 540,
+      "sha256": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 144004,
+      "lines": 4209,
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    {
+      "path": "config/internals.json",
+      "bytes": 103880,
+      "lines": 2942,
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "bytes": 18361,
+      "lines": 629,
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "bytes": 1724,
+      "lines": 57,
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "bytes": 269521,
+      "lines": 5860,
+      "sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "bytes": 23283,
+      "lines": 663,
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f"
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "bytes": 61647,
+      "lines": 1364,
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "bytes": 20012,
+      "lines": 586,
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52"
+    }
+  ],
+  "helperExit": 0,
+  "helperType": "exact production methods plus actual isolated TransitionStore with synthetic broker/state/execution boundaries",
+  "realFillExercised": false,
+  "verdict": "paper findings resolved; common fresh-price gate introduces native live market exit restriction during feed outage",
+  "receipts": [
+    {
+      "path": "fixtures/pinned-source-v3.json",
+      "bytes": 1107803,
+      "sha256": "48ae4f2dbcf8284b937b2a2ea3042fbae2682e1c5e0b4d15a1b95021ff419512"
+    },
+    {
+      "path": "fixtures/degraded-hydration-v3.cjs",
+      "bytes": 18805,
+      "sha256": "d1586fa6f80403059134f7f3ecce515336c26eb737f001fa10de7b10c5ee27e0"
+    },
+    {
+      "path": "degraded-hydration-v3.log",
+      "bytes": 30639,
+      "sha256": "62d492ecadc83ea47a07dd91f87b059b772406553f959bffe8dd73285cfefb14"
+    },
+    {
+      "path": "REVIEW-v3.md",
+      "bytes": 11283,
+      "sha256": "0ea929ce096c08e6b247a4b7b0495c7b900e8dab51a086d89aee33032dee3216"
+    }
+  ]
+}

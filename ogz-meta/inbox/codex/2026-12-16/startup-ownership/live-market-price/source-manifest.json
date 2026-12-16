@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "author": "startup_ownership_repair",
+  "branch": "codex/archive-legacy-env",
+  "headAtReceipt": "366a2f144066740c6a7000477c525acb7849750d",
+  "baselineTree": "f6d30d68f86a947b18909a21c599c7cadad51c79",
+  "baselineRouterSha256": "d588b4de0eba47588541591698617f41b6271395747aecb8d3a0be849ad7cb60",
+  "probeSource": "Disposable snapshot of current working source; five selected file identities asserted inside helper",
+  "probeSourceSha256": {
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "core/OrderExecutor.js": "a54c3ad3a96fc3ea57fda3ab31a580d2c52026b53e31e3ffd049c922cef75f67",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/session-router/TransitionStore.js": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+    "run-empire-v2.js": "19f3b9eb3c4edab1fd6080c7109c338673dcd6220788e0d5b902d6a5ad1472f1"
+  },
+  "parentIndependentReviewTree": "16f06a35b4a6bc48212c76b94352c1fce9af665e",
+  "parentIndependentReviewSourceSha256": {
+    "core/SessionRouter.js": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+    "core/OrderExecutor.js": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+    "core/StateManager.js": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+    "core/session-router/TransitionStore.js": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+    "run-empire-v2.js": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483"
+  },
+  "reviewDifferencesFromExecutedWorkingSource": {
+    "core/OrderExecutor.js": {
+      "executed": "a54c3ad3a96fc3ea57fda3ab31a580d2c52026b53e31e3ffd049c922cef75f67",
+      "review": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16"
+    },
+    "core/StateManager.js": {
+      "executed": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "review": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    "run-empire-v2.js": {
+      "executed": "19f3b9eb3c4edab1fd6080c7109c338673dcd6220788e0d5b902d6a5ad1472f1",
+      "review": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483"
+    }
+  },
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/live-market-price/fixtures/source-pin.json --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/live-market-price/fixtures/live-market-price.cjs -- node ogz-meta/inbox/codex/2026-12-16/startup-ownership/live-market-price/fixtures/live-market-price.cjs",
+  "exitCode": 0,
+  "caseCount": 17,
+  "allAssertionsPassed": true,
+  "actualNetworkCalls": 0,
+  "sourceOwnership": {
+    "owned": [
+      "core/SessionRouter.js"
+    ],
+    "parentOwnedConsumer": [
+      "run-empire-v2.js"
+    ],
+    "otherSources": "Read and executed without changes by this subagent"
+  },
+  "limits": [
+    "Broker transport and order responses synthetic; no actual broker adapter/network acceptance.",
+    "Journal, notification and performance sinks are explicit fixture dependencies.",
+    "Actual executor planning/reconciliation/completion and StateManager.applyFill/persistence executed.",
+    "Working Executor contains inherited entry-sizing edits not exercised/certified by this exit-only probe.",
+    "Runner consumer read and pinned; whole runner not instantiated by this probe.",
+    "Inherited generic partial-fill narration still says Trade closed/Closed position; structured result, Router result and saved remaining quantity distinguish partial completion.",
+    "Independent review and parent delivery pending. No operator state/recovery/runtime/PM2/index/staging/commit action by author."
+  ],
+  "artifacts": {
+    "fixtures/source-pin.json": {
+      "bytes": 93102,
+      "sha256": "144b088e70ebe4fd0814b518e7c64c2a36622e75ff2a8a9598b4cf3918bb5ffe"
+    },
+    "fixtures/live-market-price.cjs": {
+      "bytes": 12716,
+      "sha256": "cc87210875174294beda57b0e02bc33ccc7f6b8fa9e1cde1325865a0c28db797"
+    },
+    "probe.log": {
+      "bytes": 132476,
+      "sha256": "bd9c38b862f01dc276fd203cbdf7f2e02de7869d7203859aed184844f3627c2d"
+    },
+    "result.json": {
+      "bytes": 208557,
+      "sha256": "a5f47b98f84298536c345c838e91246f3ec87c78b75d27c299eb80812cb44b04"
+    },
+    "owned-change.patch": {
+      "bytes": 4371,
+      "sha256": "d0b70288a8eff630fc45e90728cd44a3cb84527a43e5dc47147b198ea31b9213"
+    },
+    "README.md": {
+      "bytes": 8623,
+      "sha256": "f92bce06b778fad6aaafd9783a3a23eeb5fbb9fb5bb630495d15f2acbbd5d3a2"
+    }
+  }
+}

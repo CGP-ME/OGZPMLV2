@@ -1,0 +1,310 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[CANDLE DATA] TSLA @ 1m unavailable: fixture REST unavailable
+[CANDLE DATA] TSLA trade fixture-saved-position remains open: current exit price unavailable
+[SessionRouter] Force-closing 1 stocks position(s)...
+[SessionRouter] Failed to close fixture-saved-position: executeTrade did not close source position
+{
+  "candidate": "886c1ab640a10ebf389bf7df0fd2df2449c08032",
+  "sourceSha256": {
+    "core/SessionRouter.js": "12153c75117d92451664930fe737d7c635dfe15ab7832e474968b84b5523a57d",
+    "run-empire-v2.js": "b07ac9237dadb51d78889fc560bc46a9d468fa8b7c6df57538703aa343fd4c6e",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "foundation/MarketCalendar.js": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+  },
+  "methodBoundaryProbe": true,
+  "fullBrokerActivationExercised": false,
+  "realFillExercised": false,
+  "startupChoice": {
+    "session": "stocks"
+  },
+  "restoration": {
+    "eligible": true,
+    "reason": "same_session_paper_restore",
+    "tradeIds": [
+      "fixture-saved-position"
+    ],
+    "pendingOrderIds": []
+  },
+  "beforeReadyBlock": {
+    "blocked": true,
+    "reason": "SessionRouter startup owner awaiting connection and reconciliation",
+    "activeSession": "stocks",
+    "source": "session_router_startup"
+  },
+  "fixtureMark": {
+    "price": 100,
+    "eventTimeMs": 1797407355611
+  },
+  "hydration": {
+    "source": "boot_rest_hydration",
+    "hydrated": [],
+    "unavailable": [
+      {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "tradeId": "fixture-saved-position",
+            "reason": "current_exit_price_unavailable"
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797407355611,
+          "ageMs": 7200113,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    ],
+    "recovered": [],
+    "recoveryPending": [],
+    "status": "degraded",
+    "persistence": {
+      "success": true,
+      "fixture": true
+    }
+  },
+  "afterCompleteStartup": {
+    "startupReady": true,
+    "attemptedExits": [
+      {
+        "decision": {
+          "action": "SELL",
+          "confidence": 100,
+          "tradeId": "fixture-saved-position",
+          "exitReason": "session_close"
+        },
+        "price": 100,
+        "symbol": "TSLA",
+        "timeframe": "1m"
+      }
+    ],
+    "retainedTrades": 1,
+    "failures": [
+      {
+        "reason": "SessionRouter source force-close failed for 1 position(s)"
+      }
+    ]
+  },
+  "traces": [
+    {
+      "event": "REST_HYDRATION_SYMBOL_ALARM",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "tradeId": "fixture-saved-position",
+            "reason": "current_exit_price_unavailable"
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797407355611,
+          "ageMs": 7200113,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "REST_HYDRATION_SYMBOL_HALT",
+      "fields": {
+        "brokerId": "alpaca",
+        "accountId": "fixture-paper-account",
+        "accountIdSource": "broker:fixture",
+        "executionMode": "paper",
+        "assetClass": "stocks",
+        "timeframe": "1m",
+        "symbol": "TSLA",
+        "traceId": "rest_hydration_unavailable:fixture:1",
+        "source": "boot_rest_hydration",
+        "code": "rest_hydration_unavailable",
+        "status": "unavailable",
+        "reason": "fixture REST unavailable",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": true,
+        "manualReconciliationRequired": true,
+        "closedTrades": [],
+        "closeFailures": [
+          {
+            "tradeId": "fixture-saved-position",
+            "reason": "current_exit_price_unavailable"
+          }
+        ],
+        "haltPersistenceSucceeded": true,
+        "haltError": null,
+        "symbolHalted": true,
+        "haltCode": "rest_hydration_unavailable",
+        "exitPriceEvidence": {
+          "price": 100,
+          "eventTimeMs": 1797407355611,
+          "ageMs": 7200113,
+          "current": false
+        },
+        "remainingTradeIds": [
+          "fixture-saved-position"
+        ]
+      }
+    },
+    {
+      "event": "REST_HYDRATION_COMPLETE",
+      "fields": {
+        "traceId": "rest_hydration:fixture:2",
+        "source": "boot_rest_hydration",
+        "hydrated": [],
+        "unavailable": [
+          {
+            "brokerId": "alpaca",
+            "accountId": "fixture-paper-account",
+            "accountIdSource": "broker:fixture",
+            "executionMode": "paper",
+            "assetClass": "stocks",
+            "timeframe": "1m",
+            "symbol": "TSLA",
+            "traceId": "rest_hydration_unavailable:fixture:1",
+            "source": "boot_rest_hydration",
+            "code": "rest_hydration_unavailable",
+            "status": "unavailable",
+            "reason": "fixture REST unavailable",
+            "entryBlockScope": "symbol",
+            "operatorActionRequired": true,
+            "manualReconciliationRequired": true,
+            "closedTrades": [],
+            "closeFailures": [
+              {
+                "tradeId": "fixture-saved-position",
+                "reason": "current_exit_price_unavailable"
+              }
+            ],
+            "haltPersistenceSucceeded": true,
+            "haltError": null,
+            "symbolHalted": true,
+            "haltCode": "rest_hydration_unavailable",
+            "exitPriceEvidence": {
+              "price": 100,
+              "eventTimeMs": 1797407355611,
+              "ageMs": 7200113,
+              "current": false
+            },
+            "remainingTradeIds": [
+              "fixture-saved-position"
+            ]
+          }
+        ],
+        "recovered": [],
+        "recoveryPending": [],
+        "status": "degraded",
+        "persistence": {
+          "success": true,
+          "fixture": true
+        }
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_SWITCH_BLOCKED_ACTIVE_TRADES",
+      "fields": {
+        "traceId": "session_router:fixture:3",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1,
+        "pendingOrders": 0,
+        "route": "session_router_boundary_switch_waiting_for_flat_source",
+        "manualReconciliationRequired": true
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_ATTEMPT",
+      "fields": {
+        "traceId": "session_router:fixture:4",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "activeTrades": 1
+      }
+    },
+    {
+      "event": "SESSION_SOURCE_FLAT_FAILED",
+      "fields": {
+        "transitionId": "stocks-to-crypto-2026-12-16T23:00:00.000Z",
+        "epoch": 2,
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "reason": "wind_down_force_flatten",
+        "source": "session_router_wind_down",
+        "brokerId": "kraken",
+        "symbols": [
+          "BTC-USD"
+        ],
+        "timeframe": "1m",
+        "activeSession": "stocks",
+        "sourceLabel": "stocks",
+        "failures": [
+          {
+            "orderId": "fixture-saved-position",
+            "symbol": "TSLA",
+            "reason": "executeTrade did not close source position"
+          }
+        ]
+      }
+    },
+    {
+      "event": "SESSION_WIND_DOWN_FORCE_FLATTEN_PARTIAL",
+      "fields": {
+        "traceId": "session_router:fixture:5",
+        "from": "stocks",
+        "to": "crypto",
+        "at": "2026-12-16T23:00:00.000Z",
+        "reason": "SessionRouter source force-close failed for 1 position(s)",
+        "remainingActiveTrades": 1,
+        "manualReconciliationRequired": true
+      }
+    }
+  ],
+  "stalePriceAttemptReproduced": true
+}

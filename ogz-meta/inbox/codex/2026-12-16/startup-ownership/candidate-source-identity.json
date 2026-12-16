@@ -1,0 +1,14 @@
+{
+  "base": "366a2f144066740c6a7000477c525acb7849750d",
+  "tree": "16f06a35b4a6bc48212c76b94352c1fce9af665e",
+  "files": {
+    "core/SessionRouter.js": {
+      "blob": "6f4a06f5fad07aaca74cf2985f3c155d28ef7170",
+      "sha256": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726"
+    },
+    "run-empire-v2.js": {
+      "blob": "9d4923af30c23667df3703fede3d5d5fd6437758",
+      "sha256": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "candidateTree": "886c1ab640a10ebf389bf7df0fd2df2449c08032",
+  "baseCommit": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "baseTree": "0f5e182aa8d91c62ca69ec10f11d4c08528ebb78",
+  "changedPaths": [
+    "core/SessionRouter.js",
+    "run-empire-v2.js"
+  ],
+  "files": [
+    {
+      "path": "core/SessionRouter.js",
+      "bytes": 89224,
+      "lines": 2121,
+      "sha256": "12153c75117d92451664930fe737d7c635dfe15ab7832e474968b84b5523a57d"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "bytes": 190131,
+      "lines": 4024,
+      "sha256": "b07ac9237dadb51d78889fc560bc46a9d468fa8b7c6df57538703aa343fd4c6e"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "bytes": 269521,
+      "lines": 5860,
+      "sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "bytes": 23283,
+      "lines": 663,
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f"
+    },
+    {
+      "path": "core/StateManager.js",
+      "bytes": 214111,
+      "lines": 5207,
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 274885,
+      "lines": 4788,
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "bytes": 16481,
+      "lines": 540,
+      "sha256": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 144004,
+      "lines": 4209,
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    {
+      "path": "config/internals.json",
+      "bytes": 103880,
+      "lines": 2942,
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    }
+  ],
+  "helperExit": 0,
+  "helperType": "exact production methods with synthetic external/storage/execution boundaries",
+  "realFillExercised": false,
+  "receipts": [
+    {
+      "path": "fixtures/pinned-source.json",
+      "bytes": 861893,
+      "sha256": "52da26181843071ab731c09ad63858939a2ab21ff89c2e7379224d88f83156c9"
+    },
+    {
+      "path": "fixtures/degraded-hydration.cjs",
+      "bytes": 9238,
+      "sha256": "de5922c4dac1b2de1837552806f59593eb5cadf9fc1101bc2db4ba22a9e9ac15"
+    },
+    {
+      "path": "degraded-hydration.log",
+      "bytes": 9725,
+      "sha256": "13e1a6a6903755a8a06d0a29d61f7d0aa9b6ef447be671b703ca0fbb55e058f2"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "head": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "branch": "codex/archive-legacy-env",
+  "sourceAtInvestigation": {
+    "file": "core/SessionRouter.js",
+    "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+    "sameSessionRestoreOriginalCommit": "6072895577050ebae3249df25729edfea325b63b",
+    "sameSessionRestoreBlockUnchangedFromOriginalAtHEAD": true,
+    "clockSessionSelectionOriginalCommit": "becd6ad4ba3b5d38bda75c800f6a028df97d6ee8"
+  },
+  "observedSourceChain": [
+    {
+      "source": "core/StateManager.js:4429-4503",
+      "fact": "Load saved active trades and their immutable scope before SessionRouter startup."
+    },
+    {
+      "source": "core/SessionRouter.js at HEAD:308-316",
+      "fact": "Choose startup session directly from static profile or current clock phase before restoring saved owner."
+    },
+    {
+      "source": "core/SessionRouter.js at HEAD:1369-1409",
+      "fact": "Same-session paper restore requires prior activated scope, fresh broker account, committed router broker intents, supported trade scope and no pending exit intent."
+    },
+    {
+      "source": "core/SessionRouter.js at HEAD:1384-1387",
+      "fact": "A different clock-selected session fails prior_session_scope_mismatch."
+    },
+    {
+      "source": "core/SessionRouter.js at HEAD:1470-1499",
+      "fact": "Failure records control recovery state and enters failed-safe ownership."
+    },
+    {
+      "source": "run-empire-v2.js at HEAD:2006-2024",
+      "fact": "Runner skips broker connection and normal loops after startup failed-safe result."
+    },
+    {
+      "source": "run-empire-v2.js at HEAD:2102-2103",
+      "fact": "Reporting JournalBridge starts later; it is separate from the transition control store."
+    }
+  ],
+  "earlierClaim": {
+    "source": "CHANGELOG.md:4461-4471 at investigation",
+    "scope": "Restore matching paper positions across bot restarts; cross-session flatness and explicit recovery remain active.",
+    "reviewLimit": "Entry records pending retroactive Mercury/Astra review for 60728955; no complete panel claim."
+  },
+  "diagnosis": "The original same-session repair is present. Cross-clock startup owner restoration was outside that implementation; the current clock selector reaches destination reconciliation while saved source positions remain.",
+  "operationalBoundary": "No live runtime/store/position inspection or mutation, no PM2, broker requests or recovery operation performed."
+}

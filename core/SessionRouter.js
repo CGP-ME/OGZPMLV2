@@ -66,7 +66,6 @@ class SessionRouter extends EventEmitter {
     this.checkIntervalMs = config.fast ? config.fastCheckIntervalMs : config.checkIntervalMs;
     this.forceCloseOnSessionEnd = config.forceCloseOnSessionEnd;
     this.executeTrade = typeof config.executeTrade === 'function' ? config.executeTrade : null;
-    this.getExitPrice = typeof config.getExitPrice === 'function' ? config.getExitPrice : null;
     this.backtestMode = config.backtestMode === true;
 
     this.krakenAdapter = null;
@@ -75,6 +74,7 @@ class SessionRouter extends EventEmitter {
 
     this.activeSession = null;     // 'crypto' | 'stocks' | null
     this.activeBroker = null;
+    this.startupReady = false;
     this.transitionInProgress = false;
     this.failedSafeMode = false;
     this.failedSafeReason = null;
@@ -140,7 +140,7 @@ class SessionRouter extends EventEmitter {
   /**
    * Inject broker adapters, OrderRouter, OHLC callback, and bot context.
    * Must be called before start(). The bot context (`ctx`) gives the
-   * router access to `ctx.marketData.price` for force-close P&L.
+   * router access to canonical price-freshness configuration for managed exits.
    */
   wire(krakenAdapter, alpacaAdapter, orderRouter, onOhlcCallback, ctx) {
     this.krakenAdapter = krakenAdapter;
@@ -151,16 +151,14 @@ class SessionRouter extends EventEmitter {
     console.log('[SessionRouter] Wired — Kraken + Alpaca + OrderRouter');
   }
 
-  _resolveSourceExitPrice(symbol, trade) {
-    const configuredPrice = Number(this.getExitPrice?.(symbol, trade, []));
-    if (Number.isFinite(configuredPrice) && configuredPrice > 0) return configuredPrice;
-
-    const statePrice = symbol && this.stateManager?.getLastPrice
-      ? Number(this.stateManager.getLastPrice(symbol))
-      : null;
-    if (Number.isFinite(statePrice) && statePrice > 0) return statePrice;
-
-    return null;
+  _sourceExitPriceEvidence(symbol) {
+    const price = this.stateManager.getLastPrice(symbol);
+    const eventTimeMs = this.stateManager.state.lastPriceTimes?.get(symbol);
+    const ageMs = this.clock() - eventTimeMs;
+    const current = Number.isFinite(price) && price > 0 && Number.isFinite(eventTimeMs)
+      && ageMs >= 0 && ageMs <= this.ctx.config.dataFeed.staleDataMaxAgeMs;
+    return { price: Number.isFinite(price) ? price : null, eventTimeMs: eventTimeMs ?? null,
+      ageMs: Number.isFinite(ageMs) ? ageMs : null, current };
   }
 
   _sourceTradeCloseAction(orderId, trade) {
@@ -181,22 +179,37 @@ class SessionRouter extends EventEmitter {
     throw new Error(`[SessionRouter] source force-close active trade direction unprovable for ${tradeId}`);
   }
 
-  async _closeSourceTradeThroughExecution(orderId, trade, exitReason = 'session_close', exitPrice = this._resolveSourceExitPrice(trade?.symbol, trade)) {
+  async _closeSourceTradeThroughExecution(orderId, trade, exitReason = 'session_close') {
     if (typeof this.executeTrade !== 'function') {
       throw new Error('SessionRouter source force-close requires executeTrade');
     }
 
     const symbol = trade?.symbol;
-    if (!exitPrice || exitPrice <= 0) {
-      throw new Error('no last-known price');
+    const exitPriceEvidence = this._sourceExitPriceEvidence(symbol);
+    const executorContext = this.ctx.orderExecutor?.ctx;
+    // Native live exits use the saved remaining quantity and a broker market
+    // order. The executor replaces this reference with confirmed fill evidence.
+    // Simulated fills and other routes still require a current executable mark.
+    const brokerFillOwned = trade.executionMode === 'live' && trade.executionRoute === 'broker'
+      && executorContext?.executionMode === 'live' && executorContext.backtestMode === false
+      && executorContext.paperTrading === false && executorContext.webhookAdapter?.enabled !== true;
+    const referencePriceAvailable = Number.isFinite(exitPriceEvidence.price) && exitPriceEvidence.price > 0;
+    if (!referencePriceAvailable || (!brokerFillOwned && !exitPriceEvidence.current)) {
+      const reason = brokerFillOwned ? 'exit_reference_price_unavailable' : 'current_exit_price_unavailable';
+      const failure = { closed: false, orderId, symbol, reason, executionAttempted: false,
+        currentPriceRequired: !brokerFillOwned, exitPriceEvidence };
+      this._emitSessionRouterTrace('SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE', failure);
+      console.error(`[SessionRouter] ${symbol} exit remains unclosed: ${reason}`);
+      return failure;
     }
+    const referencePrice = exitPriceEvidence.price;
 
     const tradeId = trade?.tradeId || trade?.orderId || trade?.id || orderId;
     const action = this._sourceTradeCloseAction(orderId, trade);
-    await this.executeTrade(
+    const executionResult = await this.executeTrade(
       { action, confidence: 100, tradeId, exitReason },
       { totalConfidence: 100 },
-      exitPrice,
+      referencePrice,
       {},
       [],
       null,
@@ -207,10 +220,11 @@ class SessionRouter extends EventEmitter {
 
     const activeTrades = this.stateManager?.state?.activeTrades;
     if (activeTrades instanceof Map && (activeTrades.has(orderId) || activeTrades.has(tradeId))) {
-      throw new Error('executeTrade did not close source position');
+      return { closed: false, tradeId, symbol, action, reason: 'source_exit_not_complete',
+        executionAttempted: true, referencePrice, exitPriceEvidence, executionResult };
     }
 
-    return { tradeId, symbol, action, exitPrice };
+    return { closed: true, tradeId, symbol, action, referencePrice, exitPriceEvidence, executionResult };
   }
 
   _activeTradeEntries() {
@@ -225,6 +239,26 @@ class SessionRouter extends EventEmitter {
 
   _activeTradeCount() {
     return this._activeTradeEntries().length;
+  }
+
+  _unsettledExecutionOrders() {
+    return this.stateManager.getBrokerOrders().filter(order => !order.settled);
+  }
+
+  _startupSessionChoice(targetSession) {
+    if (this.mode !== 'scheduled' || this.ctx.config.executionMode !== 'paper'
+      || (this._activeTradeCount() === 0 && this._unsettledExecutionOrders().length === 0)) {
+      return { session: targetSession };
+    }
+    const activated = this.transitionStore.readEvents()
+      .filter(event => event.event === 'SESSION_TARGET_ACTIVATED').at(-1);
+    const session = activated?.activeSession;
+    if (session !== 'stocks' && session !== 'crypto') {
+      return { session: null, reason: 'saved_execution_owner_missing' };
+    }
+    // The saved owner must pass fresh account/position reconciliation below.
+    // The calendar chooses a destination only after that owner is restored.
+    return { session };
   }
 
   async _forceCloseSourceTradesThroughExecution(transitionContext, sourceLabel) {
@@ -243,7 +277,7 @@ class SessionRouter extends EventEmitter {
         sourceLabel,
         failures
       });
-      throw new Error(`SessionRouter source force-close disabled with ${activeTradeEntries.length} active position(s)`);
+      return { closed: [], failures };
     }
 
     console.log(`[SessionRouter] Force-closing ${activeTradeEntries.length} ${sourceLabel} position(s)...`);
@@ -252,8 +286,12 @@ class SessionRouter extends EventEmitter {
     for (const [orderId, trade] of activeTradeEntries) {
       try {
         const closeResult = await this._closeSourceTradeThroughExecution(orderId, trade);
+        if (!closeResult.closed) {
+          failures.push({ orderId, ...closeResult });
+          continue;
+        }
         closed.push({ orderId, ...closeResult });
-        console.log(`[SessionRouter] Closed ${orderId} (${closeResult.symbol}) at $${closeResult.exitPrice}`);
+        console.log(`[SessionRouter] Closed ${orderId} (${closeResult.symbol}); reference price=${closeResult.referencePrice} current=${closeResult.exitPriceEvidence.current}; execution receipt price=${closeResult.executionResult?.price ?? 'unavailable'}`);
       } catch (closeErr) {
         const failure = {
           orderId,
@@ -264,13 +302,16 @@ class SessionRouter extends EventEmitter {
         console.error(`[SessionRouter] Failed to close ${orderId}:`, closeErr.message);
       }
     }
-    if (failures.length > 0) {
+    // A rejected price prerequisite means no execution was attempted. Keep the
+    // source owner for the next data-recovery pass. Only an
+    // attempted/unconfirmed execution belongs in durable recovery.
+    const executionFailures = failures.filter(failure => failure.executionAttempted !== false);
+    if (executionFailures.length > 0) {
       this._recordTransitionEvent('SESSION_SOURCE_FLAT_FAILED', transitionContext, {
         activeSession: this.activeSession,
         sourceLabel,
-        failures
+        failures: executionFailures
       });
-      throw new Error(`SessionRouter source force-close failed for ${failures.length} position(s)`);
     }
     return { closed, failures };
   }
@@ -291,6 +332,7 @@ class SessionRouter extends EventEmitter {
   }
 
   async _start() {
+    this.startupReady = false;
     let targetSession = 'unknown';
     try {
       const missingAdapters = [];
@@ -308,8 +350,26 @@ class SessionRouter extends EventEmitter {
       targetSession = this.mode === 'static'
         ? this.staticSession
         : this._targetSessionFromPhase(getMarketPhase(new Date(this.clock())), 'startup');
+      const startupChoice = this._startupSessionChoice(targetSession);
+      if (!startupChoice.session) {
+        await this._enterFailedSafe('startup', targetSession, new Error(startupChoice.reason), new Date(this.clock()));
+        return { started: false, failedSafe: true, reason: startupChoice.reason, activeSession: null };
+      }
+      if (startupChoice.session !== targetSession) {
+        this.windDownPhase = 'switch_blocked';
+        this.windDownDirection = `${startupChoice.session}->${targetSession}`;
+        this.windDownStartedAt = this._nowIso();
+        this.windDownLastTraceAt = this.windDownStartedAt;
+        this._emitSessionRouterTrace('SESSION_ROUTER_STARTUP_SOURCE_RESTORE', {
+          from: startupChoice.session, to: targetSession,
+          activeTrades: this._activeTradeCount(), pendingOrders: this._unsettledExecutionOrders().length,
+          route: 'restore_saved_owner_before_scheduled_handoff'
+        });
+      }
+      targetSession = startupChoice.session;
       if (this.mode === 'static' && this.backtestMode) {
         await this._activateStaticBacktestSession(targetSession);
+        this.startupReady = true;
       } else if (targetSession === 'stocks') {
         await this._activateStocks();
       } else {
@@ -378,8 +438,21 @@ class SessionRouter extends EventEmitter {
     return phase.isRTH === true ? 'stocks' : 'crypto';
   }
 
+  async completeStartup() {
+    // The runner owns connection, saved-order reconciliation and native-history
+    // hydration. Scheduled liquidation cannot run against pre-startup marks.
+    if (this.stopping || this.failedSafeMode || !this.activeBroker) return;
+    this.startupReady = true;
+    try {
+      await this._checkTransition();
+    } catch (err) {
+      await this._routeScheduledTransitionFailure(err);
+    }
+  }
+
   async _checkTransition() {
     if (this.stopping) return;
+    if (!this.startupReady) return;
     if (this.mode === 'static') return;
     if (this.transitionInProgress) return;
     if (this.failedSafeMode) return;
@@ -501,14 +574,32 @@ class SessionRouter extends EventEmitter {
       activeTrades: this._activeTradeCount()
     });
     try {
+      if (this._unsettledExecutionOrders().length > 0) {
+        await this.ctx.orderExecutor.reconcileBrokerOrders({ cancelEntry: true });
+        const pendingOrders = this._unsettledExecutionOrders();
+        if (pendingOrders.length > 0) {
+          this.windDownFlattenComplete = false;
+          this.windDownFlattenFailures = pendingOrders.map(order => ({
+            clientOrderId: order.clientOrderId, symbol: order.symbol,
+            reason: 'source_execution_order_unresolved'
+          }));
+          this._emitSessionRouterTrace('SESSION_WIND_DOWN_SOURCE_ORDERS_PENDING', {
+            from: countdown.from, to: countdown.to, pendingOrders: pendingOrders.length,
+            route: 'retain_source_until_execution_owner_settles_orders'
+          });
+          return;
+        }
+      }
       const result = await this._forceCloseSourceTradesThroughExecution(transitionContext, countdown.from);
-      this.windDownFlattenComplete = this._activeTradeCount() === 0;
-      this.windDownFlattenFailures = [];
-      this._emitSessionRouterTrace('SESSION_WIND_DOWN_FORCE_FLATTEN_COMPLETE', {
+      this.windDownFlattenComplete = this._activeTradeCount() === 0 && result.failures.length === 0;
+      this.windDownFlattenFailures = result.failures;
+      this._emitSessionRouterTrace(this.windDownFlattenComplete
+        ? 'SESSION_WIND_DOWN_FORCE_FLATTEN_COMPLETE' : 'SESSION_WIND_DOWN_FORCE_FLATTEN_PARTIAL', {
         from: countdown.from,
         to: countdown.to,
         at: this._transitionAt(now),
         closedCount: result.closed.length,
+        failures: result.failures,
         remainingActiveTrades: this._activeTradeCount()
       });
     } catch (err) {
@@ -527,7 +618,8 @@ class SessionRouter extends EventEmitter {
 
   async _readyForBoundarySwitch(now, from, to) {
     const activeTrades = this._activeTradeCount();
-    if (activeTrades === 0) return true;
+    const pendingOrders = this._unsettledExecutionOrders().length;
+    if (activeTrades === 0 && pendingOrders === 0) return true;
     this.windDownPhase = 'switch_blocked';
     this.windDownDirection = `${from}->${to}`;
     this.windDownLastTraceAt = this._transitionAt(now);
@@ -536,6 +628,7 @@ class SessionRouter extends EventEmitter {
       to,
       at: this._transitionAt(now),
       activeTrades,
+      pendingOrders,
       route: 'session_router_boundary_switch_waiting_for_flat_source',
       manualReconciliationRequired: true
     });
@@ -546,7 +639,7 @@ class SessionRouter extends EventEmitter {
       boundaryMinute: null,
       phase: null
     });
-    return this._activeTradeCount() === 0;
+    return this._activeTradeCount() === 0 && this._unsettledExecutionOrders().length === 0;
   }
 
   _resetWindDownState() {
@@ -629,6 +722,10 @@ class SessionRouter extends EventEmitter {
   }
 
   getEntryBlockStatus() {
+    if (!this.startupReady && this.activeSession && !this.failedSafeMode) {
+      return { blocked: true, reason: 'SessionRouter startup owner awaiting connection and reconciliation',
+        activeSession: this.activeSession, source: 'session_router_startup' };
+    }
     if (this.windDownPhase) {
       return {
         blocked: true,
@@ -1405,7 +1502,19 @@ class SessionRouter extends EventEmitter {
         return { eligible: false, reason: 'persisted_trade_scope_or_exit_mismatch', tradeId };
       }
     }
-    return { eligible: true, reason: 'same_session_paper_restore', tradeIds: trades.map(([tradeId]) => tradeId) };
+    const orders = this._unsettledExecutionOrders();
+    for (const order of orders) {
+      const scope = order.context?.executionScope;
+      if (order.simulated !== true || scope?.executionMode !== 'paper'
+        || order.brokerId !== brokerId || order.accountId !== accountId
+        || scope.brokerId !== brokerId || scope.accountId !== accountId
+        || scope.assetClass !== priorScope.assetClass || !symbols.includes(order.symbol)
+        || !timeframes.has(scope.timeframe)) {
+        return { eligible: false, reason: 'persisted_order_scope_mismatch', clientOrderId: order.clientOrderId };
+      }
+    }
+    return { eligible: true, reason: 'same_session_paper_restore', tradeIds: trades.map(([tradeId]) => tradeId),
+      pendingOrderIds: orders.map(order => order.clientOrderId) };
   }
 
   async _reconcileBrokerRestBeforeActivation(sourceAdapter, targetAdapter, transitionContext, details = {}) {
@@ -1424,13 +1533,14 @@ class SessionRouter extends EventEmitter {
       const paperExecution = this.ctx?.config?.executionMode === 'paper';
       const simulatedOpenPositions = paperExecution ? this._activeTradeEntries() : [];
       const unsafeParts = [];
-      if (paperExecution && simulatedOpenPositions.length > 0) {
+      const savedOrders = paperExecution ? this._unsettledExecutionOrders() : [];
+      if (paperExecution && (simulatedOpenPositions.length > 0 || savedOrders.length > 0)) {
         const restoration = sourceAdapter
           ? { eligible: false, reason: 'session_transfer_requires_flat_positions' }
           : this._paperStartupRestoreCheck(transitionContext, snapshots.target, simulatedOpenPositions);
         snapshots.target.paperPositionRestore = restoration;
         if (!restoration.eligible) {
-          unsafeParts.push(`paper simulated positions=${simulatedOpenPositions.length} (${restoration.reason})`);
+          unsafeParts.push(`paper simulated positions=${simulatedOpenPositions.length} pending orders=${savedOrders.length} (${restoration.reason})`);
         }
       }
       for (const [role, snapshot] of Object.entries(snapshots)) {
@@ -1613,7 +1723,8 @@ class SessionRouter extends EventEmitter {
       const dataRecovery = [...this.ctx._runtimeOperations.entries()]
         .filter(([, label]) => label === 'liveness_check').map(([operation]) => operation);
       await Promise.all(dataRecovery);
-      await this._forceCloseSourceTradesThroughExecution(transitionContext, 'crypto');
+      const liquidation = await this._forceCloseSourceTradesThroughExecution(transitionContext, 'crypto');
+      if (liquidation.failures.length > 0) return;
       await this._reconcileBrokerRestBeforeActivation(this.krakenAdapter, this.alpacaAdapter, transitionContext, {
         sourceBrokerId: 'kraken',
         targetBrokerId: 'alpaca'
@@ -1738,7 +1849,8 @@ class SessionRouter extends EventEmitter {
       const dataRecovery = [...this.ctx._runtimeOperations.entries()]
         .filter(([, label]) => label === 'liveness_check').map(([operation]) => operation);
       await Promise.all(dataRecovery);
-      await this._forceCloseSourceTradesThroughExecution(transitionContext, 'stock');
+      const liquidation = await this._forceCloseSourceTradesThroughExecution(transitionContext, 'stock');
+      if (liquidation.failures.length > 0) return;
 
       await this._reconcileBrokerRestBeforeActivation(this.alpacaAdapter, this.krakenAdapter, transitionContext, {
         sourceBrokerId: 'alpaca',
@@ -1993,6 +2105,7 @@ class SessionRouter extends EventEmitter {
       mode: this.mode,
       staticSession: this.staticSession,
       activeSession: this.activeSession,
+      startupReady: this.startupReady,
       activeBroker: this.activeBroker && this.activeBroker.constructor && this.activeBroker.constructor.name || null,
       transitionInProgress: this.transitionInProgress,
       failedSafeMode: this.failedSafeMode,

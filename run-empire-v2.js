@@ -861,7 +861,6 @@ class OGZPrimeV14Bot {
         cryptoSymbols,
         backtestMode: resolvedConfig.config.mode.backtest,
         executeTrade: this.executeTrade.bind(this),
-        getExitPrice: (symbol, trade, brokerPositions) => this.getTtpExitPrice(symbol, trade, brokerPositions),
       });
 
       // SessionRouter attaches this OHLC handler to whichever adapter is currently active.
@@ -1683,27 +1682,15 @@ class OGZPrimeV14Bot {
         failure.closeFailures.push({ reason: 'session_changed' });
         return;
       }
-      // A saved mark is not proof of a current executable paper price. Preserve
-      // an unclosed position and report it if no timely symbol price is available.
-      const exitPrice = stateManager.getLastPrice(symbol);
-      const priceEventTimeMs = stateManager.state.lastPriceTimes?.get(symbol);
-      const priceAgeMs = Date.now() - priceEventTimeMs;
-      const currentPriceAvailable = Number.isFinite(exitPrice) && exitPrice > 0
-        && Number.isFinite(priceEventTimeMs) && priceAgeMs >= 0
-        && priceAgeMs <= this.config.dataFeed.staleDataMaxAgeMs;
-      failure.exitPriceEvidence = { price: Number.isFinite(exitPrice) ? exitPrice : null,
-        eventTimeMs: priceEventTimeMs ?? null, ageMs: Number.isFinite(priceAgeMs) ? priceAgeMs : null,
-        current: currentPriceAvailable };
+      // The execution owner distinguishes a simulated fill price from a native
+      // broker market-order reference; record the mark without duplicating that gate.
+      failure.exitPriceEvidence = this.sessionRouter._sourceExitPriceEvidence(symbol);
       for (const trade of stateManager.getTradesBySymbol(symbol)) {
         const tradeId = trade.tradeId || trade.orderId || trade.id;
-        if (!currentPriceAvailable) {
-          failure.closeFailures.push({ tradeId, reason: 'current_exit_price_unavailable' });
-          console.error(`[CANDLE DATA] ${symbol} trade ${tradeId} remains open: current exit price unavailable`);
-          continue;
-        }
         try {
-          const closed = await this.sessionRouter._closeSourceTradeThroughExecution(tradeId, trade, code, exitPrice);
-          failure.closedTrades.push(closed);
+          const closed = await this.sessionRouter._closeSourceTradeThroughExecution(tradeId, trade, code);
+          if (closed.closed) failure.closedTrades.push(closed);
+          else failure.closeFailures.push(closed);
         } catch (error) {
           failure.closeFailures.push({ tradeId, reason: error.message });
           console.error(`[CANDLE DATA] ${symbol} close unconfirmed for ${tradeId}: ${error.message}`);
@@ -2079,6 +2066,11 @@ class OGZPrimeV14Bot {
         await this._trackRuntimeOperation(
           'startup_active_timeframe_hydration',
           () => this.hydrateActiveTimeframeFromRest()
+        );
+        if (this._shutdownRequested) return;
+        await this._trackRuntimeOperation(
+          'startup_session_owner_handoff',
+          () => this.sessionRouter.completeStartup()
         );
         if (this._shutdownRequested) return;
         // Subscribe to broker events instead of direct connection

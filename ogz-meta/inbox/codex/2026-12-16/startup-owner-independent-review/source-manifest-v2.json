@@ -1,0 +1,103 @@
+{
+  "candidateTree": "bb3a9cffaf7ba50749af04e908a598711383098b",
+  "baseCommit": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+  "baseTree": "bbc005201c75e46d75de81e7c851e5f8142a96f6",
+  "changedPaths": [
+    "core/SessionRouter.js",
+    "run-empire-v2.js"
+  ],
+  "files": [
+    {
+      "path": "core/SessionRouter.js",
+      "bytes": 89898,
+      "lines": 2130,
+      "sha256": "c13583bde08e5b02bff190c2dcb2bbd28d76ef3a80f2ac034eee6bf274fe2af1"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "bytes": 189539,
+      "lines": 4016,
+      "sha256": "82aaef44b73dc49428a2945fd4eecce9fa2455a5445ba03302b75f14aaecc0a3"
+    },
+    {
+      "path": "core/StateManager.js",
+      "bytes": 214111,
+      "lines": 5207,
+      "sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 274885,
+      "lines": 4788,
+      "sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "bytes": 16481,
+      "lines": 540,
+      "sha256": "72c1c9541982256e902568dc79faf016e387ade4f77c708025133f370567c386"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 144004,
+      "lines": 4209,
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    {
+      "path": "config/internals.json",
+      "bytes": 103880,
+      "lines": 2942,
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "bytes": 18361,
+      "lines": 629,
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "bytes": 1724,
+      "lines": 57,
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "bytes": 269521,
+      "lines": 5860,
+      "sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "bytes": 23283,
+      "lines": 663,
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f"
+    }
+  ],
+  "helperExit": 0,
+  "helperType": "exact production methods plus actual isolated TransitionStore with synthetic broker/state/execution boundaries",
+  "realFillExercised": false,
+  "verdict": "stale dispatch resolved; pre-dispatch price rejection incorrectly records durable execution recovery",
+  "receipts": [
+    {
+      "path": "fixtures/pinned-source-v2.json",
+      "bytes": 1107433,
+      "sha256": "a608cab5369c4ef490368d6132b24626abfbdd033ed96f088043c59f0eecffff"
+    },
+    {
+      "path": "fixtures/degraded-hydration-v2.cjs",
+      "bytes": 13441,
+      "sha256": "2e35dd40ba3454b80f3d3a216b55097c4d9a684f86d0164353cabd543ebe643b"
+    },
+    {
+      "path": "degraded-hydration-v2.log",
+      "bytes": 23972,
+      "sha256": "c99ce65b73a93068675d105b7fada82e88e64cb2968c7abfb11f2bbd24d0e5d2"
+    },
+    {
+      "path": "REVIEW-v2.md",
+      "bytes": 8083,
+      "sha256": "c1ec1660e24768ee0786afe3d7742277c0778c0376ef5f6e1eb38baa88aa2c7b"
+    }
+  ]
+}
