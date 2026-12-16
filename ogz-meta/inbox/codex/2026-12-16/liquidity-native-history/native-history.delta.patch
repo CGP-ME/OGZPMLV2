@@ -1,0 +1,284 @@
+--- a/modules/LiquiditySweepDetector.js
++++ b/modules/LiquiditySweepDetector.js
+@@ -12,7 +12,8 @@
+  *
+  * Integration:
+  *   const sweep = new LiquiditySweepDetector(config.strategies.LiquiditySweep, null, selectedCandleIntervalMs);
+- *   // In your candle loop (any timeframe):
++ *   // Supply the same-scope completed native daily rows captured for this decision.
++ *   sweep.updateDailyHistory(decisionMtf.candles['1d']);
+  *   const signal = sweep.feedCandle(candle);
+  */
+ 
+@@ -102,7 +103,7 @@
+     this._lastCandleTs = null;
+     this._entryWindowBars = Math.max(1, Math.round(this.config.entryWindowMinutes / this._entryWindowIntervalMin));
+     this._openingRangeBars = null;
+-    this._dailyCandle = null;
++    this._nativeDailyHistory = [];
+     this._currentDay = null;
+     this._openingCandleFed = false;
+     this._openingBuffer = [];
+@@ -192,6 +193,29 @@
+     this._lastCandleTs = ts;
+   }
+ 
++  updateDailyHistory(dailyCandles) {
++    this._refreshConfig();
++    // Repeated decision snapshots must not advance daily history or apply a new
++    // daily lookback before native daily evidence changes.
++    const unchanged = dailyCandles.length === this._nativeDailyHistory.length
++      && dailyCandles.every((candle, index) => {
++        const previous = this._nativeDailyHistory[index];
++        return t(candle) === previous.t && candle.etime === previous.etime
++          && h(candle) === previous.high && l(candle) === previous.low
++          && c(candle) === previous.close;
++      });
++    if (unchanged) return;
++
++    this._nativeDailyHistory = dailyCandles.map(candle => ({
++      t: t(candle), etime: candle.etime, high: h(candle), low: l(candle), close: c(candle),
++    }));
++    this.state.dailyCandles = this._nativeDailyHistory.slice(-(this.config.atrPeriod + 1));
++    const sweepHistory = this._nativeDailyHistory.slice(-this.config.sweepLookbackBars);
++    this.state.priorHighs = sweepHistory.map(candle => candle.high);
++    this.state.priorLows = sweepHistory.map(candle => candle.low);
++    this._computeDailyATR();
++  }
++
+   feedCandle(candle) { return this._feedCandle(candle, true); }
+ 
+   observe(candle) { this._feedCandle(candle, false); }
+@@ -210,8 +234,8 @@
+   }
+ 
+   _feedCandle(candle, emitEntries) {
+-    // This preserves session and signal state. ATR/history retention is resolved
+-    // at the next daily close by the existing finalize path.
++    // Session and signal state use entry candles; ATR and prior levels use
++    // only the completed native daily history supplied by the decision producer.
+     this._refreshConfig();
+     if (!candle || c(candle) == null) return this._emptySignal();
+     this._detectInterval(candle);
+@@ -223,11 +247,9 @@
+     const utcMinute = date.getUTCMinutes();
+ 
+     if (this._currentDay && this._currentDay !== dayStr) {
+-      this._finalizeDailyCandle();
+       this._newSession(dayStr);
+     }
+     this._currentDay = dayStr;
+-    this._updateDailyCandle(candle);
+ 
+     const isSessionOpen = (utcHour === this.config.sessionOpenHour && utcMinute === this.config.sessionOpenMinute);
+     if (isSessionOpen && this.state.phase === 'waiting_for_open') {
+@@ -273,32 +295,6 @@
+       v: candles.reduce((s, bar) => s + (v(bar) || 0), 0),
+       t: t(candles[candles.length - 1]),
+     };
+-  }
+-
+-  _updateDailyCandle(candle) {
+-    if (!this._dailyCandle) {
+-      this._dailyCandle = { o: o(candle), h: h(candle), l: l(candle), c: c(candle), v: v(candle) || 0, t: t(candle) };
+-    } else {
+-      // Direct property writes - CandleHelper functions are for READS only
+-      this._dailyCandle.h = Math.max(h(this._dailyCandle), h(candle));
+-      this._dailyCandle.l = Math.min(l(this._dailyCandle), l(candle));
+-      this._dailyCandle.c = c(candle);
+-      this._dailyCandle.v += (v(candle) || 0);
+-    }
+-  }
+-
+-  _finalizeDailyCandle() {
+-    if (!this._dailyCandle) return;
+-    const dc = this._dailyCandle;
+-    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });
+-    const maxBars = this.config.atrPeriod + 1;
+-    if (this.state.dailyCandles.length > maxBars) this.state.dailyCandles = this.state.dailyCandles.slice(-maxBars);
+-    this._computeDailyATR();
+-    this.state.priorHighs.push(h(dc));
+-    this.state.priorLows.push(l(dc));
+-    if (this.state.priorHighs.length > this.config.sweepLookbackBars) this.state.priorHighs = this.state.priorHighs.slice(-this.config.sweepLookbackBars);
+-    if (this.state.priorLows.length > this.config.sweepLookbackBars) this.state.priorLows = this.state.priorLows.slice(-this.config.sweepLookbackBars);
+-    this._dailyCandle = null;
+   }
+ 
+   _newSession(dayStr) {
+@@ -547,7 +543,7 @@
+     };
+   }
+ 
+-  destroy() { this.state = {}; this.#dailyATR = null; this._dailyCandle = null; this._openingBuffer = []; }
++  destroy() { this.state = {}; this.#dailyATR = null; this._nativeDailyHistory = []; this._openingBuffer = []; }
+ }
+ 
+ module.exports = LiquiditySweepDetector;
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -1589,12 +1589,12 @@
+     });
+ 
+     // ─── 3. Liquidity Sweep Strategy ───
+-    // FIX 2026-03-19: Self-contained — computes sweeps internally from raw candles
++    // The strategy owns sweep state and consumes captured native daily history.
+     const liquiditySweepModule = this.liquiditySweepModule;
+     if (shouldRegister('LiquiditySweep')) this.strategies.push({
+       name: 'LiquiditySweep',
+       evaluate: (ctx) => {
+-        // Self-contained: compute signal from raw candle data
++        // Entry bars drive session phases; native daily bars supply ATR and prior levels.
+         const candles = ctx.priceHistory;
+         if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSweep')) {
+           if (this.strategyDiagnostics) console.log(`[DIAG] LiquiditySweep: NOT ENOUGH CANDLES (${candles?.length || 0} < ${ConfigLoader.get('orchestrator.minCandlesSweep')})`);
+@@ -1609,6 +1609,7 @@
+           liquiditySweepModule,
+           () => new LiquiditySweepDetector(this.liquiditySweepConfigProvider(), this.liquiditySweepConfigProvider, TIMEFRAME_MS[ctx.extras?.timeframe])
+         );
++        scopedLiquiditySweep.updateDailyHistory(ctx.extras.mtf.candles['1d']);
+         if (ctx.entriesEnabled === false) {
+           scopedLiquiditySweep.observe(latestCandle);
+           return null;
+@@ -2137,7 +2138,7 @@
+    * @param {Array} patterns - From EnhancedPatternRecognition.analyzePatterns()
+    * @param {Object} regime - From MarketRegimeDetector.analyzeMarket()
+    * @param {Array} priceHistory - Candle history
+-   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, liquiditySweepSignal, mtfAdapter, tpoResult, price }
++   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, mtf, tpoResult, price }
+    * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }
+    */
+   evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {
+--- a/core/CandleProcessor.js
++++ b/core/CandleProcessor.js
+@@ -541,7 +541,6 @@
+     if (!isUpdate) {
+       if (isLegacyRootMirrorCandle && this.ctx.emaCrossover) this.ctx.emaCrossoverSignal = this.ctx.emaCrossover.update(candle, this.ctx.priceHistory);
+       if (isLegacyRootMirrorCandle && this.ctx.maDynamicSR) this.ctx.maDynamicSRSignal = this.ctx.maDynamicSR.update(candle, this.ctx.priceHistory);
+-      if (isLegacyRootMirrorCandle && this.ctx.liquiditySweep) this.ctx.liquiditySweepSignal = this.ctx.liquiditySweep.feedCandle(candle);
+       if (frameCtx.emaCrossover) frameCtx.emaCrossoverSignal = frameCtx.emaCrossover.update(candle, history);
+       if (frameCtx.maDynamicSR) frameCtx.maDynamicSRSignal = frameCtx.maDynamicSR.update(candle, history);
+     }
+--- a/run-empire-v2.js
++++ b/run-empire-v2.js
+@@ -449,7 +449,6 @@
+ const EMASMACrossoverSignal = require('./modules/EMASMACrossoverSignal');
+ const MADynamicSR = require('./modules/MADynamicSR');
+ const BreakAndRetest = require('./modules/BreakAndRetest');
+-const LiquiditySweepDetector = require('./modules/LiquiditySweepDetector');
+ 
+ // CHANGE 2026-02-10: Multi-Asset Manager for asset switching
+ const MultiAssetManager = require('./core/MultiAssetManager');
+@@ -741,12 +740,6 @@
+         startingBalance: resolvedConfig.config.startingBalance
+       });
+     }
+-
+-    const liqConfigProvider = () => ({
+-      ...ConfigLoader.get('strategies.LiquiditySweep'),
+-      verbose: resolvedConfig.config.internals.observability.backtestVerbose === true,
+-    });
+-    this.liquiditySweep = new LiquiditySweepDetector(liqConfigProvider(), liqConfigProvider, this.candleAggregator.getIntervalMs(this.candleTimeframe));
+ 
+     // CHANGE 2026-02-23: Volume Profile (Fabio Valentino / Auction Market Theory)
+     // Filters out trend strategies when market is BALANCED (inside value area = chop)
+@@ -1412,7 +1405,6 @@
+       emaCrossoverSignal: this.emaCrossoverSignal,
+       maDynamicSRSignal: this.maDynamicSRSignal,
+       // 2026-05-04: breakRetestSignal removed — orchestrator owns the instance directly.
+-      liquiditySweepSignal: this.liquiditySweepSignal,
+       volumeProfile: this.volumeProfile,
+       ogzTpo: this.ogzTpo,
+       fibonacciDetector: this.fibonacciDetector,
+@@ -3915,7 +3907,6 @@
+     const strategyCleanup = [
+       ['ema_crossover', this.emaCrossover, 'destroy'],
+       ['ma_dynamic_sr', this.maDynamicSR, 'destroy'],
+-      ['liquidity_sweep', this.liquiditySweep, 'destroy'],
+       ['trai_core', this._trai?.traiCore, 'shutdown'],
+       ['risk_manager', this.riskManager, 'shutdown'],
+     ];
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -1057,7 +1057,6 @@
+       mtf: this.ctx.strategyOrchestrator.captureDecisionMtf(symbol, candle),
+       emaCrossoverSignal: structuredClone(frame.emaCrossoverSignal),
+       maDynamicSRSignal: structuredClone(frame.maDynamicSRSignal),
+-      liquiditySweepSignal: structuredClone(this.ctx.runner?.liquiditySweepSignal || this.ctx.liquiditySweepSignal),
+     };
+   }
+ 
+@@ -1387,7 +1386,6 @@
+         emaCrossoverSignal: decisionInput.emaCrossoverSignal,
+         maDynamicSRSignal: decisionInput.maDynamicSRSignal,
+         // 2026-05-04: breakRetestSignal removed — orchestrator now owns BreakAndRetest instance directly.
+-        liquiditySweepSignal: decisionInput.liquiditySweepSignal,
+         tpoResult,
+         price,
+         fibLevels,
+--- a/core/PipelineSnapshot.js
++++ b/core/PipelineSnapshot.js
+@@ -135,7 +135,7 @@
+       regime: this._getRegime(bot),
+ 
+       // Modular Signals
+-      signals: this._getSignals(bot),
++      signals: this._getSignals(bot, runtimeScope),
+ 
+       // Pattern Memory
+       patternStats: this._getPatternStats(bot),
+@@ -248,7 +248,7 @@
+     }
+   }
+ 
+-  _getSignals(bot) {
++  _getSignals(bot, runtimeScope) {
+     const signals = {};
+ 
+     // EMA Crossover
+@@ -264,16 +264,20 @@
+       }
+     } catch(e) { signals.emaCrossover = null; }
+ 
+-    // Liquidity Sweep
+-    try {
+-      if (bot.liquiditySweep) {
+-        const sig = bot.liquiditySweepSignal || bot.liquiditySweep.getSignal?.() || {};
++    // Read the same symbol/timeframe owner used for actual strategy decisions.
++    try {
++      const sweep = bot.strategyOrchestrator?.symbolStrategyModules.get('LiquiditySweep')
++        ?.get(runtimeScope?.symbol?.toUpperCase())?.get(runtimeScope?.timeframe);
++      if (sweep) {
++        const sig = sweep.getSignal();
+         signals.liquiditySweep = {
+-          direction: sig.direction || 'neutral',
+-          confidence: sig.confidence || 0,
+-          phase: sig.phase || 'waiting',
+-          hasSignal: sig.hasSignal || false
+-        };
++          direction: sig.direction,
++          confidence: sig.confidence,
++          phase: sweep.state.phase,
++          hasSignal: sig.hasSignal
++        };
++      } else {
++        signals.liquiditySweep = null;
+       }
+     } catch(e) { signals.liquiditySweep = null; }
+ 
+@@ -388,7 +392,7 @@
+     const health = {};
+     const modules = [
+       'indicatorEngine', 'tradingBrain', 'regimeDetector', 'patternChecker',
+-      'emaCrossover', 'liquiditySweep', 'maDynamicSR', 'mtfAdapter',
++      'emaCrossover', 'maDynamicSR', 'mtfAdapter',
+       'trai', 'riskManager', 'maxProfitManager', 'executionLayer',
+       'fibDetector', 'srDetector', 'ogzTpo'
+     ];
+@@ -396,6 +400,7 @@
+     for (const name of modules) {
+       health[name] = bot[name] != null ? 'loaded' : 'missing';
+     }
++    health.liquiditySweep = bot.strategyOrchestrator?.liquiditySweepModule != null ? 'loaded' : 'missing';
+ 
+     return health;
+   }

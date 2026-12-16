@@ -1057,7 +1057,6 @@ class TradingLoop {
       mtf: this.ctx.strategyOrchestrator.captureDecisionMtf(symbol, candle),
       emaCrossoverSignal: structuredClone(frame.emaCrossoverSignal),
       maDynamicSRSignal: structuredClone(frame.maDynamicSRSignal),
-      liquiditySweepSignal: structuredClone(this.ctx.runner?.liquiditySweepSignal || this.ctx.liquiditySweepSignal),
     };
   }
 
@@ -1384,7 +1383,6 @@ class TradingLoop {
         emaCrossoverSignal: decisionInput.emaCrossoverSignal,
         maDynamicSRSignal: decisionInput.maDynamicSRSignal,
         // 2026-05-04: breakRetestSignal removed — orchestrator now owns BreakAndRetest instance directly.
-        liquiditySweepSignal: decisionInput.liquiditySweepSignal,
         tpoResult,
         price,
         fibLevels,

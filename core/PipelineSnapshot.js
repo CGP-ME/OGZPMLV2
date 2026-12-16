@@ -135,7 +135,7 @@ class PipelineSnapshot {
       regime: this._getRegime(bot),
 
       // Modular Signals
-      signals: this._getSignals(bot),
+      signals: this._getSignals(bot, runtimeScope),
 
       // Pattern Memory
       patternStats: this._getPatternStats(bot),
@@ -248,7 +248,7 @@ class PipelineSnapshot {
     }
   }
 
-  _getSignals(bot) {
+  _getSignals(bot, runtimeScope) {
     const signals = {};
 
     // EMA Crossover
@@ -264,16 +264,20 @@ class PipelineSnapshot {
       }
     } catch(e) { signals.emaCrossover = null; }
 
-    // Liquidity Sweep
+    // Read the same symbol/timeframe owner used for actual strategy decisions.
     try {
-      if (bot.liquiditySweep) {
-        const sig = bot.liquiditySweepSignal || bot.liquiditySweep.getSignal?.() || {};
+      const sweep = bot.strategyOrchestrator?.symbolStrategyModules.get('LiquiditySweep')
+        ?.get(runtimeScope?.symbol?.toUpperCase())?.get(runtimeScope?.timeframe);
+      if (sweep) {
+        const sig = sweep.getSignal();
         signals.liquiditySweep = {
-          direction: sig.direction || 'neutral',
-          confidence: sig.confidence || 0,
-          phase: sig.phase || 'waiting',
-          hasSignal: sig.hasSignal || false
+          direction: sig.direction,
+          confidence: sig.confidence,
+          phase: sweep.state.phase,
+          hasSignal: sig.hasSignal
         };
+      } else {
+        signals.liquiditySweep = null;
       }
     } catch(e) { signals.liquiditySweep = null; }
 
@@ -388,7 +392,7 @@ class PipelineSnapshot {
     const health = {};
     const modules = [
       'indicatorEngine', 'tradingBrain', 'regimeDetector', 'patternChecker',
-      'emaCrossover', 'liquiditySweep', 'maDynamicSR', 'mtfAdapter',
+      'emaCrossover', 'maDynamicSR', 'mtfAdapter',
       'trai', 'riskManager', 'maxProfitManager', 'executionLayer',
       'fibDetector', 'srDetector', 'ogzTpo'
     ];
@@ -396,6 +400,7 @@ class PipelineSnapshot {
     for (const name of modules) {
       health[name] = bot[name] != null ? 'loaded' : 'missing';
     }
+    health.liquiditySweep = bot.strategyOrchestrator?.liquiditySweepModule != null ? 'loaded' : 'missing';
 
     return health;
   }

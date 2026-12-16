@@ -449,7 +449,6 @@ const discordNotifier = require('./utils/discordNotifier');
 const EMASMACrossoverSignal = require('./modules/EMASMACrossoverSignal');
 const MADynamicSR = require('./modules/MADynamicSR');
 const BreakAndRetest = require('./modules/BreakAndRetest');
-const LiquiditySweepDetector = require('./modules/LiquiditySweepDetector');
 
 // CHANGE 2026-02-10: Multi-Asset Manager for asset switching
 const MultiAssetManager = require('./core/MultiAssetManager');
@@ -741,12 +740,6 @@ class OGZPrimeV14Bot {
         startingBalance: resolvedConfig.config.startingBalance
       });
     }
-
-    const liqConfigProvider = () => ({
-      ...ConfigLoader.get('strategies.LiquiditySweep'),
-      verbose: resolvedConfig.config.internals.observability.backtestVerbose === true,
-    });
-    this.liquiditySweep = new LiquiditySweepDetector(liqConfigProvider(), liqConfigProvider, this.candleAggregator.getIntervalMs(this.candleTimeframe));
 
     // CHANGE 2026-02-23: Volume Profile (Fabio Valentino / Auction Market Theory)
     // Filters out trend strategies when market is BALANCED (inside value area = chop)
@@ -1412,7 +1405,6 @@ class OGZPrimeV14Bot {
       emaCrossoverSignal: this.emaCrossoverSignal,
       maDynamicSRSignal: this.maDynamicSRSignal,
       // 2026-05-04: breakRetestSignal removed — orchestrator owns the instance directly.
-      liquiditySweepSignal: this.liquiditySweepSignal,
       volumeProfile: this.volumeProfile,
       ogzTpo: this.ogzTpo,
       fibonacciDetector: this.fibonacciDetector,
@@ -3914,7 +3906,6 @@ class OGZPrimeV14Bot {
     const strategyCleanup = [
       ['ema_crossover', this.emaCrossover, 'destroy'],
       ['ma_dynamic_sr', this.maDynamicSR, 'destroy'],
-      ['liquidity_sweep', this.liquiditySweep, 'destroy'],
       ['trai_core', this._trai?.traiCore, 'shutdown'],
       ['risk_manager', this.riskManager, 'shutdown'],
     ];

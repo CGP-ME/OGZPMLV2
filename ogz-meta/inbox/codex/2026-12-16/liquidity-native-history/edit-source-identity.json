@@ -1,0 +1,49 @@
+{
+  "createdAt": "2026-12-16T10:22:55.318747+00:00",
+  "head": "366a2f144066740c6a7000477c525acb7849750d",
+  "priorEditAttempt": "Validation rejected a non-unique comment match before any file writes; retried using strategy-specific context.",
+  "files": {
+    "modules/LiquiditySweepDetector.js": {
+      "beforeSha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "afterSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+      "beforeBytes": 24300,
+      "afterBytes": 24187,
+      "headBlob": "3e7ec09d4c0229c2888ae9d85c6b44f61c1ec946"
+    },
+    "core/StrategyOrchestrator.js": {
+      "beforeSha256": "fd3164b6534e74b19a8ad3e12d53cea8531a84f0eab9e015c0a25d8f3e22a442",
+      "afterSha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+      "beforeBytes": 133710,
+      "afterBytes": 133783,
+      "headBlob": "aa28ddf9dfe0c0f65446b68bb82c228275403115"
+    },
+    "core/CandleProcessor.js": {
+      "beforeSha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7",
+      "afterSha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+      "beforeBytes": 62219,
+      "afterBytes": 62080,
+      "headBlob": "25053f2bdc55ffcb7445128ed8a906bf1cfd67f7"
+    },
+    "run-empire-v2.js": {
+      "beforeSha256": "19f3b9eb3c4edab1fd6080c7109c338673dcd6220788e0d5b902d6a5ad1472f1",
+      "afterSha256": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+      "beforeBytes": 189373,
+      "afterBytes": 188839,
+      "headBlob": "842309de62c2cefaa9b39e53647b4ebe0f0d3f02"
+    },
+    "core/TradingLoop.js": {
+      "beforeSha256": "468416aa24f43bda48f4d1fb0c0c16d44983610ad405fb68f1843817fff67e81",
+      "afterSha256": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+      "beforeBytes": 103059,
+      "afterBytes": 102876,
+      "headBlob": "3b92b9bbce381b3354e05a0633517c29bf66c7f1"
+    },
+    "core/PipelineSnapshot.js": {
+      "beforeSha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "afterSha256": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+      "beforeBytes": 14713,
+      "afterBytes": 15019,
+      "headBlob": "242fee05b2d514878dac180ce06a12f19c07658c"
+    }
+  }
+}

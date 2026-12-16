@@ -1589,12 +1589,12 @@ class StrategyOrchestrator {
     });
 
     // ─── 3. Liquidity Sweep Strategy ───
-    // FIX 2026-03-19: Self-contained — computes sweeps internally from raw candles
+    // The strategy owns sweep state and consumes captured native daily history.
     const liquiditySweepModule = this.liquiditySweepModule;
     if (shouldRegister('LiquiditySweep')) this.strategies.push({
       name: 'LiquiditySweep',
       evaluate: (ctx) => {
-        // Self-contained: compute signal from raw candle data
+        // Entry bars drive session phases; native daily bars supply ATR and prior levels.
         const candles = ctx.priceHistory;
         if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSweep')) {
           if (this.strategyDiagnostics) console.log(`[DIAG] LiquiditySweep: NOT ENOUGH CANDLES (${candles?.length || 0} < ${ConfigLoader.get('orchestrator.minCandlesSweep')})`);
@@ -1609,6 +1609,7 @@ class StrategyOrchestrator {
           liquiditySweepModule,
           () => new LiquiditySweepDetector(this.liquiditySweepConfigProvider(), this.liquiditySweepConfigProvider, TIMEFRAME_MS[ctx.extras?.timeframe])
         );
+        scopedLiquiditySweep.updateDailyHistory(ctx.extras.mtf.candles['1d']);
         if (ctx.entriesEnabled === false) {
           scopedLiquiditySweep.observe(latestCandle);
           return null;
@@ -2137,7 +2138,7 @@ class StrategyOrchestrator {
    * @param {Array} patterns - From EnhancedPatternRecognition.analyzePatterns()
    * @param {Object} regime - From MarketRegimeDetector.analyzeMarket()
    * @param {Array} priceHistory - Candle history
-   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, liquiditySweepSignal, mtfAdapter, tpoResult, price }
+   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, mtf, tpoResult, price }
    * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }
    */
   evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {

@@ -1,0 +1,76 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[LiquiditySweep] Auto-detected 15m candles -> entryWindow: 6 bars, openingRange: 1 bars
+[LiquiditySweep] MANIPULATION CANDLE CONFIRMED (2/2) - 40.0% of daily ATR
+[LiquiditySweep] SIGNAL BEARISH via inverted_hammer | Conf: 75.0% | Interval: 15m
+[LiquiditySweep] Auto-detected 15m candles -> entryWindow: 6 bars, openingRange: 1 bars
+{
+  "candidateTree": "81a23fd786acc1473f1e1e17f42a7f098b03f3a1",
+  "nativeInput": {
+    "retained": 15,
+    "dailyATR": 2,
+    "otherSymbolDailyATR": 20,
+    "cutoff": 1797431400000,
+    "rejectedFutureUnfinishedOtherAccount": true
+  },
+  "phases": [
+    {
+      "direction": "neutral",
+      "confidence": 0,
+      "phase": "watching_for_exit",
+      "hasSignal": false
+    },
+    {
+      "direction": "neutral",
+      "confidence": 0,
+      "phase": "watching_for_pattern",
+      "hasSignal": false
+    }
+  ],
+  "decision": {
+    "direction": "sell",
+    "confidence": 0.75,
+    "reason": "Liquidity Sweep sell (institutional)",
+    "signalData": {
+      "module": "LiquiditySweep",
+      "hasSignal": true,
+      "direction": "sell",
+      "confidence": 0.75,
+      "pattern": "inverted_hammer",
+      "entry": null,
+      "entryType": "next_candle_open",
+      "stopLoss": 101.25059999999999,
+      "takeProfit": 99.5,
+      "overrideLevels": null,
+      "box": {
+        "high": 100.3,
+        "low": 99.5,
+        "range": 0.7999999999999972,
+        "atrPct": "40.0"
+      },
+      "validations": {
+        "passesATR": true,
+        "sweepsHighs": true,
+        "sweepsLows": false,
+        "closesInsideRange": true
+      },
+      "exitSide": "above",
+      "barsSinceOpen": 2,
+      "timestamp": 1797417133982,
+      "candleIntervalMin": 15
+    },
+    "overrideLevels": null
+  },
+  "observedAfterDecision": {
+    "direction": "neutral",
+    "confidence": 0,
+    "phase": "done",
+    "hasSignal": false
+  },
+  "signalsGenerated": 1,
+  "noNativeInput": {
+    "dailyATR": null,
+    "phase": "done",
+    "historyCount": 0
+  },
+  "scopeBoundaries": "Exact detector and MTF classes; exact strategy callback and snapshot methods. Config values read from pinned JSON. Synthetic bars; no runner boot, ranking, executor, venue, state journal, timer or JSONL writer."
+}

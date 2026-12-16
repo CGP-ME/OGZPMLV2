@@ -12,7 +12,8 @@
  *
  * Integration:
  *   const sweep = new LiquiditySweepDetector(config.strategies.LiquiditySweep, null, selectedCandleIntervalMs);
- *   // In your candle loop (any timeframe):
+ *   // Supply the same-scope completed native daily rows captured for this decision.
+ *   sweep.updateDailyHistory(decisionMtf.candles['1d']);
  *   const signal = sweep.feedCandle(candle);
  */
 
@@ -102,7 +103,7 @@ class LiquiditySweepDetector {
     this._lastCandleTs = null;
     this._entryWindowBars = Math.max(1, Math.round(this.config.entryWindowMinutes / this._entryWindowIntervalMin));
     this._openingRangeBars = null;
-    this._dailyCandle = null;
+    this._nativeDailyHistory = [];
     this._currentDay = null;
     this._openingCandleFed = false;
     this._openingBuffer = [];
@@ -192,6 +193,29 @@ class LiquiditySweepDetector {
     this._lastCandleTs = ts;
   }
 
+  updateDailyHistory(dailyCandles) {
+    this._refreshConfig();
+    // Repeated decision snapshots must not advance daily history or apply a new
+    // daily lookback before native daily evidence changes.
+    const unchanged = dailyCandles.length === this._nativeDailyHistory.length
+      && dailyCandles.every((candle, index) => {
+        const previous = this._nativeDailyHistory[index];
+        return t(candle) === previous.t && candle.etime === previous.etime
+          && h(candle) === previous.high && l(candle) === previous.low
+          && c(candle) === previous.close;
+      });
+    if (unchanged) return;
+
+    this._nativeDailyHistory = dailyCandles.map(candle => ({
+      t: t(candle), etime: candle.etime, high: h(candle), low: l(candle), close: c(candle),
+    }));
+    this.state.dailyCandles = this._nativeDailyHistory.slice(-(this.config.atrPeriod + 1));
+    const sweepHistory = this._nativeDailyHistory.slice(-this.config.sweepLookbackBars);
+    this.state.priorHighs = sweepHistory.map(candle => candle.high);
+    this.state.priorLows = sweepHistory.map(candle => candle.low);
+    this._computeDailyATR();
+  }
+
   feedCandle(candle) { return this._feedCandle(candle, true); }
 
   observe(candle) { this._feedCandle(candle, false); }
@@ -210,8 +234,8 @@ class LiquiditySweepDetector {
   }
 
   _feedCandle(candle, emitEntries) {
-    // This preserves session and signal state. ATR/history retention is resolved
-    // at the next daily close by the existing finalize path.
+    // Session and signal state use entry candles; ATR and prior levels use
+    // only the completed native daily history supplied by the decision producer.
     this._refreshConfig();
     if (!candle || c(candle) == null) return this._emptySignal();
     this._detectInterval(candle);
@@ -223,11 +247,9 @@ class LiquiditySweepDetector {
     const utcMinute = date.getUTCMinutes();
 
     if (this._currentDay && this._currentDay !== dayStr) {
-      this._finalizeDailyCandle();
       this._newSession(dayStr);
     }
     this._currentDay = dayStr;
-    this._updateDailyCandle(candle);
 
     const isSessionOpen = (utcHour === this.config.sessionOpenHour && utcMinute === this.config.sessionOpenMinute);
     if (isSessionOpen && this.state.phase === 'waiting_for_open') {
@@ -273,32 +295,6 @@ class LiquiditySweepDetector {
       v: candles.reduce((s, bar) => s + (v(bar) || 0), 0),
       t: t(candles[candles.length - 1]),
     };
-  }
-
-  _updateDailyCandle(candle) {
-    if (!this._dailyCandle) {
-      this._dailyCandle = { o: o(candle), h: h(candle), l: l(candle), c: c(candle), v: v(candle) || 0, t: t(candle) };
-    } else {
-      // Direct property writes - CandleHelper functions are for READS only
-      this._dailyCandle.h = Math.max(h(this._dailyCandle), h(candle));
-      this._dailyCandle.l = Math.min(l(this._dailyCandle), l(candle));
-      this._dailyCandle.c = c(candle);
-      this._dailyCandle.v += (v(candle) || 0);
-    }
-  }
-
-  _finalizeDailyCandle() {
-    if (!this._dailyCandle) return;
-    const dc = this._dailyCandle;
-    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });
-    const maxBars = this.config.atrPeriod + 1;
-    if (this.state.dailyCandles.length > maxBars) this.state.dailyCandles = this.state.dailyCandles.slice(-maxBars);
-    this._computeDailyATR();
-    this.state.priorHighs.push(h(dc));
-    this.state.priorLows.push(l(dc));
-    if (this.state.priorHighs.length > this.config.sweepLookbackBars) this.state.priorHighs = this.state.priorHighs.slice(-this.config.sweepLookbackBars);
-    if (this.state.priorLows.length > this.config.sweepLookbackBars) this.state.priorLows = this.state.priorLows.slice(-this.config.sweepLookbackBars);
-    this._dailyCandle = null;
   }
 
   _newSession(dayStr) {
@@ -547,7 +543,7 @@ class LiquiditySweepDetector {
     };
   }
 
-  destroy() { this.state = {}; this.#dailyATR = null; this._dailyCandle = null; this._openingBuffer = []; }
+  destroy() { this.state = {}; this.#dailyATR = null; this._nativeDailyHistory = []; this._openingBuffer = []; }
 }
 
 module.exports = LiquiditySweepDetector;

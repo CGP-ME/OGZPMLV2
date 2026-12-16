@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/fixtures/native-history.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/fixtures/native-history.cjs",
+    "before"
+  ],
+  "startedAt": "2026-12-16T10:17:00.045783+00:00",
+  "finishedAt": "2026-12-16T10:17:01.087957+00:00",
+  "exitCode": 0,
+  "log": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/before.log",
+  "logBytes": 81757,
+  "logSha256": "f4523fecec84d7f75935a318d29aac1cb080f90f24b5d6a0bcafb924922ca32c",
+  "fixtureSha256": "43017a0aca128a56f8bf0e3e54c2592858c418f833dda35bf82f9a86d9060671"
+}

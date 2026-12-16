@@ -541,7 +541,6 @@ class CandleProcessor {
     if (!isUpdate) {
       if (isLegacyRootMirrorCandle && this.ctx.emaCrossover) this.ctx.emaCrossoverSignal = this.ctx.emaCrossover.update(candle, this.ctx.priceHistory);
       if (isLegacyRootMirrorCandle && this.ctx.maDynamicSR) this.ctx.maDynamicSRSignal = this.ctx.maDynamicSR.update(candle, this.ctx.priceHistory);
-      if (isLegacyRootMirrorCandle && this.ctx.liquiditySweep) this.ctx.liquiditySweepSignal = this.ctx.liquiditySweep.feedCandle(candle);
       if (frameCtx.emaCrossover) frameCtx.emaCrossoverSignal = frameCtx.emaCrossover.update(candle, history);
       if (frameCtx.maDynamicSR) frameCtx.maDynamicSRSignal = frameCtx.maDynamicSR.update(candle, history);
     }

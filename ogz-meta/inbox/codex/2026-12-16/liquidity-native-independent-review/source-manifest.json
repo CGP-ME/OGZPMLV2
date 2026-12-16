@@ -1,0 +1,49 @@
+{
+  "candidateTree": "81a23fd786acc1473f1e1e17f42a7f098b03f3a1",
+  "base": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "sha256": {
+    "core/CandleProcessor.js": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+    "core/PipelineSnapshot.js": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+    "core/StrategyOrchestrator.js": "e5851dd719d4413e51ac9669c3d9009be045f86a35fb06f743997b2e22fc6ead",
+    "core/TradingLoop.js": "c8aa3f8ad9bd6731733eda0464113ed7925ee7b8a7285c3f63b37b3376a778f5",
+    "modules/LiquiditySweepDetector.js": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+    "run-empire-v2.js": "7369ace0312f14ae9ed1a3cc9de527a6bea65280125f9a42141519ebc5af07b5",
+    "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+    "core/TimeframeEngine.js": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+  },
+  "sourceBytes": {
+    "core/CandleProcessor.js": 62080,
+    "core/PipelineSnapshot.js": 15019,
+    "core/StrategyOrchestrator.js": 133703,
+    "core/TradingLoop.js": 102722,
+    "modules/LiquiditySweepDetector.js": 24187,
+    "run-empire-v2.js": 188720,
+    "modules/MultiTimeframeAdapter.js": 21568,
+    "core/CandleHelper.js": 3845,
+    "core/IndicatorCalculator.js": 19723,
+    "core/TimeframeEngine.js": 13496,
+    "config/settings.json": 144004,
+    "config/internals.json": 103880,
+    "foundation/ConfigLoader.js": 274885
+  },
+  "sourceLines": {
+    "core/CandleProcessor.js": 1375,
+    "core/PipelineSnapshot.js": 497,
+    "core/StrategyOrchestrator.js": 2981,
+    "core/TradingLoop.js": 2325,
+    "modules/LiquiditySweepDetector.js": 549,
+    "run-empire-v2.js": 4002,
+    "modules/MultiTimeframeAdapter.js": 520,
+    "core/CandleHelper.js": 104,
+    "core/IndicatorCalculator.js": 518,
+    "core/TimeframeEngine.js": 421,
+    "config/settings.json": 4209,
+    "config/internals.json": 2942,
+    "foundation/ConfigLoader.js": 4788
+  }
+}

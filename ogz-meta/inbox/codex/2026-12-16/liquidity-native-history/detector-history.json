@@ -1,0 +1,930 @@
+{
+  "observedAt": "2026-12-16T10:27:33.207265+00:00",
+  "head": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "path": "modules/LiquiditySweepDetector.js",
+  "versions": [
+    {
+      "commit": "3dbea3e3ebd788d8ab5c9a2a4a9274d74470c436",
+      "date": "2026-10-28T21:01:40Z",
+      "title": "config: finish LiquiditySweep policy ownership",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "bytes": 24300,
+      "lines": 553,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 195,
+          "text": "  feedCandle(candle) { return this._feedCandle(candle, true); }"
+        },
+        {
+          "line": 197,
+          "text": "  observe(candle) { this._feedCandle(candle, false); }"
+        },
+        {
+          "line": 212,
+          "text": "  _feedCandle(candle, emitEntries) {"
+        },
+        {
+          "line": 226,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 230,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 278,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 290,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 293,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "df09fefb17b27f20237e170e0852a404e8154094",
+      "date": "2026-10-06T15:26:21Z",
+      "title": "Connect canonical liquidity sweep mechanics controls",
+      "sha256": "1e47a19eec21f16d656e5bbf519e1001500bc21bc73d667e54f6e34b09312312",
+      "bytes": 23832,
+      "lines": 551,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 194,
+          "text": "  feedCandle(candle) { return this._feedCandle(candle, true); }"
+        },
+        {
+          "line": 196,
+          "text": "  observe(candle) { this._feedCandle(candle, false); }"
+        },
+        {
+          "line": 211,
+          "text": "  _feedCandle(candle, emitEntries) {"
+        },
+        {
+          "line": 225,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 229,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 277,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 289,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 292,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "c54a769ca3796926ce35d5863fc0ab1bfa5fe6ea",
+      "date": "2026-10-06T11:52:01Z",
+      "title": "Connect canonical strategy switches with observation continuity",
+      "sha256": "6266dec235c5f187720959ee4b624a6aef9f6b024e8bcf493c67130c292d53e7",
+      "bytes": 23690,
+      "lines": 541,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 190,
+          "text": "  feedCandle(candle) { return this._feedCandle(candle, true); }"
+        },
+        {
+          "line": 192,
+          "text": "  observe(candle) { this._feedCandle(candle, false); }"
+        },
+        {
+          "line": 194,
+          "text": "  _feedCandle(candle, emitEntries) {"
+        },
+        {
+          "line": 205,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 209,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 257,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 269,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 272,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "75816e8359835b3efe42dd8e734d621b436c819a",
+      "date": "2026-10-01T20:36:15Z",
+      "title": "Connect liquidity-sweep confidence weights to retained consumers",
+      "sha256": "a496229ce623c3de36bea343e2f6bf3a30ad03aa2a33981145c8e8d9d3146ff3",
+      "bytes": 23514,
+      "lines": 537,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 190,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 201,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 205,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 253,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 265,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 268,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "44a3fd32b3ddc18bee984a17329db9797615f757",
+      "date": "2026-09-21T20:34:01Z",
+      "title": "STOP1: inject runtime config into strategy construction",
+      "sha256": "d3849cb5f4cf96f3ae90edc092e326ddc38757ecf42bf769ff6bc9e31d27bee1",
+      "bytes": 22797,
+      "lines": 525,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 189,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 200,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 204,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 252,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 264,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 267,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "3549ac25fe61063786c559062eb6c818b2ea877d",
+      "date": "2026-09-21T20:17:58Z",
+      "title": "Revert \"STOP1: consolidate canonical config and typed backtest launches\"",
+      "sha256": "f414745574e819f3119b80fd09eec598a89671bfeadde8d1d79dbb45dda53fff",
+      "bytes": 22451,
+      "lines": 525,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 189,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 200,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 204,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 252,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 264,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 267,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "d8096a0d885a5d6b49ad2db9e99c0b9602a8a85b",
+      "date": "2026-09-20T20:34:16Z",
+      "title": "STOP1: consolidate canonical config and typed backtest launches",
+      "sha256": "d3849cb5f4cf96f3ae90edc092e326ddc38757ecf42bf769ff6bc9e31d27bee1",
+      "bytes": 22797,
+      "lines": 525,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 189,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 200,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 204,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 252,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 264,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 267,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "4094949cb8e79691d0678d6b5e90b6ebec60eba1",
+      "date": "2026-07-17T21:26:09Z",
+      "title": "Fixed LiquiditySweep honesty \u2014 Phase C lane 3",
+      "sha256": "f414745574e819f3119b80fd09eec598a89671bfeadde8d1d79dbb45dda53fff",
+      "bytes": 22451,
+      "lines": 525,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 189,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 200,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 204,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 252,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 264,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 267,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "df993299053c2b19ae28b01054a31fd4b1c8714b",
+      "date": "2026-07-10T13:59:00Z",
+      "title": "Fixed structural exit geometry producers",
+      "sha256": "78de8d1f93acd012cfa4313a39a7cc28049ad6e772e3702545c28dba7df64d51",
+      "bytes": 21626,
+      "lines": 509,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 176,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 187,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 191,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 241,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 253,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 256,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "5fb9a39899ef12de7741d4509e355c51549d515e",
+      "date": "2026-06-18T02:21:48Z",
+      "title": "Fixed LiquiditySweep ATR gate hardening",
+      "sha256": "f427193ad4a20a27aa54aebafcefefe58504a24bad9d75a74e40bec0ae229d60",
+      "bytes": 20690,
+      "lines": 482,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 161,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 172,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 176,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 226,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 238,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 241,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "2b8a0827c6a026f6cccfdad1781a19e3f90b7df1",
+      "date": "2026-05-22T16:14:39Z",
+      "title": "Fixed liquidity sweep sub-minute interval detection",
+      "sha256": "2a4997a6f289620a4cb79cf7bd7e4ee0113a14eec6d0275fa2ba81a3974bc9e2",
+      "bytes": 19605,
+      "lines": 437,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 118,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 129,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 133,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 183,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 195,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 198,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "a0d2cbfc6f5a6755c4373caffced8e30e1c9b87e",
+      "date": "2026-05-07T07:45:52Z",
+      "title": "fix(lsd): MOD-HIGH-02 \u2014 gate isManipCandle on finite dailyATR",
+      "sha256": "6fa0e1a866952586ed515f2872f66853571ed84a0b7c90bd95e9a48d7e0af8a0",
+      "bytes": 19249,
+      "lines": 429,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 187,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 190,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "fd33fcb41e8b51b192a01ead85e6f23684fceb91",
+      "date": "2026-03-20T08:50:53Z",
+      "title": "refactor(strategies): Strip internal filters from strategy modules",
+      "sha256": "68d9d5aac04f7d9ba3ada4484af3a083e09b0e9c4a4094f6be5c23eb1a19f04c",
+      "bytes": 18927,
+      "lines": 422,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 187,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 190,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "81ec35dbc9a84e95f4e8af5e56d313e93678a04e",
+      "date": "2026-03-12T16:55:16Z",
+      "title": "fix: CandleHelper aliases, MTF import, BacktestRunner CANDLE_FILE, validateEnvironment backtest bypass",
+      "sha256": "02eaf4a86133351d33b00680aaf78fe9ea930d48a7fad090d3880d6140e13e43",
+      "bytes": 18737,
+      "lines": 419,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 187,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 190,
+          "text": "    this.state.dailyCandles.push({ high: h(dc), low: l(dc), close: c(dc) });"
+        }
+      ]
+    },
+    {
+      "commit": "c7c6aa0a6089f766bfe79d5a95ea2df5cc0b8a79",
+      "date": "2026-03-10T16:41:40Z",
+      "title": "fix: Config sync + atrPct NaN + regression test",
+      "sha256": "e4b8918a28a7dd43b7227097a99ec268b5cc45f880052888ed8aa0003ea18578",
+      "bytes": 18654,
+      "lines": 418,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 186,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 189,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "225dae33dbd9a3769117613fbe1126dbdf785926",
+      "date": "2026-03-10T14:24:33Z",
+      "title": "fix: ATR warmup no longer blocks LiquiditySweep signals",
+      "sha256": "4ecd17106551c57120c87f48ab27c9b07cf3095076e2d85d50aecdd20208079a",
+      "bytes": 18621,
+      "lines": 418,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 186,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 189,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "7be14f58a7b4651458d98bc9e1c50bb608844343",
+      "date": "2026-03-10T11:25:35Z",
+      "title": "feat: Pipeline FULL_FILE replacement support + timeframe-agnostic LiquiditySweep",
+      "sha256": "552864d2a46ac7e2243a6a7fe5f6c96157e9f1fc659aede1454ded564d172d09",
+      "bytes": 18588,
+      "lines": 418,
+      "evidence": [
+        {
+          "line": 16,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 110,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 121,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 125,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 175,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 186,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 189,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "86e280aee98048a9cb3ad4d49654646fe6a511ec",
+      "date": "2026-03-10T11:13:23Z",
+      "title": "fix: LiquiditySweep feedCandle 15m direct processing",
+      "sha256": "6f4e7fb9db900105e32fde4d181f203e8b8aef6197d0239d023983de0214e700",
+      "bytes": 20879,
+      "lines": 537,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 15m candles directly"
+        },
+        {
+          "line": 21,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 107,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 118,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 124,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 178,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 192,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 196,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "5df22a132ca056ad05225feae201e4bccf26b707",
+      "date": "2026-02-26T02:11:25Z",
+      "title": "fix: RiskManager peakBalance initialization + LiquiditySweep CandleHelper",
+      "sha256": "092c010ce64cc0bf9ddea1c0976cbf247d50f1d55a453c6143f75c0d97fa0619",
+      "bytes": 21853,
+      "lines": 556,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 1m candles in V2 format { c, o, h, l, v, t }"
+        },
+        {
+          "line": 18,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 107,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 118,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 124,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 197,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 211,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 215,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "ffbb49d4521acd1ca2f1d80f9c0b9e22e7bde4e1",
+      "date": "2026-02-25T00:55:30Z",
+      "title": "fix: Data structure audit - 7 critical mismatches fixed",
+      "sha256": "2c1abbe7fdf742464204dfc717c81fb50042db128a93889a475e3c1b8d5ba5cb",
+      "bytes": 21858,
+      "lines": 556,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 1m candles in V2 format { c, o, h, l, v, t }"
+        },
+        {
+          "line": 18,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 107,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 118,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 124,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 197,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 211,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 215,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "730d2367d282f5967c6cd96923a1c375ce2226fd",
+      "date": "2026-02-18T16:03:31Z",
+      "title": "fix(calibration): Data-driven thresholds from 321k candle analysis",
+      "sha256": "b8ea4cd0d06f1f1a675d1e56ac968ca2d66c75e8277211a92511f6b3dc7e6bb8",
+      "bytes": 21657,
+      "lines": 554,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 1m candles in V2 format { c, o, h, l, v, t }"
+        },
+        {
+          "line": 18,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 107,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 118,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 124,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 197,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 211,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 215,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "fb60538f33796c8454ca1c7e02492135194a2385",
+      "date": "2026-02-16T23:05:58Z",
+      "title": "fix: CandleHelper integration for format compatibility (WIP)",
+      "sha256": "4834622636f882745f89ad691aa49aa824acd2e9686050bda3522439b6c6ec26",
+      "bytes": 19863,
+      "lines": 533,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 1m candles in V2 format { c, o, h, l, v, t }"
+        },
+        {
+          "line": 18,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 103,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 114,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 120,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 176,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 190,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 194,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    },
+    {
+      "commit": "8cb0951ffeccb012ecddf11a6a81b385f6168050",
+      "date": "2026-02-10T03:22:51Z",
+      "title": "feat(modules): Add Modular Entry System with V2 candle format",
+      "sha256": "1f5f7ceafb0ee8226c4089308ed6d32f5a2ef99f6d6ff7d20c679f3a2692a27f",
+      "bytes": 19679,
+      "lines": 530,
+      "evidence": [
+        {
+          "line": 8,
+          "text": " *   \u2022 Single entry point: feedCandle(candle) takes 1m candles in V2 format { c, o, h, l, v, t }"
+        },
+        {
+          "line": 18,
+          "text": " *   const signal = sweep.feedCandle(candle);"
+        },
+        {
+          "line": 100,
+          "text": "  feedCandle(candle) {"
+        },
+        {
+          "line": 111,
+          "text": "      this._finalizeDailyCandle();"
+        },
+        {
+          "line": 117,
+          "text": "    this._updateDailyCandle(candle);"
+        },
+        {
+          "line": 173,
+          "text": "  _updateDailyCandle(candle) {"
+        },
+        {
+          "line": 187,
+          "text": "  _finalizeDailyCandle() {"
+        },
+        {
+          "line": 191,
+          "text": "    this.state.dailyCandles.push({ high: dc.h, low: dc.l, close: dc.c });"
+        }
+      ]
+    }
+  ],
+  "workingSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0"
+}

@@ -1,0 +1,131 @@
+{
+  "recordedAt": "2026-12-16T10:33:55.194831+00:00",
+  "source": "Authored isolated actual-method runs and current source identity; see README for scope and historical comparison",
+  "reasonKept": "Preserve complete baseline, failed fixture expectation and final native-history behavior evidence without committing repetitive expanded logs",
+  "compressedEvidence": {
+    "before.log": {
+      "originalBytes": 81757,
+      "originalSha256": "f4523fecec84d7f75935a318d29aac1cb080f90f24b5d6a0bcafb924922ca32c",
+      "deliveryFile": "before.log.gz",
+      "compressedBytes": 3703,
+      "compressedSha256": "51197884dfb193fadb3bf961dd35b8375072007c453ba71091ab8b82fa29fe57",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    },
+    "before-summary.json": {
+      "originalBytes": 124384,
+      "originalSha256": "4ec50440bb25166a0d77b3ca1508bba8df82181b545227653e0459049c9e62cd",
+      "deliveryFile": "before-summary.json.gz",
+      "compressedBytes": 3574,
+      "compressedSha256": "a4f2270b137c7e5acd685887605840797fe823fbd83fcafb983223ea3feefea6",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    },
+    "after.log": {
+      "originalBytes": 122867,
+      "originalSha256": "c86fa824fb3c59d82cab01c1dcd02bb3f1f997289fe4a8f655c9f69cc0117c57",
+      "deliveryFile": "after.log.gz",
+      "compressedBytes": 5579,
+      "compressedSha256": "26567775a51cc6ee183df031169ca43bedf351d92ff31b50ab958dfafe59dfc8",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    },
+    "after-summary.json": {
+      "originalBytes": 224605,
+      "originalSha256": "cb6fe365c8d71ca70a56d872b1da8124ef4f41d594a6f78d52747b671b9d3f74",
+      "deliveryFile": "after-summary.json.gz",
+      "compressedBytes": 6135,
+      "compressedSha256": "436867e98be5503f659058e176ec2371d5cf4707c00a4ea58b4f27d9c33e02c6",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    },
+    "after-final.log": {
+      "originalBytes": 143181,
+      "originalSha256": "d3826af31542f8ea92574ef01ce07be8675eea3f986aef0c87f4f77b38908b1d",
+      "deliveryFile": "after-final.log.gz",
+      "compressedBytes": 6826,
+      "compressedSha256": "59a620bb50c055bb7ba484ae1b67b0714c4fa187eb285dfb2d5cad5841ca0037",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    },
+    "after-final-summary.json": {
+      "originalBytes": 263753,
+      "originalSha256": "b92363d137956e84d2a4f4e46e950df67d60949f60c5c047bc9d6241b7a07578",
+      "deliveryFile": "after-final-summary.json.gz",
+      "compressedBytes": 7973,
+      "compressedSha256": "a1c0ce9dc7d992307ee0d8efdf73290558d18b3215964bf83de1492844237d5a",
+      "losslessDecompressionVerified": true,
+      "originalRetainedLocalOnly": true
+    }
+  },
+  "deliveryFiles": {
+    "README.md": {
+      "bytes": 13415,
+      "sha256": "5c148f4687168c1e1e9de476435be50f2fd9f31b83f66f956d280033e2cfe814"
+    },
+    "native-history.delta.patch": {
+      "bytes": 12597,
+      "sha256": "9fe33e1172261edeab827529bdf84de21b2c7eec9eb58406d99ff11b9f288f6f"
+    },
+    "edit-source-identity.json": {
+      "bytes": 2283,
+      "sha256": "2ae3fd4a94e9b6d1412f78e3fd2fa7838fb3e5e5f57e3b0279c5294632517308"
+    },
+    "verification-compact.json": {
+      "bytes": 16175,
+      "sha256": "695151d5a56a9d6f19b0286011a66c5d537728b2161f27366a34294daed8e643"
+    },
+    "detector-history.json": {
+      "bytes": 26497,
+      "sha256": "1f61ea942b3c32600eed9b2b3546757f582e4f545f325d87a251feb3b3369f68"
+    },
+    "before-run.json": {
+      "bytes": 697,
+      "sha256": "cb282d89b2379ac95be04e8cfdd929780096f338dd5a06829a6be3cdc7ab8a82"
+    },
+    "after-run.json": {
+      "bytes": 696,
+      "sha256": "ce77f4a6481571be2908651369b733ec263e6fb9237c6ecdc3b9e3e22b71ebdf"
+    },
+    "after-final-run.json": {
+      "bytes": 702,
+      "sha256": "82720c0b96a1ee54a7ecdff0770164614ee851e8d27270cf492884e5db90bd83"
+    },
+    "fixtures/native-history.cjs": {
+      "bytes": 15059,
+      "sha256": "1be0d4278a94f9c1894e0d0cc058d356de0066c4d35fcbcda013e598abbe32a2"
+    },
+    "before.log.gz": {
+      "bytes": 3703,
+      "sha256": "51197884dfb193fadb3bf961dd35b8375072007c453ba71091ab8b82fa29fe57"
+    },
+    "before-summary.json.gz": {
+      "bytes": 3574,
+      "sha256": "a4f2270b137c7e5acd685887605840797fe823fbd83fcafb983223ea3feefea6"
+    },
+    "after.log.gz": {
+      "bytes": 5579,
+      "sha256": "26567775a51cc6ee183df031169ca43bedf351d92ff31b50ab958dfafe59dfc8"
+    },
+    "after-summary.json.gz": {
+      "bytes": 6135,
+      "sha256": "436867e98be5503f659058e176ec2371d5cf4707c00a4ea58b4f27d9c33e02c6"
+    },
+    "after-final.log.gz": {
+      "bytes": 6826,
+      "sha256": "59a620bb50c055bb7ba484ae1b67b0714c4fa187eb285dfb2d5cad5841ca0037"
+    },
+    "after-final-summary.json.gz": {
+      "bytes": 7973,
+      "sha256": "a1c0ce9dc7d992307ee0d8efdf73290558d18b3215964bf83de1492844237d5a"
+    }
+  },
+  "excludedExpandedEvidence": [
+    "before.log",
+    "before-summary.json",
+    "after.log",
+    "after-summary.json",
+    "after-final.log",
+    "after-final-summary.json"
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "recordedAt": "2026-12-16T10:33:55.161693+00:00",
+  "scope": "LiquiditySweep native daily input and one actual scoped strategy owner for decisions and existing PipelineSnapshot telemetry",
+  "branch": "codex/archive-legacy-env",
+  "headAtVerification": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "reviewBase": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+  "reviewCandidateTree": "81a23fd786acc1473f1e1e17f42a7f098b03f3a1",
+  "executionIdentityQualification": "Actual isolated working source was executed. Shared working files also retain parent entry work, excluded from the independently reviewed tree. No production bytes changed after pin. This receipt does not claim whole-tree execution.",
+  "runs": {
+    "before": {
+      "startedAt": "2026-12-16T10:17:00.045783+00:00",
+      "finishedAt": "2026-12-16T10:17:01.087957+00:00",
+      "exitCode": 0,
+      "totals": {
+        "checked": 108,
+        "passed": 108,
+        "failed": 0
+      },
+      "fixtureSha256": "43017a0aca128a56f8bf0e3e54c2592858c418f833dda35bf82f9a86d9060671",
+      "logSha256": "f4523fecec84d7f75935a318d29aac1cb080f90f24b5d6a0bcafb924922ca32c",
+      "cases": [
+        [
+          "5m/high-sweep/observe/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/high-sweep/entries/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/low-sweep/observe/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/low-sweep/entries/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "15m/high-sweep/observe/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/high-sweep/entries/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/low-sweep/observe/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/low-sweep/entries/native-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/high-sweep/entries/missing-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ]
+      ],
+      "failedChecks": []
+    },
+    "after": {
+      "startedAt": "2026-12-16T10:24:39.819423+00:00",
+      "finishedAt": "2026-12-16T10:24:40.866471+00:00",
+      "exitCode": 1,
+      "totals": {
+        "checked": 140,
+        "passed": 136,
+        "failed": 4
+      },
+      "fixtureSha256": "43017a0aca128a56f8bf0e3e54c2592858c418f833dda35bf82f9a86d9060671",
+      "logSha256": "c86fa824fb3c59d82cab01c1dcd02bb3f1f997289fe4a8f655c9f69cc0117c57",
+      "cases": [
+        [
+          "5m/high-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/high-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          "sell",
+          0.75
+        ],
+        [
+          "5m/low-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/low-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          "buy",
+          0.75
+        ],
+        [
+          "15m/high-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/high-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          "sell",
+          0.75
+        ],
+        [
+          "15m/low-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/low-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          "buy",
+          0.75
+        ],
+        [
+          "15m/high-sweep/entries/missing-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ]
+      ],
+      "failedChecks": [
+        {
+          "name": "5m/high-sweep/entries/native-history: actual strategy signal direction",
+          "pass": false,
+          "actual": "sell",
+          "expected": "bearish"
+        },
+        {
+          "name": "5m/low-sweep/entries/native-history: actual strategy signal direction",
+          "pass": false,
+          "actual": "buy",
+          "expected": "bullish"
+        },
+        {
+          "name": "15m/high-sweep/entries/native-history: actual strategy signal direction",
+          "pass": false,
+          "actual": "sell",
+          "expected": "bearish"
+        },
+        {
+          "name": "15m/low-sweep/entries/native-history: actual strategy signal direction",
+          "pass": false,
+          "actual": "buy",
+          "expected": "bullish"
+        }
+      ]
+    },
+    "after-final": {
+      "startedAt": "2026-12-16T10:29:32.459839+00:00",
+      "finishedAt": "2026-12-16T10:29:33.574318+00:00",
+      "exitCode": 0,
+      "totals": {
+        "checked": 203,
+        "passed": 203,
+        "failed": 0
+      },
+      "fixtureSha256": "1be0d4278a94f9c1894e0d0cc058d356de0066c4d35fcbcda013e598abbe32a2",
+      "logSha256": "d3826af31542f8ea92574ef01ce07be8675eea3f986aef0c87f4f77b38908b1d",
+      "cases": [
+        [
+          "5m/high-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/high-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          "sell",
+          0.75
+        ],
+        [
+          "5m/low-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          null,
+          null
+        ],
+        [
+          "5m/low-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          3,
+          18,
+          "buy",
+          0.75
+        ],
+        [
+          "15m/high-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/high-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          "sell",
+          0.75
+        ],
+        [
+          "15m/low-sweep/observe/native-history",
+          "watching_for_exit",
+          "watching_for_pattern",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "15m/low-sweep/entries/native-history",
+          "watching_for_exit",
+          "done",
+          2,
+          15,
+          50,
+          50,
+          1,
+          6,
+          "buy",
+          0.75
+        ],
+        [
+          "15m/high-sweep/entries/missing-history",
+          "done",
+          "done",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ],
+        [
+          "native-readiness-revision-rollover",
+          "waiting_for_open",
+          "waiting_for_open",
+          2.142857142857143,
+          15,
+          50,
+          50,
+          null,
+          6,
+          null,
+          null
+        ],
+        [
+          "native-config-effect-timing",
+          "waiting_for_open",
+          "waiting_for_open",
+          2,
+          21,
+          51,
+          51,
+          null,
+          6,
+          null,
+          null
+        ],
+        [
+          "direct-feed-without-native-history-is-unready",
+          "waiting_for_open",
+          "waiting_for_open",
+          null,
+          0,
+          0,
+          0,
+          1,
+          6,
+          null,
+          null
+        ]
+      ],
+      "failedChecks": []
+    }
+  },
+  "finalDistinctAdditionalChecks": [
+    {
+      "name": "native readiness: fourteen rows do not substitute the missing previous close",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "native readiness: fifteenth native row completes ATR history",
+      "pass": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "native history: repeated snapshots preserve ATR, levels and phase",
+      "pass": true,
+      "actual": {
+        "dailyATR": 2,
+        "ATRRows": 15,
+        "priorHighRows": 15,
+        "priorLowRows": 15,
+        "fullStateSha256": "70ec22afcbdff8a88cd248a162d9a740f86b7b1c7368188c01c3105602a806ec"
+      },
+      "expected": {
+        "sameFullStateSha256": "70ec22afcbdff8a88cd248a162d9a740f86b7b1c7368188c01c3105602a806ec"
+      }
+    },
+    {
+      "name": "native revision: last daily high recomputes real ATR",
+      "pass": true,
+      "actual": 2.2857142857142856,
+      "expected": 2.2857142857142856
+    },
+    {
+      "name": "native revision: corrected prior high reaches sweep history",
+      "pass": true,
+      "actual": 104,
+      "expected": 104
+    },
+    {
+      "name": "native revision: repeated revision does not duplicate daily history",
+      "pass": true,
+      "actual": {
+        "dailyATR": 2.2857142857142856,
+        "ATRRows": 15,
+        "priorHighRows": 15,
+        "priorLowRows": 15,
+        "fullStateSha256": "5f7f1861baa3310e2375dbe62b44228bac660add2c55f9b824e06037bc26638f"
+      },
+      "expected": {
+        "sameFullStateSha256": "5f7f1861baa3310e2375dbe62b44228bac660add2c55f9b824e06037bc26638f"
+      }
+    },
+    {
+      "name": "native history: absent scoped history clears previous ATR",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "native history: absent scoped history clears previous levels",
+      "pass": true,
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "native rollover: existing ATR window rolls once",
+      "pass": true,
+      "actual": 2.142857142857143,
+      "expected": 2.142857142857143
+    },
+    {
+      "name": "native rollover: retains existing ATR count",
+      "pass": true,
+      "actual": 15,
+      "expected": 15
+    },
+    {
+      "name": "native rollover: retains existing prior-level count",
+      "pass": true,
+      "actual": 50,
+      "expected": 50
+    },
+    {
+      "name": "native rollover: oldest ATR row advances by one native day",
+      "pass": true,
+      "actual": 1796169600000,
+      "expected": 1796169600000
+    },
+    {
+      "name": "native rollover: newest native high reaches prior levels",
+      "pass": true,
+      "actual": 102,
+      "expected": 102
+    },
+    {
+      "name": "native config timing: same daily evidence retains applied windows",
+      "pass": true,
+      "actual": [
+        15,
+        50
+      ],
+      "expected": [
+        15,
+        50
+      ]
+    },
+    {
+      "name": "native config timing: new daily evidence applies configured windows",
+      "pass": true,
+      "actual": [
+        21,
+        51
+      ],
+      "expected": [
+        21,
+        51
+      ]
+    },
+    {
+      "name": "native config timing: unchanged source ranges retain actual ATR",
+      "pass": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "name": "direct feed contract: entry observations never become daily ATR",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    },
+    {
+      "name": "direct feed contract: entry observations never become prior daily levels",
+      "pass": true,
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "currentSourceVerification": {
+    "allSixAuthoredProductionFilesMatchFinalLoadedSourceAndPin": true,
+    "settingsAndInternalsMatchFinalLoadedSource": true,
+    "paths": [
+      "modules/LiquiditySweepDetector.js",
+      "core/StrategyOrchestrator.js",
+      "core/CandleProcessor.js",
+      "run-empire-v2.js",
+      "core/TradingLoop.js",
+      "core/PipelineSnapshot.js",
+      "config/settings.json",
+      "config/internals.json"
+    ]
+  },
+  "independentReview": "pending parent-managed independent review",
+  "runtimeActivation": "none",
+  "delivery": "parent owns staging/commit/push; no git mutations by author",
+  "caseColumns": [
+    "name",
+    "openingPhase",
+    "finalPhase",
+    "dailyATR",
+    "ATRRows",
+    "priorHighRows",
+    "priorLowRows",
+    "openingRangeBars",
+    "entryWindowBars",
+    "signal",
+    "confidence"
+  ],
+  "sourceManifestLocation": "after-final-summary.json.gz; exact bytes/lines and hashes retained there for all 14 source paths",
+  "sourceHashes": {
+    "modules/LiquiditySweepDetector.js": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+    "core/StrategyOrchestrator.js": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+    "core/CandleProcessor.js": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+    "core/PipelineSnapshot.js": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+    "core/TradingLoop.js": "1cef8d6e0af8d92f612daaa3ffe8ea8436b1e91401b45290a365e08d619bc64e",
+    "run-empire-v2.js": "621d53d17e4f5103beab807fd604d6b1042c7e1514fdf0932c7fb0fd73fee942",
+    "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+  }
+}
