@@ -1,0 +1,90 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+CURRENT_SOURCE {"core/OrderExecutor.js":"0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33","core/StateManager.js":"1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7","core/OrderRouter.js":"a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/TradeJournalBridge.js":"d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] OpeningRangeBreakout → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_e8f762bf-e8d2-490f-973a-398cc18260b0
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $500.00 / $10000.00 = 5.0% of account equity | Conf: 80% | Confluence: 1x | Strategy: OpeningRangeBreakout
+[ORCHESTRATOR-ENTRY] Winner: OpeningRangeBreakout | Sizing: 1x | SL=-2%, TP=2.5%
+[StateManager] Opening LONG position:
+   Size: $500.00 USD
+   Price: $100
+   USD Cost: $500.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade SIM_e8f762bf-e8d2-490f-973a-398cc18260b0 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - LONG, conviction Peak, Wide/Wide risk frame.
+CP6: AFTER BUY - Position: 500, Balance: $10000 (spent $500)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-16 20:54:26] TRADE: BUY 500 TSLA @ $100
+   └─ Value: $500.00 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 80%
+BUY executed: SIM_e8f762bf-e8d2-490f-973a-398cc18260b0 | Size: $500.00
+
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=500.000000 @ $100.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] OpeningRangeBreakout → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_2e993701-1d7c-454d-97c3-07b76ee4a732
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL_SHORT
+[CP5-SHORT] BEFORE SHORT - Position: 0, Balance: $10000
+[TRADE-RECEIPT] SHORT $500.00 / $10000.00 = 5.0% of account equity | Conf: 80% | Confluence: 1x | Strategy: OpeningRangeBreakout
+[ORCHESTRATOR-ENTRY] SHORT Winner: OpeningRangeBreakout | Sizing: 1x | SL=-2%, TP=2.5%
+[StateManager] Opening SHORT position:
+   Size: $500.00 USD
+   Price: $100
+   USD Cost: $500.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade SIM_2e993701-1d7c-454d-97c3-07b76ee4a732 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - SHORT, conviction Peak, Wide/Wide risk frame.
+CP6-SHORT: AFTER SHORT - Position: -500, Balance: $10000
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-16 20:54:26] TRADE: SELL_SHORT 500 TSLA @ $100
+   └─ Value: $500.00 | Fees: $0.0000
+   └─ Reason: Signal-based short entry
+   └─ Confidence: 80%
+SELL_SHORT executed: SIM_2e993701-1d7c-454d-97c3-07b76ee4a732 | Size: $500.00
+
+[TradeJournal] ENTRY logged: SELL_SHORT size=500.000000 @ $100.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+CURRENT_LIMIT_BUDGET_RECEIPT {"source":{"core/OrderExecutor.js":"0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33","core/StateManager.js":"1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7","core/OrderRouter.js":"a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/TradeJournalBridge.js":"d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"},"observations":[{"action":"BUY","quotedPrice":130,"requestedBudget":500,"executableLimitPrice":100,"plannedQuantity":5,"plannedNotional":500,"reservedBeforeFill":500,"savedQuantity":5,"savedEntryPrice":100,"owner":"OpeningRangeBreakout","policyHash":"cfafa8170e7b205bbd070ed68499e3919a61046b06920ae9fe139e838e0870d0","reloadVerified":true,"duplicateFill":false},{"action":"SELL_SHORT","quotedPrice":70,"requestedBudget":500,"executableLimitPrice":100,"plannedQuantity":5,"plannedNotional":500,"reservedBeforeFill":500,"savedQuantity":5,"savedEntryPrice":100,"owner":"OpeningRangeBreakout","policyHash":"438e41a7e7b6e7f275a22636ffe343bae9d541ab201f1fffc3cf2b1a8342b3f4","reloadVerified":true,"duplicateFill":false}],"configured":{"maxPositionSize":0.05,"absoluteCapPercent":0.075,"maxTotalExposure":0.25},"limits":["Synthetic paper stock inputs and wall clock; real planner, simulated order owner, state, policy and journal.","No full runner, real broker, natural trigger, customer browser or universal aggregate-exposure proof."]}

@@ -1,0 +1,433 @@
+{
+  "observedAt": "2026-12-16T21:15:46.186216+00:00",
+  "source": "data/state-paper.json; private snapshot hashed below",
+  "stateSha256": "8c03a449eb5ab11d076c5dd03611c775272f782e253e615f597274d73cd72c12",
+  "entries": [
+    {
+      "symbol": "BTC-USD",
+      "action": "SELL_SHORT",
+      "direction": "short",
+      "executionRoute": "simulated",
+      "executionMode": "paper",
+      "entryTimeMs": 1797455701138,
+      "timeframe": "15m",
+      "strategy": "EMASMACrossover",
+      "entryPrice": 43760.7087,
+      "entryOrderQuantity": 0.0031065250659679236,
+      "entryOrderQuantityUnit": "base",
+      "sizeUsd": 135.9437384810706,
+      "confidence": 91.16106557377049,
+      "configurationFingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+      "frozenOwner": "EMASMACrossover",
+      "policyHash": "71726edd6e6227968d29905309743ddfc395c2fb6d3f84865df418ccbf6b30d0",
+      "decisionPolicyHashMatches": true,
+      "exitContractEmaCrossReversal": {
+        "definition": {
+          "source": "EMASMACrossoverSignal.calculateEMA",
+          "version": 1,
+          "pair": "ema9_20",
+          "fastPeriod": 9,
+          "slowPeriod": 20,
+          "priceInput": "CandleHelper.c",
+          "seed": "first_period_sma",
+          "history": "supplied_history"
+        },
+        "entry": {
+          "fastValue": 43621.85022742595,
+          "slowValue": 43444.37394984663,
+          "observedAtMs": 1797455700000,
+          "historyLength": 250
+        },
+        "timeframe": "15m"
+      },
+      "frozenEmaCrossReversal": {
+        "definition": {
+          "source": "EMASMACrossoverSignal.calculateEMA",
+          "version": 1,
+          "pair": "ema9_20",
+          "fastPeriod": 9,
+          "slowPeriod": 20,
+          "priceInput": "CandleHelper.c",
+          "seed": "first_period_sma",
+          "history": "supplied_history"
+        },
+        "entry": {
+          "fastValue": 43621.85022742595,
+          "slowValue": 43444.37394984663,
+          "observedAtMs": 1797455700000,
+          "historyLength": 250
+        },
+        "timeframe": "15m"
+      },
+      "decisionEmaCrossReversal": {
+        "definition": {
+          "source": "EMASMACrossoverSignal.calculateEMA",
+          "version": 1,
+          "pair": "ema9_20",
+          "fastPeriod": 9,
+          "slowPeriod": 20,
+          "priceInput": "CandleHelper.c",
+          "seed": "first_period_sma",
+          "history": "supplied_history"
+        },
+        "entry": {
+          "fastValue": 43621.85022742595,
+          "slowValue": 43444.37394984663,
+          "observedAtMs": 1797455700000,
+          "historyLength": 250
+        },
+        "timeframe": "15m"
+      },
+      "orchestratorDecision": {
+        "winnerStrategy": "EMASMACrossover",
+        "finalConfidence": 0.9116106557377048,
+        "winnerAttribution": {
+          "status": "exact",
+          "winnerIndex": 0,
+          "matchCount": 1
+        },
+        "learningSnapshot": {
+          "mode": "shadow",
+          "applied": false,
+          "decisionImpact": "none_shadow_only",
+          "featureSource": "patterns[0].features",
+          "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+          "source": "insufficient_data",
+          "status": "learning",
+          "confidence": 0.5,
+          "wins": 0,
+          "losses": 0,
+          "sampleCount": 0,
+          "modifier": null,
+          "candidateRole": "winner"
+        },
+        "decisionAttribution": {
+          "strategyName": "EMASMACrossover",
+          "baseConfidence": 0.8344262295081968,
+          "confidenceScale": "0..1",
+          "selectionScore": {
+            "scale": "nonnegative_selector",
+            "initial": 0.8344262295081968,
+            "final": 0.9116106557377048
+          },
+          "finalConfidence": 0.9116106557377048,
+          "publicConfidence": 0.9116106557377048,
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8344262295081968,
+              "score": 0.8344262295081968
+            },
+            {
+              "name": "ema_mtf_4h_macd_alignment_context",
+              "type": "annotation",
+              "configuredMultiplier": 1.15,
+              "timeframe": "4h",
+              "direction": "sell",
+              "macdBullish": false
+            },
+            {
+              "name": "strategy_entry_confirmation",
+              "type": "additive",
+              "amount": 0,
+              "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+              "confirmedCount": 3,
+              "unavailableCount": 0,
+              "passed": true,
+              "previousSelectionScore": 0.8344262295081968,
+              "nextSelectionScore": 0.8344262295081968,
+              "selectionMultiplier": 1
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 0.5932883965249972,
+              "threshold": 0.4,
+              "thresholdSource": "global",
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "regime_boost",
+              "type": "multiplier",
+              "regimeType": "trending",
+              "rawRegime": "trending_up",
+              "regimeConfidence": 0.5951417004048583,
+              "positionMultiplier": 1,
+              "configuredMultiplier": 1.15,
+              "previousSelectionScore": 0.8344262295081968,
+              "nextSelectionScore": 0.9595901639344262,
+              "selectionMultiplier": 1.15
+            },
+            {
+              "name": "volume_profile_boost",
+              "type": "multiplier",
+              "zone": "inValueArea",
+              "currentPrice": 43782.7,
+              "poc": 42711.224,
+              "vah": 44360.576,
+              "val": 42508.672,
+              "configuredMultiplier": 0.95,
+              "previousSelectionScore": 0.9595901639344262,
+              "nextSelectionScore": 0.9116106557377048,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "sell",
+            "decisionCandleEndTime": 1797455700000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 43423.56,
+                  "smaSlow": 44681.05599999999
+                },
+                "candleEndTime": 1797454800000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 44380.009999999995,
+                  "smaSlow": 46938.651999999995
+                },
+                "candleEndTime": 1797451200000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 47041.12999999999,
+                  "smaSlow": 62932.71000000003
+                },
+                "candleEndTime": 1797379200000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "selection": {
+            "selected": true,
+            "qualified": true,
+            "threshold": 0.35,
+            "winnerStrategy": "EMASMACrossover",
+            "basis": "ranking_score",
+            "pendingTieBreaker": null,
+            "remainingTieStrategies": []
+          }
+        },
+        "signalBasis": "ma_alignment",
+        "crossoverCount": 0,
+        "reason": "EMASMACrossover selected at 91.2%",
+        "competingStrategies": [
+          {
+            "name": "EMASMACrossover",
+            "adjustedConfidence": 0.9116106557377048,
+            "rejected": false,
+            "rejectReason": null,
+            "learningSnapshot": {
+              "mode": "shadow",
+              "applied": false,
+              "decisionImpact": "none_shadow_only",
+              "featureSource": "patterns[0].features",
+              "featureSchema": "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "source": "insufficient_data",
+              "status": "learning",
+              "confidence": 0.5,
+              "wins": 0,
+              "losses": 0,
+              "sampleCount": 0,
+              "modifier": null,
+              "candidateRole": "winner"
+            },
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.8344262295081968,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.8344262295081968,
+                "final": 0.9116106557377048
+              },
+              "finalConfidence": 0.9116106557377048,
+              "publicConfidence": 0.9116106557377048,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.8344262295081968,
+                  "score": 0.8344262295081968
+                },
+                {
+                  "name": "ema_mtf_4h_macd_alignment_context",
+                  "type": "annotation",
+                  "configuredMultiplier": 1.15,
+                  "timeframe": "4h",
+                  "direction": "sell",
+                  "macdBullish": false
+                },
+                {
+                  "name": "strategy_entry_confirmation",
+                  "type": "additive",
+                  "amount": 0,
+                  "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+                  "confirmedCount": 3,
+                  "unavailableCount": 0,
+                  "passed": true,
+                  "previousSelectionScore": 0.8344262295081968,
+                  "nextSelectionScore": 0.8344262295081968,
+                  "selectionMultiplier": 1
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 0.5932883965249972,
+                  "threshold": 0.4,
+                  "thresholdSource": "global",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 0.5951417004048583,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.8344262295081968,
+                  "nextSelectionScore": 0.9595901639344262,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 43782.7,
+                  "poc": 42711.224,
+                  "vah": 44360.576,
+                  "val": 42508.672,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.9595901639344262,
+                  "nextSelectionScore": 0.9116106557377048,
+                  "selectionMultiplier": 0.95
+                }
+              ],
+              "entryConfirmation": {
+                "owner": "EMASMACrossover",
+                "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+                "policy": {
+                  "calibration": "provisional",
+                  "timeframes": [
+                    "1h",
+                    "4h",
+                    "1d"
+                  ],
+                  "check": "trend_alignment",
+                  "minimumConfirmations": 0,
+                  "scoreBonusPerConfirmation": 0,
+                  "baseSizeMultiplier": 1,
+                  "sizeBonusPerConfirmation": 0,
+                  "rsiBuyMax": 40,
+                  "rsiSellMin": 60
+                },
+                "entryTimeframe": "15m",
+                "direction": "sell",
+                "decisionCandleEndTime": 1797455700000,
+                "checks": [
+                  {
+                    "timeframe": "1h",
+                    "check": "trend_alignment",
+                    "status": "confirmed",
+                    "values": {
+                      "smaFast": 43423.56,
+                      "smaSlow": 44681.05599999999
+                    },
+                    "candleEndTime": 1797454800000,
+                    "reason": null
+                  },
+                  {
+                    "timeframe": "4h",
+                    "check": "trend_alignment",
+                    "status": "confirmed",
+                    "values": {
+                      "smaFast": 44380.009999999995,
+                      "smaSlow": 46938.651999999995
+                    },
+                    "candleEndTime": 1797451200000,
+                    "reason": null
+                  },
+                  {
+                    "timeframe": "1d",
+                    "check": "trend_alignment",
+                    "status": "confirmed",
+                    "values": {
+                      "smaFast": 47041.12999999999,
+                      "smaSlow": 62932.71000000003
+                    },
+                    "candleEndTime": 1797379200000,
+                    "reason": null
+                  }
+                ],
+                "confirmedCount": 3,
+                "unavailableCount": 0,
+                "eligible": true,
+                "reason": "no_additional_confirmation_required",
+                "scoreBonus": 0,
+                "sizingMultiplier": 1
+              },
+              "selection": {
+                "selected": true,
+                "qualified": true,
+                "threshold": 0.35,
+                "winnerStrategy": "EMASMACrossover",
+                "basis": "ranking_score",
+                "pendingTieBreaker": null,
+                "remainingTieStrategies": []
+              }
+            },
+            "signalBasis": "ma_alignment",
+            "crossoverCount": 0
+          }
+        ],
+        "filteredStrategies": []
+      }
+    }
+  ],
+  "limits": [
+    "The entry occurred after the five-minute authenticated observation window. This is persisted paper-position/decision evidence, not a captured browser view or native broker fill.",
+    "Stored confidence is a ranking score, not a calibrated win probability.",
+    "EMA reversal output has not naturally occurred in this observation."
+  ]
+}

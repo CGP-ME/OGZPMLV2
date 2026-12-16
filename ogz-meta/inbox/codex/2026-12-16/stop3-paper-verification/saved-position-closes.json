@@ -1,0 +1,42 @@
+{
+  "observedAt": "2026-12-16T21:08:59.242374+00:00",
+  "beforeClosedCount": 2109,
+  "afterClosedCount": 2111,
+  "priorClosedPrefixUnchanged": true,
+  "newRows": [
+    {
+      "tradeId": "SIM_1797273907107_xthv25",
+      "symbol": "NVDA",
+      "outcomeStatus": "complete",
+      "entryPrice": 125.88702500000001,
+      "exitPrice": 123.12152999999999,
+      "direction": "short",
+      "pnl": 5.530990000000031,
+      "netPnlDollars": 5.530990000000031,
+      "entryFeeDollars": 0,
+      "exitFeeDollars": 0,
+      "closedAt": 1797455221354,
+      "exitReason": "max_hold",
+      "simulated": true,
+      "executionMode": "paper"
+    },
+    {
+      "tradeId": "SIM_1797278106103_sll6by",
+      "symbol": "RIOT",
+      "outcomeStatus": "complete",
+      "entryPrice": 16.3831875,
+      "exitPrice": 16.7266325,
+      "direction": "long",
+      "pnl": 4.121340000000032,
+      "netPnlDollars": 4.121340000000032,
+      "entryFeeDollars": 0,
+      "exitFeeDollars": 0,
+      "closedAt": 1797455223575,
+      "exitReason": "max_hold",
+      "simulated": true,
+      "executionMode": "paper"
+    }
+  ],
+  "acceptance": "FAILED: independent review confirms stale execution marks. Preserve these rows as disputed evidence, not accepted performance evidence. No financial history was rewritten.",
+  "independentReview": "exit-price-review/independent-review.md"
+}

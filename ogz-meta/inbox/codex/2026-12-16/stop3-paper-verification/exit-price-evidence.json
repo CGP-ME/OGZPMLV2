@@ -1,0 +1,47 @@
+{
+  "source": "authenticated runtime trace, derived selected fields only",
+  "configuredMaxAgeMs": 120000,
+  "configOwner": "config/internals.json:dataFeed.staleDataMaxAgeMs",
+  "positions": {
+    "NVDA": {
+      "price": 123.06,
+      "eventTimeMs": 1797454800000,
+      "receivedAtMs": 1797455184100,
+      "source": "boot_rest_hydration",
+      "timeframe": "1h",
+      "executionRequestedAtMs": 1797455221270,
+      "executionAction": "COVER",
+      "executionReferencePrice": 123.06,
+      "priceAgeAtExecutionMs": 421270,
+      "fill": {
+        "price": 123.12152999999999,
+        "pnlDollars": 5.530990000000031,
+        "exitReason": "max_hold_winner",
+        "closed": true,
+        "filledQuantity": 2,
+        "remainingOrderQuantity": 0
+      }
+    },
+    "RIOT": {
+      "price": 16.735,
+      "eventTimeMs": 1797454800000,
+      "receivedAtMs": 1797455199485,
+      "source": "boot_rest_hydration",
+      "timeframe": "1h",
+      "executionRequestedAtMs": 1797455223503,
+      "executionAction": "SELL",
+      "executionReferencePrice": 16.735,
+      "priceAgeAtExecutionMs": 423503,
+      "fill": {
+        "price": 16.7266325,
+        "pnlDollars": 4.121340000000032,
+        "exitReason": "max_hold_winner",
+        "closed": true,
+        "filledQuantity": 12,
+        "remainingOrderQuantity": 0
+      }
+    }
+  },
+  "status": "Confirmed by independent current-source/runtime/state review; simulated exit price acceptance failed.",
+  "independentReview": "exit-price-review/independent-review.md"
+}

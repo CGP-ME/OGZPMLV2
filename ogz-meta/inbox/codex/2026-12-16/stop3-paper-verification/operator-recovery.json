@@ -1,0 +1,27 @@
+{
+  "recordedAt": "2026-12-16T21:05:56.740Z",
+  "recoveryEvidence": {
+    "observedAt": "2026-12-16T21:05:52.848Z",
+    "accountIdentitySha256": "74346fb39c4c5c44d777a22e5fef0d9119a4a4df72f6ff8bcc9d6cd1cc18f9f8",
+    "nativeBrokerPositions": 0,
+    "nativeBrokerOpenOrders": 0,
+    "retainedSimulatedPositions": 2,
+    "paperStateSha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+    "priorFailureEpoch": 521,
+    "priorFailureEvent": 1693,
+    "priorActivationEvent": 1691,
+    "latestIntentCount": 3860,
+    "unresolvedIntents": 0,
+    "snapshotReceipt": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/paper-account-observation.json",
+    "freshStartupReconciliationStillRequired": true
+  },
+  "state": "BROKER_RECONCILED",
+  "epoch": 522,
+  "eventSequence": 1694,
+  "entriesStillFrozen": true,
+  "activeSession": null,
+  "priorEventsPreserved": true,
+  "intentsPreserved": true,
+  "paperStateUnchanged": true,
+  "limit": "Operator reconciliation assertion only; real startup must independently recheck scope and readiness."
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "receivedAt": "2026-12-16T21:08:02.573Z",
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "signal": {
+      "symbol": "BTC-USD",
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No signals detected"
+      ],
+      "meta": {
+        "signalsFired": 0,
+        "bullishCount": 0,
+        "bearishCount": 0
+      },
+      "signals": []
+    },
+    "moduleNames": [
+      "orchestrator",
+      "regime"
+    ]
+  },
+  {
+    "receivedAt": "2026-12-16T21:09:01.686Z",
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "signal": {
+      "symbol": "BTC-USD",
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No signals detected"
+      ],
+      "meta": {
+        "signalsFired": 0,
+        "bullishCount": 0,
+        "bearishCount": 0
+      },
+      "signals": []
+    },
+    "moduleNames": [
+      "orchestrator",
+      "regime"
+    ]
+  },
+  {
+    "receivedAt": "2026-12-16T21:10:00.413Z",
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "signal": {
+      "symbol": "BTC-USD",
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No signals detected"
+      ],
+      "meta": {
+        "signalsFired": 0,
+        "bullishCount": 0,
+        "bearishCount": 0
+      },
+      "signals": []
+    },
+    "moduleNames": [
+      "orchestrator",
+      "regime"
+    ]
+  },
+  {
+    "receivedAt": "2026-12-16T21:10:00.507Z",
+    "symbol": "BTC-USD",
+    "timeframe": "5m",
+    "signal": {
+      "symbol": "BTC-USD",
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No signals detected"
+      ],
+      "meta": {
+        "signalsFired": 0,
+        "bullishCount": 0,
+        "bearishCount": 0
+      },
+      "signals": []
+    },
+    "moduleNames": [
+      "orchestrator",
+      "regime"
+    ]
+  },
+  {
+    "receivedAt": "2026-12-16T21:11:01.688Z",
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "signal": {
+      "symbol": "BTC-USD",
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No signals detected"
+      ],
+      "meta": {
+        "signalsFired": 0,
+        "bullishCount": 0,
+        "bearishCount": 0
+      },
+      "signals": []
+    },
+    "moduleNames": [
+      "orchestrator",
+      "regime"
+    ]
+  }
+]

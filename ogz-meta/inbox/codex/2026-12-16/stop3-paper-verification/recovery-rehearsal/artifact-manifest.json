@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "head": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+  "helperExitCode": 0,
+  "caseCount": 6,
+  "completeOutputRead": {
+    "lines": 293,
+    "bytes": 24836
+  },
+  "artifacts": {
+    "README.md": {
+      "bytes": 9509,
+      "sha256": "60886a4b03d817ed96d6359ac9df2f0795314d4a87d182c8e4e193f51cc84637"
+    },
+    "MANIFEST.md": {
+      "bytes": 1145,
+      "sha256": "d7fbcd5d15ee0c30aae05fcbc5d99242ca625499f2eb0b19e0ac6833ab62de9d"
+    },
+    "fixtures/nonflat-recovery.cjs": {
+      "bytes": 14574,
+      "sha256": "a15732aa171767f425defcdcade3a36764ed0e1c42c51ea76dffbd6a8ead90cd"
+    },
+    "fixtures/source-pin.json": {
+      "bytes": 2018,
+      "sha256": "a35f529844e12989a62981f9dc4e61df53c18a67ec52ee1d8e0bd63eb5a2d0cd"
+    },
+    "rehearsal.log": {
+      "bytes": 24836,
+      "sha256": "cad5395a62f69f6fb483633914a9e16944afd1367b2156d597190f20e5322da6"
+    },
+    "result.json": {
+      "bytes": 11223,
+      "sha256": "71bac6977c2402f73d46c5ad6161ecbaea0443e333e5a7e185b3593b92b34864"
+    }
+  },
+  "parentDocumentationCorrection": {
+    "file": "recovery-rehearsal/README.md",
+    "reason": "Independent documentation review corrected the dated 20:56:47 account link to the retained initial receipt; actual observation, procedure and behavior evidence unchanged.",
+    "priorSha256": "60bccaaf564da842a0af8ddd60c7413fb72a6303be6163970a09f598cf66104a",
+    "currentSha256": "60886a4b03d817ed96d6359ac9df2f0795314d4a87d182c8e4e193f51cc84637"
+  }
+}

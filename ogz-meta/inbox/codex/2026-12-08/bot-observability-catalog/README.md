@@ -53,6 +53,31 @@ status separate from the observable-mechanism evidence recorded here.
   internal confidence-sizing curve, inherited exposure control and unfinished
   customer round-trip evidence. They remain plumbing work, not profitability tuning.
 
+### December 16 — Activated repair evidence and failed exit-price check (OBS-002, OBS-006, OBS-008, OBS-016, OBS-017, OBS-018)
+
+- **Questions:** Did the delivered repairs load, did the selected strategy preserve
+  its own inputs, and did a recorded paper close use a current price?
+- **Path/surfaces:** Canonical ecosystem launch -> process/source/config receipt;
+  saved-session recovery -> native history -> runner; selected strategy -> saved
+  decision/exit policy; history mark -> SessionRouter/TradingLoop -> paper fill ->
+  StateManager. The [verification packet](../../2026-12-16/stop3-paper-verification/README.md)
+  joins these surfaces and its twelve-row matrix distinguishes each repair's proof.
+- **Natural paper evidence:** At 1:06 PM PST, only the bot restarted, restored its
+  saved stocks owner and reached readiness. A five-minute authenticated dashboard
+  window delivered five HOLD analyses. A later natural 15m BTC short preserved
+  EMASMACrossover selection, original/adjusted score attribution, three higher-frame
+  checks and matching strategy-owned EMA input in the frozen policy/decision record.
+  Its EMA reversal exit was not observed; the score is not a win probability.
+- **Failed truth check:** SessionRouter refused two old stock marks, but the separate
+  exit monitor used them for simulated maximum-hold fills. The [independent trace](../../2026-12-16/stop3-paper-verification/exit-price-review/independent-review.md)
+  establishes 421/423-second marks against the existing 120-second current-price
+  limit. Those two recorded closes remain disputed, not accepted performance proof.
+  Downstream learning/export containment is not proved by this receipt.
+- **Limits:** Activation is not every strategy condition firing. Authenticated
+  messages are not browser rendering. BTC 1m/5m history count-completeness remained
+  false. Source comparisons, isolated review, paper observations and absent customer
+  proof remain separate; Stop 3 is open. No new instrumentation or website publication.
+
 ## Coverage and freshness
 
 The running inventory has **22 entries** covering paths already inspected or

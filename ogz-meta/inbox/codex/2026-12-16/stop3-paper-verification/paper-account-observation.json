@@ -1,0 +1,19 @@
+{
+  "observedAt": "2026-12-16T21:05:52.848Z",
+  "profile": "paper",
+  "brokerMode": "paper",
+  "endpoint": "https://paper-api.alpaca.markets",
+  "accountStatus": "ACTIVE",
+  "accountIdentitySha256": "74346fb39c4c5c44d777a22e5fef0d9119a4a4df72f6ff8bcc9d6cd1cc18f9f8",
+  "priorAccountMatches": true,
+  "everySavedTradeAccountMatches": true,
+  "localSimulatedPositions": 2,
+  "allSavedTradesAreSimulatedPaperStocks": true,
+  "nativeBrokerPositions": 0,
+  "nativeBrokerOpenOrders": 0,
+  "localPaperStateSha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+  "stateUnchangedDuringRead": true,
+  "privateResponseFile": "private/account-2026-12-16T21-05-52.848Z.json",
+  "privateResponseSha256": "d8063c0baf9f01a19bbc46dbe1b6e05de934b0ee114acab5e87a529e56b01971",
+  "limits": "Read-only broker snapshot. No reconciliation event, restart, order, position or state mutation."
+}

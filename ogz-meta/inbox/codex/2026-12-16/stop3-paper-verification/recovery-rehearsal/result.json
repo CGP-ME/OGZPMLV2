@@ -1,0 +1,332 @@
+{
+  "completed": true,
+  "source": {
+    "head": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+    "branch": "codex/archive-legacy-env",
+    "sourceKind": "current working source; inherited StateManager/ConfigLoader/settings preserved; runner read/pinned only, not executed",
+    "files": {
+      "core/session-router/TransitionStore.js": {
+        "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+        "bytes": 18361
+      },
+      "core/SessionRouter.js": {
+        "sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+        "bytes": 91594
+      },
+      "core/StateManager.js": {
+        "sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+        "bytes": 214189
+      },
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724
+      },
+      "core/TraceSpine.js": {
+        "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+        "bytes": 15297
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+        "bytes": 274370
+      },
+      "foundation/MarketCalendar.js": {
+        "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+        "bytes": 16494
+      },
+      "run-empire-v2.js": {
+        "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+        "bytes": 188570
+      },
+      "config/settings.json": {
+        "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+        "bytes": 143703
+      },
+      "config/internals.json": {
+        "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+        "bytes": 103880
+      },
+      "test/helpers/require-isolation.cjs": {
+        "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "bytes": 853
+      },
+      "test/fixtures/canonical-config-snapshot.js": {
+        "sha256": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+        "bytes": 640
+      }
+    }
+  },
+  "actualOwners": [
+    "TransitionStore event/state/lock/intent APIs",
+    "SessionRouter.start and startup ownership checks",
+    "StateManager save/load, saved positions, simulated orders, symbol halts and owned-pause lifecycle"
+  ],
+  "boundaries": [
+    "All account/REST responses are synthetic; no network or real broker call",
+    "Pattern bank and risk-ledger callbacks are explicit recorders",
+    "Stops before runner connection/hydration/completeStartup; no market price or trade execution",
+    "Operator event is an assertion, not an evidence-validating recovery API",
+    "No claim of real runtime acceptance or successful live recovery"
+  ],
+  "observations": [
+    {
+      "name": "unchanged-hold-refuses-start",
+      "start": {
+        "started": false,
+        "failedSafe": true,
+        "reason": "SessionRouter transition store requires recovery before start: Synthetic diagnosed prior_session_scope_mismatch with preserved stock positions",
+        "activeSession": null
+      },
+      "calls": [],
+      "priorOwner": "stocks",
+      "operatorReceipt": null,
+      "finalStatus": "RECOVERY_REQUIRED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter failed safe: startup -> unknown: SessionRouter transition store requires recovery before start: Synthetic diagnosed prior_session_scope_mismatch with preserved stock positions",
+        "at": "2026-12-16T03:00:00.000Z",
+        "pauseConfirmed": true,
+        "pauseError": null,
+        "activeSession": null
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 0,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": "session_router_wind_down",
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    },
+    {
+      "name": "valid-nonflat-recovery-restores-stock-owner",
+      "start": {
+        "started": true,
+        "failedSafe": false,
+        "activeSession": "stocks"
+      },
+      "calls": [
+        "positions:stocks",
+        "orders:stocks",
+        "balance:stocks",
+        "ledger:alpaca:target",
+        "pattern:stocks",
+        "route:alpaca",
+        "subscribe:stocks:TSLA:15m",
+        "subscribe:stocks:NVDA:15m",
+        "subscribe:stocks:COIN:15m",
+        "subscribe:stocks:MARA:15m",
+        "subscribe:stocks:RIOT:15m"
+      ],
+      "priorOwner": "stocks",
+      "operatorReceipt": {
+        "state": "BROKER_RECONCILED",
+        "epoch": 12,
+        "entriesFrozen": true,
+        "activeSession": null
+      },
+      "finalStatus": "TARGET_ACTIVATED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter startup owner awaiting connection and reconciliation",
+        "activeSession": "stocks",
+        "source": "session_router_startup"
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 0,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": null,
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    },
+    {
+      "name": "valid-recovery-also-retains-simulated-order",
+      "start": {
+        "started": true,
+        "failedSafe": false,
+        "activeSession": "stocks"
+      },
+      "calls": [
+        "positions:stocks",
+        "orders:stocks",
+        "balance:stocks",
+        "ledger:alpaca:target",
+        "pattern:stocks",
+        "route:alpaca",
+        "subscribe:stocks:TSLA:15m",
+        "subscribe:stocks:NVDA:15m",
+        "subscribe:stocks:COIN:15m",
+        "subscribe:stocks:MARA:15m",
+        "subscribe:stocks:RIOT:15m"
+      ],
+      "priorOwner": "stocks",
+      "operatorReceipt": {
+        "state": "BROKER_RECONCILED",
+        "epoch": 12,
+        "entriesFrozen": true,
+        "activeSession": null
+      },
+      "finalStatus": "TARGET_ACTIVATED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter startup owner awaiting connection and reconciliation",
+        "activeSession": "stocks",
+        "source": "session_router_startup"
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 1,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": null,
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    },
+    {
+      "name": "fresh-account-mismatch-refused",
+      "start": {
+        "started": false,
+        "failedSafe": true,
+        "reason": "SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 pending orders=0 (prior_session_scope_mismatch)",
+        "activeSession": null
+      },
+      "calls": [
+        "positions:stocks",
+        "orders:stocks",
+        "balance:stocks",
+        "ledger:alpaca:target"
+      ],
+      "priorOwner": "stocks",
+      "operatorReceipt": {
+        "state": "BROKER_RECONCILED",
+        "epoch": 12,
+        "entriesFrozen": true,
+        "activeSession": null
+      },
+      "finalStatus": "RECOVERY_REQUIRED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter wind-down phase=switch_blocked direction=stocks->crypto",
+        "at": "2026-12-16T03:00:00.000Z",
+        "pauseConfirmed": true,
+        "pauseError": null,
+        "activeSession": null,
+        "source": "session_router_wind_down",
+        "windDownPhase": "switch_blocked",
+        "windDownDirection": "stocks->crypto",
+        "windDownFlattenComplete": false,
+        "windDownFlattenFailures": []
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 0,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": "session_router_wind_down",
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    },
+    {
+      "name": "unresolved-prior-intent-refused",
+      "start": {
+        "started": false,
+        "failedSafe": true,
+        "reason": "SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 pending orders=0 (broker_intent_reconciliation_required)",
+        "activeSession": null
+      },
+      "calls": [
+        "positions:stocks",
+        "orders:stocks",
+        "balance:stocks",
+        "ledger:alpaca:target"
+      ],
+      "priorOwner": "stocks",
+      "operatorReceipt": {
+        "state": "BROKER_RECONCILED",
+        "epoch": 12,
+        "entriesFrozen": true,
+        "activeSession": null
+      },
+      "finalStatus": "RECOVERY_REQUIRED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter wind-down phase=switch_blocked direction=stocks->crypto",
+        "at": "2026-12-16T03:00:00.000Z",
+        "pauseConfirmed": true,
+        "pauseError": null,
+        "activeSession": null,
+        "source": "session_router_wind_down",
+        "windDownPhase": "switch_blocked",
+        "windDownDirection": "stocks->crypto",
+        "windDownFlattenComplete": false,
+        "windDownFlattenFailures": []
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 0,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": "session_router_wind_down",
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    },
+    {
+      "name": "wrong-prior-owner-refused",
+      "start": {
+        "started": false,
+        "failedSafe": true,
+        "reason": "SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 pending orders=0 (persisted_trade_scope_or_exit_mismatch)",
+        "activeSession": null
+      },
+      "calls": [
+        "positions:crypto",
+        "orders:crypto",
+        "balance:crypto",
+        "ledger:kraken:target"
+      ],
+      "priorOwner": "crypto",
+      "operatorReceipt": {
+        "state": "BROKER_RECONCILED",
+        "epoch": 12,
+        "entriesFrozen": true,
+        "activeSession": null
+      },
+      "finalStatus": "RECOVERY_REQUIRED",
+      "entryBlock": {
+        "blocked": true,
+        "reason": "SessionRouter failed safe: startup -> crypto: SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 pending orders=0 (persisted_trade_scope_or_exit_mismatch)",
+        "at": "2026-12-16T03:00:00.000Z",
+        "pauseConfirmed": true,
+        "pauseError": null,
+        "activeSession": null
+      },
+      "protectedStatePreserved": true,
+      "savedTradeCount": 2,
+      "savedOrderCount": 0,
+      "preservedHaltSymbols": [
+        "COIN",
+        "MARA"
+      ],
+      "pauseSourceAfterStart": "session_router_wind_down",
+      "oldEventsPrefixPreserved": true,
+      "oldIntentsPrefixPreserved": true,
+      "lockPresentAfterStart": false
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "recordedAt": "2026-12-16T21:22:35.968048+00:00",
+  "sourceHead": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+  "files": {
+    "MANIFEST.md": {
+      "bytes": 2975,
+      "sha256": "3ff3671cb72e10fc7483a08a45d81764beb48cb943931e964b8a3e0868ac4be6"
+    },
+    "README.md": {
+      "bytes": 14040,
+      "sha256": "d097434a7b564e5076393d5cac2678f95df96bd77ec4a31f721f73f180112e39"
+    },
+    "activation-dashboard-observation.json": {
+      "bytes": 2830,
+      "sha256": "02f7612ff85339168fa124745eccf9ef12c8e00c0b92dd1b6c75992cddc70c74"
+    },
+    "after.json": {
+      "bytes": 8374,
+      "sha256": "c2c5e0d998162cd2988ad1779b93b7062385c9baba56054b12b332e62a34ef77"
+    },
+    "before.json": {
+      "bytes": 7245,
+      "sha256": "e1ee12443abd6c9e05dacb4bda9cd1848a674f43f574e14317b46701d0609f7c"
+    },
+    "current-limit-budget-v2.log": {
+      "bytes": 7103,
+      "sha256": "8c8629fe53c2663346d90119340e1003db0a562e4860d1a2e2b5b4fc1c1d7708"
+    },
+    "current-limit-budget.log": {
+      "bytes": 1953,
+      "sha256": "1935ab2a3a18400e6aadea921d9c8a65e05c2da3fea13ebda3b59e33314cc4c6"
+    },
+    "exit-price-evidence.json": {
+      "bytes": 1521,
+      "sha256": "2485535dd899e5da32d0d303a2008609242c49834d1729463468985b9b185abb"
+    },
+    "exit-price-review/MANIFEST.md": {
+      "bytes": 2041,
+      "sha256": "f8cf9a5ff11660e8a1c9f387431c8234b963d5dc5b8de3115d03d54121f46b2a"
+    },
+    "exit-price-review/independent-review.md": {
+      "bytes": 11937,
+      "sha256": "3f4d993b72e8c837e7e8a1326ba3355aad858216487614e96c4463f36e489a37"
+    },
+    "exit-price-review/receipt.json": {
+      "bytes": 35339,
+      "sha256": "1472755cba24ac8fa03dbddd00ace23efc95a4fe88c858d13a9c8cbf4f2f31a4"
+    },
+    "fixtures/current-limit-budget-v1.cjs": {
+      "bytes": 7640,
+      "sha256": "a3588af0f7a4f2551a9c875f7db2ed139341c6802520222ab08180fdd6c58b24"
+    },
+    "fixtures/current-limit-budget.cjs": {
+      "bytes": 7758,
+      "sha256": "41242c3bb8801922f43f2a4e0914af6ceac32ce8daeb95540dc66bc04d022d65"
+    },
+    "fixtures/observe-dashboard.cjs": {
+      "bytes": 6305,
+      "sha256": "45a8cb710fcc7695ac8f9af50cb9361fc46aeb5da4103101711e717f864cd29c"
+    },
+    "fixtures/observe-paper-account.cjs": {
+      "bytes": 3976,
+      "sha256": "b98871cc4b7d464c895de3dd97bfcc7bd9308b541ec545288f607b24afa4d7cb"
+    },
+    "fixtures/record-authorized-recovery.cjs": {
+      "bytes": 6209,
+      "sha256": "2843ddc1ebeb17d5487eb93cb8c0115ff3503158cfab04ca3b133fd3bfc7e9f3"
+    },
+    "hydration-observation.json": {
+      "bytes": 8634,
+      "sha256": "6a59b873aba5326521509dd7bde92ba7907bf1bc3e2791608e6d0a86c2b6ad10"
+    },
+    "independent-limit-review/MANIFEST.md": {
+      "bytes": 2629,
+      "sha256": "25cacc7fb090b88353ccd7772a7d99f552c8568398d49645c2a11932c6fb1e0f"
+    },
+    "independent-limit-review/fixtures/budget-to-position.cjs": {
+      "bytes": 11678,
+      "sha256": "a3e1fca1df7e5434bdb399c542c429d3b09c6bc9b2c31ed8b11f347280cfbcf3"
+    },
+    "independent-limit-review/independent-review.md": {
+      "bytes": 12791,
+      "sha256": "c7496d4cfb9c5a59b21c7726a8d4e2dc223825894e12fba1b8f78b56726a3639"
+    },
+    "independent-limit-review/inspection-deduplicated.json.gz": {
+      "bytes": 11451,
+      "sha256": "7fceeeaa1d22fc34d4f8b220b9dfc2f2f320249d366f31b2cf443d4b8fa5d9ef"
+    },
+    "independent-limit-review/probe-attempt-1.json.gz": {
+      "bytes": 25818,
+      "sha256": "c0297a97db6d439bd95d98cb14667daf78deac2a1025a98c8ce1db57d9627262"
+    },
+    "independent-limit-review/probe-attempt-1.log.gz": {
+      "bytes": 13222,
+      "sha256": "915ec38292fa47becb2ba706e559cbcd42e024f4b02a4891d36727d9d6d46cea"
+    },
+    "independent-limit-review/receipt-summary.json": {
+      "bytes": 9939,
+      "sha256": "ff8a35541b0c7b42486d59cb7a6fce4b315886adef39fcc1d44f82769ba0a051"
+    },
+    "independent-limit-review/source-comparison.json": {
+      "bytes": 6088,
+      "sha256": "7a02b02cea39c5dcf9795af6f8aeb857924c4589d3fa98889c02cafbc4ef4bfe"
+    },
+    "initial-paper-account-observation.json": {
+      "bytes": 893,
+      "sha256": "f22894a44daa6644fbf20a5c3752a0dabb6f1ad1690f5830e5633c4658084c2f"
+    },
+    "natural-analysis-summary.json": {
+      "bytes": 2253,
+      "sha256": "d8ec982e1c434075935b2048710b6fc31a287f6c6af093d1b913c27e5bf9b102"
+    },
+    "natural-entry-observation.json": {
+      "bytes": 15690,
+      "sha256": "7ac23ddd77e03ea9c1efd6edc77750ac7aca61d29217d241001d9ab1d1998445"
+    },
+    "observer.log": {
+      "bytes": 2362,
+      "sha256": "50e194b948db9b5d6f97ebece87db289640db7730ca1e8cebf02ac7381e6f7e2"
+    },
+    "operator-recovery.json": {
+      "bytes": 1067,
+      "sha256": "7490774d775fac8822988fc47b9b8bdcdd0995d7b0ad8e76ffaacd003af012bd"
+    },
+    "paper-account-observation.json": {
+      "bytes": 893,
+      "sha256": "4fa7d38e5d18106101941756a40d3af9cbf3fe02345cd0d035f0fd22ffa04865"
+    },
+    "preserved-before-stop.json": {
+      "bytes": 608,
+      "sha256": "899d92ccb636418daf5176b460360536f63359918a352cf8a509551b595825d4"
+    },
+    "recovery-rehearsal/MANIFEST.md": {
+      "bytes": 1145,
+      "sha256": "d7fbcd5d15ee0c30aae05fcbc5d99242ca625499f2eb0b19e0ac6833ab62de9d"
+    },
+    "recovery-rehearsal/README.md": {
+      "bytes": 9509,
+      "sha256": "60886a4b03d817ed96d6359ac9df2f0795314d4a87d182c8e4e193f51cc84637"
+    },
+    "recovery-rehearsal/artifact-manifest.json": {
+      "bytes": 1486,
+      "sha256": "58df88c3c0fed755c769f6a264f87aa432fc0d28faaf066f11488bc8ab33786e"
+    },
+    "recovery-rehearsal/fixtures/nonflat-recovery.cjs": {
+      "bytes": 14574,
+      "sha256": "a15732aa171767f425defcdcade3a36764ed0e1c42c51ea76dffbd6a8ead90cd"
+    },
+    "recovery-rehearsal/fixtures/source-pin.json": {
+      "bytes": 2018,
+      "sha256": "a35f529844e12989a62981f9dc4e61df53c18a67ec52ee1d8e0bd63eb5a2d0cd"
+    },
+    "recovery-rehearsal/rehearsal.log": {
+      "bytes": 24836,
+      "sha256": "cad5395a62f69f6fb483633914a9e16944afd1367b2156d597190f20e5322da6"
+    },
+    "recovery-rehearsal/result.json": {
+      "bytes": 11223,
+      "sha256": "71bac6977c2402f73d46c5ad6161ecbaea0443e333e5a7e185b3593b92b34864"
+    },
+    "repair-matrix/MANIFEST.md": {
+      "bytes": 1106,
+      "sha256": "bf5304fd5cb755920d9b7ba7e53a1c6d0ded273629f4bbf602f8cbe7154856d1"
+    },
+    "repair-matrix/README.md": {
+      "bytes": 16844,
+      "sha256": "9b24a2be207398754055db014103a72995cc16d5d2e0dd8e7ece2057e9eb306a"
+    },
+    "repair-matrix/source-receipt-manifest.json": {
+      "bytes": 89657,
+      "sha256": "df0203392242cd8faa5e06bdae88aea931160d2fcf122e60c3d1e45fd3f2620f"
+    },
+    "saved-position-closes.json": {
+      "bytes": 1357,
+      "sha256": "de32cd3a59896c807381b902732d680eeb72ec25a0298d819a4495bcb45e0482"
+    }
+  },
+  "excluded": [
+    "private/",
+    "expanded duplicates of the three delivered LIMIT gzip files",
+    "artifact-manifest.json (self)",
+    "documentation-review.md (final review without circular hash)"
+  ]
+}

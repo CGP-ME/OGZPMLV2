@@ -1,0 +1,55 @@
+{
+  "head": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+  "branch": "codex/archive-legacy-env",
+  "sourceKind": "current working source; inherited StateManager/ConfigLoader/settings preserved; runner read/pinned only, not executed",
+  "files": {
+    "core/session-router/TransitionStore.js": {
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "bytes": 18361
+    },
+    "core/SessionRouter.js": {
+      "sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+      "bytes": 91594
+    },
+    "core/StateManager.js": {
+      "sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "bytes": 214189
+    },
+    "core/AtomicWrite.js": {
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724
+    },
+    "core/TraceSpine.js": {
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "bytes": 15297
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "bytes": 274370
+    },
+    "foundation/MarketCalendar.js": {
+      "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "bytes": 16494
+    },
+    "run-empire-v2.js": {
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "bytes": 188570
+    },
+    "config/settings.json": {
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "bytes": 143703
+    },
+    "config/internals.json": {
+      "sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "bytes": 103880
+    },
+    "test/helpers/require-isolation.cjs": {
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853
+    },
+    "test/fixtures/canonical-config-snapshot.js": {
+      "sha256": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+      "bytes": 640
+    }
+  }
+}

@@ -86,6 +86,26 @@ linked strategy/customer research remains the explicit source for additional fix
 display assumptions and inactive controls. Newly reached source-owned numbers must
 be added with their reader and customer-control status, never silently omitted.
 
+### December 16 paper verification — preserved values and observed consumers
+
+The [activation/verification packet](../../2026-12-16/stop3-paper-verification/README.md)
+records the unchanged working settings/internals hashes and the loaded paper
+fingerprint. No provisional number, active strategy or calibration status changed.
+A natural EMASMACrossover entry preserved its existing 9/20 EMA definition and
+recorded three higher-frame confirmations with its provisional entry policy; this
+is one observed consumer path, not universal settings Save/exit acceptance. The
+period-selector gap above remains open.
+
+The independent fixed-quantity LIMIT proof also qualifies the aggregate-exposure
+row: a $500 plan for five shares can fill a favorable short at 101, making actual
+notional $505. The present planning control is not a guaranteed post-fill dollar
+ceiling. This finding changed no sizing rule or quantity. Separately, runtime
+revealed inconsistent consumption of the existing internal 120,000 ms execution
+mark-age limit: SessionRouter enforced it while exit-only simulation did not.
+That is a plumbing defect; changing the threshold is not its repair. See the
+packet's exact source/evidence limits before treating either observation as
+calibrated or fully customer-adjustable behavior.
+
 ## Initial inventory and source identity
 
 Checked at **December 10, 2026, 12:07 AM PST** (08:07 UTC) against HEAD

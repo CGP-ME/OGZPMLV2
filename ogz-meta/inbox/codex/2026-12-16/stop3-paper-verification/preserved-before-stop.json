@@ -1,0 +1,18 @@
+{
+  "data/state-paper.json": {
+    "bytes": 2141884,
+    "sha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a"
+  },
+  "data/session-router/transition-state.json": {
+    "bytes": 637,
+    "sha256": "892990cbbc2a8ebd7a7bb2f1c335b0e6110d0193a4c84ccf7fad200a649dab06"
+  },
+  "data/session-router/transition-events.jsonl": {
+    "bytes": 1461915,
+    "sha256": "b5ba5cb2a7f1512228fa2f34ef180e5731b7ffd153b12b86026923090472d9f6"
+  },
+  "data/session-router/broker-intents.jsonl": {
+    "bytes": 3754537,
+    "sha256": "44eb9ed021fa3e616115d9e4a014a3f891191aa638aed46e263d24b4f2481301"
+  }
+}

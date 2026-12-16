@@ -1,0 +1,1562 @@
+{
+  "recordedAt": "2026-12-16T21:12:20.051734+00:00",
+  "purpose": "Inventory of exactly 12 delivered repairs; existing evidence, source continuity and limits. No new behavior run, independent verdict or runtime acceptance.",
+  "head": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+  "branch": "codex/archive-legacy-env",
+  "trackedStatus": [
+    "## codex/archive-legacy-env...origin/codex/archive-legacy-env",
+    " M CHANGELOG.md",
+    " M config/settings.json",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M foundation/ConfigLoader.js",
+    " M ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    " M ogzprime-ssl-server.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "guidance": {
+    "AGENTS.md": {
+      "workingSha256": "fc5f5f862dee52507ab103872477f41dc77749fcd41ae43c07337637cab2a556",
+      "differsFromHead": false
+    },
+    "ogz-meta/AGENTS.md": {
+      "workingSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "differsFromHead": false
+    },
+    "ogz-meta/Alignment/README.md": {
+      "workingSha256": "3eaa689ea6be885831443902178b5c3f2e09c7c2d81bc5766c2ce5b838c0d537",
+      "differsFromHead": false
+    },
+    "trai_brain/mercury-bridge/README.md": {
+      "workingSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "differsFromHead": false
+    },
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": {
+      "workingSha256": "19dec6f9127cbb156ecdc9307a8424314931b29561a1e508cc3de9a0a70e5be4",
+      "differsFromHead": true
+    },
+    "ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md": {
+      "workingSha256": "fa65726240f338eb1c4cbfe118def896f9096078488da85c8b0e1682cc6fbc94",
+      "differsFromHead": false
+    }
+  },
+  "guidanceChangeAssessment": "No governing change since accepted refresh. Existing observability additions are evidence rows, not changed maintenance instructions. Parent retains shared-sheet ownership.",
+  "rows": [
+    {
+      "commit": "35a19be7732c79bb0b114b62161e986b5e93550c",
+      "shortCommit": "35a19be7",
+      "behavior": "BreakRetest event chronology",
+      "exercisedOwners": "BreakAndRetest public update/observe; CandleHelper; caller paths source-traced",
+      "authorReport": "breakretest-chronology/README.md",
+      "independentReview": "break-retest-independent-review/README.md",
+      "existingBehaviorEvidence": "Author 86/86 assertions; reviewer independently drove both directions, repeats/older events, observation, retests and battle timing. The reviewer also found the separate level producer addressed in row 3.",
+      "currentSourceContinuity": "Module changed only in row 3. Row 3 reran all 86 chronology assertions on the current module; its own five-case independent review covers the new level boundary.",
+      "runtimeAndCustomerLimit": "No natural paper sequence or customer explanation demonstrated by these packets. Restart cursor persistence and full entry/exit execution are outside this module proof.",
+      "receiptPaths": [
+        "breakretest-chronology/README.md",
+        "break-retest-independent-review/README.md",
+        "breakretest-chronology/verification-summary.json",
+        "breakretest-chronology/after.log",
+        "breakretest-chronology/verified-source.json",
+        "break-retest-independent-review/independent-sequences.log",
+        "break-retest-independent-review/source-manifest.json",
+        "breakretest-level-chronology/verification-summary.json",
+        "breakretest-level-chronology/after.log.gz"
+      ],
+      "changedSource": [
+        {
+          "path": "modules/BreakAndRetest.js",
+          "deliveredSha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+          "headSha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+          "workingSha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+          "workingBytes": 27970,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "0162e08f302dd3c724f61f564d557402b4851f35 fix(strategy): form BreakRetest levels from preceding candles"
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "0374364ac55189c2a09eaddd1a8e0c771e2e6798",
+      "shortCommit": "0374364a",
+      "behavior": "Candle-pattern trend vocabulary",
+      "exercisedOwners": "IndicatorEngine DTO \u2192 CandlePatternDetector \u2192 actual TradingLoop._gatherData in author proof",
+      "authorReport": "candle-pattern-trend-input/README.md",
+      "independentReview": "candle-pattern-trend-review/README.md",
+      "existingBehaviorEvidence": "Four real-engine candle scenarios restore the existing 0.15 trend bonus and 0.70 admission behavior; opposite/null/missing controls stay unboosted. Review found no introduced label defect and separately reproduced the band-state issue in row 4.",
+      "currentSourceContinuity": "Detector is byte-identical. Row 4 tests the corrected detector with the current engine. Later TradingLoop regime provenance edits do not change its pattern-trend assignment; the original gather-data proof is not a run of the final complete loop.",
+      "runtimeAndCustomerLimit": "No naturally observed paper confidence/admission event or customer rendering in these receipts; no profitability or tuning claim.",
+      "receiptPaths": [
+        "candle-pattern-trend-input/README.md",
+        "candle-pattern-trend-review/README.md",
+        "candle-pattern-trend-input/after.log",
+        "candle-pattern-trend-input/source-history.json",
+        "candle-pattern-trend-review/producer-summary.json",
+        "candle-pattern-trend-review/producer.log",
+        "candle-pattern-trend-review/source-identity.json",
+        "supertrend-independent-review/review-summary.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/CandlePatternDetector.js",
+          "deliveredSha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+          "headSha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+          "workingSha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+          "workingBytes": 29641,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "0162e08f302dd3c724f61f564d557402b4851f35",
+      "shortCommit": "0162e08f",
+      "behavior": "BreakRetest preceding-candle levels",
+      "exercisedOwners": "BreakAndRetest level refresh + ordinary public entry sequence; CandleHelper",
+      "authorReport": "breakretest-level-chronology/README.md",
+      "independentReview": "startup-ownership/independent-breakretest-level-review/README.md",
+      "existingBehaviorEvidence": "Author 128/128 level assertions plus all 86 prior chronology checks. Independent exact-module probe completed five cases: both directions, full preceding lookback, current-row swing exclusion and scheduled refresh.",
+      "currentSourceContinuity": "Current module exactly equals delivery and independently inspected/probed module 9b59360c\u2026. No later source overlap in this owner.",
+      "runtimeAndCustomerLimit": "No paper level/break/retest sequence, full selector/order lifecycle, or customer-visible evidence established.",
+      "receiptPaths": [
+        "breakretest-level-chronology/README.md",
+        "startup-ownership/independent-breakretest-level-review/README.md",
+        "breakretest-level-chronology/verification-summary.json",
+        "breakretest-level-chronology/after.log.gz",
+        "breakretest-level-chronology/verified-source.json",
+        "startup-ownership/independent-breakretest-level-review/result.json",
+        "startup-ownership/independent-breakretest-level-review/probe.log",
+        "startup-ownership/independent-breakretest-level-review/source-manifest.json"
+      ],
+      "changedSource": [
+        {
+          "path": "modules/BreakAndRetest.js",
+          "deliveredSha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+          "headSha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+          "workingSha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+          "workingBytes": 27970,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "366a2f144066740c6a7000477c525acb7849750d",
+      "shortCommit": "366a2f14",
+      "behavior": "SuperTrend abandoned-band reset",
+      "exercisedOwners": "IndicatorEngine streaming/batch/revision/retention \u2192 DTO \u2192 CandlePatternDetector",
+      "authorReport": "supertrend-band-state/README.md",
+      "independentReview": "supertrend-independent-review/README.md",
+      "existingBehaviorEvidence": "Author nine assertions per phase; independent 23 checks, including mirrored steady-price counterexamples, actual 2,000-row retention rollover and bounded revision/reset controls.",
+      "currentSourceContinuity": "Engine and corrected detector are byte-identical to the verified source. Generic calculation settings were preserved; current ConfigLoader/settings identity is separately recorded.",
+      "runtimeAndCustomerLimit": "No complete TradingView equivalence, natural paper confidence outcome, dashboard rendering or calibrated trading result established.",
+      "receiptPaths": [
+        "supertrend-band-state/README.md",
+        "supertrend-independent-review/README.md",
+        "supertrend-band-state/after-result.json",
+        "supertrend-band-state/after.log.gz",
+        "supertrend-independent-review/review-summary.json",
+        "supertrend-independent-review/review.log",
+        "supertrend-independent-review/source-identity.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "deliveredSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+          "headSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+          "workingSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+          "workingBytes": 60117,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "80fc0e1d7f1f7998872efe4a1148ac8143f0586c",
+      "shortCommit": "80fc0e1d",
+      "behavior": "Saved startup owner and route-aware close",
+      "exercisedOwners": "SessionRouter/TransitionStore; runner readiness; actual StateManager custody; actual Executor exit path in separate 17-case proof",
+      "authorReport": "startup-ownership/README.md",
+      "independentReview": "startup-owner-independent-review/REVIEW-v4.md",
+      "existingBehaviorEvidence": "Author 12-case lifecycle and 17-case live/paper close proofs; independent v4 actual-method/account/native-fill investigation, exit 0. New six-case current-source recovery rehearsal preserves positions/orders/halts and refuses identity, intent and owner mismatches.",
+      "currentSourceContinuity": "Five startup/close owner methods remain byte-identical to delivery. Later row 8 adds queue drain to force-flatten and changes runner entry plumbing; its exact caller review covers those changed boundaries. The six-case rehearsal does not execute completeStartup or liquidation.",
+      "runtimeAndCustomerLimit": "Parent reports 21:06:07 UTC activation restored saved stocks owner, authenticated/hydrated and became ready. This is partial startup evidence only: separate monitor stale-mark max_hold closes are under verification and are NOT accepted handoff/exit proof. Parent owns final runtime/customer assessment.",
+      "receiptPaths": [
+        "startup-ownership/README.md",
+        "startup-owner-independent-review/REVIEW-v4.md",
+        "startup-ownership/qualified-price-final-result.json",
+        "startup-ownership/qualified-price-final.log.gz",
+        "startup-ownership/candidate-source-identity.json",
+        "startup-ownership/live-market-price/result.json",
+        "startup-ownership/live-market-price/source-manifest.json",
+        "startup-owner-independent-review/degraded-hydration-v4.log",
+        "startup-owner-independent-review/source-manifest-v4.json",
+        "stop3-paper-verification/recovery-rehearsal/result.json",
+        "stop3-paper-verification/recovery-rehearsal/README.md"
+      ],
+      "changedSource": [
+        {
+          "path": "core/SessionRouter.js",
+          "deliveredSha256": "6faa9952df20243949f4c9c0bc132025d2a118cd052c6b6d83f7027bc8780726",
+          "headSha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+          "workingSha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+          "workingBytes": 91594,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "5e9327ab91b33503e92de0d510ff7d61b4f90402 fix(execution): preserve strategy limit intent through settlement"
+          ]
+        },
+        {
+          "path": "run-empire-v2.js",
+          "deliveredSha256": "68213a778a35afb98adc4fc1c543e25e57393e22093bda9f3eaf88981f1c5483",
+          "headSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingBytes": 188570,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "5e9327ab91b33503e92de0d510ff7d61b4f90402 fix(execution): preserve strategy limit intent through settlement",
+            "e8dcbcc4d29a1f9f61c4d8fac99b3a31e8cd9d8c fix(strategy): supply native daily history to LiquiditySweep"
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "e8dcbcc4d29a1f9f61c4d8fac99b3a31e8cd9d8c",
+      "shortCommit": "e8dcbcc4",
+      "behavior": "Native daily LiquiditySweep owner",
+      "exercisedOwners": "CandleProcessor + MTF snapshot \u2192 SO registered callback \u2192 LiquiditySweepDetector; PipelineSnapshot actual scoped owner; duplicate runner/loop path removed",
+      "authorReport": "liquidity-native-history/README.md",
+      "independentReview": "liquidity-native-independent-review/README.md",
+      "existingBehaviorEvidence": "Author final 203/203 checks across native daily readiness, both directions, observe/entry, revisions/rollover and scoped snapshot selection. Independent exact-source callback/MTF/detector/snapshot probe exited 0; emitted decision and consumed module state were distinguished.",
+      "currentSourceContinuity": "Detector, CandleProcessor and PipelineSnapshot are exact delivery bytes; SO LiquiditySweep callback is unchanged. Later LIMIT/regime changes alter shared loop/runner and other SO regions. No full current assembled-loop LiquiditySweep execution is inferred.",
+      "runtimeAndCustomerLimit": "Parent-reported hydration is not proof this strategy received a ready daily packet or generated a natural decision. Snapshot reports pending/current state, not retained emitted signal. JSONL persistence/browser display and separate timing/next-open issues remain outside this repair.",
+      "receiptPaths": [
+        "liquidity-native-history/README.md",
+        "liquidity-native-independent-review/README.md",
+        "liquidity-native-history/verification-compact.json",
+        "liquidity-native-history/after-final-summary.json.gz",
+        "liquidity-native-history/after-final.log.gz",
+        "liquidity-native-history/edit-source-identity.json",
+        "liquidity-native-independent-review/native-history.log",
+        "liquidity-native-independent-review/source-manifest.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/CandleProcessor.js",
+          "deliveredSha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "headSha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "workingSha256": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+          "workingBytes": 62080,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/PipelineSnapshot.js",
+          "deliveredSha256": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+          "headSha256": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+          "workingSha256": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+          "workingBytes": 15019,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "e5851dd719d4413e51ac9669c3d9009be045f86a35fb06f743997b2e22fc6ead",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "698d840758873207810c96da12e6853063db88ef fix(strategy): measure the configured native SmartMoneySweep window",
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits",
+            "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe fix(exits): preserve strategy-owned EMA reversal evidence",
+            "0d71d26dc56a3f76e04306a80cd594bccf73ee9b fix(strategy): require native coverage for the ORB opening range",
+            "5e9327ab91b33503e92de0d510ff7d61b4f90402 fix(execution): preserve strategy limit intent through settlement"
+          ]
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "deliveredSha256": "c8aa3f8ad9bd6731733eda0464113ed7925ee7b8a7285c3f63b37b3376a778f5",
+          "headSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingBytes": 103911,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits",
+            "5e9327ab91b33503e92de0d510ff7d61b4f90402 fix(execution): preserve strategy limit intent through settlement"
+          ]
+        },
+        {
+          "path": "modules/LiquiditySweepDetector.js",
+          "deliveredSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+          "headSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+          "workingSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+          "workingBytes": 24187,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "run-empire-v2.js",
+          "deliveredSha256": "7369ace0312f14ae9ed1a3cc9de527a6bea65280125f9a42141519ebc5af07b5",
+          "headSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingBytes": 188570,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "5e9327ab91b33503e92de0d510ff7d61b4f90402 fix(execution): preserve strategy limit intent through settlement"
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "0ecb0459b3522d1e2a6bc832bc014eb2969047f2",
+      "shortCommit": "0ecb0459",
+      "behavior": "Black Friday civil-date producer",
+      "exercisedOwners": "MarketCalendar regular-session close; actual SessionRouter countdown and EvalRuleEngine TTP consumer methods",
+      "authorReport": "calendar-civil-date/README.md",
+      "independentReview": "calendar-independent-review/README.md",
+      "existingBehaviorEvidence": "Author before/after 2026\u20132028 across four process timezones; independent 24 date/timezone combinations across eight zones, regular-session boundaries, countdown and 12:50 liquidation cutoff. Row 8 also exercises calendar-backed DAY lifetime.",
+      "currentSourceContinuity": "MarketCalendar equals delivery/review exactly. Caller methods were reviewed at older pins; current SessionRouter countdown is unchanged. This is regular-session date repair, not all-calendar certification.",
+      "runtimeAndCustomerLimit": "December 16 activation cannot demonstrate a naturally occurring Black Friday boundary. No real liquidation, all-holiday/extended-hours guarantee or customer calendar display proved.",
+      "receiptPaths": [
+        "calendar-civil-date/README.md",
+        "calendar-independent-review/README.md",
+        "calendar-civil-date/before.json",
+        "calendar-civil-date/after.json",
+        "calendar-civil-date/candidate-source-identity.json",
+        "calendar-independent-review/calendar-timezones.log",
+        "calendar-independent-review/source-manifest.json"
+      ],
+      "changedSource": [
+        {
+          "path": "foundation/MarketCalendar.js",
+          "deliveredSha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+          "headSha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+          "workingSha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+          "workingBytes": 16494,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+      "shortCommit": "5e9327ab",
+      "behavior": "Selected LIMIT through venue and simulated custody",
+      "exercisedOwners": "SO winner \u2192 Executor/OrderRouter + Alpaca/Kraken; actual StateManager/PolicyBuilder/ECM/JournalBridge; runner/TradingLoop/BacktestRunner/SessionRouter queues",
+      "authorReport": "strategy-entry-intent/README.md",
+      "independentReview": "limit-entry-independent-review/final-v5/README.md",
+      "existingBehaviorEvidence": "Exact candidate v5: four groups (intent, saved lifecycle, worker ordering, 23 DAY/GTC lifetime cases), exit 0. Final independent eight caller/queue cases; prior v3/v4 venue/worker reviews remain scoped separately. New current-working-source independent proof: 24 assertions across five selected simulated entries, actual atomic position save.",
+      "currentSourceContinuity": "Six of nine changed runtime owners remain exact delivery bytes. SO later adds native windows/EMA/regime; TradingLoop adds regime evidence but analyzeAndTrade queue is unchanged. Working Executor 0607c6a1 differs from clean 25d3a5a6; new combined-source review now covers stated budget\u2192position cases, not all concurrent/config combinations.",
+      "runtimeAndCustomerLimit": "No natural current paper entry yet per parent. Combined review found no confirmed fixed-share/accounting defect; favorable short fill can exceed planned dollar notional (5\u00d7101=$505 from $500 plan), so no guaranteed post-fill dollar cap claim. Native acceptance, queue liquidity, full backtest and customer evidence remain unproved.",
+      "receiptPaths": [
+        "strategy-entry-intent/README.md",
+        "limit-entry-independent-review/final-v5/README.md",
+        "strategy-entry-intent/candidate-verification-v5-result.json",
+        "strategy-entry-intent/candidate-verification-v5.log.gz",
+        "strategy-entry-intent/candidate-source-identity-v5.json",
+        "limit-entry-independent-review/final-v5/wind-down-caller-v5.log.gz",
+        "limit-entry-independent-review/final-v5/review-source-identity.json",
+        "limit-entry-independent-review/final-v3/README.md",
+        "limit-entry-independent-review/final-v4/README.md",
+        "stop3-paper-verification/independent-limit-review/independent-review.md",
+        "stop3-paper-verification/independent-limit-review/receipt-summary.json",
+        "stop3-paper-verification/independent-limit-review/source-comparison.json",
+        "stop3-paper-verification/independent-limit-review/probe-attempt-1.json.gz"
+      ],
+      "changedSource": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "deliveredSha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+          "headSha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+          "workingSha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+          "workingBytes": 62651,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "deliveredSha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+          "headSha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+          "workingSha256": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+          "workingBytes": 21468,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "deliveredSha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "headSha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "workingSha256": "978e4a09ddca8b70418a029f034c6f56d51a0884c0d65ea24a2f4f80616dc0ed",
+          "workingBytes": 47948,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "deliveredSha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd",
+          "headSha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd",
+          "workingSha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+          "workingBytes": 283061,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": false,
+          "laterCommits": []
+        },
+        {
+          "path": "core/OrderRouter.js",
+          "deliveredSha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+          "headSha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+          "workingSha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+          "workingBytes": 27077,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "deliveredSha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+          "headSha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+          "workingSha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+          "workingBytes": 91594,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "a0d1bf90e0bf2a58e5e3a7386c4be3bb68fccc330f3754551e2769cb50c4497f",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "698d840758873207810c96da12e6853063db88ef fix(strategy): measure the configured native SmartMoneySweep window",
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits",
+            "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe fix(exits): preserve strategy-owned EMA reversal evidence",
+            "0d71d26dc56a3f76e04306a80cd594bccf73ee9b fix(strategy): require native coverage for the ORB opening range"
+          ]
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "deliveredSha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+          "headSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingBytes": 103911,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits"
+          ]
+        },
+        {
+          "path": "run-empire-v2.js",
+          "deliveredSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "headSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingSha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+          "workingBytes": 188570,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+      "shortCommit": "0d71d26d",
+      "behavior": "ORB native opening-window coverage",
+      "exercisedOwners": "Actual SO MTF ingestion/capture and registered observe/update \u2192 ORB/FVG module \u2192 actual winner and contract",
+      "authorReport": "orb-native-window/README.md",
+      "independentReview": "startup-ownership/orb-native-independent-review/README.md",
+      "existingBehaviorEvidence": "Author final 154/154 checks; independent 11 cases include gaps/late arrival, complete alternate native frame, cutoff, scope, DST and real callback/selector. ORB-only review honestly retained baseline top-level LIMIT omission; separately delivered row 8 supplies that handoff.",
+      "currentSourceContinuity": "ORB module and complete registered callback equal delivered bytes. Later shared SO changes are EMA/regime/SMS; delivery manifest proves ORB delta preserved row 8. Original author/candidate receipts are not a fresh complete current-tree order proof.",
+      "runtimeAndCustomerLimit": "No natural current paper opening-window signal/fill or dashboard coverage display proved. Missing native coverage remains unavailable; no retrospective reconstruction of missed FVG opportunities promised.",
+      "receiptPaths": [
+        "orb-native-window/README.md",
+        "startup-ownership/orb-native-independent-review/README.md",
+        "orb-native-window/verification-compact.json",
+        "orb-native-window/after-final-summary.json.gz",
+        "orb-native-window/after-final.log.gz",
+        "orb-native-window/delivery-source-identity.json",
+        "startup-ownership/orb-native-independent-review/result.json.gz",
+        "startup-ownership/orb-native-independent-review/probe.log.gz",
+        "startup-ownership/orb-native-independent-review/source-manifest.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "e389b00114f78506d20db5d6ca317592173080023450c70dcaac54b747ea53a7",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "698d840758873207810c96da12e6853063db88ef fix(strategy): measure the configured native SmartMoneySweep window",
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits",
+            "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe fix(exits): preserve strategy-owned EMA reversal evidence"
+          ]
+        },
+        {
+          "path": "modules/OpeningRangeBreakout.js",
+          "deliveredSha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+          "headSha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+          "workingSha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+          "workingBytes": 22028,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe",
+      "shortCommit": "bbfcac26",
+      "behavior": "Strategy-owned EMA reversal input",
+      "exercisedOwners": "EMASMACrossoverSignal calculation \u2192 winning SO contract \u2192 PolicyBuilder/ECM; actual Executor completion + StateManager save/load; trade-frame exit caller",
+      "authorReport": "startup-ownership/ema-reversal-input/README.md",
+      "independentReview": "ema-reversal-independent-review/README.md",
+      "existingBehaviorEvidence": "Author 19 cases and root exact clean-candidate rerun of all 19; actual saved policy/reload, both directions, unavailable cases and safety exit. Independent 13 groups use real calculations, JSON policy roundtrip and actual exit-only caller with dispatch recorders; disk custody is supplied by separate author/root proof.",
+      "currentSourceContinuity": "Strategy module, winning handoff and EMA comparison block remain identical. Later regime adds fields/receipts in ECM/PolicyBuilder and current exit context. Those changes have their own row 11 proof, not an automatic rerun of all EMA cases on final combined source.",
+      "runtimeAndCustomerLimit": "Legacy trades receive no invented entry EMA evidence; their condition stays unevaluated with other exits active. No natural EMA reversal close, actual alarm delivery/browser display, sizing or realized P&L established.",
+      "receiptPaths": [
+        "startup-ownership/ema-reversal-input/README.md",
+        "ema-reversal-independent-review/README.md",
+        "startup-ownership/ema-reversal-input/result.json.gz",
+        "startup-ownership/ema-reversal-input/PINNED-VERIFICATION.md",
+        "startup-ownership/ema-reversal-input/pinned-result.json.gz",
+        "startup-ownership/ema-reversal-input/pinned-verification.log.gz",
+        "startup-ownership/ema-reversal-input/delivery-source-identity.json",
+        "ema-reversal-independent-review/review.log.gz",
+        "ema-reversal-independent-review/review-source-identity.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/ExitContractManager.js",
+          "deliveredSha256": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+          "headSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+          "workingSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+          "workingBytes": 52826,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits"
+          ]
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "deliveredSha256": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+          "headSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+          "workingSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+          "workingBytes": 24110,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits"
+          ]
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "698d840758873207810c96da12e6853063db88ef fix(strategy): measure the configured native SmartMoneySweep window",
+            "aee62f6a58e57dd4b2fc22cd665d523e67454c61 fix(exits): connect saved regime measurements to strategy exits"
+          ]
+        },
+        {
+          "path": "modules/EMASMACrossoverSignal.js",
+          "deliveredSha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+          "headSha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+          "workingSha256": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+          "workingBytes": 25154,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "aee62f6a58e57dd4b2fc22cd665d523e67454c61",
+      "shortCommit": "aee62f6a",
+      "behavior": "Saved/current regime definition custody",
+      "exercisedOwners": "RegimeDetector + TradingLoop capture/trade-frame current builder \u2192 SO \u2192 PolicyBuilder/ECM; actual author Executor completion/StateManager save-load and both exit callers",
+      "authorReport": "startup-ownership/regime-change-input/README.md",
+      "independentReview": "regime-input-independent-review/README.md",
+      "existingBehaviorEvidence": "Author 11 baseline +25 repaired cases preserve real RSI2 entry, save/reload and capture both exit instructions. Independent 32 checks on exact five-owner review tree, including real current-frame builder, unchanged configured RSI2 and JSON policy custody; disk restart/both full loops are author-only proof.",
+      "currentSourceContinuity": "Four owners equal delivery/review exactly. SO differs only by the later two SMS callback arguments; regime handoff is byte-identical. Author working-source proof already used the current final five-owner hashes; its fixed quantity bypasses sizing and its dependencies are explicitly qualified.",
+      "runtimeAndCustomerLimit": "Missing legacy provenance, changed ATR/classifier definition or insufficient history stays unevaluated; no synthetic historical migration. Last supplied row time does not establish completed-only exits. No natural current regime invalidation, broker close or customer alarm proof.",
+      "receiptPaths": [
+        "startup-ownership/regime-change-input/README.md",
+        "regime-input-independent-review/README.md",
+        "startup-ownership/regime-change-input/after-result.json.gz",
+        "startup-ownership/regime-change-input/probe.log.gz",
+        "startup-ownership/regime-change-input/source-manifest.json",
+        "startup-ownership/regime-change-input/delivery-source-identity.json",
+        "regime-input-independent-review/compact-result.json",
+        "regime-input-independent-review/probe-result.json.gz",
+        "regime-input-independent-review/probe.raw.log.gz",
+        "regime-input-independent-review/candidate-source.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/ExitContractManager.js",
+          "deliveredSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+          "headSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+          "workingSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+          "workingBytes": 52826,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "deliveredSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+          "headSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+          "workingSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+          "workingBytes": 24110,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/RegimeDetector.js",
+          "deliveredSha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+          "headSha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+          "workingSha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+          "workingBytes": 14715,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "76dd46ee334af594bfed291945499a7c8b27e579fc943065afb33be2da95d17b",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": false,
+          "exactHeadWorking": true,
+          "laterCommits": [
+            "698d840758873207810c96da12e6853063db88ef fix(strategy): measure the configured native SmartMoneySweep window"
+          ]
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "deliveredSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "headSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+          "workingBytes": 103911,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    },
+    {
+      "commit": "698d840758873207810c96da12e6853063db88ef",
+      "shortCommit": "698d8407",
+      "behavior": "Configured native SMS window and cache",
+      "exercisedOwners": "SO native callback \u2192 SmartMoneySweep coverage/scoring; actual ConfigLoader publication in followup author proof; strategy-parity metadata refusal (tool, not runtime owner)",
+      "authorReport": "smart-money-native-window/DELIVERY.md",
+      "independentReview": "sms-native-independent-review/config-handoff/README.md",
+      "existingBehaviorEvidence": "Original native author 97/97; initial independent nine groups found retained-config stale range. Followup author actual ConfigLoader.saveSettings: 11 before +11 after cases; independent correction 12 groups closes that precise finding. Failed transports and initial review remain retained.",
+      "currentSourceContinuity": "SMS, final SO and parity tool equal delivery bytes. SMS/parity match final review; two SO arguments match initial review delta, preserving EMA/regime. Followup author pins clean config dependencies; actual working ConfigLoader/settings are separately qualified, not silently equated.",
+      "runtimeAndCustomerLimit": "No natural current paper SMS window/decision, browser settings save or customer coverage display proved. Pine load refusal still prevents full parity; unavailable IVB does not disable other existing SMS conditions. No threshold/calibration claim.",
+      "receiptPaths": [
+        "smart-money-native-window/DELIVERY.md",
+        "sms-native-independent-review/config-handoff/README.md",
+        "smart-money-native-window/README.md",
+        "smart-money-native-window/verification-compact.json",
+        "smart-money-native-window/after-summary.json.gz",
+        "smart-money-native-window/final-delivery-source-identity.json",
+        "sms-native-independent-review/README.md",
+        "sms-native-independent-review/review.log.gz",
+        "sms-native-independent-review/review-source-identity.json",
+        "startup-ownership/sms-window-config-state/README.md",
+        "startup-ownership/sms-window-config-state/result.json.gz",
+        "startup-ownership/sms-window-config-state/verification-summary.json",
+        "startup-ownership/sms-window-config-state/source-manifest.json",
+        "sms-native-independent-review/config-handoff/review.log.gz",
+        "sms-native-independent-review/config-handoff/review-source-identity.json"
+      ],
+      "changedSource": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "deliveredSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "headSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+          "workingBytes": 134243,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "modules/SmartMoneySweep.js",
+          "deliveredSha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+          "headSha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+          "workingSha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+          "workingBytes": 49355,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        },
+        {
+          "path": "tools/strategy-parity.js",
+          "deliveredSha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+          "headSha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+          "workingSha256": "828e68d8d84b86160e6df2ac3c434c7a6069cce6fffb4b75c4083d05df928d27",
+          "workingBytes": 11624,
+          "exactDeliveredWorking": true,
+          "exactHeadWorking": true,
+          "laterCommits": []
+        }
+      ]
+    }
+  ],
+  "textualContinuityChecks": [
+    {
+      "behavior": "saved owner",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "80fc0e1d",
+      "method": "_startupSessionChoice",
+      "currentStartLine": 248,
+      "sha256": "42fce170ad817b082b01760965acf1957361b099b55ef7fa680de8033d876ee7",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "source restoration",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "80fc0e1d",
+      "method": "_start",
+      "currentStartLine": 334,
+      "sha256": "80cb76e86f1a04a9df75c9b556285c6292750efc4bd212ccc2996def716c21ce",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "startup ready",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "80fc0e1d",
+      "method": "completeStartup",
+      "currentStartLine": 441,
+      "sha256": "19758a2e01aa5d3ca6746fff78d41d15ae8dd6949427859ca1b3de093f4eef3f",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "route-aware close",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "80fc0e1d",
+      "method": "_closeSourceTradeThroughExecution",
+      "currentStartLine": 182,
+      "sha256": "60970a579cf927c7c97b5e088b527cd5686b311a5ea837998e9bde229e6081bc",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "paper restore validation",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "80fc0e1d",
+      "method": "_paperStartupRestoreCheck",
+      "currentStartLine": 1469,
+      "sha256": "9f12aa682fae2889861134caa1cc63dfcaeeaf025378b3e19ff830f1a1364f0d",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "calendar countdown",
+      "path": "core/SessionRouter.js",
+      "fromCommit": "0ecb0459",
+      "method": "_windDownCountdown",
+      "currentStartLine": 488,
+      "sha256": "7e518dface351034c6a93fe9b76ca57867b4cc6c80b720a58ccbcbd4ea6d734d",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "LIMIT symbol queue",
+      "path": "core/TradingLoop.js",
+      "fromCommit": "5e9327ab",
+      "method": "analyzeAndTrade",
+      "currentStartLine": 1066,
+      "sha256": "117a1263237442ddefc07e1e5f13e81a9c1817ca826d51216fcb9af0d9202ac0",
+      "equal": true,
+      "comparison": "exact textual method region; includes trailing comments before next method; no execution"
+    },
+    {
+      "behavior": "Liquidity callback",
+      "path": "core/StrategyOrchestrator.js",
+      "fromCommit": "e8dcbcc4",
+      "startMarker": "    if (shouldRegister('LiquiditySweep'))",
+      "endMarkerExcluded": "\n    });",
+      "currentStartLine": 1594,
+      "sha256": "91b4658ea4f7686634d149ebe0063accc9ecbcca9bf7bc0185c797c5cb8e58c4",
+      "equal": true,
+      "comparison": "exact textual region; no execution"
+    },
+    {
+      "behavior": "ORB callback",
+      "path": "core/StrategyOrchestrator.js",
+      "fromCommit": "0d71d26d",
+      "startMarker": "    if (shouldRegister('OpeningRangeBreakout'))",
+      "endMarkerExcluded": "\n    });",
+      "currentStartLine": 1839,
+      "sha256": "891cc7405bc563a5399b903ac4331bab69bbfcfdf97df94ff309058a51d05dcc",
+      "equal": true,
+      "comparison": "exact textual region; no execution"
+    },
+    {
+      "behavior": "EMA winning handoff",
+      "path": "core/StrategyOrchestrator.js",
+      "fromCommit": "bbfcac26",
+      "startMarker": "    if (winner.strategyName === 'EMASMACrossover'",
+      "endMarkerExcluded": "    const atrContractOverrides",
+      "currentStartLine": 2825,
+      "sha256": "e2712ecc77d2f645f13ebf4698d4d2c85886788474d45f5c314f33c7edc72de2",
+      "equal": true,
+      "comparison": "exact textual region; no execution"
+    },
+    {
+      "behavior": "EMA comparison",
+      "path": "core/ExitContractManager.js",
+      "fromCommit": "bbfcac26",
+      "startMarker": "        case 'ema_cross_reversal':",
+      "endMarkerExcluded": "        case 'regime_change':",
+      "currentStartLine": 497,
+      "sha256": "10bfa1a856967ab1f0f1981b5f87e0308d35bcc22fa805cc65a41724f51c1e16",
+      "equal": true,
+      "comparison": "exact textual region; no execution"
+    },
+    {
+      "behavior": "regime handoff",
+      "path": "core/StrategyOrchestrator.js",
+      "fromCommit": "aee62f6a",
+      "startMarker": "    if (exitContract.invalidationConditions.includes('regime_change')",
+      "endMarkerExcluded": "    // \u2500\u2500\u2500 Step 8:",
+      "currentStartLine": 2853,
+      "sha256": "05670ec64de41b96e5d6253223a8f0b54a2912b9bb4dddc9f6d8445f85ea781e",
+      "equal": true,
+      "comparison": "exact textual region; no execution"
+    }
+  ],
+  "supportingCurrentSources": {
+    "core/StateManager.js": {
+      "workingSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "headSha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    "foundation/ConfigLoader.js": {
+      "workingSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "headSha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    "config/settings.json": {
+      "workingSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "headSha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    "config/internals.json": {
+      "workingSha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "headSha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+    },
+    "modules/MultiTimeframeAdapter.js": {
+      "workingSha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "headSha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4"
+    },
+    "core/CandleHelper.js": {
+      "workingSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "headSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    "core/TradeJournalBridge.js": {
+      "workingSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "headSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+    },
+    "core/dto/FrozenExitPolicy.js": {
+      "workingSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "headSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4"
+    },
+    "scripts/test-isolated.py": {
+      "workingSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "headSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    "core/session-router/TransitionStore.js": {
+      "workingSha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "headSha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+    }
+  },
+  "receipts": {
+    "breakretest-chronology/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/README.md",
+      "bytes": 12060,
+      "sha256": "7f5040fd59c172619d823cb11d0d1fac73356506096d568b26f485ebe0566b85"
+    },
+    "break-retest-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/break-retest-independent-review/README.md",
+      "bytes": 10686,
+      "sha256": "b365dd3bc2af6799e2d6080f98117025b199c134faa440262754a6d619252595"
+    },
+    "breakretest-chronology/verification-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/verification-summary.json",
+      "bytes": 315361,
+      "sha256": "bd02a106ea50a645dbea6f559f99e3f1895713fd7e9bc3633f53fe95af790773"
+    },
+    "breakretest-chronology/after.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/after.log",
+      "bytes": 229322,
+      "sha256": "768d98920b8b4d8adffc68daa2a75c1ac2fbc0849f85620513fdabbc1e790643"
+    },
+    "breakretest-chronology/verified-source.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/verified-source.json",
+      "bytes": 1159,
+      "sha256": "6d29264b535c470ea9e92e9ec23f95b904ce68d0904ed55ed087c5c70401f703"
+    },
+    "break-retest-independent-review/independent-sequences.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/break-retest-independent-review/independent-sequences.log",
+      "bytes": 31910,
+      "sha256": "b3ac1433f5598167c43724b9737a155673794b38d5a7c07d6cb38c672dbfab2c"
+    },
+    "break-retest-independent-review/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/break-retest-independent-review/source-manifest.json",
+      "bytes": 2065,
+      "sha256": "136a46aed6edb142b23598c81c6ef9211cb35251475c077721733386d30e46cd"
+    },
+    "breakretest-level-chronology/verification-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/verification-summary.json",
+      "bytes": 44881,
+      "sha256": "7d65ad4d3da49a91e8db330ceea2f432b200f1ff5984af3e439eeca080a1f6e6"
+    },
+    "breakretest-level-chronology/after.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/after.log.gz",
+      "bytes": 30601,
+      "sha256": "7615307cdffdbc132bb47b5cc1d61ed274364708ad6fdd72c8e7e9d9dd0a5a1f",
+      "expandedBytes": 1141653,
+      "expandedSha256": "ed4e450cb19721224d22cc7eb888b4cf43ef920d459e728679a84b21477c4453",
+      "matchesRetainedOriginal": true
+    },
+    "candle-pattern-trend-input/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/README.md",
+      "bytes": 6702,
+      "sha256": "f3348a493565aa98d8b9b16b66c25cf2ff55957eefe6f3bfb8d67630f8900ec8"
+    },
+    "candle-pattern-trend-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/README.md",
+      "bytes": 9485,
+      "sha256": "448a4015cf38aa0a542ab0d8cc4af1dfabd374b345bde62d2d230936694f6500"
+    },
+    "candle-pattern-trend-input/after.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/after.log",
+      "bytes": 6588,
+      "sha256": "4496e3eaab4dc101d3b4b40eebd8e52a092a763487df43827e21a62c59d3bb51"
+    },
+    "candle-pattern-trend-input/source-history.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/source-history.json",
+      "bytes": 8764,
+      "sha256": "ec8128ab291e0b84efabaf2ec7908ae48705483f3bf47a8972cb759ffdca9d23"
+    },
+    "candle-pattern-trend-review/producer-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/producer-summary.json",
+      "bytes": 9964,
+      "sha256": "2e6655d779ec7868d525619eb0adec2b210c9c0ca7acc43aa7fd94328009bf6e"
+    },
+    "candle-pattern-trend-review/producer.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/producer.log",
+      "bytes": 72020,
+      "sha256": "b04d2b530d55fc9178f589ce6c3cf4b21441237e6ae10e2d9989b46359275069"
+    },
+    "candle-pattern-trend-review/source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-review/source-identity.json",
+      "bytes": 8999,
+      "sha256": "a4e4d8cfb77ccfa6cceaefa9616e5adab09c9a1d61fb78c0bd3350b6a2b1de95"
+    },
+    "supertrend-independent-review/review-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/review-summary.json",
+      "bytes": 16751,
+      "sha256": "cd58589799e9c46a03169894426afa4eed0c1fb745c6511013a4d58a88b1b534"
+    },
+    "breakretest-level-chronology/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/README.md",
+      "bytes": 10634,
+      "sha256": "8faf9edacef959f1e75c91ef5692db075c17c9926e36b6b1e9b8ca12b8189407"
+    },
+    "startup-ownership/independent-breakretest-level-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-breakretest-level-review/README.md",
+      "bytes": 7376,
+      "sha256": "695206a214341cd83d67195b76988e105bc836ca78a76fe64ff0177bba0300cb"
+    },
+    "breakretest-level-chronology/verified-source.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/verified-source.json",
+      "bytes": 1970,
+      "sha256": "b88616a50f6b528431083600595a9e5785cd0708bbd133587914171996245c9d"
+    },
+    "startup-ownership/independent-breakretest-level-review/result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-breakretest-level-review/result.json",
+      "bytes": 3299,
+      "sha256": "a2216b520e0c2dcd317b50c5f45bff6d65a3404e8731f39a3df56bf2a42edefa"
+    },
+    "startup-ownership/independent-breakretest-level-review/probe.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-breakretest-level-review/probe.log",
+      "bytes": 2780,
+      "sha256": "ff11387b8754650b04c291fc57545557b1d0e0190b3a7ceee7167c040223a025"
+    },
+    "startup-ownership/independent-breakretest-level-review/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/independent-breakretest-level-review/source-manifest.json",
+      "bytes": 3582,
+      "sha256": "9943851211b101b8dbf70f494b1b332a7ec87e1f17ed18f298d3f3b12ed4e601"
+    },
+    "supertrend-band-state/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-band-state/README.md",
+      "bytes": 4349,
+      "sha256": "371eb194ca381af1e25079d1fcebefcd352bed8fc04c67e5f0dd189ebb6fd76a"
+    },
+    "supertrend-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/README.md",
+      "bytes": 12727,
+      "sha256": "5f1b52a552de47beb0c0f426ee8aae333853d6a38aa56fa7eccef18b60402dd8"
+    },
+    "supertrend-band-state/after-result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-band-state/after-result.json",
+      "bytes": 20006,
+      "sha256": "68a42932917fc4fc6b903737ee72142feab94a25757a614b1d0a4fd7b2d12383"
+    },
+    "supertrend-band-state/after.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-band-state/after.log.gz",
+      "bytes": 3199,
+      "sha256": "cef53ab638467857073d5aea3237f0dd950969340f3d9dac3dcae65969a31c82",
+      "expandedBytes": 20098,
+      "expandedSha256": "cc3219ced2f634ec65aa04900dc221ffecf95671de6d3c1767fd8194c62d4896",
+      "matchesRetainedOriginal": true
+    },
+    "supertrend-independent-review/review.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/review.log",
+      "bytes": 37862,
+      "sha256": "62120ef18a5f786ec6da1295e43d3516223102fabf0cb7e5216d86dcfb8fa512"
+    },
+    "supertrend-independent-review/source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/supertrend-independent-review/source-identity.json",
+      "bytes": 8918,
+      "sha256": "13a02ad61dfd60c8d13f820bd311410c36b1b3199336717209c10d17b71d4a75"
+    },
+    "startup-ownership/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/README.md",
+      "bytes": 6761,
+      "sha256": "df3a034a3aca3264c483fd3eae1af78a554e96444722abf7d35ed1fb9c39a07f"
+    },
+    "startup-owner-independent-review/REVIEW-v4.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/REVIEW-v4.md",
+      "bytes": 13001,
+      "sha256": "88522b2e686b677a451719d953437930f31d32392f2751ec154ee780ce233399"
+    },
+    "startup-ownership/qualified-price-final-result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/qualified-price-final-result.json",
+      "bytes": 12275,
+      "sha256": "ea267b6688ed8f0be6f1e29dad0cd9266711b02d8eaeeb830e8c5a40768d482b"
+    },
+    "startup-ownership/qualified-price-final.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/qualified-price-final.log.gz",
+      "bytes": 3001,
+      "sha256": "d38a9774e71a25d327354beb9b9cc02b41323d52ab554787dd57fdcd14be1015",
+      "expandedBytes": 36010,
+      "expandedSha256": "41f212509e0155b139cc6dcf14270419cc4eb01dfa077c064c2d7dd66356d1f8",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/candidate-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/candidate-source-identity.json",
+      "bytes": 481,
+      "sha256": "b67aaf26d7a8297a5293190593899538158203e1911898510ee6c65ea358c3c4"
+    },
+    "startup-ownership/live-market-price/result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/live-market-price/result.json",
+      "bytes": 208557,
+      "sha256": "a5f47b98f84298536c345c838e91246f3ec87c78b75d27c299eb80812cb44b04"
+    },
+    "startup-ownership/live-market-price/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/live-market-price/source-manifest.json",
+      "bytes": 4613,
+      "sha256": "38c3a378c2082b147aa6233862981b951021cff99ed95362692f4668e4f9c22d"
+    },
+    "startup-owner-independent-review/degraded-hydration-v4.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/degraded-hydration-v4.log",
+      "bytes": 52340,
+      "sha256": "771827f7554f05b6dbddd152abfdda87b0ac367adf2dad19b3217b8fbe46f3c5"
+    },
+    "startup-owner-independent-review/source-manifest-v4.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-owner-independent-review/source-manifest-v4.json",
+      "bytes": 3335,
+      "sha256": "268193cdc4695e922ea05e03f11ca351fa62f140d23dc4ace2833ae0a6c5a43b"
+    },
+    "stop3-paper-verification/recovery-rehearsal/result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/recovery-rehearsal/result.json",
+      "bytes": 11223,
+      "sha256": "71bac6977c2402f73d46c5ad6161ecbaea0443e333e5a7e185b3593b92b34864"
+    },
+    "stop3-paper-verification/recovery-rehearsal/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/recovery-rehearsal/README.md",
+      "bytes": 9509,
+      "sha256": "60886a4b03d817ed96d6359ac9df2f0795314d4a87d182c8e4e193f51cc84637"
+    },
+    "liquidity-native-history/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/README.md",
+      "bytes": 13415,
+      "sha256": "5c148f4687168c1e1e9de476435be50f2fd9f31b83f66f956d280033e2cfe814"
+    },
+    "liquidity-native-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-independent-review/README.md",
+      "bytes": 10339,
+      "sha256": "8f49f2a7609e1dc33e59ae25a71f8e67b8df70450bac06499fb7e3c66dbacb02"
+    },
+    "liquidity-native-history/verification-compact.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/verification-compact.json",
+      "bytes": 16175,
+      "sha256": "695151d5a56a9d6f19b0286011a66c5d537728b2161f27366a34294daed8e643"
+    },
+    "liquidity-native-history/after-final-summary.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/after-final-summary.json.gz",
+      "bytes": 7973,
+      "sha256": "a1c0ce9dc7d992307ee0d8efdf73290558d18b3215964bf83de1492844237d5a",
+      "expandedBytes": 263753,
+      "expandedSha256": "b92363d137956e84d2a4f4e46e950df67d60949f60c5c047bc9d6241b7a07578",
+      "matchesRetainedOriginal": true
+    },
+    "liquidity-native-history/after-final.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/after-final.log.gz",
+      "bytes": 6826,
+      "sha256": "59a620bb50c055bb7ba484ae1b67b0714c4fa187eb285dfb2d5cad5841ca0037",
+      "expandedBytes": 143181,
+      "expandedSha256": "d3826af31542f8ea92574ef01ce07be8675eea3f986aef0c87f4f77b38908b1d",
+      "matchesRetainedOriginal": true
+    },
+    "liquidity-native-history/edit-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/edit-source-identity.json",
+      "bytes": 2283,
+      "sha256": "2ae3fd4a94e9b6d1412f78e3fd2fa7838fb3e5e5f57e3b0279c5294632517308"
+    },
+    "liquidity-native-independent-review/native-history.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-independent-review/native-history.log",
+      "bytes": 2295,
+      "sha256": "5818633d536a73857f112f59ad1491d2ab4a48d33ccc7fe42d4d9e51b873fc43"
+    },
+    "liquidity-native-independent-review/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-independent-review/source-manifest.json",
+      "bytes": 2484,
+      "sha256": "7243762ba5c56c773d4abc2f84b2a398333197a598f852aa0fe7058f491ff535"
+    },
+    "calendar-civil-date/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-civil-date/README.md",
+      "bytes": 2890,
+      "sha256": "37952d8d555571cf56b8ef480a94cbb5b063e3461344d4064c23f6c623e73a7f"
+    },
+    "calendar-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-independent-review/README.md",
+      "bytes": 7976,
+      "sha256": "40e9bb4e662e7647462e0e54e5e97db816e14882446936d71f960c303f0ac591"
+    },
+    "calendar-civil-date/before.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-civil-date/before.json",
+      "bytes": 9959,
+      "sha256": "a8de7f78b22d6edd6a86d8007893abdcee1550dbf568eae62c3a5092c12620bb"
+    },
+    "calendar-civil-date/after.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-civil-date/after.json",
+      "bytes": 10012,
+      "sha256": "f240c4795d95bd53c04a465186f77c5866d30c3ea1988d15049f37c8edc1871d"
+    },
+    "calendar-civil-date/candidate-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-civil-date/candidate-source-identity.json",
+      "bytes": 314,
+      "sha256": "0dcc0381ed5b40992dd42930e0302ebd11a79d75bf335a1ce674730cd6b4d792"
+    },
+    "calendar-independent-review/calendar-timezones.log": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-independent-review/calendar-timezones.log",
+      "bytes": 11642,
+      "sha256": "5d60e170a3ab5261ccec10a8dbfe0f87f44ac164b4efebd3f8efcbcb91dcce23"
+    },
+    "calendar-independent-review/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/calendar-independent-review/source-manifest.json",
+      "bytes": 1401,
+      "sha256": "cfe79b3a74c530abf5245b6f192bea7e0931bc533729c903dec4c4b7ac5caf6d"
+    },
+    "strategy-entry-intent/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/README.md",
+      "bytes": 9897,
+      "sha256": "24be4582d7584f1ce4ba073605f2600a357b53c318819fc1b063304c952dc26f"
+    },
+    "limit-entry-independent-review/final-v5/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/README.md",
+      "bytes": 11165,
+      "sha256": "8a7ef3096989a3af0c4fe7c8b4c8a914677dc376735424cbf85690b681a1490d"
+    },
+    "strategy-entry-intent/candidate-verification-v5-result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v5-result.json",
+      "bytes": 65483,
+      "sha256": "8e89449c603b6f6047a25917669c5f4ca601e4ce7bb1a661415b47e49c58ac17"
+    },
+    "strategy-entry-intent/candidate-verification-v5.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-verification-v5.log.gz",
+      "bytes": 7971,
+      "sha256": "7502aea2fa4b48f2b7776b5aeee813ace614bfb7884ece8dead000cdf5ceac0b",
+      "expandedBytes": 79390,
+      "expandedSha256": "7bc27944c5cb0dee434fcdcdee2ce9bcf2f183c97696b04cb0a778400a4a74e4",
+      "matchesRetainedOriginal": true
+    },
+    "strategy-entry-intent/candidate-source-identity-v5.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/strategy-entry-intent/candidate-source-identity-v5.json",
+      "bytes": 1818,
+      "sha256": "8f04b23ede234ad75c250ef9895e5476cdba203256f1842c2b127d04bebae9d9"
+    },
+    "limit-entry-independent-review/final-v5/wind-down-caller-v5.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/wind-down-caller-v5.log.gz",
+      "bytes": 2933,
+      "sha256": "74624b44d88c2e10467ed242d98314e94095fb6174458524703bfcc59b5322bb",
+      "expandedBytes": 25699,
+      "expandedSha256": "0b37e6f68660d4eedf03b6a664ffa6383091ab1c20390e006af88331d0d9dd64",
+      "matchesRetainedOriginal": true
+    },
+    "limit-entry-independent-review/final-v5/review-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v5/review-source-identity.json",
+      "bytes": 5130,
+      "sha256": "9f105e734927c08978483e737e16de2407e8e53cfd5bddd1ff7bc431f8f00fda"
+    },
+    "limit-entry-independent-review/final-v3/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v3/README.md",
+      "bytes": 12347,
+      "sha256": "7199db01ca24d90c191d2dabbc1e9a232499727dd6e05fdaa2feb51e4d212b14"
+    },
+    "limit-entry-independent-review/final-v4/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/limit-entry-independent-review/final-v4/README.md",
+      "bytes": 13227,
+      "sha256": "2c592624f4dc147bf333f365dd6ac8426382a91d1f39a40f51091303e2991e7e"
+    },
+    "stop3-paper-verification/independent-limit-review/independent-review.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/independent-limit-review/independent-review.md",
+      "bytes": 12791,
+      "sha256": "c7496d4cfb9c5a59b21c7726a8d4e2dc223825894e12fba1b8f78b56726a3639"
+    },
+    "stop3-paper-verification/independent-limit-review/receipt-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/independent-limit-review/receipt-summary.json",
+      "bytes": 9939,
+      "sha256": "ff8a35541b0c7b42486d59cb7a6fce4b315886adef39fcc1d44f82769ba0a051"
+    },
+    "stop3-paper-verification/independent-limit-review/source-comparison.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/independent-limit-review/source-comparison.json",
+      "bytes": 6088,
+      "sha256": "7a02b02cea39c5dcf9795af6f8aeb857924c4589d3fa98889c02cafbc4ef4bfe"
+    },
+    "stop3-paper-verification/independent-limit-review/probe-attempt-1.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/independent-limit-review/probe-attempt-1.json.gz",
+      "bytes": 25818,
+      "sha256": "c0297a97db6d439bd95d98cb14667daf78deac2a1025a98c8ce1db57d9627262",
+      "expandedBytes": 240777,
+      "expandedSha256": "958afc0ab2363bebda7386ca6da761349d4cc24a353c8215143f05c2b5cc243c",
+      "matchesRetainedOriginal": true
+    },
+    "orb-native-window/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/README.md",
+      "bytes": 13918,
+      "sha256": "d58931f283ccf90790a6f50def67dc15d7ac0636ab7057e273a477398a5a4c96"
+    },
+    "startup-ownership/orb-native-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/README.md",
+      "bytes": 10568,
+      "sha256": "dedb46aede01f2708e6742c4be34651087ca44087d56985072317ff6d7e14896"
+    },
+    "orb-native-window/verification-compact.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/verification-compact.json",
+      "bytes": 22655,
+      "sha256": "1a7f1b31ce071afafe855483699ab3cc8196d56e123c29708cb6adc3fc4c2e93"
+    },
+    "orb-native-window/after-final-summary.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after-final-summary.json.gz",
+      "bytes": 5697,
+      "sha256": "fd63738860fa55048f6d8b13690890f34fb57f374e6a2d7cfcd55d6c97e51095",
+      "expandedBytes": 126927,
+      "expandedSha256": "0b445277e93b66cc86e567aa63e6bdb3ac560923cfd268c00443ebbe6c4f3270",
+      "matchesRetainedOriginal": true
+    },
+    "orb-native-window/after-final.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/after-final.log.gz",
+      "bytes": 5601,
+      "sha256": "f38b98ef33260ec719bc5774523b253b5ba4ee359de94128e12e4a7414261424",
+      "expandedBytes": 83664,
+      "expandedSha256": "1b68c04b4a0dfcad688ba743cd96f9d6fa752002cb1b9d7284420b01d8012dbc",
+      "matchesRetainedOriginal": true
+    },
+    "orb-native-window/delivery-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/delivery-source-identity.json",
+      "bytes": 841,
+      "sha256": "5c80479406828f75e0daa7fd427f52f8aeaa4d190666dcb8df54a90dc1235df8"
+    },
+    "startup-ownership/orb-native-independent-review/result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/result.json.gz",
+      "bytes": 5414,
+      "sha256": "6bf7260fe52a2e0a0efb0028e1803c98bc795329a6ee381e62c13fabbb9307c4",
+      "expandedBytes": 71439,
+      "expandedSha256": "fe4533d4f27cb171aab5a6f20637005bc45cd95b36f77ce4790097e9e01d36fb",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/orb-native-independent-review/probe.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/probe.log.gz",
+      "bytes": 5713,
+      "sha256": "72d6510b2478afeab122e25a10be9956a82603fe0cc782c27aac68d3016c4b28",
+      "expandedBytes": 45084,
+      "expandedSha256": "fc227bc6a198041aa10bdfcfd3f03066f194ce4531d74f728b9e05f07a50a35b",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/orb-native-independent-review/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/orb-native-independent-review/source-manifest.json",
+      "bytes": 4535,
+      "sha256": "5031ea55cebbab0f8db1682025d89f66a92c5b7c5420c457e9632084f0982c0b"
+    },
+    "startup-ownership/ema-reversal-input/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/README.md",
+      "bytes": 8687,
+      "sha256": "c4d1b7f92b1e26aeb4f90878d3d991431a880de0cec0eab7f2529451e3f8c592"
+    },
+    "ema-reversal-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/README.md",
+      "bytes": 11376,
+      "sha256": "c480d45c93f6a40ad0fe63f14afeb2ea8e7fd26507760d922d7bd04385765ae6"
+    },
+    "startup-ownership/ema-reversal-input/result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/result.json.gz",
+      "bytes": 6904,
+      "sha256": "4f6df6b9f53f874aa0c7fec90d0bd550938a0f05c6d6e46fe75cb478224116cf",
+      "expandedBytes": 50591,
+      "expandedSha256": "1b32b70328dd36a9d64c4a5903f6665db55b1b923f62833b82f112293aaef029",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/ema-reversal-input/PINNED-VERIFICATION.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/PINNED-VERIFICATION.md",
+      "bytes": 3309,
+      "sha256": "ffa9f1ebb923a08a0ace2159ea378f20285f1eab0604eff26cd6b5a21e20a2a4"
+    },
+    "startup-ownership/ema-reversal-input/pinned-result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-result.json.gz",
+      "bytes": 7001,
+      "sha256": "2a89a40a7fa65e86fb95b61b71e6f79dc47f69ec55e9027ee97b0279a9821bfd",
+      "expandedBytes": 50937,
+      "expandedSha256": "5b27d64fc5cb4d90eace9cab01135c6598a3fbaaaa431b5b21a396985f5daa43",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/ema-reversal-input/pinned-verification.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/pinned-verification.log.gz",
+      "bytes": 9138,
+      "sha256": "4a2ed9b68cd598542bda3522b2a863a39da88ca8b9c1d0e3891fee718a2e40f3",
+      "expandedBytes": 75161,
+      "expandedSha256": "36ce5fe9e761b5d3f8788b93a0191387508b412f95650d7cb9c5867b697c5f54",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/ema-reversal-input/delivery-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/ema-reversal-input/delivery-source-identity.json",
+      "bytes": 1200,
+      "sha256": "c5094bd1fe885ab29f0bc19bafa5685ef1380e921e6de4a10f9332fb68ab0243"
+    },
+    "ema-reversal-independent-review/review.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review.log.gz",
+      "bytes": 3235,
+      "sha256": "e4745c9a64b9088fb0bf68e933edf026f6d4a076cb433b64641d7ac4088f20bf",
+      "expandedBytes": 31987,
+      "expandedSha256": "ee247ac008a8cb37d88276dc87ebac26073fe0a91b0bbfaa6e1237b7dd33ecaf",
+      "matchesRetainedOriginal": true
+    },
+    "ema-reversal-independent-review/review-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/ema-reversal-independent-review/review-source-identity.json",
+      "bytes": 5873,
+      "sha256": "6b927b74980100366327d150188a6cbcb9e1920c49703089986b35338a18ae82"
+    },
+    "startup-ownership/regime-change-input/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/README.md",
+      "bytes": 13825,
+      "sha256": "252b0e8475f7aa277e6a5bc69fa0df13d8e34b761570d4c599c56f5e0cb2b45c"
+    },
+    "regime-input-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/README.md",
+      "bytes": 10465,
+      "sha256": "9d1e9525e22c4ed5dbb13e0c39a0c59ce87a3383b0f197dc5d52e968077fe8c8"
+    },
+    "startup-ownership/regime-change-input/after-result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/after-result.json.gz",
+      "bytes": 8306,
+      "sha256": "58c6499de6d127e507e742f6755aa14b083a0ba189e069da49427aa226ba0361",
+      "expandedBytes": 102338,
+      "expandedSha256": "92ad5229022bfa692eb1f879930fa0fbd415fc099972965085828a84a87fb040",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/regime-change-input/probe.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/probe.log.gz",
+      "bytes": 17593,
+      "sha256": "61399b2b7263250425c9000d237e573435d3c1c9f69e0f9250c9f2c801babeb0",
+      "expandedBytes": 167153,
+      "expandedSha256": "10c8aaf8e4103ef0cda7f38cc1217a1daf567b31892176e942781517f4339e09",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/regime-change-input/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/source-manifest.json",
+      "bytes": 22460,
+      "sha256": "4f8827cf20a32a8a2ba9ca325780422a555b226478883ee82a92c5c8cef6c3c7"
+    },
+    "startup-ownership/regime-change-input/delivery-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/delivery-source-identity.json",
+      "bytes": 1308,
+      "sha256": "23eafb72418ed9ce9c82dedafc0f74a63426c945a69073acf0fde35559a6c35f"
+    },
+    "regime-input-independent-review/compact-result.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/compact-result.json",
+      "bytes": 3944,
+      "sha256": "81427db5c9e569edd4a0e36aa96230b6e8d196293f97a0e21d5d1903cda71d7d"
+    },
+    "regime-input-independent-review/probe-result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/probe-result.json.gz",
+      "bytes": 4629,
+      "sha256": "ebef56289c7610b927f95aee7b71396673fb106f86f6fa46953b63f2d74b5a74",
+      "expandedBytes": 54867,
+      "expandedSha256": "292f91d0ee616b6a17175d6a51ef79101267295f5f9c6755b1113370126965d5",
+      "matchesRetainedOriginal": true
+    },
+    "regime-input-independent-review/probe.raw.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/probe.raw.log.gz",
+      "bytes": 4839,
+      "sha256": "80284de2538bcca430b176f7eff751c2114f441a188b7d88c5a26d6422b24254",
+      "expandedBytes": 36670,
+      "expandedSha256": "c44c12a783e0f4040bcc42b723f2004c198bf1faca625263b48f0f7ae6459c0d",
+      "matchesRetainedOriginal": true
+    },
+    "regime-input-independent-review/candidate-source.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/candidate-source.json",
+      "bytes": 1883,
+      "sha256": "6b97ccd8de7818c5d6ad77b39f64ed16d70399dd2bff522adc6c762d644ed235"
+    },
+    "smart-money-native-window/DELIVERY.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/DELIVERY.md",
+      "bytes": 3532,
+      "sha256": "6e1dcf6247cca15dbda87e9f0609e036e350b417946419f8e4c40ae68adcf251"
+    },
+    "sms-native-independent-review/config-handoff/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/README.md",
+      "bytes": 12467,
+      "sha256": "632a791f828694844ae021a962c737d9abc1bc50414f6e24c7c545db80836f87"
+    },
+    "smart-money-native-window/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/README.md",
+      "bytes": 11934,
+      "sha256": "d276836588143e16631e285d352ee3ed8256c8609d1b2de94e30cc5dc242cd16"
+    },
+    "smart-money-native-window/verification-compact.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/verification-compact.json",
+      "bytes": 18846,
+      "sha256": "f69813ea6e2170a0c1dccc057b31883a0fe9b6cc27f70619c32dab70ba409093"
+    },
+    "smart-money-native-window/after-summary.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/after-summary.json.gz",
+      "bytes": 6769,
+      "sha256": "4e59391591bb5905bca017644c321e7f806cc860edd0d3827621ed4d1af47cd1",
+      "expandedBytes": 133247,
+      "expandedSha256": "d6a75a6e25eeba88cbcebaab0a0d61ef808e9de221df952608f422bca4cf66c6",
+      "matchesRetainedOriginal": true
+    },
+    "smart-money-native-window/final-delivery-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/final-delivery-source-identity.json",
+      "bytes": 1592,
+      "sha256": "76b743728ff7e8af419a9383dfc447f4e282d0cb70072bbb3ac72d464502a6ad"
+    },
+    "sms-native-independent-review/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/README.md",
+      "bytes": 12601,
+      "sha256": "8f26d86035cbf72000b1d7e8ebe456efa212b8b27f846f4074182d77ab2b988c"
+    },
+    "sms-native-independent-review/review.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/review.log.gz",
+      "bytes": 4261,
+      "sha256": "26f775112ad1859e5ca72b91e3abeb63a0d3c6ad684a1e151e371d96afac8ab9",
+      "expandedBytes": 71272,
+      "expandedSha256": "66b0c52ef38cab9ee5704ba4c2bf8399df9de60202111ed6a9bf82b1eafc7b48",
+      "matchesRetainedOriginal": true
+    },
+    "sms-native-independent-review/review-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/review-source-identity.json",
+      "bytes": 5153,
+      "sha256": "e1d85fcc7f0fac7d3d2150d5e252d294889b7e7ada6283c2cf3ffc7574c087f4"
+    },
+    "startup-ownership/sms-window-config-state/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/README.md",
+      "bytes": 9496,
+      "sha256": "876034d0455f9387c35c2fec3d59125ec950c46971f01a89cf0be373896fbc6e"
+    },
+    "startup-ownership/sms-window-config-state/result.json.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/result.json.gz",
+      "bytes": 39258,
+      "sha256": "4a73f1b02ad4aab03a856d9277e1f7a396af6e4e6985907108955d6c116dc995",
+      "expandedBytes": 827962,
+      "expandedSha256": "7302eaf5bf495d076ba32580632d638e99a8891917a8a26788d849680232dd96",
+      "matchesRetainedOriginal": true
+    },
+    "startup-ownership/sms-window-config-state/verification-summary.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/verification-summary.json",
+      "bytes": 1329,
+      "sha256": "db96d337136a4fb5e883f2cf1dac22f37bff6c05529041961b888a2283024cc5"
+    },
+    "startup-ownership/sms-window-config-state/source-manifest.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/sms-window-config-state/source-manifest.json",
+      "bytes": 24655,
+      "sha256": "a3589ab8ecc077b36505588a5d7ff60ed3d82627659f7b033ec9250a2153a5d9"
+    },
+    "sms-native-independent-review/config-handoff/review.log.gz": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/review.log.gz",
+      "bytes": 1907,
+      "sha256": "15e3100b305a095f7da1a939f8efa5034a62a34c05aea3b8241f1ff6c57f835d",
+      "expandedBytes": 14973,
+      "expandedSha256": "20797b5f510a8c22a52c3f7abe823c043e8e00f6396d5470848ae58faaf278b2",
+      "matchesRetainedOriginal": true
+    },
+    "sms-native-independent-review/config-handoff/review-source-identity.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/sms-native-independent-review/config-handoff/review-source-identity.json",
+      "bytes": 5562,
+      "sha256": "458d7bfee1010a62bb7d40aeeec8aecb2097a89a05cdba251b2f96f8d9a91e6f"
+    },
+    "stop3-repair-batch/README.md": {
+      "path": "ogz-meta/inbox/codex/2026-12-16/stop3-repair-batch/README.md",
+      "bytes": 9075,
+      "sha256": "e33656f0b0a798a44f35723a69106f47f08d7a642d134c520726d6dba23d095b"
+    }
+  },
+  "parentRuntimeUpdate": {
+    "at": "2026-12-16T21:06:07Z",
+    "provenance": "Parent conversation update during inventory; final runtime receipt belongs to parent, not independently verified here.",
+    "reported": "Current source activated; saved stocks owner restored; Alpaca authenticated; native hydration and runner readiness reached; Router refused stale marks; separate max_hold monitor closes at old marks under independent verification; later crypto traffic, no new natural entry.",
+    "acceptance": "Partial startup observation only; no accepted stale-price close, complete handoff, natural entry or customer-visible verdict."
+  },
+  "inspectionLimits": [
+    "Reports/identity documents and selected structured result fields inspected; large raw logs hashed, not re-reviewed as a new adversarial investigation.",
+    "One unrestricted git status output was truncated by large inherited untracked inventory; subsequent exact tracked status used. Unrelated untracked piles not inventoried.",
+    "Oversized metadata output was recovered with field-specific reads; this inventory does not claim to reread every historical raw assertion.",
+    "No helpers, trading imports, providers, PM2, state/config mutations, source edits, staging, commit, push or delegation."
+  ],
+  "parentDocumentationCorrection": {
+    "file": "recovery-rehearsal/README.md",
+    "reason": "Independent documentation review corrected the dated 20:56:47 account link to the retained initial receipt; actual observation, procedure and behavior evidence unchanged.",
+    "priorSha256": "60bccaaf564da842a0af8ddd60c7413fb72a6303be6163970a09f598cf66104a",
+    "currentSha256": "60886a4b03d817ed96d6359ac9df2f0795314d4a87d182c8e4e193f51cc84637"
+  }
+}

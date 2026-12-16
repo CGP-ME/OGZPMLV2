@@ -1,0 +1,869 @@
+{
+  "reviewedAtUtc": "2026-12-16T21:13:19.156026+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "ee43d4fbbe0e31024996a1b928816b2ab5ac578a",
+  "verdict": "Confirmed stale execution-price evidence in the two simulated exit-only closes. SessionRouter refusal was bypassed by a separate consumer lacking freshness eligibility.",
+  "source": {
+    "core/SessionRouter.js": {
+      "working_sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+      "head_sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff",
+      "matches_before_activation_receipt": true
+    },
+    "core/TradingLoop.js": {
+      "working_sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "head_sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "matches_before_activation_receipt": true
+    },
+    "core/ExitContractManager.js": {
+      "working_sha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+      "head_sha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+      "matches_before_activation_receipt": true
+    },
+    "core/exit/MaxHoldChecker.js": {
+      "working_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "head_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "matches_before_activation_receipt": true
+    },
+    "core/OrderExecutor.js": {
+      "working_sha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "head_sha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd",
+      "working_equals_HEAD": false,
+      "before_activation_receipt_sha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "matches_before_activation_receipt": true
+    },
+    "core/StateManager.js": {
+      "working_sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "head_sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+      "working_equals_HEAD": false,
+      "before_activation_receipt_sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "matches_before_activation_receipt": true
+    },
+    "run-empire-v2.js": {
+      "working_sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "head_sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "matches_before_activation_receipt": true
+    },
+    "config/settings.json": {
+      "working_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "head_sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+      "working_equals_HEAD": false,
+      "before_activation_receipt_sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "matches_before_activation_receipt": true
+    },
+    "config/internals.json": {
+      "working_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "head_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "working_equals_HEAD": true,
+      "before_activation_receipt_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "matches_before_activation_receipt": true
+    },
+    "foundation/ConfigLoader.js": {
+      "working_sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "head_sha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+      "working_equals_HEAD": false,
+      "before_activation_receipt_sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "matches_before_activation_receipt": true
+    }
+  },
+  "summary": [
+    {
+      "symbol": "NVDA",
+      "price_event_time_ms": 1797454800000,
+      "price_event_time_utc": "2026-12-16T21:00:00+00:00",
+      "order_execute_time_ms": 1797455221270,
+      "price_age_ms_at_order_execute": 421270,
+      "configured_max_age_ms": 120000,
+      "input_price": 123.06,
+      "simulated_fill_price": 123.12152999999999,
+      "configured_slippage": 0.0005,
+      "newer_last_price_influence_between_router_refusal_and_execution": []
+    },
+    {
+      "symbol": "RIOT",
+      "price_event_time_ms": 1797454800000,
+      "price_event_time_utc": "2026-12-16T21:00:00+00:00",
+      "order_execute_time_ms": 1797455223503,
+      "price_age_ms_at_order_execute": 423503,
+      "configured_max_age_ms": 120000,
+      "input_price": 16.735,
+      "simulated_fill_price": 16.7266325,
+      "configured_slippage": 0.0005,
+      "newer_last_price_influence_between_router_refusal_and_execution": []
+    }
+  ],
+  "dashboard_input": {
+    "relative_path": "private/activation-dashboard.jsonl",
+    "captured_bytes": 75745011,
+    "captured_sha256": "41a7c2fd84ea9170c13e0a1d5e80775a002675fc7259764cac0fc98bbe222097",
+    "selection": "Top-level symbol NVDA/RIOT; receivedAt from 21:06:15Z inclusive to21:07:10Z exclusive; five explicitly listed event types; account/order identifiers and unrelated state omitted.",
+    "selected_events": [
+      {
+        "line": 14595,
+        "raw_line_sha256": "574c67e7457c4cfc108b8728fa3c7ee642a286411cfbc268d7c9d462cfb9eaa8",
+        "receivedAt": "2026-12-16T21:06:21.832Z",
+        "timestamp": 1797455181831,
+        "timestampUtc": "2026-12-16T21:06:21.831000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "15m",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "15m",
+          "close": 123.06,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 23489,
+        "raw_line_sha256": "2b88f72b35d6a2e8d1e7615c4ea78e5f2a4006749dcd19892c6fd268b615dcaf",
+        "receivedAt": "2026-12-16T21:06:22.857Z",
+        "timestamp": 1797455182853,
+        "timestampUtc": "2026-12-16T21:06:22.853000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1m",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "1m",
+          "close": 123.06,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 25471,
+        "raw_line_sha256": "993703bb1c5c90a08e4747ad75f38ed036bd267f0a6a9e72ed6c948dafee2645",
+        "receivedAt": "2026-12-16T21:06:23.351Z",
+        "timestamp": 1797455183340,
+        "timestampUtc": "2026-12-16T21:06:23.340000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "5m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "5m",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "5m",
+          "close": 123.06,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 26013,
+        "raw_line_sha256": "55077305d45769bdebd72e7771aab8f385b478526087dc21c28be24d0c68da96",
+        "receivedAt": "2026-12-16T21:06:23.739Z",
+        "timestamp": 1797455183728,
+        "timestampUtc": "2026-12-16T21:06:23.728000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "30m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "30m",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "30m",
+          "close": 123.06,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 26517,
+        "raw_line_sha256": "f9c51e9ba79700cbc65fb05fff1f3c85c6195e87717f2ab6ab7c70dbad762f19",
+        "receivedAt": "2026-12-16T21:06:24.101Z",
+        "timestamp": 1797455184100,
+        "timestampUtc": "2026-12-16T21:06:24.100000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "1h",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1h",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "1h",
+          "close": 123.06,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 27021,
+        "raw_line_sha256": "7fb7294f50d845e954a0463ef6b1b2a92d193e6e936fce1efd3269f0513076cb",
+        "receivedAt": "2026-12-16T21:06:24.499Z",
+        "timestamp": 1797455184493,
+        "timestampUtc": "2026-12-16T21:06:24.493000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "4h",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "4h",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "4h",
+          "close": 123.06,
+          "eventTime": 1797451200000,
+          "candleEndTime": 1797465600000,
+          "markUpdated": false,
+          "markAttempted": true,
+          "influence": "mark_rejected"
+        }
+      },
+      {
+        "line": 27525,
+        "raw_line_sha256": "068e8414f8a0e68533e1aeefbe96f68d251cccdf5b60720952d0ab3878c43d10",
+        "receivedAt": "2026-12-16T21:06:24.993Z",
+        "timestamp": 1797455184993,
+        "timestampUtc": "2026-12-16T21:06:24.993000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "NVDA",
+        "traceId": null,
+        "timeframe": "1d",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1d",
+          "source": "boot_rest_hydration",
+          "symbol": "NVDA",
+          "sourceTimeframe": "1d",
+          "close": 119.22,
+          "eventTime": 1797397200000,
+          "candleEndTime": 1797483600000,
+          "markUpdated": false,
+          "markAttempted": true,
+          "influence": "mark_rejected"
+        }
+      },
+      {
+        "line": 55878,
+        "raw_line_sha256": "647047886067d963914336153261b0cd9e40cb7b55cb030007f6fc0eeabacc84",
+        "receivedAt": "2026-12-16T21:06:37.212Z",
+        "timestamp": 1797455197207,
+        "timestampUtc": "2026-12-16T21:06:37.207000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "15m",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "15m",
+          "close": 16.735,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 64772,
+        "raw_line_sha256": "027d366fc71db2550eac76295dc7c0a80f0bb04955924897b122bc35aae1d169",
+        "receivedAt": "2026-12-16T21:06:38.226Z",
+        "timestamp": 1797455198188,
+        "timestampUtc": "2026-12-16T21:06:38.188000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1m",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "1m",
+          "close": 16.735,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 66754,
+        "raw_line_sha256": "ee6e178638044c74af239d381d423c9cc8a5635b7a31e089c485668bc7f5ee4e",
+        "receivedAt": "2026-12-16T21:06:38.759Z",
+        "timestamp": 1797455198710,
+        "timestampUtc": "2026-12-16T21:06:38.710000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "5m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "5m",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "5m",
+          "close": 16.735,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 67296,
+        "raw_line_sha256": "8b0213e02f222f8cafe5590b8a8dc11228548733222a8fed1fd4a72c681f6b2d",
+        "receivedAt": "2026-12-16T21:06:39.088Z",
+        "timestamp": 1797455199087,
+        "timestampUtc": "2026-12-16T21:06:39.087000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "30m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "30m",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "30m",
+          "close": 16.735,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 67800,
+        "raw_line_sha256": "ad1cc6a1fd029a1d5ac3fa8b7b26c59816132eba61f54ded237397c633bb681b",
+        "receivedAt": "2026-12-16T21:06:39.490Z",
+        "timestamp": 1797455199485,
+        "timestampUtc": "2026-12-16T21:06:39.485000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "1h",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1h",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "1h",
+          "close": 16.735,
+          "eventTime": 1797454800000,
+          "candleEndTime": 1797454800000,
+          "markUpdated": true,
+          "markAttempted": true,
+          "influence": "mark_updated"
+        }
+      },
+      {
+        "line": 68304,
+        "raw_line_sha256": "cdf159289328a632548c7ead963bd51bcf61336b15eec92192adeb42d12bf9e0",
+        "receivedAt": "2026-12-16T21:06:39.891Z",
+        "timestamp": 1797455199884,
+        "timestampUtc": "2026-12-16T21:06:39.884000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "4h",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "4h",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "4h",
+          "close": 16.63,
+          "eventTime": 1797451200000,
+          "candleEndTime": 1797465600000,
+          "markUpdated": false,
+          "markAttempted": true,
+          "influence": "mark_rejected"
+        }
+      },
+      {
+        "line": 68808,
+        "raw_line_sha256": "6d585904989bbf4d75d54ec9a81a586cceeeba8f87fc80a1da08495bcb293f81",
+        "receivedAt": "2026-12-16T21:06:40.434Z",
+        "timestamp": 1797455200434,
+        "timestampUtc": "2026-12-16T21:06:40.434000+00:00",
+        "event": "LAST_PRICE_INFLUENCE",
+        "symbol": "RIOT",
+        "traceId": null,
+        "timeframe": "1d",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "1d",
+          "source": "boot_rest_hydration",
+          "symbol": "RIOT",
+          "sourceTimeframe": "1d",
+          "close": 16.28,
+          "eventTime": 1797397200000,
+          "candleEndTime": 1797483600000,
+          "markUpdated": false,
+          "markAttempted": true,
+          "influence": "mark_rejected"
+        }
+      },
+      {
+        "line": 68814,
+        "raw_line_sha256": "fe17c0831771628052804b402fc93da0d8390fa32547d09b496fc761a30eaf94",
+        "receivedAt": "2026-12-16T21:06:40.794Z",
+        "timestamp": 1797455200793,
+        "timestampUtc": "2026-12-16T21:06:40.793000+00:00",
+        "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+        "symbol": "NVDA",
+        "traceId": "session_router_1797455200792_ody5p6",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "closed": false,
+          "symbol": "NVDA",
+          "reason": "current_exit_price_unavailable",
+          "executionAttempted": false,
+          "currentPriceRequired": true,
+          "exitPriceEvidence": {
+            "price": 123.06,
+            "eventTimeMs": 1797454800000,
+            "ageMs": 400792,
+            "current": false
+          },
+          "timeframe": "15m"
+        }
+      },
+      {
+        "line": 68815,
+        "raw_line_sha256": "c686da8ada31aa87bc2b0f856569db22b70f0b26f1b398a8ac87e7e8bf39994d",
+        "receivedAt": "2026-12-16T21:06:40.794Z",
+        "timestamp": 1797455200793,
+        "timestampUtc": "2026-12-16T21:06:40.793000+00:00",
+        "event": "SESSION_SOURCE_EXIT_PRICE_UNAVAILABLE",
+        "symbol": "RIOT",
+        "traceId": "session_router_1797455200793_twqfga",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "closed": false,
+          "symbol": "RIOT",
+          "reason": "current_exit_price_unavailable",
+          "executionAttempted": false,
+          "currentPriceRequired": true,
+          "exitPriceEvidence": {
+            "price": 16.735,
+            "eventTimeMs": 1797454800000,
+            "ageMs": 400793,
+            "current": false
+          },
+          "timeframe": "15m"
+        }
+      },
+      {
+        "line": 68818,
+        "raw_line_sha256": "8f3407f0fdaeb313405b15d4785560a5431a5dfdea06b0f4af4553d3eaf8cbe0",
+        "receivedAt": "2026-12-16T21:07:01.248Z",
+        "timestamp": 1797455221246,
+        "timestampUtc": "2026-12-16T21:07:01.246000+00:00",
+        "event": "EXIT_ONLY_START",
+        "symbol": "NVDA",
+        "traceId": "trace_1797455221246_wt0ysr",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "symbol": "NVDA",
+          "timeframe": "15m"
+        }
+      },
+      {
+        "line": 68820,
+        "raw_line_sha256": "d59e5d3a3c40e3df19e8cd0f145059a4d7957da7aa219a80889685aeafa3021a",
+        "receivedAt": "2026-12-16T21:07:01.272Z",
+        "timestamp": 1797455221270,
+        "timestampUtc": "2026-12-16T21:07:01.270000+00:00",
+        "event": "ORDER_EXECUTE_START",
+        "symbol": "NVDA",
+        "traceId": "trace_1797455221246_wt0ysr",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "15m",
+          "symbol": "NVDA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "price": 123.06
+        }
+      },
+      {
+        "line": 68823,
+        "raw_line_sha256": "a7845e2b929057750c90d99357d09c125544cf1baf992ed6ad2d1211bafecb1d",
+        "receivedAt": "2026-12-16T21:07:03.464Z",
+        "timestamp": 1797455223463,
+        "timestampUtc": "2026-12-16T21:07:03.463000+00:00",
+        "event": "STATE_MUTATION",
+        "symbol": "NVDA",
+        "traceId": "trace_1797455221246_wt0ysr",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "15m",
+          "symbol": "NVDA",
+          "action": "COVER",
+          "positionEffect": "close_short",
+          "success": true,
+          "operation": "applyFill",
+          "price": 123.12152999999999,
+          "exitReason": "max_hold_winner",
+          "closed": true,
+          "remainingOrderQuantity": 0
+        }
+      },
+      {
+        "line": 68824,
+        "raw_line_sha256": "72c2421170974d33c2a63b2da3a3b68e383b664a1fd5f5a33c2d01b1018bb109",
+        "receivedAt": "2026-12-16T21:07:03.499Z",
+        "timestamp": 1797455223497,
+        "timestampUtc": "2026-12-16T21:07:03.497000+00:00",
+        "event": "EXIT_ONLY_START",
+        "symbol": "RIOT",
+        "traceId": "trace_1797455223496_qg6gwi",
+        "timeframe": "15m",
+        "executionMode": "paper",
+        "fields": {
+          "symbol": "RIOT",
+          "timeframe": "15m"
+        }
+      },
+      {
+        "line": 68826,
+        "raw_line_sha256": "6643e2dafb78d1f9a27a9d3ea9e924e2b03f2b6824bcb52555320150ce025817",
+        "receivedAt": "2026-12-16T21:07:03.504Z",
+        "timestamp": 1797455223503,
+        "timestampUtc": "2026-12-16T21:07:03.503000+00:00",
+        "event": "ORDER_EXECUTE_START",
+        "symbol": "RIOT",
+        "traceId": "trace_1797455223496_qg6gwi",
+        "timeframe": "5m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "5m",
+          "symbol": "RIOT",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "price": 16.735
+        }
+      },
+      {
+        "line": 68829,
+        "raw_line_sha256": "c3ec87aad46a9c9531dde061002bda796b5709732f0de38cd51fdd604ddf3328",
+        "receivedAt": "2026-12-16T21:07:05.361Z",
+        "timestamp": 1797455225360,
+        "timestampUtc": "2026-12-16T21:07:05.360000+00:00",
+        "event": "STATE_MUTATION",
+        "symbol": "RIOT",
+        "traceId": "trace_1797455223496_qg6gwi",
+        "timeframe": "5m",
+        "executionMode": "paper",
+        "fields": {
+          "timeframe": "5m",
+          "symbol": "RIOT",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "success": true,
+          "operation": "applyFill",
+          "price": 16.7266325,
+          "exitReason": "max_hold_winner",
+          "closed": true,
+          "remainingOrderQuantity": 0
+        }
+      }
+    ]
+  },
+  "captured_logs": {
+    "activation-stdout.log": {
+      "input_sha256": "7bca08996c1f2a885ca046012e2434d2c6e85c9203320403e21f2c88b099b389",
+      "input_bytes": 228443,
+      "selected_lines": [
+        {
+          "line": 438,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=15m candles=576 latest=2026-12-16T21:00:00.000Z close=123.06",
+          "raw_line_sha256": "6f8f940979027aa8c0c2aed7395ffad817fafaaea4a3531dd43941d77119a38c"
+        },
+        {
+          "line": 440,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=1m candles=8640 latest=2026-12-16T21:00:00.000Z close=123.06",
+          "raw_line_sha256": "fbb04d280761585bf55454f8139ea784b5ce98cc3bd560e9ecb2c87a744a5913"
+        },
+        {
+          "line": 442,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=5m candles=1728 latest=2026-12-16T21:00:00.000Z close=123.06",
+          "raw_line_sha256": "b291eed9690897834a94a1581f09befc6f21c773ca9a98ce410cb30c92255a38"
+        },
+        {
+          "line": 444,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=30m candles=288 latest=2026-12-16T21:00:00.000Z close=123.06",
+          "raw_line_sha256": "6749cebf6a81601d5cc46699d69c0d6e5b5d4213c264f223580f510fa4f5e3aa"
+        },
+        {
+          "line": 446,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=1h candles=250 latest=2026-12-16T21:00:00.000Z close=123.06",
+          "raw_line_sha256": "e0babb30dcc72bf1728733c713717fe2f1486fd46329a5383346ab5508c786f2"
+        },
+        {
+          "line": 448,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=4h candles=250 latest=2026-12-17T00:00:00.000Z close=123.06",
+          "raw_line_sha256": "578158171b88654a1c38909f5ce13b4b4f9719dabf4107333d643b63e6410a80"
+        },
+        {
+          "line": 450,
+          "text": "[BOOT][REST-HYDRATE] symbol=NVDA timeframe=1d candles=250 latest=2026-12-17T05:00:00.000Z close=123.06",
+          "raw_line_sha256": "71dde35365da9cf378ae7d156ff1d24e6cbc59e7c7de47915bff0e9ba9503913"
+        },
+        {
+          "line": 480,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=15m candles=576 latest=2026-12-16T21:00:00.000Z close=16.735",
+          "raw_line_sha256": "603f76c771d5e258ea0eb9ae0d881c437bcaa1cfb25b051ad359b26a9b5f1778"
+        },
+        {
+          "line": 482,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=1m candles=8640 latest=2026-12-16T21:00:00.000Z close=16.735",
+          "raw_line_sha256": "6fafbffb5250b485833aa12129d51c077ebecc9e59b53198046b86daafb9ef0d"
+        },
+        {
+          "line": 484,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=5m candles=1728 latest=2026-12-16T21:00:00.000Z close=16.735",
+          "raw_line_sha256": "0a912f00ce243244da700f5923248f023f4e6fe69c202f518e57651a71f85aa5"
+        },
+        {
+          "line": 486,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=30m candles=288 latest=2026-12-16T21:00:00.000Z close=16.735",
+          "raw_line_sha256": "32fa9d79cdc8d543b71fed100703e4d9542d6cf9c0f199036ce666b3b12acf07"
+        },
+        {
+          "line": 488,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=1h candles=250 latest=2026-12-16T21:00:00.000Z close=16.735",
+          "raw_line_sha256": "9edadd11180fa6364b1400a1fb7bd8eec1f757ad75e2a052ff4bfdb030565b07"
+        },
+        {
+          "line": 490,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=4h candles=250 latest=2026-12-17T00:00:00.000Z close=16.735",
+          "raw_line_sha256": "5c4b6e449ecef2b80a4f421680bba8b4698a55993a821b07a44b21828a41e135"
+        },
+        {
+          "line": 492,
+          "text": "[BOOT][REST-HYDRATE] symbol=RIOT timeframe=1d candles=250 latest=2026-12-17T05:00:00.000Z close=16.735",
+          "raw_line_sha256": "d8cb16fcdc30c0f653a9deb12ee50081f9e076ea8f70eb31ab31a71209500547"
+        },
+        {
+          "line": 578,
+          "text": "COVER SIGNAL @ $123.06 | Confidence: 80.0%",
+          "raw_line_sha256": "13ecf9922835a7038c1a26db3e343a405abccffab3e2528e576a74456545209a"
+        },
+        {
+          "line": 582,
+          "text": "PAPER MODE: Simulating order (no real execution)",
+          "raw_line_sha256": "a9c7a490b707d368667194193768f7d3f1b6bb4fbb9c1119bafa8119d001e754"
+        },
+        {
+          "line": 612,
+          "text": "SELL SIGNAL @ $16.73 | Confidence: 80.0%",
+          "raw_line_sha256": "6c54be9508f0246fbdc8b2e7199e8d261099a94cb66da6e55422909efcdf43aa"
+        },
+        {
+          "line": 616,
+          "text": "PAPER MODE: Simulating order (no real execution)",
+          "raw_line_sha256": "a9c7a490b707d368667194193768f7d3f1b6bb4fbb9c1119bafa8119d001e754"
+        }
+      ],
+      "limit": "Captured output logs have no per-line UTC timestamp; dashboard trace supplies event timing.",
+      "input_line_count": 1467,
+      "line_hash_convention": "SHA256 of line bytes excluding newline"
+    },
+    "activation-stderr.log": {
+      "input_sha256": "e9977ac793c14e3b2eca2efe45c4e8c48a235008e41a9545be541315fee72cdb",
+      "input_bytes": 2395,
+      "selected_lines": [
+        {
+          "line": 12,
+          "text": "[SessionRouter] NVDA exit remains unclosed: current_exit_price_unavailable",
+          "raw_line_sha256": "ff71725c7e3c2501977d7cff5152d097d5a41d0b58babcf60d14f225383a59c8"
+        },
+        {
+          "line": 13,
+          "text": "[SessionRouter] RIOT exit remains unclosed: current_exit_price_unavailable",
+          "raw_line_sha256": "b4e7ecea619efd94e8bacdd2f3427107a2a9ddfde94d44dd5805153c0176a844"
+        }
+      ],
+      "limit": "Captured output logs have no per-line UTC timestamp; dashboard trace supplies event timing.",
+      "input_line_count": 14,
+      "line_hash_convention": "SHA256 of line bytes excluding newline"
+    }
+  },
+  "actual_state_read": {
+    "path": "data/state-paper.json",
+    "sha256": "b21700eaaba621a73b501fd46bf42cdb5f72aefe0914659a65b53012231f9290",
+    "bytes": 1819749,
+    "lastPrices": {
+      "NVDA": 123.06,
+      "RIOT": 16.735
+    },
+    "lastPriceTimes": {
+      "NVDA": 1797454800000,
+      "RIOT": 1797454800000
+    },
+    "selected_active_trade_count": 0,
+    "selected_closed_records": [
+      {
+        "symbol": "NVDA",
+        "outcomeStatus": "complete",
+        "direction": "short",
+        "positionEffect": "close_short",
+        "exitPrice": 123.12152999999999,
+        "closedAt": 1797455221354,
+        "exitReason": "max_hold",
+        "lifecycleState": "full_fill",
+        "executionMode": "paper",
+        "simulated": true,
+        "closedAtUtc": "2026-12-16T21:07:01.354000+00:00",
+        "tradeIdSha256": "98a59986d610062f3b8c717c55117e276cde619d77156ac72c370aedf844ba05"
+      },
+      {
+        "symbol": "RIOT",
+        "outcomeStatus": "complete",
+        "direction": "long",
+        "positionEffect": "close_long",
+        "exitPrice": 16.7266325,
+        "closedAt": 1797455223575,
+        "exitReason": "max_hold",
+        "lifecycleState": "full_fill",
+        "executionMode": "paper",
+        "simulated": true,
+        "closedAtUtc": "2026-12-16T21:07:03.575000+00:00",
+        "tradeIdSha256": "b0f24812367b5e91d6a0ec4a68fce7c8a2cbe95bdec12316bf239fb4c8a8bd11"
+      }
+    ]
+  },
+  "runtime_mutations_by_reviewer": false,
+  "helper_runs": 0,
+  "private_evidence_boundary": "Only sanitized excerpts and hashes are retained here; raw private source files remain in the parent-owned private directory. The real state file was read, never changed.",
+  "prior_activation_lineage": {
+    "head": "541b7f95b05436471446c89f89c2ada4a12630fc",
+    "identity_source": "ogz-meta/inbox/codex/2026-12-15/logging-paper-activation/before.json",
+    "source_manifest_sha256": "e6d3af035eb36128d64a40c9a12e573f608c3827a11fe46213192dd543459364",
+    "files": {
+      "core/TradingLoop.js": {
+        "prior_committed_sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+        "prior_activation_manifest_sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2",
+        "prior_activation_manifest_matches_commit": true
+      },
+      "core/SessionRouter.js": {
+        "prior_committed_sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+        "prior_activation_manifest_sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+        "prior_activation_manifest_matches_commit": true
+      },
+      "core/OrderExecutor.js": {
+        "prior_committed_sha256": "7b6ed0f39552b1c3d6f25039980d4c7022728dba06e2fb0836eef1c65e85cb16",
+        "prior_activation_manifest_sha256": "20a6206ae7a9cd1da652fb12e232e627413bff045fea1f4a547b8f47f246cdec",
+        "prior_activation_manifest_matches_commit": false
+      },
+      "core/StateManager.js": {
+        "prior_committed_sha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a",
+        "prior_activation_manifest_sha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+        "prior_activation_manifest_matches_commit": false
+      },
+      "run-empire-v2.js": {
+        "prior_committed_sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+        "prior_activation_manifest_sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970",
+        "prior_activation_manifest_matches_commit": true
+      },
+      "core/ExitContractManager.js": {
+        "prior_committed_sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "prior_activation_manifest_sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "prior_activation_manifest_matches_commit": true
+      },
+      "core/exit/MaxHoldChecker.js": {
+        "prior_committed_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+        "prior_activation_manifest_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+        "prior_activation_manifest_matches_commit": true
+      },
+      "config/internals.json": {
+        "prior_committed_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+        "prior_activation_manifest_sha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+        "prior_activation_manifest_matches_commit": true
+      }
+    },
+    "source_observations": [
+      {
+        "path": "core/TradingLoop.js",
+        "lines": "1093-1145,1184-1244",
+        "observation": "Prior source already preferred positive state last price, read its event time, checked only finite/positive price, and supplied execution event time only for backtests. The paper exit-only caller already lacked freshness eligibility."
+      },
+      {
+        "path": "run-empire-v2.js",
+        "lines": "2565-2591,2624-2628",
+        "observation": "Prior runner already called TradingLoop.checkExitsOnly from the independent exit monitor."
+      },
+      {
+        "path": "core/SessionRouter.js",
+        "lines": "154-163,184-206",
+        "observation": "Prior source accepted a positive reference without event-time freshness eligibility. Current source-close refusal does not cover the existing exit-only route."
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "lines": "3816-3847",
+        "observation": "Prior committed source already simulated market fills from supplied price plus slippage. Its prior activated working hash differed from the commit; this is committed-source comparison only."
+      }
+    ],
+    "conclusion": "The unguarded TradingLoop exit-only price consumer predates the repair batch. No reversal is established.",
+    "limits": "No prior runtime event or review conclusion was assumed. Prior OrderExecutor and StateManager working hashes differed from the prior commit."
+  },
+  "capture_refreshes": [
+    {
+      "path": "activation-stdout.log",
+      "previous_sha256": "473ec1fa079b82f41368c1cf5eedd3ac0938652de10bd24df75b609f83cab25f",
+      "previous_bytes": 177232,
+      "refreshed_sha256": "7bca08996c1f2a885ca046012e2434d2c6e85c9203320403e21f2c88b099b389",
+      "refreshed_bytes": 228443,
+      "previous_snapshot_is_exact_prefix": true,
+      "selected_lines_unchanged": true
+    }
+  ],
+  "final_checked_at_utc": "2026-12-16T21:20:37.743234+00:00",
+  "final_source_and_selected_evidence_unchanged": true
+}

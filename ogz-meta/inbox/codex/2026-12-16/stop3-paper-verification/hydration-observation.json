@@ -1,0 +1,352 @@
+[
+  {
+    "atMs": 1797455200763,
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "pairs": [
+      {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 8640,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 1728,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797483600000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 8640,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 1728,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "NVDA",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797483600000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 8640,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 1728,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "COIN",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797483600000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 8640,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 1728,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "MARA",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797483600000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 8640,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 1728,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797454800000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "RIOT",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797483600000
+      }
+    ]
+  },
+  {
+    "atMs": 1797455246998,
+    "broker": "kraken",
+    "assetClass": "crypto",
+    "pairs": [
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "15m",
+        "requestedCandles": 576,
+        "candles": 576,
+        "historyComplete": true,
+        "latestEndTime": 1797455700000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "requestedCandles": 8640,
+        "candles": 721,
+        "historyComplete": false,
+        "latestEndTime": 1797455280000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "5m",
+        "requestedCandles": 1728,
+        "candles": 721,
+        "historyComplete": false,
+        "latestEndTime": 1797455400000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "30m",
+        "requestedCandles": 288,
+        "candles": 288,
+        "historyComplete": true,
+        "latestEndTime": 1797456600000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797458400000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "4h",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1d",
+        "requestedCandles": 250,
+        "candles": 250,
+        "historyComplete": true,
+        "latestEndTime": 1797465600000
+      }
+    ]
+  }
+]
