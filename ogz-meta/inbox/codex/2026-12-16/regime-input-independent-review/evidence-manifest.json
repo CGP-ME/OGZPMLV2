@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-16",
+  "candidateTree": "9bf6668d386c1fb5ee9c39b11b0311a1961f7911",
+  "baseTree": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 10465,
+      "sha256": "9d1e9525e22c4ed5dbb13e0c39a0c59ce87a3383b0f197dc5d52e968077fe8c8"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1040,
+      "sha256": "9b1e67102c08bf4b6abc9fb2617d58d42033dba19dfb572a253aca33eb8174b8"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2940,
+      "sha256": "88a3ed1215a3cca87fac66c13b13416e6ac6210f1648aeb944cb9987dc1f660a"
+    },
+    {
+      "path": "candidate-source.json",
+      "bytes": 1883,
+      "sha256": "6b97ccd8de7818c5d6ad77b39f64ed16d70399dd2bff522adc6c762d644ed235"
+    },
+    {
+      "path": "candidate.diff",
+      "bytes": 17818,
+      "sha256": "9217d78810f8fdabd3b6f7110dfc6c2af8addd0a1f0ffc0be9f3e14dea979675"
+    },
+    {
+      "path": "fixtures/probe.cjs",
+      "bytes": 11532,
+      "sha256": "0cc32084053616799396b1503921e1b32ff854c2f785d53ea8c933178aced89f"
+    },
+    {
+      "path": "attempt-1-source-identity.json",
+      "bytes": 74567,
+      "sha256": "08b05e4d2dda8ce20987973d721db76644aebc7ed29b966b11fb686c84842812"
+    },
+    {
+      "path": "attempt-1-probe-run.json",
+      "bytes": 159,
+      "sha256": "ce47b71e75b670bffe84ab463f0ff3273d964d3b77833fc18c1473113f7ade14"
+    },
+    {
+      "path": "attempt-1-probe.raw.log.gz",
+      "bytes": 861,
+      "sha256": "68fcb00424974954687ff8d915c0a2855f7b80e015a2560023652728e3a0c17c"
+    },
+    {
+      "path": "source-identity.json",
+      "bytes": 74567,
+      "sha256": "b54b48b7be1cc284e97aa51cd7adadb5e51d9a03618eddc397f9944bcc088098"
+    },
+    {
+      "path": "probe-run.json",
+      "bytes": 159,
+      "sha256": "c8fca8178f13df34ecfc6ed984f464bde0bb5c50da6e5f794febf876c7cfe091"
+    },
+    {
+      "path": "probe.raw.log.gz",
+      "bytes": 4839,
+      "sha256": "80284de2538bcca430b176f7eff751c2114f441a188b7d88c5a26d6422b24254"
+    },
+    {
+      "path": "probe-result.json.gz",
+      "bytes": 4629,
+      "sha256": "ebef56289c7610b927f95aee7b71396673fb106f86f6fa46953b63f2d74b5a74"
+    },
+    {
+      "path": "compact-result.json",
+      "bytes": 3944,
+      "sha256": "81427db5c9e569edd4a0e36aa96230b6e8d196293f97a0e21d5d1903cda71d7d"
+    }
+  ],
+  "manifestIncludedSeparately": "evidence-manifest.json",
+  "localOnlyUncompressedOriginals": [
+    "attempt-1-probe.raw.log",
+    "probe.raw.log",
+    "probe-result.json"
+  ]
+}

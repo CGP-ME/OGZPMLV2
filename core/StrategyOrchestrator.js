@@ -2850,6 +2850,9 @@ class StrategyOrchestrator {
       { ...signalOverrides, confidence: publicWinnerConfidence },
       { volatility: volPct, timeframe: winnerTimeframe }
     );
+    if (exitContract.invalidationConditions.includes('regime_change') && regime?.input) {
+      exitContract.regimeChange = structuredClone(regime.input);
+    }
     // ─── Step 8: Build reasons list ───
     const reasons = [
       `Winner: ${winner.strategyName} ${winnerTimeframe} (${(publicWinnerConfidence * 100).toFixed(0)}%) — ${winner.reason}`,

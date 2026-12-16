@@ -1031,6 +1031,8 @@ class TradingLoop {
     const frame = this.ctx.getSymbolTimeframeContext(symbol, timeframe);
     const priceHistory = structuredClone(frame.priceHistory);
     const candle = priceHistory.at(-1);
+    const indicators = structuredClone(frame.indicatorEngine.getSnapshot().indicators);
+    const regimeInputContext = { timeframe, atrPeriod: frame.indicatorEngine.config.atrPeriod };
     return {
       priceHistory,
       strategyHistory: {
@@ -1051,7 +1053,8 @@ class TradingLoop {
         high: candle.h,
         low: candle.l,
       },
-      indicators: structuredClone(frame.indicatorEngine.getSnapshot().indicators),
+      indicators,
+      regimeInputContext,
       structure: structuredClone(frame.indicatorEngine.getRawState().sr),
       volumeProfile: structuredClone(frame.volumeProfile.getProfile()),
       mtf: this.ctx.strategyOrchestrator.captureDecisionMtf(symbol, candle),
@@ -1124,6 +1127,9 @@ class TradingLoop {
     const fibonacciDetector = symCtx.fibonacciDetector;
     const dtoState = indicatorEngine.getSnapshot();
     const indicators = dtoState.indicators || {};
+    const regimeInput = new RegimeDetector(this.ctx.regimeDetection).detect(indicators, priceHistory, {
+      timeframe: exitTimeframe, atrPeriod: indicatorEngine.config.atrPeriod,
+    }).input;
     indicators.volatility = indicators.atr ?? null;
     indicators.trend = indicators.superTrendDirection ?? null;
     let nearestFibLevel = null;
@@ -1139,7 +1145,7 @@ class TradingLoop {
     const executionScope = Object.fromEntries(
       ['symbol', 'timeframe', 'brokerId', 'accountId', 'assetClass', 'executionMode']
         .map(key => [key, activeTrade[key]]));
-    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope };
+    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope, regimeInput };
   }
 
   async _checkExitsOnly(symbol) {
@@ -1150,7 +1156,7 @@ class TradingLoop {
     const exitEvaluations = [];
 
     for (const activeTrade of activeTrades) {
-      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
+      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, regimeInput } = this._getTradeExitContext(symbol, activeTrade);
       const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
       if (!Number.isFinite(price) || price <= 0) {
         this._diag('EXIT_ONLY_NO_PRICE', { symbol, marketSymbol: this.ctx.marketData?.symbol || 'missing' });
@@ -1199,6 +1205,7 @@ class TradingLoop {
       const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
         indicators,
         priceHistory,
+        regimeInput,
         currentTime: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
         currentPosition: stateManager.get('position'),
         currentPrice: price,
@@ -1583,6 +1590,7 @@ class TradingLoop {
         const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
           indicators: tradeExit.indicators,
           priceHistory: tradeExit.priceHistory,
+          regimeInput: tradeExit.regimeInput,
           currentTime: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
           currentPosition: stateManager.get('position'),
           currentPrice: tradeExit.price,
@@ -2102,7 +2110,7 @@ class TradingLoop {
 
     // Regime
     const _regimeDetector = new RegimeDetector(this.ctx.regimeDetection);
-    const regimeResult = _regimeDetector.detect(indicators, priceHistory);
+    const regimeResult = _regimeDetector.detect(indicators, priceHistory, decisionInput.regimeInputContext);
     // MED-09: trust RegimeDetector's contract — every return path
     // (RegimeDetector.js:65, 91, 231, 239, 247, 254) supplies a .regime field.
     // Soft-warn + || 'unknown' fallback was dead defense. Throw if the
@@ -2113,7 +2121,8 @@ class TradingLoop {
     const regime = {
       currentRegime: regimeResult.regime,
       confidence: regimeResult.confidence,
-      parameters: regimeResult.details || {}
+      parameters: regimeResult.details || {},
+      input: regimeResult.input,
     };
     this.ctx.marketRegime = regime;
 

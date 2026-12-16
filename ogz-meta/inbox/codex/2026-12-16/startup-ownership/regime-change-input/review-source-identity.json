@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16T11:27:37.118149+00:00",
+  "base": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+  "tree": "9bf6668d386c1fb5ee9c39b11b0311a1961f7911",
+  "baseQualification": "Current delivered 0d71d26d plus exact independently reviewed EMA delta, whose review report is being finalized; no SMS or inherited working edits",
+  "files": {
+    "core/RegimeDetector.js": {
+      "blob": "73e4440fe7614c4d924951f0eddc7a43a3b989cf",
+      "sha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9"
+    },
+    "core/TradingLoop.js": {
+      "blob": "f3120db32fcbce30ee94ee911991a92a3cd2c1e7",
+      "sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98"
+    },
+    "core/StrategyOrchestrator.js": {
+      "blob": "3a6b7337d6566877668c170721303f75e81b86fe",
+      "sha256": "76dd46ee334af594bfed291945499a7c8b27e579fc943065afb33be2da95d17b"
+    },
+    "core/PolicyBuilder.js": {
+      "blob": "e2395a3a4a9b1a46c7a9e11c20dbe9e38bf0d1b1",
+      "sha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca"
+    },
+    "core/ExitContractManager.js": {
+      "blob": "92cd0dc0e4fb727360e866baddb7085f65a38ded",
+      "sha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a"
+    }
+  }
+}

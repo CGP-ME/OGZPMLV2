@@ -25,6 +25,8 @@ const ProfitExitPlanner = require('./ProfitExitPlanner');
 const { emitTrace } = require('./TraceSpine');
 const EMASMACrossoverSignal = require('../modules/EMASMACrossoverSignal');
 const { c: strategyCandleClose } = require('./CandleHelper');
+const { RegimeDetector } = require('./RegimeDetector');
+const { isDeepStrictEqual } = require('node:util');
 
 // Phase 10: Delegate to individual exit checkers
 const StopLossChecker = require('./exit/StopLossChecker');
@@ -389,6 +391,7 @@ class ExitContractManager {
           details: `${trade.entryStrategy || 'Strategy'} invalidated: ${invalidation.reason}`,
           confidence: 90,
           ...(invalidation.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
+          ...(invalidation.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
         };
       }
     }
@@ -408,6 +411,7 @@ class ExitContractManager {
         profitPlannerSkipped: plannerSnapshot.reason,
         profitPlannerMissing: plannerSnapshot.missing || null,
         ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
+        ...(invalidation?.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
       };
     }
 
@@ -433,6 +437,7 @@ class ExitContractManager {
       profitPlanner: profitIntent,
       profitStopUpdate,
       ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
+      ...(invalidation?.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
     };
   }
 
@@ -446,6 +451,7 @@ class ExitContractManager {
   checkInvalidationConditions(conditions, trade, indicators, context = {}) {
     const invalidation = ConfigLoader.get('internals.exitPolicy.invalidation');
     let emaCrossReversal = null;
+    let regimeChange = null;
     for (const condition of conditions) {
       switch (condition) {
         case 'donchian_channel_reentry': {
@@ -541,14 +547,45 @@ class ExitContractManager {
           break;
         }
 
-        case 'regime_change':
-          // Market regime changed from entry
-          if (trade.entryIndicators?.regime &&
-              indicators.regime &&
-              trade.entryIndicators.regime !== indicators.regime) {
-            return { triggered: true, reason: `Regime changed: ${trade.entryIndicators.regime} → ${indicators.regime}` };
+        case 'regime_change': {
+          const entry = trade.frozenExitPolicy?.contract?.regimeChange;
+          const current = context.regimeInput;
+          const supported = RegimeDetector.INPUT_DEFINITION;
+          const unavailable = !entry ? 'missing_entry_regime_provenance'
+            : entry.available !== true ? `entry_${entry.reason || 'regime_unavailable'}`
+              : !current ? 'missing_current_regime_input'
+                : current.available !== true ? `current_${current.reason || 'regime_unavailable'}`
+                  : !entry.timeframe || entry.timeframe !== trade.timeframe
+                    || current.timeframe !== trade.timeframe || context.timeframe !== trade.timeframe
+                    ? 'regime_timeframe_mismatch'
+                    : !entry.definition || !current.definition
+                      || [entry.definition, current.definition].some(definition =>
+                        Object.keys(supported).some(key => definition[key] !== supported[key]))
+                      ? 'unsupported_regime_definition'
+                      : !isDeepStrictEqual(entry.definition, current.definition)
+                        ? 'regime_definition_changed'
+                        : typeof trade.regimeAtEntry !== 'string' || !trade.regimeAtEntry
+                          || entry.regime !== trade.regimeAtEntry
+                          ? 'entry_regime_record_mismatch'
+                          : typeof current.regime !== 'string' || !current.regime
+                            ? 'current_regime_label_unavailable' : null;
+          regimeChange = { available: unavailable === null, reason: unavailable,
+            entry: entry || null, current: current || null, regimeAtEntry: trade.regimeAtEntry ?? null };
+          if (unavailable) {
+            console.error(`[EXIT-POLICY] trade ${trade.id || trade.orderId}: ${unavailable}; regime change unevaluated, other exits remain active`);
+            emitTrace(context, 'EXIT_POLICY_ALARM', {
+              traceId: context.traceId, signalId: context.signalId,
+              tradeId: trade.id || trade.orderId, symbol: trade.symbol || context.symbol,
+              reason: unavailable, policyHash: trade.frozenExitPolicy?.policyHash,
+              operation: 'regime_change', regimeChange,
+            });
+            break;
+          }
+          if (trade.regimeAtEntry !== current.regime) {
+            return { triggered: true, reason: `Regime changed: ${trade.regimeAtEntry} → ${current.regime}`, regimeChange };
           }
           break;
+        }
 
         case 'rsi_exit_long':
         case 'rsi2_exit_long': {
@@ -605,6 +642,9 @@ class ExitContractManager {
       }
     }
 
+    if (regimeChange) {
+      return { triggered: false, reason: null, regimeChange, ...(emaCrossReversal ? { emaCrossReversal } : {}) };
+    }
     return { triggered: false, reason: null, ...(emaCrossReversal ? { emaCrossReversal } : {}) };
   }
 

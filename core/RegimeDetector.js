@@ -31,6 +31,7 @@ const ConfigLoader = require('../foundation/ConfigLoader');
  */
 
 const { c: _c, h: _h, l: _l } = require('./CandleHelper');
+const REGIME_INPUT_DEFINITION = Object.freeze({ source: 'RegimeDetector.detect', version: 1 });
 
 class RegimeDetector {
   constructor(config) {
@@ -43,13 +44,29 @@ class RegimeDetector {
    * @param {Object} indicators - Canonical indicators from IndicatorSnapshot
    *   Used for: atrPercent (if available, avoids recomputation)
    * @param {Array} candles - Recent candles for slope/consistency analysis
-   * @returns {Object} { regime, confidence, details }
+   * @param {Object} inputContext - Actual timeframe and IndicatorEngine ATR period
+   * @returns {Object} { regime, confidence, details, input }
    */
-  detect(indicators, candles) {
+  detect(indicators, candles, inputContext = {}) {
+    const directionalMinimumCandles = ConfigLoader.getInternalsFileValue('analysisPolicy.regime.directionalMinimumCandles');
+    const input = {
+      available: false,
+      reason: null,
+      definition: {
+        ...REGIME_INPUT_DEFINITION,
+        configuration: structuredClone(this.config),
+        directionalMinimumCandles,
+        volatility: null,
+      },
+      timeframe: inputContext.timeframe ?? null,
+      observedAtMs: candles?.at(-1)?.etime ?? null,
+      historyLength: candles?.length ?? 0,
+    };
     if (!candles || candles.length < this.config.minimumCandles) {
       return {
         regime: 'ranging',
         confidence: 0,
+        input: { ...input, regime: 'ranging', confidence: 0, reason: 'insufficient_regime_history' },
         details: {
           directionalDominance: 0,
           trendStrength: 0,
@@ -61,8 +78,9 @@ class RegimeDetector {
 
     // === CALCULATE METRICS ===
     const trend = this._measureTrend(candles);
-    const volatility = this._measureVolatility(candles, indicators);
-    const directionalDominance = this._measureDirectionalDominance(candles);
+    const volatilityMeasurement = this._measureVolatility(candles, indicators, inputContext);
+    const volatility = volatilityMeasurement.value;
+    const directionalDominance = this._measureDirectionalDominance(candles, directionalMinimumCandles);
 
     // === CLASSIFY REGIME ===
     // PRIORITY: trend first, then volatile (no-direction + high-vol), then ranging
@@ -73,9 +91,23 @@ class RegimeDetector {
       directionalDominance
     );
 
+    input.definition.volatility = volatilityMeasurement.definition;
+    const usedHistory = candles.slice(-Math.max(this.config.trendLookback,
+      this.config.directionalLookback, this.config.volatilityLookback));
+    input.reason = !input.timeframe ? 'regime_timeframe_unavailable'
+      : !Number.isFinite(input.observedAtMs) ? 'regime_observation_time_unavailable'
+        : !usedHistory.every(candle => [_c(candle), _h(candle), _l(candle)].every(Number.isFinite))
+          ? 'invalid_regime_history'
+          : volatilityMeasurement.definition.source === 'IndicatorEngine.atrPercent'
+            && (!Number.isInteger(inputContext.atrPeriod) || inputContext.atrPeriod <= 0)
+            ? 'regime_atr_definition_unavailable'
+            : ![trend.slope, trend.consistency, volatility, directionalDominance, confidence].every(Number.isFinite)
+              ? 'invalid_regime_measurement' : null;
+    input.available = input.reason === null;
     return {
       regime,
       confidence,
+      input: { ...input, regime, confidence },
       details: {
         directionalDominance,           // 0-1. How dominant is the main direction
         trendStrength: Math.abs(trend.slope),  // 0+. Absolute slope as fraction of price
@@ -126,17 +158,21 @@ class RegimeDetector {
    * Uses IndicatorSnapshot's atrPercent if available (already computed correctly).
    * Falls back to manual computation from candles.
    */
-  _measureVolatility(candles, indicators) {
+  _measureVolatility(candles, indicators, inputContext) {
     // Prefer IndicatorSnapshot's already-validated value
     if (indicators && typeof indicators.atrPercent === 'number' && indicators.atrPercent > 0) {
-      return indicators.atrPercent / 100; // Convert percent (0-100) to fraction (0-1)
+      return {
+        value: indicators.atrPercent / 100, // Convert percent (0-100) to fraction (0-1)
+        definition: { source: 'IndicatorEngine.atrPercent', atrPeriod: inputContext.atrPeriod ?? null },
+      };
     }
 
     // Manual computation
     const lookback = Math.min(this.config.volatilityLookback, candles.length);
     const recent = candles.slice(-lookback);
 
-    if (recent.length < 2) return 0;
+    const definition = { source: 'RegimeDetector.manualTrueRangeMean', lookback: this.config.volatilityLookback };
+    if (recent.length < 2) return { value: 0, definition };
 
     let atrSum = 0;
     for (let i = 1; i < recent.length; i++) {
@@ -155,7 +191,7 @@ class RegimeDetector {
     const atr = atrSum / (recent.length - 1);
     const avgPrice = recent.reduce((sum, c) => sum + _c(c), 0) / recent.length;
 
-    return avgPrice > 0 ? atr / avgPrice : 0;
+    return { value: avgPrice > 0 ? atr / avgPrice : 0, definition };
   }
 
   /**
@@ -163,11 +199,11 @@ class RegimeDetector {
    * NOT ADX. This counts what fraction of candles expand in the dominant direction.
    * Returns 0-1 where 1 = all candles move one way, 0 = perfectly balanced.
    */
-  _measureDirectionalDominance(candles) {
+  _measureDirectionalDominance(candles, directionalMinimumCandles) {
     const lookback = Math.min(this.config.directionalLookback, candles.length);
     const recent = candles.slice(-lookback);
 
-    if (recent.length < ConfigLoader.getInternalsFileValue('analysisPolicy.regime.directionalMinimumCandles')) return 0;
+    if (recent.length < directionalMinimumCandles) return 0;
 
     let upMoves = 0;
     let downMoves = 0;
@@ -308,4 +344,5 @@ class RegimeDetector {
   }
 }
 
+RegimeDetector.INPUT_DEFINITION = REGIME_INPUT_DEFINITION;
 module.exports = { RegimeDetector };

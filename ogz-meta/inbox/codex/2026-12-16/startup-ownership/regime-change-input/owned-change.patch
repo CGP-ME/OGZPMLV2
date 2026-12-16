@@ -1,0 +1,344 @@
+--- a/core/RegimeDetector.js
++++ b/core/RegimeDetector.js
+@@ -31,6 +31,7 @@
+  */
+ 
+ const { c: _c, h: _h, l: _l } = require('./CandleHelper');
++const REGIME_INPUT_DEFINITION = Object.freeze({ source: 'RegimeDetector.detect', version: 1 });
+ 
+ class RegimeDetector {
+   constructor(config) {
+@@ -43,13 +44,29 @@
+    * @param {Object} indicators - Canonical indicators from IndicatorSnapshot
+    *   Used for: atrPercent (if available, avoids recomputation)
+    * @param {Array} candles - Recent candles for slope/consistency analysis
+-   * @returns {Object} { regime, confidence, details }
+-   */
+-  detect(indicators, candles) {
++   * @param {Object} inputContext - Actual timeframe and IndicatorEngine ATR period
++   * @returns {Object} { regime, confidence, details, input }
++   */
++  detect(indicators, candles, inputContext = {}) {
++    const directionalMinimumCandles = ConfigLoader.getInternalsFileValue('analysisPolicy.regime.directionalMinimumCandles');
++    const input = {
++      available: false,
++      reason: null,
++      definition: {
++        ...REGIME_INPUT_DEFINITION,
++        configuration: structuredClone(this.config),
++        directionalMinimumCandles,
++        volatility: null,
++      },
++      timeframe: inputContext.timeframe ?? null,
++      observedAtMs: candles?.at(-1)?.etime ?? null,
++      historyLength: candles?.length ?? 0,
++    };
+     if (!candles || candles.length < this.config.minimumCandles) {
+       return {
+         regime: 'ranging',
+         confidence: 0,
++        input: { ...input, regime: 'ranging', confidence: 0, reason: 'insufficient_regime_history' },
+         details: {
+           directionalDominance: 0,
+           trendStrength: 0,
+@@ -61,8 +78,9 @@
+ 
+     // === CALCULATE METRICS ===
+     const trend = this._measureTrend(candles);
+-    const volatility = this._measureVolatility(candles, indicators);
+-    const directionalDominance = this._measureDirectionalDominance(candles);
++    const volatilityMeasurement = this._measureVolatility(candles, indicators, inputContext);
++    const volatility = volatilityMeasurement.value;
++    const directionalDominance = this._measureDirectionalDominance(candles, directionalMinimumCandles);
+ 
+     // === CLASSIFY REGIME ===
+     // PRIORITY: trend first, then volatile (no-direction + high-vol), then ranging
+@@ -73,9 +91,23 @@
+       directionalDominance
+     );
+ 
++    input.definition.volatility = volatilityMeasurement.definition;
++    const usedHistory = candles.slice(-Math.max(this.config.trendLookback,
++      this.config.directionalLookback, this.config.volatilityLookback));
++    input.reason = !input.timeframe ? 'regime_timeframe_unavailable'
++      : !Number.isFinite(input.observedAtMs) ? 'regime_observation_time_unavailable'
++        : !usedHistory.every(candle => [_c(candle), _h(candle), _l(candle)].every(Number.isFinite))
++          ? 'invalid_regime_history'
++          : volatilityMeasurement.definition.source === 'IndicatorEngine.atrPercent'
++            && (!Number.isInteger(inputContext.atrPeriod) || inputContext.atrPeriod <= 0)
++            ? 'regime_atr_definition_unavailable'
++            : ![trend.slope, trend.consistency, volatility, directionalDominance, confidence].every(Number.isFinite)
++              ? 'invalid_regime_measurement' : null;
++    input.available = input.reason === null;
+     return {
+       regime,
+       confidence,
++      input: { ...input, regime, confidence },
+       details: {
+         directionalDominance,           // 0-1. How dominant is the main direction
+         trendStrength: Math.abs(trend.slope),  // 0+. Absolute slope as fraction of price
+@@ -126,17 +158,21 @@
+    * Uses IndicatorSnapshot's atrPercent if available (already computed correctly).
+    * Falls back to manual computation from candles.
+    */
+-  _measureVolatility(candles, indicators) {
++  _measureVolatility(candles, indicators, inputContext) {
+     // Prefer IndicatorSnapshot's already-validated value
+     if (indicators && typeof indicators.atrPercent === 'number' && indicators.atrPercent > 0) {
+-      return indicators.atrPercent / 100; // Convert percent (0-100) to fraction (0-1)
++      return {
++        value: indicators.atrPercent / 100, // Convert percent (0-100) to fraction (0-1)
++        definition: { source: 'IndicatorEngine.atrPercent', atrPeriod: inputContext.atrPeriod ?? null },
++      };
+     }
+ 
+     // Manual computation
+     const lookback = Math.min(this.config.volatilityLookback, candles.length);
+     const recent = candles.slice(-lookback);
+ 
+-    if (recent.length < 2) return 0;
++    const definition = { source: 'RegimeDetector.manualTrueRangeMean', lookback: this.config.volatilityLookback };
++    if (recent.length < 2) return { value: 0, definition };
+ 
+     let atrSum = 0;
+     for (let i = 1; i < recent.length; i++) {
+@@ -155,7 +191,7 @@
+     const atr = atrSum / (recent.length - 1);
+     const avgPrice = recent.reduce((sum, c) => sum + _c(c), 0) / recent.length;
+ 
+-    return avgPrice > 0 ? atr / avgPrice : 0;
++    return { value: avgPrice > 0 ? atr / avgPrice : 0, definition };
+   }
+ 
+   /**
+@@ -163,11 +199,11 @@
+    * NOT ADX. This counts what fraction of candles expand in the dominant direction.
+    * Returns 0-1 where 1 = all candles move one way, 0 = perfectly balanced.
+    */
+-  _measureDirectionalDominance(candles) {
++  _measureDirectionalDominance(candles, directionalMinimumCandles) {
+     const lookback = Math.min(this.config.directionalLookback, candles.length);
+     const recent = candles.slice(-lookback);
+ 
+-    if (recent.length < ConfigLoader.getInternalsFileValue('analysisPolicy.regime.directionalMinimumCandles')) return 0;
++    if (recent.length < directionalMinimumCandles) return 0;
+ 
+     let upMoves = 0;
+     let downMoves = 0;
+@@ -308,4 +344,5 @@
+   }
+ }
+ 
++RegimeDetector.INPUT_DEFINITION = REGIME_INPUT_DEFINITION;
+ module.exports = { RegimeDetector };
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -1031,6 +1031,8 @@
+     const frame = this.ctx.getSymbolTimeframeContext(symbol, timeframe);
+     const priceHistory = structuredClone(frame.priceHistory);
+     const candle = priceHistory.at(-1);
++    const indicators = structuredClone(frame.indicatorEngine.getSnapshot().indicators);
++    const regimeInputContext = { timeframe, atrPeriod: frame.indicatorEngine.config.atrPeriod };
+     return {
+       priceHistory,
+       strategyHistory: {
+@@ -1051,7 +1053,8 @@
+         high: candle.h,
+         low: candle.l,
+       },
+-      indicators: structuredClone(frame.indicatorEngine.getSnapshot().indicators),
++      indicators,
++      regimeInputContext,
+       structure: structuredClone(frame.indicatorEngine.getRawState().sr),
+       volumeProfile: structuredClone(frame.volumeProfile.getProfile()),
+       mtf: this.ctx.strategyOrchestrator.captureDecisionMtf(symbol, candle),
+@@ -1124,6 +1127,9 @@
+     const fibonacciDetector = symCtx.fibonacciDetector;
+     const dtoState = indicatorEngine.getSnapshot();
+     const indicators = dtoState.indicators || {};
++    const regimeInput = new RegimeDetector(this.ctx.regimeDetection).detect(indicators, priceHistory, {
++      timeframe: exitTimeframe, atrPeriod: indicatorEngine.config.atrPeriod,
++    }).input;
+     indicators.volatility = indicators.atr ?? null;
+     indicators.trend = indicators.superTrendDirection ?? null;
+     let nearestFibLevel = null;
+@@ -1139,7 +1145,7 @@
+     const executionScope = Object.fromEntries(
+       ['symbol', 'timeframe', 'brokerId', 'accountId', 'assetClass', 'executionMode']
+         .map(key => [key, activeTrade[key]]));
+-    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope };
++    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope, regimeInput };
+   }
+ 
+   async _checkExitsOnly(symbol) {
+@@ -1150,7 +1156,7 @@
+     const exitEvaluations = [];
+ 
+     for (const activeTrade of activeTrades) {
+-      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
++      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, regimeInput } = this._getTradeExitContext(symbol, activeTrade);
+       const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
+       if (!Number.isFinite(price) || price <= 0) {
+         this._diag('EXIT_ONLY_NO_PRICE', { symbol, marketSymbol: this.ctx.marketData?.symbol || 'missing' });
+@@ -1199,6 +1205,7 @@
+       const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
+         indicators,
+         priceHistory,
++        regimeInput,
+         currentTime: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
+         currentPosition: stateManager.get('position'),
+         currentPrice: price,
+@@ -1583,6 +1590,7 @@
+         const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
+           indicators: tradeExit.indicators,
+           priceHistory: tradeExit.priceHistory,
++          regimeInput: tradeExit.regimeInput,
+           currentTime: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
+           currentPosition: stateManager.get('position'),
+           currentPrice: tradeExit.price,
+@@ -2102,7 +2110,7 @@
+ 
+     // Regime
+     const _regimeDetector = new RegimeDetector(this.ctx.regimeDetection);
+-    const regimeResult = _regimeDetector.detect(indicators, priceHistory);
++    const regimeResult = _regimeDetector.detect(indicators, priceHistory, decisionInput.regimeInputContext);
+     // MED-09: trust RegimeDetector's contract — every return path
+     // (RegimeDetector.js:65, 91, 231, 239, 247, 254) supplies a .regime field.
+     // Soft-warn + || 'unknown' fallback was dead defense. Throw if the
+@@ -2113,7 +2121,8 @@
+     const regime = {
+       currentRegime: regimeResult.regime,
+       confidence: regimeResult.confidence,
+-      parameters: regimeResult.details || {}
++      parameters: regimeResult.details || {},
++      input: regimeResult.input,
+     };
+     this.ctx.marketRegime = regime;
+ 
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -2850,6 +2850,9 @@
+       { ...signalOverrides, confidence: publicWinnerConfidence },
+       { volatility: volPct, timeframe: winnerTimeframe }
+     );
++    if (exitContract.invalidationConditions.includes('regime_change') && regime?.input) {
++      exitContract.regimeChange = structuredClone(regime.input);
++    }
+     // ─── Step 8: Build reasons list ───
+     const reasons = [
+       `Winner: ${winner.strategyName} ${winnerTimeframe} (${(publicWinnerConfidence * 100).toFixed(0)}%) — ${winner.reason}`,
+--- a/core/PolicyBuilder.js
++++ b/core/PolicyBuilder.js
+@@ -236,6 +236,7 @@
+     ...(hasOwn(contract, 'rsiPeriod') ? { rsiPeriod: contract.rsiPeriod } : {}),
+     ...(hasOwn(contract, 'rsiExitLong') ? { rsiExitLong: contract.rsiExitLong } : {}),
+     ...(hasOwn(contract, 'emaCrossReversal') ? { emaCrossReversal: structuredClone(contract.emaCrossReversal) } : {}),
++    ...(hasOwn(contract, 'regimeChange') ? { regimeChange: structuredClone(contract.regimeChange) } : {}),
+     validatedAt: hasOwn(contract, '_validated') ? contract._validated : null,
+   };
+ }
+--- a/core/ExitContractManager.js
++++ b/core/ExitContractManager.js
+@@ -25,6 +25,8 @@
+ const { emitTrace } = require('./TraceSpine');
+ const EMASMACrossoverSignal = require('../modules/EMASMACrossoverSignal');
+ const { c: strategyCandleClose } = require('./CandleHelper');
++const { RegimeDetector } = require('./RegimeDetector');
++const { isDeepStrictEqual } = require('node:util');
+ 
+ // Phase 10: Delegate to individual exit checkers
+ const StopLossChecker = require('./exit/StopLossChecker');
+@@ -389,6 +391,7 @@
+           details: `${trade.entryStrategy || 'Strategy'} invalidated: ${invalidation.reason}`,
+           confidence: 90,
+           ...(invalidation.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
++          ...(invalidation.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
+         };
+       }
+     }
+@@ -408,6 +411,7 @@
+         profitPlannerSkipped: plannerSnapshot.reason,
+         profitPlannerMissing: plannerSnapshot.missing || null,
+         ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
++        ...(invalidation?.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
+       };
+     }
+ 
+@@ -433,6 +437,7 @@
+       profitPlanner: profitIntent,
+       profitStopUpdate,
+       ...(invalidation?.emaCrossReversal ? { emaCrossReversal: invalidation.emaCrossReversal } : {}),
++      ...(invalidation?.regimeChange ? { regimeChange: invalidation.regimeChange } : {}),
+     };
+   }
+ 
+@@ -446,6 +451,7 @@
+   checkInvalidationConditions(conditions, trade, indicators, context = {}) {
+     const invalidation = ConfigLoader.get('internals.exitPolicy.invalidation');
+     let emaCrossReversal = null;
++    let regimeChange = null;
+     for (const condition of conditions) {
+       switch (condition) {
+         case 'donchian_channel_reentry': {
+@@ -541,14 +547,45 @@
+           break;
+         }
+ 
+-        case 'regime_change':
+-          // Market regime changed from entry
+-          if (trade.entryIndicators?.regime &&
+-              indicators.regime &&
+-              trade.entryIndicators.regime !== indicators.regime) {
+-            return { triggered: true, reason: `Regime changed: ${trade.entryIndicators.regime} → ${indicators.regime}` };
++        case 'regime_change': {
++          const entry = trade.frozenExitPolicy?.contract?.regimeChange;
++          const current = context.regimeInput;
++          const supported = RegimeDetector.INPUT_DEFINITION;
++          const unavailable = !entry ? 'missing_entry_regime_provenance'
++            : entry.available !== true ? `entry_${entry.reason || 'regime_unavailable'}`
++              : !current ? 'missing_current_regime_input'
++                : current.available !== true ? `current_${current.reason || 'regime_unavailable'}`
++                  : !entry.timeframe || entry.timeframe !== trade.timeframe
++                    || current.timeframe !== trade.timeframe || context.timeframe !== trade.timeframe
++                    ? 'regime_timeframe_mismatch'
++                    : !entry.definition || !current.definition
++                      || [entry.definition, current.definition].some(definition =>
++                        Object.keys(supported).some(key => definition[key] !== supported[key]))
++                      ? 'unsupported_regime_definition'
++                      : !isDeepStrictEqual(entry.definition, current.definition)
++                        ? 'regime_definition_changed'
++                        : typeof trade.regimeAtEntry !== 'string' || !trade.regimeAtEntry
++                          || entry.regime !== trade.regimeAtEntry
++                          ? 'entry_regime_record_mismatch'
++                          : typeof current.regime !== 'string' || !current.regime
++                            ? 'current_regime_label_unavailable' : null;
++          regimeChange = { available: unavailable === null, reason: unavailable,
++            entry: entry || null, current: current || null, regimeAtEntry: trade.regimeAtEntry ?? null };
++          if (unavailable) {
++            console.error(`[EXIT-POLICY] trade ${trade.id || trade.orderId}: ${unavailable}; regime change unevaluated, other exits remain active`);
++            emitTrace(context, 'EXIT_POLICY_ALARM', {
++              traceId: context.traceId, signalId: context.signalId,
++              tradeId: trade.id || trade.orderId, symbol: trade.symbol || context.symbol,
++              reason: unavailable, policyHash: trade.frozenExitPolicy?.policyHash,
++              operation: 'regime_change', regimeChange,
++            });
++            break;
++          }
++          if (trade.regimeAtEntry !== current.regime) {
++            return { triggered: true, reason: `Regime changed: ${trade.regimeAtEntry} → ${current.regime}`, regimeChange };
+           }
+           break;
++        }
+ 
+         case 'rsi_exit_long':
+         case 'rsi2_exit_long': {
+@@ -605,6 +642,9 @@
+       }
+     }
+ 
++    if (regimeChange) {
++      return { triggered: false, reason: null, regimeChange, ...(emaCrossReversal ? { emaCrossReversal } : {}) };
++    }
+     return { triggered: false, reason: null, ...(emaCrossReversal ? { emaCrossReversal } : {}) };
+   }
+ 

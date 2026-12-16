@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-16T11:32:47.709935+00:00",
+  "branch": "codex/archive-legacy-env",
+  "observedHeadAtReceipt": "bbfcac26a7ec3839fe24ab465f543f0fbc2e2efe",
+  "workingBaselineHead": "5e9327ab91b33503e92de0d510ff7d61b4f90402",
+  "proofBaseHeadAtPin": "0d71d26dc56a3f76e04306a80cd594bccf73ee9b",
+  "authorProofQualification": "Working dependencies include inherited ConfigLoader/StateManager/settings and frozen pending EMA work. Before differs only in five authorized regime owners; host sources are never overlaid.",
+  "ownedDeltaSha256": "5fdfd5c4d28664391ed63b2b083c4d964b93adbd2c488fa96b00266967880198",
+  "ownerBeforeSha256": {
+    "core/RegimeDetector.js": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+    "core/TradingLoop.js": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+    "core/StrategyOrchestrator.js": "ff5ddef04ec113c11141073d8115504b69184037182495692f78c906d45ac9a9",
+    "core/PolicyBuilder.js": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+    "core/ExitContractManager.js": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe"
+  },
+  "ownerAfterSha256": {
+    "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+    "core/TradingLoop.js": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+    "core/StrategyOrchestrator.js": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+    "core/PolicyBuilder.js": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+    "core/ExitContractManager.js": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a"
+  },
+  "allPinnedSourceSha256": {
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "core/ExitContractManager.js": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+    "core/OrderExecutor.js": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+    "core/PolicyBuilder.js": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+    "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+    "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+    "core/StrategyOrchestrator.js": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "core/TradingLoop.js": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+    "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "modules/EMASMACrossoverSignal.js": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+    "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "modules/SmartMoneySweep.js": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a"
+  },
+  "allLoadedSourceSha256": {
+    "before": {
+      "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/fixtures/regime-change-input.cjs": "2ccb974aef0fba26752d901d5efd399e2d2fdb627182b237525df2887d6c8372",
+      "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+      "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "core/dto/IndicatorSnapshotDTO.js": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "core/ogzTwoPoleOscillator.js": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "core/RegimeDetector.js": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "core/StrategyOrchestrator.js": "ff5ddef04ec113c11141073d8115504b69184037182495692f78c906d45ac9a9",
+      "core/ExitContractManager.js": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+      "core/dto/ExitContractOwnership.js": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "core/PolicyBuilder.js": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+      "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "core/exit/TakeProfitChecker.js": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "core/TraceSpine.js": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "modules/EMASMACrossoverSignal.js": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+      "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "core/TradeNarrator.js": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+      "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "core/TimeframeEngine.js": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+      "modules/OpeningRangeBreakout.js": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+      "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "modules/BreakAndRetest.js": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+      "modules/MADynamicSR.js": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "modules/LiquiditySweepDetector.js": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+      "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "core/OgzTpoIntegration.js": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "core/FeatureFlagManager.js": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "src/indicators/ogzTwoPoleOscillator.js": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "core/indicators/TwoPoleOscillator.js": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "modules/SmartMoneySweep.js": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "foundation/MarketCalendar.js": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "core/TradingLoop.js": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+      "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "core/PositionEffect.js": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "core/ContractValidator.js": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "core/CandlePatternDetector.js": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+      "core/DecisionAutopsyLogger.js": "654a99b8e88e15d648a2eb39498a6826ade988ee9feba11a99271b631c40fe7c",
+      "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "core/OrderExecutor.js": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "brokers/BrokerRegistry.js": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "ogz-meta/claudito-logger.js": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "core/UnifiedPatternMemory.js": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "core/TradeJournal.js": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "core/TradeReplayCapture.js": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "modules/NoWickImbalance.js": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888"
+    },
+    "after": {
+      "ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/fixtures/regime-change-input.cjs": "2ccb974aef0fba26752d901d5efd399e2d2fdb627182b237525df2887d6c8372",
+      "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+      "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "core/dto/IndicatorSnapshotDTO.js": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "core/ogzTwoPoleOscillator.js": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+      "core/StrategyOrchestrator.js": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+      "core/ExitContractManager.js": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+      "core/dto/ExitContractOwnership.js": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "core/PolicyBuilder.js": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+      "core/dto/FrozenExitPolicy.js": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "core/ProfitExitPlanner.js": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "core/exit/TakeProfitChecker.js": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "core/TraceSpine.js": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "modules/EMASMACrossoverSignal.js": "a15c859ee8874fd867c7f18eda66364af30ae6f63224c49d8e5f84bdb9361deb",
+      "core/exit/StopLossChecker.js": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "core/exit/BreakEvenManager.js": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "core/exit/MaxHoldChecker.js": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "core/TradeNarrator.js": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+      "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "core/TimeframeEngine.js": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+      "modules/OpeningRangeBreakout.js": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+      "modules/FairValueGapDetector.js": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "modules/BreakAndRetest.js": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+      "modules/MADynamicSR.js": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "modules/LiquiditySweepDetector.js": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+      "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "core/OgzTpoIntegration.js": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "core/FeatureFlagManager.js": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "src/indicators/ogzTwoPoleOscillator.js": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "core/indicators/TwoPoleOscillator.js": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "modules/SmartMoneySweep.js": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "foundation/MarketCalendar.js": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+      "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "core/TradingLoop.js": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "core/StateManager.js": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "core/PositionEffect.js": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "core/ContractValidator.js": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "core/CandlePatternDetector.js": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+      "core/DecisionAutopsyLogger.js": "654a99b8e88e15d648a2eb39498a6826ade988ee9feba11a99271b631c40fe7c",
+      "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "core/OrderExecutor.js": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "brokers/BrokerRegistry.js": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "ogz-meta/claudito-logger.js": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "core/UnifiedPatternMemory.js": "8628483c813d3c12eacea23bda365d2ca32c119b5e0fd986b230706a7d6d717f",
+      "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "core/TradeJournal.js": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "core/TradeReplayCapture.js": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "modules/NoWickImbalance.js": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "core/dto/DecisionLedgerSchema.js": "88beaa66a0e36a13283a1a731f264e1d6dff1e7262cbf1e40a1910925a8f7888"
+    }
+  },
+  "onlyLoadedSourceDifferencesBetweenPhases": {
+    "core/RegimeDetector.js": {
+      "before": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "after": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9"
+    },
+    "core/StrategyOrchestrator.js": {
+      "before": "ff5ddef04ec113c11141073d8115504b69184037182495692f78c906d45ac9a9",
+      "after": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767"
+    },
+    "core/ExitContractManager.js": {
+      "before": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe",
+      "after": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a"
+    },
+    "core/PolicyBuilder.js": {
+      "before": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039",
+      "after": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca"
+    },
+    "core/TradingLoop.js": {
+      "before": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022",
+      "after": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98"
+    }
+  },
+  "independentReviewSourceIdentity": {
+    "date": "2026-12-16T11:27:37.118149+00:00",
+    "base": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+    "tree": "9bf6668d386c1fb5ee9c39b11b0311a1961f7911",
+    "baseQualification": "Current delivered 0d71d26d plus exact independently reviewed EMA delta, whose review report is being finalized; no SMS or inherited working edits",
+    "files": {
+      "core/RegimeDetector.js": {
+        "blob": "73e4440fe7614c4d924951f0eddc7a43a3b989cf",
+        "sha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9"
+      },
+      "core/TradingLoop.js": {
+        "blob": "f3120db32fcbce30ee94ee911991a92a3cd2c1e7",
+        "sha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98"
+      },
+      "core/StrategyOrchestrator.js": {
+        "blob": "3a6b7337d6566877668c170721303f75e81b86fe",
+        "sha256": "76dd46ee334af594bfed291945499a7c8b27e579fc943065afb33be2da95d17b"
+      },
+      "core/PolicyBuilder.js": {
+        "blob": "e2395a3a4a9b1a46c7a9e11c20dbe9e38bf0d1b1",
+        "sha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca"
+      },
+      "core/ExitContractManager.js": {
+        "blob": "92cd0dc0e4fb727360e866baddb7085f65a38ded",
+        "sha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a"
+      }
+    }
+  },
+  "authorContextDifferencesFromIndependentReviewTree": {
+    "config/settings.json": {
+      "authorProofSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "independentReviewTreeSha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    },
+    "core/OrderExecutor.js": {
+      "authorProofSha256": "0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33",
+      "independentReviewTreeSha256": "25d3a5a60cdda7e5f84388e22e344b574c4cbd416754887487634999f3df03cd"
+    },
+    "core/StateManager.js": {
+      "authorProofSha256": "1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7",
+      "independentReviewTreeSha256": "fa44a6e2564b223fa141597f02561597a604489a8d872068fa380e0bb2b1515a"
+    },
+    "core/StrategyOrchestrator.js": {
+      "authorProofSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+      "independentReviewTreeSha256": "76dd46ee334af594bfed291945499a7c8b27e579fc943065afb33be2da95d17b"
+    },
+    "foundation/ConfigLoader.js": {
+      "authorProofSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "independentReviewTreeSha256": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e"
+    },
+    "modules/SmartMoneySweep.js": {
+      "authorProofSha256": "d1e6474d5c6f9415af6db84606aae36fee7237211bd5480a98223e073014780a",
+      "independentReviewTreeSha256": "3ff4c69cf6cb7e33c50316d02eee3e6206ed48e337c7702471920c5a9e30416c"
+    }
+  },
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/fixtures/regime-change-input.cjs --fixture ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/fixtures/source-pin.json -- node ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/fixtures/regime-change-input.cjs > ogz-meta/inbox/codex/2026-12-16/startup-ownership/regime-change-input/probe.log 2>&1",
+  "helperExitCode": 0,
+  "caseCounts": {
+    "before": 11,
+    "after": 25
+  },
+  "firstAttempt": {
+    "exitCode": 0,
+    "qualification": "Behavior assertions passed, but fixture bypassed executeTrade decisionId producer and logged entry reporting warning. Original fixture/log/results retained. Corrected fixture supplies explicit synthetic identity and verifies state save/load, actual journal entry and zero visibility failures. No production correction was needed."
+  },
+  "limitations": [
+    "Synthetic candles and canonical paper fixture configuration; no real state, positions, journals, credentials, feeds, broker calls or PM2.",
+    "Entry is real TradingLoop/RegimeDetector/StrategyOrchestrator, PolicyBuilder, OrderExecutor completion and StateManager save/load. The fixed two-share fill bypasses sizing/dispatch.",
+    "Both exit callers run actual TradingLoop and ExitContractManager methods but executeTrade captures the outgoing instruction; no broker liquidation or PnL/performance result is asserted.",
+    "This author probe pins inherited working dependencies and pending EMA/SMS source; it is not itself an exact clean-review-tree execution.",
+    "Missing provenance, insufficient history or definition changes leave regime_change unevaluated with EXIT_POLICY_ALARM; other exits remain active. Legacy input is never reconstructed."
+  ]
+}

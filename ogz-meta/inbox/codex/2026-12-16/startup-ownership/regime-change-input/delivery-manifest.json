@@ -1,0 +1,99 @@
+{
+  "source": "Frozen bounded regime author packet and exact reviewed delivery identity",
+  "date": "2026-12-16",
+  "files": {
+    "README.md": {
+      "bytes": 13667,
+      "sha256": "2284abdbf77d38703f5f82f8870539f52f3ef3f72d3f5b912ce1ef25f0aa9f6d"
+    },
+    "MANIFEST.md": {
+      "bytes": 3289,
+      "sha256": "d018bf056078a6107cb43261b80cdb8a2f6b1a66006318ba5c81769008555c90"
+    },
+    "fixtures/regime-change-input.cjs": {
+      "bytes": 21150,
+      "sha256": "2ccb974aef0fba26752d901d5efd399e2d2fdb627182b237525df2887d6c8372"
+    },
+    "first-attempt/regime-change-input.cjs": {
+      "bytes": 20360,
+      "sha256": "5b9b561a009a61d782175d0191c2ee481a6fc2939718faba15363900fa40b523"
+    },
+    "first-attempt/receipt.json": {
+      "bytes": 921,
+      "sha256": "06d8eaab0f4dea1bdee66773e672b538413ad6f4c5ec2b96a973b290464999c3"
+    },
+    "owned-change.patch": {
+      "bytes": 16637,
+      "sha256": "5fdfd5c4d28664391ed63b2b083c4d964b93adbd2c488fa96b00266967880198"
+    },
+    "source-manifest.json": {
+      "bytes": 22460,
+      "sha256": "4f8827cf20a32a8a2ba9ca325780422a555b226478883ee82a92c5c8cef6c3c7"
+    },
+    "review-source-identity.json": {
+      "bytes": 1253,
+      "sha256": "6234ca001febdb3b103a41862f1d405061c92aa11885566d5d40078d0edec17f"
+    },
+    "delivery-source-identity.json": {
+      "bytes": 1308,
+      "sha256": "23eafb72418ed9ce9c82dedafc0f74a63426c945a69073acf0fde35559a6c35f"
+    },
+    "reviewed-source.patch": {
+      "bytes": 17818,
+      "sha256": "9217d78810f8fdabd3b6f7110dfc6c2af8addd0a1f0ffc0be9f3e14dea979675"
+    },
+    "compression-manifest.json": {
+      "bytes": 4472,
+      "sha256": "8109b035a70823fc5f265ce29b599349f4614fdd58ea9219dc36032b846f2299"
+    },
+    "probe.log.gz": {
+      "bytes": 17593,
+      "sha256": "61399b2b7263250425c9000d237e573435d3c1c9f69e0f9250c9f2c801babeb0"
+    },
+    "result.json.gz": {
+      "bytes": 10787,
+      "sha256": "f405cb4496be291efdc70502e58638a3a4efc874001bbe111645288290205047"
+    },
+    "before-result.json.gz": {
+      "bytes": 5948,
+      "sha256": "87612cfe268f8420b78eaa864c5ced0d8d35a40d88b92e1eda80bf03f50b3758"
+    },
+    "after-result.json.gz": {
+      "bytes": 8306,
+      "sha256": "58c6499de6d127e507e742f6755aa14b083a0ba189e069da49427aa226ba0361"
+    },
+    "runtime-lines.txt.gz": {
+      "bytes": 2326,
+      "sha256": "c645526f7b8fdc89a0a3460bb7b07aab8c48942ffe75a610a89921c09bf03f6f"
+    },
+    "fixtures/source-pin.json.gz": {
+      "bytes": 362577,
+      "sha256": "833604c77e244d447d5864135e7940abe35407e6d6c7775a40136e6b00f11483"
+    },
+    "fixtures/working-baseline.json.gz": {
+      "bytes": 69649,
+      "sha256": "d04ffedac325df310f9e4e74ff5dcb5437b84f4226bf2ff4af530cbdeabe5deb"
+    },
+    "first-attempt/probe.log.gz": {
+      "bytes": 17556,
+      "sha256": "b35384f9ed5791b734cfb262962dca9be893c14619a6d9e62c62ba0a7993e1f8"
+    },
+    "first-attempt/result.json.gz": {
+      "bytes": 10661,
+      "sha256": "dba7dfec390bef65d31b717643d66d3a9da8baf32a289dea59560749b5a0f1b3"
+    },
+    "first-attempt/before-result.json.gz": {
+      "bytes": 5888,
+      "sha256": "f2bd7a0c7d6e43f19c4064bd264568e5ff4407317f0e7af287d448d9891cde80"
+    },
+    "first-attempt/after-result.json.gz": {
+      "bytes": 8249,
+      "sha256": "46e7541d0205e4dc084521a31d53805f2112710aac156a5a3942d5178e8b5a1d"
+    },
+    "first-attempt/runtime-lines.txt.gz": {
+      "bytes": 2868,
+      "sha256": "ad25e5152f2c48effbb7139de4671be4767c0db80e1d5f8cd2b61f0c3c49db04"
+    }
+  },
+  "limits": "Author actual disk custody proof uses identified inherited working dependencies; separate independent clean-tree review is required. Original warning attempt retained. No runtime activation."
+}

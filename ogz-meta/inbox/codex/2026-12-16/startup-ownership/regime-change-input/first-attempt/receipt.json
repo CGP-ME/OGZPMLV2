@@ -1,0 +1,13 @@
+{
+  "status": "behavior_assertions_passed_with_fixture_reporting_warning",
+  "exitCode": 0,
+  "boundary": "Fixture called OrderExecutor._completeTradeExecution directly without executeTrade-produced decisionId; source owner at core/OrderExecutor.js:3252, persistence consumer at 4358 and TradeJournalBridge requirement at 228. No production changes.",
+  "files": {
+    "after-result.json": "bd86dc5eb84d018c62cd025652d13159b16d55af1cb4e2c386d60ab7ad9d9895",
+    "result.json": "13f7e216faa6191e4a58cbf3d900357bfb43934bc5837b7106e3de0ae85903b1",
+    "runtime-lines.txt": "9cfcf387852a9692450a12edefeb8537bd190b9285bee9721f72956c8777344a",
+    "before-result.json": "e509a6be343b9e0a185d0e7557a3e156c4f7cbd8a3d542a7648853ecf9c13489",
+    "probe.log": "4d090ec219305b2f5c0518d9e43131046e0f984190f9bae520c9e7c5f33d15cf",
+    "regime-change-input.cjs": "5b9b561a009a61d782175d0191c2ee481a6fc2939718faba15363900fa40b523"
+  }
+}

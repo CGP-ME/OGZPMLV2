@@ -1,0 +1,41 @@
+{
+  "baseTree": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+  "candidateTree": "9bf6668d386c1fb5ee9c39b11b0311a1961f7911",
+  "files": {
+    "core/ExitContractManager.js": {
+      "candidateBlob": "92cd0dc0e4fb727360e866baddb7085f65a38ded",
+      "candidateSha256": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+      "candidateBytes": 52826,
+      "candidateLines": 1186,
+      "baseSha256": "7d858ba8fd6b91c52c0e0b629bcad1eb7535ca27c2513815145eb4321a6974fe"
+    },
+    "core/PolicyBuilder.js": {
+      "candidateBlob": "e2395a3a4a9b1a46c7a9e11c20dbe9e38bf0d1b1",
+      "candidateSha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+      "candidateBytes": 24110,
+      "candidateLines": 576,
+      "baseSha256": "ad3ea0cbfdf58455104446681d783ed73d990b99082068c6d3e077e5fe9a6039"
+    },
+    "core/RegimeDetector.js": {
+      "candidateBlob": "73e4440fe7614c4d924951f0eddc7a43a3b989cf",
+      "candidateSha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+      "candidateBytes": 14715,
+      "candidateLines": 348,
+      "baseSha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48"
+    },
+    "core/StrategyOrchestrator.js": {
+      "candidateBlob": "3a6b7337d6566877668c170721303f75e81b86fe",
+      "candidateSha256": "76dd46ee334af594bfed291945499a7c8b27e579fc943065afb33be2da95d17b",
+      "candidateBytes": 134211,
+      "candidateLines": 2992,
+      "baseSha256": "57de1b3acd4244c3f6a5bcaf50588259cf3ca0f1c7551f2f9448643ef27486d1"
+    },
+    "core/TradingLoop.js": {
+      "candidateBlob": "f3120db32fcbce30ee94ee911991a92a3cd2c1e7",
+      "candidateSha256": "e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98",
+      "candidateBytes": 103911,
+      "candidateLines": 2350,
+      "baseSha256": "c2f421e187e1b7ebdf84fdd29fb72a3940a26d7ae458c0525bdd8ea00d9bb022"
+    }
+  }
+}

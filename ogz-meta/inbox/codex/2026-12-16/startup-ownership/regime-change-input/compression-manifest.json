@@ -1,0 +1,113 @@
+{
+  "files": [
+    {
+      "original": "probe.log",
+      "archive": "probe.log.gz",
+      "bytes": 167153,
+      "sha256": "10c8aaf8e4103ef0cda7f38cc1217a1daf567b31892176e942781517f4339e09",
+      "compressedBytes": 17593,
+      "compressedSha256": "61399b2b7263250425c9000d237e573435d3c1c9f69e0f9250c9f2c801babeb0",
+      "roundTripVerified": true
+    },
+    {
+      "original": "result.json",
+      "archive": "result.json.gz",
+      "bytes": 136751,
+      "sha256": "3cb117d45af3653f4e390bfc54698e6069cf00b84d68a071ee0264ee39262899",
+      "compressedBytes": 10787,
+      "compressedSha256": "f405cb4496be291efdc70502e58638a3a4efc874001bbe111645288290205047",
+      "roundTripVerified": true
+    },
+    {
+      "original": "before-result.json",
+      "archive": "before-result.json.gz",
+      "bytes": 18917,
+      "sha256": "a552bbd1a9bdb0f9a850a9f156276c118a4b614fec18d6c2edbf7075a928e202",
+      "compressedBytes": 5948,
+      "compressedSha256": "87612cfe268f8420b78eaa864c5ced0d8d35a40d88b92e1eda80bf03f50b3758",
+      "roundTripVerified": true
+    },
+    {
+      "original": "after-result.json",
+      "archive": "after-result.json.gz",
+      "bytes": 102338,
+      "sha256": "92ad5229022bfa692eb1f879930fa0fbd415fc099972965085828a84a87fb040",
+      "compressedBytes": 8306,
+      "compressedSha256": "58c6499de6d127e507e742f6755aa14b083a0ba189e069da49427aa226ba0361",
+      "roundTripVerified": true
+    },
+    {
+      "original": "runtime-lines.txt",
+      "archive": "runtime-lines.txt.gz",
+      "bytes": 11513,
+      "sha256": "73b45d0d5959abf895bd3b7cabc83b4c43d7570c015c12b59a8b08d106ae29c4",
+      "compressedBytes": 2326,
+      "compressedSha256": "c645526f7b8fdc89a0a3460bb7b07aab8c48942ffe75a610a89921c09bf03f6f",
+      "roundTripVerified": true
+    },
+    {
+      "original": "fixtures/source-pin.json",
+      "archive": "fixtures/source-pin.json.gz",
+      "bytes": 1984902,
+      "sha256": "d53f7820cd4c8644368f3c3408ffd7c6888354f875a0eda72027843be086f741",
+      "compressedBytes": 362577,
+      "compressedSha256": "833604c77e244d447d5864135e7940abe35407e6d6c7775a40136e6b00f11483",
+      "roundTripVerified": true
+    },
+    {
+      "original": "fixtures/working-baseline.json",
+      "archive": "fixtures/working-baseline.json.gz",
+      "bytes": 338286,
+      "sha256": "2bc63b61c8897103ab631f642bf5a40499b868c7e215492e043d3ca2394f117c",
+      "compressedBytes": 69649,
+      "compressedSha256": "d04ffedac325df310f9e4e74ff5dcb5437b84f4226bf2ff4af530cbdeabe5deb",
+      "roundTripVerified": true
+    },
+    {
+      "original": "first-attempt/probe.log",
+      "archive": "first-attempt/probe.log.gz",
+      "bytes": 166535,
+      "sha256": "4d090ec219305b2f5c0518d9e43131046e0f984190f9bae520c9e7c5f33d15cf",
+      "compressedBytes": 17556,
+      "compressedSha256": "b35384f9ed5791b734cfb262962dca9be893c14619a6d9e62c62ba0a7993e1f8",
+      "roundTripVerified": true
+    },
+    {
+      "original": "first-attempt/result.json",
+      "archive": "first-attempt/result.json.gz",
+      "bytes": 136396,
+      "sha256": "13f7e216faa6191e4a58cbf3d900357bfb43934bc5837b7106e3de0ae85903b1",
+      "compressedBytes": 10661,
+      "compressedSha256": "dba7dfec390bef65d31b717643d66d3a9da8baf32a289dea59560749b5a0f1b3",
+      "roundTripVerified": true
+    },
+    {
+      "original": "first-attempt/before-result.json",
+      "archive": "first-attempt/before-result.json.gz",
+      "bytes": 18759,
+      "sha256": "e509a6be343b9e0a185d0e7557a3e156c4f7cbd8a3d542a7648853ecf9c13489",
+      "compressedBytes": 5888,
+      "compressedSha256": "f2bd7a0c7d6e43f19c4064bd264568e5ff4407317f0e7af287d448d9891cde80",
+      "roundTripVerified": true
+    },
+    {
+      "original": "first-attempt/after-result.json",
+      "archive": "first-attempt/after-result.json.gz",
+      "bytes": 102181,
+      "sha256": "bd86dc5eb84d018c62cd025652d13159b16d55af1cb4e2c386d60ab7ad9d9895",
+      "compressedBytes": 8249,
+      "compressedSha256": "46e7541d0205e4dc084521a31d53805f2112710aac156a5a3942d5178e8b5a1d",
+      "roundTripVerified": true
+    },
+    {
+      "original": "first-attempt/runtime-lines.txt",
+      "archive": "first-attempt/runtime-lines.txt.gz",
+      "bytes": 12098,
+      "sha256": "9cfcf387852a9692450a12edefeb8537bd190b9285bee9721f72956c8777344a",
+      "compressedBytes": 2868,
+      "compressedSha256": "ad25e5152f2c48effbb7139de4671be4767c0db80e1d5f8cd2b61f0c3c49db04",
+      "roundTripVerified": true
+    }
+  ],
+  "originalsRetainedLocally": true
+}

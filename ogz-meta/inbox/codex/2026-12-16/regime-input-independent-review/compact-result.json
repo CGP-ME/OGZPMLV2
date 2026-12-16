@@ -1,0 +1,172 @@
+{
+  "candidateTree": "9bf6668d386c1fb5ee9c39b11b0311a1961f7911",
+  "baseTree": "30705bd99edfbcc1cd35e830021e38a5e8d2adbf",
+  "outcome": "no_actionable_introduced_defect_found_in_bounded_review",
+  "passed": 32,
+  "failed": 0,
+  "configurationErrors": [],
+  "configuredStrategyFlags": {
+    "RSI2MeanReversion": true,
+    "MarketRegime": false
+  },
+  "loadedLocalModuleCount": 33,
+  "boundaries": [
+    "Synthetic native candles and synthetic credentials only",
+    "Actual detector, IndicatorEngine, PolicyBuilder, FrozenExitPolicy, ECM and TradingLoop exit-context method",
+    "Frame lookup is a fixture data provider; no detector, policy or exit method is mocked",
+    "Contract provenance handoff is source-traced; this fixture does not run full orchestrator arbitration or broker fills",
+    "JSON policy round trip is exercised; host StateManager journals and runtime are not read"
+  ],
+  "checks": [
+    {
+      "name": "up valid input",
+      "pass": true
+    },
+    {
+      "name": "up actual ATR definition",
+      "pass": true
+    },
+    {
+      "name": "down valid input",
+      "pass": true
+    },
+    {
+      "name": "down actual ATR definition",
+      "pass": true
+    },
+    {
+      "name": "range valid input",
+      "pass": true
+    },
+    {
+      "name": "range actual ATR definition",
+      "pass": true
+    },
+    {
+      "name": "up classification",
+      "pass": true
+    },
+    {
+      "name": "down classification",
+      "pass": true
+    },
+    {
+      "name": "range classification",
+      "pass": true
+    },
+    {
+      "name": "long saved provenance",
+      "pass": true
+    },
+    {
+      "name": "long saved hash",
+      "pass": true
+    },
+    {
+      "name": "long same regime",
+      "pass": true
+    },
+    {
+      "name": "long changed regime",
+      "pass": true
+    },
+    {
+      "name": "long stop independent of missing regime",
+      "pass": true
+    },
+    {
+      "name": "short saved provenance",
+      "pass": true
+    },
+    {
+      "name": "short saved hash",
+      "pass": true
+    },
+    {
+      "name": "short same regime",
+      "pass": true
+    },
+    {
+      "name": "short changed regime",
+      "pass": true
+    },
+    {
+      "name": "short stop independent of missing regime",
+      "pass": true
+    },
+    {
+      "name": "legacy entry",
+      "pass": true
+    },
+    {
+      "name": "missing current",
+      "pass": true
+    },
+    {
+      "name": "insufficient current",
+      "pass": true
+    },
+    {
+      "name": "current timestamp absent",
+      "pass": true
+    },
+    {
+      "name": "current frame differs",
+      "pass": true
+    },
+    {
+      "name": "caller frame differs",
+      "pass": true
+    },
+    {
+      "name": "definition changed",
+      "pass": true
+    },
+    {
+      "name": "saved label mismatch",
+      "pass": true
+    },
+    {
+      "name": "actual current exit selects saved trade frame",
+      "pass": true
+    },
+    {
+      "name": "actual current exit input matches detector",
+      "pass": true
+    },
+    {
+      "name": "actual current exit comparison",
+      "pass": true
+    },
+    {
+      "name": "current configured RSI2 entry reachable",
+      "pass": true
+    },
+    {
+      "name": "reachable RSI2 entry regime available",
+      "pass": true
+    }
+  ],
+  "distinctUnavailableReasons": [
+    "current_insufficient_regime_history",
+    "current_regime_observation_time_unavailable",
+    "entry_regime_record_mismatch",
+    "missing_current_regime_input",
+    "missing_entry_regime_provenance",
+    "regime_definition_changed",
+    "regime_timeframe_mismatch"
+  ],
+  "attempts": [
+    {
+      "name": "attempt-1",
+      "exitCode": 1,
+      "reason": "fixture_import_path_error_before_behavior_cases",
+      "sha256": "76c8f4e6e4b0795d585275106b47c5f2e8f10389847f5458497918030e7aa861"
+    },
+    {
+      "name": "corrected",
+      "exitCode": 0,
+      "sha256": "c44c12a783e0f4040bcc42b723f2004c198bf1faca625263b48f0f7ae6459c0d"
+    }
+  ]
+}
