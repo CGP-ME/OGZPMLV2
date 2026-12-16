@@ -1,0 +1,437 @@
+{
+  "capturedAt": "2026-12-16T09:30:27.476209+00:00",
+  "head": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "branch": "codex/archive-legacy-env",
+  "worktreeModuleEqualsHead": true,
+  "sources": {
+    "modules/BreakAndRetest.js": {
+      "bytes": 26967,
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0"
+    },
+    "core/CandleHelper.js": {
+      "bytes": 3845,
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    "core/StrategyOrchestrator.js": {
+      "bytes": 133630,
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97"
+    },
+    "core/TradingLoop.js": {
+      "bytes": 102905,
+      "sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2"
+    },
+    "core/CandleProcessor.js": {
+      "bytes": 62219,
+      "sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7"
+    },
+    "run-empire-v2.js": {
+      "bytes": 189936,
+      "sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970"
+    },
+    "config/settings.json": {
+      "bytes": 143703,
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5"
+    },
+    "scripts/test-isolated.py": {
+      "bytes": 6207,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": {
+      "bytes": 13641,
+      "sha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+    }
+  },
+  "history": [
+    {
+      "commit": "5d5a6cfb68486e7536ee5b94327f36cce09d46f9",
+      "subject": "Fixed BreakRetest exit geometry settings ownership",
+      "blob": "eecf9046d03300fb9933c0718ca3b493e33c9684",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "chronologyLines": [
+        {
+          "line": 88,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 116,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 121,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 129,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 153,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 349,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 363,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 394,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 409,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 471,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "b29605cf1ade61c82e8ea1de5ecbf4cd67d45dbb",
+      "subject": "Connect canonical BreakRetest controls",
+      "blob": "f96698ac2bc79634d27c494a010966c3ecf220a1",
+      "sha256": "7393b0b3b9e852d54719c6278c4ab84eba783b5369ac7a3aedea515c973211db",
+      "chronologyLines": [
+        {
+          "line": 84,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 112,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 117,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 125,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 149,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 345,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 359,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 389,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 404,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 466,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "c54a769ca3796926ce35d5863fc0ab1bfa5fe6ea",
+      "subject": "Connect canonical strategy switches with observation continuity",
+      "blob": "f4b439b2cae1a2c9d339866dee79e582616ec485",
+      "sha256": "529a5bd252cf1c32ac3d74e79025f5f357ec9dd054f93ef865b3aaf3574644d2",
+      "chronologyLines": [
+        {
+          "line": 145,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 173,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 178,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 186,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 210,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 402,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 416,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 445,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 460,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 522,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "44a3fd32b3ddc18bee984a17329db9797615f757",
+      "subject": "STOP1: inject runtime config into strategy construction",
+      "blob": "e9f29d752508f5879a0e4a09264a6bf025e74012",
+      "sha256": "78c714a3f88de2893195df2923644c37da6c340327aeaa044d0ae017e80f3883",
+      "chronologyLines": [
+        {
+          "line": 141,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 169,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 174,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 182,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 206,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 398,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 412,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 441,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 456,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 518,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "3549ac25fe61063786c559062eb6c818b2ea877d",
+      "subject": "Revert \"STOP1: consolidate canonical config and typed backtest launches\"",
+      "blob": "26dcfa3b03a93f7b7aefdfd442d66c4dae27c770",
+      "sha256": "4db9aed5b05e88208f1531b273bc8e8b0d455b3dcf295f435a45bdd3ec733ac8",
+      "chronologyLines": [
+        {
+          "line": 118,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 146,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 151,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 159,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 183,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 376,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 390,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 419,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 434,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 490,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "d8096a0d885a5d6b49ad2db9e99c0b9602a8a85b",
+      "subject": "STOP1: consolidate canonical config and typed backtest launches",
+      "blob": "e9f29d752508f5879a0e4a09264a6bf025e74012",
+      "sha256": "78c714a3f88de2893195df2923644c37da6c340327aeaa044d0ae017e80f3883",
+      "chronologyLines": [
+        {
+          "line": 141,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 169,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 174,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 182,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 206,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 398,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 412,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 441,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 456,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 518,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "df993299053c2b19ae28b01054a31fd4b1c8714b",
+      "subject": "Fixed structural exit geometry producers",
+      "blob": "26dcfa3b03a93f7b7aefdfd442d66c4dae27c770",
+      "sha256": "4db9aed5b05e88208f1531b273bc8e8b0d455b3dcf295f435a45bdd3ec733ac8",
+      "chronologyLines": [
+        {
+          "line": 118,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 146,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 151,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 159,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 183,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 376,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 390,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 419,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 434,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 490,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    },
+    {
+      "commit": "37509dc38e1ebb2c7198ca7d7c447c7fe880ed05",
+      "subject": "feat: Add BacktestRecorder + BreakAndRetest strategy",
+      "blob": "65f63c956020565bd4f28fc10ecaae39414de831",
+      "sha256": "620270b2bce5dc486c37d1190565f89aa7cddae89d6766637e8247415f4d0fdd",
+      "chronologyLines": [
+        {
+          "line": 107,
+          "text": "this.barCount++;"
+        },
+        {
+          "line": 135,
+          "text": "if (!this.activeBreak) {"
+        },
+        {
+          "line": 140,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 148,
+          "text": "this.battleZone.candles.push(candle);"
+        },
+        {
+          "line": 172,
+          "text": "if (this.activeBreak && !this.battleZone) {"
+        },
+        {
+          "line": 365,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 379,
+          "text": "candles: [candle],"
+        },
+        {
+          "line": 408,
+          "text": "for (const cd of bz.candles) {"
+        },
+        {
+          "line": 423,
+          "text": "const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;"
+        },
+        {
+          "line": 473,
+          "text": "const breaksFlagLow = price < bz.flagLow && isBearishCandle;"
+        }
+      ]
+    }
+  ],
+  "recordedActivation": {
+    "receipt": "ogz-meta/inbox/codex/2026-12-15/logging-paper-activation/README.md",
+    "head": "541b7f95b05436471446c89f89c2ada4a12630fc",
+    "recordedModuleSha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+    "matchesWorkingModule": true,
+    "limits": "Dated restart/source custody receipt; no fresh process inspection or module-cache attestation. Startup held before market-feed operation."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "baseCommit": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "baseTree": "0f5e182aa8d91c62ca69ec10f11d4c08528ebb78",
+  "candidateTree": "5d710985469d99ecf85c0a9d9e5c3af5b04c1dc4",
+  "changedPaths": [
+    "modules/BreakAndRetest.js"
+  ],
+  "files": [
+    {
+      "path": "modules/BreakAndRetest.js",
+      "bytes": 27807,
+      "lines": 673,
+      "sha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf"
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "bytes": 3845,
+      "lines": 104,
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "bytes": 133630,
+      "lines": 2980,
+      "sha256": "dc3b9f9d723ad8db755e46af76e19c408cab1b6b21a767e6dbd5fae5e73b7a97"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "bytes": 189936,
+      "lines": 4019,
+      "sha256": "12c18a1f8acd327fa5e3b7e33058f31375d243032b28c72bef34313550ec5970"
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "bytes": 1482,
+      "lines": 32,
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e"
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "bytes": 62219,
+      "lines": 1376,
+      "sha256": "ba2fcf4e993e305c6d80a85b4c900edd9244116e07330f342c4f1df53ce107e7"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "bytes": 47856,
+      "lines": 864,
+      "sha256": "3cb05658952b689b6e7ee6f5689b6e0c465696fc163e0a01c3a1b1da9bb2db61"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "bytes": 102905,
+      "lines": 2327,
+      "sha256": "21cf87a20b67da8a2bac33fcc8c1216c8b5f53968df14f2c536b6031f5e964f2"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 144004,
+      "lines": 4209,
+      "sha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+    }
+  ],
+  "reviewerFixtureSha256": "0de24a8abde32df49946a1291971c10a43f3fd20c242c574dc8a93d65600907f",
+  "isolatedHelperExit": 0,
+  "productionChangesMadeByReviewer": false
+}

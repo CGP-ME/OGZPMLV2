@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs",
+    "before"
+  ],
+  "startedAt": "2026-12-16T09:31:26.098721+00:00",
+  "completedAt": "2026-12-16T09:31:26.804555+00:00",
+  "seconds": 0.7058097086846828,
+  "exitCode": 0,
+  "fullOutputPath": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/before.log",
+  "outputBytes": 262013,
+  "outputSha256": "51ab862fa5a61e753c7effb41db0d8ba3518383147da3437cac50fa1d1ca0dd9"
+}

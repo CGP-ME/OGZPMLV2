@@ -1,0 +1,136 @@
+diff --git a/modules/BreakAndRetest.js b/modules/BreakAndRetest.js
+index eecf9046..ce90b6fc 100644
+--- a/modules/BreakAndRetest.js
++++ b/modules/BreakAndRetest.js
+@@ -35,7 +35,7 @@
+ 
+ 'use strict';
+ 
+-const { c, o, h, l, v } = require('../core/CandleHelper');
++const { c, o, h, l, t } = require('../core/CandleHelper');
+ 
+ function isFinitePositivePrice(value) {
+   return Number.isFinite(value) && value > 0;
+@@ -59,6 +59,7 @@ class BreakAndRetest {
+     this.battleZone = null;      // { enteredBar, candles[], level, direction }
+     this.ntz = null;             // { upper, lower } — No Trade Zone
+     this.barCount = 0;
++    this.lastCandleTime = null;
+     this.atr = 0;
+     this.recentCandles = [];     // Bounded at sessionLookback + 50
+ 
+@@ -85,6 +86,13 @@ class BreakAndRetest {
+       return this._emptySignal();
+     }
+ 
++    // The caller supplies completed candles to a symbol/timeframe-owned instance.
++    // Re-evaluation or an older event must not advance or replay its setup.
++    const candleTime = t(candle);
++    if (this.lastCandleTime !== null && candleTime <= this.lastCandleTime) {
++      return this._emptySignal();
++    }
++    this.lastCandleTime = candleTime;
+     this.barCount++;
+     const price = c(candle);
+     const candleHigh = h(candle);
+@@ -115,11 +123,15 @@ class BreakAndRetest {
+     // ─── PHASE 4: Detect new break ───
+     if (!this.activeBreak) {
+       this._detectBreak(candle, priceHistory);
+-    }
+-
+-    // ─── PHASE 5: Watch for retest (Battle Zone entry) ───
+-    if (this.activeBreak && !this.battleZone) {
+-      this._detectRetest(candle);
++    } else if (!this.battleZone) {
++      // ─── PHASE 5: A later candle can retest an unexpired break ───
++      const barsWaiting = this.barCount - this.activeBreak.breakBar;
++      if (barsWaiting > config.maxRetestWait) {
++        this._logSignal('RETEST_TIMEOUT', `No retest after ${barsWaiting} bars — break expired`);
++        this._resetState();
++      } else {
++        this._detectRetest(candle);
++      }
+     }
+ 
+     // ─── PHASE 6: Read Battle Zone price action ───
+@@ -149,22 +161,13 @@ class BreakAndRetest {
+       }
+     }
+ 
+-    // ─── PHASE 7: Expire stale breaks waiting for retest ───
+-    if (this.activeBreak && !this.battleZone) {
+-      const barsWaiting = this.barCount - this.activeBreak.breakBar;
+-      if (barsWaiting > config.maxRetestWait) {
+-        this._logSignal('RETEST_TIMEOUT', `No retest after ${barsWaiting} bars — break expired`);
+-        this._resetState();
+-      }
+-    }
+-
+     // ─── NTZ OVERRIDE: suppress if signal would fire inside NTZ ───
+     if (inNTZ && signal.direction !== 'neutral') {
+       this._logSignal('NTZ_SUPPRESSED', `Signal suppressed — inside No Trade Zone`);
+       return this._emptySignal();
+     }
+ 
+-    return signal;
++    return signal.direction === 'neutral' ? this._emptySignal() : signal;
+   }
+ 
+   // ═══════════════════════════════════════════════════════════════
+@@ -346,7 +349,7 @@ class BreakAndRetest {
+       if (Math.abs(price - level) <= retestZone || l(candle) <= level + retestZone) {
+         this.battleZone = {
+           enteredBar: this.barCount,
+-          candles: [candle],
++          candles: [], // _update appends this retest once, like each later candle.
+           level: level,
+           direction: 'bullish',
+           breakoutHigh: this.activeBreak.breakoutHigh,
+@@ -360,7 +363,7 @@ class BreakAndRetest {
+       if (Math.abs(price - level) <= retestZone || h(candle) >= level - retestZone) {
+         this.battleZone = {
+           enteredBar: this.barCount,
+-          candles: [candle],
++          candles: [], // _update appends this retest once, like each later candle.
+           level: level,
+           direction: 'bearish',
+           breakoutLow: this.activeBreak.breakoutLow,
+@@ -390,11 +393,17 @@ class BreakAndRetest {
+     const isBullishCandle = price > candleOpen;
+     const isBearishCandle = price < candleOpen;
+ 
+-    // Update flag boundaries
+-    for (const cd of bz.candles) {
++    // Compare this close with the preceding battle range. The current candle
++    // is already the final list entry, but cannot define its own flag breakout.
++    for (const cd of bz.candles.slice(0, -1)) {
+       if (h(cd) > bz.flagHigh) bz.flagHigh = h(cd);
+       if (l(cd) < bz.flagLow) bz.flagLow = l(cd);
+     }
++    const precedingFlagHigh = bz.flagHigh;
++    const precedingFlagLow = bz.flagLow;
++    // Keep the confirmation candle's wick in the structural stop geometry.
++    bz.flagHigh = Math.max(bz.flagHigh, candleHigh);
++    bz.flagLow = Math.min(bz.flagLow, candleLow);
+ 
+     // ─── BULLISH ENTRY: Break & Retest Long ───
+     if (bz.direction === 'bullish') {
+@@ -406,7 +415,7 @@ class BreakAndRetest {
+       // Check for engulfing / strong bullish candle breaking flag
+       const isEngulfing = this._isBullishEngulfing(candle, bz.candles);
+       const isStrongBullish = isBullishCandle && body > this.atr * config.strongCandleAtrMultiplier;
+-      const breaksFlagHigh = price > bz.flagHigh && isBullishCandle;
++      const breaksFlagHigh = price > precedingFlagHigh && isBullishCandle;
+ 
+       // ENTRY CONDITION: Defending wicks + bullish confirmation + flag break
+       if ((isEngulfing || isStrongBullish) && (breaksFlagHigh || defendingWicks >= config.minimumDefendingWicks)) {
+@@ -468,7 +477,7 @@ class BreakAndRetest {
+       // Check for engulfing / strong bearish candle breaking flag
+       const isEngulfing = this._isBearishEngulfing(candle, bz.candles);
+       const isStrongBearish = isBearishCandle && body > this.atr * config.strongCandleAtrMultiplier;
+-      const breaksFlagLow = price < bz.flagLow && isBearishCandle;
++      const breaksFlagLow = price < precedingFlagLow && isBearishCandle;
+ 
+       // ENTRY CONDITION: Rejection wicks + bearish confirmation + flag break
+       if ((isEngulfing || isStrongBearish) && (breaksFlagLow || rejectionWicks >= config.minimumDefendingWicks)) {

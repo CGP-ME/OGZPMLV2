@@ -1,0 +1,17 @@
+{
+  "capturedAt": "2026-12-16T09:34:16.214513+00:00",
+  "baseHead": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "moduleGitBlob": "ce90b6fcb9db07c3af9ae0ac9318a3a00b7015d6",
+  "sourceSha256": {
+    "modules/BreakAndRetest.js": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+    "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+  },
+  "patchSha256": "7755df6bb3a5d383be1eceac5a508c1239ee78356a55374d9e0fd73dd57d94bc",
+  "verification": "86/86 actual-method checks; all retained neutral rows agree with resulting state",
+  "independentReview": "pending parent assignment; this author verification is not independent review",
+  "activation": "none; no runtime, PM2, state or settings changes",
+  "delivery": "no commits or staging by this agent"
+}

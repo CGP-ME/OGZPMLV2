@@ -1,0 +1,886 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 3: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 3 bars, 3 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 5 bars, 3 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 5 bars, 3 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 18: BREAK_BULLISH - Broke above 101.00 (1x tested)
+[BreakRetest] Bar 18: RETEST_BULLISH - Price returned to 101.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 4: INVALIDATED - Level 100.00 reclaimed — setup dead
+[BreakRetest] Bar 9: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 9: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 12: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 5 bars, 3 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 13: BREAK_BULLISH - Broke above 101.00 (1x tested)
+[BreakRetest] Bar 13: RETEST_BULLISH - Price returned to 101.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 3: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 3 bars, 3 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 5 bars, 3 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 5 bars, 3 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 16: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 18: BREAK_BEARISH - Broke below 99.00 (1x tested)
+[BreakRetest] Bar 18: RETEST_BEARISH - Price returned to 99.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 4: INVALIDATED - Level 100.00 reclaimed — setup dead
+[BreakRetest] Bar 9: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 9: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 12: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 5 bars, 3 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 13: BREAK_BEARISH - Broke below 99.00 (1x tested)
+[BreakRetest] Bar 13: RETEST_BEARISH - Price returned to 99.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 3 bars, 1 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 22: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 23: RETEST_TIMEOUT - No retest after 21 bars — break expired
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 3 bars, 1 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 18: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 4: INVALIDATED - Level 100.00 reclaimed — setup dead
+[BreakRetest] Bar 9: BREAK_BULLISH - Broke above 100.00 (1x tested)
+[BreakRetest] Bar 10: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 12: ENTRY_LONG - BREAK_RETEST LONG: Broke 100, retested 3 bars, 1 defending wicks, strong_bullish, S/R tested 1x
+[BreakRetest] Bar 13: BREAK_BULLISH - Broke above 101.00 (1x tested)
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 3 bars, 1 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 22: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 23: RETEST_TIMEOUT - No retest after 21 bars — break expired
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 5: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 3 bars, 1 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 18: BATTLE_EXPIRED - Battle zone expired after 16 candles
+[BreakRetest] Bar 2: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 3: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 4: INVALIDATED - Level 100.00 reclaimed — setup dead
+[BreakRetest] Bar 9: BREAK_BEARISH - Broke below 100.00 (1x tested)
+[BreakRetest] Bar 10: RETEST_BEARISH - Price returned to 100.00 — entering Battle Zone
+[BreakRetest] Bar 12: ENTRY_SHORT - BREAK_RETEST SHORT: Broke 100, retested 3 bars, 1 rejection wicks, strong_bearish, S/R tested 1x
+[BreakRetest] Bar 13: BREAK_BEARISH - Broke below 99.00 (1x tested)
+{
+  "sourceIdentity": {
+    "base": "b059a78d04b8181803bc3eae70321157ba934d4b",
+    "candidate": "5d710985469d99ecf85c0a9d9e5c3af5b04c1dc4",
+    "candleHelperSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "settingsSha256": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e"
+  },
+  "comparisons": [
+    {
+      "label": "base",
+      "sourceSha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "results": [
+        {
+          "side": "long",
+          "breakState": {
+            "direction": "neutral",
+            "active": "bullish",
+            "battleCount": 2,
+            "reportedBattle": {
+              "level": 100,
+              "candles": 1,
+              "direction": "bullish"
+            }
+          },
+          "duplicateUnchanged": false,
+          "olderUnchanged": false,
+          "firstRetestCount": 3,
+          "confirmation": {
+            "direction": "buy",
+            "confidence": 0.6900000000000001,
+            "reason": "BREAK_RETEST LONG: Broke 100, retested 5 bars, 3 defending wicks, strong_bullish, S/R tested 1x",
+            "stopLoss": 98.53571428571429,
+            "takeProfit": 107.19642857142856,
+            "pt2": 101,
+            "overrideLevels": {
+              "stopLoss": 98.53571428571429,
+              "takeProfit": 107.19642857142856,
+              "pt2": 101
+            },
+            "riskReward": 1.499999999999998,
+            "entryType": "break_retest_long",
+            "levelPrice": 100,
+            "battleCandles": 5,
+            "defendingWicks": 3
+          },
+          "inclusiveRetestCount": 0,
+          "lateRetest": {
+            "direction": "neutral",
+            "active": null,
+            "battleCount": 0
+          },
+          "observedThenEnabled": {
+            "direction": "buy",
+            "confidence": 0.6900000000000001,
+            "reason": "BREAK_RETEST LONG: Broke 100, retested 5 bars, 3 defending wicks, strong_bullish, S/R tested 1x",
+            "stopLoss": 98.53571428571429,
+            "takeProfit": 107.19642857142856,
+            "pt2": 101,
+            "overrideLevels": {
+              "stopLoss": 98.53571428571429,
+              "takeProfit": 107.19642857142856,
+              "pt2": 101
+            },
+            "riskReward": 1.499999999999998,
+            "entryType": "break_retest_long",
+            "levelPrice": 100,
+            "battleCandles": 5,
+            "defendingWicks": 3
+          },
+          "maxBattle": {
+            "lastValidCount": 0,
+            "nextDirection": "neutral"
+          },
+          "invalidation": {
+            "direction": "neutral",
+            "active": null
+          },
+          "scheduledLevelRefresh": [
+            {
+              "prefixCount": 7,
+              "breakBar": 9,
+              "levelsBefore": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": {
+                "level": 100,
+                "direction": "bullish",
+                "breakBar": 9,
+                "breakoutHigh": 101,
+                "levelTests": 1,
+                "source": "session_high"
+              },
+              "finalDirection": "buy"
+            },
+            {
+              "prefixCount": 8,
+              "breakBar": 10,
+              "levelsBefore": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 101,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": null,
+              "finalDirection": "neutral"
+            }
+          ],
+          "primaryCandles": [
+            {
+              "o": 99,
+              "h": 101,
+              "l": 98.9,
+              "c": 100.8,
+              "v": 100,
+              "t": 1800002400000,
+              "etime": 1800002460000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.7,
+              "h": 100.8,
+              "l": 100.25,
+              "c": 100.5,
+              "v": 100,
+              "t": 1800002460000,
+              "etime": 1800002520000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.5,
+              "h": 100.85,
+              "l": 100.4,
+              "c": 100.6,
+              "v": 100,
+              "t": 1800002520000,
+              "etime": 1800002580000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.6,
+              "h": 102.2,
+              "l": 99.8,
+              "c": 102,
+              "v": 100,
+              "t": 1800002580000,
+              "etime": 1800002640000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            }
+          ]
+        },
+        {
+          "side": "short",
+          "breakState": {
+            "direction": "neutral",
+            "active": "bearish",
+            "battleCount": 2,
+            "reportedBattle": {
+              "level": 100,
+              "candles": 1,
+              "direction": "bearish"
+            }
+          },
+          "duplicateUnchanged": false,
+          "olderUnchanged": false,
+          "firstRetestCount": 3,
+          "confirmation": {
+            "direction": "sell",
+            "confidence": 0.6900000000000001,
+            "reason": "BREAK_RETEST SHORT: Broke 100, retested 5 bars, 3 rejection wicks, strong_bearish, S/R tested 1x",
+            "stopLoss": 101.46428571428571,
+            "takeProfit": 92.80357142857144,
+            "pt2": 99,
+            "overrideLevels": {
+              "stopLoss": 101.46428571428571,
+              "takeProfit": 92.80357142857144,
+              "pt2": 99
+            },
+            "riskReward": 1.499999999999998,
+            "entryType": "break_retest_short",
+            "levelPrice": 100,
+            "battleCandles": 5,
+            "rejectionWicks": 3
+          },
+          "inclusiveRetestCount": 0,
+          "lateRetest": {
+            "direction": "neutral",
+            "active": null,
+            "battleCount": 0
+          },
+          "observedThenEnabled": {
+            "direction": "sell",
+            "confidence": 0.6900000000000001,
+            "reason": "BREAK_RETEST SHORT: Broke 100, retested 5 bars, 3 rejection wicks, strong_bearish, S/R tested 1x",
+            "stopLoss": 101.46428571428571,
+            "takeProfit": 92.80357142857144,
+            "pt2": 99,
+            "overrideLevels": {
+              "stopLoss": 101.46428571428571,
+              "takeProfit": 92.80357142857144,
+              "pt2": 99
+            },
+            "riskReward": 1.499999999999998,
+            "entryType": "break_retest_short",
+            "levelPrice": 100,
+            "battleCandles": 5,
+            "rejectionWicks": 3
+          },
+          "maxBattle": {
+            "lastValidCount": 0,
+            "nextDirection": "neutral"
+          },
+          "invalidation": {
+            "direction": "neutral",
+            "active": null
+          },
+          "scheduledLevelRefresh": [
+            {
+              "prefixCount": 7,
+              "breakBar": 9,
+              "levelsBefore": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": {
+                "level": 100,
+                "direction": "bearish",
+                "breakBar": 9,
+                "breakoutLow": 99,
+                "levelTests": 1,
+                "source": "session_low"
+              },
+              "finalDirection": "sell"
+            },
+            {
+              "prefixCount": 8,
+              "breakBar": 10,
+              "levelsBefore": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 99,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                },
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                }
+              ],
+              "activeAtBreak": null,
+              "finalDirection": "neutral"
+            }
+          ],
+          "primaryCandles": [
+            {
+              "o": 101,
+              "h": 101.1,
+              "l": 99,
+              "c": 99.2,
+              "v": 100,
+              "t": 1800002400000,
+              "etime": 1800002460000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.3,
+              "h": 99.75,
+              "l": 99.2,
+              "c": 99.5,
+              "v": 100,
+              "t": 1800002460000,
+              "etime": 1800002520000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.5,
+              "h": 99.6,
+              "l": 99.15,
+              "c": 99.4,
+              "v": 100,
+              "t": 1800002520000,
+              "etime": 1800002580000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.4,
+              "h": 100.2,
+              "l": 97.8,
+              "c": 98,
+              "v": 100,
+              "t": 1800002580000,
+              "etime": 1800002640000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "candidate",
+      "sourceSha256": "5d6016ff69572dcc0bf9b0f4f60ed3304ce3aceea35361bcc66d8567238832cf",
+      "results": [
+        {
+          "side": "long",
+          "breakState": {
+            "direction": "neutral",
+            "active": "bullish",
+            "battleCount": 0,
+            "reportedBattle": null
+          },
+          "duplicateUnchanged": true,
+          "olderUnchanged": true,
+          "firstRetestCount": 1,
+          "confirmation": {
+            "direction": "buy",
+            "confidence": 0.53,
+            "reason": "BREAK_RETEST LONG: Broke 100, retested 3 bars, 1 defending wicks, strong_bullish, S/R tested 1x",
+            "stopLoss": 99.43571428571428,
+            "takeProfit": 105.84642857142858,
+            "pt2": 101,
+            "overrideLevels": {
+              "stopLoss": 99.43571428571428,
+              "takeProfit": 105.84642857142858,
+              "pt2": 101
+            },
+            "riskReward": 1.5,
+            "entryType": "break_retest_long",
+            "levelPrice": 100,
+            "battleCandles": 3,
+            "defendingWicks": 1
+          },
+          "inclusiveRetestCount": 1,
+          "lateRetest": {
+            "direction": "neutral",
+            "active": null,
+            "battleCount": 0
+          },
+          "observedThenEnabled": {
+            "direction": "buy",
+            "confidence": 0.53,
+            "reason": "BREAK_RETEST LONG: Broke 100, retested 3 bars, 1 defending wicks, strong_bullish, S/R tested 1x",
+            "stopLoss": 99.43571428571428,
+            "takeProfit": 105.84642857142858,
+            "pt2": 101,
+            "overrideLevels": {
+              "stopLoss": 99.43571428571428,
+              "takeProfit": 105.84642857142858,
+              "pt2": 101
+            },
+            "riskReward": 1.5,
+            "entryType": "break_retest_long",
+            "levelPrice": 100,
+            "battleCandles": 3,
+            "defendingWicks": 1
+          },
+          "maxBattle": {
+            "lastValidCount": 15,
+            "nextDirection": "neutral"
+          },
+          "invalidation": {
+            "direction": "neutral",
+            "active": null
+          },
+          "scheduledLevelRefresh": [
+            {
+              "prefixCount": 7,
+              "breakBar": 9,
+              "levelsBefore": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": {
+                "level": 100,
+                "direction": "bullish",
+                "breakBar": 9,
+                "breakoutHigh": 101,
+                "levelTests": 1,
+                "source": "session_high"
+              },
+              "finalDirection": "buy"
+            },
+            {
+              "prefixCount": 8,
+              "breakBar": 10,
+              "levelsBefore": [
+                {
+                  "price": 100,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 101,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 98,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": null,
+              "finalDirection": "neutral"
+            }
+          ],
+          "primaryCandles": [
+            {
+              "o": 99,
+              "h": 101,
+              "l": 98.9,
+              "c": 100.8,
+              "v": 100,
+              "t": 1800002400000,
+              "etime": 1800002460000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.7,
+              "h": 100.8,
+              "l": 100.25,
+              "c": 100.5,
+              "v": 100,
+              "t": 1800002460000,
+              "etime": 1800002520000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.5,
+              "h": 100.85,
+              "l": 100.4,
+              "c": 100.6,
+              "v": 100,
+              "t": 1800002520000,
+              "etime": 1800002580000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 100.6,
+              "h": 102.2,
+              "l": 99.8,
+              "c": 102,
+              "v": 100,
+              "t": 1800002580000,
+              "etime": 1800002640000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            }
+          ]
+        },
+        {
+          "side": "short",
+          "breakState": {
+            "direction": "neutral",
+            "active": "bearish",
+            "battleCount": 0,
+            "reportedBattle": null
+          },
+          "duplicateUnchanged": true,
+          "olderUnchanged": true,
+          "firstRetestCount": 1,
+          "confirmation": {
+            "direction": "sell",
+            "confidence": 0.53,
+            "reason": "BREAK_RETEST SHORT: Broke 100, retested 3 bars, 1 rejection wicks, strong_bearish, S/R tested 1x",
+            "stopLoss": 100.56428571428572,
+            "takeProfit": 94.15357142857142,
+            "pt2": 99,
+            "overrideLevels": {
+              "stopLoss": 100.56428571428572,
+              "takeProfit": 94.15357142857142,
+              "pt2": 99
+            },
+            "riskReward": 1.5,
+            "entryType": "break_retest_short",
+            "levelPrice": 100,
+            "battleCandles": 3,
+            "rejectionWicks": 1
+          },
+          "inclusiveRetestCount": 1,
+          "lateRetest": {
+            "direction": "neutral",
+            "active": null,
+            "battleCount": 0
+          },
+          "observedThenEnabled": {
+            "direction": "sell",
+            "confidence": 0.53,
+            "reason": "BREAK_RETEST SHORT: Broke 100, retested 3 bars, 1 rejection wicks, strong_bearish, S/R tested 1x",
+            "stopLoss": 100.56428571428572,
+            "takeProfit": 94.15357142857142,
+            "pt2": 99,
+            "overrideLevels": {
+              "stopLoss": 100.56428571428572,
+              "takeProfit": 94.15357142857142,
+              "pt2": 99
+            },
+            "riskReward": 1.5,
+            "entryType": "break_retest_short",
+            "levelPrice": 100,
+            "battleCandles": 3,
+            "rejectionWicks": 1
+          },
+          "maxBattle": {
+            "lastValidCount": 15,
+            "nextDirection": "neutral"
+          },
+          "invalidation": {
+            "direction": "neutral",
+            "active": null
+          },
+          "scheduledLevelRefresh": [
+            {
+              "prefixCount": 7,
+              "breakBar": 9,
+              "levelsBefore": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "activeAtBreak": {
+                "level": 100,
+                "direction": "bearish",
+                "breakBar": 9,
+                "breakoutLow": 99,
+                "levelTests": 1,
+                "source": "session_low"
+              },
+              "finalDirection": "sell"
+            },
+            {
+              "prefixCount": 8,
+              "breakBar": 10,
+              "levelsBefore": [
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                },
+                {
+                  "price": 100,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                }
+              ],
+              "levelsAfter": [
+                {
+                  "price": 99,
+                  "type": "low",
+                  "tests": 1,
+                  "source": "session_low"
+                },
+                {
+                  "price": 102,
+                  "type": "high",
+                  "tests": 1,
+                  "source": "session_high"
+                }
+              ],
+              "activeAtBreak": null,
+              "finalDirection": "neutral"
+            }
+          ],
+          "primaryCandles": [
+            {
+              "o": 101,
+              "h": 101.1,
+              "l": 99,
+              "c": 99.2,
+              "v": 100,
+              "t": 1800002400000,
+              "etime": 1800002460000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.3,
+              "h": 99.75,
+              "l": 99.2,
+              "c": 99.5,
+              "v": 100,
+              "t": 1800002460000,
+              "etime": 1800002520000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.5,
+              "h": 99.6,
+              "l": 99.15,
+              "c": 99.4,
+              "v": 100,
+              "t": 1800002520000,
+              "etime": 1800002580000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            },
+            {
+              "o": 99.4,
+              "h": 100.2,
+              "l": 97.8,
+              "c": 98,
+              "v": 100,
+              "t": 1800002580000,
+              "etime": 1800002640000,
+              "timeframe": "1m",
+              "symbol": "TEST",
+              "historyComplete": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "candidateAssertions": "passed"
+}

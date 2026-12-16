@@ -1,0 +1,16 @@
+{
+  "capturedAt": "2026-12-16T09:32:33.665798+00:00",
+  "baseHead": "b059a78d04b8181803bc3eae70321157ba934d4b",
+  "modulePath": "modules/BreakAndRetest.js",
+  "moduleGitBlob": "5689083c4ef75fea95be093b97f787c709cef255",
+  "moduleSha256": "d543e032eebe79a00dc9825d81c2013131710d1482e231c3390973964061e05b",
+  "patchSha256": "c7090d3f43ea899a71e858b0a3b1ec34f4a219d5b67618485e80dbcc5acc5b2b",
+  "fixtureSha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc",
+  "status": "candidate awaiting after verification and independent review",
+  "productionPathsChangedByThisAgent": [
+    "modules/BreakAndRetest.js"
+  ],
+  "noSettingsChanges": true,
+  "noRuntimeChanges": true,
+  "noCommits": true
+}

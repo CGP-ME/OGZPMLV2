@@ -700,3 +700,10 @@ limits on what an operator can know or rely upon, not silently accepted features
 Normal paper decision/fill proof is currently blocked by the startup session
 ownership hold documented above. Calibration and profitable defaults remain
 separate from proving these mechanisms.
+
+## December 16 — BreakRetest event chronology (OBS-006)
+
+- **Operator question:** Did this setup count distinct completed candles, and did its confirmation cross the preceding flag range?
+- **Producer/consumer:** `BreakAndRetest.update/observe` owns each symbol/timeframe event; StrategyOrchestrator consumes its direction, confidence, battle count, wick count and structural geometry. Repeated/older events no longer advance or replay the setup; neutral output describes the resulting state.
+- **Inspection/evidence:** [Actual before/after strategy rows](../../2026-12-16/breakretest-chronology/README.md) and [independent pinned-source sequences](../../2026-12-16/break-retest-independent-review/README.md), December 16. Source plus isolated behavior, both directions, actual public strategy methods; author 86/86 after assertions and independent confirmation/expiry/geometry checks.
+- **Remaining limits:** No new natural paper or customer-rendered receipt. The review separately reproduces a still-open current-candle inclusion error during key-level refresh. This closes event-count/flag-range mechanics only, not every BreakRetest setup, score calibration or Stop 3.
