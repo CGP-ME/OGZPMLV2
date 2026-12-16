@@ -25,10 +25,33 @@ This is an internal evidence index, not published marketing or whole-bot accepta
   data, credentials, tokens, private journals and bank contents out of this catalog.
   A customer docsheet will need curated examples and proof of the actual surface
   customers receive. This request does not itself publish anything.
+- Trey reaffirmed on December 16 that a repair requested for runtime verification
+  is incomplete until the intended running owner loads it and the affected behavior
+  is observed. Keep absence of errors distinct from evidence that the repaired path
+  actually ran. Customer-adjustable plumbing is the current goal; calibration later
+  does not excuse an unconnected setting or a missing explanation.
 
 The separate [provisional-values register](../../2026-12-10/provisional-values-register/README.md)
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
+
+### December 16 — Current settings inventory and acceptance boundary (OBS-001, OBS-002, OBS-022)
+
+- **Question:** Which numbers are configured, where can they be adjusted, and which
+  evidence proves the running bot used them?
+- **Current inspection:** The [values register](../../2026-12-10/provisional-values-register/README.md)
+  now links a complete numeric census of the two canonical files, with committed and
+  working values kept distinct. The actual working ConfigLoader returned 1,540
+  descriptors in an isolated paper-role read. Paths, units, labels and declared
+  application timing are retained in the [receipt](../../2026-12-16/control-register-reconciliation/README.md).
+- **Proof level:** Current source enumeration and isolated descriptor generation.
+  It changes no configured number and proves no universal Save/consumer/browser
+  behavior. Historical natural-runtime and customer-visible proofs below retain
+  their original date/build limits. The December 16 strategy repair batch still
+  requires runtime acceptance; its delivery record is not evidence of activation.
+- **Visible gaps:** The register explicitly tracks the source-owned EMA period pair,
+  internal confidence-sizing curve, inherited exposure control and unfinished
+  customer round-trip evidence. They remain plumbing work, not profitability tuning.
 
 ## Coverage and freshness
 

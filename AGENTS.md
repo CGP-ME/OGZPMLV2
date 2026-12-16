@@ -38,6 +38,13 @@ does not match current doctrine.
   provisional control's exact value, configuration owner, effects, customer surface
   and outstanding calibration evidence. Keep mechanism verification separate from
   calibrated trading values; update this same register when values are replaced.
+- Trey reaffirmed on 2026-12-16: finish customer-configurable plumbing before
+  profitability calibration. Trace setting -> actual strategy/consumer -> receipt;
+  document hardcoded or unconnected controls as unfinished plumbing. Use labeled
+  provisional values for authorized new controls, preserve existing settings, and
+  record exact numbers in the same register. A push or isolated check does not
+  finish requested runtime verification; retain the activation/observed-behavior
+  gap explicitly and complete it under the existing runtime authorization.
 - One logical change, one atomic commit, then push that commit. Keep the
   producer/consumer edits required for that single change together; separate
   independent changes in dependency order. Splitting by filename does not prove

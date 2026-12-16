@@ -46,6 +46,17 @@ effect, customer control and evidence still needed to replace it. A working mech
 does not make its number calibrated. Keep provisional labels visible and preserve
 the old value and supporting receipts when an owner-specific value is later chosen.
 
+**Reaffirmed December 16:** The customer must be able to choose supported entry,
+exit, confidence, confirmation and sizing/boost values through the intended control
+surface. The walk establishes that the selected value reaches its actual owner,
+changes the intended mechanism and is explained truthfully; it does not choose
+profitable values. A hardcoded trading value, ineffective setting or missing
+customer control is unfinished plumbing, not a calibration question. Keep those
+gaps in the same values register. Existing operator/risk settings and broker facts
+must not be silently replaced by generic numbers. When runtime verification was
+requested, finish activation and observe the affected behavior under the existing
+authorization; absence of an error or PM2 online status alone is not proof.
+
 ## Running observability catalog — Trey, 2026-12-08
 
 Read the maintenance instructions in the [bot observability catalog](../inbox/codex/2026-12-08/bot-observability-catalog/README.md)

@@ -28,6 +28,63 @@ limits; recording them does not change their configuration or calibration status
   [observability catalog](../../2026-12-08/bot-observability-catalog/README.md)
   when the observable behavior changes. Do this within the authorized task, not as
   an automatic whole-repo audit, retuning exercise or runtime activation.
+- The [current numeric inventory](current-numeric-inventory.csv) is a dated census
+  of both canonical configuration files, including committed and inherited working
+  values. Refresh it during an authorized reconciliation; preserve its source
+  identity. It supplements the owner/effect/evidence rows, not their verification.
+- Customer control, actual consumption and truthful receipts are plumbing acceptance.
+  Profitability calibration is later work. Record absent controls and hardcoded
+  trading values explicitly; do not hide them behind a tuning-pending label.
+
+## December 16 reconciliation — plumbing first
+
+Trey reaffirmed that supported controls must let customers choose their own values.
+The walk proves the mechanism with labeled provisional inputs; it does not choose
+profitable entry/exit/confidence/boost numbers. Existing settings are preserved,
+including existing risk rules. A provisional score is not a calibrated win probability.
+
+The [complete numeric census](current-numeric-inventory.csv) contains **3,266 paths**
+from the union of committed and working `config/settings.json` (2,089) and
+`config/internals.json` (1,177), pinned to source HEAD `1a84246b`. It includes all
+configured strategy and exit-contract numbers, confidence formulas, regime and
+volume-profile boosts, confluence sizing, higher-frame inputs, launch/experiment
+profiles, and operational numbers. Numeric array members have individual paths.
+Booleans, text choices and frame lists remain in the existing policy tables and
+descriptor receipt; they are not miscounted as numbers.
+
+Every numeric row identifies the file and exact JSON path, committed and working
+values, whether they differ, value status, and any directly matching customer
+descriptor's unit, label and declared application timing. The full
+[source identity and counts](../../2026-12-16/control-register-reconciliation/inventory-summary.json)
+and [isolated descriptor observation](../../2026-12-16/control-register-reconciliation/README.md)
+qualify this inventory. Six inherited numeric differences are visible; this task
+does not accept, discard or activate them. Values marked `existing_value_no_calibration_claim`
+are not newly chosen placeholders. The 96 explicitly provisional numeric controls
+retain their existing policy status; no value or status was changed in configuration.
+
+The actual working ConfigLoader returned 1,540 customer field descriptors in a
+disposable paper-role read: 1,261 number, 192 boolean, 66 string and 21 array fields.
+This proves descriptor generation at the pinned working source, **not** every Save,
+consumer effect, customer browser rendering, override precedence or running value.
+CSV matches use direct paths, unique exact source-owner receipts or numeric-array
+parents. The paper profile's `minTradeConfidence` is linked through its source
+receipt to the resolved customer field `confidence.minTradeConfidence`. An unmatched path
+is not by itself a finding: inactive profiles and operational internals are included.
+
+### Customer-control gaps that remain plumbing work
+
+| Control or behavior | Current ownership and evidence | Required acceptance before calling it complete |
+| --- | --- | --- |
+| Strategy EMA reversal periods | Existing `EMA_REVERSAL_DEFINITION` fast `9`, slow `20` in `modules/EMASMACrossoverSignal.js:29`; the delivered repair preserves that definition through entry/exit, but there is no period selector for this pair | Customer-owned definition must reach entry, frozen position policy and exit consistently; existing saved positions retain their captured definition |
+| Confidence-to-size curve | `config/internals.json:confidenceSizing`: minimum `0.5`, maximum `2.5`, base `0.5`, pivot `0.5`, slope `4`; current Executor consumer at `core/OrderExecutor.js:3488`; no corresponding descriptor in the observed view | Trace and deliver the intended editable owner and consumer together before advertising customer adjustability; numeric calibration remains later |
+| Aggregate exposure control | Working `positionSizing.maxTotalExposure=0.25` is inherited and absent from HEAD; Executor has an inherited consumer; no direct descriptor in the current view | Reconcile the inherited producer/consumer and customer surface; a recorded value is not delivered or runtime-verified plumbing |
+| Full customer setting round trip | The descriptor and existing page/transport/writer paths are documented below; natural Save/render proof is not universal | Observe selected owner, saved/applied revision, actual strategy effect and receipt; separate new-trade-only effects from controls allowed to update during a trade |
+
+This is a complete numeric census of the two named files, not a claim to have found
+every source literal or proved every existing setting's consumer. The previously
+linked strategy/customer research remains the explicit source for additional fixed
+display assumptions and inactive controls. Newly reached source-owned numbers must
+be added with their reader and customer-control status, never silently omitted.
 
 ## Initial inventory and source identity
 
