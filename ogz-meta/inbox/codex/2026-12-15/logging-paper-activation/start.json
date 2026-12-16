@@ -1,0 +1,17 @@
+{
+  "startedAtUtc": "2026-12-16T00:40:39.623395+00:00",
+  "completedAtUtc": "2026-12-16T00:40:40.280432+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "exitCode": 0,
+  "canonicalLaunchEnvironment": true,
+  "onlyProcess": "ogz-prime-v2",
+  "profile": "paper",
+  "outputSha256": "59d33e134453da7c1b751ea65e4f7b07cbb0a53be64dbad3673b27ec3fb69913"
+}

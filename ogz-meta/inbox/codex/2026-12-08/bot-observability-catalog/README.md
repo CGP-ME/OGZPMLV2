@@ -662,3 +662,23 @@ This is VPS maintenance proof, not bot-runtime/customer-browser acceptance. Comp
 ### 2026-12-15 — Did the delivered logging changes remain present and installed?
 
 [Fresh delivery verification](../../2026-12-15/logging-delivery-verification/README.md) compares local/remote commit identity, delivered and inherited source hashes, installed maintenance files, actual supporting-process launch environments and the saved stopped-bot state. The retention owner still reports successful checks and measured console size below its periodic target. This proves the recorded source/install observations; it does not prove the stopped bot loaded its changes, authenticate a browser, remove remaining historical evidence or close Stop 3.
+
+## December 15 — Actual paper activation and startup hold
+
+[The paper activation receipt](../../2026-12-15/logging-paper-activation/README.md)
+adds fresh evidence to OBS-001, OBS-002, OBS-013, OBS-018 and OBS-022. The bot
+loaded canonical paper configuration; all four new diagnostic controls matched
+its authenticated settings response. Both structured SessionRouter failure events
+reached the authenticated dashboard connection while detailed console tracing
+was disabled. This proves that failure transport under the new setting, not
+browser rendering, every state-integrity event, natural selection or trading.
+
+The saved paper-state file, two stock positions and 2,109 closed trades remained
+byte-identical. The startup target was crypto, while the previous activated owner
+was stocks. Existing same-session reconciliation rejected that mismatch before
+broker connection. PM2 reports online, but the runner is held in
+RECOVERY_REQUIRED and produced no natural analyses in the observation window.
+The source path and dated transition events are linked in the receipt; no recovery
+record was cleared. Source delivery, runtime loading and operational acceptance
+remain separate facts. Bank snapshot timestamps changed, while all stored pattern
+records and outcome counts matched the prestart snapshot via its retained backup.

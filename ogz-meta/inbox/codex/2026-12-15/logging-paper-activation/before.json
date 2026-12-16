@@ -1,0 +1,52 @@
+{
+  "observedAtUtc": "2026-12-16T00:39:36.099465+00:00",
+  "observedAtPacific": "2026-12-15T16:39:36.099465-08:00",
+  "head": "541b7f95b05436471446c89f89c2ada4a12630fc",
+  "authorization": "Trey: do it in that order - paper startup/verification, then whole Stop 3 review.",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181477
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181487
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181507
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 0,
+      "status": "stopped",
+      "restartCount": 0,
+      "startedAtMs": 1797143181508
+    }
+  ],
+  "sourceFileCount": 857,
+  "sourceManifestSha256": "e6d3af035eb36128d64a40c9a12e573f608c3827a11fe46213192dd543459364",
+  "configHashes": {
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+  },
+  "paperStateSha256": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+  "activePositions": 2,
+  "closedPositions": 2109,
+  "pauseReason": "SessionRouter wind-down soft_stop: 22 min until crypto",
+  "protectedFiles": 3661,
+  "protectedBytes": 404698298,
+  "sourceMatchesVerifiedDelivery": true,
+  "mode": "paper",
+  "liveConfirmation": false,
+  "consoleDetailEnabled": false
+}

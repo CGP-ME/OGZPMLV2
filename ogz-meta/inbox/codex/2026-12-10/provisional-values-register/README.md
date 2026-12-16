@@ -354,3 +354,16 @@ actually happens; retain the initial snapshot above as history.
 The retention settings above are now consumed by the installed independent maintenance service: revision 26, `maxBytes=268435456`, `maxAgeDays=7`, `fullPolicy=expire_old_diagnostics`. The first successful live check reduced 699,976,497 console bytes to 268,434,225; subsequent scheduled checks passed. [Exact live policy, configuration-file hash and operation](../../2026-12-14/logging-delivery/retention-live-first-success.json); [timer, preserved tails and process evidence](../../2026-12-14/logging-delivery/retention-live-verification.json). No value changed during activation. The full working settings hash includes preserved inherited settings; this proves the named retention policy, not approval of every inherited control.
 
 The console-detail flag and bot-facing configuration/UI behavior still need the stopped bot's separately authorized activation. The mechanism/customer descriptors have isolated proof, but no authenticated panel save or production-volume calibration is claimed. Operational target/cadence and age limitations remain as documented above.
+
+## December 15 — Diagnostic controls observed in the activated paper bot
+
+[The actual startup receipt](../../2026-12-15/logging-paper-activation/README.md)
+confirms `observability.evalTraceEnabled=false` and diagnostic controls
+`maxBytes=268435456`, `maxAgeDays=7`, `fullPolicy=expire_old_diagnostics` in the
+bot's authenticated settings response, matching the two canonical configuration
+files and current bot fingerprint. No value changed in this verification. Both
+startup-failure trace events reached the dashboard connection with detailed
+console output disabled. The bot is held by a stock/crypto startup ownership
+mismatch, so normal trading-volume acceptance and browser save/render proof
+remain outstanding. This updates the earlier stopped-bot activation limitation;
+it does not change the periodic retention guarantee or calibrate a trading value.

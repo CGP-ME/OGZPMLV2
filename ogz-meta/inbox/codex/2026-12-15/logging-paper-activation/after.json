@@ -1,0 +1,117 @@
+{
+  "observedAtUtc": "2026-12-16T00:46:01.433741+00:00",
+  "head": "541b7f95b05436471446c89f89c2ada4a12630fc",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181477
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181487
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181507
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3597167,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797381640171
+    }
+  ],
+  "sourceFileCount": 857,
+  "sourceChanged": [],
+  "configBytesMatchBefore": true,
+  "dotenvBytesMatchBefore": true,
+  "canonicalLaunchMismatches": {
+    "ogz-supervisor": [],
+    "ogz-websocket": [],
+    "ogz-stripe": [],
+    "ogz-prime-v2": []
+  },
+  "activePositionsBefore": 2,
+  "activePositionsAfter": 2,
+  "activePositionRecordsUnchanged": true,
+  "closedPositionsBefore": 2109,
+  "closedPositionsAfter": 2109,
+  "closedRecordsUnchanged": true,
+  "symbolHaltsUnchanged": true,
+  "stateHashBefore": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+  "stateHashAfter": "1caa7d7ffb71cde258d2dbf97c6d39a68ec66fa0c668d6ea454a46a357a6521a",
+  "recoveryState": "RECOVERY_REQUIRED",
+  "activeSession": null,
+  "freezeNewEntries": true,
+  "safeModeReason": "SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 (prior_session_scope_mismatch)",
+  "protectedFilesChecked": 3661,
+  "protectedFilesMissing": [],
+  "protectedFilesMutated": [
+    "data/session-router/transition-state.json",
+    "data/unified-patterns.paper.stocks.backup.json",
+    "data/unified-patterns.paper.stocks.json"
+  ],
+  "protectedFilesAppended": [
+    "data/session-router/transition-events.jsonl",
+    "data/supervisor-ledger.jsonl"
+  ],
+  "consoleWindows": {
+    "stdout": {
+      "startOffset": 966,
+      "endOffset": 94256,
+      "bytes": 93290,
+      "sha256": "eb3784910aac691f436697acad9164be453042231c7d0ee6a976a28a6d7a8bf7",
+      "lines": 355,
+      "detailedEvalTraceLines": 0,
+      "scopeEnvelopeWarningLines": 0,
+      "runtimeJsExceptions": 0
+    },
+    "stderr": {
+      "startOffset": 392,
+      "endOffset": 5640,
+      "bytes": 5248,
+      "sha256": "e01ec147bf579ba05fcd2c5117ce8220f711403417e7fd6795c0ff31b83bdc03",
+      "lines": 25,
+      "detailedEvalTraceLines": 0,
+      "scopeEnvelopeWarningLines": 1,
+      "runtimeJsExceptions": 0
+    }
+  },
+  "diskAvailableBytes": 142388912128,
+  "mode": "paper",
+  "newNaturalTradingVerified": false,
+  "modeEvidence": "PM2 PROFILE equals internals.deployment.pm2.bot.launchProfile; settings.launchProfiles[PROFILE].mode and startup EXECUTION_MODE=paper",
+  "patternSnapshotRewrite": {
+    "patternCount": 10000,
+    "backupMatchesPrestartMain": true,
+    "patternsEqualBackup": true,
+    "mainOutcomeCount": 1412,
+    "backupOutcomeCount": 1412,
+    "changedStats": [
+      "lastPruneTime"
+    ],
+    "topLevelChanges": [
+      "savedAt",
+      "stats"
+    ]
+  },
+  "profile": {
+    "process": "paper",
+    "canonical": "paper",
+    "matches": true
+  },
+  "savedProcessLists": {
+    "dump.pm2": "stopped",
+    "dump.pm2.bak": "stopped"
+  }
+}

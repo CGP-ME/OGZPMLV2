@@ -1,0 +1,23 @@
+{
+  "priorActivation": {
+    "seq": 1691,
+    "at": "2026-12-14T14:30:33.340Z",
+    "activeSession": "stocks",
+    "brokerId": "alpaca"
+  },
+  "newFailure": {
+    "seq": 1692,
+    "at": "2026-12-16T00:40:43.029Z",
+    "from": "startup",
+    "to": "crypto",
+    "brokerId": "kraken",
+    "reason": "SessionRouter broker REST reconciliation blocked activation: paper simulated positions=2 (prior_session_scope_mismatch)"
+  },
+  "priorScope": {
+    "brokerId": "alpaca",
+    "assetClass": "stocks",
+    "executionMode": "paper",
+    "timeframe": "15m"
+  },
+  "privateRawEventsPublished": false
+}
