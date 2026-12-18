@@ -1,0 +1,38 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[FeatureFlagManager] Initialized: mode=paper, tier=ml
+[FeatureFlagManager] Enabled features: [ 'PATTERN_EXIT_MODEL', 'TRAI_INFERENCE', 'OGZ_TPO' ]
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[IndicatorEngine] OGZ TPO module loaded successfully
+SOURCE_IDENTITY {"core/TradingLoop.js":"e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98","core/OrderExecutor.js":"0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33","core/StateManager.js":"1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7","core/SessionRouter.js":"6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff","core/ExitContractManager.js":"f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a","core/exit/MaxHoldChecker.js":"84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/TradeJournalBridge.js":"d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5","core/indicators/IndicatorEngine.js":"5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening SHORT position:
+   Size: $252.00 USD
+   Price: $126
+   USD Cost: $252.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade NVDA-stale to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - SHORT, conviction Low, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradeJournalBridge] trade_entry_source_incomplete: Confirmed entry is missing reporting data: confidence, activeTrade.traceId, activeTrade.signalId, activeTrade.decisionId
+[TradeJournalBridge] Trade visibility failure has no scoped ledger path
+AssertionError [ERR_ASSERTION]: synthetic open position has its entry receipt
++ actual - expected
+
++ {
++   journalRecorded: false,
++   replayRecorded: false
++ }
+- true
+
+    at runCase (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-18/stale-price-reproduction/fixtures/reproduce.cjs:111:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-18/stale-price-reproduction/fixtures/reproduce.cjs:157:40

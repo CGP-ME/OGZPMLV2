@@ -1,0 +1,224 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[FeatureFlagManager] Initialized: mode=paper, tier=ml
+[FeatureFlagManager] Enabled features: [ 'PATTERN_EXIT_MODEL', 'TRAI_INFERENCE', 'OGZ_TPO' ]
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[IndicatorEngine] OGZ TPO module loaded successfully
+SOURCE_IDENTITY {"core/TradingLoop.js":"e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98","core/OrderExecutor.js":"0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33","core/StateManager.js":"1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7","core/SessionRouter.js":"6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff","core/ExitContractManager.js":"f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a","core/exit/MaxHoldChecker.js":"84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/TradeJournalBridge.js":"d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5","core/indicators/IndicatorEngine.js":"5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening SHORT position:
+   Size: $252.00 USD
+   Price: $126
+   USD Cost: $252.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade NVDA-stale to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - SHORT, conviction Peak, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: SELL_SHORT size=252.000000 @ $126.00 | Conf: 80% | Regime: null
+[SessionRouter] NVDA exit remains unclosed: current_exit_price_unavailable
+*** EXECUTE_TRADE_REACHED ***
+
+COVER SIGNAL @ $123.06 | Confidence: 80.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: -252
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1797455221270_grrd2x
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for COVER
+CP7-COVER: COVER PATH - Position: -252, Balance: $10000
+SHORT closed: PASS 2.28% | Hold: 241.0min
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN SELL_SHORT | P&L: $5.76 (+2.28%) | Reason: max_hold_winner | Hold: 4h 1m
+[TradeReplayCapture] Replay saved: NVDA-stale (3 candles)
+Trade closed replay saved; notification pushed
+CP8-COVER: COVER COMPLETE - New Balance: $10000 (P&L: $5.76)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-18 04:21:47] TRADE: COVER 252 NVDA @ $123.12152999999999
+   └─ Value: $252.00 | Fees: $0.0000
+   └─ Reason: max_hold_winner
+   └─ Confidence: 80%
+[PATTERN][OUTCOME] skipped tradeId=NVDA-stale reason=no_entry_features
+[PATTERN][OUTCOME] health check unavailable - patternChecker.memory.healthCheck missing while pattern outcomes are enabled
+COVER executed: SIM_1797455221270_grrd2x | Size: $252.00
+
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+PRICE_CASE {"name":"NVDA-stale","input":{"symbol":"NVDA","brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","action":"SELL_SHORT","quantity":2,"entryPrice":126,"mark":123.06,"eventTimeMs":1797454800000,"evaluationTime":1797455221270,"ageMs":421270,"configuredMaxAgeMs":120000},"sessionEligibility":{"price":123.06,"eventTimeMs":1797454800000,"ageMs":421270,"current":false},"sessionRefusal":{"closed":false,"orderId":"NVDA-stale","symbol":"NVDA","reason":"current_exit_price_unavailable","executionAttempted":false,"currentPriceRequired":true,"exitPriceEvidence":{"price":123.06,"eventTimeMs":1797454800000,"ageMs":421270,"current":false}},"dispatched":[{"decision":{"action":"COVER","positionEffect":"close_short","confidence":80,"exitReason":"max_hold_winner","tradeId":"NVDA-stale","traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","decisionId":"dec_1797455221270_rdkopn"},"referencePrice":123.06,"decisionInput":null,"result":{"success":true,"reason":null,"traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","decisionId":"dec_1797455221270_rdkopn","symbol":"NVDA","action":"COVER","positionEffect":"close_short","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","timeframe":"5m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1797455221270_grrd2x","brokerOrderId":"SIM_1797455221270_grrd2x","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":123.12152999999999,"amount":252,"orderQuantity":2,"quantityUnit":"shares","stockShareRangeFillViolation":null}}],"remainingPositions":0,"completedRecords":[{"tradeId":"NVDA-stale","symbol":"NVDA","outcomeStatus":"complete","pnl":5.756940000000014,"pnlPercent":2.2845000000000057,"rawPnlDollars":5.756940000000014,"netPnlDollars":5.756940000000014,"rawPnlPercent":2.2845000000000057,"netPnlPercent":2.2845000000000057,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"short","positionEffect":"close_short","entryPrice":126,"exitPrice":123.12152999999999,"strategy":"BreakRetest","holdMs":14460000,"closedAt":1797455221270,"exitReason":"max_hold","fillId":"SIM_1797455221270_grrd2x:exit:NVDA-stale:dec_1797455221270_rdkopn:2","brokerOrderId":"SIM_1797455221270_grrd2x","intentId":"exit:NVDA-stale:dec_1797455221270_rdkopn","sourceEventId":"dec_1797455221270_rdkopn","lifecycleState":"full_fill","executionMode":"paper","simulated":true}],"persistedReloadVerified":true,"executionTraces":[{"type":"trace_event","timestamp":1797455221270,"event":"EXIT_ONLY_START","traceId":"trace_1797455221270_175mzi","signalId":null,"decisionId":null,"symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":null,"positionEffect":null,"fields":{"traceId":"trace_1797455221270_175mzi","symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper"}},{"type":"trace_event","timestamp":1797455221270,"event":"ORDER_EXECUTE_START","traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","decisionId":"dec_1797455221270_rdkopn","symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"COVER","positionEffect":"close_short","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","decisionId":"dec_1797455221270_rdkopn","symbol":"NVDA","action":"COVER","positionEffect":"close_short","price":123.06,"confidencePct":80}},{"type":"trace_event","timestamp":1797455221270,"event":"STATE_MUTATION","traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","decisionId":null,"symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"COVER","positionEffect":"close_short","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455221270_175mzi","signalId":"trace_1797455221270_175mzi:exit","symbol":"NVDA","action":"COVER","positionEffect":"close_short","success":true,"operation":"applyFill","orderId":"NVDA-stale","intentId":"exit:NVDA-stale:dec_1797455221270_rdkopn","fillId":"SIM_1797455221270_grrd2x:exit:NVDA-stale:dec_1797455221270_rdkopn:2","price":123.12152999999999,"pnlDollars":5.756940000000014,"exitReason":"max_hold_winner","closed":true,"filledQuantity":2,"remainingOrderQuantity":0,"position":0,"balance":10000}}],"staleFillReproduced":true}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening SHORT position:
+   Size: $252.00 USD
+   Price: $126
+   USD Cost: $252.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade NVDA-fresh to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - SHORT, conviction Peak, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: SELL_SHORT size=252.000000 @ $126.00 | Conf: 80% | Regime: null
+*** EXECUTE_TRADE_REACHED ***
+
+COVER SIGNAL @ $123.06 | Confidence: 80.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: -252
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1797455221270_f9hyp7
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for COVER
+CP7-COVER: COVER PATH - Position: -252, Balance: $10000
+SHORT closed: PASS 2.28% | Hold: 241.0min
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN SELL_SHORT | P&L: $5.76 (+2.28%) | Reason: max_hold_winner | Hold: 4h 1m
+[TradeReplayCapture] Replay saved: NVDA-fresh (3 candles)
+Trade closed replay saved; notification pushed
+CP8-COVER: COVER COMPLETE - New Balance: $10000 (P&L: $5.76)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-18 04:21:47] TRADE: COVER 252 NVDA @ $123.12152999999999
+   └─ Value: $252.00 | Fees: $0.0000
+   └─ Reason: max_hold_winner
+   └─ Confidence: 80%
+[PATTERN][OUTCOME] skipped tradeId=NVDA-fresh reason=no_entry_features
+[PATTERN][OUTCOME] health check unavailable - patternChecker.memory.healthCheck missing while pattern outcomes are enabled
+COVER executed: SIM_1797455221270_f9hyp7 | Size: $252.00
+
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+PRICE_CASE {"name":"NVDA-fresh","input":{"symbol":"NVDA","brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","action":"SELL_SHORT","quantity":2,"entryPrice":126,"mark":123.06,"eventTimeMs":1797455220270,"evaluationTime":1797455221270,"ageMs":1000,"configuredMaxAgeMs":120000},"sessionEligibility":{"price":123.06,"eventTimeMs":1797455220270,"ageMs":1000,"current":true},"sessionRefusal":null,"dispatched":[{"decision":{"action":"COVER","positionEffect":"close_short","confidence":80,"exitReason":"max_hold_winner","tradeId":"NVDA-fresh","traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","decisionId":"dec_1797455221270_et4frr"},"referencePrice":123.06,"decisionInput":null,"result":{"success":true,"reason":null,"traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","decisionId":"dec_1797455221270_et4frr","symbol":"NVDA","action":"COVER","positionEffect":"close_short","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","timeframe":"5m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1797455221270_f9hyp7","brokerOrderId":"SIM_1797455221270_f9hyp7","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":123.12152999999999,"amount":252,"orderQuantity":2,"quantityUnit":"shares","stockShareRangeFillViolation":null}}],"remainingPositions":0,"completedRecords":[{"tradeId":"NVDA-fresh","symbol":"NVDA","outcomeStatus":"complete","pnl":5.756940000000014,"pnlPercent":2.2845000000000057,"rawPnlDollars":5.756940000000014,"netPnlDollars":5.756940000000014,"rawPnlPercent":2.2845000000000057,"netPnlPercent":2.2845000000000057,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"short","positionEffect":"close_short","entryPrice":126,"exitPrice":123.12152999999999,"strategy":"BreakRetest","holdMs":14460000,"closedAt":1797455221270,"exitReason":"max_hold","fillId":"SIM_1797455221270_f9hyp7:exit:NVDA-fresh:dec_1797455221270_et4frr:2","brokerOrderId":"SIM_1797455221270_f9hyp7","intentId":"exit:NVDA-fresh:dec_1797455221270_et4frr","sourceEventId":"dec_1797455221270_et4frr","lifecycleState":"full_fill","executionMode":"paper","simulated":true}],"persistedReloadVerified":true,"executionTraces":[{"type":"trace_event","timestamp":1797455221270,"event":"EXIT_ONLY_START","traceId":"trace_1797455221270_fd95od","signalId":null,"decisionId":null,"symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":null,"positionEffect":null,"fields":{"traceId":"trace_1797455221270_fd95od","symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper"}},{"type":"trace_event","timestamp":1797455221270,"event":"ORDER_EXECUTE_START","traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","decisionId":"dec_1797455221270_et4frr","symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"COVER","positionEffect":"close_short","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","decisionId":"dec_1797455221270_et4frr","symbol":"NVDA","action":"COVER","positionEffect":"close_short","price":123.06,"confidencePct":80}},{"type":"trace_event","timestamp":1797455221270,"event":"STATE_MUTATION","traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","decisionId":null,"symbol":"NVDA","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"COVER","positionEffect":"close_short","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455221270_fd95od","signalId":"trace_1797455221270_fd95od:exit","symbol":"NVDA","action":"COVER","positionEffect":"close_short","success":true,"operation":"applyFill","orderId":"NVDA-fresh","intentId":"exit:NVDA-fresh:dec_1797455221270_et4frr","fillId":"SIM_1797455221270_f9hyp7:exit:NVDA-fresh:dec_1797455221270_et4frr:2","price":123.12152999999999,"pnlDollars":5.756940000000014,"exitReason":"max_hold_winner","closed":true,"filledQuantity":2,"remainingOrderQuantity":0,"position":0,"balance":10000}}],"staleFillReproduced":false}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening LONG position:
+   Size: $196.56 USD
+   Price: $16.38
+   USD Cost: $196.56
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade RIOT-stale to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - LONG, conviction Peak, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=196.560000 @ $16.38 | Conf: 80% | Regime: null
+[SessionRouter] RIOT exit remains unclosed: current_exit_price_unavailable
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $16.73 | Confidence: 80.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 196.56
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1797455223503_oqh3cc
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 196.56, Balance: $10000
+Trade closed: PASS 2.12% | Hold: 241.0min
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN BUY | P&L: $4.16 (+2.12%) | Reason: max_hold_winner | Hold: 4h 1m
+[TradeReplayCapture] Replay saved: RIOT-stale (3 candles)
+Trade closed replay saved; notification pushed
+CP8: SELL COMPLETE - New Balance: $10000 (received $196.56, P&L: $4.16)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-18 04:21:47] TRADE: SELL 196.56 RIOT @ $16.7266325
+   └─ Value: $196.56 | Fees: $0.0000
+   └─ Reason: max_hold_winner
+   └─ Confidence: 80%
+[2026-12-18 04:21:47] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $16.73 after 241.0 minutes. Profit of 2.12% ($4.16).
+   └─ Factors:
+      • Entry: $16.38
+      • Exit: $16.73
+      • Hold time: 241.0 min
+      • RSI at exit: 100.0
+[PATTERN][OUTCOME] skipped tradeId=RIOT-stale reason=no_entry_features
+[PATTERN][OUTCOME] health check unavailable - patternChecker.memory.healthCheck missing while pattern outcomes are enabled
+SELL executed: SIM_1797455223503_oqh3cc | Size: $196.56
+
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+PRICE_CASE {"name":"RIOT-stale","input":{"symbol":"RIOT","brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","action":"BUY","quantity":12,"entryPrice":16.38,"mark":16.735,"eventTimeMs":1797454800000,"evaluationTime":1797455223503,"ageMs":423503,"configuredMaxAgeMs":120000},"sessionEligibility":{"price":16.735,"eventTimeMs":1797454800000,"ageMs":423503,"current":false},"sessionRefusal":{"closed":false,"orderId":"RIOT-stale","symbol":"RIOT","reason":"current_exit_price_unavailable","executionAttempted":false,"currentPriceRequired":true,"exitPriceEvidence":{"price":16.735,"eventTimeMs":1797454800000,"ageMs":423503,"current":false}},"dispatched":[{"decision":{"action":"SELL","positionEffect":"close_long","confidence":80,"exitReason":"max_hold_winner","tradeId":"RIOT-stale","traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","decisionId":"dec_1797455223503_st1h28"},"referencePrice":16.735,"decisionInput":null,"result":{"success":true,"reason":null,"traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","decisionId":"dec_1797455223503_st1h28","symbol":"RIOT","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","timeframe":"5m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1797455223503_oqh3cc","brokerOrderId":"SIM_1797455223503_oqh3cc","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":16.7266325,"amount":196.56,"orderQuantity":12,"quantityUnit":"shares","stockShareRangeFillViolation":null}}],"remainingPositions":0,"completedRecords":[{"tradeId":"RIOT-stale","symbol":"RIOT","outcomeStatus":"complete","pnl":4.159590000000009,"pnlPercent":2.116193528693533,"rawPnlDollars":4.159590000000009,"netPnlDollars":4.159590000000009,"rawPnlPercent":2.116193528693533,"netPnlPercent":2.116193528693533,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"long","positionEffect":"close_long","entryPrice":16.38,"exitPrice":16.7266325,"strategy":"BreakRetest","holdMs":14460000,"closedAt":1797455223503,"exitReason":"max_hold","fillId":"SIM_1797455223503_oqh3cc:exit:RIOT-stale:dec_1797455223503_st1h28:12","brokerOrderId":"SIM_1797455223503_oqh3cc","intentId":"exit:RIOT-stale:dec_1797455223503_st1h28","sourceEventId":"dec_1797455223503_st1h28","lifecycleState":"full_fill","executionMode":"paper","simulated":true}],"persistedReloadVerified":true,"executionTraces":[{"type":"trace_event","timestamp":1797455223503,"event":"EXIT_ONLY_START","traceId":"trace_1797455223503_xkzhvg","signalId":null,"decisionId":null,"symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":null,"positionEffect":null,"fields":{"traceId":"trace_1797455223503_xkzhvg","symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper"}},{"type":"trace_event","timestamp":1797455223503,"event":"ORDER_EXECUTE_START","traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","decisionId":"dec_1797455223503_st1h28","symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"SELL","positionEffect":"close_long","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","decisionId":"dec_1797455223503_st1h28","symbol":"RIOT","action":"SELL","positionEffect":"close_long","price":16.735,"confidencePct":80}},{"type":"trace_event","timestamp":1797455223503,"event":"STATE_MUTATION","traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","decisionId":null,"symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"SELL","positionEffect":"close_long","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455223503_xkzhvg","signalId":"trace_1797455223503_xkzhvg:exit","symbol":"RIOT","action":"SELL","positionEffect":"close_long","success":true,"operation":"applyFill","orderId":"RIOT-stale","intentId":"exit:RIOT-stale:dec_1797455223503_st1h28","fillId":"SIM_1797455223503_oqh3cc:exit:RIOT-stale:dec_1797455223503_st1h28:12","price":16.7266325,"pnlDollars":4.159590000000024,"exitReason":"max_hold_winner","closed":true,"filledQuantity":12,"remainingOrderQuantity":0,"position":0,"balance":10000}}],"staleFillReproduced":true}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening LONG position:
+   Size: $196.56 USD
+   Price: $16.38
+   USD Cost: $196.56
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade RIOT-fresh to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - LONG, conviction Peak, Wide/Wide risk frame.
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=196.560000 @ $16.38 | Conf: 80% | Regime: null
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $16.73 | Confidence: 80.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 196.56
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1797455223503_3efyng
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 196.56, Balance: $10000
+Trade closed: PASS 2.12% | Hold: 241.0min
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN BUY | P&L: $4.16 (+2.12%) | Reason: max_hold_winner | Hold: 4h 1m
+[TradeReplayCapture] Replay saved: RIOT-fresh (3 candles)
+Trade closed replay saved; notification pushed
+CP8: SELL COMPLETE - New Balance: $10000 (received $196.56, P&L: $4.16)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-18 04:21:47] TRADE: SELL 196.56 RIOT @ $16.7266325
+   └─ Value: $196.56 | Fees: $0.0000
+   └─ Reason: max_hold_winner
+   └─ Confidence: 80%
+[2026-12-18 04:21:47] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $16.73 after 241.0 minutes. Profit of 2.12% ($4.16).
+   └─ Factors:
+      • Entry: $16.38
+      • Exit: $16.73
+      • Hold time: 241.0 min
+      • RSI at exit: 100.0
+[PATTERN][OUTCOME] skipped tradeId=RIOT-fresh reason=no_entry_features
+[PATTERN][OUTCOME] health check unavailable - patternChecker.memory.healthCheck missing while pattern outcomes are enabled
+SELL executed: SIM_1797455223503_3efyng | Size: $196.56
+
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+PRICE_CASE {"name":"RIOT-fresh","input":{"symbol":"RIOT","brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","action":"BUY","quantity":12,"entryPrice":16.38,"mark":16.735,"eventTimeMs":1797455222503,"evaluationTime":1797455223503,"ageMs":1000,"configuredMaxAgeMs":120000},"sessionEligibility":{"price":16.735,"eventTimeMs":1797455222503,"ageMs":1000,"current":true},"sessionRefusal":null,"dispatched":[{"decision":{"action":"SELL","positionEffect":"close_long","confidence":80,"exitReason":"max_hold_winner","tradeId":"RIOT-fresh","traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","decisionId":"dec_1797455223503_n9c5xz"},"referencePrice":16.735,"decisionInput":null,"result":{"success":true,"reason":null,"traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","decisionId":"dec_1797455223503_n9c5xz","symbol":"RIOT","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","timeframe":"5m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1797455223503_3efyng","brokerOrderId":"SIM_1797455223503_3efyng","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":16.7266325,"amount":196.56,"orderQuantity":12,"quantityUnit":"shares","stockShareRangeFillViolation":null}}],"remainingPositions":0,"completedRecords":[{"tradeId":"RIOT-fresh","symbol":"RIOT","outcomeStatus":"complete","pnl":4.159590000000009,"pnlPercent":2.116193528693533,"rawPnlDollars":4.159590000000009,"netPnlDollars":4.159590000000009,"rawPnlPercent":2.116193528693533,"netPnlPercent":2.116193528693533,"entryFeeDollars":0,"exitFeeDollars":0,"direction":"long","positionEffect":"close_long","entryPrice":16.38,"exitPrice":16.7266325,"strategy":"BreakRetest","holdMs":14460000,"closedAt":1797455223503,"exitReason":"max_hold","fillId":"SIM_1797455223503_3efyng:exit:RIOT-fresh:dec_1797455223503_n9c5xz:12","brokerOrderId":"SIM_1797455223503_3efyng","intentId":"exit:RIOT-fresh:dec_1797455223503_n9c5xz","sourceEventId":"dec_1797455223503_n9c5xz","lifecycleState":"full_fill","executionMode":"paper","simulated":true}],"persistedReloadVerified":true,"executionTraces":[{"type":"trace_event","timestamp":1797455223503,"event":"EXIT_ONLY_START","traceId":"trace_1797455223503_vkgeai","signalId":null,"decisionId":null,"symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":null,"positionEffect":null,"fields":{"traceId":"trace_1797455223503_vkgeai","symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper"}},{"type":"trace_event","timestamp":1797455223503,"event":"ORDER_EXECUTE_START","traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","decisionId":"dec_1797455223503_n9c5xz","symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"SELL","positionEffect":"close_long","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","decisionId":"dec_1797455223503_n9c5xz","symbol":"RIOT","action":"SELL","positionEffect":"close_long","price":16.735,"confidencePct":80}},{"type":"trace_event","timestamp":1797455223503,"event":"STATE_MUTATION","traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","decisionId":null,"symbol":"RIOT","timeframe":"5m","brokerId":"alpaca","accountId":"synthetic-price-reproduction","assetClass":"stocks","executionMode":"paper","scopeKey":null,"action":"SELL","positionEffect":"close_long","fields":{"brokerId":"alpaca","accountId":"synthetic-price-reproduction","accountIdSource":"fixture","assetClass":"stocks","executionMode":"paper","timeframe":"5m","traceId":"trace_1797455223503_vkgeai","signalId":"trace_1797455223503_vkgeai:exit","symbol":"RIOT","action":"SELL","positionEffect":"close_long","success":true,"operation":"applyFill","orderId":"RIOT-fresh","intentId":"exit:RIOT-fresh:dec_1797455223503_n9c5xz","fillId":"SIM_1797455223503_3efyng:exit:RIOT-fresh:dec_1797455223503_n9c5xz:12","price":16.7266325,"pnlDollars":4.159590000000024,"exitReason":"max_hold_winner","closed":true,"filledQuantity":12,"remainingOrderQuantity":0,"position":0,"balance":10000}}],"staleFillReproduced":false}
+PRICE_REPRODUCTION_RESULT {"sources":{"core/TradingLoop.js":"e56dc223bb65aec44a2e568969ec903d0a68c8d84ffcfb0fac4467fa81667e98","core/OrderExecutor.js":"0607c6a11264f194230b9c88a6e811195deb56295b2a408f6baca74f23cd9b33","core/StateManager.js":"1339368d9e7c2b469fd90c9add92160772880cf2d1c4a1cc07ff98ed5b74ebb7","core/SessionRouter.js":"6aaedf145ebcb95869a38028877cb038787eb355afc53bc10a6d32411dbb05ff","core/ExitContractManager.js":"f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a","core/exit/MaxHoldChecker.js":"84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/TradeJournalBridge.js":"d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5","core/indicators/IndicatorEngine.js":"5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"},"defectReproduced":["NVDA-stale","RIOT-stale"],"freshControlCompleted":[{"name":"NVDA-fresh","remainingPositions":0},{"name":"RIOT-fresh","remainingPositions":0}],"limits":["Synthetic positions, market history, notifications and clock; original production modules unchanged.","Real TradingLoop, IndicatorEngine, ExitContractManager, MaxHoldChecker, OrderExecutor, StateManager and TradeJournalBridge executed.","No entry selection, full runner boot, network, live account, PM2 change, source repair or post-repair acceptance.","Entry features and pattern-memory service are outside this exit reproduction; their fixture warnings remain in the log."]}
