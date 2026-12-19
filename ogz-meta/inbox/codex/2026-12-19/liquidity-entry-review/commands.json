@@ -1,0 +1,368 @@
+[
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/investigate.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/investigate.cjs"
+    ],
+    "startedAt": "2026-12-19T23:21:13.947558+00:00",
+    "head": "3ff600bb501a1ffe6fa5071de7a37ff5320fef67",
+    "variant": "qualified_working_baseline",
+    "restoredPaths": [
+      "core/OrderExecutor.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradeJournal.js",
+      "core/TradeJournalBridge.js",
+      "modules/LiquiditySweepDetector.js"
+    ],
+    "fixtures": {
+      "execution-pin.json": "ef11671ff242a47712ce6cf7bfa7e90e9d21e20dc8d8c0c0c8ec46a10c990651",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "investigate.cjs": "fe0bd544a8776b96e4f7bf1ec8c2322b85c5a8b30d6903027c5a8e0b0b2f0ec9"
+    },
+    "exitCode": 1,
+    "completedAt": "2026-12-19T23:21:15.025017+00:00",
+    "logSha256": "0f5ed6478186dccbfed44b075f9aa7e58fa6ae61437991f13d6c905d4a32f3e7",
+    "receipt": "baseline-run-01.command.json"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/investigate.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/investigate.cjs"
+    ],
+    "variant": "baseline",
+    "targetTree": null,
+    "startedAt": "2026-12-19T23:22:30.026930+00:00",
+    "restoredPaths": [
+      "core/OrderExecutor.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradeJournal.js",
+      "core/TradeJournalBridge.js",
+      "modules/LiquiditySweepDetector.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "f4845c7734c6ddaafe1d7252c5725f5e66bcc79d5bc79d2e90657bbea0146a90",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "investigate.cjs": "f9f016e9a65ead6f7c18e0227366271b80c8c5adf9c79679f3e5e3745dc5768d"
+    },
+    "exitCode": 0,
+    "logSha256": "47fbc09ab23cd485add46fc265fac69db6c890a0708845fe4e0a53e4d2c41630",
+    "completedAt": "2026-12-19T23:22:31.180677+00:00",
+    "receipt": "baseline-run-02.command.json"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:28:35.526354+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "89a135e2183ed7275575164ceaf9b14bd73e3283e8bc52d7c7508ee4c8ff4b1b"
+    },
+    "exitCode": 1,
+    "logSha256": "4544e9cf45a66b226a7c947cc0c3673bd44d60cae37758cae91311177c03623d",
+    "completedAt": "2026-12-19T23:28:37.487859+00:00",
+    "receipt": "candidate-run-01.command.json",
+    "privateSourcePinSha256": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:29:15.355800+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "a9b629169f3a752351491318754393405ab5834a59707fb3154d33d369e69a5d"
+    },
+    "exitCode": 1,
+    "logSha256": "a0a22ab5d4159e6b3bc49829f46d326813dad2ec9ed5cfcf0e493dd94eef09c9",
+    "completedAt": "2026-12-19T23:29:16.924257+00:00",
+    "receipt": "candidate-run-02.command.json",
+    "privateSourcePinSha256": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:29:45.597657+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "34d7e3155e2374cc67112ef613635a129aa37bd56bc7382c422607835d086497"
+    },
+    "exitCode": 1,
+    "logSha256": "119214a61dba847b32c50949f3b0d5656247978c7deac6d52008f52257becc2a",
+    "completedAt": "2026-12-19T23:29:47.313236+00:00",
+    "receipt": "candidate-run-03.command.json",
+    "privateSourcePinSha256": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:30:10.563224+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "256fea10372c4b63392200a2991be84a1d84c8757914c064430a81677f9b0bfe"
+    },
+    "exitCode": 1,
+    "logSha256": "3b2d07e15c2c9e7499012a9f1c444059abf5edb146462e946793f69e47994db0",
+    "completedAt": "2026-12-19T23:30:12.413989+00:00",
+    "receipt": "candidate-run-04.command.json",
+    "privateSourcePinSha256": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:30:45.867607+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "0f5177a1a9225f648335d4b7aa8affe78b5de8ea966ed65aabc46695311126e3"
+    },
+    "exitCode": 0,
+    "logSha256": "84bc00dfec92119bcf59757e2744d3ebc3119e31a74e09f6d045f65eda2032c0",
+    "completedAt": "2026-12-19T23:30:47.795019+00:00",
+    "receipt": "candidate-run-05.command.json",
+    "privateSourcePinSha256": "68cb0eb0990abbae6b0eb474cbd78db74354058250f7ebbad408746c641bb744"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "candidate",
+    "targetTree": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+    "startedAt": "2026-12-19T23:33:17.657522+00:00",
+    "restoredPaths": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "fixtureHashes": {
+      "execution-pin.json": "4e75c29572a7e4238616949d0c20b45986ef3d03732c3ba1830889801eaf0f98",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "d877fee9087ffd6915d23f6b23a42ab1b82cf8ca63a00415499ae7b11f7a8e2a"
+    },
+    "exitCode": 0,
+    "logSha256": "3da3e715e1de1fcc2af7a333c8ffdce3bf45accf08ccc720016697a1cc6452da",
+    "completedAt": "2026-12-19T23:33:19.683304+00:00",
+    "receipt": "revised-candidate-run-01.command.json",
+    "privateSourcePinSha256": "4e75c29572a7e4238616949d0c20b45986ef3d03732c3ba1830889801eaf0f98"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "working",
+    "targetTree": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+    "startedAt": "2026-12-19T23:33:41.005499+00:00",
+    "restoredPaths": [],
+    "fixtureHashes": {
+      "execution-pin.json": "7d16bf27d41a92757bffecc1eaa961119b5a99e1d822021829bbcf8db5a78b31",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "d877fee9087ffd6915d23f6b23a42ab1b82cf8ca63a00415499ae7b11f7a8e2a"
+    },
+    "exitCode": 0,
+    "logSha256": "fa57727b1ae1968563ffbf815fc1c68b3fd2c2a66715fd20280bff8b614e2d6c",
+    "completedAt": "2026-12-19T23:33:42.920721+00:00",
+    "receipt": "revised-working-run-01.command.json",
+    "privateSourcePinSha256": "7d16bf27d41a92757bffecc1eaa961119b5a99e1d822021829bbcf8db5a78b31"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/execution-pin.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/restore-source.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review/fixtures/review.cjs"
+    ],
+    "variant": "working",
+    "targetTree": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "startedAt": "2026-12-19T23:31:02.243858+00:00",
+    "restoredPaths": [],
+    "fixtureHashes": {
+      "execution-pin.json": "e9d18e1fb9caf03f2ed888cc293d7bc369bac041ea0763632f10d81a06ca44c2",
+      "restore-source.cjs": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258",
+      "review.cjs": "0f5177a1a9225f648335d4b7aa8affe78b5de8ea966ed65aabc46695311126e3"
+    },
+    "exitCode": 1,
+    "logSha256": "71e8553aa18505de563f30640e8210b81daeba9b421ae8d86c5ef770a716c8be",
+    "completedAt": "2026-12-19T23:31:04.207647+00:00",
+    "receipt": "working-run-01.command.json",
+    "privateSourcePinSha256": "e9d18e1fb9caf03f2ed888cc293d7bc369bac041ea0763632f10d81a06ca44c2"
+  }
+]

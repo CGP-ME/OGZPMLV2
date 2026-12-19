@@ -145,7 +145,9 @@ function validateStructuralLevelOverride(result, entryPriceInput) {
   const hasTakeProfitLevel = Object.prototype.hasOwnProperty.call(result.overrideLevels, 'takeProfit');
   if (!hasStopLossLevel && !hasTakeProfitLevel) return { ok: true, signalOverrides: {} };
 
-  const parsedEntry = parseStructuralPrice(entryPriceInput, 'entry price', strategyName);
+  // Limit geometry belongs to the requested entry, not the signal candle's close.
+  const entryPriceBasis = result.orderTypeHint === 'LIMIT' ? result.limitPrice : entryPriceInput;
+  const parsedEntry = parseStructuralPrice(entryPriceBasis, 'entry price', strategyName);
   if (!parsedEntry.ok) return parsedEntry;
   const entryPrice = parsedEntry.value;
   const signalOverrides = {};
@@ -1642,6 +1644,8 @@ class StrategyOrchestrator {
           confidence: conf,
           reason: `Liquidity Sweep ${sig.direction} (${sig.sweepType || 'institutional'})${fibBoost}`,
           signalData: sig,
+          orderTypeHint: sig.orderTypeHint,
+          limitPrice: sig.limitPrice,
           // Producer only exposes overrideLevels when entry-relative geometry is valid.
           overrideLevels: sig.overrideLevels || null
         };
@@ -2798,7 +2802,7 @@ class StrategyOrchestrator {
       const stopLossLevel = winner.structuralExitLevels?.stopLoss;
       const takeProfitLevel = winner.structuralExitLevels?.takeProfit;
       // DEBUG: Log override level conversion
-      console.log(`[EXIT-DEBUG] ${winner.strategyName} overrideLevels → Price=$${formatStructuralPriceForLog(price)} SL=$${formatStructuralPriceForLog(stopLossLevel)} TP=$${formatStructuralPriceForLog(takeProfitLevel)} → SL%=${signalOverrides.stopLossPercent?.toFixed(2)}% TP%=${signalOverrides.takeProfitPercent?.toFixed(2)}%`);
+      console.log(`[EXIT-DEBUG] ${winner.strategyName} overrideLevels → Price=$${formatStructuralPriceForLog(winner.structuralExitLevels.entryPrice)} SL=$${formatStructuralPriceForLog(stopLossLevel)} TP=$${formatStructuralPriceForLog(takeProfitLevel)} → SL%=${signalOverrides.stopLossPercent?.toFixed(2)}% TP%=${signalOverrides.takeProfitPercent?.toFixed(2)}%`);
     } else {
       console.log(`[EXIT-DEBUG] ${winner.strategyName} NO overrideLevels — will use ConfigLoader defaults`);
     }

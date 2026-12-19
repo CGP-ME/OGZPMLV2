@@ -1,0 +1,72 @@
+{
+  "reviewer": "independent Astra reviewer under Treys Mercury exception",
+  "date": "2026-12-19",
+  "base": "3ff600bb501a1ffe6fa5071de7a37ff5320fef67",
+  "candidate": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+  "disposition": "no_break_found_in_revised_LIMIT_scope",
+  "scope": "LiquiditySweep LIMIT instruction and requested-entry percentage-contract custody",
+  "evidenceClass": "isolated execution of current production methods",
+  "candidateObservations": 65,
+  "workingObservations": 63,
+  "verifiedFilesPerRun": 856,
+  "remainingActionableCandidateComments": [],
+  "resolvedFinding": {
+    "priority": 1,
+    "rejectedCandidate": "b88f18b31d908802a3674b67d6a43d375d56798e",
+    "title": "LIMIT entry activated signal-close-based exit distances",
+    "status": "reproduced_repaired_verified",
+    "oldReceipt": "candidate-run-05.log",
+    "newReceipts": [
+      "revised-candidate-run-01.log",
+      "revised-working-run-01.log"
+    ],
+    "long": {
+      "entry": 98.05,
+      "requestedStop": 97.25135,
+      "oldActualStop": 96.51310594635628,
+      "newActualStop": 97.25135
+    },
+    "short": {
+      "entry": 100.95,
+      "requestedStop": 101.75085,
+      "oldActualStop": 102.51245815868263,
+      "newActualStop": 101.75085000000001
+    }
+  },
+  "separateResults": [
+    {
+      "id": "hammer_timing",
+      "status": "reproduced_unchanged_operator_meaning_open",
+      "evidence": "baseline-run-02.log and revised final logs; hammer signals execute at signal-close event before next candle input"
+    },
+    {
+      "id": "working_orb_share_minimum",
+      "status": "inherited_refusal_verified",
+      "evidence": "revised-working-run-01.log; long min=2/max=1, short min=2/max=0; no order or position"
+    },
+    {
+      "id": "favorable_fill_absolute_levels",
+      "status": "preserved_percentage_semantics",
+      "evidence": "requested-entry percentage distance remains fixed while actual absolute stops and targets move with better fills or venue rounding"
+    },
+    {
+      "id": "trade_replay_capture_instruction_schema",
+      "status": "known_uncovered_surface",
+      "evidence": "actual TradeReplayCapture entry has no entryInstructions field"
+    }
+  ],
+  "gaps": [
+    "synthetic indicators and candles; no historical profitability claim",
+    "single genuine registered strategy per selector; multi-strategy arbitration untested",
+    "ORB contrast begins at real generated pending signal",
+    "external broker responses simulated; no live venue or webhook proof",
+    "dashboard payload helper verified; browser display untested",
+    "learning collaborator omitted; pattern-outcome warnings retained",
+    "no runtime activation performed",
+    "private source restoration inputs retained locally and excluded from delivery"
+  ],
+  "productionEditsByReviewer": false,
+  "indexOrRuntimeMutationsByReviewer": false,
+  "paidCalls": false,
+  "report": "REVIEW.md"
+}

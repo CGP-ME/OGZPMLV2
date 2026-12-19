@@ -1,0 +1,268 @@
+{
+  "modules/LiquiditySweepDetector.js": {
+    "candidate": [
+      {
+        "line": 481,
+        "text": "entryType: pattern.type.includes('hammer') ? 'next_candle_open' : 'limit_order',"
+      },
+      {
+        "line": 482,
+        "text": "...(entry !== null ? { orderTypeHint: 'LIMIT', limitPrice: entry } : {}),"
+      },
+      {
+        "line": 526,
+        "text": "consumeSignal() {"
+      }
+    ],
+    "working": [
+      {
+        "line": 481,
+        "text": "entryType: pattern.type.includes('hammer') ? 'next_candle_open' : 'limit_order',"
+      },
+      {
+        "line": 482,
+        "text": "...(entry !== null ? { orderTypeHint: 'LIMIT', limitPrice: entry } : {}),"
+      },
+      {
+        "line": 526,
+        "text": "consumeSignal() {"
+      }
+    ]
+  },
+  "core/StrategyOrchestrator.js": {
+    "candidate": [
+      {
+        "line": 149,
+        "text": "const entryPriceBasis = result.orderTypeHint === 'LIMIT' ? result.limitPrice : entryPriceInput;"
+      },
+      {
+        "line": 1647,
+        "text": "orderTypeHint: sig.orderTypeHint,"
+      },
+      {
+        "line": 1648,
+        "text": "limitPrice: sig.limitPrice,"
+      },
+      {
+        "line": 2280,
+        "text": "const structuralPriceBasis = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : null);"
+      },
+      {
+        "line": 2281,
+        "text": "const structuralValidation = validateStructuralLevelOverride(candidate, structuralPriceBasis);"
+      },
+      {
+        "line": 2885,
+        "text": "orderTypeHint: winner.orderTypeHint,"
+      }
+    ],
+    "working": [
+      {
+        "line": 149,
+        "text": "const entryPriceBasis = result.orderTypeHint === 'LIMIT' ? result.limitPrice : entryPriceInput;"
+      },
+      {
+        "line": 1647,
+        "text": "orderTypeHint: sig.orderTypeHint,"
+      },
+      {
+        "line": 1648,
+        "text": "limitPrice: sig.limitPrice,"
+      },
+      {
+        "line": 2280,
+        "text": "const structuralPriceBasis = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : null);"
+      },
+      {
+        "line": 2281,
+        "text": "const structuralValidation = validateStructuralLevelOverride(candidate, structuralPriceBasis);"
+      },
+      {
+        "line": 2885,
+        "text": "orderTypeHint: winner.orderTypeHint,"
+      }
+    ]
+  },
+  "core/OrderExecutor.js": {
+    "candidate": [
+      {
+        "line": 83,
+        "text": "async _submitBrokerExecution(context, plan) {"
+      },
+      {
+        "line": 115,
+        "text": "price: plan.orderType === 'limit' ? plan.limitPriceResolution.limitPriceText : null,"
+      },
+      {
+        "line": 246,
+        "text": "async _submitSimulatedLimit(context, plan) {"
+      },
+      {
+        "line": 309,
+        "text": "_simulatedLimitEvidence(order, candle, submissionMark) {"
+      },
+      {
+        "line": 386,
+        "text": "? this._simulatedLimitEvidence(order, candle, submissionMark)"
+      },
+      {
+        "line": 2221,
+        "text": "entryInstructions: trade.entryInstructions ? structuredClone(trade.entryInstructions) : null,"
+      },
+      {
+        "line": 2818,
+        "text": "const orderType = orchResult.orderTypeHint === 'LIMIT' ? 'limit' : 'market';"
+      },
+      {
+        "line": 2868,
+        "text": "entryInstructions: {"
+      },
+      {
+        "line": 4382,
+        "text": "entryInstructions: structuredClone(entryPlan.entryInstructions),"
+      },
+      {
+        "line": 4659,
+        "text": "entryInstructions: structuredClone(entryPlan.entryInstructions),"
+      }
+    ],
+    "working": [
+      {
+        "line": 84,
+        "text": "async _submitBrokerExecution(context, plan) {"
+      },
+      {
+        "line": 116,
+        "text": "price: plan.orderType === 'limit' ? plan.limitPriceResolution.limitPriceText : null,"
+      },
+      {
+        "line": 247,
+        "text": "async _submitSimulatedLimit(context, plan) {"
+      },
+      {
+        "line": 310,
+        "text": "_simulatedLimitEvidence(order, candle, submissionMark) {"
+      },
+      {
+        "line": 387,
+        "text": "? this._simulatedLimitEvidence(order, candle, submissionMark)"
+      },
+      {
+        "line": 2222,
+        "text": "entryInstructions: trade.entryInstructions ? structuredClone(trade.entryInstructions) : null,"
+      },
+      {
+        "line": 2829,
+        "text": "const orderType = orchResult.orderTypeHint === 'LIMIT' ? 'limit' : 'market';"
+      },
+      {
+        "line": 2882,
+        "text": "entryInstructions: {"
+      },
+      {
+        "line": 4407,
+        "text": "entryInstructions: structuredClone(entryPlan.entryInstructions),"
+      },
+      {
+        "line": 4684,
+        "text": "entryInstructions: structuredClone(entryPlan.entryInstructions),"
+      }
+    ]
+  },
+  "core/StateManager.js": {
+    "candidate": [
+      {
+        "line": 334,
+        "text": "function initialProfitStopPrice(entryPrice, direction, exitContract) {"
+      },
+      {
+        "line": 1392,
+        "text": "const profitStopPrice = initialProfitStopPrice(price, tradeDirection, stateContext.exitContract);"
+      },
+      {
+        "line": 1417,
+        "text": "initialStop: profitStopPrice,"
+      }
+    ],
+    "working": [
+      {
+        "line": 334,
+        "text": "function initialProfitStopPrice(entryPrice, direction, exitContract) {"
+      },
+      {
+        "line": 1392,
+        "text": "const profitStopPrice = initialProfitStopPrice(price, tradeDirection, stateContext.exitContract);"
+      },
+      {
+        "line": 1417,
+        "text": "initialStop: profitStopPrice,"
+      }
+    ]
+  },
+  "core/TradeJournalBridge.js": {
+    "candidate": [
+      {
+        "line": 183,
+        "text": "entryInstructions: jsonCloneOrNull(activeTrade?.entryInstructions),"
+      },
+      {
+        "line": 733,
+        "text": "recordEntry(activeTrade) {"
+      }
+    ],
+    "working": [
+      {
+        "line": 183,
+        "text": "entryInstructions: jsonCloneOrNull(activeTrade?.entryInstructions),"
+      },
+      {
+        "line": 733,
+        "text": "recordEntry(activeTrade) {"
+      }
+    ]
+  },
+  "core/TradeJournal.js": {
+    "candidate": [
+      {
+        "line": 773,
+        "text": "entryInstructions: jsonCloneOrNull(entry.entryInstructions),"
+      },
+      {
+        "line": 808,
+        "text": "recordEntryFill(entry) {"
+      },
+      {
+        "line": 962,
+        "text": "entryInstructions: jsonCloneOrNull(entry.entryInstructions),"
+      }
+    ],
+    "working": [
+      {
+        "line": 773,
+        "text": "entryInstructions: jsonCloneOrNull(entry.entryInstructions),"
+      },
+      {
+        "line": 808,
+        "text": "recordEntryFill(entry) {"
+      },
+      {
+        "line": 962,
+        "text": "entryInstructions: jsonCloneOrNull(entry.entryInstructions),"
+      }
+    ]
+  },
+  "core/TradeReplayCapture.js": {
+    "candidate": [
+      {
+        "line": 184,
+        "text": "entryStrategy: firstNonEmptyString(entryData.entryStrategy, entryData.strategy, entryData.winnerStrategy),"
+      }
+    ],
+    "working": [
+      {
+        "line": 184,
+        "text": "entryStrategy: firstNonEmptyString(entryData.entryStrategy, entryData.strategy, entryData.winnerStrategy),"
+      }
+    ]
+  }
+}

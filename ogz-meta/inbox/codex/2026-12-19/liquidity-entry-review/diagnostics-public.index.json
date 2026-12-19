@@ -1,0 +1,57 @@
+{
+  "source": "complete isolated synthetic diagnostic stdout/stderr; no runtime capture",
+  "archive": "diagnostics-public.tar.gz",
+  "archiveSha256": "342b842bc2c8cd724670c8465c7afca33bc715b0ee045444e34f67a5c4b6b629",
+  "files": [
+    {
+      "path": "baseline-run-01.log",
+      "bytes": 2861,
+      "sha256": "0f5ed6478186dccbfed44b075f9aa7e58fa6ae61437991f13d6c905d4a32f3e7"
+    },
+    {
+      "path": "baseline-run-02.log",
+      "bytes": 210161,
+      "sha256": "47fbc09ab23cd485add46fc265fac69db6c890a0708845fe4e0a53e4d2c41630"
+    },
+    {
+      "path": "candidate-run-01.log",
+      "bytes": 53240,
+      "sha256": "4544e9cf45a66b226a7c947cc0c3673bd44d60cae37758cae91311177c03623d"
+    },
+    {
+      "path": "candidate-run-02.log",
+      "bytes": 237069,
+      "sha256": "a0a22ab5d4159e6b3bc49829f46d326813dad2ec9ed5cfcf0e493dd94eef09c9"
+    },
+    {
+      "path": "candidate-run-03.log",
+      "bytes": 315840,
+      "sha256": "119214a61dba847b32c50949f3b0d5656247978c7deac6d52008f52257becc2a"
+    },
+    {
+      "path": "candidate-run-04.log",
+      "bytes": 340191,
+      "sha256": "3b2d07e15c2c9e7499012a9f1c444059abf5edb146462e946793f69e47994db0"
+    },
+    {
+      "path": "candidate-run-05.log",
+      "bytes": 697269,
+      "sha256": "84bc00dfec92119bcf59757e2744d3ebc3119e31a74e09f6d045f65eda2032c0"
+    },
+    {
+      "path": "revised-candidate-run-01.log",
+      "bytes": 699214,
+      "sha256": "3da3e715e1de1fcc2af7a333c8ffdce3bf45accf08ccc720016697a1cc6452da"
+    },
+    {
+      "path": "revised-working-run-01.log",
+      "bytes": 675897,
+      "sha256": "fa57727b1ae1968563ffbf815fc1c68b3fd2c2a66715fd20280bff8b614e2d6c"
+    },
+    {
+      "path": "working-run-01.log",
+      "bytes": 337251,
+      "sha256": "71e8553aa18505de563f30640e8210b81daeba9b421ae8d86c5ef770a716c8be"
+    }
+  ]
+}

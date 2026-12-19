@@ -180,6 +180,7 @@ function activeTradeProvenance(activeTrade) {
     entryStrategy,
     winnerStrategy,
     strategy: entryStrategy,
+    entryInstructions: jsonCloneOrNull(activeTrade?.entryInstructions),
     signalId: firstNonEmptyString(activeTrade?.signalId, decisionLedger?.signalId),
     decisionId: firstNonEmptyString(activeTrade?.decisionId, decisionLedger?.decisionId),
     traceId: firstNonEmptyString(activeTrade?.traceId, decisionLedger?.traceId),

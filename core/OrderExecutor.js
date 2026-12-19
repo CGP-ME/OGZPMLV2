@@ -2218,6 +2218,7 @@ class OrderExecutor {
       exitReason,
       strategy,
       strategyName: strategy,
+      entryInstructions: trade.entryInstructions ? structuredClone(trade.entryInstructions) : null,
       sizeUsd: trade.sizeUsd ?? trade.size ?? payload.sizeUsd ?? null,
       entryPrice: trade.entryPrice ?? payload.entryPrice ?? null
     };
@@ -2864,6 +2865,13 @@ class OrderExecutor {
       orderType,
       limitPrice,
       limitPriceResolution,
+      entryInstructions: {
+        requestedOrderType: orchResult.orderTypeHint ?? null,
+        requestedLimitPrice: orchResult.limitPrice ?? null,
+        resolvedOrderType: orderType,
+        resolvedLimitPrice: limitPrice,
+        limitPriceResolution,
+      },
       accountBalance: currentBalance,
       currentEquity,
       baseSizeUsd: positionSize,
@@ -4371,6 +4379,7 @@ class OrderExecutor {
             reasoning: orchResult?.reasoning || '',
             entryStrategy: entryStrategy,
             entryTriggerClass: entryPlan.entryTriggerClass,
+            entryInstructions: structuredClone(entryPlan.entryInstructions),
             exitContract: exitContract,
             frozenExitPolicy,
             riskGates: entryPlan.riskGates || [],
@@ -4647,6 +4656,7 @@ class OrderExecutor {
             reasoning: orchResult?.reasoning || '',
             entryStrategy: entryStrategy,
             entryTriggerClass: entryPlan.entryTriggerClass,
+            entryInstructions: structuredClone(entryPlan.entryInstructions),
             exitContract: exitContract,
             frozenExitPolicy,
             riskGates: entryPlan.riskGates || [],

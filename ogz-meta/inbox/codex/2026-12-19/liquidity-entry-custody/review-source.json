@@ -1,0 +1,26 @@
+{
+  "base": "3ff600bb501a1ffe6fa5071de7a37ff5320fef67",
+  "candidate": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+  "files": [
+    "modules/LiquiditySweepDetector.js",
+    "core/StrategyOrchestrator.js",
+    "core/OrderExecutor.js",
+    "core/TradeJournalBridge.js",
+    "core/TradeJournal.js"
+  ],
+  "workingHashes": {
+    "modules/LiquiditySweepDetector.js": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371",
+    "core/StrategyOrchestrator.js": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14",
+    "core/OrderExecutor.js": "23cf60a79002f6cc79d4e7fa06cea0fa67254dd0fc8b724fd746eaa46f045875",
+    "core/TradeJournalBridge.js": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a",
+    "core/TradeJournal.js": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304"
+  },
+  "candidateHashes": {
+    "modules/LiquiditySweepDetector.js": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371",
+    "core/StrategyOrchestrator.js": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14",
+    "core/OrderExecutor.js": "831fe72d5b3b9669aacf06d3aeefa1cec45b669f9d438470b7bf7abef543bfc9",
+    "core/TradeJournalBridge.js": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a",
+    "core/TradeJournal.js": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304"
+  },
+  "scope": "LiquiditySweep limit order dispatch and instruction custody; next-candle-open timing remains unresolved pending operator meaning; no timing change in this candidate; structural level conversion uses the requested LIMIT entry price, preserving existing percentage-contract semantics"
+}

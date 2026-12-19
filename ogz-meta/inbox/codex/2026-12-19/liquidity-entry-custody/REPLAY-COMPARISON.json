@@ -1,0 +1,76 @@
+{
+  "base": "complete",
+  "candidate": "complete",
+  "basePositions": 40,
+  "candidatePositions": 40,
+  "baseCandles": 256,
+  "candidateCandles": 256,
+  "comparedFields": [
+    "entryTime",
+    "exitTime",
+    "direction",
+    "entryPrice",
+    "exitPrice",
+    "size",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "exitOrderQuantity",
+    "exitOrderQuantityUnit",
+    "closedOrderQuantity",
+    "rawPnlDollars",
+    "entryOrderFeeDollars",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "netPnlDollars",
+    "netPnlPercent",
+    "strategyName",
+    "confidence",
+    "exitReason",
+    "isPartialClose",
+    "partialFraction",
+    "balanceBefore",
+    "balanceAfter"
+  ],
+  "differences": [],
+  "baseAccounting": {
+    "status": "reconciled",
+    "exitRows": 40,
+    "completedPositions": 40,
+    "totals": {
+      "gross": -20.510874999999338,
+      "fees": 0.0,
+      "net": -20.510874999999338
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -20.510874999999317,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "candidateAccounting": {
+    "status": "reconciled",
+    "exitRows": 40,
+    "completedPositions": 40,
+    "totals": {
+      "gross": -20.510874999999338,
+      "fees": 0.0,
+      "net": -20.510874999999338
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -20.510874999999317,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "limits": "CandlePattern production-runner regression control, not LiquiditySweep strategy acceptance or live fill proof.",
+  "sourceCandidate": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+  "receipts": [
+    "replay-base-v2.json",
+    "replay-candidate-v3.json"
+  ]
+}

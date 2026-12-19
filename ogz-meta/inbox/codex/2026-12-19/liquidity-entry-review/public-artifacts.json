@@ -1,0 +1,108 @@
+{
+  "sourceDate": "2026-12-19",
+  "root": "ogz-meta/inbox/codex/2026-12-19/liquidity-entry-review",
+  "deliveryAllowlist": [
+    "REVIEW.md",
+    "review.json",
+    "MANIFEST.md",
+    "baseline-identity.json",
+    "review-source-pin.json",
+    "review-source-b88f18.json",
+    "final-source-verification.json",
+    "source-evidence.json",
+    "commands.json",
+    "diagnostics-public.tar.gz",
+    "diagnostics-public.index.json",
+    "fixtures/investigate-baseline.cjs",
+    "fixtures/review.cjs",
+    "fixtures/restore-source.cjs",
+    "fixtures/run-isolated.py",
+    "public-artifacts.json"
+  ],
+  "files": [
+    {
+      "path": "REVIEW.md",
+      "bytes": 12077,
+      "sha256": "c153b8c82f8fe119aa8a51cde949c5e825019d508fc670678cdae7f0ebd984ae"
+    },
+    {
+      "path": "review.json",
+      "bytes": 2901,
+      "sha256": "05aee7c4da00014123d74a4bbd5bb12a4ebeb4497a59a23733e8473e9f27e263"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1239,
+      "sha256": "2c65779e3cd64ca0474aa8f4ba33dd9c9aa80fba9be126be988dc2b486fc0fcc"
+    },
+    {
+      "path": "baseline-identity.json",
+      "bytes": 4469,
+      "sha256": "f6259554d933d99407ea9f8f1f32584a65e1e54ed4eb49b92c8abff0b8a81e0c"
+    },
+    {
+      "path": "review-source-pin.json",
+      "bytes": 1665,
+      "sha256": "3712734897b26c61d6df49c43c91fb5183bd8859a4355369ef326a6dd30b799d"
+    },
+    {
+      "path": "review-source-b88f18.json",
+      "bytes": 1548,
+      "sha256": "4281c1913f2f6cd801e5878712dd8ddd8d9133c312221d0849ebaf1aa8025379"
+    },
+    {
+      "path": "final-source-verification.json",
+      "bytes": 1867,
+      "sha256": "5dc85cb5f8eec90208add9021549d08df0f9b3e6b0b4a1b3200dc862cc572d27"
+    },
+    {
+      "path": "source-evidence.json",
+      "bytes": 7255,
+      "sha256": "0a2602f8c4813a448ab0dc904581627cc2bf7e5363e74b3b25f0b611e93dd7e8"
+    },
+    {
+      "path": "commands.json",
+      "bytes": 15444,
+      "sha256": "455a9fb041999ae09a9097837bd691cef11e196a735435f7b1b0c38f1d2b4eef"
+    },
+    {
+      "path": "diagnostics-public.tar.gz",
+      "bytes": 360951,
+      "sha256": "342b842bc2c8cd724670c8465c7afca33bc715b0ee045444e34f67a5c4b6b629"
+    },
+    {
+      "path": "diagnostics-public.index.json",
+      "bytes": 1814,
+      "sha256": "3bbdf99ff58918cba056ea3a2d615eaa0e8afe5cd483c226ac6cacb4d04eb594"
+    },
+    {
+      "path": "fixtures/investigate-baseline.cjs",
+      "bytes": 8282,
+      "sha256": "f9f016e9a65ead6f7c18e0227366271b80c8c5adf9c79679f3e5e3745dc5768d"
+    },
+    {
+      "path": "fixtures/review.cjs",
+      "bytes": 22030,
+      "sha256": "d877fee9087ffd6915d23f6b23a42ab1b82cf8ca63a00415499ae7b11f7a8e2a"
+    },
+    {
+      "path": "fixtures/restore-source.cjs",
+      "bytes": 1101,
+      "sha256": "37d2faec205a725c411feef6969fa0af37162bf440d391ebf331136dd542e258"
+    },
+    {
+      "path": "fixtures/run-isolated.py",
+      "bytes": 3693,
+      "sha256": "276447230eb2dbff8305f517b2034c8e3d3f17ee233707f859a83bfdf77702c1"
+    }
+  ],
+  "excluded": [
+    "*.source.json",
+    "*.log (originals represented losslessly in archive)",
+    "*.observations.json",
+    "fixtures/baseline-pin.json",
+    "fixtures/execution-pin.json",
+    "fixture-development copies"
+  ],
+  "noRuntimeMaterial": true
+}

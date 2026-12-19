@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-12-19T23:14:58.883616+00:00",
+  "head": "3ff600bb501a1ffe6fa5071de7a37ff5320fef67",
+  "branch": "codex/archive-legacy-env",
+  "hashes": {
+    "CHANGELOG.md": "9be0e68c7bb0ace5b2816c0a2dcb54bf05d5a536439013e82ebc1936444958e0",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "core/OrderExecutor.js": "fd22b9eb41da253f1799bc6f40cbcc04bd6e9ee5267286465f8440bbd1611c7a",
+    "core/StateManager.js": "059fff5f5864cb350e5c946954d2827b491f8f5c43534ff9ffa4ba4acb84e5b6",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": "b45a990cf53e68ad5d4a6eedd07bdecac739258942ab29b0e618f54154742b1a",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+    "core/StrategyOrchestrator.js": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+    "modules/LiquiditySweepDetector.js": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+    "core/TradingLoop.js": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+    "core/BacktestRunner.js": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620",
+    "core/CandleProcessor.js": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+    "run-empire-v2.js": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "core/TradeJournal.js": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97"
+  },
+  "inheritedDirty": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ]
+}

@@ -770,6 +770,7 @@ class TradeJournal extends JournalReport {
         volatility: finiteNumberOrNull(entry.indicators?.volatility)
       },
       entryStrategy: firstNonEmptyString(entry.entryStrategy, entry.strategy, entry.winnerStrategy),
+      entryInstructions: jsonCloneOrNull(entry.entryInstructions),
       winnerStrategy: firstNonEmptyString(entry.winnerStrategy, entry.entryStrategy, entry.strategy),
       strategy: firstNonEmptyString(entry.strategy, entry.entryStrategy, entry.winnerStrategy),
       signalId: nonEmptyStringOrNull(entry.signalId),
@@ -958,6 +959,7 @@ class TradeJournal extends JournalReport {
       patterns: Array.isArray(entry.patterns) ? entry.patterns : [],
       indicators: entry.indicators && typeof entry.indicators === 'object' ? entry.indicators : {},
       entryStrategy: firstNonEmptyString(entry.entryStrategy, entry.strategy, entry.winnerStrategy),
+      entryInstructions: jsonCloneOrNull(entry.entryInstructions),
       winnerStrategy: firstNonEmptyString(entry.winnerStrategy, entry.entryStrategy, entry.strategy),
       strategy: firstNonEmptyString(entry.strategy, entry.entryStrategy, entry.winnerStrategy),
       signalId: nonEmptyStringOrNull(entry.signalId),

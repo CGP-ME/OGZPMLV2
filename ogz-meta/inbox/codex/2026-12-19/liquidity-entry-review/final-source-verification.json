@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-19T23:34:57.388994+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "3ff600bb501a1ffe6fa5071de7a37ff5320fef67",
+  "candidate": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+  "files": [
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "workingSha256": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371",
+      "candidateSha256": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371",
+      "indexSha256": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "workingSha256": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14",
+      "candidateSha256": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14",
+      "indexSha256": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "workingSha256": "23cf60a79002f6cc79d4e7fa06cea0fa67254dd0fc8b724fd746eaa46f045875",
+      "candidateSha256": "831fe72d5b3b9669aacf06d3aeefa1cec45b669f9d438470b7bf7abef543bfc9",
+      "indexSha256": "831fe72d5b3b9669aacf06d3aeefa1cec45b669f9d438470b7bf7abef543bfc9"
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "workingSha256": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a",
+      "candidateSha256": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a",
+      "indexSha256": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a"
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "workingSha256": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304",
+      "candidateSha256": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304",
+      "indexSha256": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304"
+    }
+  ]
+}
