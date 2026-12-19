@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-19T23:39:52.730529+00:00",
+  "branch": "codex/archive-legacy-env",
+  "sourceCommit": "16d683460f8d68a22623ae2e52f38f6241e8d224",
+  "confirmedRemote": "16d683460f8d68a22623ae2e52f38f6241e8d224",
+  "reviewedCandidate": "cb7a4a324d62f65190a7c11ea09bc3ad95e9115e",
+  "reviewedSourceBlobsMatch": true,
+  "qualifiedWorkingHashesMatch": true,
+  "preactivationSourceCount": 679,
+  "canonicalConfigsAndCredentialFileUnchanged": true,
+  "savedPaperPositionsUnchanged": 1,
+  "mercuryInvoked": false,
+  "review": "../liquidity-entry-review/REVIEW.md",
+  "activation": "not yet performed"
+}

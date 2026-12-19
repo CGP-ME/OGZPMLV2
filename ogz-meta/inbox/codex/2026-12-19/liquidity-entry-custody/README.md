@@ -1,5 +1,9 @@
 # LiquiditySweep limit-order instruction custody
 
+**Delivered and activated in paper:** `16d68346`. See the [runtime receipt](RUNTIME.md)
+for the actual restart, configuration/source checks and observation limits. A natural
+LiquiditySweep fill was not observed; the hammer timing question remains open.
+
 Trey authorized the next LiquiditySweep repair with “send it” after the executable
 Hermes handoff. Source identity: [review-source.json](review-source.json). The
 working tree contains eleven inherited tracked modifications; those remain separate.
@@ -115,10 +119,10 @@ this repair proves the position, journal and dashboard trade payload only. The
 review also records a working-only ORB refusal caused by inherited share-minimum
 sizing; it is distinguished from the exact-candidate ORB fill contrast.
 
-No real broker fill, webhook execution, browser rendering, live activation, whole
-strategy acceptance, profitability calibration, historical record rewrite or
-learned-pattern custody repair is established here. Runtime verification remains a
-separate observation under the existing restart authorization.
+The isolated checks do not establish real broker fills, webhook execution, browser
+rendering, whole-strategy acceptance, profitability calibration, historical record
+rewrites or learned-pattern custody repair. Actual paper activation and its bounded
+observations are recorded separately in [RUNTIME.md](RUNTIME.md).
 
 ## Retained outputs
 

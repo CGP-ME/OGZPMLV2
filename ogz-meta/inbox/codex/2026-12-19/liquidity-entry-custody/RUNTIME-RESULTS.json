@@ -1,0 +1,238 @@
+{
+  "sourceCommit": "16d683460f8d68a22623ae2e52f38f6241e8d224",
+  "observedAt": "2026-12-19T23:44:37.277898+00:00",
+  "restartedProcesses": [
+    "ogz-prime-v2"
+  ],
+  "canonicalProcessesOnline": 4,
+  "sourceFilesUnchangedAcrossActivation": 679,
+  "configAndCredentialFilesUnchanged": true,
+  "positionsPreserved": 1,
+  "preservedPositionFields": [
+    "entryPrice",
+    "entryTime",
+    "direction",
+    "entryStrategy",
+    "exitContract",
+    "frozenExitPolicy",
+    "brokerId",
+    "accountId",
+    "executionMode",
+    "timeframe",
+    "symbol",
+    "entryOrderQuantity",
+    "remainingOrderQuantity",
+    "scopeKey"
+  ],
+  "savedClosedPositionCountBefore": 2186,
+  "savedClosedPositionCountAfter": 2186,
+  "existingSymbolHaltCountBefore": 2,
+  "existingSymbolHaltCountAfter": 2,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "nativeHistoryRestores": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "candles": "576",
+      "latestCandleEnd": "2026-12-19T23:45:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "candles": "721",
+      "latestCandleEnd": "2026-12-19T23:41:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "candles": "721",
+      "latestCandleEnd": "2026-12-19T23:45:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "candles": "288",
+      "latestCandleEnd": "2026-12-20T00:00:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "candles": "250",
+      "latestCandleEnd": "2026-12-20T00:00:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "candles": "250",
+      "latestCandleEnd": "2026-12-20T00:00:00.000Z",
+      "close": "47070.9"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "candles": "250",
+      "latestCandleEnd": "2026-12-20T00:00:00.000Z",
+      "close": "47070.9"
+    }
+  ],
+  "dashboardObservation": {
+    "windowStart": "2026-12-19T23:39:53.185Z",
+    "windowEnd": "2026-12-19T23:43:53.196Z",
+    "authenticated": true,
+    "settingsVerified": true,
+    "settingsFingerprints": [
+      {
+        "fingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+        "role": "bot",
+        "settings": 26,
+        "internals": 16,
+        "settingsHash": "c27381fb9b9bc5d240cb81e0f1b7069d6f91e3f1c6e9d336436feec8bc60a62b",
+        "internalsHash": "419119a28de4614c544d131c3f3da5c5f21f5ec79591f83fff121141d0014363"
+      }
+    ],
+    "connectionErrors": [],
+    "completedObservationWindow": true,
+    "postRestartSelectedRecordCounts": {
+      "state_update": 8,
+      "trace_event:EXIT_ONLY_START": 13,
+      "signal_analysis": 3
+    },
+    "postRestartPositionMarkSamples": [
+      {
+        "receivedAt": "2026-12-19T23:40:13.974Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47070.6,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:40:43.994Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47070.8,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:41:13.996Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47070.7,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:41:43.996Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47070.8,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:42:14.012Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47070.9,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:42:43.999Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47079.9,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:43:13.999Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47084.8,
+        "strategy": null
+      },
+      {
+        "receivedAt": "2026-12-19T23:43:43.996Z",
+        "symbol": "BTC-USD",
+        "currentPrice": 47084.7,
+        "strategy": null
+      }
+    ],
+    "privateRawBytes": 82726,
+    "privateRawSha256": "d423ea8d358c70207f24e1c9a6ccdce2002b11599dacf16d6e2e2cb2eeacb7e7"
+  },
+  "logObservation": {
+    "pm_out_log_path": {
+      "continuedFromSavedOffset": true,
+      "availableBytes": 168453,
+      "capturedBytes": 168453,
+      "truncated": false,
+      "sha256": "7fa1ab8b773857a4ccf36cdc83b2026d5c9ccf8061c3b08984e75d90639c4136"
+    },
+    "pm_err_log_path": {
+      "continuedFromSavedOffset": true,
+      "availableBytes": 75,
+      "capturedBytes": 75,
+      "truncated": false,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e",
+      "lines": [
+        "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+      ]
+    }
+  },
+  "fatalOrExceptionMarkers": [],
+  "dashboardErrorCount": 0,
+  "disk": {
+    "totalBytes": 351748014080,
+    "usedBytes": 192763019264,
+    "availableBytes": 143900950528
+  },
+  "limitations": [
+    "No natural LiquiditySweep order, LIMIT fill, cancellation or expiry occurred in this window. Executable isolated evidence is separate.",
+    "No forced trade, broker/network fill, rendered-browser acceptance or whole Stop 3 acceptance.",
+    "Hammer next-candle timing remains pending operator clarification; TradeReplayCapture still omits instruction fields.",
+    "The existing position frame still lacks its saved strategy owner; this predates both recent activations and remains separate.",
+    "Existing percentage exits can shift absolute levels when venue rounding or a favorable fill changes the entry."
+  ],
+  "logCapturedAt": "2026-12-19T23:44:37.433493+00:00",
+  "previousActivationComparison": {
+    "previousRuntimeReceipt": "../execution-price-custody/runtime-observed.json",
+    "previousSourceManifestSha256": "f5dae29ce669b1893ff3ad9635bd2cf9d9a9f96dc34e7c988fc602a309a70c7b",
+    "currentBeforeManifestSha256": "11bc190e183e95ee400a5936281a56c4b4b758f700cd736a8518a43b0e38b1f2",
+    "comparedFiles": 679,
+    "changedFiles": [
+      {
+        "path": "core/OrderExecutor.js",
+        "previousSha256": "fd22b9eb41da253f1799bc6f40cbcc04bd6e9ee5267286465f8440bbd1611c7a",
+        "currentSha256": "23cf60a79002f6cc79d4e7fa06cea0fa67254dd0fc8b724fd746eaa46f045875"
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "previousSha256": "e592ee7f428d4502a89eff1ce01e73456517e0b959472bc00a0e4e2e01b39767",
+        "currentSha256": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14"
+      },
+      {
+        "path": "core/TradeJournal.js",
+        "previousSha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+        "currentSha256": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304"
+      },
+      {
+        "path": "core/TradeJournalBridge.js",
+        "previousSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+        "currentSha256": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a"
+      },
+      {
+        "path": "modules/LiquiditySweepDetector.js",
+        "previousSha256": "5b1b7f4b582f8e7a9bc9290da159fc23e33a99d29d4c3f086eda354f763c4aa0",
+        "currentSha256": "aba74619b661bd5853cdba34acd9b8ca65492b007492c86b778e75ddefe2d371"
+      }
+    ]
+  },
+  "symbolHaltCustody": {
+    "recordsUnchanged": true,
+    "count": 2,
+    "canonicalBeforeSha256": "715c5e5925a9775103321ab7d5c2325e263c49ca115527047e7759fb51b59a3f",
+    "canonicalObservedSha256": "715c5e5925a9775103321ab7d5c2325e263c49ca115527047e7759fb51b59a3f",
+    "observedStateSha256": "61f78bef1202e04acefee40edca3f2b0e8f13c9cee1156ab5f3689a232ce592b",
+    "publicReceiptContainsRecordContents": false
+  },
+  "stderrAttribution": "The retained closure line has no emitting PID or timestamp; it is not attributed to the old or new process. Subsequent authenticated state traffic proves delivery resumed."
+}

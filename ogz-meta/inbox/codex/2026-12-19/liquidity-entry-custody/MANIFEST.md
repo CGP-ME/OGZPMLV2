@@ -23,3 +23,9 @@
 - Detailed synthetic outputs are delivered losslessly in `artifacts.tar.gz`;
   `ARTIFACTS.json` records each original path, byte count and SHA-256. The archive
   was read back and every member verified against the retained original.
+
+- `delivery.json`, `activation-command.json`, `runtime-*.json`,
+  `startup-dashboard-observation.json`, `RUNTIME-RESULTS.json` and `RUNTIME.md`
+  retain the separately authorized paper activation. Public summaries contain
+  selected facts and hashes; full state, account identifiers and raw runtime logs
+  remain private. No natural LIMIT fill was observed.
