@@ -1,0 +1,27 @@
+{
+  "priorManifestSourceCount": 679,
+  "changedSourcePaths": [
+    "core/BacktestRunner.js",
+    "core/OrderExecutor.js",
+    "core/SessionRouter.js",
+    "core/StateManager.js",
+    "core/TradingLoop.js",
+    "core/TtpCutoffEnforcer.js"
+  ],
+  "absentPaths": [],
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "remainingQuantity": 0.006534369264599361
+    }
+  ],
+  "closedCount": 2186,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  }
+}

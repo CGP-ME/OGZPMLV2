@@ -1,0 +1,101 @@
+{
+  "note": "Full synthetic diagnostic logs, including failed setup attempts. Originals retained locally; no runtime/account logs included.",
+  "logs": [
+    {
+      "original": "before-replay.log",
+      "archive": "before-replay.log.gz",
+      "rawBytes": 501438,
+      "archiveBytes": 28101,
+      "rawSha256": "1a66c770725256eeeea17231f1b3d5b6bb54c6bdd4b81ab0a937b192d110e0cb",
+      "archiveSha256": "27dbec5f7df54753a9fbce69da1cc6004d78c944c1e343e0bb8eb1bc357aa117"
+    },
+    {
+      "original": "candidate-execution-cases.log",
+      "archive": "candidate-execution-cases.log.gz",
+      "rawBytes": 122478,
+      "archiveBytes": 10090,
+      "rawSha256": "3a5c558f8ded3b2b5c77185ede791e2a0ec03e3a1599570d3602e506a3aba481",
+      "archiveSha256": "62a74b68a6b3c542c661d01dd49fe5e2d3198515c1dcf7e7264e3f102b8a21e5"
+    },
+    {
+      "original": "candidate-limit-cases.log",
+      "archive": "candidate-limit-cases.log.gz",
+      "rawBytes": 21086,
+      "archiveBytes": 3347,
+      "rawSha256": "89c4510c1a0a046f2359ef406490e1ca7b7d349841ec8e2dde3af6f10e064ebf",
+      "archiveSha256": "af634ba6f83f26fdef0e1dc4b3bddd7e5343d674ebc16a2c4976271f2766124e"
+    },
+    {
+      "original": "candidate-replay.log",
+      "archive": "candidate-replay.log.gz",
+      "rawBytes": 501441,
+      "archiveBytes": 28115,
+      "rawSha256": "314eb02ea4770046685b638ad9f992b9f8c71f8e035e60a5c262fd9bfaed69c2",
+      "archiveSha256": "207ab9a7e59a408c2f5fef051dbfe6a467c35c7acf6e3746d3fad6d0c5434e26"
+    },
+    {
+      "original": "candidate-window-close.log",
+      "archive": "candidate-window-close.log.gz",
+      "rawBytes": 511612,
+      "archiveBytes": 28299,
+      "rawSha256": "6c7bcadb338b5f29c473cb21b116abb2bd6d3b983f3d4493af49efdd165cf0ae",
+      "archiveSha256": "1b66843105c6a0dde2c49c52daea4bdfe2b107e1987f3da78f9912c7888114bc"
+    },
+    {
+      "original": "execution-cases-v2.log",
+      "archive": "execution-cases-v2.log.gz",
+      "rawBytes": 121537,
+      "archiveBytes": 9811,
+      "rawSha256": "8f8ba10156091301a6900166a6cb6e3bac416cffbd2d4480df1c21f6862315a5",
+      "archiveSha256": "86ee6ed91913922f5553e94f16b7e77d031ffb3a8b973d4c802a99ce8de8f7a1"
+    },
+    {
+      "original": "execution-cases.log",
+      "archive": "execution-cases.log.gz",
+      "rawBytes": 15933,
+      "archiveBytes": 3877,
+      "rawSha256": "c139aeb3d95d0323f92cbd44965ebd4a9a32a286fd55dc55bb710ce52fb4d774",
+      "archiveSha256": "094c3ac2d6daaa330b70a864b2ee7cdd4205da0b8ff7063a8a2b8f95bb92609d"
+    },
+    {
+      "original": "exit-repair.log",
+      "archive": "exit-repair.log.gz",
+      "rawBytes": 28309,
+      "archiveBytes": 4755,
+      "rawSha256": "8c81c604592a98bc4d46b91861077eca5da626231488a7b3aa6538487e02dd16",
+      "archiveSha256": "b81d5657a3babcbadd470a764e72a26fdb7379e4615b62191702fb8d0e026693"
+    },
+    {
+      "original": "limit-cases-v2.log",
+      "archive": "limit-cases-v2.log.gz",
+      "rawBytes": 5248,
+      "archiveBytes": 1864,
+      "rawSha256": "57b3313547bf56fdb1b97dcd2874781dcc869fca2e8ce04d666f6667ecfbe62e",
+      "archiveSha256": "79c0c63db6875a3ef776cb511e5c33daf7e1589f0c6ef5267c8925d41867d518"
+    },
+    {
+      "original": "limit-cases.log",
+      "archive": "limit-cases.log.gz",
+      "rawBytes": 1649,
+      "archiveBytes": 1003,
+      "rawSha256": "782706fd043f6c3ed3e11d9b301d716fc72322a621fc3b1201eb601c6df9991c",
+      "archiveSha256": "60e3ce67f2aa2b1af44d3237ea494923cc8b1c8f18cd6b161cf3f5484722c33f"
+    },
+    {
+      "original": "working-limit-cases.log",
+      "archive": "working-limit-cases.log.gz",
+      "rawBytes": 21058,
+      "archiveBytes": 3319,
+      "rawSha256": "d71c6a3956dfdc37e37d206efb710cd42deb5a4f8d0481a0b621326b7fe7d463",
+      "archiveSha256": "cc87d0097a404c60de9d7e64887e61c29debc2e3c606e7bbd803445e896c4375"
+    },
+    {
+      "original": "working-replay.log",
+      "archive": "working-replay.log.gz",
+      "rawBytes": 500523,
+      "archiveBytes": 28064,
+      "rawSha256": "1b711ce79151a9f80de786fde48dd0658684a4d4d8a3af5d570e2df3449b10b0",
+      "archiveSha256": "0f107cabb954f0bda46975a4864f5a2caa6bd95d3f8f2812c217650348619709"
+    }
+  ]
+}

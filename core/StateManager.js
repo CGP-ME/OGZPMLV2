@@ -1027,6 +1027,17 @@ class StateManager {
     return this.state.lastPrices.get(symbol) || null;
   }
 
+  getLastPriceObservation(symbol) {
+    // Return the recorded price and its observation time together, before any
+    // caller can await. Reading the clock does not make an old mark current.
+    return {
+      symbol,
+      price: this.state.lastPrices?.get(symbol) ?? null,
+      eventTimeMs: this.state.lastPriceTimes?.get(symbol) ?? null,
+      source: 'state_last_price',
+    };
+  }
+
   /**
    * ATOMIC state update with transaction safety
    * All state changes MUST go through this

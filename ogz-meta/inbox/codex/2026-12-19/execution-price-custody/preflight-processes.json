@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-19T22:06:03.389325+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181477,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+      "profile": null,
+      "stdout": "/home/linuxuser/.pm2/logs/ogz-supervisor-out.log",
+      "stderr": "/home/linuxuser/.pm2/logs/ogz-supervisor-error.log"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181487,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "profile": null,
+      "stdout": "/home/linuxuser/.pm2/logs/ogz-websocket-out.log",
+      "stderr": "/home/linuxuser/.pm2/logs/ogz-websocket-error.log"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797143181507,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+      "profile": null,
+      "stdout": "/home/linuxuser/.pm2/logs/ogz-stripe-out.log",
+      "stderr": "/home/linuxuser/.pm2/logs/ogz-stripe-error.log"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3843146,
+      "status": "online",
+      "restartCount": 0,
+      "startedAtMs": 1797455167058,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "profile": "paper",
+      "stdout": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "stderr": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log"
+    }
+  ]
+}

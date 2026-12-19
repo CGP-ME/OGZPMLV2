@@ -1113,15 +1113,8 @@ class TradingLoop {
     const symCtx = this.ctx.getSymbolTimeframeContext(symbol, tradeTimeframe);
     const exitTimeframe = symCtx.timeframe;
     const marketData = this._resolveSymbolMarketData(symbol, symCtx);
-    const stateLastPrice = typeof stateManager.getLastPrice === 'function'
-      ? stateManager.getLastPrice(symbol)
-      : null;
-    const price = Number.isFinite(stateLastPrice) && stateLastPrice > 0
-      ? stateLastPrice
-      : marketData?.price;
-    const priceSource = Number.isFinite(stateLastPrice) && stateLastPrice > 0
-      ? 'state_last_price'
-      : (marketData?.priceSource || 'market_data');
+    const executionPriceEvidence = stateManager.getLastPriceObservation(symbol);
+    const { price, source: priceSource, eventTimeMs: priceEventTimeMs } = executionPriceEvidence;
     const priceHistory = symCtx.priceHistory;
     const indicatorEngine = symCtx.indicatorEngine;
     const fibonacciDetector = symCtx.fibonacciDetector;
@@ -1139,13 +1132,10 @@ class TradingLoop {
     }
     const rawIndicatorState = typeof indicatorEngine.getRawState === 'function' ? indicatorEngine.getRawState() : null;
     const nearestStructure = this._nearestStructure(price, nearestFibLevel, rawIndicatorState?.sr);
-    const priceEventTimeMs = priceSource === 'state_last_price'
-      ? stateManager.get('lastPriceTimes').get(symbol)
-      : marketData?.eventTimeMs ?? marketData?.timestamp;
     const executionScope = Object.fromEntries(
       ['symbol', 'timeframe', 'brokerId', 'accountId', 'assetClass', 'executionMode']
         .map(key => [key, activeTrade[key]]));
-    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope, regimeInput };
+    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, executionPriceEvidence, priceHistory, indicators, nearestStructure, executionScope, regimeInput };
   }
 
   async _checkExitsOnly(symbol) {
@@ -1156,8 +1146,9 @@ class TradingLoop {
     const exitEvaluations = [];
 
     for (const activeTrade of activeTrades) {
-      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, regimeInput } = this._getTradeExitContext(symbol, activeTrade);
-      const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
+      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, executionPriceEvidence, priceHistory, indicators, nearestStructure, regimeInput } = this._getTradeExitContext(symbol, activeTrade);
+      const executionInput = { executionPriceEvidence,
+        ...(this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : {}) };
       if (!Number.isFinite(price) || price <= 0) {
         this._diag('EXIT_ONLY_NO_PRICE', { symbol, marketSymbol: this.ctx.marketData?.symbol || 'missing' });
         emitTrace(this.ctx, 'ANALYSIS_SKIP', { traceId, symbol, reason: 'no_scoped_price', source: 'exit_only', route: 'symbolTimeframeContext', marketSymbol: this.ctx.marketData?.symbol || null, timeframe: exitTimeframe });
@@ -1196,7 +1187,7 @@ class TradingLoop {
           source: 'exit_only',
           timeframe: exitTimeframe,
         });
-        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
+        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe, executionInput);
         return;
       }
 
@@ -1211,7 +1202,7 @@ class TradingLoop {
         currentPrice: price,
         nearestStructure,
         priceSource,
-        eventTimeMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.eventTimeMs ?? marketData?.timestamp ?? null,
+        eventTimeMs: priceEventTimeMs,
         receivedAtMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.receivedAtMs ?? Date.now(),
         nowMs: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
         executionMode: this.ctx.config?.executionMode,
@@ -1263,7 +1254,7 @@ class TradingLoop {
           source: 'exit_only',
           timeframe: exitTimeframe,
         });
-        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
+        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe, executionInput);
         return;
       }
       exitEvaluations.push({
@@ -1595,8 +1586,8 @@ class TradingLoop {
           currentPosition: stateManager.get('position'),
           currentPrice: tradeExit.price,
           nearestStructure: tradeExit.nearestStructure,
-          priceSource: this.ctx.backtestMode ? tradeExit.priceSource : tradeExit.marketData?.priceSource || 'market_data',
-          eventTimeMs: this.ctx.backtestMode ? tradeExit.priceEventTimeMs : tradeExit.marketData?.eventTimeMs ?? tradeExit.marketData?.timestamp ?? null,
+          priceSource: tradeExit.priceSource,
+          eventTimeMs: tradeExit.priceEventTimeMs,
           receivedAtMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : tradeExit.marketData?.receivedAtMs ?? Date.now(),
           nowMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
           executionMode: this.ctx.config?.executionMode,
@@ -1898,9 +1889,12 @@ class TradingLoop {
           riskGates,
         };
       }
-      const executionPrice = selectedExitContext !== null
-        ? selectedExitContext.price
-        : this.ctx.backtestMode ? price : stateManager.getLastPrice(symbol);
+      const executionPriceEvidence = selectedExitContext !== null
+        ? selectedExitContext.executionPriceEvidence
+        : this.ctx.backtestMode
+          ? { symbol, price, eventTimeMs: marketData.etime, source: 'backtest_close' }
+          : stateManager.getLastPriceObservation(symbol);
+      const executionPrice = executionPriceEvidence.price;
       emitTrace(this.ctx, 'EXECUTE_HANDOFF', {
         ...(selectedExitContext === null ? analysisScope : selectedExitContext.executionScope),
         traceId: decision.traceId,
@@ -1918,6 +1912,7 @@ class TradingLoop {
         candleEndTime: marketData.etime,
         signalPrice: price,
         executionPrice,
+        executionPriceEvidence,
         executionPriceSource: selectedExitContext !== null ? 'exit_context' : this.ctx.backtestMode ? 'backtest_close' : 'live_mark',
       });
       if (isEntryAction) {
@@ -1942,7 +1937,7 @@ class TradingLoop {
         orchResult,
         symbol,
         selectedExitContext === null ? analysisTimeframe : selectedExitContext.exitTimeframe,
-        decisionInput
+        { ...decisionInput, executionPriceEvidence }
       );
       const executionSuccess = typeof executionResult?.success === 'boolean'
         ? executionResult.success

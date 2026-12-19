@@ -1,0 +1,856 @@
+{
+  "question": "How does execution-price observation custody in this candidate fail or cost Trey money in production?",
+  "reviewer": "independent Astra; /root/astra_price_review",
+  "recordedAtUtc": "2026-12-19T22:19:41.665936+00:00",
+  "outcome": "no_break_found",
+  "actionableCandidateFindings": [],
+  "scope": "six-file price-custody candidate, its actual producers and simulation consumers, and contrasting native-broker/replay behavior",
+  "source": {
+    "base": "13955b15a9be9d9076da8dd27022abb943083a72",
+    "candidateTree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+    "branch": "codex/archive-legacy-env",
+    "eligibleSourceFileCount": 856,
+    "finalWorkingDrift": [],
+    "candidateFiles": {
+      "core/StateManager.js": {
+        "workingSha256": "059fff5f5864cb350e5c946954d2827b491f8f5c43534ff9ffa4ba4acb84e5b6",
+        "candidateSha256": "de3deff34a5aec12bd424332b13e8f4819e8e6343685ce9c6c1e3398b95eb6db"
+      },
+      "core/TradingLoop.js": {
+        "workingSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+        "candidateSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb"
+      },
+      "core/OrderExecutor.js": {
+        "workingSha256": "fd22b9eb41da253f1799bc6f40cbcc04bd6e9ee5267286465f8440bbd1611c7a",
+        "candidateSha256": "87688a7c02f31ee20dc09fbc64d54f96d339df15fefdf8275744c5152e74e1be"
+      },
+      "core/SessionRouter.js": {
+        "workingSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5",
+        "candidateSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5"
+      },
+      "core/BacktestRunner.js": {
+        "workingSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620",
+        "candidateSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620"
+      },
+      "core/TtpCutoffEnforcer.js": {
+        "workingSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3",
+        "candidateSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3"
+      }
+    },
+    "inheritedEligibleDifferences": [
+      "CHANGELOG.md",
+      "config/settings.json",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "foundation/ConfigLoader.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "documentaryRefresh": {
+      "authority": "Parent confirmed its documentation-only update and permitted these working-hash refreshes; contents not read",
+      "changes": [
+        {
+          "path": "CHANGELOG.md",
+          "before": "78927d97d91d56ecd748475b20a89b62c41b1aab56f4d6ad9c3d98da6e42a672",
+          "after": "1a07aaac0487610550765358756a3e7a1b357870545f1139d78ea0fd6a9a9d87"
+        }
+      ]
+    }
+  },
+  "runs": [
+    {
+      "variant": "candidate",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/source-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/review.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/review.cjs",
+        "candidate"
+      ],
+      "observedExitCode": 0,
+      "log": "ogz-meta/inbox/codex/2026-12-19/execution-price-review/candidate-final.log",
+      "logSha256": "ca5b3ea957f1c648f7d82a9723560625ffa4a08e92d9aac2413d710d41d9d95e",
+      "logLines": 765,
+      "sourceIdentity": {
+        "tree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+        "base": "13955b15a9be9d9076da8dd27022abb943083a72",
+        "sourceMode": "candidate",
+        "eligibleSourceFilesVerified": 856,
+        "sandboxRestoredPaths": [
+          "CHANGELOG.md",
+          "config/settings.json",
+          "core/OrderExecutor.js",
+          "core/StateManager.js",
+          "foundation/ConfigLoader.js",
+          "ogzprime-ssl-server.js",
+          "test/mercury-astra-challenger.test.js",
+          "test/session-router-fail-safe.test.js",
+          "test/trade-replay-capture-contract.test.js",
+          "trai_brain/mercury-bridge/react-loop.js"
+        ]
+      },
+      "completion": {
+        "sourceMode": "candidate",
+        "tree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+        "caseCount": 38,
+        "traceCount": 69,
+        "journalSinkCount": 20,
+        "performanceSinkCount": 8,
+        "limits": [
+          "synthetic inputs and clock",
+          "performance and journal collaborators are recording sinks",
+          "no broker network or paper runtime exercised"
+        ]
+      },
+      "behavioralCaseCount": 37,
+      "configurationRecordCount": 1
+    },
+    {
+      "variant": "working",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/source-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/review.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/review.cjs",
+        "working"
+      ],
+      "observedExitCode": 0,
+      "log": "ogz-meta/inbox/codex/2026-12-19/execution-price-review/working-final.log",
+      "logSha256": "06eeb24c31faea18236ba424fcbd9773e27c96a46b115a460ee90e52b0105e50",
+      "logLines": 765,
+      "sourceIdentity": {
+        "tree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+        "base": "13955b15a9be9d9076da8dd27022abb943083a72",
+        "sourceMode": "working",
+        "eligibleSourceFilesVerified": 856,
+        "sandboxRestoredPaths": []
+      },
+      "completion": {
+        "sourceMode": "working",
+        "tree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+        "caseCount": 38,
+        "traceCount": 69,
+        "journalSinkCount": 20,
+        "performanceSinkCount": 8,
+        "limits": [
+          "synthetic inputs and clock",
+          "performance and journal collaborators are recording sinks",
+          "no broker network or paper runtime exercised"
+        ]
+      },
+      "behavioralCaseCount": 37,
+      "configurationRecordCount": 1
+    }
+  ],
+  "caseIndex": {
+    "configuration": {
+      "candidate": {
+        "logLine": 8,
+        "evidenceClass": "configuration"
+      },
+      "working": {
+        "logLine": 8,
+        "evidenceClass": "configuration"
+      }
+    },
+    "eligibility_fresh": {
+      "candidate": {
+        "logLine": 9,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 9,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_age_boundary": {
+      "candidate": {
+        "logLine": 10,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 10,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_past_boundary": {
+      "candidate": {
+        "logLine": 11,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 11,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_future": {
+      "candidate": {
+        "logLine": 12,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 12,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_symbol_mismatch": {
+      "candidate": {
+        "logLine": 13,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 13,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_price_mismatch": {
+      "candidate": {
+        "logLine": 14,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 14,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_missing_time": {
+      "candidate": {
+        "logLine": 15,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 15,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_missing_observation": {
+      "candidate": {
+        "logLine": 16,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 16,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_invalid_price": {
+      "candidate": {
+        "logLine": 17,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 17,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "eligibility_missing_clock": {
+      "candidate": {
+        "logLine": 18,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 18,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "stale_long_exit": {
+      "candidate": {
+        "logLine": 33,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 33,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "stale_short_exit": {
+      "candidate": {
+        "logLine": 48,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 48,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "fresh_long_exit": {
+      "candidate": {
+        "logLine": 94,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 94,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "fresh_short_exit": {
+      "candidate": {
+        "logLine": 132,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 132,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "reservation_delay_and_caller_mutation": {
+      "candidate": {
+        "logLine": 154,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 154,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "replay_clock_not_wall_clock": {
+      "candidate": {
+        "logLine": 199,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 199,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "producer_snapshot_and_monotonicity": {
+      "candidate": {
+        "logLine": 200,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 200,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "immediate_limit_observation_and_fill_clocks": {
+      "candidate": {
+        "logLine": 201,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 201,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "stale_limit_submission": {
+      "candidate": {
+        "logLine": 202,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 202,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "subsequent_native_candle_limit": {
+      "candidate": {
+        "logLine": 203,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 203,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "limit_rejects_pre_submission_range": {
+      "candidate": {
+        "logLine": 204,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 204,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "session_router_stale": {
+      "candidate": {
+        "logLine": 220,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 220,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "session_router_fresh": {
+      "candidate": {
+        "logLine": 267,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 267,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "native_broker_fill_owns_execution_despite_old_reference": {
+      "candidate": {
+        "logLine": 320,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 320,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "fresh_buy_market_entry": {
+      "candidate": {
+        "logLine": 358,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 358,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "fresh_sell_short_market_entry": {
+      "candidate": {
+        "logLine": 396,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 396,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "stale_entry_no_reservation_leak": {
+      "candidate": {
+        "logLine": 401,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 401,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "entry_gate_latency": {
+      "candidate": {
+        "logLine": 415,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 415,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "immediate_limit_full_accounting": {
+      "candidate": {
+        "logLine": 457,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 457,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "resting_limit_full_accounting": {
+      "candidate": {
+        "logLine": 500,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 500,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "limit_save_latency_preserves_pending_order": {
+      "candidate": {
+        "logLine": 515,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 515,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "trading_loop_exit_monitor_stale": {
+      "candidate": {
+        "logLine": 534,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 534,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "trading_loop_exit_monitor_fresh": {
+      "candidate": {
+        "logLine": 581,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 581,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "exit_monitor_missing_observation_no_market_data_fallback": {
+      "candidate": {
+        "logLine": 596,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 596,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "ttp_cutoff_stale": {
+      "candidate": {
+        "logLine": 615,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 615,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "ttp_cutoff_fresh": {
+      "candidate": {
+        "logLine": 665,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 665,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    },
+    "backtest_runner_window_end_to_accounting": {
+      "candidate": {
+        "logLine": 764,
+        "evidenceClass": "isolated_synthetic_behavior"
+      },
+      "working": {
+        "logLine": 764,
+        "evidenceClass": "isolated_synthetic_behavior"
+      }
+    }
+  },
+  "sourceEvidence": [
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 56,
+      "qualifiedWorkingLine": 57,
+      "text": "_simulatedPriceEvidence(observation, symbol, price, nowMs) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 246,
+      "qualifiedWorkingLine": 247,
+      "text": "async _submitSimulatedLimit(context, plan) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 309,
+      "qualifiedWorkingLine": 310,
+      "text": "_simulatedLimitEvidence(order, candle, submissionMark) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 339,
+      "qualifiedWorkingLine": 340,
+      "text": "const submissionEvidence = submissionMark ? this._simulatedPriceEvidence(submissionMark, order.symbol,"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 346,
+      "qualifiedWorkingLine": 347,
+      "text": "evidence.eventTimeMs = submissionEvidence.evaluatedAtMs;"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 379,
+      "qualifiedWorkingLine": 380,
+      "text": "async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false, candle = null, submissionMark = null } = {}) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 3224,
+      "qualifiedWorkingLine": 3242,
+      "text": "async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 3227,
+      "qualifiedWorkingLine": 3245,
+      "text": "const executionPriceObservation = decisionInput?.executionPriceEvidence"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 3263,
+      "qualifiedWorkingLine": 3281,
+      "text": "if (!isWebhookExecutionRoute && (this.ctx.backtestMode || this.ctx.paperTrading)) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 4034,
+      "qualifiedWorkingLine": 4059,
+      "text": "} else if (this.ctx.backtestMode || this.ctx.paperTrading) {"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 4037,
+      "qualifiedWorkingLine": 4062,
+      "text": "executionPriceEvidence = this._simulatedPriceEvidence(executionPriceObservation, symbol, price,"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 4041,
+      "qualifiedWorkingLine": 4066,
+      "text": "? await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId,"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateLine": 4050,
+      "qualifiedWorkingLine": 4075,
+      "text": "if (entryPlan?.orderType === 'limit') {"
+    },
+    {
+      "path": "core/StateManager.js",
+      "candidateLine": 1006,
+      "qualifiedWorkingLine": 1006,
+      "text": "updateLastPrice(symbol, price, eventTimeMs = Date.now()) {"
+    },
+    {
+      "path": "core/StateManager.js",
+      "candidateLine": 1030,
+      "qualifiedWorkingLine": 1030,
+      "text": "getLastPriceObservation(symbol) {"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1111,
+      "qualifiedWorkingLine": 1111,
+      "text": "_getTradeExitContext(symbol, activeTrade) {"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1116,
+      "qualifiedWorkingLine": 1116,
+      "text": "const executionPriceEvidence = stateManager.getLastPriceObservation(symbol);"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1190,
+      "qualifiedWorkingLine": 1190,
+      "text": "await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe, executionInput);"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1257,
+      "qualifiedWorkingLine": 1257,
+      "text": "await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe, executionInput);"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1892,
+      "qualifiedWorkingLine": 1892,
+      "text": "const executionPriceEvidence = selectedExitContext !== null"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidateLine": 1940,
+      "qualifiedWorkingLine": 1940,
+      "text": "{ ...decisionInput, executionPriceEvidence }"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "candidateLine": 154,
+      "qualifiedWorkingLine": 154,
+      "text": "_sourceExitPriceEvidence(symbol) {"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "candidateLine": 182,
+      "qualifiedWorkingLine": 182,
+      "text": "async _closeSourceTradeThroughExecution(orderId, trade, exitReason = 'session_close') {"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "candidateLine": 193,
+      "qualifiedWorkingLine": 193,
+      "text": "const brokerFillOwned = trade.executionMode === 'live' && trade.executionRoute === 'broker'"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "candidateLine": 197,
+      "qualifiedWorkingLine": 197,
+      "text": "if (!referencePriceAvailable || (!brokerFillOwned && !exitPriceEvidence.current)) {"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "candidateLine": 219,
+      "qualifiedWorkingLine": 219,
+      "text": "{ executionPriceEvidence: exitPriceEvidence }"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "candidateLine": 215,
+      "qualifiedWorkingLine": 215,
+      "text": "const simulated = trade.executionMode === 'paper' || trade.executionMode === 'backtest';"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "candidateLine": 234,
+      "qualifiedWorkingLine": 234,
+      "text": "{ executionPriceEvidence }"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateLine": 429,
+      "qualifiedWorkingLine": 429,
+      "text": "const closed = await this.ctx.executeTrade("
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateLine": 433,
+      "qualifiedWorkingLine": 433,
+      "text": "closingSymbol, trade.timeframe, { executionEventTimeMs: mark.eventTimeMs,"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateLine": 491,
+      "qualifiedWorkingLine": 491,
+      "text": "stateManager.updateLastPrice(stream.symbol, candle.c, batchTime);"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateLine": 512,
+      "qualifiedWorkingLine": 512,
+      "text": "input.executionEventTimeMs = batchTime;"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateLine": 543,
+      "qualifiedWorkingLine": 543,
+      "text": "// A symbol exhausts after its last supplied native close. Closing here,"
+    }
+  ],
+  "verifiedBehaviors": [
+    "Copied source price/time survives later producer update and caller mutation during an asynchronous reservation.",
+    "Simulated execution refuses stale, future, mismatched and incomplete observations. At configured 120000ms age the mark is eligible; at 120001ms it is stale.",
+    "Stale long and short exits preserve positions; late expiry releases the actual exit reservation; entry latency and stale entries do not leave pending entry reservations.",
+    "Fresh BUY, SELL_SHORT, SELL and COVER execute real state methods with configured slippage.",
+    "Immediate simulated LIMIT preserves observation time separately from fill time. Resting LIMIT fills use later native-candle evidence, reject pre-submission ranges, and retain accepted pending custody when a save delays immediate fill past freshness.",
+    "TradingLoop exit monitor, SessionRouter and TtpCutoffEnforcer forward the paired state observation; a different fresh frame price or synthetic cutoff alternative price does not substitute for it.",
+    "Synthetic native-broker fill price 105 owns the actual close despite stale reference price 102; this executes production broker reconciliation with a stub external response, not a real broker.",
+    "Replay evaluates against historical execution time. BacktestRunner terminal close uses final supplied native mark, and real BacktestRecorder and StateManager agree on quantity, price and net result for the exercised fixture."
+  ],
+  "namedGaps": [
+    "No broker network, webhook, PM2 activation, live/paper process, dashboard browser or customer-visible verification.",
+    "Normal full TradingLoop._analyze entry/orchestrator path and native broker ingestion callbacks were source-inspected, not executed end-to-end; TradingLoop exit monitor and production executor were executed.",
+    "BacktestRunner fixture uses synthetic ingestion acceptance plus no-entry/no-exit strategy callbacks; it is not a full strategy replay or CandleProcessor integration test.",
+    "Performance and trade journal collaborators are recording sinks; real durable journal delivery and learning updates were not proved. Real BacktestRecorder was executed for the terminal replay case.",
+    "Fixture dashboard socket is absent; pattern outcome logs report missing entry features and memory healthCheck. Synthetic TradingLoop context omits orderExecutor for autopsy construction, producing an autopsy failure; production wiring supplies it at run-empire-v2.js:1395. Customer diagnostic persistence is unverified.",
+    "TTP fixture disables external broker reconciliation; both cutoff cases retain unverified broker-flatness/quarantine. Fresh local close does not establish broker flatness.",
+    "No restart/reload recovery, partial native broker fill, multi-symbol full-run strategy arbitration, actual venue LIMIT acceptance, or live-webhook execution exercised.",
+    "Configured 120000ms maximum age and 0.0005 slippage were mechanism inputs, not profitability or latency calibration. Market quality inside the accepted window is unverified.",
+    "Stale simulated exits deliberately leave positions open; feed recovery and operator/runtime handling of that refusal remain outside this isolated proof."
+  ],
+  "otherObservations": [
+    {
+      "classification": "out_of_scope_inherited_contrast",
+      "detail": "Earlier 10000 synthetic entry balance worked under candidate settings but working inherited sizing refused min=2/max=1 at price 102. Final entry fixtures use 20000 explicitly; no source or configuration was repaired."
+    },
+    {
+      "classification": "qualified_working_difference",
+      "detail": "Seeded 10-share close has candidate 1.50 total entry+exit fees and working 0.00. Terminal replay net is 37.98 candidate versus 39.48 working at the same 103.948 fill. This review does not equate those variants or certify inherited changes."
+    },
+    {
+      "classification": "fixture_limits",
+      "detail": "Final logs retain missing-dashboard, missing-learning-context, diagnostic-autopsy and broker-flatness warnings. They are not counted as verified subsystems or newly demonstrated candidate defects."
+    }
+  ],
+  "independenceDisclosure": [
+    "Mandatory alignment exposed historical Stop 3 and stale-price findings; this review is not blind to that history.",
+    "Parent disclosed the immediate-LIMIT fill-time issue and refreshed the pin before final execution. This is a parent-origin correction verified here, not an independently discovered issue.",
+    "No author test conclusions or author diagnostic outputs were read. Source identity metadata and parent pin/drift messages were read.",
+    "An independent source restoration fixture was written instead of reading the author source-variant helper."
+  ],
+  "artifactClassification": {
+    "candidate-initial.log": {
+      "classification": "fixture bootstrap failure: required config shapes lacked explicitly synthetic noncredentials; corrected without operator credentials",
+      "sha256": "1209faaa475891f34dc6edadd47a15880eb9b9d036828c89e6c949eb58d64e86",
+      "lineCount": 19
+    },
+    "candidate-second.log": {
+      "classification": "superseded successful early diagnostic: initial replay entry timestamp was fixture wall-clock time; corrected to predate its historical exit",
+      "sha256": "c803cd537f99adaec41649031b2015a032a787383e19733b8665d3508ea4a19a",
+      "lineCount": 199
+    },
+    "candidate-expanded.log": {
+      "classification": "fixture bootstrap failure: TransitionStore options.dir omitted; corrected explicit disposable path",
+      "sha256": "d13c1e20846f15e3008905bdbcca65fa66e466859c01fadc12130e45cfad0524",
+      "lineCount": 217
+    },
+    "candidate-expanded-2.log": {
+      "classification": "fixture producer error: raw exit-contract configuration omitted runtime fields; corrected by invoking real ExitContractManager producer",
+      "sha256": "3b7af8cf09caa7073ed785cb4fab942526b811e995b96934f3d94ecbf99c7286",
+      "lineCount": 328
+    },
+    "candidate-expanded-3.log": {
+      "classification": "superseded successful 33-case diagnostic",
+      "sha256": "cbe89828b9da412b4c6ad16418f6092e6960a9902f46632f1c607635cfb1677b",
+      "lineCount": 567
+    },
+    "candidate-expanded-4.log": {
+      "classification": "fixture collaborator omitted BacktestRunner checkExitsOnly; corrected with explicit no-exit strategy callback",
+      "sha256": "a5ee7a780f4933b0e2f8e182d636fdd177d8232d0b256832933ccc161dd20c3a",
+      "lineCount": 708
+    },
+    "candidate-38-original-entry-account.log": {
+      "classification": "superseded successful 38-record candidate run with 10000 synthetic entry balance",
+      "sha256": "6a1e1f4e1beb8367c82f355d908944f019a09035ead788ec5d570a489771ad06",
+      "lineCount": 765
+    },
+    "working-original-entry-account-refusal.log": {
+      "classification": "inherited working sizing contrast: 10000 balance, 102 reference price, stock_share_range_impossible min=2 max=1; outside candidate price-custody change; final fixture uses explicit 20000 synthetic entry balance for both variants",
+      "sha256": "628cf957cdaa637437fac5687a5f870b0b65607c820d1ec801e50e9daec7a163",
+      "lineCount": 338
+    },
+    "candidate-document-drift-guard.log": {
+      "classification": "source guard stopped before production imports on parent documentary-only CHANGELOG update",
+      "sha256": "db62b17eaa8ecf8407c6aab36fa08b49d68f3eca6f0c93e6552bd30bc9b732c9",
+      "lineCount": 29
+    },
+    "working-document-drift-guard.log": {
+      "classification": "source guard stopped before production imports on parent documentary-only CHANGELOG update",
+      "sha256": "db62b17eaa8ecf8407c6aab36fa08b49d68f3eca6f0c93e6552bd30bc9b732c9",
+      "lineCount": 29
+    },
+    "candidate-final.log": {
+      "classification": "authoritative final exact-candidate isolated run: 37 behavioral cases plus one configuration record",
+      "sha256": "ca5b3ea957f1c648f7d82a9723560625ffa4a08e92d9aac2413d710d41d9d95e",
+      "lineCount": 765
+    },
+    "working-final.log": {
+      "classification": "authoritative final qualified-working isolated run: 37 behavioral cases plus one configuration record",
+      "sha256": "06eeb24c31faea18236ba424fcbd9773e27c96a46b115a460ee90e52b0105e50",
+      "lineCount": 765
+    }
+  },
+  "fixtureIdentity": {
+    "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/review.cjs": "801b3dc680cc239f21190e49880e2bac5694ab8ab48374ce6c7194d5fc40b786",
+    "ogz-meta/inbox/codex/2026-12-19/execution-price-review/fixtures/source-pin.json": "08ad6bb11ae747347358da38dd2ed1966557ed0bf653f87b2c4f2a0395a238b1"
+  },
+  "boundaries": {
+    "productionEdits": false,
+    "indexOrGitMutation": false,
+    "runtimeOrConfigMutation": false,
+    "paidCalls": false,
+    "subagentsSpawned": false,
+    "writes": "own diagnostic fixtures and receipts only beneath assigned execution-price-review directory; source restoration and synthetic state writes occur only inside mandatory disposable isolation"
+  },
+  "reviewCompleteness": "bounded independent review complete; no demonstrated candidate defect; named execution/runtime gaps remain; no panel unanimity or runtime correctness claim"
+}

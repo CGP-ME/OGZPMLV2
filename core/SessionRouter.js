@@ -152,12 +152,12 @@ class SessionRouter extends EventEmitter {
   }
 
   _sourceExitPriceEvidence(symbol) {
-    const price = this.stateManager.getLastPrice(symbol);
-    const eventTimeMs = this.stateManager.state.lastPriceTimes?.get(symbol);
+    const observation = this.stateManager.getLastPriceObservation(symbol);
+    const { price, eventTimeMs } = observation;
     const ageMs = this.clock() - eventTimeMs;
     const current = Number.isFinite(price) && price > 0 && Number.isFinite(eventTimeMs)
       && ageMs >= 0 && ageMs <= this.ctx.config.dataFeed.staleDataMaxAgeMs;
-    return { price: Number.isFinite(price) ? price : null, eventTimeMs: eventTimeMs ?? null,
+    return { ...observation,
       ageMs: Number.isFinite(ageMs) ? ageMs : null, current };
   }
 
@@ -215,7 +215,8 @@ class SessionRouter extends EventEmitter {
       null,
       null,
       symbol,
-      trade.timeframe
+      trade.timeframe,
+      { executionPriceEvidence: exitPriceEvidence }
     );
 
     const activeTrades = this.stateManager?.state?.activeTrades;

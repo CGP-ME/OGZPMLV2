@@ -430,7 +430,9 @@ class BacktestRunner {
               { action: tradeDirection === 'long' ? 'SELL' : 'COVER',
                 confidence: trade.confidence, tradeId, exitReason: 'BACKTEST_END_CLOSE' },
               { totalConfidence: trade.confidence }, mark.price, {}, [], null, null,
-              closingSymbol, trade.timeframe, { executionEventTimeMs: mark.eventTimeMs }
+              closingSymbol, trade.timeframe, { executionEventTimeMs: mark.eventTimeMs,
+                executionPriceEvidence: { symbol: closingSymbol, price: mark.price,
+                  eventTimeMs: mark.eventTimeMs, source: 'backtest_window_end' } }
             );
             const stillOpen = stateManager.getAllTrades().some(active => (active.orderId || active.id) === tradeId);
             const recorded = this.ctx.backtestRecorder.trades.slice(firstNewRecord)

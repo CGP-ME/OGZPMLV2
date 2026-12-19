@@ -212,7 +212,10 @@ class TtpCutoffEnforcer {
           continue;
         }
 
-        const price = Number(this.getExitPrice?.(symbol, trade, targetBrokerPositions));
+        const simulated = trade.executionMode === 'paper' || trade.executionMode === 'backtest';
+        const executionPriceEvidence = simulated ? this.stateManager.getLastPriceObservation(symbol) : null;
+        const price = simulated ? executionPriceEvidence.price
+          : Number(this.getExitPrice?.(symbol, trade, targetBrokerPositions));
         if (!Number.isFinite(price) || price <= 0) {
           failures.push({ tradeId, symbol, reason: 'missing_exit_price' });
           continue;
@@ -226,7 +229,9 @@ class TtpCutoffEnforcer {
           [],
           null,
           null,
-          symbol
+          symbol,
+          trade.timeframe,
+          { executionPriceEvidence }
         );
 
         const stillOpen = this._activeTradeMap()?.has(tradeId);

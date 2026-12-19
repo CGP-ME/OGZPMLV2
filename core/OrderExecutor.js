@@ -53,6 +53,20 @@ class OrderExecutor {
     return action === 'BUY' || action === 'SELL_SHORT';
   }
 
+  _simulatedPriceEvidence(observation, symbol, price, nowMs) {
+    const maxAgeMs = ConfigLoader.get('dataFeed.staleDataMaxAgeMs');
+    const eventTimeMs = observation?.eventTimeMs;
+    const ageMs = Number.isFinite(eventTimeMs) && Number.isFinite(nowMs) ? nowMs - eventTimeMs : null;
+    const reason = !Number.isFinite(price) || price <= 0 ? 'execution_price_unavailable'
+      : observation?.symbol !== symbol ? 'execution_price_symbol_mismatch'
+      : observation.price !== price ? 'execution_price_observation_mismatch'
+      : !Number.isFinite(eventTimeMs) || eventTimeMs <= 0 ? 'execution_price_time_unavailable'
+      : !Number.isFinite(nowMs) || !Number.isFinite(maxAgeMs) || maxAgeMs < 0 ? 'execution_price_clock_unavailable'
+      : ageMs < 0 ? 'execution_price_in_future'
+      : ageMs > maxAgeMs ? 'execution_price_stale' : null;
+    return { ...observation, ageMs, maxAgeMs, evaluatedAtMs: nowMs, reason, current: reason === null };
+  }
+
   getOccupiedEntrySymbols(excludePendingSymbol = null) {
     const occupied = new Set([...stateManager.get('activeTrades').values()].map(trade => trade.symbol));
     // Acceptance transfers ownership to the saved order. A partial fill and
@@ -283,7 +297,7 @@ class OrderExecutor {
       orderId: order.orderId, limitPrice: plan.limitPrice, quantity: plan.orderQuantity,
       createdAtMs, lifetime, fillModel: 'subsequent_native_candle', simulated: true });
     const work = this._reconcileBrokerExecution(clientOrderId, {
-      submissionMark: { price: context.price, eventTimeMs: createdAtMs },
+      submissionMark: context.executionPriceEvidence,
     });
     this.brokerOrderWork.set(clientOrderId, work);
     try { return await work; }
@@ -322,10 +336,14 @@ class OrderExecutor {
     };
     const limitPrice = order.context.entryPlan.limitPrice;
     let fillPrice = null;
-    if (submissionMark && inSession(submissionMark.eventTimeMs)
+    const submissionEvidence = submissionMark ? this._simulatedPriceEvidence(submissionMark, order.symbol,
+      order.context.price, this.ctx.backtestMode ? order.createdAtMs : Date.now()) : null;
+    if (submissionEvidence) evidence.submissionPriceEvidence = submissionEvidence;
+    if (submissionEvidence?.current && inSession(submissionMark.eventTimeMs)
+        && inSession(order.createdAtMs)
         && (order.side === 'buy' ? submissionMark.price <= limitPrice : submissionMark.price >= limitPrice)) {
       fillPrice = submissionMark.price;
-      evidence.eventTimeMs = submissionMark.eventTimeMs;
+      evidence.eventTimeMs = submissionEvidence.evaluatedAtMs;
       evidence.evidenceSource = 'simulated_marketable_limit';
     } else if (candle && candle.symbol === order.symbol && candle.brokerId === order.brokerId
         && candle.t >= order.createdAtMs && candle.etime > candle.t
@@ -3204,6 +3222,10 @@ class OrderExecutor {
    * arbitrage. Throws on missing/invalid symbol so weak callers fail loud.
    */
   async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+    // Capture the selected observation before asynchronous gates/reservations.
+    // A later clock read is an eligibility check, never a replacement timestamp.
+    const executionPriceObservation = decisionInput?.executionPriceEvidence
+      ? { ...decisionInput.executionPriceEvidence } : null;
     if (typeof symbol !== 'string' || !symbol) {
       throw new Error(
         `OrderExecutor.executeTrade requires explicit non-empty symbol; got ${JSON.stringify(symbol)}`
@@ -3237,6 +3259,19 @@ class OrderExecutor {
       const traceId = decision.traceId;
       const signalId = decision.signalId;
       const isWebhookExecutionRoute = this._isLiveWebhookExecutionRoute();
+      let executionPriceEvidence = executionPriceObservation;
+      if (!isWebhookExecutionRoute && (this.ctx.backtestMode || this.ctx.paperTrading)) {
+        executionPriceEvidence = this._simulatedPriceEvidence(executionPriceObservation, symbol, price,
+          this.ctx.backtestMode ? decisionInput?.executionEventTimeMs : Date.now());
+        if (!executionPriceEvidence.current) {
+          const refusal = { success: false, reason: executionPriceEvidence.reason, symbol,
+            action: decision.action, traceId, signalId, decisionId: decision.decisionId,
+            executionPriceEvidence, orderAccepted: false, stateMutationSucceeded: false };
+          console.error(`[EXECUTION-PRICE] ${symbol} ${decision.action}: ${refusal.reason}`);
+          emitTrace(this.ctx, 'ORDER_BLOCKED', refusal);
+          return refusal;
+        }
+      }
       if (isEntryAction) {
         const sessionEntryBlock = this._sessionRouterEntryBlock(symbol, decision, positionEffect);
         if (sessionEntryBlock.blocked) {
@@ -3327,6 +3362,7 @@ class OrderExecutor {
         action: decision.action,
         positionEffect,
         price,
+        executionPriceEvidence,
         confidencePct: decision.confidence,
         brokerId: executionScope.brokerId,
         assetClass: executionScope.assetClass,
@@ -3996,8 +4032,23 @@ class OrderExecutor {
             };
           }
         } else if (this.ctx.backtestMode || this.ctx.paperTrading) {
+          // Gate latency can outlive the captured broker observation. Preserve
+          // the requested trade and refuse a fictitious local fill if it ages out.
+          executionPriceEvidence = this._simulatedPriceEvidence(executionPriceObservation, symbol, price,
+            this.ctx.backtestMode ? replayTimestamp : Date.now());
+          if (!executionPriceEvidence.current) {
+            const release = exitIntent
+              ? await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId,
+                { reason: executionPriceEvidence.reason }) : null;
+            console.error(`[EXECUTION-PRICE] ${symbol} ${decision.action}: ${executionPriceEvidence.reason}`);
+            emitTrace(this.ctx, 'ORDER_BLOCKED', { ...executionScope, symbol, traceId, signalId,
+              action: decision.action, reason: executionPriceEvidence.reason, executionPriceEvidence,
+              exitReservationRelease: release, orderAccepted: false, stateMutationSucceeded: false });
+            return blockedReturn(executionPriceEvidence.reason, { executionPriceEvidence,
+              exitReservationRelease: release, orderAccepted: false, stateMutationSucceeded: false });
+          }
           if (entryPlan?.orderType === 'limit') {
-            return await this._submitSimulatedLimit({ replayTimestamp, decision, symbol, exitPlan, entryPlan,
+            return await this._submitSimulatedLimit({ replayTimestamp, executionPriceEvidence, decision, symbol, exitPlan, entryPlan,
               positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision,
               tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute,
               executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, entryPlan);
@@ -4038,7 +4089,7 @@ class OrderExecutor {
           return executionReturn(brokerResult.success === true, brokerResult);
         }
 
-        return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
+        return await this._completeTradeExecution({ replayTimestamp, executionPriceEvidence, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
 
       } catch (error) {
         if (liveBrokerOrderAccepted || liveBrokerReceiptUnknown) {
@@ -5974,6 +6025,7 @@ class OrderExecutor {
         console.log(`${decision.action} executed: ${tradeResult.orderId || 'SIMULATED'} | Size: $${(tradeResult.amount ?? positionSize).toFixed(2)}\n`);
         return executionReturn(true, {
           orderId: tradeResult.orderId,
+          executionPriceEvidence: context.executionPriceEvidence ?? null,
           brokerOrderId: tradeResult.brokerOrderId === undefined ? tradeResult.orderId : tradeResult.brokerOrderId,
           webhookOrderIdMissing: tradeResult.webhookOrderIdMissing === true,
           webhookAcceptedWithoutOrderId: tradeResult.webhookAcceptedWithoutOrderId === true,

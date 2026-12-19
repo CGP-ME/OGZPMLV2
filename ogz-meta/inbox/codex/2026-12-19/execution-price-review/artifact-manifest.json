@@ -1,0 +1,116 @@
+{
+  "recordedAtUtc": "2026-12-19T22:21:05.623029+00:00",
+  "sourceTree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+  "base": "13955b15a9be9d9076da8dd27022abb943083a72",
+  "originalLogsRetained": true,
+  "logs": [
+    {
+      "original": "candidate-38-original-entry-account.log",
+      "compressed": "candidate-38-original-entry-account.log.gz",
+      "rawBytes": 112072,
+      "compressedBytes": 13183,
+      "rawSha256": "6a1e1f4e1beb8367c82f355d908944f019a09035ead788ec5d570a489771ad06",
+      "compressedSha256": "1168ec420c10aba47df17b193e36304fb6f3e03fa78e5953f62f0ccafb601fda",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-document-drift-guard.log",
+      "compressed": "candidate-document-drift-guard.log.gz",
+      "rawBytes": 1315,
+      "compressedBytes": 679,
+      "rawSha256": "db62b17eaa8ecf8407c6aab36fa08b49d68f3eca6f0c93e6552bd30bc9b732c9",
+      "compressedSha256": "08a1ac54af8d045ff736b49ba5c17e356d3416cf5d3b2e8c210e345b36363401",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-expanded-2.log",
+      "compressed": "candidate-expanded-2.log.gz",
+      "rawBytes": 34506,
+      "compressedBytes": 5346,
+      "rawSha256": "3b7af8cf09caa7073ed785cb4fab942526b811e995b96934f3d94ecbf99c7286",
+      "compressedSha256": "96f9bb0a6f302177498aa2ca829d9fa0b71e2b11cce424255bc3da9477204a0b",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-expanded-3.log",
+      "compressed": "candidate-expanded-3.log.gz",
+      "rawBytes": 84731,
+      "compressedBytes": 9852,
+      "rawSha256": "cbe89828b9da412b4c6ad16418f6092e6960a9902f46632f1c607635cfb1677b",
+      "compressedSha256": "cf29f15e6feca220cbde15373fa65436cb7fff51e44f47ed9bd17062e5754d52",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-expanded-4.log",
+      "compressed": "candidate-expanded-4.log.gz",
+      "rawBytes": 106550,
+      "compressedBytes": 12092,
+      "rawSha256": "a5ee7a780f4933b0e2f8e182d636fdd177d8232d0b256832933ccc161dd20c3a",
+      "compressedSha256": "acaa474a116adaa7c0c89128439393c8eea1f0b1c8a4cbd55eaf4f175452aef1",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-expanded.log",
+      "compressed": "candidate-expanded.log.gz",
+      "rawBytes": 25921,
+      "compressedBytes": 4647,
+      "rawSha256": "d13c1e20846f15e3008905bdbcca65fa66e466859c01fadc12130e45cfad0524",
+      "compressedSha256": "c5c259c6a3d470cacd8fa0a1c5f32f8d23ab725416dc51733b1366b015ce118f",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-final.log",
+      "compressed": "candidate-final.log.gz",
+      "rawBytes": 112073,
+      "compressedBytes": 13212,
+      "rawSha256": "ca5b3ea957f1c648f7d82a9723560625ffa4a08e92d9aac2413d710d41d9d95e",
+      "compressedSha256": "25cb69d05de10c12d3506f237865756f10630c76da02fc8590b3e0b09821dd80",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-initial.log",
+      "compressed": "candidate-initial.log.gz",
+      "rawBytes": 2015,
+      "compressedBytes": 931,
+      "rawSha256": "1209faaa475891f34dc6edadd47a15880eb9b9d036828c89e6c949eb58d64e86",
+      "compressedSha256": "0d43951477311db6c61877e2dd3b6d3d633e1761d7dedf703784694399f9bcaf",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "candidate-second.log",
+      "compressed": "candidate-second.log.gz",
+      "rawBytes": 25110,
+      "compressedBytes": 4471,
+      "rawSha256": "c803cd537f99adaec41649031b2015a032a787383e19733b8665d3508ea4a19a",
+      "compressedSha256": "94eb6b2c87b5958bf8a94fc6bf1443c6c42630f5035529d77c45c5798a4a35f4",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "working-document-drift-guard.log",
+      "compressed": "working-document-drift-guard.log.gz",
+      "rawBytes": 1315,
+      "compressedBytes": 679,
+      "rawSha256": "db62b17eaa8ecf8407c6aab36fa08b49d68f3eca6f0c93e6552bd30bc9b732c9",
+      "compressedSha256": "08a1ac54af8d045ff736b49ba5c17e356d3416cf5d3b2e8c210e345b36363401",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "working-final.log",
+      "compressed": "working-final.log.gz",
+      "rawBytes": 111709,
+      "compressedBytes": 13019,
+      "rawSha256": "06eeb24c31faea18236ba424fcbd9773e27c96a46b115a460ee90e52b0105e50",
+      "compressedSha256": "b317c2e188b13bd889d4c7d843abc5664b8e179d7945342a17ee4e3312b6a91b",
+      "losslessRoundTripVerified": true
+    },
+    {
+      "original": "working-original-entry-account-refusal.log",
+      "compressed": "working-original-entry-account-refusal.log.gz",
+      "rawBytes": 35131,
+      "compressedBytes": 5251,
+      "rawSha256": "628cf957cdaa637437fac5687a5f870b0b65607c820d1ec801e50e9daec7a163",
+      "compressedSha256": "ec61c89b2c2bef9c5c6a06a4f8acbd9ad330a88b54d3f9370d71b2a2521b8bc2",
+      "losslessRoundTripVerified": true
+    }
+  ]
+}

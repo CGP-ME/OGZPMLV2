@@ -1,0 +1,31 @@
+{
+  "head": "13955b15a9be9d9076da8dd27022abb943083a72",
+  "candidateTree": "d7caad8d4073de48155f9c1dca5e9b0b987cadf7",
+  "files": {
+    "core/StateManager.js": {
+      "workingSha256": "059fff5f5864cb350e5c946954d2827b491f8f5c43534ff9ffa4ba4acb84e5b6",
+      "candidateSha256": "de3deff34a5aec12bd424332b13e8f4819e8e6343685ce9c6c1e3398b95eb6db"
+    },
+    "core/TradingLoop.js": {
+      "workingSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+      "candidateSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb"
+    },
+    "core/OrderExecutor.js": {
+      "workingSha256": "f5824d0994b439cea1b1ddb3ed5c578aba95332bf9c46d6ab87bc87612ac2ff3",
+      "candidateSha256": "639ef0eb7fa666b59a45021b7042deb46aa822e7f89a6d18490326c652a25a8e"
+    },
+    "core/SessionRouter.js": {
+      "workingSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5",
+      "candidateSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5"
+    },
+    "core/BacktestRunner.js": {
+      "workingSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620",
+      "candidateSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620"
+    },
+    "core/TtpCutoffEnforcer.js": {
+      "workingSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3",
+      "candidateSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3"
+    }
+  },
+  "limits": "Candidate excludes all eleven inherited tracked edits; isolation currently snapshots the qualified working tree."
+}

@@ -1,0 +1,43 @@
+{
+  "base": "13955b15a9be9d9076da8dd27022abb943083a72",
+  "tree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+  "eligibleFileCount": 856,
+  "differingSourcePaths": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "files": {
+    "core/StateManager.js": {
+      "workingSha256": "059fff5f5864cb350e5c946954d2827b491f8f5c43534ff9ffa4ba4acb84e5b6",
+      "candidateSha256": "de3deff34a5aec12bd424332b13e8f4819e8e6343685ce9c6c1e3398b95eb6db"
+    },
+    "core/TradingLoop.js": {
+      "workingSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+      "candidateSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb"
+    },
+    "core/OrderExecutor.js": {
+      "workingSha256": "fd22b9eb41da253f1799bc6f40cbcc04bd6e9ee5267286465f8440bbd1611c7a",
+      "candidateSha256": "87688a7c02f31ee20dc09fbc64d54f96d339df15fefdf8275744c5152e74e1be"
+    },
+    "core/SessionRouter.js": {
+      "workingSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5",
+      "candidateSha256": "4eb2e6d097249e511527aa67f19649b946fb180714745d0ae853ee97de1495f5"
+    },
+    "core/BacktestRunner.js": {
+      "workingSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620",
+      "candidateSha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620"
+    },
+    "core/TtpCutoffEnforcer.js": {
+      "workingSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3",
+      "candidateSha256": "431ae8b432c92cec27a5505ff7230f6d8e62ed3ef96d19594335d91bcc3407e3"
+    }
+  }
+}
