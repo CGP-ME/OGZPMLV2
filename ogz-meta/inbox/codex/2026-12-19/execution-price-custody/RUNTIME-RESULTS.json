@@ -1,0 +1,404 @@
+{
+  "sourceCommit": "54eaed7795ac97da8a186f6b9f854d45d5b3e846",
+  "observedAt": "2026-12-19T22:27:10.116991+00:00",
+  "restartedProcesses": [
+    "ogz-prime-v2"
+  ],
+  "canonicalProcessesOnline": 4,
+  "sourceFilesUnchangedAcrossActivation": 679,
+  "configAndCredentialFilesUnchanged": true,
+  "positionsPreserved": 1,
+  "preservedPositionFields": [
+    "id",
+    "orderId",
+    "symbol",
+    "direction",
+    "entryTime",
+    "entryPrice",
+    "entryOrderQuantity",
+    "remainingOrderQuantity",
+    "executionMode",
+    "entryStrategy",
+    "timeframe",
+    "exitContract",
+    "frozenExitPolicy",
+    "brokerId",
+    "accountId"
+  ],
+  "savedClosedPositionCountBefore": 2186,
+  "savedClosedPositionCountAfter": 2186,
+  "existingSymbolHaltCountBefore": 2,
+  "existingSymbolHaltCountAfter": 2,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "nativeHistoryRestores": [
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 54,
+      "available": 303
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1785,
+      "available": 2034
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 314,
+      "available": 563
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    }
+  ],
+  "dashboardObservation": {
+    "windowStart": "2026-12-19T22:22:51.546Z",
+    "windowEnd": "2026-12-19T22:26:51.562Z",
+    "authenticated": true,
+    "settingsVerified": true,
+    "connectionErrors": [],
+    "postRestartSelectedRecordCounts": {
+      "state_update": 8,
+      "trace_event": 13,
+      "EXIT_ONLY_START": 13,
+      "signal_analysis": 4
+    },
+    "postRestartPositionMarkSamples": [
+      {
+        "timestamp": 1797718991384,
+        "symbol": "BTC-USD",
+        "currentPrice": 47140.8,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719021419,
+        "symbol": "BTC-USD",
+        "currentPrice": 47122,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719051412,
+        "symbol": "BTC-USD",
+        "currentPrice": 47112.8,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719081403,
+        "symbol": "BTC-USD",
+        "currentPrice": 47129.1,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719111409,
+        "symbol": "BTC-USD",
+        "currentPrice": 47123.3,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719141409,
+        "symbol": "BTC-USD",
+        "currentPrice": 47122.6,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719171408,
+        "symbol": "BTC-USD",
+        "currentPrice": 47107.3,
+        "strategy": null,
+        "executionMode": "paper"
+      },
+      {
+        "timestamp": 1797719201409,
+        "symbol": "BTC-USD",
+        "currentPrice": 47095.5,
+        "strategy": null,
+        "executionMode": "paper"
+      }
+    ],
+    "privateRawBytes": 82724,
+    "privateRawSha256": "f6d6d9f1bb85ce34901b04a6b2bb104f719446eb518cd33bd088b0899c695299"
+  },
+  "persistedPostRestartExitAutopsies": [
+    {
+      "timestamp": "2026-12-19T22:23:44.567Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47122,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:23:44.568Z",
+      "recordSha256": "9c472d0a52cd243e87206f7565e1384cd35a9485b0d6c449eb2f9d686e4c3e70"
+    },
+    {
+      "timestamp": "2026-12-19T22:24:00.099Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47114.1,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:24:00.099Z",
+      "recordSha256": "ac022e371b61dbb12f76b2345d5bdee53c5fce0b60cf4acd84441405e1542d41"
+    },
+    {
+      "timestamp": "2026-12-19T22:24:15.101Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47112.8,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:24:15.101Z",
+      "recordSha256": "2f290d92dbe3ef692b2108ebcc81368464bdc4e281409791826aad9c741fed54"
+    },
+    {
+      "timestamp": "2026-12-19T22:24:30.101Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47113.3,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:24:30.101Z",
+      "recordSha256": "1b32a4aa61e153ffd5007883b1180aa940729ed07abbdd32e69215c3ad7a715b"
+    },
+    {
+      "timestamp": "2026-12-19T22:24:45.104Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47129.1,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:24:45.105Z",
+      "recordSha256": "88c18bc1fd8e18c58cdbc7c659a853143c6491ec2b0bb56ab7ffff1e5b7a6e4c"
+    },
+    {
+      "timestamp": "2026-12-19T22:25:00.105Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47130,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:25:00.106Z",
+      "recordSha256": "32bb1be6023498b7c471dc7930b43a28d12091c118b27a49e366b1b97c82abcd"
+    },
+    {
+      "timestamp": "2026-12-19T22:25:15.104Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47127.5,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:25:15.104Z",
+      "recordSha256": "144e23e47c82f85ab841a9ac906231815a94c86c66ef59cd31954bd9aafa5a6b"
+    },
+    {
+      "timestamp": "2026-12-19T22:25:30.103Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47134.6,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:25:30.103Z",
+      "recordSha256": "fefa46158dcea94ff2f63b01d16ac9f97400856d91b924369ad20ffe38e7c0b2"
+    },
+    {
+      "timestamp": "2026-12-19T22:25:45.103Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47121.9,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:25:45.103Z",
+      "recordSha256": "78c15b3ca7e0ce03b570e55746fb149a28ab0b4faafa30831355a3630ab147cf"
+    },
+    {
+      "timestamp": "2026-12-19T22:26:00.103Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47120,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:26:00.103Z",
+      "recordSha256": "bcf7d0ee6e4eb02d5160e393fae0641b20d888f574f55a0fb3683cca69420eeb"
+    },
+    {
+      "timestamp": "2026-12-19T22:26:15.104Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47098.4,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:26:15.104Z",
+      "recordSha256": "3e85867ac6e05df1c709ee2990a5d94dc463ec17c639ebfa22b05ea5ac6e57bf"
+    },
+    {
+      "timestamp": "2026-12-19T22:26:30.103Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47098.3,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:26:30.103Z",
+      "recordSha256": "4db1cc6cc09c0847c90dfbcf9195bde0fffc11bfa0c688d7e89ca66bd6aabcb1"
+    },
+    {
+      "timestamp": "2026-12-19T22:26:45.104Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47088.8,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:26:45.104Z",
+      "recordSha256": "8661288a79354661e810a30803117f046fb69cc14bb400887b1d8c01fffba902"
+    },
+    {
+      "timestamp": "2026-12-19T22:27:00.104Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47088.4,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:27:00.104Z",
+      "recordSha256": "d13fdf3a3cee1ad4d33096c58d765818bfdf68b19cbaa7c2823774579b546358"
+    },
+    {
+      "timestamp": "2026-12-19T22:27:15.107Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47091,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:27:15.107Z",
+      "recordSha256": "7bc6158169dc64b2533e0c849d670562ef6f1f654a90065c4a2a6b0087f587b3"
+    },
+    {
+      "timestamp": "2026-12-19T22:27:30.106Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47094.5,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:27:30.107Z",
+      "recordSha256": "9e6b768de747d79fd32cbfb3572bfd5a443a555f56ccfe581f3492478470f6f1"
+    },
+    {
+      "timestamp": "2026-12-19T22:27:45.109Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "exit_only",
+      "price": 47094.6,
+      "action": "HOLD",
+      "skipReason": "no_exit_condition",
+      "persistedAt": "2026-12-19T22:27:45.109Z",
+      "recordSha256": "eeded3f0047d01d6936e02565bec96be5a6b3df2662e06d01c599c9d797e78c4"
+    }
+  ],
+  "logObservation": {
+    "pm_out_log_path": {
+      "bytes": 157264,
+      "sha256": "ee73065cd903f845b9181445d574a96939b7d39d63e786b05ba03ce05bf57aa1",
+      "executionPriceRefusalCount": 0,
+      "uncaughtOrFatalCount": 0
+    },
+    "pm_err_log_path": {
+      "bytes": 75,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e",
+      "executionPriceRefusalCount": 0,
+      "uncaughtOrFatalCount": 0,
+      "lines": [
+        "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+      ]
+    }
+  },
+  "disk": {
+    "totalBytes": 351748014080,
+    "usedBytes": 192653127680,
+    "availableBytes": 144010842112
+  },
+  "limitations": [
+    "No natural order handoff/fill/refusal occurred in the bounded observation; new executor evidence is not yet proved on a naturally triggered paper fill.",
+    "No induced outage, forced order, real broker order, browser rendering or whole-Stop-3 acceptance.",
+    "Disk state price timestamps are persisted snapshots, not a live quote probe; current dashboard position marks and native-event observation are recorded separately.",
+    "Existing symbol halts, disputed historical outcomes and four Hermes strategy blockers remain outside this repair."
+  ],
+  "additionalObservedGap": {
+    "classification": "observed_existing_customer_payload_gap",
+    "symbol": "BTC-USD",
+    "savedEntryStrategy": "EMATrendRetest",
+    "savedExitContractStrategyName": "EMATrendRetest",
+    "dashboardPositionStrategy": null,
+    "observedBeforeRestartAt": "2026-12-19T22:22:51.575Z",
+    "alsoPresentAfterRestart": true,
+    "scope": "Separate Stop 3 display custody work; not repaired or attributed to the price-custody change.",
+    "source": "core/StateManager.js:5030 reads trade.strategy or trade.source; the saved owner is trade.entryStrategy."
+  },
+  "logCapturedAt": "2026-12-19T22:27:54.765709+00:00"
+}

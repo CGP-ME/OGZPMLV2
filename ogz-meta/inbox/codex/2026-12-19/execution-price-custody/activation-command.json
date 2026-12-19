@@ -1,0 +1,16 @@
+{
+  "startedAt": "2026-12-19T22:23:07.135587+00:00",
+  "completedAt": "2026-12-19T22:23:08.983623+00:00",
+  "sourceCommit": "54eaed7795ac97da8a186f6b9f854d45d5b3e846",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "environmentOwner": "config/internals.json deployment.pm2.launchEnvironment and services.supervisor.pm2Home",
+  "exitCode": 0,
+  "outputSha256": "6c1de73da4f8f95599486a741a25b2fbe0cea9e33cf6592bbd7a7f278494a205"
+}

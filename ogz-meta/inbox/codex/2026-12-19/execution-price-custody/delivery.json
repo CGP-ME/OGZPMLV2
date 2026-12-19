@@ -1,0 +1,30 @@
+{
+  "sourceCommit": "54eaed7795ac97da8a186f6b9f854d45d5b3e846",
+  "confirmedRemote": "54eaed7795ac97da8a186f6b9f854d45d5b3e846",
+  "reviewedSourceTree": "b5316899c5dfa53be1c0c4d57cac46937037b8db",
+  "reviewedProductionBlobsMatchCommit": true,
+  "qualifiedWorkingSourceMatchesReview": true,
+  "inheritedTrackedModificationsRetained": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "untouchedInheritedHashMismatches": [],
+  "stagedIndexEmptyAfterCommit": true,
+  "pushNotice": {
+    "scope": "GitHub default-branch dependency alerts, not investigated by this repair",
+    "total": 122,
+    "critical": 2,
+    "high": 42,
+    "moderate": 67,
+    "low": 11
+  }
+}

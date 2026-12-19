@@ -103,9 +103,11 @@ one configuration record. The review exercised production owners independently;
 its journal/performance collaborators were recording sinks. The author's separate
 actual-journal and full-runner evidence above covers different, explicitly named
 boundaries. Review is one input, not runtime acceptance. No paid model call was made.
-This packet is prepared for atomic delivery; activation remains pending. The fresh preflight finds all four canonical processes online, the
-bot in paper mode with one saved BTC position, and only the six scoped files differing
-from the 679-file previous-activation source manifest. Preflight is not runtime proof.
+Source repair `54eaed77` is committed, pushed and activated. The
+[paper activation receipt](RUNTIME.md) records the actual restart, preserved position,
+configuration/source comparisons, native history recovery and authenticated dashboard
+observation. A natural fill did not occur during that bounded window; the new executor
+fields therefore remain unobserved on a naturally triggered paper fill.
 
 Hermes's separate [strategy report](../../../hermes/2026-12-19/stop3-strategy-entry/REPORT.md)
 and [handoff](../../../hermes/2026-12-19/stop3-strategy-entry/HANDOFF-ASTRA.md)
