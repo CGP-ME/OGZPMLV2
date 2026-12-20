@@ -1,0 +1,274 @@
+{
+  "sourceHead": "58fb45c6ee79209267cc7a480fbf799f908ef03f",
+  "workingHashes": {
+    "core/StateManager.js": "de3deff34a5aec12bd424332b13e8f4819e8e6343685ce9c6c1e3398b95eb6db",
+    "core/OrderExecutor.js": "831fe72d5b3b9669aacf06d3aeefa1cec45b669f9d438470b7bf7abef543bfc9",
+    "core/TradingLoop.js": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+    "core/CandleProcessor.js": "045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d",
+    "core/CandleStore.js": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+    "core/StrategyOrchestrator.js": "4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14",
+    "core/WebSocketManager.js": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+    "core/persistent_llm_client.js": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+    "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+    "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+    "foundation/ConfigLoader.js": "eb848528625b23d87d2aa661d6421f8be05607abee6bf44dd97d8c6432159e0e",
+    "config/settings.json": "c9fd2126c7dedb499341e3ede0519b077c5d3c454c942d0ca1a3ba24657a648e",
+    "core/PolicyBuilder.js": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+    "core/ExitContractManager.js": "f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32"
+  },
+  "proof": "Real constructors, position opening, valuation, save/load, pricing status and execution-price validation; synthetic inputs in isolation.",
+  "limitations": [
+    "No full entry sizing/order dispatch.",
+    "No live-account incident or broker/network evidence.",
+    "No reproduction of candle overwrite, pending-order session handling, startup, socket or MTF claims."
+  ],
+  "observations": [
+    {
+      "direction": "long",
+      "initialBalance": 1000,
+      "baseEquity": 999.25,
+      "entryFee": 0.75,
+      "missing": [
+        {
+          "callerPrice": 100,
+          "equity": 999.25,
+          "available": 899.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        },
+        {
+          "callerPrice": 500,
+          "equity": 1399.25,
+          "available": 1299.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        },
+        {
+          "callerPrice": 50000,
+          "equity": 50899.25,
+          "available": 50799.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        }
+      ],
+      "otherSymbolMark": {
+        "callerPrice": 50000,
+        "equity": 50899.25,
+        "available": 50799.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "unpriced_open_position",
+          "pnlMissingPriceSymbols": [
+            "AAA"
+          ]
+        }
+      },
+      "afterReload": {
+        "callerPrice": 50000,
+        "equity": 50899.25,
+        "available": 50799.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "unpriced_open_position",
+          "pnlMissingPriceSymbols": [
+            "AAA"
+          ]
+        }
+      },
+      "ownMarkControl": {
+        "callerPrice": 50000,
+        "equity": 1000.25,
+        "available": 900.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "priced",
+          "pnlMissingPriceSymbols": []
+        }
+      },
+      "futureAccepted": true,
+      "currentCorrectionAccepted": false,
+      "futureValuation": {
+        "callerPrice": 101,
+        "equity": 1299.25,
+        "available": 1199.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "priced",
+          "pnlMissingPriceSymbols": []
+        }
+      },
+      "executionEvidence": {
+        "symbol": "AAA",
+        "price": 400,
+        "eventTimeMs": 1797754042834,
+        "source": "state_last_price",
+        "ageMs": -599998,
+        "maxAgeMs": 120000,
+        "evaluatedAtMs": 1797753442836,
+        "reason": "execution_price_in_future",
+        "current": false
+      }
+    },
+    {
+      "direction": "short",
+      "initialBalance": 1000,
+      "baseEquity": 999.25,
+      "entryFee": 0.75,
+      "missing": [
+        {
+          "callerPrice": 100,
+          "equity": 999.25,
+          "available": 899.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        },
+        {
+          "callerPrice": 500,
+          "equity": 599.25,
+          "available": 499.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        },
+        {
+          "callerPrice": 50000,
+          "equity": -48900.75,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "dashboardPricing": {
+            "pnlStatus": "unpriced_open_position",
+            "pnlMissingPriceSymbols": [
+              "AAA"
+            ]
+          }
+        }
+      ],
+      "otherSymbolMark": {
+        "callerPrice": 50000,
+        "equity": -48900.75,
+        "available": 0,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "unpriced_open_position",
+          "pnlMissingPriceSymbols": [
+            "AAA"
+          ]
+        }
+      },
+      "afterReload": {
+        "callerPrice": 50000,
+        "equity": -48900.75,
+        "available": 0,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "unpriced_open_position",
+          "pnlMissingPriceSymbols": [
+            "AAA"
+          ]
+        }
+      },
+      "ownMarkControl": {
+        "callerPrice": 50000,
+        "equity": 998.25,
+        "available": 898.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "priced",
+          "pnlMissingPriceSymbols": []
+        }
+      },
+      "futureAccepted": true,
+      "currentCorrectionAccepted": false,
+      "futureValuation": {
+        "callerPrice": 101,
+        "equity": 699.25,
+        "available": 599.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        },
+        "dashboardPricing": {
+          "pnlStatus": "priced",
+          "pnlMissingPriceSymbols": []
+        }
+      },
+      "executionEvidence": {
+        "symbol": "AAA",
+        "price": 400,
+        "eventTimeMs": 1797754042854,
+        "source": "state_last_price",
+        "ageMs": -599998,
+        "maxAgeMs": 120000,
+        "evaluatedAtMs": 1797753442856,
+        "reason": "execution_price_in_future",
+        "current": false
+      }
+    }
+  ]
+}

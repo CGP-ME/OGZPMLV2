@@ -1,0 +1,38 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/equity-current.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/committed-view.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/source-view-private.json",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/committed-view.py",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/equity-current.cjs"
+  ],
+  "startedAt": "2026-12-20T07:57:21.582183+00:00",
+  "endedAt": "2026-12-20T07:57:22.908336+00:00",
+  "exitCode": 0,
+  "restoredFiles": [
+    "CHANGELOG.md",
+    "config/settings.json",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "foundation/ConfigLoader.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "verifiedSourceFiles": 856,
+  "outputBytes": 7700,
+  "outputSha256": "1da2185da290133c50f2c8c93c22112301af39ec5ff6805aace049b1105e2ee7",
+  "sourceViewPacketSha256": "f180642c07fd8468e661267efee9f70ec092c82d571a30bb50b268f64a06855c"
+}

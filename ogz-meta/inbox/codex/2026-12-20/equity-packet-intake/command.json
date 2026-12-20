@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/equity-current.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/source-pin.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-20/equity-packet-intake/fixtures/equity-current.cjs"
+  ],
+  "startedAt": "2026-12-20T07:55:59.094972+00:00",
+  "endedAt": "2026-12-20T07:56:00.586539+00:00",
+  "exitCode": 0,
+  "outputBytes": 7526,
+  "outputSha256": "e77e614ca43dbfe8e470b5c892c6b24058e585ba00fa63066ff0f7815535c79f",
+  "fixtureSha256": "6756077f08d0c187304300e93116ab2bd3df1d590d93e6a9ce0682cf3aafbcc0"
+}

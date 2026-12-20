@@ -1,0 +1,44 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[StateManager] Balance update: 10000 -> 1000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening LONG position:
+   Size: $100.00 USD
+   Price: $100
+   USD Cost: $100.00
+   Direction: long
+   Current Balance: $1000
+[StateManager] Added trade synthetic-equity-long to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - LONG, conviction Peak, Wide/Wide risk frame.
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] Balance update: 1000 -> 1000
+[StateManager] State saved to disk
+[ECM-FINAL] BreakRetest → SL%=-2.00 TP%=2.50 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Opening SHORT position:
+   Size: $100.00 USD
+   Price: $100
+   USD Cost: $100.00
+   Direction: short
+   Current Balance: $1000
+[StateManager] Added trade synthetic-equity-short to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-G - SHORT, conviction Peak, Wide/Wide risk frame.
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+
+EQUITY_PACKET_RESULT {"sourceHead":"58fb45c6ee79209267cc7a480fbf799f908ef03f","workingHashes":{"core/StateManager.js":"059fff5f5864cb350e5c946954d2827b491f8f5c43534ff9ffa4ba4acb84e5b6","core/OrderExecutor.js":"23cf60a79002f6cc79d4e7fa06cea0fa67254dd0fc8b724fd746eaa46f045875","core/TradingLoop.js":"a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb","core/CandleProcessor.js":"045820b42fb3aa65fc19e1331e24b10630b82545e2fbd3d4cc99c626f050b24d","core/CandleStore.js":"367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3","core/StrategyOrchestrator.js":"4035caf00d29d922bde011198df5cd79dbfb479018e5010658e680fc04003f14","core/WebSocketManager.js":"318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b","core/persistent_llm_client.js":"fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039","modules/MultiTimeframeAdapter.js":"8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4","ogzprime-ssl-server.js":"0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159","config/internals.json":"07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c","foundation/ConfigLoader.js":"c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c","config/settings.json":"ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5","core/PolicyBuilder.js":"f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca","core/ExitContractManager.js":"f694ebb2ee3e62036a5417cf7c0c828d0c299e4385097f003e1c7034bfa53e0a","core/FeeModel.js":"1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a","test/fixtures/canonical-config-snapshot.js":"d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32"},"proof":"Real constructors, position opening, valuation, save/load, pricing status and execution-price validation; synthetic inputs in isolation.","limitations":["No full entry sizing/order dispatch.","No live-account incident or broker/network evidence.","No reproduction of candle overwrite, pending-order session handling, startup, socket or MTF claims."],"observations":[{"direction":"long","initialBalance":1000,"baseEquity":1000,"entryFee":0,"missing":[{"callerPrice":100,"equity":1000,"available":900,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},{"callerPrice":500,"equity":1400,"available":1300,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},{"callerPrice":50000,"equity":50900,"available":50800,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}}],"otherSymbolMark":{"callerPrice":50000,"equity":50900,"available":50800,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},"afterReload":{"callerPrice":50000,"equity":50900,"available":50800,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},"ownMarkControl":{"callerPrice":50000,"equity":1001,"available":901,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"priced","pnlMissingPriceSymbols":[]}},"futureAccepted":true,"currentCorrectionAccepted":false,"futureValuation":{"callerPrice":101,"equity":1300,"available":1200,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"priced","pnlMissingPriceSymbols":[]}},"executionEvidence":{"symbol":"AAA","price":400,"eventTimeMs":1797753960496,"source":"state_last_price","ageMs":-599998,"maxAgeMs":120000,"evaluatedAtMs":1797753360498,"reason":"execution_price_in_future","current":false}},{"direction":"short","initialBalance":1000,"baseEquity":1000,"entryFee":0,"missing":[{"callerPrice":100,"equity":1000,"available":900,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},{"callerPrice":500,"equity":600,"available":500,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},{"callerPrice":50000,"equity":-48900,"available":0,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}}],"otherSymbolMark":{"callerPrice":50000,"equity":-48900,"available":0,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},"afterReload":{"callerPrice":50000,"equity":-48900,"available":0,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"unpriced_open_position","pnlMissingPriceSymbols":["AAA"]}},"ownMarkControl":{"callerPrice":50000,"equity":999,"available":899,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"priced","pnlMissingPriceSymbols":[]}},"futureAccepted":true,"currentCorrectionAccepted":false,"futureValuation":{"callerPrice":101,"equity":700,"available":600,"integrity":{"status":"trusted","excludedTrades":[]},"dashboardPricing":{"pnlStatus":"priced","pnlMissingPriceSymbols":[]}},"executionEvidence":{"symbol":"AAA","price":400,"eventTimeMs":1797753960515,"source":"state_last_price","ageMs":-599998,"maxAgeMs":120000,"evaluatedAtMs":1797753360517,"reason":"execution_price_in_future","current":false}}]}
