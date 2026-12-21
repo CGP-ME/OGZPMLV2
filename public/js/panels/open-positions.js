@@ -486,11 +486,15 @@
     }
 
     // ─── Helper: Format P&L ──────────────────────────────────────────
-    // Prefer bot-authoritative unrealizedPnL when state_update has populated
-    // it. Fall back to derived (current-entry)*notional only if we have both.
+    // A backend position's P&L belongs to the account snapshot, including an
+    // explicit unavailable result. A later price tick cannot replace it.
     function formatPnl(position) {
-        if (!position) return { dollar: '--', percent: '--', value: 0 };
+        if (!position) return { dollar: '--', percent: '--', value: null };
 
+        if (Object.prototype.hasOwnProperty.call(position, 'unrealizedPnL')
+            && !Number.isFinite(position.unrealizedPnL)) {
+            return { dollar: '--', percent: '--', value: null };
+        }
         // Authoritative path (set by handleStateUpdate from StateManager)
         if (position.unrealizedPnL != null && isFinite(position.unrealizedPnL)) {
             const v = Number(position.unrealizedPnL);
@@ -507,7 +511,7 @@
 
         // Derived path (only if we have both entry and current)
         if (!position.current || !position.entry) {
-            return { dollar: '--', percent: '--', value: 0 };
+            return { dollar: '--', percent: '--', value: null };
         }
         if (position.side === 'short') {
             const shortDollarPnl = (position.entry - position.current) * position.size;
@@ -613,7 +617,7 @@
             <div class="op-cell"><span class="op-broker ${brokerClass}">${position.broker}</span></div>
             <div class="op-cell"><span class="op-side ${position.side === 'short' ? 'short' : ''}">${position.side.toUpperCase()}</span></div>
             <div class="op-cell op-price" id="opEntry-${position.symbol}-${position.broker}-${position.openedAt}">${fmtPrice(position.entry)}</div>
-            <div class="op-cell op-price" id="opCurrent-${position.symbol}-${position.broker}-${position.openedAt}">${fmtPrice(position.current || position.entry)}</div>
+            <div class="op-cell op-price" id="opCurrent-${position.symbol}-${position.broker}-${position.openedAt}">${fmtPrice(position.current)}</div>
             <div class="op-cell op-price op-stop-editor"><input class="op-stop-input" type="number" min="0" step="any" value="${position.stopLoss > 0 ? Number(position.stopLoss) : ''}" aria-label="Stop price for ${position.symbol}"><button class="op-stop-button" type="button" aria-label="Update stop price">Set</button><span class="op-stop-status" role="status"></span></div>
             <div class="op-cell op-price" id="opTP-${position.symbol}-${position.broker}-${position.openedAt}">${fmtPrice(position.takeProfit)}</div>
             <div class="op-cell op-pnl ${pnl.value < 0 ? 'negative' : ''}" id="opPnlDol-${position.symbol}-${position.broker}-${position.openedAt}">${pnl.dollar}</div>
@@ -650,14 +654,16 @@
 
         if (state.domRefs.aggregatePnl) {
             let totalPnl = 0;
+            let allPriced = true;
             state.positions.forEach((pos) => {
                 const pnl = formatPnl(pos);
-                totalPnl += pnl.value || 0;
+                if (pnl.value === null) allPriced = false;
+                else totalPnl += pnl.value;
             });
 
             const sign = totalPnl >= 0 ? '+' : '';
-            state.domRefs.aggregatePnl.textContent = `${sign}$${Math.abs(totalPnl).toFixed(0)}`;
-            state.domRefs.aggregatePnl.classList.toggle('negative', totalPnl < 0);
+            state.domRefs.aggregatePnl.textContent = allPriced ? `${sign}$${Math.abs(totalPnl).toFixed(0)}` : '--';
+            state.domRefs.aggregatePnl.classList.toggle('negative', allPriced && totalPnl < 0);
         }
     }
 
@@ -672,10 +678,10 @@
         // Update current price with a subtle per-tick liveness cue.
         const currentEl = document.getElementById(`opCurrent-${symbol}-${broker}-${openedAt}`);
         if (currentEl) {
-            const newPrice = position.current || position.entry;
+            const newPrice = position.current;
             const prevPrice = parseFloat((currentEl.textContent || '').replace('$', ''));
-            currentEl.textContent = `$${newPrice.toFixed(2)}`;
-            if (isFinite(prevPrice) && prevPrice > 0 && prevPrice !== newPrice) {
+            currentEl.textContent = fmtPrice(newPrice);
+            if (Number.isFinite(newPrice) && isFinite(prevPrice) && prevPrice > 0 && prevPrice !== newPrice) {
                 currentEl.classList.remove('tick-up', 'tick-down');
                 void currentEl.offsetWidth;
                 currentEl.classList.add(newPrice > prevPrice ? 'tick-up' : 'tick-down');
@@ -761,7 +767,9 @@
         const pending = state.pendingEntries && state.pendingEntries.get(entryKey(symbol, broker));
         const openedAt = Number(raw.openedAt || raw.entryTime || raw.timestamp || (pending && pending.openedAt) || packetTimestamp || Date.now());
         const entry = Number(raw.entryPrice ?? raw.entry ?? (pending && pending.entry) ?? 0);
-        const current = Number(raw.currentPrice ?? raw.current ?? raw.lastPrice ?? entry);
+        const currentRaw = Object.prototype.hasOwnProperty.call(raw, 'currentPrice')
+            ? raw.currentPrice : raw.current ?? raw.lastPrice;
+        const current = currentRaw == null ? null : Number(currentRaw);
         const size = Number(raw.sizeUsd ?? raw.size ?? 0);
         const action = String(raw.action || '').toUpperCase();
         const side = String(raw.side || raw.direction || (action === 'SELL_SHORT' ? 'short' : 'long')).toLowerCase();
@@ -782,7 +790,7 @@
             scopeKeyVersion: raw.scopeKeyVersion || 1,
             side: side === 'short' ? 'short' : 'long',
             entry: isFinite(entry) ? entry : 0,
-            current: isFinite(current) ? current : 0,
+            current: Number.isFinite(current) ? current : null,
             stopLoss: Number(raw.operatorStop?.price ?? raw.stopLoss ?? raw.sl ?? 0) || 0,
             operatorStop: raw.operatorStop || null,
             tradeRevision: Number.isSafeInteger(raw.tradeRevision) ? raw.tradeRevision : null,

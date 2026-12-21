@@ -3449,12 +3449,15 @@ class OrderExecutor {
       // equity is reserved in open trades. The old `|| 10000` upgraded that to
       // phantom $10K and the bot sized as if the account were fully flush.
       // Pre-money: halt the entry instead. No fabricated capital.
-      const currentEquity = stateManager.getEquity(price);
-      const currentBalance = stateManager.getAvailableCapital(price);
-      if (isEntryAction && currentBalance <= 0) {
-        console.error('[HALT] No available capital — refusing entry');
-        emitTrace(this.ctx, 'ORDER_BLOCKED', { ...executionScope, traceId, signalId, symbol, action: decision.action, positionEffect, reason: 'no_available_capital', availableCapital: currentBalance });
-        return blockedReturn('no_available_capital', { availableCapital: currentBalance });
+      const currentEquity = stateManager.getEquity();
+      const currentBalance = currentEquity === null ? null : stateManager.getAvailableCapital();
+      if (isEntryAction && (currentBalance === null || currentBalance <= 0)) {
+        const reason = currentBalance === null ? 'equity_unavailable' : 'no_available_capital';
+        const equityIntegrity = structuredClone(stateManager.get('equityIntegrity'));
+        console.error(`[ENTRY] ${symbol}: ${reason}`);
+        emitTrace(this.ctx, 'ORDER_BLOCKED', { ...executionScope, traceId, signalId, symbol, action: decision.action, positionEffect, reason, availableCapital: currentBalance, equityIntegrity });
+        return blockedReturn(reason, { availableCapital: currentBalance, equityIntegrity,
+          orderAccepted: false, stateMutationSucceeded: false });
       }
       // CHANGE 2026-02-28: Use ConfigLoader for position sizing
       // NOTE: DynamicPositionSizer.js exists in core/ but is NOT WIRED - needs tuning first

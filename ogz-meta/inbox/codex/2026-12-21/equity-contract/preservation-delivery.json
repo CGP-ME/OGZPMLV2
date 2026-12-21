@@ -1,0 +1,25 @@
+{
+  "base": "e1585572acde734f3822fb2a760b264c9b4b4492",
+  "method": "Compare original HEAD-to-baseline content edits with final index-to-working edits, ignoring line shifts",
+  "inheritedChangesPreserved": {
+    "CHANGELOG.md": true,
+    "config/settings.json": true,
+    "core/OrderExecutor.js": true,
+    "core/StateManager.js": true,
+    "foundation/ConfigLoader.js": true,
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": true,
+    "ogzprime-ssl-server.js": true,
+    "test/mercury-astra-challenger.test.js": true,
+    "test/session-router-fail-safe.test.js": true,
+    "test/trade-replay-capture-contract.test.js": true,
+    "trai_brain/mercury-bridge/react-loop.js": true
+  },
+  "originallyCleanRepairPaths": [
+    "core/CandleProcessor.js",
+    "public/js/panels/header-strip.js",
+    "public/js/panels/open-positions.js",
+    "public/js/panels/risk-gauge.js",
+    "public/js/panels/size-preview.js"
+  ],
+  "setupCorrection": "Initial check expected eleven total backup files; sixteen include five originally clean source files. All sixteen content comparisons were true; the corrected count uses only paths with original changes."
+}

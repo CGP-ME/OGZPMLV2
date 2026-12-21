@@ -1,0 +1,21 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/equity-path.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/candle-price.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/dashboard-consumers.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/equity-path.cjs"
+  ],
+  "exitCode": 0,
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/equity-path.cjs": "bddebf10865e2ec4dec06998d0aed50a6dd7c441af37711dee45a0a3c59dc4a4",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/candle-price.cjs": "25e91b968a77d66af41048f3296e342f3f09a1b34d42a295137e82ea683de8aa",
+    "ogz-meta/inbox/codex/2026-12-21/equity-contract/fixtures/dashboard-consumers.cjs": "b93b2a3fc3aba21f78449b9d56580982e31226d1f3212cf09180d132ebf8e0ab"
+  }
+}

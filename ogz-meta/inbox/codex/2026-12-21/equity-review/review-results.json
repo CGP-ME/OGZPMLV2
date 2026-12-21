@@ -1,0 +1,3957 @@
+{
+  "reviewDate": "2026-12-21",
+  "source": {
+    "candidate": "ebe0004daca11931982d7c5e908f047607de51dc",
+    "base": "e1585572acde734f3822fb2a760b264c9b4b4492",
+    "paths": {
+      "core/CandleProcessor.js": {
+        "candidate": "a7093c48b332bba379ea9eee14b01af705729e31806fed93346778da4658c8c3",
+        "working": "a7093c48b332bba379ea9eee14b01af705729e31806fed93346778da4658c8c3"
+      },
+      "core/OrderExecutor.js": {
+        "candidate": "2577e870376e94c6d2c5b0962f36a64649204d026de2e26c8ad2e37c65a3688f",
+        "working": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664"
+      },
+      "core/StateManager.js": {
+        "candidate": "4dc6b94418e2cb2683088af42c76ccb7ce202687075f03620c52e9013fa19ce7",
+        "working": "3d90594df497900f61828e2804fcbbc0fac7d213ea1b97d17d757af8d0715bd2"
+      },
+      "public/js/panels/header-strip.js": {
+        "candidate": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+        "working": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075"
+      },
+      "public/js/panels/open-positions.js": {
+        "candidate": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+        "working": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef"
+      },
+      "public/js/panels/risk-gauge.js": {
+        "candidate": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+        "working": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6"
+      },
+      "public/js/panels/size-preview.js": {
+        "candidate": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff",
+        "working": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff"
+      }
+    }
+  },
+  "disposition": "No newly introduced blocking defect reproduced in the bounded missing-symbol-mark equity contract; inherited future-mark trust and consumer cadence limits remain.",
+  "caseCountByVariant": {
+    "base": 43,
+    "candidate": 43,
+    "working": 43
+  },
+  "checks": [
+    {
+      "name": "candidate:missing-mark-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:unrelated-mark-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:reload-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-long-new-long-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-long-new-long-priced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-long-new-short-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-long-new-short-priced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:exit-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-unavailable-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-timer-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-own-tick-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-restored-long",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:missing-mark-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:unrelated-mark-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:reload-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-short-new-long-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-short-new-long-priced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-short-new-short-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:entry-held-short-new-short-priced",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:exit-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-unavailable-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-timer-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-own-tick-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-restored-short",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:nonpositive-0",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-finite-0",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:nonpositive--100",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:panel-finite--100",
+      "satisfied": true
+    },
+    {
+      "name": "working:missing-mark-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:unrelated-mark-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:reload-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-long-new-long-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-long-new-long-priced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-long-new-short-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-long-new-short-priced",
+      "satisfied": true
+    },
+    {
+      "name": "working:exit-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-unavailable-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-timer-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-own-tick-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-restored-long",
+      "satisfied": true
+    },
+    {
+      "name": "working:missing-mark-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:unrelated-mark-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:reload-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-short-new-long-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-short-new-long-priced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-short-new-short-unpriced",
+      "satisfied": true
+    },
+    {
+      "name": "working:entry-held-short-new-short-priced",
+      "satisfied": true
+    },
+    {
+      "name": "working:exit-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-unavailable-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-timer-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-own-tick-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-restored-short",
+      "satisfied": true
+    },
+    {
+      "name": "working:nonpositive-0",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-finite-0",
+      "satisfied": true
+    },
+    {
+      "name": "working:nonpositive--100",
+      "satisfied": true
+    },
+    {
+      "name": "working:panel-finite--100",
+      "satisfied": true
+    },
+    {
+      "name": "base:entry-held-long-new-long-missing-mark-entry-executes",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:ordinary-sizing-equals-base:entry-held-long-new-long-",
+      "satisfied": true
+    },
+    {
+      "name": "base:entry-held-long-new-short-missing-mark-entry-executes",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:ordinary-sizing-equals-base:entry-held-long-new-short-",
+      "satisfied": true
+    },
+    {
+      "name": "base:entry-held-short-new-long-missing-mark-entry-executes",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:ordinary-sizing-equals-base:entry-held-short-new-long-",
+      "satisfied": true
+    },
+    {
+      "name": "base:entry-held-short-new-short-missing-mark-entry-executes",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:ordinary-sizing-equals-base:entry-held-short-new-short-",
+      "satisfied": true
+    },
+    {
+      "name": "base:existing-future-mark-size-consequence",
+      "satisfied": true
+    },
+    {
+      "name": "candidate:existing-future-mark-size-consequence",
+      "satisfied": true
+    },
+    {
+      "name": "working:existing-future-mark-size-consequence",
+      "satisfied": true
+    }
+  ],
+  "observations": {
+    "base": [
+      {
+        "case": "configuration",
+        "log": "v2-base-01.log",
+        "line": 8
+      },
+      {
+        "case": "flat-long",
+        "log": "v2-base-01.log",
+        "line": 11,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-long",
+        "log": "v2-base-01.log",
+        "line": 22,
+        "equity": 50899.25,
+        "available": 50799.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "unrelated-mark-long",
+        "log": "v2-base-01.log",
+        "line": 23,
+        "equity": 50899.25,
+        "available": 50799.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "own-mark-long",
+        "log": "v2-base-01.log",
+        "line": 24,
+        "equity": 1000.25,
+        "available": 900.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-long",
+        "log": "v2-base-01.log",
+        "line": 28,
+        "equity": 1000.25,
+        "available": 900.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-long",
+        "log": "v2-base-01.log",
+        "line": 35,
+        "equity": 1399.25,
+        "available": 1299.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "flat-short",
+        "log": "v2-base-01.log",
+        "line": 38,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-short",
+        "log": "v2-base-01.log",
+        "line": 49,
+        "equity": -48900.75,
+        "available": 0,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "unrelated-mark-short",
+        "log": "v2-base-01.log",
+        "line": 50,
+        "equity": -48900.75,
+        "available": 0,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "own-mark-short",
+        "log": "v2-base-01.log",
+        "line": 51,
+        "equity": 998.25,
+        "available": 898.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-short",
+        "log": "v2-base-01.log",
+        "line": 55,
+        "equity": 998.25,
+        "available": 898.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-short",
+        "log": "v2-base-01.log",
+        "line": 62,
+        "equity": 599.25,
+        "available": 499.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "entry-held-long-new-long-unpriced",
+        "log": "v2-base-01.log",
+        "line": 116,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 69899.25,
+          "available": 69799.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 69898.33499999999,
+          "available": 69468.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19909.25,
+            "available": 19809.25,
+            "positionSize": 336.75725,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-long-new-long-priced",
+        "log": "v2-base-01.log",
+        "line": 170,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-long-new-short-unpriced",
+        "log": "v2-base-01.log",
+        "line": 224,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 69899.25,
+          "available": 69799.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 69898.33499999999,
+          "available": 69468.49999999999,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19909.25,
+            "available": 19809.25,
+            "positionSize": 336.75725,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-long-new-short-priced",
+        "log": "v2-base-01.log",
+        "line": 278,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-long-unpriced",
+        "log": "v2-base-01.log",
+        "line": 331,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": -29900.75,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": -29901.665,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20089.25,
+            "available": 19989.25,
+            "positionSize": 339.81725,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-long-priced",
+        "log": "v2-base-01.log",
+        "line": 384,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-short-unpriced",
+        "log": "v2-base-01.log",
+        "line": 437,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": -29900.75,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": -29901.665,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20089.25,
+            "available": 19989.25,
+            "positionSize": 339.81725,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-short-priced",
+        "log": "v2-base-01.log",
+        "line": 490,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-long-current-held-mark",
+        "log": "v2-base-boundaries-01.log",
+        "line": 61,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797609901000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-long-future-held-mark",
+        "log": "v2-base-boundaries-01.log",
+        "line": 115,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20399.25,
+          "available": 20299.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 20398.33,
+          "available": 19958.160000000003,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20399.25,
+            "available": 20299.25,
+            "positionSize": 345.08725000000004,
+            "orderQuantity": 34,
+            "sizeUsd": 340
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 500,
+          "eventTimeMs": 1797614101000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797613502000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-long-while-other-position-unpriced",
+        "log": "v2-base-boundaries-01.log",
+        "line": 177,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 69908.5,
+          "available": 69708.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "after": {
+          "equity": 69907.695,
+          "available": 69807.695,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 7.695000000000007
+        }
+      },
+      {
+        "case": "entry-short-current-held-mark",
+        "log": "v2-base-boundaries-01.log",
+        "line": 230,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797620703000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797620704000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-short-future-held-mark",
+        "log": "v2-base-boundaries-01.log",
+        "line": 283,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20049.25,
+          "available": 19949.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 20048.335,
+          "available": 19618.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20049.25,
+            "available": 19949.25,
+            "positionSize": 339.13725000000005,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 50,
+          "eventTimeMs": 1797624904000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797624305000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-short-while-other-position-unpriced",
+        "log": "v2-base-boundaries-01.log",
+        "line": 337,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 69888.5,
+          "available": 69688.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "after": {
+          "equity": 69887.695,
+          "available": 69787.695,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -12.304999999999993
+        }
+      },
+      {
+        "case": "nonpositive-equity-0",
+        "log": "v2-base-boundaries-01.log",
+        "line": 361,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": null,
+        "before": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "nonpositive-equity--100",
+        "log": "v2-base-boundaries-01.log",
+        "line": 385,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": null,
+        "before": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "panel-known-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 25,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 41,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 42,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 50,
+              "currentText": "$50.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 43,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 50,
+              "currentText": "$50.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 48,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-long",
+        "log": "v2-base-dashboard-02.log",
+        "line": 53,
+        "ui": {
+          "headerEquity": 19997.5,
+          "hero": "$19,997.50",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-known-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 70,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 85,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 86,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 50,
+              "currentText": "$50.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 87,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 50,
+              "currentText": "$50.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 92,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "+$0.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-short",
+        "log": "v2-base-dashboard-02.log",
+        "line": 97,
+        "ui": {
+          "headerEquity": 19999.5,
+          "hero": "$19,999.50",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "+$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity-0",
+        "log": "v2-base-dashboard-02.log",
+        "line": 114,
+        "ui": {
+          "headerEquity": 0,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$999",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1099.25,
+              "currentText": "$1099.25",
+              "pnlText": "$999.25"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity--100",
+        "log": "v2-base-dashboard-02.log",
+        "line": 131,
+        "ui": {
+          "headerEquity": 0,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1099",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1199.25,
+              "currentText": "$1199.25",
+              "pnlText": "$1099.25"
+            }
+          ]
+        }
+      }
+    ],
+    "candidate": [
+      {
+        "case": "configuration",
+        "log": "v2-candidate-02.log",
+        "line": 8
+      },
+      {
+        "case": "flat-long",
+        "log": "v2-candidate-02.log",
+        "line": 11,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-long",
+        "log": "v2-candidate-02.log",
+        "line": 23,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "unrelated-mark-long",
+        "log": "v2-candidate-02.log",
+        "line": 24,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "own-mark-long",
+        "log": "v2-candidate-02.log",
+        "line": 25,
+        "equity": 1000.25,
+        "available": 900.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-long",
+        "log": "v2-candidate-02.log",
+        "line": 29,
+        "equity": 1000.25,
+        "available": 900.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-long",
+        "log": "v2-candidate-02.log",
+        "line": 36,
+        "equity": 1399.25,
+        "available": 1299.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "flat-short",
+        "log": "v2-candidate-02.log",
+        "line": 39,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-short",
+        "log": "v2-candidate-02.log",
+        "line": 51,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "unrelated-mark-short",
+        "log": "v2-candidate-02.log",
+        "line": 52,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "own-mark-short",
+        "log": "v2-candidate-02.log",
+        "line": 53,
+        "equity": 998.25,
+        "available": 898.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-short",
+        "log": "v2-candidate-02.log",
+        "line": 57,
+        "equity": 998.25,
+        "available": 898.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-short",
+        "log": "v2-candidate-02.log",
+        "line": 64,
+        "equity": 599.25,
+        "available": 499.25,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "entry-held-long-new-long-unpriced",
+        "log": "v2-candidate-02.log",
+        "line": 89,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-long-new-long-priced",
+        "log": "v2-candidate-02.log",
+        "line": 143,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-long-new-short-unpriced",
+        "log": "v2-candidate-02.log",
+        "line": 168,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-long-new-short-priced",
+        "log": "v2-candidate-02.log",
+        "line": 222,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-long-unpriced",
+        "log": "v2-candidate-02.log",
+        "line": 247,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-short-new-long-priced",
+        "log": "v2-candidate-02.log",
+        "line": 300,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-short-unpriced",
+        "log": "v2-candidate-02.log",
+        "line": 325,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-short-new-short-priced",
+        "log": "v2-candidate-02.log",
+        "line": 378,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.5,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ]
+      },
+      {
+        "case": "entry-long-current-held-mark",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 61,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20000.25,
+          "available": 19900.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19999.335,
+          "available": 19569.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20000.25,
+            "available": 19900.25,
+            "positionSize": 338.30425,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797609901000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-long-future-held-mark",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 115,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20399.25,
+          "available": 20299.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 20398.33,
+          "available": 19958.160000000003,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20399.25,
+            "available": 20299.25,
+            "positionSize": 345.08725000000004,
+            "orderQuantity": 34,
+            "sizeUsd": 340
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 500,
+          "eventTimeMs": 1797614101000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797613502000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-long-while-other-position-unpriced",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 178,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -1.5
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 7.695000000000007
+        }
+      },
+      {
+        "case": "entry-short-current-held-mark",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 231,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19998.25,
+          "available": 19898.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 19997.335,
+          "available": 19567.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 19998.25,
+            "available": 19898.25,
+            "positionSize": 338.27025000000003,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797620703000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797620704000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-short-future-held-mark",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 284,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20049.25,
+          "available": 19949.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 20048.335,
+          "available": 19618.17,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -1.5
+        },
+        "plans": [
+          {
+            "equity": 20049.25,
+            "available": 19949.25,
+            "positionSize": 339.13725000000005,
+            "orderQuantity": 33,
+            "sizeUsd": 330
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 50,
+          "eventTimeMs": 1797624904000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797624305000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-short-while-other-position-unpriced",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 339,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -1.5
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -12.304999999999993
+        }
+      },
+      {
+        "case": "nonpositive-equity-0",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 363,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": false,
+        "before": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "nonpositive-equity--100",
+        "log": "v2-candidate-boundaries-01.log",
+        "line": 387,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": false,
+        "before": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "after": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": -0.75
+        },
+        "plans": []
+      },
+      {
+        "case": "panel-known-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 25,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 42,
+        "ui": {
+          "headerEquity": 20000.25,
+          "hero": "$20,000.25",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 43,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 44,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 49,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-long",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 54,
+        "ui": {
+          "headerEquity": 19997.5,
+          "hero": "$19,997.50",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-known-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 71,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 87,
+        "ui": {
+          "headerEquity": 19998.25,
+          "hero": "$19,998.25",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 88,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 89,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 94,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-short",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 99,
+        "ui": {
+          "headerEquity": 19999.5,
+          "hero": "$19,999.50",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "+$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity-0",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 116,
+        "ui": {
+          "headerEquity": 0,
+          "hero": "$0.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$999",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1099.25,
+              "currentText": "$1099.25",
+              "pnlText": "$999.25"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity--100",
+        "log": "v2-candidate-dashboard-03.log",
+        "line": 133,
+        "ui": {
+          "headerEquity": -100,
+          "hero": "$-100.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1099",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1199.25,
+              "currentText": "$1199.25",
+              "pnlText": "$1099.25"
+            }
+          ]
+        }
+      }
+    ],
+    "working": [
+      {
+        "case": "configuration",
+        "log": "v2-working-01.log",
+        "line": 8
+      },
+      {
+        "case": "flat-long",
+        "log": "v2-working-01.log",
+        "line": 11,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-long",
+        "log": "v2-working-01.log",
+        "line": 23,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "unrelated-mark-long",
+        "log": "v2-working-01.log",
+        "line": 24,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "own-mark-long",
+        "log": "v2-working-01.log",
+        "line": 25,
+        "equity": 1001,
+        "available": 901,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-long",
+        "log": "v2-working-01.log",
+        "line": 29,
+        "equity": 1001,
+        "available": 901,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-long",
+        "log": "v2-working-01.log",
+        "line": 36,
+        "equity": 1400,
+        "available": 1300,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "flat-short",
+        "log": "v2-working-01.log",
+        "line": 39,
+        "equity": 1000,
+        "available": 1000,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "missing-mark-short",
+        "log": "v2-working-01.log",
+        "line": 51,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "unrelated-mark-short",
+        "log": "v2-working-01.log",
+        "line": 52,
+        "equity": null,
+        "available": null,
+        "integrity": {
+          "status": "untrusted",
+          "code": "equity_symbol_price_unavailable",
+          "reason": "Open positions require their own observed symbol prices",
+          "missingPriceSymbols": [
+            "AAPL"
+          ],
+          "excludedTrades": [],
+          "issues": []
+        }
+      },
+      {
+        "case": "own-mark-short",
+        "log": "v2-working-01.log",
+        "line": 53,
+        "equity": 999,
+        "available": 899,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "reload-short",
+        "log": "v2-working-01.log",
+        "line": 57,
+        "equity": 999,
+        "available": 899,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "future-mark-short",
+        "log": "v2-working-01.log",
+        "line": 64,
+        "equity": 600,
+        "available": 500,
+        "integrity": {
+          "status": "trusted",
+          "excludedTrades": []
+        }
+      },
+      {
+        "case": "entry-held-long-new-long-unpriced",
+        "log": "v2-working-01.log",
+        "line": 89,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-long-new-long-priced",
+        "log": "v2-working-01.log",
+        "line": 143,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20001,
+          "available": 19901,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 20000.835,
+          "available": 19570.67,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 20001,
+            "available": 19901,
+            "positionSize": 340.01700000000005,
+            "orderQuantity": 33,
+            "sizeUsd": 330.16499999999996
+          }
+        ]
+      },
+      {
+        "case": "entry-held-long-new-short-unpriced",
+        "log": "v2-working-01.log",
+        "line": 168,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-long-new-short-priced",
+        "log": "v2-working-01.log",
+        "line": 222,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20001,
+          "available": 19901,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 20000.83,
+          "available": 19561,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 20001,
+            "available": 19901,
+            "positionSize": 340.01700000000005,
+            "orderQuantity": 34,
+            "sizeUsd": 339.83000000000004
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-long-unpriced",
+        "log": "v2-working-01.log",
+        "line": 247,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-short-new-long-priced",
+        "log": "v2-working-01.log",
+        "line": 300,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19999,
+          "available": 19899,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 19998.835,
+          "available": 19568.67,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 19999,
+            "available": 19899,
+            "positionSize": 339.983,
+            "orderQuantity": 33,
+            "sizeUsd": 330.16499999999996
+          }
+        ]
+      },
+      {
+        "case": "entry-held-short-new-short-unpriced",
+        "log": "v2-working-01.log",
+        "line": 325,
+        "success": false,
+        "reason": "equity_unavailable",
+        "orderAccepted": false,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "entry-held-short-new-short-priced",
+        "log": "v2-working-01.log",
+        "line": 378,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19999,
+          "available": 19899,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 19998.83,
+          "available": 19559,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 19999,
+            "available": 19899,
+            "positionSize": 339.983,
+            "orderQuantity": 34,
+            "sizeUsd": 339.83000000000004
+          }
+        ]
+      },
+      {
+        "case": "entry-long-current-held-mark",
+        "log": "v2-working-boundaries-01.log",
+        "line": 61,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20001,
+          "available": 19901,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 20000.835,
+          "available": 19570.67,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 20001,
+            "available": 19901,
+            "positionSize": 340.01700000000005,
+            "orderQuantity": 33,
+            "sizeUsd": 330.16499999999996
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797609901000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-long-future-held-mark",
+        "log": "v2-working-boundaries-01.log",
+        "line": 115,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20400,
+          "available": 20300,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 20399.83,
+          "available": 19959.660000000003,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 20400,
+            "available": 20300,
+            "positionSize": 346.8,
+            "orderQuantity": 34,
+            "sizeUsd": 340.16999999999996
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 500,
+          "eventTimeMs": 1797614101000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797613502000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-long-while-other-position-unpriced",
+        "log": "v2-working-boundaries-01.log",
+        "line": 178,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 9.945000000000007
+        }
+      },
+      {
+        "case": "entry-short-current-held-mark",
+        "log": "v2-working-boundaries-01.log",
+        "line": 231,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 19999,
+          "available": 19899,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 19998.835,
+          "available": 19568.67,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 19999,
+            "available": 19899,
+            "positionSize": 339.983,
+            "orderQuantity": 33,
+            "sizeUsd": 330.16499999999996
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797620703000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797620704000,
+          "reason": null,
+          "current": true
+        }
+      },
+      {
+        "case": "entry-short-future-held-mark",
+        "log": "v2-working-boundaries-01.log",
+        "line": 284,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": 20050,
+          "available": 19950,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 20049.83,
+          "available": 19609.660000000003,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": [
+          {
+            "equity": 20050,
+            "available": 19950,
+            "positionSize": 340.85,
+            "orderQuantity": 34,
+            "sizeUsd": 340.16999999999996
+          }
+        ],
+        "heldExecutionEvidence": {
+          "symbol": "AAPL",
+          "price": 50,
+          "eventTimeMs": 1797624904000,
+          "source": "state_last_price",
+          "ageMs": -599000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797624305000,
+          "reason": "execution_price_in_future",
+          "current": false
+        }
+      },
+      {
+        "case": "exit-short-while-other-position-unpriced",
+        "log": "v2-working-boundaries-01.log",
+        "line": 339,
+        "success": true,
+        "reason": null,
+        "orderAccepted": true,
+        "before": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": null,
+          "available": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "realizedPnL": -10.054999999999993
+        }
+      },
+      {
+        "case": "nonpositive-equity-0",
+        "log": "v2-working-boundaries-01.log",
+        "line": 363,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": false,
+        "before": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": 0,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "nonpositive-equity--100",
+        "log": "v2-working-boundaries-01.log",
+        "line": 387,
+        "success": false,
+        "reason": "no_available_capital",
+        "orderAccepted": false,
+        "before": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "after": {
+          "equity": -100,
+          "available": 0,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "realizedPnL": 0
+        },
+        "plans": []
+      },
+      {
+        "case": "panel-known-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 25,
+        "ui": {
+          "headerEquity": 20001,
+          "hero": "$20,001.00",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 42,
+        "ui": {
+          "headerEquity": 20001,
+          "hero": "$20,001.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 43,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 44,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 49,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-long",
+        "log": "v2-working-dashboard-02.log",
+        "line": 54,
+        "ui": {
+          "headerEquity": 19999,
+          "hero": "$19,999.00",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "long",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "+$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "long",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-known-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 71,
+        "ui": {
+          "headerEquity": 19999,
+          "hero": "$19,999.00",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-price-only-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 87,
+        "ui": {
+          "headerEquity": 19999,
+          "hero": "$19,999.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-state-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 88,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-unknown-timer-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 89,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": null,
+              "currentText": "--",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-own-tick-before-state-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 94,
+        "ui": {
+          "headerEquity": null,
+          "hero": "$--.--",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "--",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "--"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-restored-short",
+        "log": "v2-working-dashboard-02.log",
+        "line": 99,
+        "ui": {
+          "headerEquity": 20001,
+          "hero": "$20,001.00",
+          "riskReady": true,
+          "sizeReady": true,
+          "aggregate": "+$1",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 101,
+              "currentText": "$101.00",
+              "pnlText": "$1.00"
+            },
+            {
+              "symbol": "MSFT",
+              "side": "short",
+              "mark": 49,
+              "currentText": "$49.00",
+              "pnlText": "+$2.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity-0",
+        "log": "v2-working-dashboard-02.log",
+        "line": 116,
+        "ui": {
+          "headerEquity": 0,
+          "hero": "$0.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1000",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1100,
+              "currentText": "$1100.00",
+              "pnlText": "$1000.00"
+            }
+          ]
+        }
+      },
+      {
+        "case": "panel-finite-equity--100",
+        "log": "v2-working-dashboard-02.log",
+        "line": 133,
+        "ui": {
+          "headerEquity": -100,
+          "hero": "$-100.00",
+          "riskReady": false,
+          "sizeReady": false,
+          "aggregate": "$1100",
+          "rows": [
+            {
+              "symbol": "AAPL",
+              "side": "short",
+              "mark": 1200,
+              "currentText": "$1200.00",
+              "pnlText": "$1100.00"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "commands": {
+    "v2-base-01": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs"
+      ],
+      "variant": "base",
+      "targetTree": "e1585572acde734f3822fb2a760b264c9b4b4492",
+      "startedAt": "2026-12-21T09:14:24.167765+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/CandleProcessor.js",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "public/js/panels/header-strip.js",
+        "public/js/panels/open-positions.js",
+        "public/js/panels/risk-gauge.js",
+        "public/js/panels/size-preview.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "2c12baf904cd11bdd9210328e8fb42ad52c0c7ef5dfded4bb1515a87890f41de",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "valuation.cjs": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66"
+      },
+      "exitCode": 0,
+      "logSha256": "f9b83c5c5d00998ef839cc176ccc56b9aaac18001f020e70ce6d32af6975d1b5",
+      "completedAt": "2026-12-21T09:14:25.445089+00:00"
+    },
+    "v2-base-boundaries-01": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs"
+      ],
+      "variant": "base",
+      "targetTree": "e1585572acde734f3822fb2a760b264c9b4b4492",
+      "startedAt": "2026-12-21T09:15:47.973844+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/CandleProcessor.js",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "public/js/panels/header-strip.js",
+        "public/js/panels/open-positions.js",
+        "public/js/panels/risk-gauge.js",
+        "public/js/panels/size-preview.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "3b0bc892bc8803d3b81f138930222ef6eca974caa796183a9ccb8340bc5a7dcd",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "boundaries.cjs": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb"
+      },
+      "exitCode": 0,
+      "logSha256": "d35aaa5f73a97ebbad345fa693a394ff549ebc9a14e8f81597480ac0bc93170c",
+      "completedAt": "2026-12-21T09:15:49.210361+00:00"
+    },
+    "v2-base-dashboard-02": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs"
+      ],
+      "variant": "base",
+      "targetTree": "e1585572acde734f3822fb2a760b264c9b4b4492",
+      "startedAt": "2026-12-21T09:17:07.536551+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/CandleProcessor.js",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "public/js/panels/header-strip.js",
+        "public/js/panels/open-positions.js",
+        "public/js/panels/risk-gauge.js",
+        "public/js/panels/size-preview.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "3b0bc892bc8803d3b81f138930222ef6eca974caa796183a9ccb8340bc5a7dcd",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "dashboard.cjs": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8"
+      },
+      "exitCode": 0,
+      "logSha256": "062259a13fdd7af903e28774210ab90363db529cd7a17d6ea7e752bd47550986",
+      "completedAt": "2026-12-21T09:17:09.034263+00:00"
+    },
+    "v2-candidate-02": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs"
+      ],
+      "variant": "candidate",
+      "targetTree": "ebe0004daca11931982d7c5e908f047607de51dc",
+      "startedAt": "2026-12-21T09:13:15.059047+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "5f56ede9e3acd0ccad600d494d98c24a76adda96c634c08f6469ad331c2d8954",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "valuation.cjs": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66"
+      },
+      "exitCode": 0,
+      "logSha256": "aba00b5016cc5551c709ca697e4f7e77a7ed9577cf3bda269ebe400e0e0921b0",
+      "completedAt": "2026-12-21T09:13:16.427749+00:00"
+    },
+    "v2-candidate-boundaries-01": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs"
+      ],
+      "variant": "candidate",
+      "targetTree": "ebe0004daca11931982d7c5e908f047607de51dc",
+      "startedAt": "2026-12-21T09:15:13.760965+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "89ef6a9f92c1baf1771e2f3dcaf79ed49cc63885c639670f87e06651e03dabd9",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "boundaries.cjs": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb"
+      },
+      "exitCode": 0,
+      "logSha256": "c119ff58b1f7781ec312e95a3c7f715c13b58447b5e7c9279c22f908685c5fcf",
+      "completedAt": "2026-12-21T09:15:15.277390+00:00"
+    },
+    "v2-candidate-dashboard-03": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs"
+      ],
+      "variant": "candidate",
+      "targetTree": "ebe0004daca11931982d7c5e908f047607de51dc",
+      "startedAt": "2026-12-21T09:17:00.916703+00:00",
+      "restoredPaths": [
+        "CHANGELOG.md",
+        "config/settings.json",
+        "core/OrderExecutor.js",
+        "core/StateManager.js",
+        "foundation/ConfigLoader.js",
+        "ogzprime-ssl-server.js",
+        "test/mercury-astra-challenger.test.js",
+        "test/session-router-fail-safe.test.js",
+        "test/trade-replay-capture-contract.test.js",
+        "trai_brain/mercury-bridge/react-loop.js"
+      ],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "89ef6a9f92c1baf1771e2f3dcaf79ed49cc63885c639670f87e06651e03dabd9",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "dashboard.cjs": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8"
+      },
+      "exitCode": 0,
+      "logSha256": "d8d30c85014920ba476f480fdf3e3856995d6357aa730dcdd6dfd157cdcab716",
+      "completedAt": "2026-12-21T09:17:02.633038+00:00"
+    },
+    "v2-working-01": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/valuation.cjs"
+      ],
+      "variant": "working",
+      "targetTree": null,
+      "startedAt": "2026-12-21T09:15:34.981579+00:00",
+      "restoredPaths": [],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "5ec654616d2b43c2770d47502892c110e2988a5505b8865a51ccc8d5dbd23aed",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "valuation.cjs": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66"
+      },
+      "exitCode": 0,
+      "logSha256": "66fe041fc10af78c5a20d08c7405a714d8a296ce2214127eea92fde75a22c9a5",
+      "completedAt": "2026-12-21T09:15:36.331643+00:00"
+    },
+    "v2-working-boundaries-01": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/boundaries.cjs"
+      ],
+      "variant": "working",
+      "targetTree": null,
+      "startedAt": "2026-12-21T09:15:49.449481+00:00",
+      "restoredPaths": [],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "5ec654616d2b43c2770d47502892c110e2988a5505b8865a51ccc8d5dbd23aed",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "boundaries.cjs": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb"
+      },
+      "exitCode": 0,
+      "logSha256": "79a24a2cdcce3a62e47f6b439906282b2092cdda34ba9a053063d718fd9bf362",
+      "completedAt": "2026-12-21T09:15:50.737966+00:00"
+    },
+    "v2-working-dashboard-02": {
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/execution-pin.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/restore-source.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/dashboard.cjs"
+      ],
+      "variant": "working",
+      "targetTree": null,
+      "startedAt": "2026-12-21T09:17:09.217027+00:00",
+      "restoredPaths": [],
+      "verifiedSourceFiles": 856,
+      "fixtureHashes": {
+        "execution-pin.json": "5ec654616d2b43c2770d47502892c110e2988a5505b8865a51ccc8d5dbd23aed",
+        "restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+        "dashboard.cjs": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8"
+      },
+      "exitCode": 0,
+      "logSha256": "5f719ef0daca3dae44fcc25660a0a0ecf8528d17e47788c498bf52567dd79730",
+      "completedAt": "2026-12-21T09:17:10.555476+00:00"
+    }
+  },
+  "headAtCompletion": "e1585572acde734f3822fb2a760b264c9b4b4492",
+  "branchAtCompletion": "codex/archive-legacy-env"
+}

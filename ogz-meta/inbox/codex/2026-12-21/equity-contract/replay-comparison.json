@@ -1,0 +1,104 @@
+{
+  "observedAt": "2026-12-21T09:13:34.468268+00:00",
+  "fields": [
+    "entryTime",
+    "exitTime",
+    "direction",
+    "positionEffect",
+    "entryPrice",
+    "exitPrice",
+    "size",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "exitOrderQuantity",
+    "exitOrderQuantityUnit",
+    "closedOrderQuantity",
+    "quantityUnit",
+    "rawPnlDollars",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "netPnlDollars",
+    "netPnlPercent",
+    "strategyName",
+    "confidence",
+    "exitReason",
+    "isPartialClose",
+    "balanceBefore",
+    "balanceAfter"
+  ],
+  "trades": 40,
+  "candles": 256,
+  "mismatches": [],
+  "baseAccounting": {
+    "status": "reconciled",
+    "exitRows": 40,
+    "completedPositions": 40,
+    "totals": {
+      "gross": -20.510874999999338,
+      "fees": 0.0,
+      "net": -20.510874999999338
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -20.510874999999317,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "candidateAccounting": {
+    "status": "reconciled",
+    "exitRows": 40,
+    "completedPositions": 40,
+    "totals": {
+      "gross": -20.510874999999338,
+      "fees": 0.0,
+      "net": -20.510874999999338
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -20.510874999999317,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "source": {
+    "candidate": "ebe0004daca11931982d7c5e908f047607de51dc",
+    "base": "e1585572acde734f3822fb2a760b264c9b4b4492",
+    "paths": {
+      "core/CandleProcessor.js": {
+        "candidate": "a7093c48b332bba379ea9eee14b01af705729e31806fed93346778da4658c8c3",
+        "working": "a7093c48b332bba379ea9eee14b01af705729e31806fed93346778da4658c8c3"
+      },
+      "core/OrderExecutor.js": {
+        "candidate": "2577e870376e94c6d2c5b0962f36a64649204d026de2e26c8ad2e37c65a3688f",
+        "working": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664"
+      },
+      "core/StateManager.js": {
+        "candidate": "4dc6b94418e2cb2683088af42c76ccb7ce202687075f03620c52e9013fa19ce7",
+        "working": "3d90594df497900f61828e2804fcbbc0fac7d213ea1b97d17d757af8d0715bd2"
+      },
+      "public/js/panels/header-strip.js": {
+        "candidate": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+        "working": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075"
+      },
+      "public/js/panels/open-positions.js": {
+        "candidate": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+        "working": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef"
+      },
+      "public/js/panels/risk-gauge.js": {
+        "candidate": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+        "working": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6"
+      },
+      "public/js/panels/size-preview.js": {
+        "candidate": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff",
+        "working": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff"
+      }
+    }
+  },
+  "limits": [
+    "One normal single-symbol stock runner replay; no multi-asset market/session acceptance or parameter calibration."
+  ]
+}

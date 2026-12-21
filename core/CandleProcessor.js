@@ -1255,7 +1255,9 @@ class CandleProcessor {
 
         // CHANGE 2026-01-23: Calculate performance stats for dashboard
         // BUGFIX 2026-01-23: Include position value in P&L calculation!
-        const currentEquity = stateManager.getEquity(price);
+        const currentEquity = stateManager.getEquity();
+        const pricingStatus = stateManager._getDashboardPricingStatus();
+        const equityIntegrity = stateManager.get('equityIntegrity');
         const currentPosition = stateManager.get('position') || 0;
         const totalAccountValue = currentEquity;
         // CRIT-08-followup-D: refuse $10K phantom default in dashboard
@@ -1268,7 +1270,7 @@ class CandleProcessor {
           throw new Error(`CandleProcessor dashboard broadcast: initialBalance unavailable from stateManager + config (got ${_initialBalance}) — refusing to broadcast phantom P&L`);
         }
         const initialBalance = _initialBalance;
-        const totalPnL = totalAccountValue - initialBalance;  // Correct: includes open position
+        const totalPnL = totalAccountValue === null ? null : totalAccountValue - initialBalance;
         // Phase 4 REWRITE: executionLayer deleted - use stateManager for trade stats
         const closedTrades = stateManager.get('closedTrades') || [];
         const { winRate } = stateManager.getClosedTradeStatistics();
@@ -1303,6 +1305,8 @@ class CandleProcessor {
           indicators: dashboardIndicators,
           candles: dashboardCandles,
           equity: currentEquity,
+          ...pricingStatus,
+          equityIntegrity,
           position: stateManager.get('position'),
           totalTrades: stateManager.get('totalTrades') || closedTrades.length,
           totalPnL,
@@ -1320,6 +1324,8 @@ class CandleProcessor {
             candles: dashboardCandles,
             timeframe: dashboardTimeframe,
             equity: currentEquity,
+            ...pricingStatus,
+            equityIntegrity,
             position: stateManager.get('position'),
             totalTrades: stateManager.get('totalTrades') || closedTrades.length,
             // CHANGE 2026-01-23: Include performance stats

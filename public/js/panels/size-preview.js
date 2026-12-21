@@ -240,7 +240,9 @@
             const data = d && d.data;
             if (!data) return;
             const eq = data.equity;
-            if (isFinite(eq) && eq > 0) state.equity = Number(eq);
+            if (Object.prototype.hasOwnProperty.call(data, 'equity')) {
+                state.equity = Number.isFinite(eq) ? eq : null;
+            }
             const p = data.price != null ? data.price
                    : data.close != null ? data.close
                    : (data.candle && data.candle.close);
@@ -282,14 +284,20 @@
                 });
                 socket.registerHandler('balance_update', (d) => {
                     try {
-                        const eq = d && (d.equity != null ? d.equity : (d.data && d.data.equity));
-                        if (isFinite(eq) && eq > 0) { state.equity = Number(eq); render(); }
+                        const source = d && Object.prototype.hasOwnProperty.call(d, 'equity') ? d : d && d.data;
+                        if (source && Object.prototype.hasOwnProperty.call(source, 'equity')) {
+                            state.equity = Number.isFinite(source.equity) ? source.equity : null;
+                            render();
+                        }
                     } catch (_) { /* swallow */ }
                 });
                 socket.registerHandler('state_update', (d) => {
                     try {
-                        const eq = d && (d.equity != null ? d.equity : (d.state && d.state.equity));
-                        if (isFinite(eq) && eq > 0) { state.equity = Number(eq); render(); }
+                        const source = d && d.state ? d.state : d;
+                        if (source && Object.prototype.hasOwnProperty.call(source, 'equity')) {
+                            state.equity = Number.isFinite(source.equity) ? source.equity : null;
+                            render();
+                        }
                     } catch (_) { /* swallow */ }
                 });
             } catch (_) { /* swallow */ }

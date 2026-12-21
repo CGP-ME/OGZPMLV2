@@ -1,0 +1,424 @@
+{
+  "sourceDate": "2026-12-21",
+  "archive": "evidence.tar.gz",
+  "archiveSha256": "ab8e0a3a9290deb48876062fcacf74282ebe31a4e012a465cc5ddbc377917d3f",
+  "archiveBytes": 1089468,
+  "members": {
+    "commands/candidate-01.command.json": {
+      "sha256": "9335a98ee6a745792baa14ab479d5afd60373ca9cf7d2991265c0f114d897147",
+      "bytes": 1459
+    },
+    "raw/candidate-01.log": {
+      "sha256": "4dd8733b143c6b880c38a54e3a988b22c5b97f75eaabdd056d9647e690e1981e",
+      "bytes": 4110
+    },
+    "source-manifests/candidate-01.json": {
+      "sha256": "23c711b7b21345dd98876bf6b35551346b3803a0286b226d5806dd6323add61f",
+      "bytes": 198696
+    },
+    "fixture-snapshots/candidate-01.cjs": {
+      "sha256": "1e3f51987e926a046105f22540d452452e0aaddd95eb505859e76949b4b2cfde",
+      "bytes": 6945
+    },
+    "commands/candidate-02.command.json": {
+      "sha256": "9c1a8d72227d999c1687321a128b9f75396d4286d8f93a388344d3aac096be52",
+      "bytes": 1459
+    },
+    "raw/candidate-02.log": {
+      "sha256": "c11355ddc67454a0e0c0abf74df5ccbc3e33a62f6b9ba339d82505c93f066663",
+      "bytes": 52349
+    },
+    "source-manifests/candidate-02.json": {
+      "sha256": "23c711b7b21345dd98876bf6b35551346b3803a0286b226d5806dd6323add61f",
+      "bytes": 198696
+    },
+    "fixture-snapshots/candidate-02.cjs": {
+      "sha256": "0028ece9ed6ba278f58838341d15e7742fcdc22c17320fbb2fd39db73771c153",
+      "bytes": 7021
+    },
+    "commands/candidate-03.command.json": {
+      "sha256": "63848a40cc24355a4cd1f4e54b2fe6dcb1704b774fb8329bfbb17aacbe4b2395",
+      "bytes": 1459
+    },
+    "raw/candidate-03.log": {
+      "sha256": "b86a9602e70fb8eee385efc960da385c4e1babe092c86e3f3e0b031ad16fef23",
+      "bytes": 52451
+    },
+    "source-manifests/candidate-03.json": {
+      "sha256": "23c711b7b21345dd98876bf6b35551346b3803a0286b226d5806dd6323add61f",
+      "bytes": 198696
+    },
+    "fixture-snapshots/candidate-03.cjs": {
+      "sha256": "71cf3860037688baf37f5a8609783102afea1a97c4d2bbc4772d984b652c2f57",
+      "bytes": 7022
+    },
+    "commands/v2-base-01.command.json": {
+      "sha256": "a31aa26b1f119f27f78631de61ec26287269287a59eedbc933d2805b07275934",
+      "bytes": 1645
+    },
+    "raw/v2-base-01.log": {
+      "sha256": "f9b83c5c5d00998ef839cc176ccc56b9aaac18001f020e70ce6d32af6975d1b5",
+      "bytes": 419848
+    },
+    "source-manifests/v2-base-01.json": {
+      "sha256": "ff1790c4dac11d7469461f2e3dcab72adb45c190bb715e51c0150a1350b44ecc",
+      "bytes": 198691
+    },
+    "fixture-snapshots/v2-base-01.cjs": {
+      "sha256": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66",
+      "bytes": 7093
+    },
+    "commands/v2-base-boundaries-01.command.json": {
+      "sha256": "ebfe866921ddd8337997ea79312ad5fe37547d59d8d752b4370f7adc650d688f",
+      "bytes": 1648
+    },
+    "raw/v2-base-boundaries-01.log": {
+      "sha256": "d35aaa5f73a97ebbad345fa693a394ff549ebc9a14e8f81597480ac0bc93170c",
+      "bytes": 266342
+    },
+    "source-manifests/v2-base-boundaries-01.json": {
+      "sha256": "cfd7c9dd7bf095183bf436b8c200f995db8960d3be4ec76ac070604cd258bac1",
+      "bytes": 198691
+    },
+    "fixture-snapshots/v2-base-boundaries-01.cjs": {
+      "sha256": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb",
+      "bytes": 7168
+    },
+    "commands/v2-base-dashboard-01.command.json": {
+      "sha256": "dd7048f3f5ae9168625c8f547739b4b8bd370dacf241e418c2889eea68c1150c",
+      "bytes": 1645
+    },
+    "raw/v2-base-dashboard-01.log": {
+      "sha256": "5e376d83f98674170861216dea478d612757bb82b681c7623d4075dc93cabd89",
+      "bytes": 181599
+    },
+    "source-manifests/v2-base-dashboard-01.json": {
+      "sha256": "cfd7c9dd7bf095183bf436b8c200f995db8960d3be4ec76ac070604cd258bac1",
+      "bytes": 198691
+    },
+    "fixture-snapshots/v2-base-dashboard-01.cjs": {
+      "sha256": "4596816d991713629f8eb2b98415ebdab2ee2fa52ae96be121866aa67c2c3cb2",
+      "bytes": 13690
+    },
+    "commands/v2-base-dashboard-02.command.json": {
+      "sha256": "c89e918bf31f5db293b585777c54f262ad657e0864a52dac63384ffdee26fcc7",
+      "bytes": 1645
+    },
+    "raw/v2-base-dashboard-02.log": {
+      "sha256": "062259a13fdd7af903e28774210ab90363db529cd7a17d6ea7e752bd47550986",
+      "bytes": 235060
+    },
+    "source-manifests/v2-base-dashboard-02.json": {
+      "sha256": "cfd7c9dd7bf095183bf436b8c200f995db8960d3be4ec76ac070604cd258bac1",
+      "bytes": 198691
+    },
+    "fixture-snapshots/v2-base-dashboard-02.cjs": {
+      "sha256": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8",
+      "bytes": 14276
+    },
+    "commands/v2-candidate-01.command.json": {
+      "sha256": "5b3c4b2f3b194765d98241c96ff75348f029ffc702aa0c9c21a19d28c4fd4fa4",
+      "bytes": 1459
+    },
+    "raw/v2-candidate-01.log": {
+      "sha256": "268ed5cb8aa150f79e6ebf688b58e4122195615464f6e9b1cbc1c3f74914e971",
+      "bytes": 52843
+    },
+    "source-manifests/v2-candidate-01.json": {
+      "sha256": "78e670008082e55734dddcb6a3226bc5cc474e62c54d0e6b540fd79b3d6f7aa2",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-01.cjs": {
+      "sha256": "2f13f069555450101cf5f7b0b250e6ca349497fcdd69978b46b7fad8d4f58654",
+      "bytes": 7065
+    },
+    "commands/v2-candidate-02.command.json": {
+      "sha256": "d7adf07835914b2e816c68bf139cf011d04e21ebf324f1676cf14851b2cc0448",
+      "bytes": 1459
+    },
+    "raw/v2-candidate-02.log": {
+      "sha256": "aba00b5016cc5551c709ca697e4f7e77a7ed9577cf3bda269ebe400e0e0921b0",
+      "bytes": 339384
+    },
+    "source-manifests/v2-candidate-02.json": {
+      "sha256": "78e670008082e55734dddcb6a3226bc5cc474e62c54d0e6b540fd79b3d6f7aa2",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-02.cjs": {
+      "sha256": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66",
+      "bytes": 7093
+    },
+    "commands/v2-candidate-boundaries-01.command.json": {
+      "sha256": "e45d7e603194b439fc127ca6b7f3f8043967ae3c78ab7f68bee4677d295c9962",
+      "bytes": 1462
+    },
+    "raw/v2-candidate-boundaries-01.log": {
+      "sha256": "c119ff58b1f7781ec312e95a3c7f715c13b58447b5e7c9279c22f908685c5fcf",
+      "bytes": 271664
+    },
+    "source-manifests/v2-candidate-boundaries-01.json": {
+      "sha256": "ec77ccf3ec4aacc662b068fd54bcee69ebf618a9b3db342968213f1772e09cca",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-boundaries-01.cjs": {
+      "sha256": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb",
+      "bytes": 7168
+    },
+    "commands/v2-candidate-dashboard-01.command.json": {
+      "sha256": "2e5b4757a4702dc876b08ffea8024f6647992355e0f51b86852ee987e278ef36",
+      "bytes": 1459
+    },
+    "raw/v2-candidate-dashboard-01.log": {
+      "sha256": "5deac0f6c7839263143f84ed6878f7a2db53cd1397198d358a166ac42ea0f5a2",
+      "bytes": 2752
+    },
+    "source-manifests/v2-candidate-dashboard-01.json": {
+      "sha256": "78e670008082e55734dddcb6a3226bc5cc474e62c54d0e6b540fd79b3d6f7aa2",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-dashboard-01.cjs": {
+      "sha256": "abeab5eb9b03863613df98bdede592b0b43632b3b48eec8b88fde2680d7221bd",
+      "bytes": 13596
+    },
+    "commands/v2-candidate-dashboard-02.command.json": {
+      "sha256": "e580242b0b27a826a200a7d772c05394a2e2cd728f6bda9536360f16b2dc28e0",
+      "bytes": 1459
+    },
+    "raw/v2-candidate-dashboard-02.log": {
+      "sha256": "741b4609b108feee7b0ed308d173877b7e3ae6ddda8daf53c98336ac9d02b61e",
+      "bytes": 185708
+    },
+    "source-manifests/v2-candidate-dashboard-02.json": {
+      "sha256": "78e670008082e55734dddcb6a3226bc5cc474e62c54d0e6b540fd79b3d6f7aa2",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-dashboard-02.cjs": {
+      "sha256": "4596816d991713629f8eb2b98415ebdab2ee2fa52ae96be121866aa67c2c3cb2",
+      "bytes": 13690
+    },
+    "commands/v2-candidate-dashboard-03.command.json": {
+      "sha256": "2443df918971728090c98945f9cafcb8904eabffff320fbbda2e1ce0087c8429",
+      "bytes": 1459
+    },
+    "raw/v2-candidate-dashboard-03.log": {
+      "sha256": "d8d30c85014920ba476f480fdf3e3856995d6357aa730dcdd6dfd157cdcab716",
+      "bytes": 240047
+    },
+    "source-manifests/v2-candidate-dashboard-03.json": {
+      "sha256": "ec77ccf3ec4aacc662b068fd54bcee69ebf618a9b3db342968213f1772e09cca",
+      "bytes": 198696
+    },
+    "fixture-snapshots/v2-candidate-dashboard-03.cjs": {
+      "sha256": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8",
+      "bytes": 14276
+    },
+    "commands/v2-working-01.command.json": {
+      "sha256": "d668bf7f708a38fbb2eaea8c41bbec96e5327bba1d75fc674d6026d3b7744916",
+      "bytes": 1061
+    },
+    "raw/v2-working-01.log": {
+      "sha256": "66fe041fc10af78c5a20d08c7405a714d8a296ce2214127eea92fde75a22c9a5",
+      "bytes": 345139
+    },
+    "source-manifests/v2-working-01.json": {
+      "sha256": "4e3b4fbedaa058946545554bc4c7e3a2a453d8be33f7b6beae3f09baf35b126c",
+      "bytes": 198656
+    },
+    "fixture-snapshots/v2-working-01.cjs": {
+      "sha256": "cf8bb85bd06a642a649501a02e9b7334ff1e5fa637bea698c67e1f2955e80a66",
+      "bytes": 7093
+    },
+    "commands/v2-working-boundaries-01.command.json": {
+      "sha256": "1ed117d5daf5a76fcadf6f8dbc2f11137503c09803d3a8a215bb9870051b166d",
+      "bytes": 1064
+    },
+    "raw/v2-working-boundaries-01.log": {
+      "sha256": "79a24a2cdcce3a62e47f6b439906282b2092cdda34ba9a053063d718fd9bf362",
+      "bytes": 276366
+    },
+    "source-manifests/v2-working-boundaries-01.json": {
+      "sha256": "4e3b4fbedaa058946545554bc4c7e3a2a453d8be33f7b6beae3f09baf35b126c",
+      "bytes": 198656
+    },
+    "fixture-snapshots/v2-working-boundaries-01.cjs": {
+      "sha256": "9c6af4fccf96af7e04aaad85a6169be5221aa86f4f4ee52521ac62b536a593cb",
+      "bytes": 7168
+    },
+    "commands/v2-working-dashboard-01.command.json": {
+      "sha256": "2e0099b0d236d06c4d980398ccadca6df79b28616ea754b3e48078d19d1fe4f8",
+      "bytes": 1061
+    },
+    "raw/v2-working-dashboard-01.log": {
+      "sha256": "6b38056e0296bde8dddffaf4a024086bd82e143517437a1ed03357506968de84",
+      "bytes": 187199
+    },
+    "source-manifests/v2-working-dashboard-01.json": {
+      "sha256": "4e3b4fbedaa058946545554bc4c7e3a2a453d8be33f7b6beae3f09baf35b126c",
+      "bytes": 198656
+    },
+    "fixture-snapshots/v2-working-dashboard-01.cjs": {
+      "sha256": "4596816d991713629f8eb2b98415ebdab2ee2fa52ae96be121866aa67c2c3cb2",
+      "bytes": 13690
+    },
+    "commands/v2-working-dashboard-02.command.json": {
+      "sha256": "10558cb0e6a228a9f7f30487e496c21943a06c872152c2ab5ae93e581ab3539f",
+      "bytes": 1061
+    },
+    "raw/v2-working-dashboard-02.log": {
+      "sha256": "5f719ef0daca3dae44fcc25660a0a0ecf8528d17e47788c498bf52567dd79730",
+      "bytes": 241628
+    },
+    "source-manifests/v2-working-dashboard-02.json": {
+      "sha256": "4e3b4fbedaa058946545554bc4c7e3a2a453d8be33f7b6beae3f09baf35b126c",
+      "bytes": 198656
+    },
+    "fixture-snapshots/v2-working-dashboard-02.cjs": {
+      "sha256": "9746a6e50944171801f164666c7ee006987d835ad7bdd7a5c8bf34d276dfc1b8",
+      "bytes": 14276
+    },
+    "diagnostic-attempts.json": {
+      "sha256": "dde74a04ffc81784e918c616642880f52b227e4a39bb8379557ed43ff057e22a",
+      "bytes": 4502
+    }
+  },
+  "attempts": [
+    {
+      "label": "candidate-01",
+      "exitCode": 1,
+      "classification": "fixture construction error; partial observations only",
+      "rawLogSha256": "4dd8733b143c6b880c38a54e3a988b22c5b97f75eaabdd056d9647e690e1981e",
+      "rawLogBytes": 4110
+    },
+    {
+      "label": "candidate-02",
+      "exitCode": 1,
+      "classification": "fixture construction error; partial observations only",
+      "rawLogSha256": "c11355ddc67454a0e0c0abf74df5ccbc3e33a62f6b9ba339d82505c93f066663",
+      "rawLogBytes": 52349
+    },
+    {
+      "label": "candidate-03",
+      "exitCode": 1,
+      "classification": "fixture construction error; partial observations only",
+      "rawLogSha256": "b86a9602e70fb8eee385efc960da385c4e1babe092c86e3f3e0b031ad16fef23",
+      "rawLogBytes": 52451
+    },
+    {
+      "label": "v2-base-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "f9b83c5c5d00998ef839cc176ccc56b9aaac18001f020e70ce6d32af6975d1b5",
+      "rawLogBytes": 419848
+    },
+    {
+      "label": "v2-base-boundaries-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "d35aaa5f73a97ebbad345fa693a394ff549ebc9a14e8f81597480ac0bc93170c",
+      "rawLogBytes": 266342
+    },
+    {
+      "label": "v2-base-dashboard-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "5e376d83f98674170861216dea478d612757bb82b681c7623d4075dc93cabd89",
+      "rawLogBytes": 181599
+    },
+    {
+      "label": "v2-base-dashboard-02",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "062259a13fdd7af903e28774210ab90363db529cd7a17d6ea7e752bd47550986",
+      "rawLogBytes": 235060
+    },
+    {
+      "label": "v2-candidate-01",
+      "exitCode": 1,
+      "classification": "fixture construction error; partial observations only",
+      "rawLogSha256": "268ed5cb8aa150f79e6ebf688b58e4122195615464f6e9b1cbc1c3f74914e971",
+      "rawLogBytes": 52843
+    },
+    {
+      "label": "v2-candidate-02",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "aba00b5016cc5551c709ca697e4f7e77a7ed9577cf3bda269ebe400e0e0921b0",
+      "rawLogBytes": 339384
+    },
+    {
+      "label": "v2-candidate-boundaries-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "c119ff58b1f7781ec312e95a3c7f715c13b58447b5e7c9279c22f908685c5fcf",
+      "rawLogBytes": 271664
+    },
+    {
+      "label": "v2-candidate-dashboard-01",
+      "exitCode": 1,
+      "classification": "fixture construction error; partial observations only",
+      "rawLogSha256": "5deac0f6c7839263143f84ed6878f7a2db53cd1397198d358a166ac42ea0f5a2",
+      "rawLogBytes": 2752
+    },
+    {
+      "label": "v2-candidate-dashboard-02",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "741b4609b108feee7b0ed308d173877b7e3ae6ddda8daf53c98336ac9d02b61e",
+      "rawLogBytes": 185708
+    },
+    {
+      "label": "v2-candidate-dashboard-03",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "d8d30c85014920ba476f480fdf3e3856995d6357aa730dcdd6dfd157cdcab716",
+      "rawLogBytes": 240047
+    },
+    {
+      "label": "v2-working-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "66fe041fc10af78c5a20d08c7405a714d8a296ce2214127eea92fde75a22c9a5",
+      "rawLogBytes": 345139
+    },
+    {
+      "label": "v2-working-boundaries-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "79a24a2cdcce3a62e47f6b439906282b2092cdda34ba9a053063d718fd9bf362",
+      "rawLogBytes": 276366
+    },
+    {
+      "label": "v2-working-dashboard-01",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "6b38056e0296bde8dddffaf4a024086bd82e143517437a1ed03357506968de84",
+      "rawLogBytes": 187199
+    },
+    {
+      "label": "v2-working-dashboard-02",
+      "exitCode": 0,
+      "classification": "completed diagnostic",
+      "rawLogSha256": "5f719ef0daca3dae44fcc25660a0a0ecf8528d17e47788c498bf52567dd79730",
+      "rawLogBytes": 241628
+    },
+    {
+      "label": "candidate-04",
+      "exitCode": 1,
+      "classification": "source identity guard stopped before sandbox execution",
+      "command": [
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-21/equity-review/fixtures/run-isolated.py",
+        "candidate-04",
+        "candidate",
+        "valuation.cjs"
+      ],
+      "observedError": "AssertionError: SOURCE_DRIFT: public/js/panels/open-positions.js",
+      "retentionLimit": "Error retained in conversation tool output; this pre-run rejection created no .log or .command.json."
+    }
+  ],
+  "privateExcluded": [
+    "*.source.json",
+    "fixtures/execution-pin.json"
+  ],
+  "note": "Archive contains hash-only source manifests, never base64 source overrides. Original local raw logs and command files are retained."
+}

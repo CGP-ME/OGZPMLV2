@@ -127,7 +127,7 @@
     function compute() {
         const equity = state.currentEquity;
         const start = state.sessionStart;
-        if (!isFinite(equity) || !isFinite(start) || start <= 0) {
+        if (!Number.isFinite(equity) || !Number.isFinite(start) || start <= 0) {
             return {
                 ready: false,
                 pnl: 0,
@@ -416,7 +416,11 @@
 
     // ─── Balance update paths ──────────────────────────────────────────
     function updateEquity(equity) {
-        if (!isFinite(equity) || equity <= 0) return;
+        if (!Number.isFinite(equity)) {
+            state.currentEquity = null;
+            render();
+            return;
+        }
         // Session rollover check on every update
         if (todayET() !== state.sessionDate) loadSession();
         initSessionStart(equity);
@@ -449,17 +453,17 @@
                     try {
                         const data = d && d.data;
                         const eq = data && data.equity;
-                        if (isFinite(eq) && eq > 0) onPriceEquity(Number(eq));
+                        if (data && Object.prototype.hasOwnProperty.call(data, 'equity')) onPriceEquity(eq);
                     } catch (_) { /* swallow */ }
                 });
 
                 // 2. balance_update - explicit equity push
                 socket.registerHandler('balance_update', (d) => {
                     try {
-                        const eq = d && (d.equity != null ? d.equity : (d.data && d.data.equity));
-                        if (isFinite(eq) && eq > 0) {
+                        const source = d && Object.prototype.hasOwnProperty.call(d, 'equity') ? d : d && d.data;
+                        if (source && Object.prototype.hasOwnProperty.call(source, 'equity')) {
                             // Not the price stream path - do not flip the flag.
-                            updateEquity(Number(eq));
+                            updateEquity(source.equity);
                         }
                     } catch (_) { /* swallow */ }
                 });
@@ -467,8 +471,8 @@
                 // 3. state_update - fallback
                 socket.registerHandler('state_update', (d) => {
                     try {
-                        const eq = d && (d.equity != null ? d.equity : (d.state && d.state.equity));
-                        if (isFinite(eq) && eq > 0) updateEquity(Number(eq));
+                        const source = d && d.state ? d.state : d;
+                        if (source && Object.prototype.hasOwnProperty.call(source, 'equity')) updateEquity(source.equity);
                     } catch (_) { /* swallow */ }
                 });
 

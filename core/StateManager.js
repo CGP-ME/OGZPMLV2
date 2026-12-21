@@ -775,7 +775,7 @@ class StateManager {
    * unrealizedPnL computed LIVE from activeTrades
    * Does NOT change get('balance') behavior
    */
-  getEquity(currentPrice) {
+  getEquity() {
     // CRIT-08: Phantom $10K capital. Corrupt or missing state must never be
     // upgraded to a default account size, and it must not kill the process.
     const realizedPnL = finiteNumberOrNull(this.state.realizedPnL) ?? 0;
@@ -804,15 +804,11 @@ class StateManager {
       ? baseEquityFallback - realizedPnL
       : rawInitialBalance;
 
-    // Compute unrealizedPnL live from activeTrades.
-    // FIX 2026-05-05 (Mercury cross-asset attack): each trade priced at its
-    // OWN symbol's last-known price (lastPrices map), with the caller's
-    // currentPrice as a fallback. Single-asset modes (Apex stocks-only,
-    // crypto-only) are byte-identical because the trade's symbol price
-    // equals the global price. Cross-asset (SessionRouter) modes no
-    // longer apply BTC price to TSLA trades.
+    // Account valuation requires an observed price for every open symbol.
+    // An unrelated caller price or the entry price is not a current mark.
     let unrealizedPnL = 0;
     const excludedTrades = [];
+    const missingPriceSymbols = new Set();
     if (this.state.activeTrades && this.state.activeTrades.size > 0) {
       for (const [tradeId, trade] of Array.from(this.state.activeTrades.entries())) {
         const entry = trade.entryPrice;
@@ -833,9 +829,11 @@ class StateManager {
           });
           continue;
         }
-        const tradePrice = (trade.symbol && this.state.lastPrices && this.state.lastPrices.get(trade.symbol))
-          || currentPrice
-          || entry;
+        const tradePrice = this.state.lastPrices?.get(trade.symbol);
+        if (!Number.isFinite(tradePrice) || tradePrice <= 0) {
+          missingPriceSymbols.add(trade.symbol);
+          continue;
+        }
 
         if (direction === 'long') {
           unrealizedPnL += size * ((tradePrice - entry) / entry);
@@ -875,10 +873,26 @@ class StateManager {
           operatorActionRequired: true,
         };
       }
-    } else {
+    } else if (missingPriceSymbols.size === 0) {
       this.state.equityIntegrity = { status: 'trusted', excludedTrades: [] };
     }
 
+    if (missingPriceSymbols.size > 0) {
+      const missing = [...missingPriceSymbols].sort();
+      const changed = this.state.equityIntegrity.code !== 'equity_symbol_price_unavailable'
+        || JSON.stringify(this.state.equityIntegrity.missingPriceSymbols) !== JSON.stringify(missing);
+      this.state.equityIntegrity = {
+        status: 'untrusted', code: 'equity_symbol_price_unavailable',
+        reason: 'Open positions require their own observed symbol prices',
+        missingPriceSymbols: missing, excludedTrades,
+        issues: initialBalanceIssue ? [initialBalanceIssue] : [],
+      };
+      if (changed) {
+        console.error(`[StateManager.getEquity] Account valuation unavailable: missing symbol prices ${missing.join(', ')}`);
+        emitTrace(this, 'EQUITY_INTEGRITY_UNTRUSTED', this.state.equityIntegrity);
+      }
+    }
+    if (missingPriceSymbols.size > 0 || excludedTrades.length > 0 || initialBalanceIssue) return null;
     return initialBalance + realizedPnL + unrealizedPnL;
   }
 
@@ -887,8 +901,9 @@ class StateManager {
    * FIX 2026-03-28: Available = Equity - capital already reserved in open trades
    * This prevents sizing off full equity while positions are open
    */
-  getAvailableCapital(currentPrice) {
-    const equity = this.getEquity(currentPrice);
+  getAvailableCapital() {
+    const equity = this.getEquity();
+    if (equity === null) return null;
 
     // Sum capital reserved in open trades
     let reservedCapital = 0;
@@ -4974,11 +4989,9 @@ class StateManager {
       const side = strictActiveTradeDirection(trade);
       const entryPrice = Number(trade.entryPrice ?? trade.price ?? 0);
       const sizeUsd = Number(trade.sizeUsd ?? trade.size ?? 0);
-      const currentPriceRaw = symbol && lastPrices.has(symbol)
-        ? lastPrices.get(symbol)
-        : (trade.currentPrice ?? trade.lastPrice ?? entryPrice);
-      const currentPrice = Number(currentPriceRaw);
-      let unrealizedPnL = side === null ? null : 0;
+      const mark = symbol ? lastPrices.get(symbol) : null;
+      const currentPrice = Number.isFinite(mark) && mark > 0 ? mark : null;
+      let unrealizedPnL = null;
 
       if (
         side !== null &&
@@ -5024,7 +5037,7 @@ class StateManager {
         sizeUsd: Number.isFinite(sizeUsd) ? sizeUsd : 0,
         size: Number.isFinite(sizeUsd) ? sizeUsd : 0,
         entryPrice: Number.isFinite(entryPrice) ? entryPrice : 0,
-        currentPrice: Number.isFinite(currentPrice) ? currentPrice : 0,
+        currentPrice,
         unrealizedPnL,
         openedAt: trade.entryTime || trade.timestamp || null,
         strategy: trade.strategy || trade.source || null,
@@ -5055,7 +5068,7 @@ class StateManager {
       }
 
       const price = rawSymbol && lastPrices.has(rawSymbol)
-        ? Number(lastPrices.get(rawSymbol))
+        ? lastPrices.get(rawSymbol)
         : null;
 
       if (!Number.isFinite(price) || price <= 0) {
@@ -5077,11 +5090,10 @@ class StateManager {
     }
 
     try {
+      const equity = this.getEquity();
       const state = this.getState();
       const positions = this._buildScopedDashboardPositions(state);
       const pricingStatus = this._getDashboardPricingStatus(state);
-      const hasPricedOpenPositions = pricingStatus.pnlMissingPriceSymbols.length === 0;
-      const equity = hasPricedOpenPositions ? this.getEquity() : null;
       const initialBalance = state.initialBalance;
       const dashboardTotalPnL = equity != null ? equity - initialBalance : null;
       const dashboardUnrealizedPnL = dashboardTotalPnL != null ? dashboardTotalPnL - state.realizedPnL : null;

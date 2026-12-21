@@ -869,3 +869,25 @@ separate from proving these mechanisms.
 - **Producer/consumers:** StateManager symbol marks -> getEquity/getAvailableCapital -> executor sizing caller and candle reporting. The separate dashboard pricing classifier reports missing symbols; execution-price validation checks observation time. These surfaces currently disagree.
 - **Executed evidence:** [Exact delivered and qualified working source](../../2026-12-20/equity-packet-intake/README.md) both use an unrelated caller price when a position's own mark is absent, label the valuation trusted, and retain the behavior across real isolated save/reload. Both also accept a future mark for valuation while execution rejects it. Long/short and correct-own-price contrasts are retained.
 - **Inspection/limits:** `equityIntegrity.status`, `getAvailableCapital`, `pnlStatus`/`pnlMissingPriceSymbols` and execution-price evidence must be distinguished. The trusted label alone is not evidence of price validity. This is isolated production-method proof with synthetic positions; no full order-sizing, real account incident, browser observation, repair or activation is claimed. No new instrumentation or numeric control.
+
+### December 21 — Own-symbol valuation, unavailable sizing and honest display (OBS-013, OBS-016, OBS-017)
+
+- **Operator question:** Which held symbol prevents an account valuation, did that
+  prevent a new entry, and did valid pricing restore the normal path?
+- **Producer/consumer:** StateManager's own-symbol price map -> getEquity /
+  getAvailableCapital -> OrderExecutor's existing entry-capital decision; account
+  state and CandleProcessor price packets -> header/risk/size/open-position panels.
+- **Inspection:** `equityIntegrity.code=equity_symbol_price_unavailable`, its
+  `missingPriceSymbols`, null equity/capital, and `ORDER_BLOCKED` with
+  `reason=equity_unavailable`. Panel fields display unavailable instead of stale
+  equity, the entry price as a current price, or partial/fabricated P&L.
+- **Dated proof:** [December 21 receipts](../../2026-12-21/equity-contract/README.md)
+  execute before/repaired working and exact candidate paths, both directions,
+  save/reload, recovery, priced exits and real panel handler/render assignments.
+  Exact base/candidate runner replays complete 40 positions with unchanged
+  compared economics. Independent Astra execution review found no newly introduced
+  blocking defect in this bounded repair. Paper activation remains pending source
+  delivery; independent execution is not claimed as perfectly blind review.
+- **Limits:** Recording DOM/socket is not real-browser proof. Own-symbol price
+  presence is not temporal validity: the future-mark producer defect remains open.
+  No new sizing or calibration value was selected; existing settings are preserved.

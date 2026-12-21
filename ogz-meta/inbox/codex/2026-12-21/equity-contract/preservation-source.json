@@ -1,0 +1,14 @@
+{
+  "base": "e1585572acde734f3822fb2a760b264c9b4b4492",
+  "checks": {
+    "config/settings.json": true,
+    "foundation/ConfigLoader.js": true,
+    "ogzprime-ssl-server.js": true,
+    "test/mercury-astra-challenger.test.js": true,
+    "test/session-router-fail-safe.test.js": true,
+    "test/trade-replay-capture-contract.test.js": true,
+    "trai_brain/mercury-bridge/react-loop.js": true,
+    "core/OrderExecutor.js inherited delta unchanged": true,
+    "core/StateManager.js inherited delta unchanged": true
+  }
+}

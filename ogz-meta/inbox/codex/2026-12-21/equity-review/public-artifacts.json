@@ -1,0 +1,21 @@
+{
+  "scope": "Only the exact paths below are approved review artifacts; no recursive directory staging.",
+  "files": [
+    "REVIEW.md",
+    "MANIFEST.md",
+    "review-results.json",
+    "receipt-index.json",
+    "evidence.tar.gz",
+    "review-source-pin.json",
+    "review-source-v1-pin.json",
+    "public-artifacts.json",
+    "fixtures/valuation.cjs",
+    "fixtures/boundaries.cjs",
+    "fixtures/dashboard.cjs",
+    "fixtures/run-isolated.py",
+    "fixtures/restore-source.cjs",
+    "fixtures/prepare-results.py",
+    "fixtures/package-receipts.py"
+  ],
+  "exclude": "All other files, especially source-body restoration pins; raw originals remain local."
+}

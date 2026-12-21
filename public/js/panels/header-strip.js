@@ -95,8 +95,8 @@
         mounted: false,
 
         // Account equity hero (real account dollars, NOT asset price)
-        equity: 0,                 // explicit account equity
-        unrealizedPnL: 0,
+        equity: null,              // explicit account equity; null means unavailable
+        unrealizedPnL: null,
         sessionTotalPnL: 0,        // totalPnL since session open
         sessionOpenEquity: 0,      // captured on first state_update - for risk %
         sessionTradeCount: 0,
@@ -593,19 +593,19 @@
         // Show '$--.--' until first state_update arrives so we never lie about
         // a zero balance from cold-boot.
         if (state.domRefs.heroPriceMain) {
-            if (state.sessionOpenEquity > 0 || state.equity > 0) {
+            if (Number.isFinite(state.equity)) {
                 state.domRefs.heroPriceMain.textContent = `$${Number(state.equity).toLocaleString(undefined, {
                     minimumFractionDigits: 2, maximumFractionDigits: 2
                 })}`;
             } else {
                 state.domRefs.heroPriceMain.textContent = '$--.--';
             }
-            state.domRefs.heroPriceMain.classList.toggle('neg', state.equity < state.sessionOpenEquity);
+            state.domRefs.heroPriceMain.classList.toggle('neg', Number.isFinite(state.equity) && state.equity < state.sessionOpenEquity);
         }
 
         // Delta: session P&L vs session-open equity
         if (state.domRefs.heroPriceDelta) {
-            if (state.sessionOpenEquity > 0) {
+            if (Number.isFinite(state.equity) && state.sessionOpenEquity > 0) {
                 const delta = state.equity - state.sessionOpenEquity;
                 const deltaPct = (delta / state.sessionOpenEquity) * 100;
                 const sign = delta >= 0 ? '+' : '';
@@ -646,9 +646,9 @@
                 }
             }
             if (unrEl) {
-                const u = Number(state.unrealizedPnL || 0);
+                const u = state.unrealizedPnL;
                 const sign = u >= 0 ? '+' : '';
-                unrEl.textContent = `${sign}$${u.toFixed(2)}`;
+                unrEl.textContent = Number.isFinite(u) ? `${sign}$${u.toFixed(2)}` : '--';
                 unrEl.classList.toggle('pos', u > 0);
                 unrEl.classList.toggle('neg', u < 0);
             }
@@ -662,7 +662,7 @@
 
         // Update risk budget
         if (state.domRefs.riskBudgetPercent) {
-            state.domRefs.riskBudgetPercent.textContent = `${Math.round(state.riskBudget)}%`;
+            state.domRefs.riskBudgetPercent.textContent = Number.isFinite(state.riskBudget) ? `${Math.round(state.riskBudget)}%` : '--';
             state.domRefs.riskBudgetPercent.className = `hs-risk-budget-percent ${state.riskLevel.toLowerCase()}`;
         }
         if (state.domRefs.riskBudgetLevel) {
@@ -741,6 +741,11 @@
     // Risk = % of session-open equity currently burned (cap at 100).
     function recomputeRiskBudget() {
         if (state.externalRiskOverride != null) return; // external module wins
+        if (!Number.isFinite(state.equity)) {
+            state.riskBudget = null;
+            state.riskLevel = 'WAIT';
+            return;
+        }
         if (state.sessionOpenEquity <= 0) {
             state.riskBudget = 0;
             state.riskLevel = 'SAFE';
@@ -806,10 +811,10 @@
             const s = d && d.state ? d.state : (d && d.data && d.data.state) ? d.data.state : null;
             if (!s) return;
 
-            const equity  = Number(s.equity);
-            if (!isFinite(equity) || equity <= 0) return;
-            const unr     = Number(s.unrealizedPnL || 0);
-            const totPnL  = Number(s.totalPnL || 0);
+            if (!Object.prototype.hasOwnProperty.call(s, 'equity')) return;
+            const equity = Number.isFinite(s.equity) ? s.equity : null;
+            const unr = Number.isFinite(s.unrealizedPnL) ? s.unrealizedPnL : null;
+            const totPnL = Number.isFinite(s.totalPnL) ? s.totalPnL : null;
             const trades  = Number(s.tradeCount || 0);
 
             const prevEquity = state.equity;
@@ -829,7 +834,7 @@
             // Capture session-open equity on first real state_update.
             // Walk back to the pre-PnL principal so the % delta is correct
             // regardless of when the dashboard joined the session.
-            if (state.sessionOpenEquity === 0) {
+            if (state.sessionOpenEquity === 0 && equity !== null && totPnL !== null) {
                 state.sessionOpenEquity = equity - totPnL;
                 if (state.sessionOpenEquity <= 0) state.sessionOpenEquity = equity;
             }
@@ -843,7 +848,7 @@
             }
 
             // Flash hero on equity change
-            if (state.domRefs.heroPriceMain && Math.abs(state.equity - prevEquity) > 0.005) {
+            if (state.domRefs.heroPriceMain && equity !== null && prevEquity !== null && Math.abs(state.equity - prevEquity) > 0.005) {
                 const dir = state.equity >= prevEquity ? 'flash-up' : 'flash-down';
                 state.domRefs.heroPriceMain.classList.remove('flash-up', 'flash-down');
                 state.domRefs.heroPriceMain.classList.add(dir);
@@ -862,10 +867,14 @@
     function handleBalanceUpdate(d) {
         try {
             const data = (d && d.data) ? d.data : d;
-            const equity = Number(data && data.equity);
-            if (!isFinite(equity) || equity <= 0) return;
+            if (!data || !Object.prototype.hasOwnProperty.call(data, 'equity')) return;
+            const equity = Number.isFinite(data.equity) ? data.equity : null;
             state.equity = equity;
-            if (state.sessionOpenEquity === 0) state.sessionOpenEquity = equity;
+            if (state.sessionOpenEquity === 0 && equity !== null) state.sessionOpenEquity = equity;
+            if (equity === null) {
+                state.unrealizedPnL = null;
+                state.sessionTotalPnL = null;
+            }
             recomputeRiskBudget();
             updateDisplay();
         } catch (_) { /* swallow */ }
@@ -1004,10 +1013,10 @@
             return {
                 equity: state.equity,
                 unrealizedPnL: state.unrealizedPnL,
-                sessionPnL: state.equity - state.sessionOpenEquity,
-                sessionPnLPercent: state.sessionOpenEquity > 0
+                sessionPnL: state.equity === null ? null : state.equity - state.sessionOpenEquity,
+                sessionPnLPercent: state.equity !== null && state.sessionOpenEquity > 0
                     ? ((state.equity - state.sessionOpenEquity) / state.sessionOpenEquity) * 100
-                    : 0,
+                    : null,
                 sessionOpenEquity: state.sessionOpenEquity,
                 trades: state.sessionTradeCount,
                 wins: state.sessionWins,

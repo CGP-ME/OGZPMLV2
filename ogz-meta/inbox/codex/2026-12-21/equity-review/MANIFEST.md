@@ -1,0 +1,9 @@
+Independent Astra equity-contract review, retained 2026-12-21.
+
+Source: base `e1585572acde734f3822fb2a760b264c9b4b4492`, final reviewed tree `ebe0004daca11931982d7c5e908f047607de51dc`, and individually hashed inherited working source. The prior candidate `0affe12183262aa1443e70fded7788012767e171` is retained as review history. The independent question concerns account valuation used by entry sizing and its existing dashboard consumers.
+
+These artifacts are kept to make the bounded review auditable: its conclusion, named limits, actual production-method observations, exact isolated commands, source identities, fixture failures and lossless synthetic output. `REVIEW.md` gives the disposition; `review-results.json` maps the final observations to exact raw-log lines and commands. `receipt-index.json` records raw and archive hashes. `evidence.tar.gz` contains the complete diagnostic logs, command receipts, fixture snapshots and source hash manifests; original local files remain intact. Archive extraction was compared byte for byte with the originals.
+
+The explicit delivery allowlist is `public-artifacts.json`. Stage only those named files, never this directory recursively. The base64 restoration bodies in `*.source.json` and `fixtures/execution-pin.json` contain source from inherited changes and must remain excluded. No private runtime material was collected. All executable account data, credentials and quotes in these diagnostics are synthetic and isolated; no paid or runtime calls were made.
+
+Reproduction begins with `fixtures/run-isolated.py`, which generates a fresh private restoration pin and invokes the mandatory `scripts/test-isolated.py` launcher. The exact candidate/base source is verified inside that disposable sandbox before imports. Installed dependencies were mounted read-only; the review did not separately attest every dependency file beyond the pinned source lockfiles.
