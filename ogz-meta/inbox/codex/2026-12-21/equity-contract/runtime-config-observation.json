@@ -1,0 +1,11 @@
+{
+  "capturedAt": "2026-12-21T09:27:29.709902+00:00",
+  "event": "RUNTIME_CONFIG_PROOF",
+  "timestamp": "2026-12-21T09:23:53.066Z",
+  "fingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+  "executionMode": {
+    "value": "paper",
+    "source": "config:settings.json:launchProfiles.paper.mode"
+  },
+  "startupEntriesEnabledLineObserved": true
+}

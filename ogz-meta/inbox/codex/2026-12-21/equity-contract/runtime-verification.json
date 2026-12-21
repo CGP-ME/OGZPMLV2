@@ -1,0 +1,97 @@
+{
+  "verifiedAt": "2026-12-21T09:27:00.821392+00:00",
+  "sourceCommit": "7857f43110603a16c154b9cb071d4667cdf38aae",
+  "onlyBotRestarted": true,
+  "noFurtherRestartDuringObservation": true,
+  "canonicalConfigAndCredentialsUnchanged": true,
+  "productionSourceFilesMatched": 679,
+  "changedSincePriorActivation": [
+    "core/CandleProcessor.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "public/js/panels/header-strip.js",
+    "public/js/panels/open-positions.js",
+    "public/js/panels/risk-gauge.js",
+    "public/js/panels/size-preview.js"
+  ],
+  "savedPositionsPreserved": 1,
+  "preservedPositionFields": [
+    "symbol",
+    "direction",
+    "executionMode",
+    "brokerId",
+    "accountId",
+    "assetClass",
+    "timeframe",
+    "entryPrice",
+    "entryTime",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "remainingOrderQuantity",
+    "remainingOrderQuantityUnit",
+    "entryStrategy",
+    "entryInstructions",
+    "exitContract",
+    "frozenExitPolicy",
+    "scopeKey"
+  ],
+  "existingSymbolHaltsPreserved": 2,
+  "stateFramesReconciled": 6,
+  "unavailableStateFramesObserved": 0,
+  "stateChecks": [
+    {
+      "receivedAt": "2026-12-21T09:23:53.502Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": 2.503552920529728e-13
+    },
+    {
+      "receivedAt": "2026-12-21T09:24:23.522Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": 3.4783287361506154e-13
+    },
+    {
+      "receivedAt": "2026-12-21T09:24:53.524Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": -2.2393198406689407e-13
+    },
+    {
+      "receivedAt": "2026-12-21T09:25:23.524Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": -9.525713551283843e-14
+    },
+    {
+      "receivedAt": "2026-12-21T09:25:53.522Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": 2.382538610845586e-13
+    },
+    {
+      "receivedAt": "2026-12-21T09:26:23.526Z",
+      "positionCount": 1,
+      "equityDifference": 0.0,
+      "unrealizedDifference": -7.088774012231625e-14
+    }
+  ],
+  "priceValuationPacketsChecked": 497,
+  "postRestartMessageCounts": {
+    "price": 738,
+    "state_update": 6,
+    "trace_event": 9,
+    "signal_analysis": 3
+  },
+  "pricingStatusCounts": {
+    "priced": 6
+  },
+  "rawObservationBytes": 28841333,
+  "rawObservationSha256": "85165d9bb10506578cedd98faa37c1085659688b16251299411413d06edc6a5b",
+  "limits": [
+    "No forced runtime missing-price fault or forced trade.",
+    "Authenticated transport and served panel bytes; no real browser rendering.",
+    "Existing future-mark eligibility defect is not repaired.",
+    "Inherited working source remains qualified by the recorded manifest."
+  ]
+}

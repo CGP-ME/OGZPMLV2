@@ -1,0 +1,17 @@
+{
+  "initialBase": "e1585572acde734f3822fb2a760b264c9b4b4492",
+  "inheritedChangesPreserved": {
+    "CHANGELOG.md": true,
+    "config/settings.json": true,
+    "core/OrderExecutor.js": true,
+    "core/StateManager.js": true,
+    "foundation/ConfigLoader.js": true,
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": true,
+    "ogzprime-ssl-server.js": true,
+    "test/mercury-astra-challenger.test.js": true,
+    "test/session-router-fail-safe.test.js": true,
+    "test/trade-replay-capture-contract.test.js": true,
+    "trai_brain/mercury-bridge/react-loop.js": true
+  },
+  "method": "Original content deltas equal final index-to-working deltas, ignoring shifted line positions"
+}

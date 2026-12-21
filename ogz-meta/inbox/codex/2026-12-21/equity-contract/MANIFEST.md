@@ -11,3 +11,7 @@
   bounded replay comparison and documentation. Real runtime/account/auth data and
   source-copy payloads remain under private/ and are not staged.
 - These inbox records are evidence, not human-promoted canonical trading policy.
+- Runtime addition: RUNTIME.md and its linked summaries record the authorized
+  paper activation and bounded authenticated observation. Private raw account,
+  credential, state and transport data remain excluded; public summaries contain
+  counts, hashes, configuration ownership and the relevant preserved position.

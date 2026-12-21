@@ -1,0 +1,41 @@
+{
+  "capturedAt": "2026-12-21T09:16:17.325495+00:00",
+  "route": "canonical local dashboard static HTTP",
+  "assets": [
+    {
+      "source": "public/js/panels/header-strip.js",
+      "status": 200,
+      "sourceSha256": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+      "servedSha256": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+      "matches": true,
+      "cacheControl": "public, max-age=0"
+    },
+    {
+      "source": "public/js/panels/open-positions.js",
+      "status": 200,
+      "sourceSha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+      "servedSha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+      "matches": true,
+      "cacheControl": "public, max-age=0"
+    },
+    {
+      "source": "public/js/panels/risk-gauge.js",
+      "status": 200,
+      "sourceSha256": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+      "servedSha256": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+      "matches": true,
+      "cacheControl": "public, max-age=0"
+    },
+    {
+      "source": "public/js/panels/size-preview.js",
+      "status": 200,
+      "sourceSha256": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff",
+      "servedSha256": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff",
+      "matches": true,
+      "cacheControl": "public, max-age=0"
+    }
+  ],
+  "limits": [
+    "Served bytes, not browser execution; UI handlers separately executed in recording DOM."
+  ]
+}

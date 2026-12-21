@@ -109,7 +109,9 @@ Preflight: four canonical services online, paper profile, one saved BTC short,
 matching prior canonical configuration and credential hashes, and only the seven
 scoped source files changed since the previous activation. Disk has 135 GiB free
 (58% used). Positions, journals, pattern banks and the two existing symbol halts
-are preserved. Runtime activation is pending this repair's verified delivery.
+are preserved. [Paper activation and live receipts](RUNTIME.md) now establish
+that the delivered repair loaded: six account snapshots reconciled, 497 valuation
+packets preserved the contract, and the saved position and halt records survived.
 
 The known future-dated mark acceptance/corrective-mark rejection remains a separate
 price-owner defect. This change does not certify mark recency or clock-skew policy.

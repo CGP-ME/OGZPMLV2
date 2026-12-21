@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-12-21T09:23:26.662166+00:00",
+  "commit": "7857f43110603a16c154b9cb071d4667cdf38aae",
+  "remote": "7857f43110603a16c154b9cb071d4667cdf38aae",
+  "branch": "codex/archive-legacy-env",
+  "reviewedProductionFilesMatch": true,
+  "workingSourceManifestFilesUnchanged": 679,
+  "canonicalConfigurationAndCredentialHashesUnchanged": true,
+  "githubPushNotice": {
+    "scope": "default branch dependency notification, not evaluated by this repair",
+    "critical": 2,
+    "high": 42,
+    "moderate": 67,
+    "low": 11
+  }
+}

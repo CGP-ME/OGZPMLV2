@@ -1,0 +1,67 @@
+{
+  "capturedAt": "2026-12-21T09:26:57.316569+00:00",
+  "head": "7857f43110603a16c154b9cb071d4667cdf38aae",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3002739,
+      "status": "online",
+      "startedAtMs": 1797143181477,
+      "restartCount": 0,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3002740,
+      "status": "online",
+      "startedAtMs": 1797143181487,
+      "restartCount": 0,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3002741,
+      "status": "online",
+      "startedAtMs": 1797143181507,
+      "restartCount": 0,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 882994,
+      "status": "online",
+      "startedAtMs": 1797845031349,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceCount": 679,
+  "sourceManifestSha256": "aa345a26d655d095b6db96c6d45d0ece7a2a8889ae12e0ec02da09b01035a9d3",
+  "configHashes": {
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "config/internals.json": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c"
+  },
+  "credentialFileSha256": "4e20778eebb023e7256bfc959d9fa11f0c0a56e99a534207db80e7d1e55a01ec",
+  "stateSha256": "b7615d70d6764651c3a39de6805a3cf926512fa26284ee0258b11fb3891f0969",
+  "transitionSha256": "64f32a9e77818d608631ffdfa30911e577baa922ee8be4c1a076c71a9d7dfc05",
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "remainingQuantity": 0.0024678329170717537
+    }
+  ],
+  "closedPositions": 2206,
+  "pauseReason": null,
+  "symbolHaltCount": 2,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  }
+}

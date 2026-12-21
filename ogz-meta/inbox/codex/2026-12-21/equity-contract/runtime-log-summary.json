@@ -1,0 +1,139 @@
+{
+  "capturedAt": "2026-12-21T09:27:29.711020+00:00",
+  "processes": {
+    "ogz-supervisor": {
+      "pm_out_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      },
+      "pm_err_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      }
+    },
+    "ogz-websocket": {
+      "pm_out_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      },
+      "pm_err_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      }
+    },
+    "ogz-stripe": {
+      "pm_out_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      },
+      "pm_err_log_path": {
+        "bytes": 0,
+        "lines": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 0,
+          "READY": 0
+        }
+      }
+    },
+    "ogz-prime-v2": {
+      "pm_out_log_path": {
+        "bytes": 290045,
+        "lines": 1939,
+        "sha256": "4e16c9f2fe8c29aff9c79b394e47e3a444dd4a2b2aeb40de042b3a638f0bc090",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 1,
+          "READY": 5
+        }
+      },
+      "pm_err_log_path": {
+        "bytes": 230,
+        "lines": 2,
+        "sha256": "94fe6516363b331831fb7b95c14857e815f6014c2283e1fdc966d8b4d8668fea",
+        "matches": {
+          "uncaught": 0,
+          "unhandled": 0,
+          "TypeError": 0,
+          "ReferenceError": 0,
+          "equity_symbol_price_unavailable": 0,
+          "STARTUP": 1,
+          "READY": 0
+        }
+      }
+    }
+  },
+  "classification": {
+    "botStderr": [
+      "WebSocket close from the authorized process restart",
+      "Temporary SessionRouter startup entry refusal while reconnecting/reconciling"
+    ],
+    "startupRefusalClearedBy": "Observed TARGET_ACTIVATED, freezeNewEntries=false and STARTUP entries enabled",
+    "stdoutErrorSubstring": "ErrorHandler initialization, not an exception"
+  },
+  "disk": {
+    "freeGiB": 134.26,
+    "usedPercentOfTotal": 54.73,
+    "dfUsePercent": 58,
+    "availableBytes": 144158064640
+  }
+}

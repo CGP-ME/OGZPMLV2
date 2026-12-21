@@ -886,8 +886,13 @@ separate from proving these mechanisms.
   save/reload, recovery, priced exits and real panel handler/render assignments.
   Exact base/candidate runner replays complete 40 positions with unchanged
   compared economics. Independent Astra execution review found no newly introduced
-  blocking defect in this bounded repair. Paper activation remains pending source
-  delivery; independent execution is not claimed as perfectly blind review.
+  blocking defect in this bounded repair; independent execution is not claimed
+  as perfectly blind review. [Paper activation](../../2026-12-21/equity-contract/RUNTIME.md)
+  loaded delivery 7857f431: six live account snapshots reconciled from position
+  quantities/prices, and 497 account-bearing price packets agreed between their
+  top-level/nested fields. Canonical launch environments, saved position custody
+  and existing halt records were preserved. No natural missing-price fault or
+  new fill occurred in that window; fault behavior remains isolated execution proof.
 - **Limits:** Recording DOM/socket is not real-browser proof. Own-symbol price
   presence is not temporal validity: the future-mark producer defect remains open.
   No new sizing or calibration value was selected; existing settings are preserved.
