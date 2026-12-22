@@ -1,0 +1,2303 @@
+{
+  "reviewedAt": "2026-12-22T04:54:48.040935+00:00",
+  "base": "aa860f4988f8dcd9367f07ca153193268e5ab5f6",
+  "candidate": "6dcf3f4ec1f002a6cf8f51ef5ff744bb063371fd",
+  "disposition": "no_remaining_reproduced_blocker_within_executed_price_timestamp_lifecycle",
+  "findings": [
+    {
+      "id": "native_warm_health_recovery",
+      "v1": "reproduced_blocker",
+      "v2": "correction_verified_exact_and_working",
+      "syntheticPaperLossDollars": 1.809
+    },
+    {
+      "id": "future_mark_admission",
+      "base": "reproduced_price_pin_and_sizing_difference",
+      "candidate": "correction_verified"
+    },
+    {
+      "id": "reset_timestamp_pair",
+      "base": "reproduced_stale_watermark_after_reset",
+      "candidate": "correction_verified_state_and_replay"
+    },
+    {
+      "id": "old_saved_mark_age",
+      "classification": "observed_existing_behavior",
+      "disposition": "no_age_policy_added_by_this_candidate"
+    },
+    {
+      "id": "quarantine_action_flags",
+      "classification": "observed_existing_receipt_limit",
+      "disposition": "trace_reports_action_required_but_stored_halt_retains_initial_false_flags"
+    }
+  ],
+  "state": {
+    "state-base-01": {
+      "entry-long-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900010,
+          "source": "state_last_price"
+        },
+        "equity": 19999.335,
+        "available": 19569.17,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-long-future": {
+        "accepted": true,
+        "correction": false,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 500,
+          "eventTimeMs": 1797614101010,
+          "source": "state_last_price"
+        },
+        "equity": 20398.33,
+        "available": 19958.160000000003,
+        "entrySuccess": true,
+        "entryQuantity": 34
+      },
+      "entry-short-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797617102030,
+          "source": "state_last_price"
+        },
+        "equity": 19997.335,
+        "available": 19567.5,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-short-future": {
+        "accepted": true,
+        "correction": false,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 50,
+          "eventTimeMs": 1797621303030,
+          "source": "state_last_price"
+        },
+        "equity": 20048.335,
+        "available": 19618.5,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "admission-sequence": {
+        "events": [
+          {
+            "name": "at-clock",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "older",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "equal-revision",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "future",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 500,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "unavailable",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 500,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "invalid-clock",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 300,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "current-correction",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 102,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "other-symbol",
+            "symbol": "MSFT",
+            "accepted": true,
+            "observation": {
+              "symbol": "MSFT",
+              "price": 50,
+              "eventTimeMs": 1797624303040,
+              "source": "state_last_price"
+            }
+          }
+        ]
+      },
+      "reset-historical-clock": {
+        "afterReset": {
+          "symbol": "AAPL",
+          "price": null,
+          "eventTimeMs": 1797627904040,
+          "source": "state_last_price"
+        },
+        "accepted": false,
+        "after": {
+          "symbol": "AAPL",
+          "price": null,
+          "eventTimeMs": 1797627904040,
+          "source": "state_last_price"
+        }
+      },
+      "restore-current": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797631504040,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797631504040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797631504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-future": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 500,
+            "eventTimeMs": 1797635704040,
+            "source": "state_last_price"
+          },
+          "equity": 20399.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 500,
+        "savedTime": 1797635704040,
+        "correction": false,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 500,
+          "eventTimeMs": 1797635704040,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20399.25
+      },
+      "restore-missing": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797638704041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-zero": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 0,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 0,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797642304041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-invalid": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": "bad",
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797645904041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-stale": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797563104040,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797563104040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797649504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      }
+    },
+    "state-candidate-02": {
+      "entry-long-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900010,
+          "source": "state_last_price"
+        },
+        "equity": 19999.335,
+        "available": 19569.17,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-long-future": {
+        "accepted": false,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797613501020,
+          "source": "state_last_price"
+        },
+        "equity": 19999.335,
+        "available": 19569.17,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-short-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797617102030,
+          "source": "state_last_price"
+        },
+        "equity": 19997.335,
+        "available": 19567.5,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-short-future": {
+        "accepted": false,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797620703040,
+          "source": "state_last_price"
+        },
+        "equity": 19997.335,
+        "available": 19567.5,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "admission-sequence": {
+        "events": [
+          {
+            "name": "at-clock",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "older",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "equal-revision",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "future",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "unavailable",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "invalid-clock",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "current-correction",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 102,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "other-symbol",
+            "symbol": "MSFT",
+            "accepted": true,
+            "observation": {
+              "symbol": "MSFT",
+              "price": 50,
+              "eventTimeMs": 1797624303040,
+              "source": "state_last_price"
+            }
+          }
+        ]
+      },
+      "reset-historical-clock": {
+        "afterReset": {
+          "symbol": "AAPL",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "accepted": true,
+        "after": {
+          "symbol": "AAPL",
+          "price": 95,
+          "eventTimeMs": 1797541504040,
+          "source": "state_last_price"
+        }
+      },
+      "restore-current": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797631504040,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797631504040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797631504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-future": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797635104041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-missing": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797638704041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-zero": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797642304041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-invalid": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797645904041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      },
+      "restore-stale": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797563104040,
+            "source": "state_last_price"
+          },
+          "equity": 20000.25,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797563104040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797649504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20001.25
+      }
+    },
+    "state-working-01": {
+      "entry-long-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797609900010,
+          "source": "state_last_price"
+        },
+        "equity": 20000.835,
+        "available": 19570.67,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-long-future": {
+        "accepted": false,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797613501020,
+          "source": "state_last_price"
+        },
+        "equity": 20000.835,
+        "available": 19570.67,
+        "entrySuccess": true,
+        "entryQuantity": 33
+      },
+      "entry-short-ordinary": {
+        "accepted": true,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797617102030,
+          "source": "state_last_price"
+        },
+        "equity": 19998.83,
+        "available": 19559,
+        "entrySuccess": true,
+        "entryQuantity": 34
+      },
+      "entry-short-future": {
+        "accepted": false,
+        "correction": true,
+        "observation": {
+          "symbol": "AAPL",
+          "price": 101,
+          "eventTimeMs": 1797620703040,
+          "source": "state_last_price"
+        },
+        "equity": 19998.83,
+        "available": 19559,
+        "entrySuccess": true,
+        "entryQuantity": 34
+      },
+      "admission-sequence": {
+        "events": [
+          {
+            "name": "at-clock",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "older",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 100,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "equal-revision",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "future",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "unavailable",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "invalid-clock",
+            "symbol": "AAPL",
+            "accepted": false,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 101,
+              "eventTimeMs": 1797624304040,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "current-correction",
+            "symbol": "AAPL",
+            "accepted": true,
+            "observation": {
+              "symbol": "AAPL",
+              "price": 102,
+              "eventTimeMs": 1797624304041,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "name": "other-symbol",
+            "symbol": "MSFT",
+            "accepted": true,
+            "observation": {
+              "symbol": "MSFT",
+              "price": 50,
+              "eventTimeMs": 1797624303040,
+              "source": "state_last_price"
+            }
+          }
+        ]
+      },
+      "reset-historical-clock": {
+        "afterReset": {
+          "symbol": "AAPL",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "accepted": true,
+        "after": {
+          "symbol": "AAPL",
+          "price": 95,
+          "eventTimeMs": 1797541504040,
+          "source": "state_last_price"
+        }
+      },
+      "restore-current": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797631504040,
+            "source": "state_last_price"
+          },
+          "equity": 20001,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797631504040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797631504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      },
+      "restore-future": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797635104041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      },
+      "restore-missing": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797638704041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      },
+      "restore-zero": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797642304041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      },
+      "restore-invalid": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price"
+          },
+          "equity": null,
+          "integrity": {
+            "status": "untrusted",
+            "code": "equity_symbol_price_unavailable",
+            "reason": "Open positions require their own observed symbol prices",
+            "missingPriceSymbols": [
+              "AAPL"
+            ],
+            "excludedTrades": [],
+            "issues": []
+          },
+          "trades": 1
+        },
+        "savedPrice": null,
+        "savedTime": null,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797645904041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      },
+      "restore-stale": {
+        "afterLoad": {
+          "observation": {
+            "symbol": "AAPL",
+            "price": 101,
+            "eventTimeMs": 1797563104040,
+            "source": "state_last_price"
+          },
+          "equity": 20001,
+          "integrity": {
+            "status": "trusted",
+            "excludedTrades": []
+          },
+          "trades": 1
+        },
+        "savedPrice": 101,
+        "savedTime": 1797563104040,
+        "correction": true,
+        "recovered": {
+          "symbol": "AAPL",
+          "price": 102,
+          "eventTimeMs": 1797649504041,
+          "source": "state_last_price"
+        },
+        "recoveredEquity": 20002
+      }
+    }
+  },
+  "warmRecovery": {
+    "warm-v1-candidate-05": {
+      "haltAfterFault": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000",
+        "haltedAt": 1797951902000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951902000_qg62jb",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "haltAfterWatchdog": null,
+      "entry": {
+        "success": true,
+        "reason": null,
+        "traceId": "trace_1797951902000_eexbsl",
+        "signalId": "trace_1797951902000_eexbsl:signal",
+        "decisionId": "dec_1797951902000_ouugdn",
+        "symbol": "TSLA",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "orderId": "SIM_1797951902000_8pwrfk",
+        "executionPriceEvidence": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1797951901000,
+          "source": "state_last_price",
+          "ageMs": 1000,
+          "maxAgeMs": 120000,
+          "evaluatedAtMs": 1797951902000,
+          "reason": null,
+          "current": true
+        },
+        "brokerOrderId": "SIM_1797951902000_8pwrfk",
+        "webhookOrderIdMissing": false,
+        "webhookAcceptedWithoutOrderId": false,
+        "brokerFillConfirmed": false,
+        "brokerFillStatus": null,
+        "brokerFlatVerified": false,
+        "orderAccepted": true,
+        "stateMutationSucceeded": true,
+        "price": 103.05149999999999,
+        "amount": 309.1545,
+        "orderQuantity": 3,
+        "quantityUnit": "shares",
+        "stockShareRangeFillViolation": null
+      },
+      "finalTrades": [],
+      "closed": [
+        {
+          "tradeId": "SIM_1797951902000_8pwrfk",
+          "symbol": "TSLA",
+          "outcomeStatus": "complete",
+          "pnl": -1.808999999999969,
+          "pnlPercent": -0.5851443210433518,
+          "rawPnlDollars": -0.3089999999999691,
+          "netPnlDollars": -1.808999999999969,
+          "rawPnlPercent": -0.09995002498749625,
+          "netPnlPercent": -0.5851443210433518,
+          "entryFeeDollars": 0.75,
+          "exitFeeDollars": 0.75,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 103.05149999999999,
+          "exitPrice": 102.94850000000001,
+          "strategy": "TimeSeriesMomentum",
+          "holdMs": 0,
+          "closedAt": 1797951902000,
+          "exitReason": "unmapped:native_feed_unavailable",
+          "fillId": "SIM_1797951902000_9rn2pp:exit:SIM_1797951902000_8pwrfk:dec_1797951902000_lms3at:3",
+          "brokerOrderId": "SIM_1797951902000_9rn2pp",
+          "intentId": "exit:SIM_1797951902000_8pwrfk:dec_1797951902000_lms3at",
+          "sourceEventId": "dec_1797951902000_lms3at",
+          "lifecycleState": "full_fill",
+          "executionMode": "paper",
+          "simulated": true
+        }
+      ],
+      "nativeHealthChanged": {}
+    },
+    "warm-v2-candidate-01": {
+      "haltAfterFault": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000",
+        "haltedAt": 1797951902000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951902000_5tc7wi",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "haltAfterWatchdog": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000",
+        "haltedAt": 1797951902000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951902000_5tc7wi",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "entry": {
+        "success": false,
+        "reason": "native_feed_unavailable",
+        "traceId": "trace_1797951902000_erwkn5",
+        "signalId": "trace_1797951902000_erwkn5:signal",
+        "decisionId": "dec_1797951902000_0djzyo",
+        "symbol": "TSLA",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "detail": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000"
+      },
+      "finalTrades": [],
+      "closed": [],
+      "nativeHealthChanged": {
+        "15m": {
+          "before": {
+            "eventTimeMs": 1797951901000,
+            "candleStartTimeMs": 1797951600000,
+            "candle": {
+              "t": 1797951600000,
+              "o": 100,
+              "h": 104,
+              "l": 99,
+              "c": 103,
+              "v": 1000
+            },
+            "receivedAt": 1797951901000,
+            "source": "review_native_observation",
+            "brokerId": "alpaca",
+            "accountId": "independent-price-time-account",
+            "sessionRouterEpoch": 7
+          },
+          "after": null
+        }
+      }
+    },
+    "warm-v2-working-01": {
+      "haltAfterFault": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000",
+        "haltedAt": 1797951902000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951902000_zgeus0",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "haltAfterWatchdog": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000",
+        "haltedAt": 1797951902000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951902000_zgeus0",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "entry": {
+        "success": false,
+        "reason": "native_feed_unavailable",
+        "traceId": "trace_1797951902000_pugpf0",
+        "signalId": "trace_1797951902000_pugpf0:signal",
+        "decisionId": "dec_1797951902000_uc1g4f",
+        "symbol": "TSLA",
+        "action": "BUY",
+        "positionEffect": "open_long",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m",
+        "executionRoute": "simulated",
+        "executionVenue": "alpaca",
+        "marketDataBrokerId": "alpaca",
+        "detail": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952502000 observedAtMs=1797951902000"
+      },
+      "finalTrades": [],
+      "closed": [],
+      "nativeHealthChanged": {
+        "15m": {
+          "before": {
+            "eventTimeMs": 1797951901000,
+            "candleStartTimeMs": 1797951600000,
+            "candle": {
+              "t": 1797951600000,
+              "o": 100,
+              "h": 104,
+              "l": 99,
+              "c": 103,
+              "v": 1000
+            },
+            "receivedAt": 1797951901000,
+            "source": "review_native_observation",
+            "brokerId": "alpaca",
+            "accountId": "independent-price-time-account",
+            "sessionRouterEpoch": 7
+          },
+          "after": null
+        }
+      }
+    }
+  },
+  "restRecovery": {
+    "rest-boot-completed-vs-forming": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": 102,
+        "eventTimeMs": 1797951900000,
+        "source": "state_last_price"
+      },
+      "result": {
+        "status": "ready",
+        "recovered": [],
+        "recoveryPending": []
+      }
+    },
+    "rest-boot-forming-only": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": null,
+        "eventTimeMs": null,
+        "source": "state_last_price"
+      },
+      "result": {
+        "status": "ready",
+        "recovered": [],
+        "recoveryPending": []
+      }
+    },
+    "rest-delayed-response": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": 102,
+        "eventTimeMs": 1797951900000,
+        "source": "state_last_price"
+      },
+      "result": {
+        "status": "history_restored",
+        "streamRecovered": false,
+        "latestCompletedTime": 1797951900000
+      }
+    },
+    "native-invalid-without-current-mark": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": null,
+        "eventTimeMs": null,
+        "source": "state_last_price"
+      },
+      "halt": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952621000 observedAtMs=1797952021000",
+        "haltedAt": 1797952021000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797952021000_7dmaup",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "tradesCount": 1,
+      "traceFields": [
+        {
+          "brokerId": "alpaca",
+          "accountId": "independent-price-time-account",
+          "accountIdSource": "config",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "sessionRouterEpoch": 7,
+          "sessionRouterTransitionId": "review-epoch-7",
+          "traceId": "native_feed_unavailable_1797952021000_7dmaup",
+          "source": "native_feed_watchdog",
+          "code": "native_feed_unavailable",
+          "symbol": "TSLA",
+          "status": "invalid_timestamp",
+          "reason": "invalid price observation time: eventTimeMs=1797952621000 observedAtMs=1797952021000",
+          "entryBlockScope": "symbol",
+          "operatorActionRequired": true,
+          "manualReconciliationRequired": true,
+          "closedTrades": [],
+          "closeFailures": [
+            {
+              "closed": false,
+              "orderId": "native-review-1",
+              "symbol": "TSLA",
+              "reason": "current_exit_price_unavailable",
+              "executionAttempted": false,
+              "currentPriceRequired": true,
+              "exitPriceEvidence": {
+                "symbol": "TSLA",
+                "price": null,
+                "eventTimeMs": null,
+                "source": "state_last_price",
+                "ageMs": 1797952021000,
+                "current": false
+              }
+            }
+          ],
+          "haltPersistenceSucceeded": true,
+          "haltError": null,
+          "symbolHalted": true,
+          "haltCode": "native_feed_unavailable",
+          "exitPriceEvidence": {
+            "symbol": "TSLA",
+            "price": null,
+            "eventTimeMs": null,
+            "source": "state_last_price",
+            "ageMs": 1797952021000,
+            "current": false
+          },
+          "remainingTradeIds": [
+            "native-review-1"
+          ]
+        }
+      ]
+    },
+    "recovery-rest-before-native": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": 102,
+        "eventTimeMs": 1797952020000,
+        "source": "state_last_price"
+      },
+      "halt": {
+        "reason": "Candle data unavailable for TSLA @ 15m: history_restored_position_reconciliation_pending",
+        "haltedAt": 1797952021000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797952021000_ya62zm",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "tradesCount": 0,
+      "result": {
+        "status": "degraded",
+        "recovered": [],
+        "recoveryPending": [
+          {
+            "brokerId": "alpaca",
+            "accountId": "independent-price-time-account",
+            "accountIdSource": "config",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "15m",
+            "symbol": "TSLA",
+            "code": "native_feed_unavailable",
+            "source": "candle_data_recovery",
+            "status": "pending",
+            "frames": [
+              "15m",
+              "1m",
+              "5m",
+              "30m",
+              "1h",
+              "4h",
+              "1d"
+            ],
+            "flatten": {
+              "brokerId": "alpaca",
+              "accountId": "independent-price-time-account",
+              "accountIdSource": "config",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "traceId": "native_feed_unavailable_1797952021000_ya62zm",
+              "source": "native_feed_watchdog",
+              "code": "native_feed_unavailable",
+              "symbol": "TSLA",
+              "status": "reconciling",
+              "reason": "history_restored_position_reconciliation_pending",
+              "entryBlockScope": "symbol",
+              "operatorActionRequired": false,
+              "manualReconciliationRequired": false,
+              "closedTrades": [
+                {
+                  "closed": true,
+                  "tradeId": "native-review-1",
+                  "symbol": "TSLA",
+                  "action": "SELL",
+                  "referencePrice": 102,
+                  "exitPriceEvidence": {
+                    "symbol": "TSLA",
+                    "price": 102,
+                    "eventTimeMs": 1797952020000,
+                    "source": "state_last_price",
+                    "ageMs": 1000,
+                    "current": true
+                  },
+                  "executionResult": {
+                    "success": true,
+                    "reason": null,
+                    "traceId": "trace_1797952021000_x70xww",
+                    "signalId": "trace_1797952021000_x70xww:signal",
+                    "decisionId": "dec_1797952021000_94slz4",
+                    "symbol": "TSLA",
+                    "action": "SELL",
+                    "positionEffect": "close_long",
+                    "brokerId": "alpaca",
+                    "accountId": "independent-price-time-account",
+                    "assetClass": "stocks",
+                    "executionMode": "paper",
+                    "timeframe": "15m",
+                    "executionRoute": "simulated",
+                    "executionVenue": "alpaca",
+                    "marketDataBrokerId": "alpaca",
+                    "orderId": "SIM_1797952021000_tjr2qr",
+                    "executionPriceEvidence": {
+                      "symbol": "TSLA",
+                      "price": 102,
+                      "eventTimeMs": 1797952020000,
+                      "source": "state_last_price",
+                      "ageMs": 1000,
+                      "current": true,
+                      "maxAgeMs": 120000,
+                      "evaluatedAtMs": 1797952021000,
+                      "reason": null
+                    },
+                    "brokerOrderId": "SIM_1797952021000_tjr2qr",
+                    "webhookOrderIdMissing": false,
+                    "webhookAcceptedWithoutOrderId": false,
+                    "brokerFillConfirmed": false,
+                    "brokerFillStatus": null,
+                    "brokerFlatVerified": false,
+                    "orderAccepted": true,
+                    "stateMutationSucceeded": true,
+                    "price": 101.94900000000001,
+                    "amount": 100,
+                    "orderQuantity": 1,
+                    "quantityUnit": "shares",
+                    "stockShareRangeFillViolation": null
+                  }
+                }
+              ],
+              "closeFailures": [],
+              "haltPersistenceSucceeded": true,
+              "haltError": null,
+              "symbolHalted": true,
+              "haltCode": "native_feed_unavailable",
+              "exitPriceEvidence": {
+                "symbol": "TSLA",
+                "price": 102,
+                "eventTimeMs": 1797952020000,
+                "source": "state_last_price",
+                "ageMs": 1000,
+                "current": true
+              },
+              "remainingTradeIds": []
+            },
+            "reason": "native_feed_still_unavailable"
+          }
+        ]
+      }
+    },
+    "recovery-after-native": {
+      "mark": {
+        "symbol": "TSLA",
+        "price": 103,
+        "eventTimeMs": 1797952021000,
+        "source": "state_last_price"
+      },
+      "halt": null,
+      "tradesCount": 0,
+      "closedCount": 1,
+      "result": {
+        "status": "ready",
+        "recovered": [
+          {
+            "brokerId": "alpaca",
+            "accountId": "independent-price-time-account",
+            "accountIdSource": "config",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "15m",
+            "symbol": "TSLA",
+            "code": "native_feed_unavailable",
+            "source": "candle_data_recovery",
+            "status": "recovered",
+            "frames": [
+              "15m",
+              "1m",
+              "5m",
+              "30m",
+              "1h",
+              "4h",
+              "1d"
+            ],
+            "reconciliation": {
+              "brokerId": "alpaca",
+              "accountId": "independent-price-time-account",
+              "observedAt": 1797952021000,
+              "openOrderIds": [],
+              "brokerPositions": [],
+              "localTradeIds": [],
+              "executionMode": "paper"
+            },
+            "reason": "history_and_symbol_reconciled",
+            "causeTraceId": "native_feed_unavailable_1797952021000_ya62zm",
+            "haltCleared": true,
+            "symbolStillHalted": false
+          }
+        ],
+        "recoveryPending": []
+      }
+    }
+  },
+  "nativeLifecycle": {
+    "setup": {
+      "name": "setup",
+      "symbol": "TSLA",
+      "tf": "15m",
+      "observationFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "scope": {
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "accountIdSource": "config",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "timeframe": "15m"
+      },
+      "source": "candidate"
+    },
+    "invalid-native-long": {
+      "name": "invalid-native-long",
+      "mark": {
+        "symbol": "TSLA",
+        "price": 100,
+        "eventTimeMs": 1797951901000,
+        "source": "state_last_price"
+      },
+      "halt": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952501000 observedAtMs=1797951901000",
+        "haltedAt": 1797951901000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951901000_t7koa6",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "trades": [],
+      "closed": [
+        {
+          "tradeId": "native-review-1",
+          "symbol": "TSLA",
+          "outcomeStatus": "complete",
+          "pnl": -1.5499999999999972,
+          "pnlPercent": -1.5499999999999972,
+          "rawPnlDollars": -0.04999999999999716,
+          "netPnlDollars": -1.5499999999999972,
+          "rawPnlPercent": -0.04999999999999716,
+          "netPnlPercent": -1.5499999999999972,
+          "entryFeeDollars": 0.75,
+          "exitFeeDollars": 0.75,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 100,
+          "exitPrice": 99.95,
+          "strategy": "TimeSeriesMomentum",
+          "holdMs": 0,
+          "closedAt": 1797951901000,
+          "exitReason": "unmapped:native_feed_unavailable",
+          "fillId": "SIM_1797951901000_de063h:exit:native-review-1:dec_1797951901000_w6qjeo:1",
+          "brokerOrderId": "SIM_1797951901000_de063h",
+          "intentId": "exit:native-review-1:dec_1797951901000_w6qjeo",
+          "sourceEventId": "dec_1797951901000_w6qjeo",
+          "lifecycleState": "full_fill",
+          "executionMode": "paper",
+          "simulated": true
+        }
+      ],
+      "cycles": 0,
+      "candlesBefore": 0,
+      "candlesAfter": 0
+    },
+    "invalid-native-short": {
+      "name": "invalid-native-short",
+      "mark": {
+        "symbol": "TSLA",
+        "price": 100,
+        "eventTimeMs": 1797951901000,
+        "source": "state_last_price"
+      },
+      "halt": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=1797952501000 observedAtMs=1797951901000",
+        "haltedAt": 1797951901000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951901000_2i7qnr",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      },
+      "trades": [],
+      "closed": [
+        {
+          "tradeId": "native-review-2",
+          "symbol": "TSLA",
+          "outcomeStatus": "complete",
+          "pnl": -1.5499999999999972,
+          "pnlPercent": -1.5499999999999972,
+          "rawPnlDollars": -0.04999999999999716,
+          "netPnlDollars": -1.5499999999999972,
+          "rawPnlPercent": -0.04999999999999716,
+          "netPnlPercent": -1.5499999999999972,
+          "entryFeeDollars": 0.75,
+          "exitFeeDollars": 0.75,
+          "direction": "short",
+          "positionEffect": "close_short",
+          "entryPrice": 100,
+          "exitPrice": 100.05,
+          "strategy": "TimeSeriesMomentum",
+          "holdMs": 0,
+          "closedAt": 1797951901000,
+          "exitReason": "unmapped:native_feed_unavailable",
+          "fillId": "SIM_1797951901000_x6as0z:exit:native-review-2:dec_1797951901000_c7e1l5:1",
+          "brokerOrderId": "SIM_1797951901000_x6as0z",
+          "intentId": "exit:native-review-2:dec_1797951901000_c7e1l5",
+          "sourceEventId": "dec_1797951901000_c7e1l5",
+          "lifecycleState": "full_fill",
+          "executionMode": "paper",
+          "simulated": true
+        }
+      ],
+      "cycles": 0,
+      "candlesBefore": 0,
+      "candlesAfter": 0
+    },
+    "missing-native-time": {
+      "name": "missing-native-time",
+      "mark": {
+        "symbol": "TSLA",
+        "price": 100,
+        "eventTimeMs": 1797951901000,
+        "source": "state_last_price"
+      },
+      "halt": {
+        "reason": "Candle data unavailable for TSLA @ 15m: invalid price observation time: eventTimeMs=null observedAtMs=1797951901000",
+        "haltedAt": 1797951901000,
+        "code": "native_feed_unavailable",
+        "source": "native_feed_watchdog",
+        "timeframe": "15m",
+        "traceId": "native_feed_unavailable_1797951901000_vc20aw",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "entryBlockScope": "symbol",
+        "operatorActionRequired": false,
+        "manualReconciliationRequired": false,
+        "expiresAt": null
+      }
+    },
+    "ordinary-forming-native": {
+      "name": "ordinary-forming-native",
+      "mark": {
+        "symbol": "TSLA",
+        "price": 101,
+        "eventTimeMs": 1797951902000,
+        "source": "state_last_price"
+      },
+      "halt": null,
+      "candle": {
+        "o": 100,
+        "h": 102,
+        "l": 99,
+        "c": 101,
+        "v": 1000,
+        "t": 1797951600000,
+        "etime": 1797952500000,
+        "timeframe": "15m",
+        "symbol": "TSLA",
+        "symbolSource": "payload",
+        "timeframeSource": "payload",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "accountIdSource": "config",
+        "assetClass": "stocks",
+        "executionMode": "paper",
+        "historyOrigin": "broker_native",
+        "historyObservedAt": 1797951902000,
+        "historyComplete": false,
+        "traceId": "candle_1797951902000_5imcrv",
+        "scopeKey": "paper:alpaca:independent-price-time-account:stocks:TSLA:15m",
+        "scopeKeyVersion": 2,
+        "historyOnly": false
+      },
+      "native": {
+        "eventTimeMs": 1797951902000,
+        "candleStartTimeMs": 1797951600000,
+        "candle": {
+          "t": 1797951600000,
+          "o": 100,
+          "h": 102,
+          "l": 99,
+          "c": 101,
+          "v": 1000
+        },
+        "receivedAt": 1797951902000,
+        "source": "review_native_observation",
+        "brokerId": "alpaca",
+        "accountId": "independent-price-time-account",
+        "sessionRouterEpoch": 7
+      }
+    },
+    "superseded-invalid-native": {
+      "name": "superseded-invalid-native",
+      "mark": {
+        "symbol": "TSLA",
+        "price": 100,
+        "eventTimeMs": 1797951902000,
+        "source": "state_last_price"
+      },
+      "halt": null
+    }
+  },
+  "replay": {
+    "replay-base-01": {
+      "future-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1799074860000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 101,
+              "eventTimeMs": 1799074860000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1799074920000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 102,
+              "eventTimeMs": 1799074920000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1799074980000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 103,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1799074980000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0
+        ]
+      },
+      "reset-past-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": 1799074980000,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1797865260000
+            ],
+            "accepted": false,
+            "observation": {
+              "symbol": "TSLA",
+              "price": null,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1797865320000
+            ],
+            "accepted": false,
+            "observation": {
+              "symbol": "TSLA",
+              "price": null,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1797865380000
+            ],
+            "accepted": false,
+            "observation": {
+              "symbol": "TSLA",
+              "price": null,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": 1799074980000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0,
+          0
+        ]
+      }
+    },
+    "replay-v2-candidate-05": {
+      "future-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1799074860000,
+              1799074860000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 101,
+              "eventTimeMs": 1799074860000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1799074920000,
+              1799074920000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 102,
+              "eventTimeMs": 1799074920000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1799074980000,
+              1799074980000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 103,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1799074980000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0
+        ]
+      },
+      "reset-past-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1797865260000,
+              1797865260000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 101,
+              "eventTimeMs": 1797865260000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1797865320000,
+              1797865320000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 102,
+              "eventTimeMs": 1797865320000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1797865380000,
+              1797865380000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 103,
+              "eventTimeMs": 1797865380000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1797865380000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0,
+          0
+        ]
+      }
+    },
+    "replay-v2-working-03": {
+      "future-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1799074860000,
+              1799074860000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 101,
+              "eventTimeMs": 1799074860000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1799074920000,
+              1799074920000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 102,
+              "eventTimeMs": 1799074920000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1799074980000,
+              1799074980000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 103,
+              "eventTimeMs": 1799074980000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1799074980000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0
+        ]
+      },
+      "reset-past-replay": {
+        "outcome": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "candlesAttempted": 3,
+          "candlesAccepted": 3,
+          "candlesRejected": 0,
+          "inputErrors": 0,
+          "expectedCandles": 3
+        },
+        "resetObservation": {
+          "symbol": "TSLA",
+          "price": null,
+          "eventTimeMs": null,
+          "source": "state_last_price"
+        },
+        "batches": [
+          {
+            "args": [
+              "TSLA",
+              101,
+              1797865260000,
+              1797865260000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 101,
+              "eventTimeMs": 1797865260000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              102,
+              1797865320000,
+              1797865320000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 102,
+              "eventTimeMs": 1797865320000,
+              "source": "state_last_price"
+            }
+          },
+          {
+            "args": [
+              "TSLA",
+              103,
+              1797865380000,
+              1797865380000
+            ],
+            "accepted": true,
+            "observation": {
+              "symbol": "TSLA",
+              "price": 103,
+              "eventTimeMs": 1797865380000,
+              "source": "state_last_price"
+            }
+          }
+        ],
+        "mark": {
+          "symbol": "TSLA",
+          "price": 103,
+          "eventTimeMs": 1797865380000,
+          "source": "state_last_price"
+        },
+        "shutdownRequests": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "limits": [
+    "Synthetic isolated paper evidence; no runtime incident or broker execution proof",
+    "External native parser and network delivery source-inspected only",
+    "Synthetic selected entry intent; no naturally generated entry signal claim",
+    "No PM2 activation, customer dashboard, long-run strategy, clock synchronization or broad concurrency proof",
+    "Exact eligible source snapshot verified; dependencies provided by mandatory launcher"
+  ]
+}

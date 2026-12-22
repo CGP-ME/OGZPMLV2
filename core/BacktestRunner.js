@@ -488,7 +488,7 @@ class BacktestRunner {
             if (isWarmup) stream.warmupCandles++;
             else stream.evaluationCandles++;
             lastAcceptedCandle = candle; stream.lastAccepted = candle;
-            stateManager.updateLastPrice(stream.symbol, candle.c, batchTime);
+            stateManager.updateLastPrice(stream.symbol, candle.c, batchTime, batchTime);
             symbolMarks.set(stream.symbol, { price: candle.c, eventTimeMs: batchTime,
               timeframe: stream.timeframe, candleStartMs: candle.t });
           }

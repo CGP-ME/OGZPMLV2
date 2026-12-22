@@ -928,11 +928,12 @@ class OGZPrimeV14Bot {
         const evaluationFrame = this.evaluationTimeframes.includes(tf);
         // The price's observation time is distinct from its candle's scheduled end.
         const markEventTimeMs = ohlcTimestampMs(eventData.priceTimestamp);
+        const markObservedAtMs = Date.now();
         const markPrice = typeof ohlcData[5] === 'string' ? Number(ohlcData[5]) : ohlcData[5];
         const canUpdateLastPrice = Boolean(stateManager && stateManager.updateLastPrice);
         let markUpdated = false;
         if (canUpdateLastPrice) {
-          markUpdated = stateManager.updateLastPrice(sym, markPrice, markEventTimeMs);
+          markUpdated = stateManager.updateLastPrice(sym, markPrice, markEventTimeMs, markObservedAtMs);
         }
         emitTrace(this, 'LAST_PRICE_INFLUENCE', {
           ...scopeEnvelope,
@@ -943,6 +944,7 @@ class OGZPrimeV14Bot {
           activeTimeframe: activeTf,
           close: markPrice,
           eventTime: markEventTimeMs,
+          observedAtMs: markObservedAtMs,
           candleEndTime: ohlcTimestampMs(ohlcData[1]),
           markUpdated,
           markAttempted: canUpdateLastPrice,
@@ -951,6 +953,30 @@ class OGZPrimeV14Bot {
             ? (markUpdated ? 'mark_updated' : 'mark_rejected')
             : 'mark_unavailable',
         });
+        if (!Number.isFinite(markEventTimeMs) || markEventTimeMs <= 0 || markEventTimeMs > markObservedAtMs) {
+          // This frame's earlier health cannot prove recovery from a later fault.
+          // Only valid native ingress may establish the watermark again.
+          const invalidNativeContext = this.getSymbolTimeframeContext(sym, tf);
+          if (invalidNativeContext) invalidNativeContext.lastNativeData = null;
+          // A bad external observation cannot enter candle analysis. Reuse the
+          // existing symbol flatten/reconciliation owner, including its recovery.
+          const operation = `native_price_time:${sym}`;
+          if (![...this._runtimeOperations.values()].includes(operation)) {
+            const epoch = eventData.sessionRouterEpoch;
+            const scopeIsCurrent = () => this.sessionRouter.activeCallbackEpoch === epoch
+              && !this.sessionRouter.transitionInProgress && !this._shutdownRequested;
+            this._trackRuntimeOperation(operation, () => {
+              if (!scopeIsCurrent()) {
+                emitTrace(this, 'NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED', { ...scopeEnvelope, traceId, symbol: sym });
+                return;
+              }
+              return this._quarantineCandleDataSymbol(sym, tf,
+                `invalid price observation time: eventTimeMs=${markEventTimeMs} observedAtMs=${markObservedAtMs}`,
+                scopeEnvelope, 'invalid_timestamp', { code: 'native_feed_unavailable', scopeIsCurrent });
+            }, { reportFailure: true });
+          }
+          return;
+        }
         this._visOhlcSeen ??= new Set();
         const visKey = `session:${this.sessionRouter?.activeSession || 'unknown'}:${sym}:${tf}`;
         if (!this._visOhlcSeen.has(visKey) || tf === activeTf) {
@@ -1881,12 +1907,13 @@ class OGZPrimeV14Bot {
           // REST can include an unfinished interval with a future scheduled end.
           const markCandle = candles.findLast(candle => candle.etime <= restRequestStartedAt);
           const markUpdated = markCandle
-            ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime)
+            ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime, restRequestStartedAt)
             : false;
           emitTrace(this, 'LAST_PRICE_INFLUENCE', {
             ...scopeEnvelope,
             source: 'boot_rest_hydration', symbol, timeframe, sourceTimeframe: timeframe,
             close: markCandle?.c ?? null, eventTime: markCandle?.etime ?? null,
+            observedAtMs: restRequestStartedAt,
             candleEndTime: latest.etime, markUpdated, markAttempted: Boolean(markCandle),
             influence: markCandle ? (markUpdated ? 'mark_updated' : 'mark_rejected') : 'no_completed_rest_candle',
           });
@@ -3037,12 +3064,13 @@ class OGZPrimeV14Bot {
       if (stateManager && stateManager.updateLastPrice) {
         // REST can include an unfinished interval with a future scheduled end.
         const markUpdated = markCandle
-          ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime)
+          ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime, restRequestStartedAt)
           : false;
         emitTrace(this, 'LAST_PRICE_INFLUENCE', {
           ...scopeEnvelope,
           source: 'liveness_rest_backfill', symbol, timeframe, sourceTimeframe: timeframe,
           close: markCandle?.c ?? null, eventTime: markCandle?.etime ?? null,
+          observedAtMs: restRequestStartedAt,
           candleEndTime: latest.etime, markUpdated, markAttempted: Boolean(markCandle),
           influence: markCandle ? (markUpdated ? 'mark_updated' : 'mark_rejected') : 'no_completed_rest_candle',
         });

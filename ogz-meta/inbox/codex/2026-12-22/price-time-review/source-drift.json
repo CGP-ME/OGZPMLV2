@@ -1,0 +1,8 @@
+{
+  "attempt": "warm-candidate-04",
+  "phase": "before isolated launch / production imports",
+  "error": "SOURCE_DRIFT: run-empire-v2.js",
+  "expectedWorkingSha256": "a0a97a79e7a37844a42c468253a28d9db2e591eb6c58214bc36d071a18c41f48",
+  "newWorkingSha256": "469aa06d0816b185ab56ecd301ca1a6149f931bfb9d71d51515736fb8bae5429",
+  "disposition": "Parent supplied v2 pin; old candidate remains available as immutable Git tree for explicitly historical execution."
+}

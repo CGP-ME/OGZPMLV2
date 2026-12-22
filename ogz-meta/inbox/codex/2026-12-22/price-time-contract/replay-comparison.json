@@ -1,0 +1,56 @@
+{
+  "baseSource": "aa860f4988f8dcd9367f07ca153193268e5ab5f6",
+  "candidateSource": "6dcf3f4ec1f002a6cf8f51ef5ff744bb063371fd",
+  "processedCandles": 256,
+  "completedPositions": 40,
+  "comparedFields": [
+    "entryPrice",
+    "exitPrice",
+    "size",
+    "entryTime",
+    "exitTime",
+    "direction",
+    "symbol",
+    "strategyName",
+    "timeframe",
+    "entryOrderQuantity",
+    "exitOrderQuantity",
+    "closedOrderQuantity",
+    "remainingOrderQuantityBeforeExit",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "rawPnlDollars",
+    "netPnlDollars",
+    "netPnlPercent",
+    "balanceBefore",
+    "balanceAfter",
+    "exitReason",
+    "exitType",
+    "isPartialClose",
+    "partialFraction"
+  ],
+  "tradeEconomicsMatch": true,
+  "accountingMatch": true,
+  "accounting": {
+    "status": "reconciled",
+    "exitRows": 40,
+    "completedPositions": 40,
+    "totals": {
+      "gross": -20.510874999999338,
+      "fees": 0.0,
+      "net": -20.510874999999338
+    },
+    "executionAccount": {
+      "owner": "StateManager",
+      "initialBalance": 10000,
+      "realizedPnL": -20.510874999999317,
+      "openPositions": 0
+    },
+    "mismatches": []
+  },
+  "mismatches": [],
+  "verifiedAt": "2026-12-22T04:44:29.380111+00:00",
+  "baseReceipt": "replay-exact-base.json",
+  "candidateReceipt": "replay-exact-candidate-v3.json"
+}

@@ -896,3 +896,11 @@ separate from proving these mechanisms.
 - **Limits:** Recording DOM/socket is not real-browser proof. Own-symbol price
   presence is not temporal validity: the future-mark producer defect remains open.
   No new sizing or calibration value was selected; existing settings are preserved.
+
+### December 22 — Price observation clocks and recovery (OBS-013, OBS-016, OBS-017)
+
+- **Operator question:** Did this symbol mark exist by its observation clock, did it affect account sizing, and can the symbol recover from invalid input?
+- **Producer/consumer:** Native receipt / REST request / replay batch / saved restore -> StateManager mark writer -> valuation and execution; invalid native observation -> existing symbol recovery owner before candle analysis. Fresh state resets the price and timestamp maps together. A native timestamp fault invalidates that frame's native-health watermark; REST alone cannot certify resumed native delivery.
+- **Inspection:** `LAST_PRICE_INFLUENCE.observedAtMs` versus event time, `markUpdated`, `LAST_PRICE_REJECTED`, `LAST_PRICE_RESTORE_REJECTED`, existing native-feed halt/recovery receipts, `equityIntegrity` and actual executor sizing.
+- **Dated evidence:** [December 22 source and execution packet](../../2026-12-22/price-time-contract/README.md) retains exact base/candidate and qualified working proofs: long/short sizing, save/reload, earlier replay reset, actual paper flatten/refusal/recovery, older revision, and completed 256-candle/40-position production replays with 25 fields unchanged.
+- **Limits/status:** Independent review completed with the first-candidate recovery finding reproduced and corrected; paper activation pending. Fault cases are isolated with synthetic broker boundaries; no live bad timestamp or real-browser proof is claimed. The older future-mark limitation above is repaired in candidate source, not yet claimed activated. No calibration value changed.

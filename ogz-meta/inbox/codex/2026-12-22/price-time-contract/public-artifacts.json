@@ -1,0 +1,31 @@
+{
+  "files": [
+    "README.md",
+    "MANIFEST.md",
+    "baseline.json",
+    "review-source-pin.json",
+    "review-source-pin-v1.json",
+    "source.patch",
+    "source-v1.patch",
+    "source-hashes.json.gz",
+    "source-hashes-v1.json.gz",
+    "replay-comparison.json",
+    "replay-comparison-v1.json",
+    "execution-evidence.zip",
+    "execution-evidence-manifest.json",
+    "fixtures/prepare-source.py",
+    "fixtures/run-check.py",
+    "fixtures/source-variant.py",
+    "fixtures/price-time.cjs",
+    "fixtures/native-time.cjs",
+    "fixtures/replay.py",
+    "fixtures/replay-plan.json",
+    "fixtures/market.json",
+    "fixtures/capture-runtime.py",
+    "fixtures/observe-dashboard.cjs",
+    "fixtures/verify-runtime.py",
+    "public-artifacts.json",
+    "preservation.json"
+  ],
+  "limits": "Only listed evidence is delivered; private source/state payloads remain local."
+}

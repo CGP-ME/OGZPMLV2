@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-22T04:54:48.040935+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "aa860f4988f8dcd9367f07ca153193268e5ab5f6",
+  "trackedStatus": [
+    " M CHANGELOG.md",
+    " M config/settings.json",
+    "M  core/BacktestRunner.js",
+    " M core/OrderExecutor.js",
+    "MM core/StateManager.js",
+    " M foundation/ConfigLoader.js",
+    " M ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    " M ogzprime-ssl-server.js",
+    "M  run-empire-v2.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "stagedPaths": [
+    "core/BacktestRunner.js",
+    "core/StateManager.js",
+    "run-empire-v2.js"
+  ],
+  "paths": {
+    "core/StateManager.js": {
+      "workingSha256": "3c19d43af33e83757a2ca45b5e3aca60b87e847c8abf452f8d78ec2be47b6685",
+      "candidateSha256": "56669e573ea552b05bb807f5d8e38fae80fa772a1c7f9a57078e138e266f1c51",
+      "matchesPin": true
+    },
+    "core/BacktestRunner.js": {
+      "workingSha256": "3ad4c51f914dc37bf6e47f7f3d25f1bb4aff8e148ac891b0649bf4688280ae28",
+      "candidateSha256": "3ad4c51f914dc37bf6e47f7f3d25f1bb4aff8e148ac891b0649bf4688280ae28",
+      "matchesPin": true
+    },
+    "run-empire-v2.js": {
+      "workingSha256": "469aa06d0816b185ab56ecd301ca1a6149f931bfb9d71d51515736fb8bae5429",
+      "candidateSha256": "469aa06d0816b185ab56ecd301ca1a6149f931bfb9d71d51515736fb8bae5429",
+      "matchesPin": true
+    }
+  }
+}

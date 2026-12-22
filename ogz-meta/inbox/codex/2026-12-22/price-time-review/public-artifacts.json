@@ -1,0 +1,51 @@
+{
+  "sourceDate": "2026-12-22",
+  "candidate": "6dcf3f4ec1f002a6cf8f51ef5ff744bb063371fd",
+  "repoRelativePrefix": "ogz-meta/inbox/codex/2026-12-22/price-time-review",
+  "files": [
+    "REVIEW.md",
+    "MANIFEST.md",
+    "review-results.json",
+    "receipt-index.json",
+    "source-closeout.json",
+    "source-drift.json",
+    "review-source-pin.json",
+    "review-source-pin-v1.json",
+    "review-source-pin-v1-execution.json",
+    "synthetic-receipts.tar.gz",
+    "fixtures/run-isolated.py",
+    "fixtures/restore-source.cjs",
+    "fixtures/state-lifecycle.cjs",
+    "fixtures/native-lifecycle.cjs",
+    "fixtures/rest-recovery.cjs",
+    "fixtures/warm-recovery.cjs",
+    "fixtures/replay-clock.cjs",
+    "public-artifacts.json"
+  ],
+  "hashes": {
+    "REVIEW.md": "93e521917d86a427ab016054e70e5961e9e152db04d759cfa881fc77b786bb06",
+    "MANIFEST.md": "e5d9065fcfb025ab05c1961c3afc43028c7932055133b0e2538bc92f765e1037",
+    "review-results.json": "fd9a245f184485498ae51ce8e423ac8fd148f07d0c11bfe868e5482bf085de8f",
+    "receipt-index.json": "bcbad4d2f4613b889787952fb7cb013bbd17274365fb17df19d68b34785865df",
+    "source-closeout.json": "d36336efe68ec71b486eac09dab8a6af71e210c3349876bbec4e3c61f6161f1f",
+    "source-drift.json": "1794858c067615c816e67ae9a251bf3049c7d2834efa8cfac49bab0aab437262",
+    "review-source-pin.json": "36ee5bf36d64a809572b252fb925e405a28b8b95a8f360e09501b457a798c0f9",
+    "review-source-pin-v1.json": "f2972a9042b056fda9e12e53d2186086c2495dc68a2b5927baea325905dec96d",
+    "review-source-pin-v1-execution.json": "7cb61cbce7b21c1bb515846a19d92d97825af3c01fb1cf65b64b6cf9a1e41403",
+    "synthetic-receipts.tar.gz": "432e6d395b3fd5f30a0a613466bc468be757469905dd2b75ead93824aec7ed49",
+    "fixtures/run-isolated.py": "d627a0cadc2a0d0d9e592398e8364db332e3e681d3d81a8eccf366dea989bd15",
+    "fixtures/restore-source.cjs": "39b766133583c5d213eacca7f5c01385a288f7c6ecd18c8d8e74d3c1a4837fa9",
+    "fixtures/state-lifecycle.cjs": "bdbb154ce61afec579664610404b22db81049a1425d797b7dbe0ee56c35229c7",
+    "fixtures/native-lifecycle.cjs": "2fc14f6edfc177455a8ae97bec34c7b772d56cef8e858dae2db3724a05a237a3",
+    "fixtures/rest-recovery.cjs": "6e31f7aea5206557c58f9a07e5918159cbc407ce36cf644a33102ee3c4117951",
+    "fixtures/warm-recovery.cjs": "a86e0fc50fd80e0d1665ab8be0ce5eab1c152cd1922c53b2d8baf4d297b94aed",
+    "fixtures/replay-clock.cjs": "3a58960fba9868c1618d721a25bea1d9fee7f18f9deb6ac898feeaee29a8412a"
+  },
+  "archiveVerifiedAgainstOriginals": true,
+  "archiveMembers": 104,
+  "exclude": [
+    "*.source.json",
+    "fixtures/execution-pin.json",
+    "all files not explicitly listed above"
+  ]
+}

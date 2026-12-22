@@ -1,0 +1,158 @@
+--- a/core/StateManager.js
++++ b/core/StateManager.js
+@@ -719,6 +719,7 @@
+       symbolEntryHalts: {},
+       ttpCutoffQuarantine: null,
+       lastPrices: new Map(),
++      lastPriceTimes: new Map(),
+       lastTradeTime: null,
+       tradeCount: 0,
+       dailyTradeCount: 0,
+@@ -1013,15 +1014,24 @@
+   }
+ 
+   /**
+-   * Record the most recent close price for a symbol.
+-   * Called from OHLC handlers on each candle close. Powers cross-asset
+-   * equity math in getEquity and the symbol-correct force-close exit
+-   * price lookup in SessionRouter._transitionToCrypto.
++   * Record a symbol price observed no later than the caller's observation clock.
++   * Native input uses receipt time, REST uses request time, replay uses its
++   * current event time. Candle interval ends are not native observation times.
++   * Powers account valuation and SessionRouter's symbol-specific exit evidence.
+    */
+-  updateLastPrice(symbol, price, eventTimeMs = Date.now()) {
++  updateLastPrice(symbol, price, eventTimeMs = Date.now(), observedAtMs = Date.now()) {
+     if (!symbol || !Number.isFinite(price) || !(price > 0)) return false;
+     const incomingTime = Number(eventTimeMs);
+-    if (!Number.isFinite(incomingTime) || incomingTime <= 0) return false;
++    const observationTime = Number(observedAtMs);
++    const reason = !Number.isFinite(incomingTime) || incomingTime <= 0 ? 'price_time_unavailable'
++      : !Number.isFinite(observationTime) || observationTime <= 0 ? 'observation_time_unavailable'
++        : incomingTime > observationTime ? 'price_time_in_future' : null;
++    if (reason) {
++      const receipt = { symbol, price, eventTimeMs: incomingTime, observedAtMs: observationTime, reason };
++      emitTrace(this, 'LAST_PRICE_REJECTED', receipt);
++      console.error(`[LAST PRICE] ${symbol} ${reason}: eventTimeMs=${incomingTime} observedAtMs=${observationTime}`);
++      return false;
++    }
+     if (!this.state.lastPrices) this.state.lastPrices = new Map();
+     if (!this.state.lastPriceTimes) this.state.lastPriceTimes = new Map();
+     const currentTime = this.state.lastPriceTimes.get(symbol);
+@@ -4494,8 +4504,22 @@
+ 
+         savedState.quarantinedTrades = this._normalizeQuarantinedTrades(savedState.quarantinedTrades);
+ 
+-        // Restore state
+-        this.state = { ...this.state, ...savedState };
++        // Restored marks enter through the same observation-time admission as
++        // native/REST marks. A saved future timestamp must not lock out recovery.
++        this.state = { ...this.state, ...savedState, lastPrices: new Map(), lastPriceTimes: new Map() };
++        const restoredAtMs = Date.now();
++        const rejectedMarks = [];
++        for (const [symbol, price] of savedState.lastPrices) {
++          const eventTimeMs = savedState.lastPriceTimes.get(symbol) ?? null;
++          if (!this.updateLastPrice(symbol, price, eventTimeMs, restoredAtMs)) {
++            rejectedMarks.push({ symbol, price, eventTimeMs });
++            correctedStateShape = true;
++          }
++        }
++        if (rejectedMarks.length > 0) {
++          emitTrace(this, 'LAST_PRICE_RESTORE_REJECTED', { source: 'StateManager.load', observedAtMs: restoredAtMs, rejectedMarks });
++          console.error(`[LAST PRICE] Excluded ${rejectedMarks.length} invalid saved mark(s); fresh symbol prices required`);
++        }
+         if (Object.prototype.hasOwnProperty.call(this.state, 'recoveryMode')) {
+           delete this.state.recoveryMode;
+           correctedStateShape = true;
+--- a/core/BacktestRunner.js
++++ b/core/BacktestRunner.js
+@@ -488,7 +488,7 @@
+             if (isWarmup) stream.warmupCandles++;
+             else stream.evaluationCandles++;
+             lastAcceptedCandle = candle; stream.lastAccepted = candle;
+-            stateManager.updateLastPrice(stream.symbol, candle.c, batchTime);
++            stateManager.updateLastPrice(stream.symbol, candle.c, batchTime, batchTime);
+             symbolMarks.set(stream.symbol, { price: candle.c, eventTimeMs: batchTime,
+               timeframe: stream.timeframe, candleStartMs: candle.t });
+           }
+--- a/run-empire-v2.js
++++ b/run-empire-v2.js
+@@ -928,11 +928,12 @@
+         const evaluationFrame = this.evaluationTimeframes.includes(tf);
+         // The price's observation time is distinct from its candle's scheduled end.
+         const markEventTimeMs = ohlcTimestampMs(eventData.priceTimestamp);
++        const markObservedAtMs = Date.now();
+         const markPrice = typeof ohlcData[5] === 'string' ? Number(ohlcData[5]) : ohlcData[5];
+         const canUpdateLastPrice = Boolean(stateManager && stateManager.updateLastPrice);
+         let markUpdated = false;
+         if (canUpdateLastPrice) {
+-          markUpdated = stateManager.updateLastPrice(sym, markPrice, markEventTimeMs);
++          markUpdated = stateManager.updateLastPrice(sym, markPrice, markEventTimeMs, markObservedAtMs);
+         }
+         emitTrace(this, 'LAST_PRICE_INFLUENCE', {
+           ...scopeEnvelope,
+@@ -943,6 +944,7 @@
+           activeTimeframe: activeTf,
+           close: markPrice,
+           eventTime: markEventTimeMs,
++          observedAtMs: markObservedAtMs,
+           candleEndTime: ohlcTimestampMs(ohlcData[1]),
+           markUpdated,
+           markAttempted: canUpdateLastPrice,
+@@ -951,6 +953,26 @@
+             ? (markUpdated ? 'mark_updated' : 'mark_rejected')
+             : 'mark_unavailable',
+         });
++        if (!Number.isFinite(markEventTimeMs) || markEventTimeMs <= 0 || markEventTimeMs > markObservedAtMs) {
++          // A bad external observation cannot enter candle analysis. Reuse the
++          // existing symbol flatten/reconciliation owner, including its recovery.
++          const operation = `native_price_time:${sym}`;
++          if (![...this._runtimeOperations.values()].includes(operation)) {
++            const epoch = eventData.sessionRouterEpoch;
++            const scopeIsCurrent = () => this.sessionRouter.activeCallbackEpoch === epoch
++              && !this.sessionRouter.transitionInProgress && !this._shutdownRequested;
++            this._trackRuntimeOperation(operation, () => {
++              if (!scopeIsCurrent()) {
++                emitTrace(this, 'NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED', { ...scopeEnvelope, traceId, symbol: sym });
++                return;
++              }
++              return this._quarantineCandleDataSymbol(sym, tf,
++                `invalid price observation time: eventTimeMs=${markEventTimeMs} observedAtMs=${markObservedAtMs}`,
++                scopeEnvelope, 'invalid_timestamp', { code: 'native_feed_unavailable', scopeIsCurrent });
++            }, { reportFailure: true });
++          }
++          return;
++        }
+         this._visOhlcSeen ??= new Set();
+         const visKey = `session:${this.sessionRouter?.activeSession || 'unknown'}:${sym}:${tf}`;
+         if (!this._visOhlcSeen.has(visKey) || tf === activeTf) {
+@@ -1881,12 +1903,13 @@
+           // REST can include an unfinished interval with a future scheduled end.
+           const markCandle = candles.findLast(candle => candle.etime <= restRequestStartedAt);
+           const markUpdated = markCandle
+-            ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime)
++            ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime, restRequestStartedAt)
+             : false;
+           emitTrace(this, 'LAST_PRICE_INFLUENCE', {
+             ...scopeEnvelope,
+             source: 'boot_rest_hydration', symbol, timeframe, sourceTimeframe: timeframe,
+             close: markCandle?.c ?? null, eventTime: markCandle?.etime ?? null,
++            observedAtMs: restRequestStartedAt,
+             candleEndTime: latest.etime, markUpdated, markAttempted: Boolean(markCandle),
+             influence: markCandle ? (markUpdated ? 'mark_updated' : 'mark_rejected') : 'no_completed_rest_candle',
+           });
+@@ -3037,12 +3060,13 @@
+       if (stateManager && stateManager.updateLastPrice) {
+         // REST can include an unfinished interval with a future scheduled end.
+         const markUpdated = markCandle
+-          ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime)
++          ? stateManager.updateLastPrice(symbol, markCandle.c, markCandle.etime, restRequestStartedAt)
+           : false;
+         emitTrace(this, 'LAST_PRICE_INFLUENCE', {
+           ...scopeEnvelope,
+           source: 'liveness_rest_backfill', symbol, timeframe, sourceTimeframe: timeframe,
+           close: markCandle?.c ?? null, eventTime: markCandle?.etime ?? null,
++          observedAtMs: restRequestStartedAt,
+           candleEndTime: latest.etime, markUpdated, markAttempted: Boolean(markCandle),
+           influence: markCandle ? (markUpdated ? 'mark_updated' : 'mark_rejected') : 'no_completed_rest_candle',
+         });

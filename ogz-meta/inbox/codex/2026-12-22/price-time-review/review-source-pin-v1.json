@@ -1,0 +1,72 @@
+{
+  "base": "aa860f4988f8dcd9367f07ca153193268e5ab5f6",
+  "candidate": "cf94a803b1289431868cdd97b000dd1d1c618bbb",
+  "paths": {
+    "core/StateManager.js": {
+      "candidateSha256": "56669e573ea552b05bb807f5d8e38fae80fa772a1c7f9a57078e138e266f1c51",
+      "workingSha256": "3c19d43af33e83757a2ca45b5e3aca60b87e847c8abf452f8d78ec2be47b6685"
+    },
+    "core/BacktestRunner.js": {
+      "candidateSha256": "3ad4c51f914dc37bf6e47f7f3d25f1bb4aff8e148ac891b0649bf4688280ae28",
+      "workingSha256": "3ad4c51f914dc37bf6e47f7f3d25f1bb4aff8e148ac891b0649bf4688280ae28"
+    },
+    "run-empire-v2.js": {
+      "candidateSha256": "a0a97a79e7a37844a42c468253a28d9db2e591eb6c58214bc36d071a18c41f48",
+      "workingSha256": "a0a97a79e7a37844a42c468253a28d9db2e591eb6c58214bc36d071a18c41f48"
+    }
+  },
+  "inherited": {
+    "CHANGELOG.md": {
+      "sha256": "2688137db7c48b16860e896172e9362e5e3869e86aff410a135d42e6d6c36a4b",
+      "inheritedModified": true
+    },
+    "config/settings.json": {
+      "sha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "inheritedModified": true
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "a4eba1441813b3bed4710b996cd6464d45eff2a9b0e777f4c883ae47bbda5620",
+      "inheritedModified": false
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664",
+      "inheritedModified": true
+    },
+    "core/StateManager.js": {
+      "sha256": "3d90594df497900f61828e2804fcbbc0fac7d213ea1b97d17d757af8d0715bd2",
+      "inheritedModified": true
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "inheritedModified": true
+    },
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": {
+      "sha256": "c9d331b34fca0fe63ffe2daea20fea6d9d915eaafaa0f7827ef07aab60782f6f",
+      "inheritedModified": true
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "inheritedModified": true
+    },
+    "run-empire-v2.js": {
+      "sha256": "da05cc78b7a7a08cffa375d29341ccebeb36671416a6217372a4ac35790ea48a",
+      "inheritedModified": false
+    },
+    "test/mercury-astra-challenger.test.js": {
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "inheritedModified": true
+    },
+    "test/session-router-fail-safe.test.js": {
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "inheritedModified": true
+    },
+    "test/trade-replay-capture-contract.test.js": {
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "inheritedModified": true
+    },
+    "trai_brain/mercury-bridge/react-loop.js": {
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "inheritedModified": true
+    }
+  }
+}

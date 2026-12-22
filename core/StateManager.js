@@ -719,6 +719,7 @@ class StateManager {
       symbolEntryHalts: {},
       ttpCutoffQuarantine: null,
       lastPrices: new Map(),
+      lastPriceTimes: new Map(),
       lastTradeTime: null,
       tradeCount: 0,
       dailyTradeCount: 0,
@@ -1013,15 +1014,24 @@ class StateManager {
   }
 
   /**
-   * Record the most recent close price for a symbol.
-   * Called from OHLC handlers on each candle close. Powers cross-asset
-   * equity math in getEquity and the symbol-correct force-close exit
-   * price lookup in SessionRouter._transitionToCrypto.
+   * Record a symbol price observed no later than the caller's observation clock.
+   * Native input uses receipt time, REST uses request time, replay uses its
+   * current event time. Candle interval ends are not native observation times.
+   * Powers account valuation and SessionRouter's symbol-specific exit evidence.
    */
-  updateLastPrice(symbol, price, eventTimeMs = Date.now()) {
+  updateLastPrice(symbol, price, eventTimeMs = Date.now(), observedAtMs = Date.now()) {
     if (!symbol || !Number.isFinite(price) || !(price > 0)) return false;
     const incomingTime = Number(eventTimeMs);
-    if (!Number.isFinite(incomingTime) || incomingTime <= 0) return false;
+    const observationTime = Number(observedAtMs);
+    const reason = !Number.isFinite(incomingTime) || incomingTime <= 0 ? 'price_time_unavailable'
+      : !Number.isFinite(observationTime) || observationTime <= 0 ? 'observation_time_unavailable'
+        : incomingTime > observationTime ? 'price_time_in_future' : null;
+    if (reason) {
+      const receipt = { symbol, price, eventTimeMs: incomingTime, observedAtMs: observationTime, reason };
+      emitTrace(this, 'LAST_PRICE_REJECTED', receipt);
+      console.error(`[LAST PRICE] ${symbol} ${reason}: eventTimeMs=${incomingTime} observedAtMs=${observationTime}`);
+      return false;
+    }
     if (!this.state.lastPrices) this.state.lastPrices = new Map();
     if (!this.state.lastPriceTimes) this.state.lastPriceTimes = new Map();
     const currentTime = this.state.lastPriceTimes.get(symbol);
@@ -4494,8 +4504,22 @@ class StateManager {
 
         savedState.quarantinedTrades = this._normalizeQuarantinedTrades(savedState.quarantinedTrades);
 
-        // Restore state
-        this.state = { ...this.state, ...savedState };
+        // Restored marks enter through the same observation-time admission as
+        // native/REST marks. A saved future timestamp must not lock out recovery.
+        this.state = { ...this.state, ...savedState, lastPrices: new Map(), lastPriceTimes: new Map() };
+        const restoredAtMs = Date.now();
+        const rejectedMarks = [];
+        for (const [symbol, price] of savedState.lastPrices) {
+          const eventTimeMs = savedState.lastPriceTimes.get(symbol) ?? null;
+          if (!this.updateLastPrice(symbol, price, eventTimeMs, restoredAtMs)) {
+            rejectedMarks.push({ symbol, price, eventTimeMs });
+            correctedStateShape = true;
+          }
+        }
+        if (rejectedMarks.length > 0) {
+          emitTrace(this, 'LAST_PRICE_RESTORE_REJECTED', { source: 'StateManager.load', observedAtMs: restoredAtMs, rejectedMarks });
+          console.error(`[LAST PRICE] Excluded ${rejectedMarks.length} invalid saved mark(s); fresh symbol prices required`);
+        }
         if (Object.prototype.hasOwnProperty.call(this.state, 'recoveryMode')) {
           delete this.state.recoveryMode;
           correctedStateShape = true;

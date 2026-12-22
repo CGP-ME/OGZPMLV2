@@ -1,0 +1,52 @@
+{
+  "verifiedAt": "2026-12-22T04:56:09.705691+00:00",
+  "base": "aa860f4988f8dcd9367f07ca153193268e5ab5f6",
+  "inheritedFiles": 11,
+  "checks": [
+    {
+      "path": "CHANGELOG.md",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "config/settings.json",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "inheritedDeltaPreserved": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "inheritedDeltaPreserved": true
+    }
+  ],
+  "method": "Compare original HEAD-to-working edit content with staged-to-current-working edit content, ignoring only shifted line offsets."
+}
