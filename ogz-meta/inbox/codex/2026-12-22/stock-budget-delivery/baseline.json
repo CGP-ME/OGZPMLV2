@@ -1,0 +1,22 @@
+{
+  "base": "c652b6e95458336dffddf9153fc762eeb2b70efa",
+  "candidate": "407ef2504f5a63d991c6297d3607582600668bb8",
+  "paths": [
+    "core/OrderExecutor.js",
+    "foundation/ConfigLoader.js"
+  ],
+  "inherited": {
+    "CHANGELOG.md": "2d0aa4912aca30fec60a1f2deb81fa3c84c3c8ef2cf82ba705519e4214187fe6",
+    "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+    "core/OrderExecutor.js": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664",
+    "core/StateManager.js": "3c19d43af33e83757a2ca45b5e3aca60b87e847c8abf452f8d78ec2be47b6685",
+    "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": "5b54964a32be1ba56532de5220f8d86292939a4b596ea568e1c29c64cbe530cc",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "initialCandidate": "43d65ea064acaea6dc1fb14fa57b8236124748d7"
+}

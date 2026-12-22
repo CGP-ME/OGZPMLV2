@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "kept": "Synthetic execution evidence; excludes operator data and source-copy payloads",
+  "archiveSha256": "cd92cf0a7b0018ec4bf35f648061d515c7825badd19ef55a0df8e71bdbb05bf6",
+  "files": {
+    "base-complete-result.json": "7793d6e5d59cd4b6a80282f64a028a1cf357a477ebdfbfddf1871f11da472f9b",
+    "base-complete.log": "f8209a9a9098b8e1ab0d5d4d2a7c6f6cd13407eb36aac3b50d0892b53bf7145e",
+    "base-delivered-fixture-command.json": "f1eee95fc89b05da81c589b7627526b5189f3484b745636f9dc4a3c700dc7bcd",
+    "base-delivered-fixture-result.json": "162aa1013f4665701c53d016823f64594825ba8d1c44babb05404f3486f30eee",
+    "base-delivered-fixture.log": "fc0173c60bcee6d81ef71c16efa18637d634c2921acb0eb01e873badeda78432",
+    "base-final-result.json": "deeb71a3d450a3bd6e16c8c5dc99cc4d3fcc1660c0fd078d422ce628386753cb",
+    "base-final.log": "195f4763e53b1966d2ab4ee9b9d340d0deaedcfc558f4900f6050b212ca90afc",
+    "base-result.json": "1006d451d8c6f2769089f04d1ee8ebc8a3b7a3e3ee0e8023b113451dc09e2f8c",
+    "base.log": "9475ad7d9326b6a2636fa1e2484ef1d4c19bc605822dc47e9ffa621d2ebf3f5f",
+    "candidate-complete-result.json": "ed7ffbfb160f5b2ddbb0b8099b845ea9444ad404b0087e10530143d171313660",
+    "candidate-complete.log": "fbefab09cfaab9365eb7113b72d9a13d1b368fecdfcafe8e1dd4a31b8d61360b",
+    "candidate-delivered-fixture-command.json": "d08e56bb78eb5defd9cad5b8daafa69e4b50ae1281f9643966b3afaf58b96033",
+    "candidate-delivered-fixture-result.json": "8c4976dfcabce7d9d7b4e2289908f7009dd39bcca800b9a1358c0d9d0b67c234",
+    "candidate-delivered-fixture.log": "6cc776a137060995cedc55c847b464096edd9489ed2a699580357fcd94b70680",
+    "candidate-final-result.json": "acc95321c418e378f8856ea6d2aa113e404c5741600b1d49b319f2af3f318eef",
+    "candidate-final.log": "ae2f56f8df4cbc95cba3c8ab576de16bc4e814886549c02d845a148f5a6818dc",
+    "candidate-result.json": "7cd5dea22831423933dd5e65c89ad7f154a08e6817dfdda38994ff3922a0c265",
+    "candidate.log": "5f818c151104f8058688f273a410bb96636828dea6b0ef5b367af5d9a3c88de1",
+    "qualified-working-result.json": "74c29106095d2dbe31e1604a771980f948397cbd591a0e026af8dfe7b0380aeb",
+    "qualified-working.log": "21c610c18b1412bb30c9d729fc1a5904661b4bf59044c48ecc20b7117f968a71"
+  }
+}

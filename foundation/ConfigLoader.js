@@ -1935,7 +1935,7 @@ function validate(config, sources = {}, opts = {}) {
   if (!Number.isFinite(config.fees.totalRoundTrip) || config.fees.totalRoundTrip < 0) {
     errors.push(`FEE_TOTAL_ROUNDTRIP out of range: ${config.fees.totalRoundTrip}`);
   }
-  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0) {
+  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0 || config.fees.slippage >= 1) {
     errors.push(`FEE_SLIPPAGE out of range: ${config.fees.slippage}`);
   }
   if (!Number.isFinite(config.fees.safetyBuffer) || config.fees.safetyBuffer < 0) {

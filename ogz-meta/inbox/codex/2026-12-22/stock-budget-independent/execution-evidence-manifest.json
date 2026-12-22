@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "kept": "Synthetic execution evidence; excludes operator data and source-copy payloads",
+  "archiveSha256": "49e685b35ff021ed2bbeac4b5621637f91c1ef7120cbe91048d170f614512e34",
+  "files": {
+    "base-matrix-v2.json": "e52c5995cef06b0cafed843281a986e2b63988f305041ebdaab93b33d1c250eb",
+    "base-matrix-v2.log": "57f705701c6b8ca5e3a8e09cb217b213e585007ce2a7c1f3cae22175648ed0c1",
+    "base-matrix.json": "9bdcf0f1318ca98e9b57ac029d8ca4e85a074e393f49b13c3caa513cc600b460",
+    "base-matrix.log": "0b0d8f5b31ffcee9e1402f57337faa30e2c1c69fa9488725c531d71712343d79",
+    "base-paper.json": "acd58b4dadabf915cccb02017d2b7b153cd31df03ef8f047b9b795332915b2a5",
+    "base-paper_market_long.log": "d2e3b4de8b5250ece4defc1f6874b635662ceea885f42f33fa71b699bbe47cc2",
+    "base-paper_market_short.log": "0c00ab812a6fe92dc25feb610a7247eb207adc65a5b9423232235d69d004ed43",
+    "candidate-matrix-v2.json": "f6d6c2bb33cd5a979337137a6e3634949697071e138b6e460b00e1752b642f42",
+    "candidate-matrix-v2.log": "cc38040766135853e3816b39ef3cd8c3d8216a569a93e184541586d78aa82cff",
+    "candidate-matrix.json": "88e918d39ddf163efd7df6dae459088a816973442e89954e7b8cf8d4361324a0",
+    "candidate-matrix.log": "d203af4f936ea2088e072199ef0b940830b5dcdc78839847ddb35455b21148ea",
+    "candidate-paper.json": "975c020fe3027e91cf388195210e6adcce8b45d79e5a074f24a24f08adf5d7ec",
+    "candidate-paper_market_long.log": "67073cd3fce9e9965f18801950b3ea0054f5f1e2365fd0e46e7e4f43b42fd1f2",
+    "candidate-paper_market_short.log": "0678072fef2c1388635b65770b2f32cb06b86e6979d314dcca34b75931ddfd26",
+    "candidate-smoke-v2.log": "eca4de05c8254a5b64d38ffce757cfa2d7b8af9c4bc7303514c4cf0381e461af",
+    "candidate-smoke-v3.log": "3f2a56dee0ea2a7c82cd792d5e79443442bd48d2ed528e84afc073ad58076a96",
+    "candidate-smoke-v4.log": "430736e16a1fc98872043385f6a8fe234ef19a011dae5420f9c90c92367df257",
+    "candidate-smoke-v5.log": "9f7a040b11d95fe64c549179d639b36f5d1b4a74b6be5289220f2daf8708cf1a",
+    "candidate-smoke-v6.log": "7638e04dbc47df8d4fa4a3fddfb46264ff461d034754a463c89985483d1501da",
+    "candidate-smoke.log": "0d5c1ea94a3c60d678a0b01fcdd61be2b8425a9e92c4057a9a03f90775345447",
+    "combined-observations.json": "910f46abd82bebc01907d725e563cdbf673c9303d77c12889b20f60e7f39ab0c",
+    "verified-results.json": "c3089aae526432bf43fe5100df8f5cdf114d6accc16137d6476194429ab881d0"
+  }
+}

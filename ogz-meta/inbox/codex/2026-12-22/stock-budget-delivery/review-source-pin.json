@@ -1,0 +1,8 @@
+{
+  "base": "c652b6e95458336dffddf9153fc762eeb2b70efa",
+  "candidate": "407ef2504f5a63d991c6297d3607582600668bb8",
+  "paths": [
+    "core/OrderExecutor.js",
+    "foundation/ConfigLoader.js"
+  ]
+}

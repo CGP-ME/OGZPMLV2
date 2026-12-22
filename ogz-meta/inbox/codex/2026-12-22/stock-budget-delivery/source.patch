@@ -1,0 +1,74 @@
+diff --git a/core/OrderExecutor.js b/core/OrderExecutor.js
+index 67158c86..b367c5d4 100644
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -2629,7 +2629,7 @@ class OrderExecutor {
+     return this._percentDistanceDecimal(exitContract.stopLossPercent, 'exitContract.stopLossPercent');
+   }
+ 
+-  _applyStockShareRange({ orderQuantity, price, exitContract, absoluteCapSizeUsd, capReason }) {
++  _applyStockShareRange({ orderQuantity, price, exitContract, entryBudgetUsd, absoluteCapSizeUsd, capReason }) {
+     const range = {
+       enabled: ConfigLoader.get('entryLogic.sizing.stockShareRange.enabled'),
+       minShares: ConfigLoader.get('entryLogic.sizing.stockShareRange.minShares'),
+@@ -2659,8 +2659,8 @@ class OrderExecutor {
+     if (absoluteCapShares * price > absoluteCapSizeUsd) {
+       absoluteCapShares -= 1;
+     }
+-    const caps = [absoluteCapShares];
+-    const reasons = [capReason];
++    const caps = [Math.floor(entryBudgetUsd / price), absoluteCapShares];
++    const reasons = ['entry_sizing_budget', capReason];
+ 
+     const configuredMaxShares = Number(range.maxShares);
+     if (Number.isFinite(configuredMaxShares) && configuredMaxShares > 0) {
+@@ -2826,13 +2826,17 @@ class OrderExecutor {
+     }
+     const limitPrice = orderType === 'limit' ? limitPriceResolution.limitPrice : null;
+     const orderPrice = orderType === 'limit' ? limitPrice : price;
+-    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, orderPrice, scope, { forceWholeShares });
++    const simulationSlippage = orderType === 'market' && (this.ctx.backtestMode || this.ctx.paperTrading)
++      ? ConfigLoader.get('fees.slippage') : 0;
++    const budgetPrice = orderPrice * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);
++    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, budgetPrice, scope, { forceWholeShares });
+     let shareRange = null;
+     if (quantityUnit === 'shares') {
+       shareRange = this._applyStockShareRange({
+         orderQuantity,
+-        price: orderPrice,
++        price: budgetPrice,
+         exitContract,
++        entryBudgetUsd: sizeUsd,
+         absoluteCapSizeUsd: Math.min(absoluteCapSizeUsd, maxPositionSizeUsd),
+         capReason: maxPositionSizeUsd < absoluteCapSizeUsd ? 'configured_position_maximum' : 'absolute_position_cap',
+       });
+@@ -2840,7 +2844,7 @@ class OrderExecutor {
+     }
+     let plannedSizeUsd = sizeUsd;
+     if (orderType === 'limit' || (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted))) {
+-      plannedSizeUsd = orderQuantity * orderPrice;
++      plannedSizeUsd = orderQuantity * budgetPrice;
+     }
+ 
+     const entryPlan = {
+@@ -2862,6 +2866,7 @@ class OrderExecutor {
+       sessionRouterEpoch: decision.sessionRouterEpoch,
+       sessionRouterTransitionId: decision.sessionRouterTransitionId,
+       price,
++      budgetPrice,
+       orderType,
+       limitPrice,
+       limitPriceResolution,
+diff --git a/foundation/ConfigLoader.js b/foundation/ConfigLoader.js
+index 60b90f73..c43f672a 100644
+--- a/foundation/ConfigLoader.js
++++ b/foundation/ConfigLoader.js
+@@ -1935,7 +1935,7 @@ function validate(config, sources = {}, opts = {}) {
+   if (!Number.isFinite(config.fees.totalRoundTrip) || config.fees.totalRoundTrip < 0) {
+     errors.push(`FEE_TOTAL_ROUNDTRIP out of range: ${config.fees.totalRoundTrip}`);
+   }
+-  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0) {
++  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0 || config.fees.slippage >= 1) {
+     errors.push(`FEE_SLIPPAGE out of range: ${config.fees.slippage}`);
+   }
+   if (!Number.isFinite(config.fees.safetyBuffer) || config.fees.safetyBuffer < 0) {
