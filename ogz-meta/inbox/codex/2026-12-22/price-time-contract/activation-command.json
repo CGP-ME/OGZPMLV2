@@ -1,0 +1,19 @@
+{
+  "sourceCommit": "a15e470b68b1514d0a3f8fa92c00bdd422258074",
+  "confirmedRemoteBeforeActivation": "a15e470b68b1514d0a3f8fa92c00bdd422258074",
+  "startedAt": "2026-12-22T04:57:07.071542+00:00",
+  "completedAt": "2026-12-22T04:57:08.720646+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "exitCode": 0,
+  "configurationOwner": "ecosystem.config.js with canonical config/internals.json PM2 launchEnvironment",
+  "statePreservedBeforeActivationSha256": "8dd3ef3708792d34b188f563f8970127becd01564c165c3330fa139c4d24ed88",
+  "savedPaperPositionsAtRestart": 1,
+  "logSha256": "9e5d9b5a60e1ad455ea79417f353434980ad23740324119979675f590c4246aa"
+}

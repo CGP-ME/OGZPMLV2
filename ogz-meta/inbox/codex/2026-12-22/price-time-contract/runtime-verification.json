@@ -1,0 +1,118 @@
+{
+  "verifiedAt": "2026-12-22T05:02:18.485187+00:00",
+  "sourceCommit": "a15e470b68b1514d0a3f8fa92c00bdd422258074",
+  "onlyBotRestarted": true,
+  "noFurtherRestartDuringObservation": true,
+  "canonicalConfigAndCredentialsUnchanged": true,
+  "productionSourceFilesMatched": 679,
+  "changedSincePriorActivation": [
+    "core/BacktestRunner.js",
+    "core/StateManager.js",
+    "run-empire-v2.js"
+  ],
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "status": "preserved",
+      "verifiedFields": 18
+    }
+  ],
+  "preservedPositionFields": [
+    "symbol",
+    "direction",
+    "executionMode",
+    "brokerId",
+    "accountId",
+    "assetClass",
+    "timeframe",
+    "entryPrice",
+    "entryTime",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "remainingOrderQuantity",
+    "remainingOrderQuantityUnit",
+    "entryStrategy",
+    "entryInstructions",
+    "exitContract",
+    "frozenExitPolicy",
+    "scopeKey"
+  ],
+  "priorClosedRecordsPreserved": 2228,
+  "newClosedRecords": 0,
+  "existingSymbolHaltsPreserved": 2,
+  "admittedPriceClocksVerified": 1155,
+  "unchangedOrRejectedMarks": 7,
+  "olderRestMarksDidNotRewindNativePrice": 7,
+  "priceObservationSources": {
+    "sessionRouter:crypto": 1155,
+    "boot_rest_hydration": 7
+  },
+  "observedTimeframes": {
+    "1m": 166,
+    "5m": 166,
+    "15m": 166,
+    "30m": 166,
+    "1h": 166,
+    "4h": 166,
+    "1d": 166
+  },
+  "stateFramesReconciled": 8,
+  "stateChecks": [
+    {
+      "receivedAt": "2026-12-22T04:57:10.889Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T04:57:40.905Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T04:58:10.908Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T04:58:40.913Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T04:59:10.909Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T04:59:40.911Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T05:00:10.916Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-22T05:00:40.909Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    }
+  ],
+  "unavailableStateFrames": 0,
+  "priceValuationPacketsChecked": 1155,
+  "marketOnlyPricePackets": 416,
+  "postRestartMessageCounts": {
+    "state_update": 8,
+    "price": 1571,
+    "trace_event": 1162
+  },
+  "rawObservationBytes": 1770249,
+  "rawObservationSha256": "384b73c617e54689ac8756a024542505f121718a20f486f2218cd44ac905aaff",
+  "limits": [
+    "No malformed timestamp or forced trade injected into runtime.",
+    "Fault and recovery proof remains isolated; runtime proves ordinary admission and valuation.",
+    "Authenticated dashboard transport observed; no browser-rendering claim.",
+    "Inherited working source remains qualified by its recorded manifest."
+  ]
+}

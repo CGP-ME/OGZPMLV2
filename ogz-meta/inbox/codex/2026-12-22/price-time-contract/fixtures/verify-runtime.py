@@ -32,7 +32,7 @@ for name in old:
     assert (old[name]['pid'] != new[name]['pid']) == (name == 'ogz-prime-v2')
     assert new[name]['restartCount'] - old[name]['restartCount'] == (1 if name == 'ogz-prime-v2' else 0)
 
-start_state = read(private / 'before-state.json')
+start_state = read(private / 'activation-start-state.json')
 end_state = read(private / 'observed-state.json')
 start_trades, end_trades = dict(start_state['activeTrades']), dict(end_state['activeTrades'])
 fields = ['symbol', 'direction', 'executionMode', 'brokerId', 'accountId', 'assetClass',
@@ -56,7 +56,9 @@ assert start_state['symbolEntryHalts'] == end_state['symbolEntryHalts']
 
 counts, sources_seen, frames_seen = Counter(), Counter(), Counter()
 state_checks, mark_checks, rejected_marks, unavailable_states = [], 0, 0, 0
-price_packets = 0
+price_packets, market_only_price_packets = 0, 0
+latest_admitted = dict(start_state['lastPriceTimes'])
+older_rest_marks = 0
 known_trades = {**start_trades, **end_trades}
 start = datetime.datetime.fromtimestamp(new['ogz-prime-v2']['startedAtMs'] / 1000, datetime.timezone.utc)
 raw = private / 'activation-dashboard.jsonl'
@@ -68,14 +70,18 @@ for line in raw.read_text().splitlines():
     if msg['type'] == 'trace_event' and msg['event'] == 'LAST_PRICE_INFLUENCE':
         data = msg['fields']
         assert isinstance(data['observedAtMs'], (int, float)) and data['observedAtMs'] > 0
+        assert isinstance(data['eventTime'], (int, float))
+        assert 0 < data['eventTime'] <= data['observedAtMs'], data
         sources_seen[data['source']] += 1
         frames_seen[data['timeframe']] += 1
         if data['markUpdated']:
-            assert isinstance(data['eventTime'], (int, float))
-            assert 0 < data['eventTime'] <= data['observedAtMs'], data
+            latest_admitted[data['symbol']] = data['eventTime']
             mark_checks += 1
         else:
             rejected_marks += 1
+            if data['source'] == 'boot_rest_hydration':
+                assert data['eventTime'] < latest_admitted[data['symbol']]
+                older_rest_marks += 1
     elif msg['type'] == 'state_update':
         state = msg['state']
         if state['equity'] is None:
@@ -96,6 +102,10 @@ for line in raw.read_text().splitlines():
         state_checks.append({'receivedAt': item['receivedAt'], 'positions': len(state['positions']),
                              'equityDifference': state['equity'] - expected})
     elif msg['type'] == 'price':
+        valuation_keys = ('equity', 'totalPnL', 'equityIntegrity')
+        if not any(key in msg or key in msg['data'] for key in valuation_keys):
+            market_only_price_packets += 1
+            continue
         for key in ('equity', 'totalPnL', 'equityIntegrity'):
             assert msg[key] == msg['data'][key], key
         if msg['equity'] is not None:
@@ -111,9 +121,11 @@ receipt = {'verifiedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(
            'priorClosedRecordsPreserved': len(start_state['closedTrades']),
            'newClosedRecords': len(new_closed), 'existingSymbolHaltsPreserved': len(start_state['symbolEntryHalts']),
            'admittedPriceClocksVerified': mark_checks, 'unchangedOrRejectedMarks': rejected_marks,
+           'olderRestMarksDidNotRewindNativePrice': older_rest_marks,
            'priceObservationSources': dict(sources_seen), 'observedTimeframes': dict(frames_seen),
            'stateFramesReconciled': len(state_checks), 'stateChecks': state_checks,
            'unavailableStateFrames': unavailable_states, 'priceValuationPacketsChecked': price_packets,
+           'marketOnlyPricePackets': market_only_price_packets,
            'postRestartMessageCounts': dict(counts),
            'rawObservationBytes': raw.stat().st_size,
            'rawObservationSha256': hashlib.sha256(raw.read_bytes()).hexdigest(),

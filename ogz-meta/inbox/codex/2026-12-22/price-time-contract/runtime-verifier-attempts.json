@@ -1,0 +1,25 @@
+{
+  "sourceCommit": "a15e470b68b1514d0a3f8fa92c00bdd422258074",
+  "command": "python3 ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/verify-runtime.py",
+  "attempts": [
+    {
+      "exitCode": 1,
+      "failure": "KeyError: 'equity'",
+      "locationAtFailure": "fixtures/verify-runtime.py:100",
+      "cause": "The receipt helper required account fields on every price message.",
+      "productFailure": false
+    },
+    {
+      "exitCode": 0,
+      "result": "runtime-verification.json",
+      "correction": "Classify only packets with no valuation fields at either envelope level as market-only; require all fields on account-bearing packets. Separately verify older REST marks against the latest admitted native timestamp."
+    }
+  ],
+  "sourceEvidence": [
+    "ogzprime-ssl-server.js:1725",
+    "ogzprime-ssl-server.js:2282",
+    "core/CandleProcessor.js:1295"
+  ],
+  "custodyBaselineCorrection": "Use private/activation-start-state.json, captured immediately before the actual restart, instead of the earlier preflight capture.",
+  "productionChangedForFixture": false
+}

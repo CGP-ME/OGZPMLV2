@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-22T05:02:18.637727+00:00",
+  "intervalStartCapture": "runtime-before.json",
+  "intervalEndCapture": "runtime-observed.json",
+  "streams": {
+    "pm_out_log_path": {
+      "startOffset": 98647471,
+      "endOffset": 98873661,
+      "bytes": 226190,
+      "sha256": "6888b0ef70910c2301830bd4caf1b74a4b460796b9fbc2cbe6a1cad2fb04237d"
+    },
+    "pm_err_log_path": {
+      "startOffset": 1403096,
+      "endOffset": 1403171,
+      "bytes": 75,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e"
+    }
+  },
+  "exceptionMarkerCounts": {
+    "uncaught": 0,
+    "unhandled": 0,
+    "TypeError": 0,
+    "ReferenceError": 0,
+    "fatal": 0
+  },
+  "startupReadyObserved": true,
+  "configurationProof": {
+    "timestamp": "2026-12-22T04:57:10.368Z",
+    "configFingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+    "mode": {
+      "value": "paper",
+      "source": "config:settings.json:launchProfiles.paper.mode"
+    },
+    "authenticatedSettingsFingerprintMatches": true
+  },
+  "stderrLines": [
+    "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+  ],
+  "stderrQualification": "The one WebSocket-close message is retained without old/new PID attribution; eight later state frames reached the authenticated observer.",
+  "snapshotMessages": [
+    "[Snapshot #40] $391.45 | REGIME_SOURCE_NOT_ATTACHED | Conf: 0.0% | Pos: 305.3138307006696 | Candles: 250 | Trades: 0",
+    "[Snapshot #1] PRICE_NOT_READY | REGIME_SOURCE_NOT_ATTACHED | Conf: 0.0% | Pos: 305.3138307006696 | Candles: 0 | Trades: 0"
+  ],
+  "limits": [
+    "Marker search is bounded and is not a universal absence-of-errors claim.",
+    "The initial snapshot reports PRICE_NOT_READY and REGIME_SOURCE_NOT_ATTACHED. Later transport valuation is priced; this receipt does not certify that separate snapshot renderer or regime attachment."
+  ]
+}

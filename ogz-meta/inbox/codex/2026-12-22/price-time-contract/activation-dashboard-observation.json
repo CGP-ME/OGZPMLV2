@@ -1,0 +1,90 @@
+{
+  "startedAt": "2026-12-22T04:56:48.448Z",
+  "durationMs": 240000,
+  "sessionAuthentication": true,
+  "messageCounts": {
+    "auth_success": 1,
+    "state_update": 9,
+    "bot_thinking": 13,
+    "broker_status": 161,
+    "settings_result": 17,
+    "depth_update": 2665,
+    "market_internals": 681,
+    "price": 1680,
+    "ticker_price": 455,
+    "cvd_update": 148,
+    "trace_event": 11373,
+    "divergence": 65,
+    "bot_state": 5,
+    "narrator_event": 8,
+    "journal_snapshot": 6,
+    "pattern_analysis": 6,
+    "signal_analysis": 6,
+    "golden_setup_state": 6
+  },
+  "traceEventCounts": {
+    "CANDLE_INGRESS": 1225,
+    "CANDLE_NORMALIZED": 1225,
+    "LAST_PRICE_INFLUENCE": 1232,
+    "CANDLE_PROCESSOR_RECEIVED": 1225,
+    "CANDLE_ACCEPTED": 2968,
+    "CANDLE_OBSERVATION_ONLY": 350,
+    "EXIT_ONLY_START": 15,
+    "DECISION_AUTOPSY": 21,
+    "NATIVE_HISTORY_SAVE": 4,
+    "CANDLE_HISTORY_APPLIED": 14,
+    "NATIVE_HISTORY_RESTORE": 7,
+    "BOOT_REST_HYDRATION_CANDLE": 3056,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 6,
+    "ANALYSIS_START": 6,
+    "STRATEGY_HISTORY": 6,
+    "STRATEGY_DECISION": 6,
+    "DECISION_SKIP": 6
+  },
+  "rawTraceSelection": [
+    "LAST_PRICE_INFLUENCE",
+    "LAST_PRICE_REJECTED",
+    "LAST_PRICE_RESTORE_REJECTED",
+    "NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED",
+    "NATIVE_FEED_SYMBOL_ALARM",
+    "NATIVE_FEED_SYMBOL_HALT",
+    "NATIVE_FEED_RECOVERED"
+  ],
+  "unavailableSettingsResponses": [],
+  "settingsVerified": true,
+  "settingsMismatches": [],
+  "observedControls": {
+    "observability.evalTraceEnabled": {
+      "value": false,
+      "label": "Developer console trace detail"
+    },
+    "observability.diagnostics.maxBytes": {
+      "value": 268435456,
+      "label": "Combined developer console cleanup target"
+    },
+    "observability.diagnostics.maxAgeDays": {
+      "value": 7,
+      "label": "Developer console observed-prefix retention"
+    },
+    "observability.diagnostics.fullPolicy": {
+      "value": "expire_old_diagnostics",
+      "label": "Full console storage policy"
+    }
+  },
+  "settingsFingerprints": [
+    {
+      "fingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+      "role": "bot",
+      "settings": 26,
+      "internals": 16,
+      "settingsHash": "c27381fb9b9bc5d240cb81e0f1b7069d6f91e3f1c6e9d336436feec8bc60a62b",
+      "internalsHash": "419119a28de4614c544d131c3f3da5c5f21f5ec79591f83fff121141d0014363"
+    }
+  ],
+  "naturalAnalysisCount": 6,
+  "connectionErrors": [],
+  "completedObservationWindow": true,
+  "completedAt": "2026-12-22T05:00:48.459Z",
+  "rawBytes": 1770249
+}

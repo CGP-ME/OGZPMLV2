@@ -25,7 +25,17 @@
     "fixtures/observe-dashboard.cjs",
     "fixtures/verify-runtime.py",
     "public-artifacts.json",
-    "preservation.json"
+    "preservation.json",
+    "RUNTIME.md",
+    "activation-command.json",
+    "activation-dashboard-observation.json",
+    "runtime-before.json",
+    "runtime-after.json",
+    "runtime-observed.json",
+    "runtime-verification.json",
+    "runtime-log-verification.json",
+    "runtime-verifier-attempts.json",
+    "runtime-delivery-preservation.json"
   ],
   "limits": "Only listed evidence is delivered; private source/state payloads remain local."
 }
