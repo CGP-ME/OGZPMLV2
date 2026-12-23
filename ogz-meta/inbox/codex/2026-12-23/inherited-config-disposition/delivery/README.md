@@ -1,0 +1,11 @@
+# Paper-only normal startup: inherited change reconciled
+
+The delivered ConfigLoader accepts normal paper launches and explicit file-backed backtests; a live launch profile is rejected at the canonical launch-mode owner. This implements Trey's recorded paper-on-launch instruction without silently rewriting a supplied live value. The two inherited live/TTP startup checks are removed only together with that earlier live rejection. Existing runtime EvalRuleEngine behavior is unchanged; this is not an implementation or certification of later live activation.
+
+The unpaired inherited removal of the 25% maximum-position startup admission check is **not delivered**. Actual file/Save contrasts showed it allowed 0.30 at boot while the same customer's settings writer rejected 0.30. Retaining the existing check preserves the already exposed 0.25 allowable maximum and active 0.05 setting. No new allowed sizing domain, hidden override or calibrated value is selected.
+
+The [independent disposition](../README.md) executes seven source variants, ten groups each, distinguishing paper launch, typed backtest, live/TTP combinations, file/Save sizing, actual long/short planning and existing runtime settings/router/mode consumers. Root then executed the exact composed staged candidate: tree b332c80456084c660155e025babd1752f71a85d9 on 52f3f6ca, with 191 frozen source files and 156 matching actual imported project modules. All ten groups completed. The retained results distinguish source/method execution from a full runtime startup.
+
+[Evidence archive](synthetic-evidence.zip) and [member manifest](evidence-manifest.json) retain the exact patch, captured sources, commands and observed results. Parent source preparation initially looked for the owned ConfigLoader among dependencies; its KeyError occurred before helper execution. The corrected preparation reads the separately named owned source. No production edit was made by that preparation error.
+
+Clean independent Astra review is used under Trey's Mercury exception. Normal paper/runtime activation of this composed delivery remains pending. No real order, full BacktestRunner replay, browser authentication, broker connection or future live-activation path is claimed. Existing settings values are preserved. The unrelated ConfigLoader field-order edits remain outside this commit and recoverable for cleanup.

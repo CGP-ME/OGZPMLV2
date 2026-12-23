@@ -410,7 +410,9 @@ function loadDotenvValues(envPath) {
   }
 }
 
-const VALID_LAUNCH_MODES = Object.freeze(new Set(['live', 'paper', 'backtest']));
+// Launch profiles describe paper startup or file-backed backtesting, never
+// permission to activate live trading (Trey's walk, Part A10).
+const VALID_LAUNCH_MODES = Object.freeze(new Set(['paper', 'backtest']));
 const VALID_DIRECTION_FILTERS = Object.freeze(new Set(['both', 'long_only', 'short_only']));
 const VALID_SESSION_ROUTER_MODES = Object.freeze(new Set(['static', 'scheduled']));
 const VALID_SESSION_ROUTER_STATIC_SESSIONS = Object.freeze(new Set(['stocks', 'crypto']));
@@ -446,7 +448,7 @@ function resolveLaunchProfileName(sourceEnv, launchProfiles = requireLaunchProfi
 function normalizeLaunchMode(profileName, profile) {
   const mode = String(profile?.mode || '').trim().toLowerCase();
   if (!VALID_LAUNCH_MODES.has(mode)) {
-    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be live, paper, or backtest`);
+    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be paper or backtest; live activation is not a launch setting`);
   }
   if (typeof profile.confirmLive !== 'boolean') {
     throw new Error(`[ConfigLoader] launchProfiles.${profileName}.confirmLive must be boolean`);
@@ -1853,7 +1855,7 @@ function validate(config, sources = {}, opts = {}) {
     errors.push('mode.launchProfile must resolve from PROFILE or config/settings.json launchProfiles.defaultProfile');
   }
   if (!VALID_LAUNCH_MODES.has(config.mode.execution)) {
-    errors.push(`mode.execution must be live, paper, or backtest; got ${config.mode.execution || '(missing)'}`);
+    errors.push(`mode.execution must be paper or backtest at launch; got ${config.mode.execution || '(missing)'}`);
   }
   if (config.mode.backtest && !activeRunDescriptor) {
     errors.push('backtest mode requires a typed BACKTEST_RUN_DESCRIPTOR_PATH');
@@ -2026,12 +2028,6 @@ function validate(config, sources = {}, opts = {}) {
     if (!minTradeConfidenceExplicit) {
       errors.push(`LIVE_TRADING=true requires launchProfiles.<profile>.confidence.minTradeConfidence, got ${minTradeConfidenceSource || 'missing'}`);
     }
-  }
-  if (config.mode.liveTrading && config.evalRules.enabled !== true) {
-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false because EvalRuleEngine fails open when disabled');
-  }
-  if (config.mode.liveTrading && config.evalRules.enabled === true && config.evalRules.ttp.enabled !== true) {
-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false while eval rules are enabled because TTP rules fail open when disabled');
   }
   if (config.mode.liveTrading && config.webhookOrders.enabled && !config.webhookOrders.webhookUrl) {
     errors.push('LIVE_TRADING=true cannot run with WEBHOOK_ORDERS_ENABLED=true and missing SIGNALSTACK_WEBHOOK_URL');

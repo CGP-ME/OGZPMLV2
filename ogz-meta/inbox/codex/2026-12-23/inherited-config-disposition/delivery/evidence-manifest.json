@@ -1,0 +1,182 @@
+{
+  "archive": "synthetic-evidence.zip",
+  "bytes": 4250000,
+  "sha256": "8654716df094fa1ad3e3d247083cc2e942cdc61341db4b4503c2944b3e1528be",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/MANIFEST.md",
+      "bytes": 1250,
+      "sha256": "6ed29389daebd4dea42e7d51d67ed03f4e8066a52b7c9cb1fe1c7aade16b9e5b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/README.md",
+      "bytes": 6355,
+      "sha256": "f86779279c312e3d0552195ef4361bd57be0d77f29122871e2c2014840505308"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/artifact-manifest.json",
+      "bytes": 3647,
+      "sha256": "69f8960c55bf7a77b2f39add1eabc1198e83a51342830ada1ccf274e073b1c25"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/comparisons.json",
+      "bytes": 48413,
+      "sha256": "59aff665172be6ff78c2553dda707c91c6cc9d038539f0e7e5b71b827a98edc8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/MANIFEST.md",
+      "bytes": 440,
+      "sha256": "1ff353ac74a64255abdadd149333921fa31e10db6251df91341947994ac4f70e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/README.md",
+      "bytes": 2372,
+      "sha256": "33836f0f99b4232366214edeb7a4b83120d6617bff1b370f198f048426a15a0e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/candidate.patch",
+      "bytes": 3096,
+      "sha256": "5eb087606648a720f41f5ea949eb74c8ba6344489f9c6598e08bbde9fff7705c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/fixtures/probe.cjs",
+      "bytes": 11127,
+      "sha256": "a628728dee9f8389e78882135ffbc975ee5edbbbd2e3a0af373f7de1dce035dd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/fixtures/source.json",
+      "bytes": 1466110,
+      "sha256": "78a94cac8c10f58fafcdf8d755286c983c5fbc458277bee9730a2ad53aa1c22a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/preparation-limit.json",
+      "bytes": 339,
+      "sha256": "7b45a905eda0424bd25f8ec5e11c4b1bd0c6ff4d42222feded02f1fa3e07c305"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/run.py",
+      "bytes": 2098,
+      "sha256": "598c21e6b764e0a919a6153de9195cf7971ab05ba07d954c593157f94cc6b2c5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/source-pin.json",
+      "bytes": 19930,
+      "sha256": "c27b265b5309c96b26f31fbb840cb6195acccee4107b4e96f8d02fbe45486b99"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/delivery/working_restore_size-results.json",
+      "bytes": 783803,
+      "sha256": "e79666f04b410e91194f06e64d1edeca7e7973602b70b104d6fa73a552c9ef6f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/fixtures/probe-initial.cjs",
+      "bytes": 11079,
+      "sha256": "d00610c4c40e1c3a6b14e8b9addaf14252b79f0b76aeeec76ff2f69f599b4241"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/fixtures/probe.cjs",
+      "bytes": 11127,
+      "sha256": "a628728dee9f8389e78882135ffbc975ee5edbbbd2e3a0af373f7de1dce035dd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/fixtures/source-initial.json",
+      "bytes": 1777411,
+      "sha256": "c281d5626417a3671294711ee28c248fc34b7a996a12ce441584be99efd493e0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/fixtures/source.json",
+      "bytes": 1840399,
+      "sha256": "7ee573d8739904c24b78ef9da9041a537a42ddd65340d1d5adac0d10040b7867"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/head-results.json",
+      "bytes": 778927,
+      "sha256": "21d432c9723cb9cb8c05d3a144e4f271284380047bf35ad46904b3a9473f4ca0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/launch_delta_only-results.json",
+      "bytes": 780310,
+      "sha256": "2365eb96ceb567c4b503834a1247cb47654c9040e97fd9fa0ae40b589b9990d2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/live-ttp-disposition.json",
+      "bytes": 3482,
+      "sha256": "c6bf25bce0472f3b351fb0eebd7827a75e7c0848d7a6aca82709d53d393e0d3d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/maximum-position-disposition.json",
+      "bytes": 3316,
+      "sha256": "7c8878950f83f31d53690ab82d3bfa705432f54dc71b616a5009afb843fbacb6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/paper-launch-disposition.json",
+      "bytes": 3592,
+      "sha256": "4e801973785efb93bce4ee77cfc8cdbd095685e7afa0860713171aeffd8cd0e4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/paper_only-results.json",
+      "bytes": 778133,
+      "sha256": "d6621b4be22e72c0c2d22f4866693c1ce4a330de0fc87f9e626a633e245a5cbf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/paper_only.patch",
+      "bytes": 1827,
+      "sha256": "dbe367fcbc2fcc9010ec0039511a45fa4b20f296fa35c648603de41527228b07"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/run-probes.py",
+      "bytes": 2085,
+      "sha256": "83c27e6a2a89ff2a15358b6f713a39387f9f71462463931fe09026b20a99c9b9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/size_only-results.json",
+      "bytes": 781100,
+      "sha256": "36ff1746e54f4b73f4c540c325b0fe5e0cf828e58ae4b3f4371415beae13faf0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/size_only.patch",
+      "bytes": 547,
+      "sha256": "9d5ee687bd8f76ca26600d904982ed7445c4cd22b730f4954f66a282a7641f38"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/source-pin.json",
+      "bytes": 21095,
+      "sha256": "82fb3ff2d4459f5a07f4a2e0954dfdbf7b978f3382a7475ed09cb90650b43afb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/ttp_only-results.json",
+      "bytes": 779444,
+      "sha256": "3ba52ba97a344b5604d62d837afe8e5dbe11cd9a7f2b56c6baf5d4ee59296280"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/ttp_only.patch",
+      "bytes": 1045,
+      "sha256": "758cee0239babd564b3152a2f862d3609ec749c9ec5d47fb3538dbf34477fed8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/working-previous-1.json",
+      "bytes": 10890,
+      "sha256": "a61f9390589b4aac7eb5e77a69887f876b14694904888dcb9448ad10dbf46d31"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/working-results.json",
+      "bytes": 785914,
+      "sha256": "897b3fd4818ac8eed834493d824c8afdd98711034ae32fbbe2cbaa0e30b444d5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/working-versus-head.patch",
+      "bytes": 18881,
+      "sha256": "0b8373ace7aba1fb9db11913903ccf6d76305af4a50cb6a6b05abe0aa5ed78c4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/working_restore_size-results.json",
+      "bytes": 783777,
+      "sha256": "2dd89b633a0221b54946e895c49a767690da2382918ba23062309788793b0cae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-config-disposition/working_restore_size.patch",
+      "bytes": 547,
+      "sha256": "6800d13272d53fe7db35dd92c8b8d93ba12eb2014f3ef05e01f5097f0e5e416c"
+    }
+  ]
+}
