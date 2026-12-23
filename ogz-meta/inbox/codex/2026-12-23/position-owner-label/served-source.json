@@ -1,0 +1,9 @@
+{
+  "path": "/js/panels/open-positions.js",
+  "status": 200,
+  "contentType": "application/javascript; charset=UTF-8",
+  "servedSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0",
+  "currentSourceSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0",
+  "sourceMatches": true,
+  "proof": "Read-only local HTTP delivery; no visual browser rendering claim"
+}

@@ -944,3 +944,9 @@ separate from proving these mechanisms.
 - **Path/surface:** OrderExecutor instruction producer -> saved trade -> TradeJournalBridge -> ENTRY journal and TradeReplayCapture entry -> completed replay JSON.
 - **Evidence:** [Pinned before/after and independent review](../../2026-12-23/replay-entry-instructions/README.md) execute real long/short MARKET/LIMIT entries, normalization, saved state/journal and replay reload. The missing replay field is repaired without changing dispatch.
 - **Limits:** Existing historical entries remain unknown. Replay exit facts in this check are synthetic storage inputs. Runtime activation/natural new entry, browser rendering and actual broker fills remain unproved by this delivery. No new provisional value.
+
+### December 23 — Position strategy label (OBS-008, OBS-013)
+
+- **Question/surface:** Which strategy owns each open position? The position row now displays its existing owner value and explicitly labels unavailable ownership.
+- **Path/evidence:** Activated StateManager owner projection -> existing OpenPositions normalizer -> textContent owner cell. [Pinned handler/template executions, independent review and served-source hash](../../2026-12-23/position-owner-label/README.md) cover refresh, both directions, unknown ownership and closure.
+- **Limits:** Actual local HTTP serves the candidate; natural backend packets were verified separately. No real-browser pixel/layout/freshness proof. Legacy scalar messages lack owner provenance. No trading rule or calibrated value changes.

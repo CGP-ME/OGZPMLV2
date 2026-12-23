@@ -1,0 +1,9 @@
+{
+  "base": "bd20c4cee5c804397fdbf51b6e28fb481b744dfd",
+  "candidate": "1add82d999d776ac898532aae9e102eaa56d9fd4",
+  "paths": [
+    "public/js/panels/open-positions.js"
+  ],
+  "baseSha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+  "candidateSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0"
+}

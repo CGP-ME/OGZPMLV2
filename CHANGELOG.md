@@ -1,3 +1,9 @@
+## 2026-12-23 — Display strategy ownership on each active-position row
+
+- **Problem/repair:** Correct strategy-owner data was already delivered and retained in the panel but omitted by its template. The existing position row now displays Strategy with that owner, or explicit Unavailable. Assignment uses textContent; no order, accounting, setting or strategy rule changes.
+- **Verification/review:** [Source and compact receipts](ogz-meta/inbox/codex/2026-12-23/position-owner-label/README.md) retain base/candidate actual-module execution. [Independent Astra](ogz-meta/inbox/codex/2026-12-23/position-owner-label-review/README.md) executes long/short, refresh/change/absence, price/watchlist/time updates, stop rerender and closure; no candidate-introduced defect reproduced. Review uses Trey's Mercury exception, without a paid call or new Jest test.
+- **Delivery/limits:** Local HTTP returns the exact reviewed module hash. Prior paper activation separately proves real owner packets. DOM/socket doubles establish handler/template behavior, not a real browser's layout or freshness. Legacy scalar packets lacking provenance remain Unavailable. No PM2 restart or provisional numerical value; catalog updated and unrelated dirty bytes preserved.
+
 ## 2026-12-23 — Preserve requested and resolved entry instructions in replay
 
 - **Problem/repair:** Replay entry capture discarded instructions that the actual executor, saved position and ENTRY journal already retained. Store the same detached instruction object at TradeReplayCapture's entry producer; existing completion/reload carries it unchanged. One production line; no trading-policy or numeric changes.

@@ -1,0 +1,32 @@
+diff --git a/public/js/panels/open-positions.js b/public/js/panels/open-positions.js
+index faa53649..0feb64d1 100644
+--- a/public/js/panels/open-positions.js
++++ b/public/js/panels/open-positions.js
+@@ -232,6 +232,13 @@
+                 color: var(--text-primary);
+             }
+ 
++            .op-owner {
++                grid-column: 1 / -1;
++                color: var(--text-secondary);
++                white-space: normal;
++                overflow-wrap: anywhere;
++            }
++
+             .op-broker {
+                 display: inline-flex;
+                 align-items: center;
+@@ -623,8 +630,13 @@
+             <div class="op-cell op-pnl ${pnl.value < 0 ? 'negative' : ''}" id="opPnlDol-${position.symbol}-${position.broker}-${position.openedAt}">${pnl.dollar}</div>
+             <div class="op-cell op-pnl ${pnl.value < 0 ? 'negative' : ''}" id="opPnlPct-${position.symbol}-${position.broker}-${position.openedAt}">${pnl.percent}</div>
+             <div class="op-cell op-time" id="opTime-${position.symbol}-${position.broker}-${position.openedAt}">${timeHeld}</div>
++            <div class="op-cell op-owner"></div>
+         `;
+ 
++        const strategyOwner = typeof position.strategy === 'string' && position.strategy.trim()
++            ? position.strategy : 'Unavailable';
++        row.querySelector('.op-owner').textContent = `Strategy: ${strategyOwner}`;
++
+         const stopInput = row.querySelector('.op-stop-input');
+         const stopButton = row.querySelector('.op-stop-button');
+         const editKey = stopEditKey(position);

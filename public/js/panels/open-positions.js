@@ -232,6 +232,13 @@
                 color: var(--text-primary);
             }
 
+            .op-owner {
+                grid-column: 1 / -1;
+                color: var(--text-secondary);
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
+
             .op-broker {
                 display: inline-flex;
                 align-items: center;
@@ -623,7 +630,12 @@
             <div class="op-cell op-pnl ${pnl.value < 0 ? 'negative' : ''}" id="opPnlDol-${position.symbol}-${position.broker}-${position.openedAt}">${pnl.dollar}</div>
             <div class="op-cell op-pnl ${pnl.value < 0 ? 'negative' : ''}" id="opPnlPct-${position.symbol}-${position.broker}-${position.openedAt}">${pnl.percent}</div>
             <div class="op-cell op-time" id="opTime-${position.symbol}-${position.broker}-${position.openedAt}">${timeHeld}</div>
+            <div class="op-cell op-owner"></div>
         `;
+
+        const strategyOwner = typeof position.strategy === 'string' && position.strategy.trim()
+            ? position.strategy : 'Unavailable';
+        row.querySelector('.op-owner').textContent = `Strategy: ${strategyOwner}`;
 
         const stopInput = row.querySelector('.op-stop-input');
         const stopButton = row.querySelector('.op-stop-button');
