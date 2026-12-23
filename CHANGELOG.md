@@ -1,3 +1,9 @@
+## 2026-12-23 — Correct inherited review receipt classification at the existing parser
+
+- **Problem/change:** The inherited bounded-review receipt logic accepted uppercase `CANNOT_VERIFY` as a completed lifecycle and treated the next field heading as a blank rationale. Reused the existing adversarial parser's normalized verdict and field boundaries instead of maintaining independent regex semantics. Delivered the inherited explicit receipt wording with this correction; no new wrapper, retry or iteration policy.
+- **Actual verification:** Author executes 21 cases per immutable variant. Independent Astra executes 32 per variant plus four mixed-panel contrasts each, matching all 28 loaded module hashes. Actual source-tool, lifecycle, answer-presence, continuation and panel consumers run; returned answers, request transcripts and votes remain equal. [Full reports, source variants, commands and evidence](ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/delivery/README.md).
+- **Review/limits:** Clean scoped Astra review under Trey's Mercury exception. The original probe expectation error remains retained. Receipt completeness, answer delivery and ballot collection remain separate: an incomplete rationale does not erase an explicit ballot, and a collected clean vote does not prove a valid fix. Synthetic transport only; no paid provider, full CLI/RAG, billing or runtime acceptance claim. Tooling takes effect on its next invocation.
+
 ## 2026-12-23 — Reconcile the canonical absolute-position ceiling
 
 - **Change:** Deliver only `entryLogic.sizing.absoluteCapPercent: 0.15 -> 0.075` and settings revision 30 -> 31. This restores the recorded absolute ceiling through the existing customer-adjustable field, without hardwiring a broker fee or selecting profitable parameters. All other settings, including profile overrides, are identical.

@@ -1,0 +1,182 @@
+{
+  "archive": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/delivery/synthetic-evidence.zip",
+  "bytes": 2369023,
+  "sha256": "a241a10528f28884102d053e6687b077413a5e4d1574845002a8ead70fd509e3",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/MANIFEST.md",
+      "bytes": 1220,
+      "sha256": "09579dfcf1928515b811e3451788217c87877a9cd7a5f7b6f0edca1c56261c9f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/README.md",
+      "bytes": 9421,
+      "sha256": "ed5cb55ef449eeb937f4e23a41276a1ab45b0fa0d1887988abb315d24cd2997a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/artifact-manifest.json",
+      "bytes": 2279,
+      "sha256": "c4b88348ed1488121b6fd7a02a3a0a9e5f68b3a9170e9aae90740340f3c1b168"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/baseline-results.json",
+      "bytes": 160937,
+      "sha256": "65ff2f001d374668ed5774644bd527de11015869c4c438b57c73ec17bd38981e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/before-tracked.diff",
+      "bytes": 2487,
+      "sha256": "2efa105e3c4bffbb1a4344a9e97c445dc177ab800f3e0aa3565c6cdba712aa90"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/candidate-results.json",
+      "bytes": 162631,
+      "sha256": "91c84e1b992b423b2cfbbe43fc3d423b5a9867aa1adf61a5ced8c0e51f2745b4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/candidate.patch",
+      "bytes": 1927,
+      "sha256": "01f20f41b325d9660b0b60211f4f8121dd552d2a93794be86e356e384bea0037"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/comparisons.json",
+      "bytes": 34586,
+      "sha256": "886b6a6538e024f1a70b848311dc649fc9784200dee6041d62a7e2a2c4373b07"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/delivery/MANIFEST.md",
+      "bytes": 252,
+      "sha256": "42e60ca18cc7ebbdad5de32360cf0003b40effced13f8d1f83c8dfc6d37fae6b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/delivery/README.md",
+      "bytes": 1855,
+      "sha256": "99bd26a520a5a0c131e2236fa7a670ca7594cac3691bd5d2afd2c94dee820539"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/final-tracked.diff",
+      "bytes": 2591,
+      "sha256": "0f3fa9f269c3c6956754b02e16ba7f209975589329b22e32cf1da1a8cc7b9f8a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/fixtures/baseline-source.json",
+      "bytes": 1467167,
+      "sha256": "d42e03923969f6faefc96c0e27d0c3977b1aa72fc2c20389c6ae319afcd566ca"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/fixtures/bootstrap.cjs",
+      "bytes": 1906,
+      "sha256": "0c6022e97f7f9f85c85d7e34c4e9d9de4b3d4f25591ec38175bb4040c8d408e4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/fixtures/react-flow.cjs",
+      "bytes": 9782,
+      "sha256": "4983b031078aaebc5e52e86ef1b28ce4f4f85e52a519ee9721fa76b3d1b518cd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/fixtures/source.json",
+      "bytes": 1485347,
+      "sha256": "cdc8b18775eb5570869de43c6510449e5a5d66bf5607cb5716fb740801bc33ee"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/initial-fixture-label-error.json",
+      "bytes": 7944,
+      "sha256": "5951c950db8ac1b43271a730808c211503ca0242d4d69b68bc2359510de53405"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/review-source-pin.json",
+      "bytes": 21219,
+      "sha256": "f93b0a38d21790eaa9923b7ff1d81df5bf1f4c341b89454c49e0e1539ecfbc9c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/run-probes.py",
+      "bytes": 1996,
+      "sha256": "e9dee035a3d239d25eb31b831a8e27f521f8dd267d4dc0b0a21e194759d30a3a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction/source-before.json",
+      "bytes": 20261,
+      "sha256": "1d350a7bbf60cef2a8d35f0d7ecc9cf4eaf58c5452a17c572f4a2a5deaeb2b1e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/MANIFEST.md",
+      "bytes": 1042,
+      "sha256": "3773f23e5907d73c9e49f43aa71be2b1cc1576d79f5c1e11b0a11eec96589659"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/README.md",
+      "bytes": 8801,
+      "sha256": "38da67100933dc3326f88414936dfb279e2618e54a0a80386ca1fcca66881516"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/after.json",
+      "bytes": 2152,
+      "sha256": "27c7bc3ff263cb05cf7c18dd448acdd6628a7bfa4bbe667f2e2950a916b2505d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/artifact-manifest.json",
+      "bytes": 1490,
+      "sha256": "82e9140871c986f00acf4dfa82a5a51825ef62201c44f7d1b1b072b29c7871c8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/baseline.command.json",
+      "bytes": 1516,
+      "sha256": "9f95c76bf369f4e33a864ff632c03afed44ccaa56f62e387c995a1fa76a85f01"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/baseline.log",
+      "bytes": 13459,
+      "sha256": "4206f922286612e1732fd507f31ca650f93a29c3b89aad6415ed38ca6e19a962"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/baseline.results.json",
+      "bytes": 250147,
+      "sha256": "384c8ef80ef1e0e3424e816cc4350891012c5422c794e56fae259b1583515ce3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/before.json",
+      "bytes": 1732,
+      "sha256": "54dd9f797a4f77a6c0f84b01b4cab79b63e18e2ff76fdf831248e6a005e33464"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/candidate.command.json",
+      "bytes": 1517,
+      "sha256": "9dcdb85dc42fc92b725dcb51fe1fc12493fbbfe73edad10d16c7ef16e984e2bb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/candidate.log",
+      "bytes": 13647,
+      "sha256": "66ae0e8a8dc05ff061f5786b4b575a75a5feff7d9e81cf6083cfd04d524644db"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/candidate.results.json",
+      "bytes": 252902,
+      "sha256": "ac9e0aac3f732b32120b0a3c2db9240683edc54bbeba6aba61ef34557095e795"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/fixtures/bootstrap.cjs",
+      "bytes": 2447,
+      "sha256": "251c430a7701c80df1628d13f0e4c59a57ec08f1547c9ea2209671ab280b9075"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/fixtures/probe.cjs",
+      "bytes": 10748,
+      "sha256": "327bf88e9fbcafd2187359d425ecba5353559e89f8092a6eeafc83656a1ee613"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/fixtures/source-manifest.json",
+      "bytes": 21219,
+      "sha256": "f93b0a38d21790eaa9923b7ff1d81df5bf1f4c341b89454c49e0e1539ecfbc9c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/run.py",
+      "bytes": 2089,
+      "sha256": "2d800866e150137093e1c1f4b6819d6254eb57ddd4a1a1b4406d4d622a969fb4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-review-receipt-correction-review/verification-summary.json",
+      "bytes": 7994,
+      "sha256": "0373b22a97b87bda0d6ada1c1d0dcc1b6b45d8610dc7cfd7b0818972c37c9732"
+    }
+  ]
+}

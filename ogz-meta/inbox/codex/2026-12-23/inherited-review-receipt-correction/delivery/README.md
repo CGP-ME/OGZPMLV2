@@ -1,0 +1,9 @@
+# Review receipt classification delivery
+
+The complete tracked delta in `react-loop.js` retains the inherited explicit receipt wording and fixes its bounded-review field producer with the existing adversarial parser. An uppercase inability verdict no longer becomes a completed lifecycle, and a blank rationale no longer borrows the following heading. The response, call budget, tool requests and panel ballots remain distinct and unchanged.
+
+The [author report](../README.md) retains the inherited source, corrected source, initial fixture-label error and 21 before/after actual React/consumer cases. The [independent report](../../inherited-review-receipt-correction-review/README.md) executes 32 cases per immutable variant plus four mixed-panel contrasts each. All 28 loaded module hashes match. Root read both reports and verified that the complete staged file matches candidate SHA-256 `1f8fe2a2ca26cb552fa2f37c3a38e340af404416a8d7cf9b5fe6d90d1f6a8c75`.
+
+An explicit ballot can still be collected from an incomplete receipt. Panel `reviewComplete` describes vote collection, not sufficient evidence or permission to ship. This repair does not turn `no_break_found` into acceptance. Bounded 1/2/3-call handling, unlimited/default-unlimited behavior, 7,750 tokens, finalization failure/tool rejection and synthesis/no-tools paths are preserved.
+
+[Evidence archive](synthetic-evidence.zip) and [member manifest](evidence-manifest.json) retain both full source variants, exact commands, full synthetic answers and comparisons. No provider, billing, paid Mercury review, complete ask CLI, retrieval/indexer, durable ledger persistence, real market or broker was exercised. The clean independent Astra review is under Trey's Mercury exception. This developer tooling is read on its next invocation; no live-provider recovery or bot-runtime claim is made.

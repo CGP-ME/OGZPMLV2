@@ -900,7 +900,7 @@ async function runReactLoop(params) {
   const attackMode = !synthesis && (attack === true || hasAttackCommand(userQuery));
   const messages = [{
     role: 'system',
-    content: attackMode ? `${systemPrompt}\n\n${ATTACK_SYSTEM_PROMPT}` : systemPrompt,
+    content: (attackMode ? `${systemPrompt}\n\n${ATTACK_SYSTEM_PROMPT}` : systemPrompt) + ((!synthesis && (attackMode || explicitReviewContract)) ? '\nReturn literal VERDICT: found_break | no_break_found | cannot_verify, WHY THIS VERDICT: evidence rationale, and MISSING EVIDENCE: exact gaps or none, alongside existing receipt fields. Never infer a pass from an exhausted budget.' : ''),
   }];
   let responseTokenLimit = maxTokens == null ? client.maxTokens : maxTokens;
   if (client.minimumTokens > 0 && responseTokenLimit < client.minimumTokens) {
@@ -1125,9 +1125,21 @@ async function runReactLoop(params) {
     }
 
     const content = assistantMsg.content || '(empty content)';
-    if (lifecycle) {
+    if (boundedReview) {
+      const { extractField, parseAdversarialReviewAnswer } = require('./adversarial-review');
+      const verdict = parseAdversarialReviewAnswer(content).verdict;
+      const rationale = extractField(content, 'WHY THIS VERDICT');
+      const missing = extractField(content, 'MISSING EVIDENCE');
+      const valid = ['found_break', 'no_break_found', 'cannot_verify'].includes(verdict) && rationale && missing &&
+        (verdict !== 'cannot_verify' || !/^(none|n\/a)\.?$/i.test(missing));
+      if (!valid) return attachToolTelemetry({ answer: content, rawFinalAnswer: assistantMsg,
+        termination: 'review_receipt_incomplete', iterations: iteration, history, candidateSet,
+        toolsAvailable, iterationLimit, lifecycle: { ...lifecycle, status: 'incomplete',
+          missingFields: ['explicit verdict, rationale and exact missing evidence required'] },
+        providerAttempts: providerAudit ? providerAudit.attempts : [],
+        ...(explicitReviewContract ? { explicitContinuation: explicitReviewContract.receipt() } : {}) }, history);
       lifecycle.finalizationReached = true;
-      lifecycle.status = 'reviewer_answer_received';
+      lifecycle.status = verdict === 'cannot_verify' ? 'incomplete' : 'reviewer_answer_received';
     }
     if (noTools) {
       const answerQuality = assessFinalAnswerQuality(content, history);
