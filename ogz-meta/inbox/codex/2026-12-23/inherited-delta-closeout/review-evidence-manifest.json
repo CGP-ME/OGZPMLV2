@@ -1,0 +1,392 @@
+{
+  "archive": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout/review-and-native-evidence.zip",
+  "bytes": 1964092,
+  "sha256": "8638ce2e9e8746505db7b26a92902ea5980431a4334267c829e91a41762ce181",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout/archive-secret-scan.log",
+      "bytes": 127,
+      "sha256": "f43a30453b663ef4b616fdee7931be50de23bcd8456eca9712000c98dcf9eeed"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout/config-archive-secret-scan.log",
+      "bytes": 127,
+      "sha256": "dae1fccfca185fb9902a633a1a937a97d6962ed1905b7f67d37b1c4db3df26d2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/MANIFEST.md",
+      "bytes": 3175,
+      "sha256": "aef01d529760929fdc0aeb2dd3f176cfbe4086154a292525ae491cb5bbcc415e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/README.md",
+      "bytes": 8117,
+      "sha256": "3414bd234b650ab32aca97154f76bad4d992446730276972ac3f56ed8f415b85"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/archive-verification.json",
+      "bytes": 5430,
+      "sha256": "bb122018e0494d818dedaa158fb172555330240a56af88a74bd7f56656cb260d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/base-result.json",
+      "bytes": 14584,
+      "sha256": "ac0947be5e391cfe68bff20c6400f3250cf7b11d60374361840285a29fc7dc4a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/candidate-result.json",
+      "bytes": 14830,
+      "sha256": "221f11e58edbe653f335539957c66630ce33243dce7d20eb8e7039940ffa14de"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/custody-output.txt",
+      "bytes": 133,
+      "sha256": "e2154f11ca095f93a8e49b65f917f356c4f96989df76befd9060f96a5cd5edf1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/evidence/projection-base.log",
+      "bytes": 12194,
+      "sha256": "ed4c88021dbee67883ec9481e8063d7f094c80d39f5feaa66835e53f3536b811"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/evidence/projection-candidate.log",
+      "bytes": 12369,
+      "sha256": "4fb40aa4b79c4b55e0824d2ce48c4d61a5f77edc64ffa5230942841e74685297"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/fixtures/projection.cjs",
+      "bytes": 7050,
+      "sha256": "65da9cf0fea63847bd9745990c53725a1bd4c2fa560e44db8d13a2686712f2ae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/native-evidence-custody.json",
+      "bytes": 10436,
+      "sha256": "d30f29957287601805692d54f855917966f371701d1d2b02341d213c8c185850"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/projection-comparison.json",
+      "bytes": 2808,
+      "sha256": "1d03bf60eafa45a363eebd19ba6452b3265acbf597d5fbf810d3add74f248384"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/projection-consumer-search.json",
+      "bytes": 742,
+      "sha256": "14185929211b051b8048deb2882c13cc715a7eb7de13844585667165b8e6031c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/rebuild-output.txt",
+      "bytes": 216,
+      "sha256": "82a2b832dbeff7e71724a2790822fdb21362c28043c3bc4718b8d2eb73db7337"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/rebuild-source.py",
+      "bytes": 2356,
+      "sha256": "fdd46cf72959eeb17fb20577cac853d1713a291b906451feec8fbbf6c2cad596"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/run-projection.py",
+      "bytes": 1663,
+      "sha256": "b90f70f971879869b109bdd8e7f536e80d00d98202e660378385df91fd194338"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/source-manifest.json",
+      "bytes": 38487,
+      "sha256": "e9cff89876ec7c521f96c9b7d528b4fa0b61527d65c788d64f2f9360c15dec9f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/source-preservation.json",
+      "bytes": 1612,
+      "sha256": "0b7be091bf61e087c785d69429a0cf542c30c1b30780d4081b7193b57db18e7b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout-review/verify-custody.py",
+      "bytes": 3228,
+      "sha256": "8db01ad20ad15daca17e7be19ffb32239dcda822b8658dae433a7e69e1971812"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/MANIFEST.md",
+      "bytes": 1303,
+      "sha256": "ec51f2c1712d4bb04ea51aefa840ef5e46d5013cc888ca676e2904e667086837"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/README.md",
+      "bytes": 11949,
+      "sha256": "dc3b8071dbb626291e89b7ce476fb13389619b8e890e9c08eebbc752256b2376"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/additional-source-pin.json",
+      "bytes": 5098,
+      "sha256": "cce0fc7495397b4be9f5d3552dfa59cd58cf9f6c62fa59fed760fc2bdbdcdccc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/artifact-manifest.json",
+      "bytes": 5538,
+      "sha256": "e3a7ce6daeb8c42903240a4f01db2637dfe847e763bfc183c1a7fd741e8df7e2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/dependency-source-pin.json",
+      "bytes": 16672,
+      "sha256": "6c080abdb5f121cf61ef5db243b53215e518facd96696fbfd8d314d2f9233eae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/additional-source.json",
+      "bytes": 276355,
+      "sha256": "d4fbd975e0b1f3a41070d43b235b73fcd7102603da6fff513f73e7e0b66cc230"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/bootstrap.cjs",
+      "bytes": 1884,
+      "sha256": "4f8856fb8a5766b356ee8e4be56ac0fc0774206e78b7ad7147de9db6c5fc1812"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/dependency-source.json",
+      "bytes": 1181075,
+      "sha256": "4342963ff264ca9e48b43f2668e8fe8267ba491ae19e4fd07f0c5cf584c6b481"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/inherited-source.json",
+      "bytes": 71631,
+      "sha256": "2d335caa53d8704fb67ec7be5adef6fb0b51eca3033774f8db9973ceefdf7621"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/react.cjs",
+      "bytes": 6665,
+      "sha256": "9b91c38f02c6b85560455fcfe7363e8b13d00ae8b8b57db180b9e98e2afb9e6e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/replay.cjs",
+      "bytes": 5317,
+      "sha256": "a76dfdaabee896a9174935fe09027be041ccfbc9d0dbcd45e70331e946e59488"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/router.cjs",
+      "bytes": 7222,
+      "sha256": "b2636c15c42115c0481626309b2e20fd19f2dba9609bb02de9369d1a600e0105"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/fixtures/subscription.cjs",
+      "bytes": 3338,
+      "sha256": "8ebfeb18778b3e19c671bdefe830c6a6dbc67745f8a10b108b7442c09bcb222a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/inherited.patch",
+      "bytes": 10762,
+      "sha256": "db1d8b7d9dbadd73303bdf9073f92950ce19f65a7ea1637c89c019b0107ff652"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/preservation-before.json",
+      "bytes": 2068806,
+      "sha256": "1c4c4cf908b708391fb42abc002de8ef1c0f722489f53e0bf932df6c815b9341"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/preservation-final.json",
+      "bytes": 2506,
+      "sha256": "8e7b41ce967fa7b76f4bea56bb2a45fc43c69c3fda0688cddca2d8ae7026de83"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-final.command.json",
+      "bytes": 1720,
+      "sha256": "eb7813bdaa69e52f7efe0ba9d791a56b58fd8545fd7852cca846b85399384f0c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-final.log",
+      "bytes": 8390,
+      "sha256": "94157da17a6cc279dd7ba60ca524afcbb6fba536588ec961138b588a33c921d3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-final.results.json",
+      "bytes": 104961,
+      "sha256": "8c23f3680bd68b34ecc75bef1b75f7487b94311d6be3df435fbc0c79fe206af5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-v2.command.json",
+      "bytes": 1433,
+      "sha256": "d1062fa24d98762fac333cfbe0cd916d4865398bb4a5419afff4e4fe91f56c8f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-v2.log",
+      "bytes": 8398,
+      "sha256": "a274d3b6ae8d21659c3ba924a55d73ffc49411015ffd2d270062e54554d2e02b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base-v2.results.json",
+      "bytes": 104962,
+      "sha256": "19f802efa24e6095bc46e7c2fc771110b6ad8eea5530be43c25cfde382a7d76e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base.command.json",
+      "bytes": 1433,
+      "sha256": "8339baa762d5a94e35d61bd9e593a5893a241ccc4e66c34c44767ae30135eb8e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base.log",
+      "bytes": 3174,
+      "sha256": "d7e07b25fe0884df44bfe74af7035fb593f1bdcb7df548c8db0257b766363b35"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-base.results.json",
+      "bytes": 6003,
+      "sha256": "20afeff51d0d9bdf01e3813dca6fdee17675bcd9f643b65f336f00fb838c3fcb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-final.command.json",
+      "bytes": 1723,
+      "sha256": "81a0953082b7ed4a3399f4fdb67cb565e16051791357c6506bff4506e052a939"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-final.log",
+      "bytes": 8558,
+      "sha256": "1b22a15a8e91e6f7fe6f34614b0dc0327ebe225aeab5571f5f91079865c5619d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-final.results.json",
+      "bytes": 105597,
+      "sha256": "14cf9a2fdfa12564950c65380b99014cca75232c2570c5a8392768ae7ad094a3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-v2.command.json",
+      "bytes": 1436,
+      "sha256": "800831c46a9ef44e0b08a8129b0435e8f37fccbc53c23b9742706a778690bbd5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-v2.log",
+      "bytes": 8566,
+      "sha256": "6d15929ccfb0c743bbaaccfab64b58e362fa2f138f1385814a5e48c17b0b820f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current-v2.results.json",
+      "bytes": 105598,
+      "sha256": "0c1541859d12729a391916e6c6b1e28e870ef32e4e10edb274ae6cf4b5f28328"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current.command.json",
+      "bytes": 1436,
+      "sha256": "17af0580a54169bc8c489edaceae093e5b603d4e22d70e89fadc8ee130b0da6e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current.log",
+      "bytes": 3178,
+      "sha256": "3640a6e229c547c6a47b7502e77da717df06975bc4b94181c2086bf8e602fa0f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/react-current.results.json",
+      "bytes": 6006,
+      "sha256": "1561b8ef41486d7f95909afa098697b907f5d6910d74db3b8a23e7a164a2955b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-current.command.json",
+      "bytes": 1439,
+      "sha256": "f6253d88d527f44e670815c03360819a5e9989cf9084f2f87a25103981e46402"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-current.log",
+      "bytes": 1688,
+      "sha256": "4bf8c40b9e1243360faaa14ff822d3e7cdd881ab7fa23b2375fb7e74a39d1030"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-current.results.json",
+      "bytes": 3644,
+      "sha256": "badca6d98bb2b354cb9a7095c36552bf969277de9ef9c8e6ce5e65e84fe7a03c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-final.command.json",
+      "bytes": 1726,
+      "sha256": "95fe66f8bedd1266474e3a16fa8ea1d501d8bd5930b322105e7bb66bf56c9133"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-final.log",
+      "bytes": 1676,
+      "sha256": "57bbcd90f3348c73a3f87639f847a9eece8a1106d7d6d60032bc92374c6f7944"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/replay-final.results.json",
+      "bytes": 3643,
+      "sha256": "8c566bd443f346d3013fd5c48e7e375df52510d6ec0badadf8a93347e3ebd159"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current-final.command.json",
+      "bytes": 1726,
+      "sha256": "3c7dd1be8aa21316730f4e015291e3fc8b12c586ec1ab6b14c849425b586132d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current-final.log",
+      "bytes": 115452,
+      "sha256": "05147fc7b1b81fb21ee83fbacd955ce7438efebbc017ae1c848a3fc1bcb49762"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current-final.results.json",
+      "bytes": 55756,
+      "sha256": "f17f5314ca0d12cefd67e673c262ebd9ffab6203c7d324a64ce1d7ea015b63bb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current.command.json",
+      "bytes": 1439,
+      "sha256": "405f5731d2fc7809715887aafeda46b4482a2f61b73ba6e3a142731f2b604e46"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current.log",
+      "bytes": 114366,
+      "sha256": "684997f116be59cf18060c6c964901d908b9981f61b8cdc8555718dbc42a5731"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/router-current.results.json",
+      "bytes": 30735,
+      "sha256": "8a1be7cbd1e31ddfa2b7939f0b1ab183d3e768ad03967d9c17bce4e4420a628a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/run.py",
+      "bytes": 2174,
+      "sha256": "c9c53106843feddff6587a92ec3f0e1e522b7852e0fb3f143c437a25c850da3d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/source-before.json",
+      "bytes": 1271,
+      "sha256": "8672512dbfb032d416ffdc44d1c358028a6486ecfce893d53c8515dbffdda04c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/status-before.txt",
+      "bytes": 772,
+      "sha256": "f6630344b903366b5200975070344ac78fda6406ceb5c15ca02d5ac30484cdd2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-current.command.json",
+      "bytes": 1457,
+      "sha256": "6fb97e2f60ccea5a07b13acc2a7effe02f54420e76b665eb5f9a22a558d33d23"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-current.log",
+      "bytes": 871,
+      "sha256": "74206a1151318b9ca896765c6f18cc91824aa44afbc68580de9ecb79f164976e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-current.results.json",
+      "bytes": 1268,
+      "sha256": "fb44ea883e005a6546d7db16a7137312a3c33b2f09e60587c095b2b480b38931"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-final.command.json",
+      "bytes": 1744,
+      "sha256": "b5b603c23d256ef7ac4853cea262863693e3718641bfa3f1b1e6e81a969a72ac"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-final.log",
+      "bytes": 851,
+      "sha256": "04e706d3e089f978544003299a369064d9e6acb332d2ba941c88486e73b9d27b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/subscription-final.results.json",
+      "bytes": 1267,
+      "sha256": "9237a5cbad554b078c9efa73e5d192617a9eab2ba380bd7ff6875789b16da7a3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/inherited-tooling-disposition/verification-summary.json",
+      "bytes": 24273,
+      "sha256": "f267a340a687d63d367c58d2def55245072e32373d23728609917158bbcd3ef4"
+    }
+  ]
+}

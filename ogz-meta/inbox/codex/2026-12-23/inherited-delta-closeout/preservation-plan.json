@@ -1,0 +1,155 @@
+{
+  "at": "2026-12-23T02:33:27.939660+00:00",
+  "head": "52f3f6cada28e481c0fa26e3be073e877a4082d4",
+  "plannedOnly": true,
+  "paths": [
+    {
+      "path": "CHANGELOG.md",
+      "headSha256": "410e097bbdc8e56746ff7d1c43814769bc2d53f3022889c62471bb4f81d6e9ee",
+      "workingSha256": "17f076b1ec88ab9cc23cfe39ab008add24ba0c9dbe22b927257bf17d11a7f484",
+      "workingBytes": 2876436,
+      "headBytes": 2693538
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "headSha256": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+      "workingSha256": "2d6b536d2d0bec5480e9dd2e47e24c6d4915cd1fd2a9a54f6b1e0f7e34d0e613",
+      "workingBytes": 300620,
+      "headBytes": 300455
+    },
+    {
+      "path": "core/StateManager.js",
+      "headSha256": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+      "workingSha256": "aaf788781cc9014d7ba8eb1596c87252558c652197c595588a439be6e1eec252",
+      "workingBytes": 217730,
+      "headBytes": 217652
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "headSha256": "e8a466d562590352ad2461bbdfd0fb4f14f4b2fe22931c5f898038adfacc10be",
+      "workingSha256": "aecfd33cb7f2dd73d6ec843e7ccda802eeffb7b9de8c9d75976ff99a3aa4307e",
+      "workingBytes": 111543,
+      "headBytes": 108383
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "headSha256": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+      "workingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "workingBytes": 97289,
+      "headBytes": 97289
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "headSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "workingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "workingBytes": 23185,
+      "headBytes": 22479
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "headSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "workingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "workingBytes": 31470,
+      "headBytes": 30117
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "headSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "workingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "workingBytes": 9715,
+      "headBytes": 5042
+    }
+  ],
+  "archive": {
+    "path": "ogz-meta/inbox/codex/2026-12-23/inherited-delta-closeout/retained-working-deltas.zip",
+    "sha256": "80759d522294cb9b12a557af9fe524ecb12c1dfc65565ec540906abb61aaf9b0",
+    "bytes": 2200312,
+    "members": [
+      {
+        "path": "HEAD/CHANGELOG.md",
+        "sha256": "410e097bbdc8e56746ff7d1c43814769bc2d53f3022889c62471bb4f81d6e9ee",
+        "bytes": 2693538
+      },
+      {
+        "path": "WORKING/CHANGELOG.md",
+        "sha256": "17f076b1ec88ab9cc23cfe39ab008add24ba0c9dbe22b927257bf17d11a7f484",
+        "bytes": 2876436
+      },
+      {
+        "path": "HEAD/core/OrderExecutor.js",
+        "sha256": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "bytes": 300455
+      },
+      {
+        "path": "WORKING/core/OrderExecutor.js",
+        "sha256": "2d6b536d2d0bec5480e9dd2e47e24c6d4915cd1fd2a9a54f6b1e0f7e34d0e613",
+        "bytes": 300620
+      },
+      {
+        "path": "HEAD/core/StateManager.js",
+        "sha256": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+        "bytes": 217652
+      },
+      {
+        "path": "WORKING/core/StateManager.js",
+        "sha256": "aaf788781cc9014d7ba8eb1596c87252558c652197c595588a439be6e1eec252",
+        "bytes": 217730
+      },
+      {
+        "path": "HEAD/ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+        "sha256": "e8a466d562590352ad2461bbdfd0fb4f14f4b2fe22931c5f898038adfacc10be",
+        "bytes": 108383
+      },
+      {
+        "path": "WORKING/ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+        "sha256": "aecfd33cb7f2dd73d6ec843e7ccda802eeffb7b9de8c9d75976ff99a3aa4307e",
+        "bytes": 111543
+      },
+      {
+        "path": "HEAD/ogzprime-ssl-server.js",
+        "sha256": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+        "bytes": 97289
+      },
+      {
+        "path": "WORKING/ogzprime-ssl-server.js",
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "bytes": 97289
+      },
+      {
+        "path": "HEAD/test/mercury-astra-challenger.test.js",
+        "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "bytes": 22479
+      },
+      {
+        "path": "WORKING/test/mercury-astra-challenger.test.js",
+        "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "bytes": 23185
+      },
+      {
+        "path": "HEAD/test/session-router-fail-safe.test.js",
+        "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "bytes": 30117
+      },
+      {
+        "path": "WORKING/test/session-router-fail-safe.test.js",
+        "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "bytes": 31470
+      },
+      {
+        "path": "HEAD/test/trade-replay-capture-contract.test.js",
+        "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "bytes": 5042
+      },
+      {
+        "path": "WORKING/test/trade-replay-capture-contract.test.js",
+        "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "bytes": 9715
+      },
+      {
+        "path": "remaining.patch",
+        "sha256": "e33c2a1b420fdbb428ed1ef131461c2bcb25243af7cac4784ecc68ff199475e0",
+        "bytes": 399646
+      }
+    ]
+  }
+}

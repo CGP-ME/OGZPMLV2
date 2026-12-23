@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-23T02:45:57.036618+00:00",
+  "head": "d01c9fe2c469a0eb90f1d7e6a36209142e315848",
+  "restored": true,
+  "paths": [
+    {
+      "path": "CHANGELOG.md",
+      "beforeSha256": "14ede3cec82eef44cc5ce6cec21cd7595ae1eb67f271b8c9a294f499d7df73d0",
+      "afterSha256": "b251f0737eaa9c8ce5dd9372ac22d74b53bea5d7ee8e7a9c4a5decb4de83c22c",
+      "bytesPreservedOutsideArchivedDelta": 4813
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "beforeSha256": "2d6b536d2d0bec5480e9dd2e47e24c6d4915cd1fd2a9a54f6b1e0f7e34d0e613",
+      "afterSha256": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "core/StateManager.js",
+      "beforeSha256": "aaf788781cc9014d7ba8eb1596c87252558c652197c595588a439be6e1eec252",
+      "afterSha256": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "beforeSha256": "aecfd33cb7f2dd73d6ec843e7ccda802eeffb7b9de8c9d75976ff99a3aa4307e",
+      "afterSha256": "e8a466d562590352ad2461bbdfd0fb4f14f4b2fe22931c5f898038adfacc10be",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "beforeSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "afterSha256": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "beforeSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "afterSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "beforeSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "afterSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "beforeSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "afterSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "bytesPreservedOutsideArchivedDelta": 0
+    },
+    {
+      "path": "config/settings.json",
+      "beforeSha256": "f4fc03d49c99372db7cc10fd1311986fcb31b671f3ae7774002a8c95a46d8803",
+      "afterSha256": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "beforeSha256": "a3482daa9feaed90b89818b442d18fe43d74d7ec04949f574e2ab59b9ca1d9c3",
+      "afterSha256": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd"
+    }
+  ],
+  "indexUnchangedAndEmpty": true,
+  "trackedWorkingTreeMatchesHeadBeforeCloseoutDocumentation": true,
+  "preservedNewChangelogPrefixBytes": 4813,
+  "archivesVerifiedBeforeWrite": true,
+  "runtimeStateTouched": false,
+  "branchChanged": false
+}
