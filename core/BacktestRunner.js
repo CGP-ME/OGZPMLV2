@@ -324,7 +324,7 @@ class BacktestRunner {
         : [{ candleFile: dataPath, symbol, timeframe }];
       const streams = declaredStreams.map(stream => ({
         ...stream, declaredSymbol: stream.symbol, symbol: this.ctx.normalizeSymbol(stream.symbol),
-        candles: [], cursor: 0, attempted: 0, accepted: 0, processed: 0,
+        candles: [], cursor: 0, openCursor: 0, attempted: 0, accepted: 0, processed: 0,
         rejected: 0, warmupCandles: 0, evaluationCandles: 0,
         lastAccepted: null, sha256: null, suppliedMetadata: null,
         admission: { status: 'rejected', expectedCandles: null, validatedCandles: 0, failures: [] },
@@ -453,13 +453,16 @@ class BacktestRunner {
           }
         }
       };
-      // Availability is the supplied native interval end. All bars ending at
-      // that time enter their production contexts before any entry snapshot.
-      // Ties follow configured symbol, then observation/entry frame order.
+      // Closed rows become available at their supplied end. Native row opens
+      // are separate price observations at their supplied start, after all
+      // same-time closed-bar decisions. No future high/low/close enters an open.
       while (inputAdmission.status === 'accepted' && streams.some(stream => stream.cursor < stream.candles.length)) {
-        const batchTime = Math.min(...streams.filter(stream => stream.cursor < stream.candles.length)
-          .map(stream => stream.candles[stream.cursor].etime));
+        const batchTime = Math.min(...streams.flatMap(stream => [
+          ...(stream.cursor < stream.candles.length ? [stream.candles[stream.cursor].etime] : []),
+          ...(stream.openCursor < stream.candles.length ? [stream.candles[stream.openCursor].t] : []),
+        ]));
         const batch = streams.filter(stream => stream.candles[stream.cursor]?.etime === batchTime);
+        const openBatch = streams.filter(stream => stream.candles[stream.openCursor]?.t === batchTime);
         const isWarmup = Boolean(evaluationWindow && batchTime < evaluationWindow.startTimeMs);
         let currentStream = null;
         try {
@@ -538,8 +541,21 @@ class BacktestRunner {
               await this.ctx.checkExitsOnly(decisionSymbol);
             }
           }
+          for (const stream of openBatch) {
+            currentStream = stream;
+            const candle = stream.candles[stream.openCursor];
+            if (!isWarmup && entryOrder.includes(stream.timeframe)) {
+              const observation = { ...candleScope, symbol: stream.symbol, timeframe: stream.timeframe,
+                price: candle.o, eventTimeMs: candle.t, observedAtMs: candle.t,
+                candleStartMs: candle.t, source: 'replay_native_open' };
+              stateManager.updateLastPrice(stream.symbol, candle.o, candle.t, candle.t);
+              emitTrace(this.ctx, 'REPLAY_NATIVE_OPEN', observation);
+              await this.ctx.observeNativeEntry(observation);
+            }
+            stream.openCursor++;
+          }
           for (const stream of batch) { stream.cursor++; stream.processed++; processedCount++; }
-          batchCount++;
+          if (batch.length) batchCount++;
           // A symbol exhausts after its last supplied native close. Closing here,
           // after all normal cycles at this time, never backdates a later fill or
           // borrows another symbol's final price. Released capital is then real.
@@ -736,6 +752,7 @@ class BacktestRunner {
           entryEvaluationCount,
           scheduling: {
             availability: 'native_interval_end', sameClose: 'ingest_all_then_capture_all_then_evaluate',
+            entryTiming: 'supplied_native_open_after_same_time_closed_bar_decisions',
             symbolOrder: [...symbolOrder], observationOrder: [...observationOrder], entryOrder: [...entryOrder],
             equalTimeMarkOwner: 'last_supplied_frame_in_configured_observation_order',
             observationOnlyClose: 'production_exit_monitor_for_open_symbol_without_entry_cycle',

@@ -479,6 +479,11 @@ class LiquiditySweepDetector {
       hasSignal: true, direction: direction === 'bullish' ? 'buy' : 'sell', confidence,
       pattern: pattern.type, entry,
       entryType: pattern.type.includes('hammer') ? 'next_candle_open' : 'limit_order',
+      ...(pattern.type.includes('hammer') ? {
+        entryTiming: { type: 'next_candle_open', signalCandleStartMs: t(signalCandle),
+          notBeforeMs: signalCandle.etime,
+          expiresAtMs: signalCandle.etime + (signalCandle.etime - t(signalCandle)) },
+      } : {}),
       ...(entry !== null ? { orderTypeHint: 'LIMIT', limitPrice: entry } : {}),
       stopLoss, takeProfit, overrideLevels,
       box: { high: box.high, low: box.low, range: box.range, atrPct: box.atrPct },

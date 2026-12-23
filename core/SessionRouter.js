@@ -1286,7 +1286,7 @@ class SessionRouter extends EventEmitter {
     return null;
   }
 
-  _buildOhlcFence(expected) {
+  _buildOhlcFence(expected, onEvent = this.onOhlcCallback) {
     return (eventData) => {
       const rejectionReason = this._ohlcFenceRejectReason(expected);
       if (rejectionReason) {
@@ -1306,7 +1306,7 @@ class SessionRouter extends EventEmitter {
       event.sessionRouterSession = expected.sessionName;
       event.sessionRouterBrokerId = expected.brokerId;
 
-      return this.onOhlcCallback(event);
+      return onEvent(event);
     };
   }
 
@@ -1761,6 +1761,12 @@ class SessionRouter extends EventEmitter {
 
       const observationTimeframes = new Set([timeframe, ...this.ctx.observationTimeframes]);
       for (const symbol of this.stockSymbols) {
+        await this._executeBrokerIntent(transitionContext, 'alpaca', 'subscribe_trades', () => (
+          this.alpacaAdapter.subscribeToTicker(symbol, this._buildOhlcFence({
+            sessionName: 'stocks', adapter: this.alpacaAdapter, brokerId: 'alpaca',
+            epoch: Number(transitionContext.epoch), transitionId: transitionContext.transitionId,
+          }, event => this.ctx.handleNativeTrade(event)))
+        ), { symbol });
         if (typeof this.alpacaAdapter.subscribeToCandles === 'function') {
           for (const observationTimeframe of observationTimeframes) {
             await this._executeBrokerIntent(transitionContext, 'alpaca', 'subscribe_candles', () => (
@@ -2041,6 +2047,12 @@ class SessionRouter extends EventEmitter {
       }
       const observationTimeframes = new Set([timeframe, ...this.ctx.observationTimeframes]);
       for (const symbol of this.stockSymbols) {
+        await this._executeBrokerIntent(transitionContext, 'alpaca', 'subscribe_trades', () => (
+          this.alpacaAdapter.subscribeToTicker(symbol, this._buildOhlcFence({
+            sessionName: 'stocks', adapter: this.alpacaAdapter, brokerId: 'alpaca',
+            epoch: Number(transitionContext.epoch), transitionId: transitionContext.transitionId,
+          }, event => this.ctx.handleNativeTrade(event)))
+        ), { symbol });
         if (typeof this.alpacaAdapter.subscribeToCandles === 'function') {
           for (const observationTimeframe of observationTimeframes) {
             await this._executeBrokerIntent(transitionContext, 'alpaca', 'subscribe_candles', () => (

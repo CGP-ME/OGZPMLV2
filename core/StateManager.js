@@ -902,7 +902,7 @@ class StateManager {
    * FIX 2026-03-28: Available = Equity - capital already reserved in open trades
    * This prevents sizing off full equity while positions are open
    */
-  getAvailableCapital() {
+  getAvailableCapital(releasingDeferredOrder = null) {
     const equity = this.getEquity();
     if (equity === null) return null;
 
@@ -915,7 +915,16 @@ class StateManager {
     }
 
     for (const order of this.getBrokerOrders()) {
-      if (!order.settled && order.context.entryPlan) {
+      // The instruction already owns these dollars. Replanning its native-event
+      // release excludes only this exact unfilled owner, before the zero clamp.
+      const releasing = releasingDeferredOrder && order.status === 'deferred'
+        && order.context.entryPlan?.entryInstructions.requestedTiming?.type === 'next_candle_open'
+        && order.appliedQuantity === 0
+        && ['clientOrderId', 'symbol', 'brokerId', 'accountId'].every(key =>
+          order[key] === releasingDeferredOrder[key])
+        && ['symbol', 'brokerId', 'accountId', 'assetClass', 'executionMode', 'timeframe'].every(key =>
+          order.context.entryPlan[key] === releasingDeferredOrder.context?.entryPlan?.[key]);
+      if (!order.settled && order.context.entryPlan && !releasing) {
         reservedCapital += order.context.entryPlan.sizeUsd
           * (order.requestedQuantity - order.appliedQuantity) / order.requestedQuantity;
       }

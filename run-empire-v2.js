@@ -1047,6 +1047,15 @@ class OGZPrimeV14Bot {
               console.log(`[VIS][TradingCycle] waiting for new ${tf} candle boundary before analysis | symbol=${sym} etime=${candleResult.candle.etime}`);
             }
           }
+          if (evaluationFrame && eventData.candleClosed === false) {
+            // A forming update supplies its current native price, not a claim
+            // that the historical open remained executable until arrival.
+            const observation = { ...scopeEnvelope, symbol: sym, timeframe: tf,
+              price: markPrice, eventTimeMs: markEventTimeMs, observedAtMs: markObservedAtMs,
+              candleStartMs: ohlcTimestampMs(ohlcData[0]), source: 'native_forming_candle' };
+            this._trackRuntimeOperation(`native_entry:${sym}:${traceId}`,
+              () => this.tradingLoop.observeNativeEntry(observation), { reportFailure: true });
+          }
         } else {
           this.timeframeDiagnostics.nonActiveTimeframeDrops += 1;
           console.error(`[OHLC][TIMEFRAME-UNCONFIGURED] dropped unconfigured timeframe payload count=${this.timeframeDiagnostics.nonActiveTimeframeDrops} symbol=${sym} sourceTimeframe=${tf} activeTimeframe=${activeTf}`);
@@ -2266,6 +2275,32 @@ class OGZPrimeV14Bot {
     return null;
   }
 
+  handleNativeTrade(event) {
+    const symbol = normalizeRuntimeSymbol(event.symbol);
+    const eventTimeMs = ohlcTimestampMs(event.timestamp);
+    const observedAtMs = Date.now();
+    const scope = this.getCandleScopeEnvelope({ brokerId: event.sessionRouterBrokerId,
+      timeframe: this.candleTimeframe, sessionRouterEpoch: event.sessionRouterEpoch,
+      sessionRouterTransitionId: event.sessionRouterTransitionId });
+    const scopeIsCurrent = () => this.sessionRouter.activeCallbackEpoch === event.sessionRouterEpoch
+      && !this.sessionRouter.transitionInProgress && !this._shutdownRequested;
+    if (!Number.isFinite(event.price) || event.price <= 0
+        || !Number.isFinite(eventTimeMs) || eventTimeMs <= 0 || eventTimeMs > observedAtMs) {
+      return this._trackRuntimeOperation(`native_trade_invalid:${symbol}`, () => {
+        if (!scopeIsCurrent()) return;
+        return this._quarantineCandleDataSymbol(symbol, this.candleTimeframe,
+          `invalid native trade price/time: price=${event.price} eventTimeMs=${eventTimeMs} observedAtMs=${observedAtMs}`,
+          scope, 'invalid_native_trade', { code: 'native_feed_unavailable', scopeIsCurrent });
+      }, { reportFailure: true });
+    }
+    const observation = { ...scope, symbol, price: event.price, eventTimeMs, observedAtMs, source: 'native_trade' };
+    stateManager.updateLastPrice(symbol, event.price, eventTimeMs, observedAtMs);
+    return this._trackRuntimeOperation(`native_entry:${symbol}`, () => {
+      if (!scopeIsCurrent()) return;
+      return this.tradingLoop.observeNativeEntry(observation);
+    }, { reportFailure: true });
+  }
+
   getCandleScopeEnvelope(overrides = {}) {
     const configuredStaticSession = this.sessionRouterConfig?.mode === 'static'
       ? this.sessionRouterConfig.staticSession
@@ -2563,10 +2598,9 @@ class OGZPrimeV14Bot {
   /**
    * Exit monitor - runs on the configured interval.
    *
-   * Entries are candle-close driven through runTradingCycle(). Backtests
-   * evaluate once per candle, so live/paper must not open positions from this
-   * timer between candle closes. The timer remains for open-position exit
-   * protection and operational warmup status.
+   * Entry decisions run on confirmed candle closes through runTradingCycle().
+   * A strategy may defer that selected instruction to a native observation.
+   * This timer remains for open-position exit protection and warmup status.
    */
   startTradingCycle() {
     const interval = resolvedConfig.config.broker.tradingInterval;
@@ -2579,7 +2613,7 @@ class OGZPrimeV14Bot {
       );
     }, interval);
 
-    console.log(`[EXIT-MONITOR] started (${interval}ms interval); entries run on candle close only`);
+    console.log(`[EXIT-MONITOR] started (${interval}ms interval); entry decisions run on candle close, execution follows strategy timing`);
 
     // CHANGE 2026-01-16: Liveness watchdog - catches "no data at all" scenario
     this.startLivenessWatchdog();
@@ -3631,6 +3665,7 @@ class OGZPrimeV14Bot {
     this.backtestRunner.ctx.runTradingCycle = this.runTradingCycle.bind(this);
     this.backtestRunner.ctx.checkExitsOnly = this.tradingLoop.checkExitsOnly.bind(this.tradingLoop);
     this.backtestRunner.ctx.reconcileBrokerOrders = this.orderExecutor.reconcileBrokerOrders.bind(this.orderExecutor);
+    this.backtestRunner.ctx.observeNativeEntry = this.tradingLoop.observeNativeEntry.bind(this.tradingLoop);
     const result = await this._trackRuntimeOperation(
       'backtest_run',
       () => this.backtestRunner.loadHistoricalDataAndBacktest()

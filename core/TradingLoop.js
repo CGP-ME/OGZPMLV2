@@ -1063,6 +1063,14 @@ class TradingLoop {
     };
   }
 
+  // Native observations share the decision/exit queue. A tick captured during
+  // closed-bar analysis cannot overtake the instruction that analysis produces.
+  observeNativeEntry(observation) {
+    const captured = structuredClone(observation);
+    return this._enqueueSymbolOperation(captured.symbol, () =>
+      this.ctx.orderExecutor.reconcileBrokerOrders({ symbol: captured.symbol, nativeObservation: captured }));
+  }
+
   async analyzeAndTrade(symbol, traceId = createTraceId('trace'), timeframe, decisionInput) {
     if (typeof symbol !== 'string' || !symbol) {
       throw new Error(
@@ -1089,8 +1097,8 @@ class TradingLoop {
   }
 
   /**
-   * Exit-only monitor for sub-candle protection. Entry decisions remain
-   * candle-close driven so live/paper cadence matches the backtest path.
+   * Exit-only monitor for sub-candle protection. Entry decisions run on candle
+   * closes; selected native-event timing is consumed separately in this queue.
    */
   async checkExitsOnly(symbol) {
     if (typeof symbol !== 'string' || !symbol) {

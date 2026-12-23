@@ -80,14 +80,14 @@ class OrderExecutor {
     return occupied;
   }
 
-  async _submitBrokerExecution(context, plan) {
+  async _submitBrokerExecution(context, plan, deferredOrder = null) {
     const { symbol, executionScope, exitIntent, exitPlan, decision } = context;
     const owner = this.ctx.orderRouter.executionOrderOwner({ symbol, ...executionScope });
     if (!owner.available) {
       if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: owner.reason });
       return { success: false, reason: owner.reason, orderAccepted: false, stateMutationSucceeded: false };
     }
-    const clientOrderId = randomUUID();
+    const clientOrderId = deferredOrder ? deferredOrder.clientOrderId : randomUUID();
     const order = {
       clientOrderId, orderId: null, symbol, side: plan.side,
       brokerId: executionScope.brokerId, accountId: executionScope.accountId,
@@ -99,7 +99,9 @@ class OrderExecutor {
       ...(plan.orderType === 'limit'
         ? { lifetime: JSON.parse(JSON.stringify(plan.limitPriceResolution.orderLifetime)) } : {}),
     };
-    const saved = await stateManager.saveBrokerOrder(order);
+    const saved = deferredOrder
+      ? await stateManager.updateBrokerOrder(clientOrderId, order)
+      : await stateManager.saveBrokerOrder(order);
     if (!saved.success) {
       if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: saved.reason || saved.error });
       return { success: false, reason: saved.reason || saved.error, orderAccepted: false, stateMutationSucceeded: false };
@@ -143,12 +145,12 @@ class OrderExecutor {
     }
   }
 
-  async reconcileBrokerOrders({ symbol = null, cancelEntry = false, candle = null } = {}) {
+  async reconcileBrokerOrders({ symbol = null, cancelEntry = false, candle = null, nativeObservation = null } = {}) {
     const workItems = [];
     for (const order of stateManager.getBrokerOrders()) {
       if (symbol && order.symbol !== symbol) continue;
       const previous = this.brokerOrderWork.get(order.clientOrderId);
-      if (previous && !candle && !cancelEntry) {
+      if (previous && !candle && !nativeObservation && !cancelEntry) {
         workItems.push(previous);
         continue;
       }
@@ -164,7 +166,7 @@ class OrderExecutor {
             return this._recordBrokerExecutionUnavailable(order, requested);
           }
         }
-        return this._reconcileBrokerExecution(order.clientOrderId, { candle });
+        return this._reconcileBrokerExecution(order.clientOrderId, { candle, nativeObservation });
       })().catch(error => this._recordBrokerExecutionUnavailable(order,
         { reason: 'broker_execution_processing_failed', error: error.message }));
       this.brokerOrderWork.set(order.clientOrderId, work);
@@ -241,6 +243,110 @@ class OrderExecutor {
       if (!recorded) remaining.push(receipt);
     }
     if (remaining.length !== order.receipts.length) await stateManager.updateBrokerOrder(order.clientOrderId, { receipts: remaining });
+  }
+
+  async _deferEntry(context, confidenceData, priceHistory) {
+    const clientOrderId = randomUUID();
+    const plan = context.entryPlan;
+    const order = {
+      clientOrderId, orderId: null, symbol: context.symbol, side: plan.side,
+      brokerId: plan.brokerId, accountId: plan.accountId,
+      requestedQuantity: plan.orderQuantity, quantityUnit: plan.quantityUnit,
+      context: JSON.parse(JSON.stringify(context)),
+      deferredRequest: JSON.parse(JSON.stringify({ confidenceData, priceHistory })),
+      feeModel: { ...FeeModel.fromTradingConfig() },
+      createdAtMs: this.ctx.backtestMode ? context.replayTimestamp : Date.now(),
+      status: 'deferred', settled: false,
+      simulated: context.executionRoute === 'simulated',
+      appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
+    };
+    const saved = await stateManager.saveBrokerOrder(order);
+    if (!saved.success) return { success: false, reason: saved.reason || saved.error,
+      orderAccepted: false, stateMutationSucceeded: false };
+    emitTrace(this.ctx, 'ORDER_DEFERRED', { ...context.executionScope, symbol: order.symbol,
+      traceId: context.traceId, signalId: context.signalId, clientOrderId,
+      entryInstructions: plan.entryInstructions, createdAtMs: order.createdAtMs,
+      orderAccepted: false, quantityAtSignal: plan.orderQuantity, reservedUsd: plan.sizeUsd });
+    return { success: false, pending: true, reason: 'entry_deferred', clientOrderId,
+      entryInstructions: plan.entryInstructions, orderAccepted: false, stateMutationSucceeded: false };
+  }
+
+  async _expireDeferredEntry(order, evaluatedAtMs, observation) {
+    const reason = 'deferred_entry_interval_missed';
+    const owned = stateManager.getBrokerOrders().find(item => item.clientOrderId === order.clientOrderId);
+    const retired = await stateManager.updateBrokerOrder(order.clientOrderId, {
+      status: 'expired', settled: true, expirationReason: reason,
+    });
+    if (!retired.success) return this._recordBrokerExecutionUnavailable(order, retired);
+    const receipt = { ...order.context.executionScope, symbol: order.symbol,
+      traceId: order.context.traceId, signalId: order.context.signalId,
+      clientOrderId: order.clientOrderId, reason,
+      requestedTiming: order.context.entryPlan.entryInstructions.requestedTiming,
+      evaluatedAtMs, observation: observation || null,
+      savedReleaseObservation: order.releaseObservation || null,
+      releasedReservationUsd: owned.context.entryPlan.sizeUsd,
+      orderAccepted: false, stateMutationSucceeded: false };
+    emitTrace(this.ctx, 'DEFERRED_ENTRY_EXPIRED', receipt);
+    return { success: false, pending: false, ...receipt };
+  }
+
+  async _reconcileDeferredEntry(order, nativeObservation) {
+    if (order.cancelRequested) {
+      const canceled = await stateManager.updateBrokerOrder(order.clientOrderId, { status: 'canceled', settled: true });
+      emitTrace(this.ctx, 'DEFERRED_ENTRY_CANCELED', { symbol: order.symbol,
+        clientOrderId: order.clientOrderId, orderAccepted: false });
+      return { success: false, pending: !canceled.success, reason: 'deferred_entry_canceled',
+        orderAccepted: false, stateMutationSucceeded: false };
+    }
+    const plan = order.context.entryPlan;
+    const timing = plan.entryInstructions.requestedTiming;
+    const observation = order.releaseObservation || nativeObservation;
+    const scope = this._runtimeScope(order.symbol, { timeframe: plan.timeframe });
+    const scopeKeys = ['symbol', 'brokerId', 'accountId', 'assetClass', 'executionMode'];
+    const scopeMatches = scopeKeys.every(key => scope[key] === plan[key]);
+    const nativeMatches = event => event && scopeKeys.every(key => event[key] === plan[key])
+      && ['native_trade', 'native_forming_candle', 'replay_native_open'].includes(event.source)
+      && (event.source === 'native_trade' || event.timeframe === plan.timeframe);
+    if (!scopeMatches || (nativeObservation && !nativeMatches(nativeObservation))) {
+      return { success: false, pending: true, reason: 'entry_deferred',
+        clientOrderId: order.clientOrderId, orderAccepted: false, stateMutationSucceeded: false };
+    }
+    // Saved release evidence cannot turn a later clock into the requested open.
+    // The following native interval is exclusive at its end, including recovery.
+    const evaluatedAtMs = this.ctx.backtestMode ? nativeObservation?.eventTimeMs : Date.now();
+    if (evaluatedAtMs >= timing.expiresAtMs) {
+      return this._expireDeferredEntry(order, evaluatedAtMs, nativeObservation);
+    }
+    const frameMatches = observation?.source === 'native_trade'
+      || observation?.candleStartMs === timing.notBeforeMs;
+    if (!nativeMatches(observation) || !frameMatches
+        || !(observation.eventTimeMs >= timing.notBeforeMs && observation.eventTimeMs < timing.expiresAtMs)
+        || !(evaluatedAtMs >= timing.notBeforeMs && evaluatedAtMs < timing.expiresAtMs)) {
+      return { success: false, pending: true, reason: 'entry_deferred',
+        clientOrderId: order.clientOrderId, orderAccepted: false, stateMutationSucceeded: false };
+    }
+    if (!order.releaseObservation) {
+      const captured = await stateManager.updateBrokerOrder(order.clientOrderId, { releaseObservation: structuredClone(observation) });
+      if (!captured.success) return this._recordBrokerExecutionUnavailable(order, captured);
+      order = stateManager.getBrokerOrders().find(item => item.clientOrderId === order.clientOrderId);
+      emitTrace(this.ctx, 'DEFERRED_ENTRY_RELEASED', { ...order.context.executionScope, symbol: order.symbol,
+        clientOrderId: order.clientOrderId, requestedTiming: timing, observation });
+    }
+    if (this.pendingEntries.has(order.symbol)) {
+      return { success: false, pending: true, reason: 'entry_deferred',
+        clientOrderId: order.clientOrderId, orderAccepted: false, stateMutationSucceeded: false };
+    }
+    const context = order.context;
+    const result = await this.executeTrade(context.decision, order.deferredRequest.confidenceData,
+      observation.price, context.indicators, context.patterns, context.traiDecision,
+      context.orchResult, order.symbol, plan.timeframe,
+      { priceHistory: order.deferredRequest.priceHistory, executionPriceEvidence: observation,
+        executionEventTimeMs: evaluatedAtMs }, order);
+    const current = stateManager.getBrokerOrders().find(item => item.clientOrderId === order.clientOrderId);
+    if (current?.status === 'deferred' && result.pending !== true) {
+      await stateManager.updateBrokerOrder(order.clientOrderId, { settled: true, status: 'rejected', rejection: result.reason });
+    }
+    return result;
   }
 
   async _submitSimulatedLimit(context, plan) {
@@ -376,14 +482,16 @@ class OrderExecutor {
     return evidence;
   }
 
-  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false, candle = null, submissionMark = null } = {}) {
+  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false, candle = null, submissionMark = null, nativeObservation = null } = {}) {
     let order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
     if (!order) return { success: true, settled: true };
     await this._recordBrokerExecutionReceipts(order);
     order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
     if (!order || order.settled) return { success: true, settled: true };
+    if (order.status === 'deferred') return this._reconcileDeferredEntry(order, nativeObservation);
     const evidence = order.simulated === true
-      ? this._simulatedLimitEvidence(order, candle, submissionMark)
+      ? (order.context.entryPlan.orderType === 'limit'
+        ? this._simulatedLimitEvidence(order, candle, submissionMark) : order.evidence)
       : await this.ctx.orderRouter.getExecutionOrder(order, { signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')) });
     const issue = this._executionEvidenceIssue(order, evidence);
     if (issue) return this._recordBrokerExecutionUnavailable(order, { ...evidence, reason: issue });
@@ -2822,11 +2930,15 @@ class OrderExecutor {
     const maxPositionSizeUsd = currentEquity * ConfigLoader.get('positionSizing.maxPositionSize');
     const cappedByAbsoluteCap = requestedSizeUsd > absoluteCapSizeUsd && absoluteCapSizeUsd <= maxPositionSizeUsd;
     const cappedByPositionMaximum = requestedSizeUsd > maxPositionSizeUsd && maxPositionSizeUsd < absoluteCapSizeUsd;
-    const pendingExposureUsd = [...this.pendingEntries].reduce((sum, [asset, value]) => (
-      stateManager.getTradesBySymbol(asset).length === 0
-        && !stateManager.getBrokerOrders().some(order => order.symbol === asset && !order.settled)
-        ? sum + value : sum
-    ), 0);
+    const pendingExposureUsd = [...this.pendingEntries].reduce((sum, [asset, value]) => {
+      if (stateManager.getTradesBySymbol(asset).length > 0) return sum;
+      const durable = stateManager.getBrokerOrders().filter(order => order.symbol === asset
+        && !order.settled && order.context.entryPlan).reduce((reserved, order) => reserved
+          + order.context.entryPlan.sizeUsd * (order.requestedQuantity - order.appliedQuantity) / order.requestedQuantity, 0);
+      // Repricing an owned instruction may increase its plan before the durable
+      // update completes. Count only the in-flight dollars not yet saved there.
+      return sum + Math.max(0, value - durable);
+    }, 0);
     const openExposureUsd = Math.max(0, currentEquity - currentBalance);
     const maxTotalExposure = ConfigLoader.get('positionSizing.maxTotalExposure');
     const remainingExposureUsd = Math.max(0, currentEquity * maxTotalExposure - openExposureUsd - pendingExposureUsd);
@@ -2893,6 +3005,7 @@ class OrderExecutor {
       limitPriceResolution,
       entryInstructions: {
         requestedOrderType: orchResult.orderTypeHint ?? null,
+        requestedTiming: orchResult.entryTiming ? structuredClone(orchResult.entryTiming) : null,
         requestedLimitPrice: orchResult.limitPrice ?? null,
         resolvedOrderType: orderType,
         resolvedLimitPrice: limitPrice,
@@ -3259,7 +3372,7 @@ class OrderExecutor {
    * fallback — that path was the cross-contamination footgun for multi-broker
    * arbitrage. Throws on missing/invalid symbol so weak callers fail loud.
    */
-  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput, deferredOrder = null) {
     // Capture the selected observation before asynchronous gates/reservations.
     // A later clock read is an eligibility check, never a replacement timestamp.
     const executionPriceObservation = decisionInput?.executionPriceEvidence
@@ -3328,8 +3441,9 @@ class OrderExecutor {
           };
         }
       }
-      if (!isWebhookExecutionRoute) {
-        const pending = stateManager.getBrokerOrders().find(order => order.symbol === symbol && !order.settled);
+      if (!isWebhookExecutionRoute || isEntryAction) {
+        const pending = stateManager.getBrokerOrders().find(order => order.symbol === symbol && !order.settled
+          && order.clientOrderId !== deferredOrder?.clientOrderId);
         if (pending) {
           await this.reconcileBrokerOrders({ symbol, cancelEntry: isExitAction });
           // A fill may have changed the position. The next strategy/exit pass must
@@ -3455,6 +3569,7 @@ class OrderExecutor {
           return blockedReturn(hedgeBlock.reason, hedgeBlock);
         }
         const occupiedSymbols = this.getOccupiedEntrySymbols(symbol);
+        if (deferredOrder) occupiedSymbols.delete(symbol);
         const occupied = occupiedSymbols.size;
         const maxPositions = ConfigLoader.get('positionSizing.maxPositions');
         if (occupied >= maxPositions) {
@@ -3480,7 +3595,7 @@ class OrderExecutor {
       // phantom $10K and the bot sized as if the account were fully flush.
       // Pre-money: halt the entry instead. No fabricated capital.
       const currentEquity = stateManager.getEquity();
-      const currentBalance = currentEquity === null ? null : stateManager.getAvailableCapital();
+      const currentBalance = currentEquity === null ? null : stateManager.getAvailableCapital(deferredOrder);
       if (isEntryAction && (currentBalance === null || currentBalance <= 0)) {
         const reason = currentBalance === null ? 'equity_unavailable' : 'no_available_capital';
         const equityIntegrity = structuredClone(stateManager.get('equityIntegrity'));
@@ -3684,6 +3799,13 @@ class OrderExecutor {
           side: 'entry',
         });
         this.pendingEntries.set(symbol, entryPlan.sizeUsd);
+        if (deferredOrder) {
+          entryPlan.entryInstructions.releaseObservation = structuredClone(deferredOrder.releaseObservation);
+          const saved = await stateManager.updateBrokerOrder(deferredOrder.clientOrderId, {
+            context: { ...deferredOrder.context, entryPlan }, requestedQuantity: entryPlan.orderQuantity,
+          });
+          if (!saved.success) return this._recordBrokerExecutionUnavailable(deferredOrder, saved);
+        }
         emitTrace(this.ctx, 'ORDER_PLAN', {
           ...executionScope,
           traceId,
@@ -3791,6 +3913,19 @@ class OrderExecutor {
       const replayTimestamp = this.ctx.backtestMode
         ? decisionInput.executionEventTimeMs
         : null;
+      if (isEntryAction && orchResult.entryTiming?.type === 'next_candle_open' && !deferredOrder) {
+        return await this._deferEntry({ replayTimestamp, executionPriceEvidence, decision, symbol,
+          exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns,
+          indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance,
+          orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute,
+          exitIntent: null, executionScope }, confidenceData, decisionInput.priceHistory);
+      }
+      if (deferredOrder) {
+        const evaluatedAtMs = this.ctx.backtestMode ? replayTimestamp : Date.now();
+        if (evaluatedAtMs >= entryPlan.entryInstructions.requestedTiming.expiresAtMs) {
+          return await this._expireDeferredEntry(deferredOrder, evaluatedAtMs, executionPriceObservation);
+        }
+      }
       let exitIntent = null;
       let reservationBlockOverride = null;
       let liveBrokerOrderAccepted = false;
@@ -3888,6 +4023,13 @@ class OrderExecutor {
         // Phase 4 REWRITE: executionLayer deleted - use orderRouter for live, simulate for backtest/paper
         let tradeResult;
         if (isWebhookExecutionRoute) {
+          if (deferredOrder) {
+            // Timing ownership ends here. The existing webhook route owns its
+            // submission and external receipt; never submit this instruction twice.
+            const released = await stateManager.updateBrokerOrder(deferredOrder.clientOrderId,
+              { status: 'released_to_webhook', settled: true });
+            if (!released.success) return this._recordBrokerExecutionUnavailable(deferredOrder, released);
+          }
           const webhookSignal = this._webhookSignalForOrderPlan(decision.action, brokerOrderPlan);
           const webhookResult = await this._emitWebhookOrderWithResult(decision.action, webhookSignal, {
             traceId,
@@ -4128,10 +4270,31 @@ class OrderExecutor {
             signalId
           };
 
+          if (deferredOrder) {
+            const clientOrderId = deferredOrder.clientOrderId;
+            const orderId = `SIM_${clientOrderId}`;
+            const eventTimeMs = this.ctx.backtestMode ? replayTimestamp : Date.now();
+            const context = { replayTimestamp, executionPriceEvidence, decision, symbol, exitPlan, entryPlan,
+              positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision,
+              tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute,
+              executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope };
+            const evidence = { available: true, clientOrderId, orderId, symbol, side: entryPlan.side,
+              brokerId: entryPlan.brokerId, accountId: entryPlan.accountId,
+              orderQuantity: entryPlan.orderQuantity, filledAmount: entryPlan.orderQuantity,
+              filledNotional: entryPlan.orderQuantity * fillPrice, status: 'filled', terminal: true,
+              eventTimeMs, observedAtMs: this.ctx.backtestMode ? eventTimeMs : Date.now(),
+              evidenceSource: 'simulated_deferred_market', simulated: true };
+            const saved = await stateManager.updateBrokerOrder(clientOrderId, {
+              orderId, context: JSON.parse(JSON.stringify(context)), requestedQuantity: entryPlan.orderQuantity,
+              feeModel: { ...FeeModel.fromTradingConfig() }, status: 'filled', evidence,
+            });
+            if (!saved.success) return this._recordBrokerExecutionUnavailable(deferredOrder, saved);
+            return this._reconcileBrokerExecution(clientOrderId);
+          }
           // Use slippage-adjusted price for position tracking
           price = fillPrice;
         } else {
-          const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
+          const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan, deferredOrder);
           return executionReturn(brokerResult.success === true, brokerResult);
         }
 
@@ -4255,6 +4418,7 @@ class OrderExecutor {
 
       if (tradeResult && tradeResult.success) {
         const tradeTimestamp = this.ctx.backtestMode ? replayTimestamp : (tradeResult.brokerExecution?.eventTimeMs ?? tradeResult.brokerExecution?.observedAtMs ?? Date.now());
+        if (entryPlan?.entryInstructions.requestedTiming) entryPlan.entryInstructions.executionTimeMs = tradeTimestamp;
         console.log(`CP4.5: Trade SUCCESS confirmed, creating unified result`);
         if (!tradeResult.orderId) {
           throw new Error(`[EXECUTION-FILL] successful_trade_result_missing_order_id for ${decision.action} ${symbol}`);

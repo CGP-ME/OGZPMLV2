@@ -1,0 +1,676 @@
+{
+  "artifact": "synthetic-evidence.zip",
+  "sha256": "be559aa109d53cddb41688eafb099b60c7d06b721ad651a9564569eeb57cece7",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/README.md",
+      "bytes": 9131,
+      "sha256": "07a3e5b7633d5ef2b51df15af80df8ac9059586e532e773fc23543867398fc9c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/candidate.patch",
+      "bytes": 6030,
+      "sha256": "035c16951cff04658d6385a8a329193d439fea01295e6ea74282dbe4713e0152"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-limit-long-next-candidate.log",
+      "bytes": 235968,
+      "sha256": "45e0632b4c1b956127a75356a75239de917ea7097639761c0739c1b23b7b5584"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-limit-short-next-candidate.log",
+      "bytes": 236327,
+      "sha256": "96c8eb652fc5c32def15394e323f5c74da5185881a1baddf09bf7b40c20b7cd1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-cold-end-candidate.log",
+      "bytes": 197707,
+      "sha256": "8f8843321134bb26cfa0c850522e13b1259d5e1df56394d9a8d82067d164b37e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-cold-ordinary-candidate.log",
+      "bytes": 239239,
+      "sha256": "0c7cb0946997ea9d993500bca144332f11d1eee964c5e362a87187ace9808280"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-delayed-candidate.log",
+      "bytes": 197533,
+      "sha256": "24a8352019717ef7117bc7cb47d5cd328236f98c37bfeb749a114c39ee5f2da2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-end-candidate.log",
+      "bytes": 197529,
+      "sha256": "649399e02b79c38e84b5a4ebed0da223fcee9c2a589c42677dffc736ade41d46"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-forming-candidate.log",
+      "bytes": 239679,
+      "sha256": "a13414b42863b8e11bceee58a34754ea9e1b29fb3711c0f3d988f34cde9e7b4e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-gap-base.log",
+      "bytes": 238799,
+      "sha256": "aa424c6c07693e0e33d5b5316b3c069cece287f720dac60670623d9e83bcc77a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-gap-candidate.log",
+      "bytes": 197529,
+      "sha256": "888f442501eb8d84b4207313e4a82b74af0b5116e11659c844503f815398289b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-last-candidate.log",
+      "bytes": 239057,
+      "sha256": "193abbcf3ae317f77db5817b9d112a676f203cb4806b95937663def224d0c8c5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-latency-candidate.log",
+      "bytes": 199620,
+      "sha256": "76b35107b61917751f9ed12fca45254b33d2aa03ea1364e1e71157c9f4ef3c7b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-ordinary-candidate.log",
+      "bytes": 239061,
+      "sha256": "fa226cea18666968bd6e21397fce65d5b83617c5b217180cf422d911a47169b3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-saved-delayed-candidate.log",
+      "bytes": 270435,
+      "sha256": "79465cc8826fb0bc73fa677dc33895797d1d1f37fe8e5f5afad485297a31c9ae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-saved-gap-candidate.log",
+      "bytes": 270431,
+      "sha256": "6ea13ef1c141b63c585f85bed89eb4c34f195b9bf9153faeb0fe0c6ff09c307f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-long-saved-ordinary-candidate.log",
+      "bytes": 310212,
+      "sha256": "bf184b641835a7cdc31ff513434bbb888ebabc382757cf30cab304f8ccd1d2fe"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-cold-end-candidate.log",
+      "bytes": 197698,
+      "sha256": "d8ecd39990defb545b26907afa9912c720d3f061153827f6a1b978c490cc6532"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-end-candidate.log",
+      "bytes": 197520,
+      "sha256": "6db9643dd4e93b8643a530623f5cd362d139db413a6e7009cb9b9c708b14da97"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-gap-base.log",
+      "bytes": 238929,
+      "sha256": "22fe70f21a3e6503599e762c224f232b344529bd6500cc0d3bcf9cf1853359e7"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-gap-candidate.log",
+      "bytes": 197520,
+      "sha256": "b16c658df9f6fac0494ba8f5aee4c9326423f537c780b1a78fbd902a84649826"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-last-candidate.log",
+      "bytes": 239187,
+      "sha256": "c8457202b91a172003c673ecaca6686b138433c2f38b09a9c9fca773d5b71359"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-ordinary-candidate.log",
+      "bytes": 239191,
+      "sha256": "665167a9fc5eccc241a62f59b5c2ba195fa119ec99656d3664e1705c0e6f2d35"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-paper-short-saved-gap-candidate.log",
+      "bytes": 270577,
+      "sha256": "fa9aac89efb05710a79fccbb6af8d94e1f9117d0598f957f00246ad3c78bed12"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-long-end-candidate.log",
+      "bytes": 93772,
+      "sha256": "dca1a6e068d6689c9b637bd5341887e749c85e93fa3a1f5c2dbd536740f32152"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-long-gap-base.log",
+      "bytes": 271865,
+      "sha256": "c372fb50613ff1baf3f50708e8eb3d1aec850de6d6dde156a8164ce34e7e39da"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-long-gap-candidate.log",
+      "bytes": 93772,
+      "sha256": "626f2355b0bc97587b3e14584db0e5a3e2ea7a03c686fd8922584258899fd877"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-long-next-candidate.log",
+      "bytes": 272104,
+      "sha256": "a9caf4191f773be206a9a28b76c0d1723deede90cf92ca7f7118819fbf872b7d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-long-no-next-candidate.log",
+      "bytes": 91881,
+      "sha256": "5ceac2094e80e3b53b2d6fc43e5d6e4bc2e3d30a1e9092a2fb430449001b44d9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-short-end-candidate.log",
+      "bytes": 93813,
+      "sha256": "c6b3bca2f57dce4914944be75b48179e9081b4a5e3d1f35075204851707b4b41"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-short-gap-candidate.log",
+      "bytes": 93813,
+      "sha256": "60906a75e943c6f8d184b457dd9a660525e41ee8a02c696b2964606a344b4604"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-short-next-candidate.log",
+      "bytes": 272787,
+      "sha256": "2b4560789940fe1ebb04b53e3ffffdaf012ecdecfca4409e12883775e2808c99"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/final-runner-short-no-next-candidate.log",
+      "bytes": 91928,
+      "sha256": "f0bc0245eafcc5429dd0dfc3256b5f16bf7a8863597620876c2328e769e1b37b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/fixtures/candidate.json",
+      "bytes": 332001,
+      "sha256": "eb5b8f8364917d36c87bffef8a53eec823e4c465e351136f9cc1ba70e3836ec5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/fixtures/capture-source.py",
+      "bytes": 2021,
+      "sha256": "a64b796e0f47d5ad418b6f12136522f2cf4502f0738cba359b05e70a53800a2e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/fixtures/paper-interval.cjs",
+      "bytes": 14879,
+      "sha256": "6f7187b6fda399a833e61fc929739ab4ac5f106db1e9a660de2967dc227e666f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/fixtures/runner-interval.cjs",
+      "bytes": 9031,
+      "sha256": "789541443c28ec503b6de6b1bbe2a1b554887335fc8439c22ba290f453be8790"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/fixtures/source.json",
+      "bytes": 5514954,
+      "sha256": "6bc7c3485728ce1f2cccf6cd885df1af60b7b240f86b2651e1b4ba50da1005bd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/pre-edit-inherited.patch",
+      "bytes": 25525,
+      "sha256": "6f56e0800b8aa639a8b5e46a1a815c6e8dcb66f3956bb0c6abd043a9a296aaa5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/review-source-pin.json",
+      "bytes": 18172,
+      "sha256": "2fee6fe965fab925f9cc1aa9e10507e43d118dedd104de59a5e7dec967837529"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/run-verification.py",
+      "bytes": 2480,
+      "sha256": "4abde92e764cc070939f732f921cc513511eff593c8774ba695ee67121c65859"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-interval-correction/verification-results.json",
+      "bytes": 8060172,
+      "sha256": "7e2080c04f3423c975448953fb61cf109eb5c84e01cc2602583f46b0d5c469b2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-limit-long-next-candidate.log",
+      "bytes": 220091,
+      "sha256": "8859b9dc97aa468439430cb592b5c77c4f44841e26b37e3bca267871cf26d9f6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-paper-long-gap-candidate.log",
+      "bytes": 192899,
+      "sha256": "d2c8a2fe1d5ebe0a4a86860be68bd2b7aa57351b6ba55a8cf78603fd910bc92e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-paper-long-latency-candidate.log",
+      "bytes": 194990,
+      "sha256": "c9b170d42e0dee1db3afc42419ee59b525687bddb6b1db5eb1cc123da12a8ee3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-paper-long-ordinary-candidate.log",
+      "bytes": 229055,
+      "sha256": "9141789f7ed5df18e7fe35c492afbe13f98db0e7786d0d541f92029d04ec8770"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-paper-short-ordinary-candidate.log",
+      "bytes": 229185,
+      "sha256": "c4f853de08492cadc0f98a412c259446b0d4e6dc10a4fc8759087d0b43832778"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-runner-long-next-candidate.log",
+      "bytes": 256226,
+      "sha256": "cd7efb3a3ca08052331c5834e05c1db0ae807475eeade020bd42288a3ab1cbc9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/final-runner-short-gap-candidate.log",
+      "bytes": 93818,
+      "sha256": "44daef302aef8519f04d6eae6c48e2ffa9b99d5e020815f2daf9b7023f926c1d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/candidate.json",
+      "bytes": 28,
+      "sha256": "87f37307db46efcaaf353065ed99a616e3a362f22653d8929e2211234bf1c343"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/paper-interval.cjs",
+      "bytes": 14879,
+      "sha256": "6f7187b6fda399a833e61fc929739ab4ac5f106db1e9a660de2967dc227e666f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/runner-interval.cjs",
+      "bytes": 9031,
+      "sha256": "789541443c28ec503b6de6b1bbe2a1b554887335fc8439c22ba290f453be8790"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/source.json",
+      "bytes": 1268675,
+      "sha256": "d9d42a95f9a2fa411fbb5c3369b9e00768aab64004e5fa5d88043d20a86e74fe"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/run-verification.py",
+      "bytes": 2127,
+      "sha256": "0d3fef8682f11444c5d06b5ff2d3543a68e25103e53e4206a9b9f2cac40daf27"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/source-pin.json",
+      "bytes": 18818,
+      "sha256": "e354ae9d9e15a974cd5d8e5a99ce6dd72678947d062969e087f737ac6141ffc9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/verification-results.json",
+      "bytes": 1824341,
+      "sha256": "fdb57645ef46c8d9f1a4343dc43ffc71e2068ff00ae74c5b0422f24596ce110f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/MANIFEST.md",
+      "bytes": 6477,
+      "sha256": "dddc0bf6ca68a0302912e6f96c9060fc0e740b26eae6fd566beba82faf9102b1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/README.md",
+      "bytes": 13095,
+      "sha256": "da8983679c576bc4abadfc2d8e4a3174819a64b51af3dd4d0593e9a595f78e9d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/blocking-finding.json",
+      "bytes": 7191,
+      "sha256": "2408d7dbdbb2257b45e0d9867338ef68351015928a311d65292374a306a962dd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/candidate.patch",
+      "bytes": 34670,
+      "sha256": "16a4b393cf74c9f68ef30af7b2047e467571599a8fffdfdc18aa9d090d44f4b1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/commands.json",
+      "bytes": 15967,
+      "sha256": "6227dab27ccc0e1903f28191182eac9b49059e58b5089e73377e10e448d91a30"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/compare.py",
+      "bytes": 10297,
+      "sha256": "bd4ee2420185a4f9e212918f52d5d125ccc32696839b9fe736f69b30bde95d78"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/comparison-run.log",
+      "bytes": 731,
+      "sha256": "0559665fa89f2a48f2cd4508d9f6f188d15e1ae4173c98fdd98ad9f0d7e7798d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/comparison.json",
+      "bytes": 23390,
+      "sha256": "6a477effb064a0db0599337c877e1f30174f989f8d13b5688c5f6ea3d51c289e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/base-backtest-ordinary-long.log.gz",
+      "bytes": 8060,
+      "sha256": "2b3d49c1dc8a3d45695f05156f5e900d849dd46cb2f41a8d0a1bc3b1b690637a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/base-backtest-ordinary-short.log.gz",
+      "bytes": 8090,
+      "sha256": "1a1ff94fc9a101ee1fed204fa9cb13e5715d7c16e36533a400d5d34f0519f889"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/base-backtest-replay-long.log.gz",
+      "bytes": 10719,
+      "sha256": "7a4f1654a8a8b3399c4a5a6675c9ea9018992cea99fc47c8ebf506fa7ad988bc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/base-paper-ordinary-long.log.gz",
+      "bytes": 8390,
+      "sha256": "832670d2eabfd879831f9384f630328587253ac97f30fe0b7c7a09b906ce4f22"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-cancel.log.gz",
+      "bytes": 9532,
+      "sha256": "eafffcdf9235571ab5932febf712661cb8168ec06e9c662136563ca6a0f75d41"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-competing.log.gz",
+      "bytes": 17860,
+      "sha256": "1edc82b6137ed428e7f73d66383294dac874f5cc83da92c104a3f512fa5ab130"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-eligibility.log.gz",
+      "bytes": 12893,
+      "sha256": "1940e12b3c4e547b732a84232d33f2a16453753a2c12385309676584291883ef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-exit-independent.log.gz",
+      "bytes": 19648,
+      "sha256": "28e9ce571ebda2ba9c1d60499243eea444f9b1462f05599bdfa2d140cd62bed9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-ordinary-long.log.gz",
+      "bytes": 12729,
+      "sha256": "337fe1def2932ba8007df14afc5d12e3b7514b2c635f4e6f1da33b49a1cfae83"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-ordinary-short.log.gz",
+      "bytes": 12759,
+      "sha256": "3dd37b66cf2f5860e23ad7481add7d4c0afea7b2334ad0d1fcc442fba7f9e419"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-queued-observation.log.gz",
+      "bytes": 12720,
+      "sha256": "ee152d48e8e1b70c6793f2f941199f2324315a31d176d942f846c587d62a2751"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-replay-long.log.gz",
+      "bytes": 13900,
+      "sha256": "61316166c44a40b60a2ac36ddd58ccf442ae068d729a08ebbee7e82fdfb7b68f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-replay-no-next.log.gz",
+      "bytes": 7211,
+      "sha256": "2d70c5cce4c8635e5ab72dab509a6d46b03eaf8288e95cf240da9124eb2b334a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-backtest-repricing-refusal.log.gz",
+      "bytes": 9747,
+      "sha256": "70866310d836c188e954e0da57f6b381e1559621c4f18c1c735a48dc8597fa94"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-paper-cold-restore.log.gz",
+      "bytes": 21425,
+      "sha256": "fa2e244f0de43ab87106a7fcd760f8c559ac33fd4881cc7e13785145de77a39f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-paper-native-delayed.log.gz",
+      "bytes": 18792,
+      "sha256": "9f1e50286fe9b0ab902665485eb54854d656481f0f21624b7171c6bf7551d8a9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-paper-native-long.log.gz",
+      "bytes": 18786,
+      "sha256": "38219fdef0cded43c0830fa66b3ba83bf3d5c337cdb0d5591c8c026e5fb96875"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-paper-native-stale-epoch.log.gz",
+      "bytes": 18898,
+      "sha256": "39d4726a305d22a300f806a32fa3e0ebc2c09b67d514ca0677da9b8c9e565894"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/candidate-paper-paused-release.log.gz",
+      "bytes": 10004,
+      "sha256": "b9cc3a033530d9de26a5f192d020b29b1ef8a79e15548401ac4cf122d19f9fa1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/evidence/receipts.json.gz",
+      "bytes": 166890,
+      "sha256": "16317fe54d1f825d6f99c8e8c8b78664da065df37f5640b8d474a3a803f3e2ca"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/final-run.log",
+      "bytes": 706,
+      "sha256": "56b18bf58bea2c555aed69685241b5ae2ffa688b359a5ed5baca560d0d3d1615"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/fixtures/review.cjs",
+      "bytes": 20323,
+      "sha256": "1576b0c2286f88ed5a48e32447e32f892e22a3aface55f27dea91bb2da383d62"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/preservation-after.json",
+      "bytes": 1413,
+      "sha256": "94945b13fd107c9c48e2212585f7babec5b7d0c2b3112793be7a4b256e7768e2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/preservation-before.json",
+      "bytes": 1198,
+      "sha256": "f66eb7af890e3d6fd6125c359712d6bd3d10d9ac4aa4df16fbaf1f4ab57d8437"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/rebuild-source.py",
+      "bytes": 3126,
+      "sha256": "c8ef355dffe9863640c6b6a3cbad50cb665fa40c73c563a75f379e64fd7530c2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/rebuild-verification.log",
+      "bytes": 789,
+      "sha256": "525ee051eeff447881fec19dd2e317454a6539cd6d23efc081cb7ce86040c6d8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/MANIFEST.md",
+      "bytes": 7732,
+      "sha256": "7c4cec9e3d68bfd0cf4aabb9d63b5d276e0f7129e0c7a56cace756b0435a7301"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/README.md",
+      "bytes": 9731,
+      "sha256": "aa6059dd15fa9a970a7bfd9595aff7a71dba502474bf40e13361bb4f6443c095"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/candidate.patch",
+      "bytes": 6030,
+      "sha256": "035c16951cff04658d6385a8a329193d439fea01295e6ea74282dbe4713e0152"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/commands.json",
+      "bytes": 17911,
+      "sha256": "9dc8de11c17181d8cac68e704a4064c72792e4f457c5381aba13b6e9a4efde96"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/compare.py",
+      "bytes": 10051,
+      "sha256": "2d07ef91f4d08b6633b78d17486ff8ea4a2d08c755e32b778f869eb7a9f11a8e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/comparison.json",
+      "bytes": 74942,
+      "sha256": "077c999823faedb4097b65c1fa8bded0cf735d0eef32c848f5c899d845e2322d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/base-backtest-replay-gap.log.gz",
+      "bytes": 13757,
+      "sha256": "ae919238be7e512e42151129b87e33186e8af3f04965d04c2ade839b487e0dcf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/base-paper-native-async-cross.log.gz",
+      "bytes": 18840,
+      "sha256": "3f31381260abc3170ede48a80670dac428d92593ede53d9685f16a882d5c06c9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/base-paper-native-delayed.log.gz",
+      "bytes": 19079,
+      "sha256": "1f66d246566553c008eb64c13008ded0dc765d9a9647c791eea02a1a3abcacef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/base-paper-native-long.log.gz",
+      "bytes": 18818,
+      "sha256": "3f22619276207990c84a6a1e4b9f757671705520e78f849c4807c247aa54282a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-competing.log.gz",
+      "bytes": 17870,
+      "sha256": "35215bbb5d205c083973ad94fe609d787ada42c9db3ba0018d4c0509200e77f4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-eligibility.log.gz",
+      "bytes": 12823,
+      "sha256": "5ade116251961fa852b327b05d3136a16b892515b9f3bda54e2ed64a811bff9d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-exit-independent.log.gz",
+      "bytes": 19705,
+      "sha256": "3254524ea870f9fbbff838d8adce25a282ab60a565b31cfd34436fa4df591951"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-replay-gap.log.gz",
+      "bytes": 7091,
+      "sha256": "9f09e593745ee7c07ec9325d08c07e69956b2c87e53eae3a2edc9384d5ddf9df"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-replay-long.log.gz",
+      "bytes": 13818,
+      "sha256": "e298a4f66902a195f67b762021a693ace955dfd6ae061e019e32cc5b2c07a732"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-backtest-replay-no-next.log.gz",
+      "bytes": 6917,
+      "sha256": "e824e0b6aaf43dbddf0c6c25787abd121b6fc4cf78b8c4a19b8f0674035d2b25"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-cold-expired.log.gz",
+      "bytes": 19706,
+      "sha256": "ceeab3d8c334eac20b14afa49b380bdfb1113b2472cd2fe53189163b7a3fcfe7"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-cold-restore.log.gz",
+      "bytes": 21823,
+      "sha256": "fde0ce99011e71c8946bce8b73e1273fe8fda8ca524c2ba671642e7b51bef242"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-cold-saved-release-expired.log.gz",
+      "bytes": 20037,
+      "sha256": "63e56e13ad5394984b88c3de07dd50cf789a77359e97d09fce1ce1d14b997f53"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-expiry-poll.log.gz",
+      "bytes": 9674,
+      "sha256": "93f9022e2ac3cda393b7f9723818d954bed8556550a3b1d8869fd9fc84eb5694"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-async-cross.log.gz",
+      "bytes": 15813,
+      "sha256": "85cf53600325e22112c7c57765237c7e967e3d5049cb11f937d3f88cae299337"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-delayed.log.gz",
+      "bytes": 15546,
+      "sha256": "c62eccf515989e6d0db4acc4a7e36e63313214fe6dcee4ac12c483549dde0a3a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-end-exclusive.log.gz",
+      "bytes": 15551,
+      "sha256": "c7bf77666901a3bfb114b9ee349d7c506fd9081926638327111552eb5c558770"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-last-millisecond.log.gz",
+      "bytes": 18937,
+      "sha256": "68ad102a41a4bfef13858b1d48487292f361ce422f507d5c6a4b4761127e875f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-long.log.gz",
+      "bytes": 18916,
+      "sha256": "9f552f8e59e23dbf62939c968059e17864df4d73a854f6b1856d5e7d7c9c32d6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/candidate-paper-native-short.log.gz",
+      "bytes": 18970,
+      "sha256": "893fd830c1f48a6a287d1f2786047f8f3c422425e9a0764b4f5120310f66d026"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/evidence/receipts.json.gz",
+      "bytes": 206509,
+      "sha256": "aa04b2792cbe24fcfc5882b11ea5ccd404e6442e1f88b494fede47ca3e9bad5b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/final-run.log",
+      "bytes": 741,
+      "sha256": "b85ab9259f78de6d10df26da2c40ce850d499f2f1fad6b4223119dacf6be3608"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/fixtures/review.cjs",
+      "bytes": 22009,
+      "sha256": "97068d98ab5ef9ed39b0e44c907a3f5ed9cf541b773f17df00f23e3d3f32fff9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/frozen-dependencies.patch",
+      "bytes": 627963,
+      "sha256": "56fca668d06a2d77c2baa759141c48f1cb39e84186c3348e737fb8aed2a5f48d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/preservation-after.json",
+      "bytes": 3009,
+      "sha256": "f99702f9d0aa8dbce30209cf2c2e89762138ffb2f8b1f14d925920d026a81711"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/preservation-before.json",
+      "bytes": 2696,
+      "sha256": "f79b16dead4a91caae3ad80750945d2c20db3c4c554244f215cda815c840dc51"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/rebuild-initial.log",
+      "bytes": 1969,
+      "sha256": "d902a9eb92e2550f99b0c2028f3ac1b105a90ebabe208b4a4c8d63b4b386cbae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/rebuild-source.py",
+      "bytes": 3308,
+      "sha256": "a14352993dd0a0c9992997126a22070794a698a6c3cf50740d4a39f8af8638b6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/rebuild-verification.log",
+      "bytes": 1473,
+      "sha256": "d8efcb657317627f7f725c5b99dfc211d921791fb6dfeae1c907425043e343ed"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/run-review.py",
+      "bytes": 3844,
+      "sha256": "668fff681eae99224869183e5e711121e85fa3165c3badd8c8d8c3d35c9a9bd0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/source-input.json",
+      "bytes": 18172,
+      "sha256": "2fee6fe965fab925f9cc1aa9e10507e43d118dedd104de59a5e7dec967837529"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/source-manifest.json",
+      "bytes": 190519,
+      "sha256": "dfc20975449fa39998bbeff0e53cac20cd787f29c1c54ebc000c6fe52573755c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/revision-2/timing-1-closure.json",
+      "bytes": 14908,
+      "sha256": "87e98069e6c57b3c064dad5ed9efccbfd1ba66f166d51a5a2d06ae30f89a5234"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/run-review.py",
+      "bytes": 3800,
+      "sha256": "7b51b82a96a646865392255bd732110f102a97e0c5ca6510fcaac9f0cc79b21d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/source-input.json",
+      "bytes": 2176,
+      "sha256": "e29ee19c3195802d455083cf2cb03bc3f98a7360da3075837e7450c662341a46"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-review/source-manifest.json",
+      "bytes": 96427,
+      "sha256": "a7e6d7f1fd304fae3ad03f6897a353cc8c516e69683943b9f9c3b3e5833f0dfb"
+    }
+  ]
+}

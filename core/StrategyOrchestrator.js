@@ -1646,6 +1646,7 @@ class StrategyOrchestrator {
           signalData: sig,
           orderTypeHint: sig.orderTypeHint,
           limitPrice: sig.limitPrice,
+          entryTiming: sig.entryTiming,
           // Producer only exposes overrideLevels when entry-relative geometry is valid.
           overrideLevels: sig.overrideLevels || null
         };
@@ -2899,6 +2900,7 @@ class StrategyOrchestrator {
       timeframe: winnerTimeframe,
       orderTypeHint: winner.orderTypeHint,
       limitPrice: winner.limitPrice,
+      entryTiming: winner.entryTiming,
       marketCondition: detectedRegimeType,
       exitContract,
       sizingMultiplier,
