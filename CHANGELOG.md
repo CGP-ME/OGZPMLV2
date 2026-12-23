@@ -1,3 +1,10 @@
+## 2026-12-23 — Verify live strategy-owner delivery after paper activation
+
+- **Activation:** Reviewed/pushed MarketRegime d9d0ce4c and dashboard-owner 1b142440 loaded through the authorized bot-only ecosystem --update-env restart. The immediate saved state contained one naturally opened BTC paper long; it was preserved before restart, rather than relying on the earlier flat preflight.
+- **Actual proof:** Seven authenticated state messages name EMASMACrossover and match the saved trade; seven equity/P&L reconciliations and 1,015 account-price packets agree. Native marks arrive on all seven frames. Eighteen position custody fields, 2,278 old closed records, both canonical configurations, credential identity and all 679 source hashes reconcile. Only the two reviewed source files differ from the prior activation; all four processes remain online and only the bot restarted, once.
+- **Limits:** MarketRegime remains disabled by existing configuration; its enabled-path proof is isolated. The position row still lacks a visible strategy label. No forced trade, new fill, completed close or browser-rendering proof is claimed. Bounded logs retain ntfy429, initial price/regime snapshot diagnostics and the restart socket closure; no fatal/unhandled marker. Ntfy remains deferred. Stop 3 remains open.
+- **Receipts:** [Runtime report and exact verification](ogz-meta/inbox/codex/2026-12-22/dashboard-position-owner/RUNTIME.md). Raw account/transport/log data remains private. Catalog updated; no new provisional number or paid review. This is evidence delivery, not another production change.
+
 ## 2026-12-23 — Preserve the canonical strategy owner in active-position delivery
 
 - **Problem:** real paper dashboard messages lost an active BTC position's saved RSI owner because StateManager's position projection read only legacy strategy/source aliases. The position subsequently closed naturally; its completed record preserved RSI.

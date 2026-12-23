@@ -932,3 +932,8 @@ separate from proving these mechanisms.
 - **Question/path:** Which strategy owns an active position? OrderExecutor entryStrategy -> persisted StateManager trade -> scoped position projection -> WebSocket position packet -> OpenPositions handler/state.
 - **Evidence:** [Executed entry/journal/reload/payload/consumer repair](../../2026-12-22/dashboard-position-owner/README.md) and [independent partial/full-exit review](../../2026-12-22/dashboard-position-owner-review/README.md). The canonical owner wins over stale aliases; supported legacy values remain and unknown stays null. Natural pre-repair BTC packets lost the saved RSI owner, joined privately by position identity.
 - **Limits:** source/isolated evidence plus natural before-repair transport; post-activation observation remains separate. The current row template does not display a strategy label, although panel data retains the field. No browser-visible ownership or whole Stop 3 acceptance is claimed.
+
+### December 23 — Activated ownership and custody receipts (OBS-002, OBS-008, OBS-013)
+
+- **Actual observation:** [Authorized paper activation](../../2026-12-22/dashboard-position-owner/RUNTIME.md) yielded seven actual dashboard messages with the saved EMASMACrossover owner, seven reconciled account snapshots and preserved position/closed-history custody. All four services stayed online with one bot-only restart and 679 matching source files.
+- **Boundary:** Correct packet ownership is observed; strategy-label rendering remains unfinished. MarketRegime is loaded but remains operator-disabled, with enabled behavior proved only in isolation. No forced trade, new fill or browser proof; named startup/ntfy diagnostics remain explicit.

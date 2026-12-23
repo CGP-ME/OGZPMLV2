@@ -1,0 +1,158 @@
+{
+  "verifiedAt": "2026-12-23T00:18:14.871189+00:00",
+  "sourceCommit": "1b1424400f52c8b7eeef1b9dad0cee8bb1903073",
+  "onlyBotRestarted": true,
+  "noFurtherRestartDuringObservation": true,
+  "canonicalConfigAndCredentialsUnchanged": true,
+  "productionSourceFilesMatched": 679,
+  "changedSincePriorActivation": [
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js"
+  ],
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "status": "preserved",
+      "verifiedFields": 18
+    }
+  ],
+  "preservedPositionFields": [
+    "symbol",
+    "direction",
+    "executionMode",
+    "brokerId",
+    "accountId",
+    "assetClass",
+    "timeframe",
+    "entryPrice",
+    "entryTime",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "remainingOrderQuantity",
+    "remainingOrderQuantityUnit",
+    "entryStrategy",
+    "entryInstructions",
+    "exitContract",
+    "frozenExitPolicy",
+    "scopeKey"
+  ],
+  "priorClosedRecordsPreserved": 2278,
+  "newClosedRecords": 0,
+  "existingSymbolHaltsPreserved": 0,
+  "admittedPriceClocksVerified": 1015,
+  "unchangedOrRejectedMarks": 7,
+  "olderRestMarksDidNotRewindNativePrice": 7,
+  "priceObservationSources": {
+    "sessionRouter:crypto": 1015,
+    "boot_rest_hydration": 7
+  },
+  "observedTimeframes": {
+    "1m": 146,
+    "5m": 146,
+    "15m": 146,
+    "30m": 146,
+    "1h": 146,
+    "4h": 146,
+    "1d": 146
+  },
+  "canonicalOwnerFramesVerified": 7,
+  "ownerChecks": [
+    {
+      "receivedAt": "2026-12-23T00:15:06.537Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:15:35.792Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:16:05.804Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:16:35.808Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:17:05.829Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:17:35.804Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    },
+    {
+      "receivedAt": "2026-12-23T00:18:05.844Z",
+      "symbol": "BTC-USD",
+      "strategy": "EMASMACrossover",
+      "savedOwnerMatches": true
+    }
+  ],
+  "stateFramesReconciled": 7,
+  "stateChecks": [
+    {
+      "receivedAt": "2026-12-23T00:15:06.537Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:15:35.792Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:16:05.804Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:16:35.808Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:17:05.829Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:17:35.804Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    },
+    {
+      "receivedAt": "2026-12-23T00:18:05.844Z",
+      "positions": 1,
+      "equityDifference": 0.0
+    }
+  ],
+  "unavailableStateFrames": 0,
+  "priceValuationPacketsChecked": 1015,
+  "marketOnlyPricePackets": 347,
+  "postRestartMessageCounts": {
+    "state_update": 7,
+    "price": 1362,
+    "trace_event": 1022
+  },
+  "rawObservationBytes": 1448813,
+  "rawObservationSha256": "8d0871d59f755b005b0a1ef8dc28d519c261f37854648822fc04006341329e40",
+  "limits": [
+    "No malformed timestamp or forced trade injected into runtime.",
+    "MarketRegime remains disabled by the existing operator profile; its enabled-path proof is isolated.",
+    "Correct ownership reached authenticated dashboard packets; the current row template does not render its strategy label.",
+    "Authenticated dashboard transport observed; no browser-rendering claim.",
+    "Inherited working source remains qualified by its recorded manifest."
+  ]
+}

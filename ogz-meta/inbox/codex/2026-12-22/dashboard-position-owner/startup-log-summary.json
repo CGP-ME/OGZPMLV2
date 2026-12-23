@@ -1,0 +1,36 @@
+{
+  "post-start-pm_out_log_path.log": {
+    "bytes": 225683,
+    "sha256": "d86162ade2d746564b7c1ee7e23f29a628bc00b797366db7abf09445f4ed650c",
+    "errorMarkerCounts": {
+      "uncaught": 0,
+      "unhandled": 0,
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "fatal": 0
+    },
+    "namedObservations": {
+      "ntfy status 429": 0,
+      "WebSocket closed": 1,
+      "PRICE_NOT_READY": 1,
+      "REGIME_SOURCE_NOT_ATTACHED": 1
+    }
+  },
+  "post-start-pm_err_log_path.log": {
+    "bytes": 117,
+    "sha256": "f1fd84f382c7deb618e8b2d40403579d5d40226e3f5990ed12a8060cff65f0dc",
+    "errorMarkerCounts": {
+      "uncaught": 0,
+      "unhandled": 0,
+      "TypeError": 0,
+      "ReferenceError": 0,
+      "fatal": 0
+    },
+    "namedObservations": {
+      "ntfy status 429": 1,
+      "WebSocket closed": 1,
+      "PRICE_NOT_READY": 0,
+      "REGIME_SOURCE_NOT_ATTACHED": 0
+    }
+  }
+}
