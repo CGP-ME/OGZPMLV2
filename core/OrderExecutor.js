@@ -2807,7 +2807,15 @@ class OrderExecutor {
     const maxPositionSizeUsd = currentEquity * ConfigLoader.get('positionSizing.maxPositionSize');
     const cappedByAbsoluteCap = requestedSizeUsd > absoluteCapSizeUsd && absoluteCapSizeUsd <= maxPositionSizeUsd;
     const cappedByPositionMaximum = requestedSizeUsd > maxPositionSizeUsd && maxPositionSizeUsd < absoluteCapSizeUsd;
-    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd);
+    const pendingExposureUsd = [...this.pendingEntries].reduce((sum, [asset, value]) => (
+      stateManager.getTradesBySymbol(asset).length === 0
+        && !stateManager.getBrokerOrders().some(order => order.symbol === asset && !order.settled)
+        ? sum + value : sum
+    ), 0);
+    const openExposureUsd = Math.max(0, currentEquity - currentBalance);
+    const maxTotalExposure = ConfigLoader.get('positionSizing.maxTotalExposure');
+    const remainingExposureUsd = Math.max(0, currentEquity * maxTotalExposure - openExposureUsd - pendingExposureUsd);
+    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd, currentBalance, remainingExposureUsd);
     if (cappedByAbsoluteCap) {
       console.log(`Position absolute-capped final size: $${requestedSizeUsd.toFixed(2)} -> $${sizeUsd.toFixed(2)} (${(capPercent * 100).toFixed(2)}% ABSOLUTE_POSITION_CAP)`);
     }
@@ -2829,7 +2837,8 @@ class OrderExecutor {
     const simulationSlippage = orderType === 'market' && (this.ctx.backtestMode || this.ctx.paperTrading)
       ? ConfigLoader.get('fees.slippage') : 0;
     const budgetPrice = orderPrice * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);
-    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, budgetPrice, scope, { forceWholeShares });
+    let orderQuantity = sizeUsd > 0
+      ? this._orderQuantityFromSizeUsd(sizeUsd, budgetPrice, scope, { forceWholeShares }) : 0;
     let shareRange = null;
     if (quantityUnit === 'shares') {
       shareRange = this._applyStockShareRange({
@@ -2842,10 +2851,7 @@ class OrderExecutor {
       });
       orderQuantity = shareRange.orderQuantity;
     }
-    let plannedSizeUsd = sizeUsd;
-    if (orderType === 'limit' || (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted))) {
-      plannedSizeUsd = orderQuantity * budgetPrice;
-    }
+    const plannedSizeUsd = orderQuantity * budgetPrice;
 
     const entryPlan = {
       traceId: decision.traceId || null,
@@ -2888,8 +2894,12 @@ class OrderExecutor {
       maxPositionSizeUsd,
       cappedByPositionMaximum,
       configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),
+      maxTotalExposure,
+      openExposureUsd,
+      pendingExposureUsd,
+      remainingExposureUsd,
       stockShareRange: shareRange?.bounds || null,
-      stockShareRangeBlockReason: shareRange?.blockReason || null,
+      stockShareRangeBlockReason: remainingExposureUsd <= 0 ? 'max_total_exposure' : (shareRange?.blockReason || null),
       confidence: decision.confidence,
       tradeConfidence,
       confidenceMultiplier,
@@ -3658,6 +3668,7 @@ class OrderExecutor {
           orderQuantity: entryPlan.orderQuantity,
           side: 'entry',
         });
+        this.pendingEntries.set(symbol, entryPlan.sizeUsd);
         emitTrace(this.ctx, 'ORDER_PLAN', {
           ...executionScope,
           traceId,
@@ -3676,6 +3687,10 @@ class OrderExecutor {
           stockShareRange: entryPlan.stockShareRange,
           entryStrategy: entryPlan.entryStrategy,
           configuration: entryPlan.frozenExitPolicy.configuration,
+          budget: { equity: entryPlan.currentEquity, availableCapital: entryPlan.accountBalance,
+            absoluteCapPercent: entryPlan.absoluteCapPercent, maxTotalExposure: entryPlan.maxTotalExposure,
+            openExposureUsd: entryPlan.openExposureUsd, pendingExposureUsd: entryPlan.pendingExposureUsd,
+            remainingExposureUsd: entryPlan.remainingExposureUsd, price: entryPlan.budgetPrice },
           riskGates: [],
         });
         const gateResult = await this._runPreOrderEntryGate(entryPlan);

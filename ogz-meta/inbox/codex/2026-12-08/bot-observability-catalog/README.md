@@ -964,3 +964,10 @@ separate from proving these mechanisms.
 - **Path/surface:** StateManager.getEquity/getAvailableCapital -> OrderExecutor base/cap calculations -> executed quantity, decisionLedger.positionSizing and journal ENTRY. Existing receipts show both accountEquity and accountBalance, finalSizeUsd and finalPercent.
 - **Evidence:** [Equity delivery](../../2026-12-23/exposure-delivery/EQUITY-DELIVERY.md), actual independent long/short entries, marked/reserved accounts and journal reload on 856 pinned sources. Missing marks remain explicitly unavailable; flat-account economics are unchanged.
 - **Limits:** Isolated execution. Runtime activation/new-entry proof and aggregate admission are separate. No values were calibrated or changed.
+
+### December 23 — Aggregate entry room and competing orders (OBS-016, OBS-017, OBS-022)
+
+- **Question:** How much account room remained, including entries still awaiting admission or saved as pending orders, and did the customer-selected limit reach the entry?
+- **Path/surface:** ConfigLoader settings view/save -> positionSizing.maxTotalExposure -> OrderExecutor pendingEntries and StateManager active/unfilled order commitments -> ORDER_PLAN budget and executed/journaled quantity. Admission reserves before await; persisted owners count once.
+- **Evidence:** [Aggregate delivery](../../2026-12-23/exposure-delivery/AGGREGATE-DELIVERY.md), independent overlapping admission, reject/release, LIMIT/native fill/duplicate, journal reload and zero-setting exit-independence executions. Synthetic $200 budget finishes $190.045; source default remains 0.25.
+- **Limits:** Isolated entry-admission proof; no continuous mark-to-market guarantee, all-broker fill or browser/runtime claim. A separate historical-time exit/journal lead remains explicitly qualified in the report.

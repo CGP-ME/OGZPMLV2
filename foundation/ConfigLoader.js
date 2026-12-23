@@ -1810,6 +1810,12 @@ function validate(config, sources = {}, opts = {}) {
     return { errors, warnings };
   }
   validateBotRuntimeContract(config, errors);
+  const maxTotalExposure = readConfiguredPath(config, 'positionSizing.maxTotalExposure');
+  const exposureDomain = EDITABLE_SETTINGS['positionSizing.maxTotalExposure'];
+  if (!Number.isFinite(maxTotalExposure)
+      || maxTotalExposure < exposureDomain.min || maxTotalExposure > exposureDomain.max) {
+    errors.push('positionSizing.maxTotalExposure must match its declared settings domain');
+  }
   const brokerRequestDeadlineMs = config.internals?.executionPolicy?.orderExecutor?.brokerRequestDeadlineMs;
   if (!Number.isSafeInteger(brokerRequestDeadlineMs) || brokerRequestDeadlineMs <= 0 || brokerRequestDeadlineMs > 2147483647) {
     errors.push('internals.executionPolicy.orderExecutor.brokerRequestDeadlineMs must be a positive timer-safe integer');
@@ -3397,6 +3403,10 @@ const EDITABLE_SETTINGS = deepFreeze({
   'positionSizing.maxPositionSize': {
     type: 'number', unit: 'fraction', min: 0, exclusiveMin: true, max: 0.25,
     label: 'Maximum position size', effect: 'next_entry_decision',
+  },
+  'positionSizing.maxTotalExposure': {
+    type: 'number', unit: 'account fraction', min: 0, max: Number.MAX_VALUE,
+    label: 'Maximum aggregate entry exposure', effect: 'next_entry_size_calculation',
   },
   'strategies.MADynamicSR.confluenceBoost.enabled': {
     type: 'boolean', unit: 'boolean',

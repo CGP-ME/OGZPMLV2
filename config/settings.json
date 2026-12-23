@@ -1613,6 +1613,7 @@
   "positionSizing": {
     "basePositionSize": 0.01,
     "maxPositionSize": 0.05,
+    "maxTotalExposure": 0.25,
     "maxPositions": 3,
     "confluenceMultipliers": {
       "1": 1,
