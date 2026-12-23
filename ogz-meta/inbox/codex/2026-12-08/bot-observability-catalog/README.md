@@ -957,3 +957,10 @@ separate from proving these mechanisms.
 - **Question/surface:** Which strategy owns each open position? The position row now displays its existing owner value and explicitly labels unavailable ownership.
 - **Path/evidence:** Activated StateManager owner projection -> existing OpenPositions normalizer -> textContent owner cell. [Pinned handler/template executions, independent review and served-source hash](../../2026-12-23/position-owner-label/README.md) cover refresh, both directions, unknown ownership and closure.
 - **Limits:** Actual local HTTP serves the candidate; natural backend packets were verified separately. No real-browser pixel/layout/freshness proof. Legacy scalar messages lack owner provenance. No trading rule or calibrated value changes.
+
+### December 23 — Equity denominator in entry sizing (OBS-016, OBS-017)
+
+- **Question:** Is a configured percentage taken from total trustworthy equity or from the smaller amount left after existing reservations?
+- **Path/surface:** StateManager.getEquity/getAvailableCapital -> OrderExecutor base/cap calculations -> executed quantity, decisionLedger.positionSizing and journal ENTRY. Existing receipts show both accountEquity and accountBalance, finalSizeUsd and finalPercent.
+- **Evidence:** [Equity delivery](../../2026-12-23/exposure-delivery/EQUITY-DELIVERY.md), actual independent long/short entries, marked/reserved accounts and journal reload on 856 pinned sources. Missing marks remain explicitly unavailable; flat-account economics are unchanged.
+- **Limits:** Isolated execution. Runtime activation/new-entry proof and aggregate admission are separate. No values were calibrated or changed.
