@@ -1956,7 +1956,11 @@ wss.on('connection', (ws, req) => {
       }
 
       // Handle bot 
-            if (data.type === 'identify' && data.source === 'trading_bot') {
+      if (data.type === 'identify' && data.source === 'trading_bot') {
+        if (!ws.botAuthenticated) {
+          ws.send(JSON.stringify({ type: 'error', message: 'Bot authentication required' }));
+          return;
+        }
         console.log('[WS] Trading bot identified');
         ws.clientType = 'bot';
 

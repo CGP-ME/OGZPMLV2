@@ -1,0 +1,168 @@
+{
+  "source": "Actual isolated server/client executions and independent Astra review",
+  "date": "2026-12-23",
+  "whyKept": "Bot identity admission and customer dashboard separation",
+  "base": "587ebfc6340c13802df99817b0cfbaa4933d70ac",
+  "candidateServerSha256": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+  "archive": {
+    "bytes": 126037,
+    "sha256": "ce854c63f08d282c9dee138ee7599c56ee9845eda5de1ab479e2ce88d6e54c57"
+  },
+  "members": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/base-retry.json",
+      "bytes": 434,
+      "sha256": "f36db538e13c84cf908cd5dde9d044faefa41e8c68f724443c92cc0720f97bc8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/base-retry.log",
+      "bytes": 861,
+      "sha256": "24720116a69d4b4041361ea81654b0d5ced25932f0a7fa40b731548c832dcea1"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/candidate-retry.json",
+      "bytes": 439,
+      "sha256": "2755bed0e711f58d16ae65a521d40fddd8e7684a0a66ed058190b39d8e973f7b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/candidate-retry.log",
+      "bytes": 847,
+      "sha256": "0ae7f0cd32d34d2ab1355c89dfabfc628e32a3e896b4f8abd4f983d3ade2588a"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/fixtures/check.cjs",
+      "bytes": 5374,
+      "sha256": "177a20eea1d5fcd736affda3ce980ac3dbf0bb59422a93a9cbb40c40062ca773"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/fixtures/base-source.json",
+      "bytes": 129641,
+      "sha256": "aea3a43a5f86cedfbc0e89ac0a19e7d6745bf817618cd15395cce0ebca32d705"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/source.json",
+      "bytes": 248,
+      "sha256": "02ffac39200d7a5e6c8b856f728eb71cf1770ee21610344ed4fe2fd4651b1caf"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/local-dashboard-token.log",
+      "bytes": 668,
+      "sha256": "e184a4c150aa7177378a91d73f7abf8676973160f373aa644b1cd3144dbc9c29"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/test-dashboard-token.json",
+      "bytes": 119,
+      "sha256": "8875f9de014877ab6f1180985f547472442eaa84e8eb3adbec98a2a2f86838fe"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/test-dashboard-token.log",
+      "bytes": 160,
+      "sha256": "3c7567f0017c57d638b629277d8826df9d0f0c8841f00debeeb41971ecf01a3b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/review-input/candidate.patch",
+      "bytes": 513,
+      "sha256": "d327d08922d497225338e0541d3964cc576327e6892c5f00f394595afb3e857e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/review-input/source.json",
+      "bytes": 266,
+      "sha256": "a8673fdb643140645fc4c040a8b1d838300e9019e67fb1337fa822f46bb64309"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/comparison.json",
+      "bytes": 17500,
+      "sha256": "c4bffb815b8c148388a7a9917e1e7e52d2da56cf4e72b00d19744965800331be"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/README.md",
+      "bytes": 12408,
+      "sha256": "41af3954afcd22eadfcaaabc900634b1f904449f99bb7a5d77525cdcc8b71cad"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/candidate.patch",
+      "bytes": 513,
+      "sha256": "d327d08922d497225338e0541d3964cc576327e6892c5f00f394595afb3e857e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/candidate-initial.log.gz",
+      "bytes": 2811,
+      "sha256": "695e0b368b18b6877c9720a80cedc782bff329c09151c4dd04ea0016021f502c"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/preservation-before.json",
+      "bytes": 1200,
+      "sha256": "eb4abf889c3cd8d7b91f8da2696b80f7f23cf17692b9644fb137cd15cb55f2ef"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/base-final.log.gz",
+      "bytes": 2892,
+      "sha256": "5ee1fd25095c55380e7e4adc705c1b231bc293cb67c4117c6325c014d8ddad92"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/source-input.json",
+      "bytes": 266,
+      "sha256": "a8673fdb643140645fc4c040a8b1d838300e9019e67fb1337fa822f46bb64309"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/source-manifest.json",
+      "bytes": 94517,
+      "sha256": "4099265d676743dcef86bb2967838b196475cbf9fe7815185b9f47a085fd8da0"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/base-initial.log.gz",
+      "bytes": 2829,
+      "sha256": "98d79c9bdd1a1e5b571f70d87f7ebfb80f8e5011a2f186b33d51abe4d07f8579"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/preservation.json",
+      "bytes": 2717,
+      "sha256": "e41df8ae587ee6c5c35450ea60cc205ae64d5583f398821017f6b2f1ea260114"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/candidate-final.log.gz",
+      "bytes": 2960,
+      "sha256": "8eb4c39d3a3d19950996baf8b510f39899cab38fe631a5f88cdec71b1ba67558"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/MANIFEST.md",
+      "bytes": 3254,
+      "sha256": "aeb7a74b18319a7200238f846f866eaee6aa0eee8131b5d85d60fba1ad3839c8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/fixtures/compare.py",
+      "bytes": 3698,
+      "sha256": "74d17b8e241b0722f363caf03f98f6a56a6cf2523408e86a28014b8ac0963fe8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/fixtures/review.cjs",
+      "bytes": 15507,
+      "sha256": "a037e79e27d3877f21e538fdfc38558b8bd145bb09d402eb54f68c71fcfe1c85"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity-review/fixtures/rebuild-source.py",
+      "bytes": 2620,
+      "sha256": "c6952b5346b1c478fdc1d7ff9a760a36eca4e349a1f795c7fc2753f7a64e772f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/secret-scan-file-list/complete-scan.json",
+      "bytes": 109,
+      "sha256": "d9acd32d42f5cc82225071a7cf6a7c317cee8cb5dbbcc6e6036fd03ce5df2a14"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/secret-scan-file-list/scan-summary.json",
+      "bytes": 4551,
+      "sha256": "31f3425fcd04b8f27961cdcf278d1af8b78792c934bd61fce5a785f0d6b173fc"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/secret-scan-file-list/source.json",
+      "bytes": 267,
+      "sha256": "a3f39ac72f75277a35a5d3c30253c50b2b343f58b155163513cf91f58f72ea55"
+    }
+  ]
+}

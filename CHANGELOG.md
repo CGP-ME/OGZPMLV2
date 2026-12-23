@@ -1,3 +1,9 @@
+## 2026-12-23 — Keep dashboard viewers from claiming the bot role
+
+- **Problem/change:** The authenticated identify handler accepted a session-ticket viewer as the trading bot. Require its existing bot-authenticated credential result before role assignment. Normal viewers and the production bot retain their paths; reconcile only this inherited four-line change.
+- **Actual verification/review:** [Delivery](ogz-meta/inbox/codex/2026-12-23/dashboard-bot-identity/DELIVERY.md) and independently pinned server/client execution reproduce the before/after relay, cache and journal-request consequences. Twelve cases per variant, 124 execution assertions and 37 comparisons; ordinary dashboard continuation and real WebSocketManager settings replies verified. Clean independent Astra review under Trey's Mercury exception.
+- **Remaining limits:** Local HTTP token containment passes; public hostname is unreachable from this VPS. Repository secret scan now executes using a separately authored scanner repair, but returns 264 unclassified flags in 86 unchanged files, none in modified files; no clean-wide-scan claim. Raw-token authority remains unchanged. No production attack, browser or new activation claim. Other inherited server comment movement is excluded.
+
 ## 2026-12-23 — Stop advertising unimplemented strategy invalidations
 
 - **Problem/change:** Reconcile the inherited settings edit that removes nine names with no exit-checker implementation from eight strategy defaults. Keep all numerical settings and working exits; settings revision 28. Existing position instructions remain immutable. No replacement exit rule or additional guard is introduced.

@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "node",
+    "scripts/scan-secrets.js",
+    "--staged"
+  ],
+  "exitCode": 0,
+  "seconds": 0.5648610591888428,
+  "scannerSha256": "856d407c6dcf5136bb957bfff473f4a3b30408eed911ff248dd221e1a91429a2",
+  "sourceQualification": "Separately authored uncommitted file enumeration repair; matching rules unchanged"
+}

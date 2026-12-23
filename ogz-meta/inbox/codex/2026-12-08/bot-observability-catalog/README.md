@@ -998,3 +998,10 @@ separate from proving these mechanisms.
 - **Path/surface:** settings.positionSizing.confidenceSizing -> ConfigLoader view/save or typed descriptor -> per-entry Executor curve -> plan/configuration receipt -> active decisionLedger.positionSizing and ENTRY journal. Sole owner is settings; the internals duplicate is removed.
 - **Evidence:** [Curve delivery](../../2026-12-23/confidence-sizing-controls/README.md): exact-source before/after actual entries, save/reload, invalid inputs and descriptor parity; independently selected planning/reload cases also pass. Defaults remain 0.5 minimum, 2.5 maximum, 0.5 pivot multiplier, 0.5 pivot confidence, slope4. Actual rounded fill is distinguished from pre-rounding budget.
 - **Limits:** Other declared sizing/cap controls still apply. Scores are not demonstrated win probabilities. Isolated proof does not establish runtime/browser use or calibration; activation/natural receipts pending.
+
+### December 23 — Dashboard viewer and bot identity
+
+- **Question:** Can an ordinary authenticated viewer replace the bot's displayed evidence or receive bot-only requests simply by declaring that role?
+- **Path/surface:** HTTP session ticket -> WebSocket authentication -> identify role owner -> relay/cache and journal/settings request targets. Role requires the existing bot credential result.
+- **Evidence:** [Delivery and independent actual server/client cases](../../2026-12-23/dashboard-bot-identity/DELIVERY.md) reproduce the old role claim and verify refusal, real-bot replies, retained cache and continuing dashboard use.
+- **Limits:** Isolated role verification; local HTTP token containment passes. Public hostname unreachable; repository-wide scan has historical unclassified flags. This does not establish runtime activation, browser display or OS process identity.
