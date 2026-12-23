@@ -1,0 +1,81 @@
+{
+  "verifiedAt": "2026-12-23T03:07:04.590588+00:00",
+  "window": "Later than the 02:47:36-02:51:36 authenticated observation; no forced order",
+  "closeTime": "2026-12-23T02:59:47.794000+00:00",
+  "newEntryTime": "2026-12-23T03:00:00.813000+00:00",
+  "symbol": "BTC-USD",
+  "executionMode": "paper",
+  "strategy": "EMASMACrossover",
+  "priorClosedRecordsPreserved": 2282,
+  "completedCount": 2283,
+  "newPositionCount": 1,
+  "closedBeforeNextSameSymbolEntry": true,
+  "exitReason": "take_profit",
+  "completedNetPnlDollars": 3.017847979628584,
+  "entryFees": 0,
+  "exitFees": 0,
+  "stateJournalAndRealizedChangeAgree": true,
+  "completedLearningOutcome": {
+    "outcomeStatus": "complete",
+    "strategy": "EMASMACrossover",
+    "direction": "long",
+    "symbol": "BTC-USD",
+    "netPnlDollars": 3.017847979628584,
+    "isWin": true
+  },
+  "completedLearningOutcomeStoredExactlyOnceInObservedBank": true,
+  "entryStateJournalReplayAgree": true,
+  "entryInstructions": {
+    "requestedOrderType": null,
+    "requestedTiming": null,
+    "requestedLimitPrice": null,
+    "resolvedOrderType": "market",
+    "resolvedLimitPrice": null,
+    "limitPriceResolution": null
+  },
+  "entryConfiguration": {
+    "fingerprint": "141bf95133f42de6e17ca64a1a745c3bdb17f7546ff173cf73ee372bcd79529f",
+    "role": "bot",
+    "settings": 31,
+    "internals": 18,
+    "settingsHash": "68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79",
+    "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+  },
+  "entryConfidenceScorePercent": 96.62356557377049,
+  "confidenceMultiplier": 2.3649426229508195,
+  "entryConfirmationCount": 1,
+  "sizingBudget": {
+    "baseSizeUsd": 149.38646040207425,
+    "requestedSizeUsd": 224.07969060311137,
+    "accountEquity": 6316.7054858895335,
+    "limits": {
+      "absolutePositionCapUsd": 473.752911441715,
+      "configuredPositionMaximumUsd": 315.8352742944767,
+      "availableCapitalUsd": 6316.7054858895335,
+      "aggregateRemainingUsd": 1579.1763714723834
+    },
+    "limitedSizeUsd": 224.07969060311137,
+    "plannedSizeUsd": 224.07969060311137,
+    "budgetPrice": 47434.5054,
+    "orderQuantity": 0.004723980754379519,
+    "quantityUnit": "base"
+  },
+  "learningSizingReason": "disabled_by_customer_setting",
+  "learningSizingMultiplier": 1,
+  "entryExitOwnerPeriods": {
+    "fast": 9,
+    "slow": 20
+  },
+  "privateEvidenceHashes": {
+    "delivery-state.json": "9a25d386057c8cfede0aa6de8f46066c3ffe40737abfc6daa135fc02882d2f92",
+    "natural-followup-ledger.json": "8632bddbd2096aab9322922fc25f0c52acdb4ec82c076529048a6b336c35e70d",
+    "natural-followup-bank-outcome.json": "053d91d89bc90527ebb38be404eb3e4c9058ace732a5a7580ef7841fe9ea9fea",
+    "natural-followup-replay-entry.json": "ffb35313d5609df6782d7f14dc43043884c4250e4281865dc6d9f1494d521ce0"
+  },
+  "bankFileAtReadSha256": "333276fcf6b850434b3c012640cff653943e8dddae52be7139d9ef54886920f6",
+  "limits": [
+    "Natural simulated paper execution, not real broker fills or profitability.",
+    "The new trade selected EMA; no deferred LiquiditySweep or enabled learned-size qualification is claimed.",
+    "File/state/journal/replay/bank joins, not a browser or another authenticated message capture."
+  ]
+}

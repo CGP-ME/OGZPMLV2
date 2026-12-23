@@ -1,0 +1,30 @@
+# Independent retained-evidence check of the later natural close and entry
+
+**Disposition: CLEAN_SCOPED_WITH_NAMED_RETENTION_LIMITS.** The named retained state, ledger, replay and learning-outcome files support the specific later-event claims. No actionable contradiction was reproduced. This review is separate from the frozen four-minute activation report; it does not extend that authenticated observation or establish another live process observation.
+
+Source remains pinned to `56f66c27893b2dea3ac6179759d4899beaac22df`. Inputs are the parent's `natural-followup.json`, inspected `fixtures/verify-natural-followup.py`, and the five specifically authorized private files: `observed-state.json`, `delivery-state.json`, `natural-followup-ledger.json`, `natural-followup-bank-outcome.json`, and `natural-followup-replay-entry.json`. Their exact hashes are in [checks.json](checks.json). The author helper was inspected and **not executed**: it reads live bank/journal files and writes parent artifacts, which this review did not authorize.
+
+The independent checker completed **51 comparisons, exit 0, with zero unresolved failures**:
+
+| Join | Supported result |
+| --- | --- |
+| Chronology and identity | All 2,282 earlier completed records are unchanged. Exactly one full simulated paper long close was added. It closes the earlier active identity at **02:59:47.794 UTC**; one different same-symbol EMA position enters at **03:00:00.813**, **13,019 ms later**. Both entry counters advance by one. The retained ledger has exactly the prior ENTRY, its EXIT and the successor ENTRY. |
+| Close accounting | Prior remaining quantity times the signed entry/exit price difference reproduces gross P&L. Subtracting the recorded fees reproduces closed-record and journal net P&L within `2.54e-14`; the realized-state change agrees within `8.22e-14`. Both close fee allocations and the successor entry fee are zero in these records. The close is explicitly a full fill, `take_profit`, and simulated paper execution. |
+| Owner and saved instructions | Original close ledger and retained learning outcome join the prior symbol/account/broker/mode/timeframe scope. Successor state, ledger and replay join the same new identity and scope. The entire new decision ledger and exit contract agree across all three consumers. Entry strategy is `EMASMACrossover`; retained instructions resolve to a market entry with no deferred timing request. |
+| Configuration | The entry receipt and frozen exit-policy receipt agree. Settings revision **31**, internals revision **18**, role `bot`, and both independently computed semantic hashes match canonical files whose bytes match the pinned commit. The new reversal exit definition uses the configured EMA **9/20** periods. |
+| Actual entry sizing | Saved confidence independently produces multiplier **2.3649426229508195** under the configured curve. The four recorded strategy/confluence/regime/learning multipliers multiply to **1.5**. Base/requested dollars, normal/absolute/aggregate/available limits, the minimum budget, quantity × price, planned dollars and simulated executed dollars all reconcile. Final size is **0.035474139344262294 of equity**, below the configured 0.05 normal, 0.075 absolute and 0.25 aggregate limits. This entry does not demonstrate any cap binding. |
+| Completed learning record | The extracted bank outcome joins the prior trade, completed status, direction, strategy, scope, close timestamp, holding duration, net P&L, percentage and win flag. The saved completed record is feature-eligible. New-entry learned sizing is still `disabled_by_customer_setting`, multiplier **1**, with no direction or ranking authority. Recording an outcome and applying a learned sizing adjustment are separate facts. |
+
+Three representation/retention limits matter. First, the extracted outcome and the full-bank file digest support the selected outcome join, but do not let this reviewer independently recount all occurrences in the whole bank. The parent's `completedLearningOutcomeStoredExactlyOnceInObservedBank` is supported by its inspected full-bank helper assertion; it is not independently re-established from the retained extract. The saved completed record's `learningOutcomeEligibility.outcomeRecorded` is **null**; actual retained bank content supplies the recording evidence.
+
+Second, the journal and replay entry clock is **19 ms later** than the successor's saved trade entry time. For the earlier trade, journal holding time is **24 ms shorter** than the state/bank holding time because the journal uses its own ENTRY timestamp. Each duration reconciles to its own retained start/end pair. Replay direction `BUY` corresponds to saved position direction `long`. No equality of these different representations is claimed.
+
+Third, the financial comparison concerns quantity/price P&L, allocated fees, realized change and derived equity for sizing. Raw legacy state `balance`/`totalBalance` stay unchanged under the current entry/close producer (`StateManager.js:1613`, `:1919`); equity is computed separately (`:897`). Journal `balanceAfter` uses journal-local running statistics (`TradeJournal.js:925`). Those fields are not interchangeable account-equity measures, and this review makes no broad balance-equality claim.
+
+Actual successful command, from the repository root:
+
+```bash
+python3 ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime-review/natural-followup/check-followup.py > ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime-review/natural-followup/checks.json
+```
+
+The checker performs retained-file reads, observational `git show`, and built-in JSON hashing only. No trading module, parent helper, broker/provider, runtime process, browser or live bank was invoked. Private inputs were not copied into this packet. The arithmetic and joins do not establish profitability, real broker fills, deferred LiquiditySweep execution, enabled learned-size qualification, or a new authenticated dashboard observation. The earlier four-minute report and manifest remain unchanged.

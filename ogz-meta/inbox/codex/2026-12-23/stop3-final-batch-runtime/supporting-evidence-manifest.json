@@ -1,0 +1,53 @@
+{
+  "purpose": "Compact custody of the actual runtime capture and descriptor census helpers plus sanitized descriptor output. Activation script is retained as the exact previously authorized operation, not a request to run it again.",
+  "archive": "supporting-evidence.zip",
+  "bytes": 42041,
+  "sha256": "aca21ddb489ce03e6e6653d10fabbf6ad01f811c98b7b1b21d0a6c186bdeca62",
+  "members": {
+    "build-inventory.py": {
+      "bytes": 6098,
+      "sha256": "c0ad62e70c311693035d83ada81feea456e890ccd6c8c95fccfb978ca93d4015"
+    },
+    "fixtures/activate.py": {
+      "bytes": 2914,
+      "sha256": "3dd6b5cc4a0ba7dcd863a41461c05b463318ee55e59147d150506beedd865025"
+    },
+    "fixtures/capture-runtime.py": {
+      "bytes": 5619,
+      "sha256": "b33e6fb94a3478ba6a3df222410632d44f5f8374d9936d17c1cd57e25bf38288"
+    },
+    "fixtures/capture-log-window.py": {
+      "bytes": 3184,
+      "sha256": "660dd447f517ec43c1de812880e8b85a7c08d1f9a1808cb92cf1ad16d2f1a506"
+    },
+    "fixtures/config-hashes.cjs": {
+      "bytes": 670,
+      "sha256": "df01fe572917b570306b5051f3a8e20cb09f71a05d1f9f5cc7e4c35e581613ab"
+    },
+    "fixtures/observe-dashboard.cjs": {
+      "bytes": 8064,
+      "sha256": "35aaa79eb283e660e4846b0e148a36e43c9d6cf0320c0416cdb13c4dc9437e60"
+    },
+    "fixtures/settings-view.cjs": {
+      "bytes": 1548,
+      "sha256": "41db04e41e8ec0a896fd93dc457eed9b4835d93b20933eabb0448a21929178f3"
+    },
+    "fixtures/verify-runtime.py": {
+      "bytes": 8234,
+      "sha256": "a45d58bf5bfb097da8be5570ca459cef7c6e70dedada1623a1784891a17e6f9a"
+    },
+    "settings-view.json": {
+      "bytes": 520909,
+      "sha256": "19e44547a55784750a17588d2039859f7ee5b37b4ce9834a61961e9acf690be6"
+    },
+    "settings-view.log": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  },
+  "limits": [
+    "No real saved state, raw account messages, credentials, environment values or service logs included.",
+    "Descriptor helper executed through mandatory isolation; other helpers performed the separately authorized runtime reads/activation.",
+    "The descriptor view contains metadata and numeric values only; synthetic credentials were confined to isolation."
+  ]
+}

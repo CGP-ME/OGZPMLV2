@@ -1,0 +1,12 @@
+{
+  "sourceCommit": "56f66c27893b2dea3ac6179759d4899beaac22df",
+  "scope": "Retained four-minute activation evidence only; no new runtime observation.",
+  "command": "python3 ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime-review/check-retained.py > ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime-review/checks.json",
+  "exitCode": 0,
+  "checks": 9691,
+  "failures": 0,
+  "stdoutBytes": 87107,
+  "stdoutSha256": "30f51c0bb73d5ff0778dc299886aa912ee17c6515793d03750784e2801181f5a",
+  "retainedAs": "checks.json.gz",
+  "checkedAt": "2026-12-23T03:08:45.389760+00:00"
+}

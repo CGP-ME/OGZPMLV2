@@ -1,0 +1,171 @@
+[
+  {
+    "process": "ogz-supervisor",
+    "stream": "pm_out_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 575,
+    "newBytesAtCapture": 575,
+    "sha256": "3e5c4d1ea3b8f852d35d4a27a3a8d93c6ed60d900bbfe22c16f94eb6efe06718",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-supervisor",
+    "stream": "pm_err_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 0,
+    "newBytesAtCapture": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-websocket",
+    "stream": "pm_out_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 100100,
+    "newBytesAtCapture": 100100,
+    "sha256": "fc745932b54e6912a508c1be3bd1b2b712eb02a70cc49bf5e9cfa6eb84f23709",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-websocket",
+    "stream": "pm_err_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 0,
+    "newBytesAtCapture": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-stripe",
+    "stream": "pm_out_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 44,
+    "newBytesAtCapture": 44,
+    "sha256": "b20440c1b822db543780f32fc5f35d55d33ae140bfb2f64c7c7228e761d65931",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-stripe",
+    "stream": "pm_err_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 0,
+    "newBytesAtCapture": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 0,
+      "ENTRY.*refus": 0,
+      "error": 0
+    }
+  },
+  {
+    "process": "ogz-prime-v2",
+    "stream": "pm_out_log_path",
+    "originalOffsetContinuous": true,
+    "observationAnchor": "before_activation",
+    "boundedTailOnly": false,
+    "bytes": 187884,
+    "newBytesAtCapture": 187884,
+    "sha256": "e017588068c37dbc8cc821e074371f230ac25ecbf2766022d38c47c22a361059",
+    "markerCounts": {
+      "uncaughtException": 0,
+      "unhandledRejection": 0,
+      "FATAL": 0,
+      "ConfigLoader.*ERROR": 0,
+      "NATIVE_HISTORY_RESTORE": 0,
+      "CANDLE_HISTORY_APPLIED": 0,
+      "OUTCOME.*skipped": 0,
+      "429": 1,
+      "ENTRY.*refus": 0,
+      "error": 1
+    }
+  },
+  {
+    "process": "ogz-prime-v2",
+    "stream": "pm_err_log_path",
+    "originalOffsetContinuous": false,
+    "observationAnchor": "unattributed_after_observed_same_inode_shrink",
+    "boundedTailOnly": false,
+    "bytes": 0,
+    "sampledSizes": [
+      1417316,
+      1417391,
+      1413295
+    ],
+    "markerCounts": null,
+    "reason": "Later regrowth cannot establish new-byte identity after a sampled shrink; historical lines are excluded."
+  }
+]

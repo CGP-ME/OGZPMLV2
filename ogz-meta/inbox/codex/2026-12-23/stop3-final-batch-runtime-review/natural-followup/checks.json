@@ -1,0 +1,255 @@
+{
+  "scope": "Retained later natural close and successor entry only",
+  "sourceCommit": "56f66c27893b2dea3ac6179759d4899beaac22df",
+  "checkCount": 51,
+  "failureCount": 0,
+  "failures": [],
+  "checks": [
+    {
+      "check": "retained input digest delivery-state.json",
+      "matches": true
+    },
+    {
+      "check": "retained input digest natural-followup-ledger.json",
+      "matches": true
+    },
+    {
+      "check": "retained input digest natural-followup-bank-outcome.json",
+      "matches": true
+    },
+    {
+      "check": "retained input digest natural-followup-replay-entry.json",
+      "matches": true
+    },
+    {
+      "check": "completed count advances by exactly one",
+      "matches": true
+    },
+    {
+      "check": "all earlier completed records preserved",
+      "matches": true
+    },
+    {
+      "check": "one earlier and one successor active position",
+      "matches": true
+    },
+    {
+      "check": "different successor identity closes the prior identity",
+      "matches": true
+    },
+    {
+      "check": "exact retained prior ENTRY EXIT successor ENTRY set",
+      "matches": true
+    },
+    {
+      "check": "chronology links timestamps through prior entry close and successor",
+      "matches": true
+    },
+    {
+      "check": "receipt close and entry timestamps",
+      "matches": true
+    },
+    {
+      "check": "event later than original observation",
+      "matches": true
+    },
+    {
+      "check": "full simulated paper long close",
+      "matches": true
+    },
+    {
+      "check": "full prior size and quantity",
+      "matches": true
+    },
+    {
+      "check": "exit ownership and instructions preserved",
+      "matches": true
+    },
+    {
+      "check": "close ledger and retained outcome join exact original scope",
+      "matches": true
+    },
+    {
+      "check": "new entry state ledger replay exact scope",
+      "matches": true
+    },
+    {
+      "check": "new same-symbol position and paper mode",
+      "matches": true
+    },
+    {
+      "check": "entry counters each advance once",
+      "matches": true
+    },
+    {
+      "check": "exit prices and reason agree",
+      "matches": true
+    },
+    {
+      "check": "gross and net dollars from actual quantity and prices",
+      "matches": true
+    },
+    {
+      "check": "retained zero close fees and successor fee",
+      "matches": true
+    },
+    {
+      "check": "realized change equals close net less successor fee",
+      "matches": true
+    },
+    {
+      "check": "holding duration agrees with each actual producer clock",
+      "matches": true
+    },
+    {
+      "check": "retained learned outcome exact completed owner and dollars",
+      "matches": true
+    },
+    {
+      "check": "completed record declares feature eligibility without claiming recording in its nullable field",
+      "matches": true
+    },
+    {
+      "check": "sanitized outcome projection",
+      "matches": true
+    },
+    {
+      "check": "replay identity timestamp and direction",
+      "matches": true
+    },
+    {
+      "check": "entry owner all three consumers",
+      "matches": true
+    },
+    {
+      "check": "entry instructions all three consumers and receipt",
+      "matches": true
+    },
+    {
+      "check": "market entry without deferred request",
+      "matches": true
+    },
+    {
+      "check": "full new exitContract state ledger replay equality",
+      "matches": true
+    },
+    {
+      "check": "full new decisionLedger state ledger replay equality",
+      "matches": true
+    },
+    {
+      "check": "sizing retained identically by journal and replay",
+      "matches": true
+    },
+    {
+      "check": "filled quantity price size and journal replay inputs",
+      "matches": true
+    },
+    {
+      "check": "current canonical bytes match pinned commit settings",
+      "matches": true
+    },
+    {
+      "check": "current canonical bytes match pinned commit internals",
+      "matches": true
+    },
+    {
+      "check": "canonical configuration identity and frozen policy join",
+      "matches": true
+    },
+    {
+      "check": "confidence curve recomputed from actual saved confidence",
+      "matches": true
+    },
+    {
+      "check": "confidence percentage from base and multiplier",
+      "matches": true
+    },
+    {
+      "check": "combined size multiplier product",
+      "matches": true
+    },
+    {
+      "check": "base equity and requested size arithmetic",
+      "matches": true
+    },
+    {
+      "check": "normal absolute aggregate and available limits",
+      "matches": true
+    },
+    {
+      "check": "limited planned and simulated fill dollars",
+      "matches": true
+    },
+    {
+      "check": "actual size percentage and receipt budget",
+      "matches": true
+    },
+    {
+      "check": "disabled learned adjustment preserves multiplier one",
+      "matches": true
+    },
+    {
+      "check": "entry confirmation receipt",
+      "matches": true
+    },
+    {
+      "check": "EMA owner exit definition canonical 9/20",
+      "matches": true
+    },
+    {
+      "check": "inspected source matches pinned commit core/StateManager.js",
+      "matches": true
+    },
+    {
+      "check": "inspected source matches pinned commit core/OrderExecutor.js",
+      "matches": true
+    },
+    {
+      "check": "inspected source matches pinned commit core/TradeJournal.js",
+      "matches": true
+    }
+  ],
+  "facts": {
+    "priorCompletedRecords": 2282,
+    "newCompletedRecords": 1,
+    "successorActivePositions": 1,
+    "closeAt": "2026-12-23T02:59:47.794000+00:00",
+    "successorEntryAt": "2026-12-23T03:00:00.813000+00:00",
+    "closeToEntryMilliseconds": 13019,
+    "entryToJournalMilliseconds": 19,
+    "closedVersusJournalHoldMilliseconds": 24,
+    "savedEligibilityOutcomeRecorded": null,
+    "grossNetArithmeticDifference": 2.531308496145357e-14,
+    "realizedDeltaDifference": 8.215650382226158e-14,
+    "confidenceMultiplier": 2.3649426229508195,
+    "combinedSizingMultiplier": 1.5,
+    "finalAccountFraction": 0.035474139344262294,
+    "canonicalSemanticHashes": {
+      "settings": "68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79",
+      "internals": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    },
+    "retainedBankOutcomeMatches": true,
+    "fullBankMultiplicityIndependentlyRecounted": false
+  },
+  "limits": [
+    "Only the selected bank outcome and full-bank read digest are retained; exactly-once in the whole bank is the inspected author helper assertion, not independently recountable from these inputs.",
+    "No new runtime observation, broker/provider call or trading import. No real fill, profitability, enabled learned-sizing benefit or deferred LiquiditySweep execution is established.",
+    "Accounting joins concern quantity/price gross and net P&L, fees, realized change and entry sizing equity. Legacy raw state balance/totalBalance and the journal-local balanceAfter are not interchangeable account-equity measures. No broad balance equality is claimed.",
+    "Private evidence remains external to this packet; output has no trade identifiers, account values or account-bearing learned signatures."
+  ],
+  "inputSha256": {
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/natural-followup.json": "53d47588dec92bb57b8012f9ec594c9d86c696db1600d2e986142a57233755e5",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/private/observed-state.json": "970da1edc9181444ceecb42ef64bfa2e7ac5501b9d46bc428e2ff04f0179ea00",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/private/delivery-state.json": "9a25d386057c8cfede0aa6de8f46066c3ffe40737abfc6daa135fc02882d2f92",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/private/natural-followup-ledger.json": "8632bddbd2096aab9322922fc25f0c52acdb4ec82c076529048a6b336c35e70d",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/private/natural-followup-bank-outcome.json": "053d91d89bc90527ebb38be404eb3e4c9058ace732a5a7580ef7841fe9ea9fea",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/private/natural-followup-replay-entry.json": "ffb35313d5609df6782d7f14dc43043884c4250e4281865dc6d9f1494d521ce0",
+    "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/fixtures/verify-natural-followup.py": "145cbae30a43030899582b6a1651d7645bddea404df83f5ba596add220ab8236",
+    "core/StateManager.js": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+    "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+    "core/TradeJournal.js": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304"
+  }
+}

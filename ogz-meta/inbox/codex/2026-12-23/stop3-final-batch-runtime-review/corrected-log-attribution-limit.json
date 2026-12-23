@@ -1,0 +1,11 @@
+{
+  "problem": "Before/after/observed captures record bot stderr growing by 75 bytes and then shrinking on the same inode. These samples do not establish later regrowth. The final first-attempt read was already marked unattributed; it does not establish a false continuous attribution.",
+  "sampledSizes": [
+    1417316,
+    1417391,
+    1413295
+  ],
+  "historicalEvidence": "Retained read includes December 17 dates and prior stock-session recovery. These counts cannot be attributed to this activation.",
+  "correction": "The helper now explicitly excludes this stderr stream when the retained samples show shrink. The independent reviewer also caught unsupported regrowth and original-misattribution wording in the parent report; that wording is corrected. First-attempt metadata and raw bytes remain retained privately. No PM2 log was modified.",
+  "remainingLimit": "Complete startup stderr and a zero-error claim are not established. Runtime process, state, authenticated controls and native decision evidence remain separate."
+}

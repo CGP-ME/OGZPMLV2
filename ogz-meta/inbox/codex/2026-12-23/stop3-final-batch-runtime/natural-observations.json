@@ -1,0 +1,449 @@
+{
+  "signalMessages": [
+    {
+      "receivedAt": "2026-12-23T02:48:02.360Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: MADynamicSR 1m buy by atr_pre_entry_filter: ATR 0.148% below 0.4%",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.148% below 0.4%"
+      ],
+      "filteredCandidates": [
+        {
+          "strategy": "MADynamicSR",
+          "direction": "buy",
+          "timeframe": "1m",
+          "baseConfidence": 0.5975273763763794,
+          "finalConfidence": 0.5975273763763794,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.148% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        },
+        {
+          "strategy": "EMASMACrossover",
+          "direction": "sell",
+          "timeframe": "1m",
+          "baseConfidence": 0.8344262295081968,
+          "finalConfidence": 0.8344262295081968,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.148% below 0.4%",
+          "confirmedFrames": 2,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:49:00.360Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.143% below 0.4%"
+      ],
+      "filteredCandidates": [
+        {
+          "strategy": "EMASMACrossover",
+          "direction": "buy",
+          "timeframe": "1m",
+          "baseConfidence": 0.8098360655737705,
+          "finalConfidence": 0.8098360655737705,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.143% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:50:00.774Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: CandlePattern 1m buy by atr_pre_entry_filter: ATR 0.144% below 0.4%",
+        "Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.144% below 0.4%"
+      ],
+      "filteredCandidates": [
+        {
+          "strategy": "CandlePattern",
+          "direction": "buy",
+          "timeframe": "1m",
+          "baseConfidence": 0.7016438356164344,
+          "finalConfidence": 0.7016438356164344,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.144% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        },
+        {
+          "strategy": "EMASMACrossover",
+          "direction": "buy",
+          "timeframe": "1m",
+          "baseConfidence": 0.7098360655737705,
+          "finalConfidence": 0.7098360655737705,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.144% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:50:00.879Z",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: TimeSeriesMomentum 5m buy by atr_pre_entry_filter: ATR 0.378% below 0.4%",
+        "Rejected before selection: CandlePattern 5m buy by atr_pre_entry_filter: ATR 0.378% below 0.4%",
+        "Rejected before selection: EMASMACrossover 5m sell by atr_pre_entry_filter: ATR 0.378% below 0.4%"
+      ],
+      "filteredCandidates": [
+        {
+          "strategy": "TimeSeriesMomentum",
+          "direction": "buy",
+          "timeframe": "5m",
+          "baseConfidence": 0.681047277689414,
+          "finalConfidence": 0.681047277689414,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.378% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        },
+        {
+          "strategy": "CandlePattern",
+          "direction": "buy",
+          "timeframe": "5m",
+          "baseConfidence": 0.9,
+          "finalConfidence": 0.9,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.378% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        },
+        {
+          "strategy": "EMASMACrossover",
+          "direction": "sell",
+          "timeframe": "5m",
+          "baseConfidence": 0.7098360655737705,
+          "finalConfidence": 0.7098360655737705,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.378% below 0.4%",
+          "confirmedFrames": 2,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:51:03.553Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.148% below 0.4%"
+      ],
+      "filteredCandidates": [
+        {
+          "strategy": "EMASMACrossover",
+          "direction": "buy",
+          "timeframe": "1m",
+          "baseConfidence": 0.7098360655737705,
+          "finalConfidence": 0.7098360655737705,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.148% below 0.4%",
+          "confirmedFrames": 1,
+          "unavailableFrames": 0,
+          "confirmationChecks": [
+            {
+              "timeframe": "1h",
+              "check": "trend_alignment",
+              "status": "confirmed",
+              "candleEndTime": 1797991200000
+            },
+            {
+              "timeframe": "4h",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            },
+            {
+              "timeframe": "1d",
+              "check": "trend_alignment",
+              "status": "not_confirmed",
+              "candleEndTime": 1797984000000
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equityObservations": [
+    {
+      "receivedAt": "2026-12-23T02:47:36.175Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.4804793785610855,
+      "equity": 6315.1681172884655,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:47:51.754Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.4306724932271209,
+      "equity": 6315.1183104031315,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:48:21.743Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.4892292367953814,
+      "equity": 6315.1768671467,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:48:51.738Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.440768483498232,
+      "equity": 6315.128406393403,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:49:21.739Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.6945143722900866,
+      "equity": 6315.3821522821945,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:49:51.743Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.8089355953529775,
+      "equity": 6315.496573505257,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:50:21.740Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.5215364056598446,
+      "equity": 6315.209174315564,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:50:51.735Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.4158650408312496,
+      "equity": 6315.103502950736,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T02:51:21.735Z",
+      "initialBalance": 10000,
+      "realizedPnL": -3686.3123620900956,
+      "unrealizedPnL": 1.3101936760026547,
+      "equity": 6314.997831585907,
+      "integrityStatus": "trusted",
+      "strategyOwners": [
+        "EMASMACrossover"
+      ]
+    }
+  ],
+  "limits": "Sanitized fields from authenticated runtime messages. Ranking scores are not calibrated win probabilities; no forced trade, Save or browser rendering."
+}

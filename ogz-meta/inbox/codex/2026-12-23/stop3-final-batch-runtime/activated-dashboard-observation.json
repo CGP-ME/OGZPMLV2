@@ -1,0 +1,263 @@
+{
+  "startedAt": "2026-12-23T02:47:36.153Z",
+  "durationMs": 240000,
+  "sessionAuthentication": true,
+  "messageCounts": {
+    "auth_success": 1,
+    "state_update": 9,
+    "broker_status": 152,
+    "depth_update": 2876,
+    "settings_result": 16,
+    "price": 1765,
+    "ticker_price": 442,
+    "market_internals": 692,
+    "cvd_update": 153,
+    "trace_event": 11883,
+    "divergence": 44,
+    "pattern_analysis": 5,
+    "narrator_event": 5,
+    "signal_analysis": 5,
+    "bot_thinking": 10,
+    "golden_setup_state": 5,
+    "journal_snapshot": 7,
+    "bot_state": 4
+  },
+  "traceEventCounts": {
+    "CANDLE_INGRESS": 1323,
+    "CANDLE_NORMALIZED": 1323,
+    "LAST_PRICE_INFLUENCE": 1330,
+    "CANDLE_PROCESSOR_RECEIVED": 1323,
+    "CANDLE_ACCEPTED": 3066,
+    "CANDLE_OBSERVATION_ONLY": 378,
+    "CANDLE_HISTORY_APPLIED": 14,
+    "NATIVE_HISTORY_RESTORE": 7,
+    "BOOT_REST_HYDRATION_CANDLE": 3056,
+    "NATIVE_HISTORY_SAVE": 2,
+    "REST_HYDRATION_COMPLETE": 1,
+    "EXIT_ONLY_START": 15,
+    "DECISION_AUTOPSY": 20,
+    "TRADING_CYCLE_TRIGGER": 5,
+    "ANALYSIS_START": 5,
+    "STRATEGY_HISTORY": 5,
+    "STRATEGY_DECISION": 5,
+    "DECISION_SKIP": 5
+  },
+  "rawTraceSelection": [
+    "LAST_PRICE_INFLUENCE",
+    "LAST_PRICE_REJECTED",
+    "LAST_PRICE_RESTORE_REJECTED",
+    "NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED",
+    "NATIVE_FEED_SYMBOL_ALARM",
+    "NATIVE_FEED_SYMBOL_HALT",
+    "NATIVE_FEED_RECOVERED",
+    "ORDER_PLAN"
+  ],
+  "unavailableSettingsResponses": [],
+  "settingsVerified": true,
+  "settingsMismatches": [],
+  "observedControls": {
+    "positionSizing.maxTotalExposure": {
+      "value": 0.25,
+      "label": "Maximum aggregate entry exposure",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "account fraction",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.confidenceSizing.minMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size minimum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.confidenceSizing.maxMultiplier": {
+      "value": 2.5,
+      "label": "Confidence size maximum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.confidenceSizing.baseMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size multiplier at pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.confidenceSizing.confidencePivot": {
+      "value": 0.5,
+      "label": "Confidence size pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "confidence fraction",
+      "max": 1
+    },
+    "positionSizing.confidenceSizing.multiplierSlope": {
+      "value": 4,
+      "label": "Confidence size slope",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier",
+      "max": 1.7976931348623157e+308
+    },
+    "strategies.EMASMACrossover.fastPeriod": {
+      "value": 9,
+      "label": "EMA primary crossover and new-trade reversal fast period",
+      "editable": true,
+      "source": "config:settings.json:strategies",
+      "effect": "next_EMASMACrossover_observation_and_new_trade_reversal_policy",
+      "unit": "candles",
+      "max": 249
+    },
+    "strategies.EMASMACrossover.slowPeriod": {
+      "value": 20,
+      "label": "EMA primary crossover and new-trade reversal slow period",
+      "editable": true,
+      "source": "config:settings.json:strategies",
+      "effect": "next_EMASMACrossover_observation_and_new_trade_reversal_policy",
+      "unit": "candles",
+      "max": 250
+    },
+    "entryLogic.sizing.absoluteCapPercent": {
+      "value": 0.075,
+      "label": "Absolute position-size cap",
+      "editable": true,
+      "source": "config:settings.json:entryLogic",
+      "effect": "next_entry_size_calculation",
+      "unit": "account fraction",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.learningSizing.enabled": {
+      "value": false,
+      "label": "Enable learned-history size adjustment (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "boolean",
+      "calibration": "provisional"
+    },
+    "positionSizing.learningSizing.minimumSamples": {
+      "value": 10,
+      "label": "Minimum completed outcomes for learned sizing (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "retained completed trades",
+      "calibration": "provisional",
+      "max": 100
+    },
+    "positionSizing.learningSizing.minimumSimilarity": {
+      "value": 0.8,
+      "label": "Minimum pattern similarity for learned sizing (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "similarity fraction",
+      "calibration": "provisional",
+      "max": 1
+    },
+    "positionSizing.learningSizing.sameDirectionOnly": {
+      "value": true,
+      "label": "Use completed trades in the proposed direction (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "boolean",
+      "calibration": "provisional"
+    },
+    "positionSizing.learningSizing.sameStrategyOnly": {
+      "value": false,
+      "label": "Use completed trades from the proposing strategy only (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "boolean",
+      "calibration": "provisional"
+    },
+    "positionSizing.learningSizing.tiers.1.minimumSuccessRate": {
+      "value": 0.7,
+      "label": "Learned size tier 1 minimum success rate (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "net-winning completed-trade fraction",
+      "calibration": "provisional",
+      "max": 1
+    },
+    "positionSizing.learningSizing.tiers.1.multiplier": {
+      "value": 1.2,
+      "label": "Learned size tier 1 multiplier (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "size multiplier",
+      "calibration": "provisional",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.learningSizing.tiers.2.minimumSuccessRate": {
+      "value": 0.8,
+      "label": "Learned size tier 2 minimum success rate (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "net-winning completed-trade fraction",
+      "calibration": "provisional",
+      "max": 1
+    },
+    "positionSizing.learningSizing.tiers.2.multiplier": {
+      "value": 1.6,
+      "label": "Learned size tier 2 multiplier (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "size multiplier",
+      "calibration": "provisional",
+      "max": 1.7976931348623157e+308
+    },
+    "positionSizing.learningSizing.tiers.3.minimumSuccessRate": {
+      "value": 0.9,
+      "label": "Learned size tier 3 minimum success rate (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "net-winning completed-trade fraction",
+      "calibration": "provisional",
+      "max": 1
+    },
+    "positionSizing.learningSizing.tiers.3.multiplier": {
+      "value": 2,
+      "label": "Learned size tier 3 multiplier (provisional)",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "size multiplier",
+      "calibration": "provisional",
+      "max": 1.7976931348623157e+308
+    }
+  },
+  "settingsFingerprints": [
+    {
+      "fingerprint": "141bf95133f42de6e17ca64a1a745c3bdb17f7546ff173cf73ee372bcd79529f",
+      "role": "bot",
+      "settings": 31,
+      "internals": 18,
+      "settingsHash": "68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79",
+      "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    }
+  ],
+  "naturalAnalysisCount": 5,
+  "connectionErrors": [],
+  "completedObservationWindow": true,
+  "completedAt": "2026-12-23T02:51:36.165Z",
+  "rawBytes": 2049632
+}

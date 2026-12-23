@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-23T03:04:08.393883+00:00",
+  "sourceCommit": "56f66c27893b2dea3ac6179759d4899beaac22df",
+  "unchangedSourceFiles": 679,
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1434786,
+      "status": "online",
+      "restartCount": 2
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1434776,
+      "status": "online",
+      "restartCount": 2
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1434784,
+      "status": "online",
+      "restartCount": 2
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1434842,
+      "status": "online",
+      "restartCount": 7
+    }
+  ],
+  "samePidsAndRestartCountersAsObservation": true,
+  "savedPaperPositions": 1,
+  "completedRecords": 2283,
+  "symbolHaltCount": 0,
+  "pauseReason": null,
+  "limits": "Fresh read-only delivery check. It extends process/source continuity only; it is not another authenticated natural-decision observation."
+}

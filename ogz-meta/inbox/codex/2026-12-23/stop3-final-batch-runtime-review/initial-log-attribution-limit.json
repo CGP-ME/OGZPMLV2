@@ -1,0 +1,11 @@
+{
+  "problem": "Before/after/observed captures record bot stderr shrinking on the same inode, followed by regrowth. A final size-only continuity check incorrectly treated historical bytes as new.",
+  "sampledSizes": [
+    1417316,
+    1417391,
+    1413295
+  ],
+  "historicalEvidence": "Retained read includes December 17 dates and prior stock-session recovery. These counts cannot be attributed to this activation.",
+  "correction": "Observation helper considers the intermediate sample, excludes this stderr stream and retains the first-attempt report/raw bytes privately. No PM2 log was modified.",
+  "remainingLimit": "Complete startup stderr and a zero-error claim are not established. Runtime process, state, authenticated controls and native decision evidence remain separate."
+}
