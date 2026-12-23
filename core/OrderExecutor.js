@@ -3528,8 +3528,8 @@ class OrderExecutor {
         basePositionPercent = ConfigLoader.get('positionSizing.basePositionSize');
       }
       if (isEntryAction && dynamicSizingEnabled) {
-        // Linear scale: confidence 0.5 -> multiplier 0.5, confidence 1.0 -> multiplier 2.5
-        const confidenceSizing = ConfigLoader.get('internals.confidenceSizing');
+        // The customer-owned curve is read for each new entry.
+        const confidenceSizing = ConfigLoader.get('positionSizing.confidenceSizing');
         confidenceMultiplier = Math.max(confidenceSizing.minMultiplier, Math.min(confidenceSizing.maxMultiplier,
           confidenceSizing.baseMultiplier + (tradeConfidence - confidenceSizing.confidencePivot) * confidenceSizing.multiplierSlope
         ));

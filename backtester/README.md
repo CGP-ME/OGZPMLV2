@@ -539,3 +539,25 @@ python3 scripts/test-isolated.py -- node tools/single-backtest.js --help
 ```
 
 All four help commands were executed for this reference. Parser/source inspection supplies options omitted or misstated by their help text. The [example admission receipt](../ogz-meta/inbox/codex/2026-12-03/backtester-operator-reference/example-admission.json) records the isolated dry run. No claim is made that every flag combination or suggested future experiment completed a trading run.
+
+## Customer confidence-sizing curve in a typed replay descriptor
+
+The same production sizing curve used for a new paper entry is now customer-owned at `config/settings.json:positionSizing.confidenceSizing`. Its preserved values are minimum0.5, maximum2.5, base0.5, pivot0.5 and slope4. These are existing values, not calibrated recommendations.
+
+A typed run descriptor can select those five exact scalar leaves in its existing `overrides` object, for example:
+
+```json
+{
+  "overrides": {
+    "positionSizing.confidenceSizing.minMultiplier": 0.5,
+    "positionSizing.confidenceSizing.maxMultiplier": 2.5,
+    "positionSizing.confidenceSizing.baseMultiplier": 0.5,
+    "positionSizing.confidenceSizing.confidencePivot": 0.5,
+    "positionSizing.confidenceSizing.multiplierSlope": 4
+  }
+}
+```
+
+This is an excerpt, not a complete descriptor. Keep the required identity/data/report/state/services/fee fields described above. Descriptor values have explicit descriptor provenance and remain read-only to the runtime settings writer. The executor uses the same formula and existing cap/rounding rules in both paths. This change adds no general CLI flag or new automatic Matrix axis; a supported descriptor can hold a selected curve for a run. Do not interpret an unsupported planner axis as an applied value.
+
+[Actual component receipts](../ogz-meta/inbox/codex/2026-12-23/confidence-sizing-controls/README.md) show each selected descriptor leaf producing the same sizing and simulated fill as the equivalent paper-owner save. That establishes plumbing, not a completed long-history experiment or profitable parameters.

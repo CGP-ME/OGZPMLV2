@@ -667,6 +667,7 @@ const DESCRIPTOR_OVERRIDE_PATHS = Object.freeze([
   /^strategies\.soloFilter$/,
   /^confidence\.minTradeConfidence$/,
   /^positionSizing\.maxPositionSize$/,
+  /^positionSizing\.confidenceSizing\.(minMultiplier|maxMultiplier|baseMultiplier|confidencePivot|multiplierSlope)$/,
   /^filters\.(atrEnabled|atrMinPercent)$/,
   /^exitContracts\.[A-Za-z0-9_]+\.profitManagement\.(beScaleOut\.(enabled|triggerType|fixedPercentTrigger|scaleOutFraction)|breakEvenStop\.(enabled|triggerPercent)|tieredExit\.(enabled|tier1ExitFraction|tier2ExitFraction|tier3ExitFraction|enableMarketAdaptation|trendingTargetMultiplier|rangingTargetMultiplier|highConfidenceThreshold|highConfidenceMultiplier|lowConfidenceThreshold|lowConfidenceMultiplier|profitTiers\.(tier1|tier2|tier3|final))|trail\.(enabled|minActivationPercent|atrMultiplier|trendWidenMultiplier|structureTightenMultiplier|structureDistanceThreshold|profitRatchetThreshold|profitRatchetRate|profitRatchetFloor|minTrailPercent|maxTrailPercent|feeBufferPercent|roundNumberProximity|roundNumberTighten)|volatilityAdjustment\.(enabled|lowThresholdPercent|highThresholdPercent|lookbackPeriods)|contractVolatilityAdjustment\.(threshold|stopMultiplier|targetMultiplier))$/,
   /^trai\.enabled$/,
@@ -1810,6 +1811,7 @@ function validate(config, sources = {}, opts = {}) {
     return { errors, warnings };
   }
   validateBotRuntimeContract(config, errors);
+  for (const issue of confidenceSizingIssues(config)) errors.push(`${issue.path}: ${issue.reason}`);
   const maxTotalExposure = readConfiguredPath(config, 'positionSizing.maxTotalExposure');
   const exposureDomain = EDITABLE_SETTINGS['positionSizing.maxTotalExposure'];
   if (!Number.isFinite(maxTotalExposure)
@@ -3396,6 +3398,16 @@ const EDITABLE_SETTINGS = deepFreeze({
     type: 'number', unit: 'occupied assets', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true,
     label: 'Maximum assets with positions or pending entries', effect: 'next_entry_decision',
   },
+  ...Object.fromEntries([
+    ['minMultiplier', 'Confidence size minimum multiplier', 0, Number.MAX_VALUE],
+    ['maxMultiplier', 'Confidence size maximum multiplier', 0, Number.MAX_VALUE],
+    ['baseMultiplier', 'Confidence size multiplier at pivot', 0, Number.MAX_VALUE],
+    ['confidencePivot', 'Confidence size pivot', 0, 1],
+    ['multiplierSlope', 'Confidence size slope', -Number.MAX_VALUE, Number.MAX_VALUE],
+  ].map(([key, label, min, max]) => [`positionSizing.confidenceSizing.${key}`, {
+    type: 'number', min, max, unit: key === 'confidencePivot' ? 'confidence fraction' : 'multiplier',
+    label, effect: 'next_entry_size_calculation',
+  }])),
   'positionSizing.basePositionSize': {
     type: 'number', unit: 'fraction', min: 0, exclusiveMin: true, max: 1,
     label: 'Base position size', effect: 'next_entry_decision',
@@ -4288,6 +4300,23 @@ const EDITABLE_SETTINGS = deepFreeze({
 
 // Compile the external settings input before it can become an entry-sizing input.
 // Invalid input is named and kept out of entry routing; no customer value is guessed.
+function confidenceSizingIssues(config) {
+  const path = 'positionSizing.confidenceSizing';
+  const curve = readConfiguredPath(config, path);
+  const issues = [];
+  for (const key of ['minMultiplier', 'maxMultiplier', 'baseMultiplier', 'confidencePivot', 'multiplierSlope']) {
+    const value = curve?.[key];
+    const domain = EDITABLE_SETTINGS[`${path}.${key}`];
+    if (!Number.isFinite(value) || value < domain.min || value > domain.max) {
+      issues.push({ path: `${path}.${key}`, reason: value === undefined ? 'missing_setting' : 'invalid_setting_value' });
+    }
+  }
+  if (issues.length === 0 && curve.minMultiplier > curve.maxMultiplier) {
+    issues.push({ path, reason: 'confidence_size_minimum_exceeds_maximum' });
+  }
+  return issues;
+}
+
 function buildEntrySizingInput(config) {
   const configured = readConfiguredPath(config, 'positionSizing.confluenceMultipliers');
   const mapIsObject = isPlainObject(configured);
@@ -4499,6 +4528,8 @@ function saveSettings(request) {
     const problem = propSafeConfidenceReplacementProblem(nextConfig);
     if (problem) return reject(problem.reason, { path: problem.path });
   }
+  const curveIssues = confidenceSizingIssues(nextConfig);
+  if (curveIssues.length > 0) return reject('invalid_confidence_sizing_configuration', { issues: curveIssues });
   const nextEntrySizing = buildEntrySizingInput(nextConfig);
   if (nextEntrySizing.issues.length > 0) {
     return reject('invalid_entry_sizing_configuration', { issues: nextEntrySizing.issues });

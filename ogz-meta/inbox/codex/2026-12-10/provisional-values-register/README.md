@@ -482,3 +482,17 @@ The directional-label repair changes no setting. Existing `config/internals.json
 `positionSizing.maxTotalExposure = 0.25` is now the delivered canonical settings leaf and existing Executor admission input, exposed through the ordinary customer settings view/writer. This preserves the inherited/operator 25% aggregate limit; it is not a new profitability recommendation. Unit: account fraction. Application: next entry size calculation; existing positions are not resized. Zero blocks new entry while existing exit execution remains independent. The declared domain accepts finite nonnegative numbers; other account/position constraints remain separately visible.
 
 [Executed delivery](../../2026-12-23/exposure-delivery/AGGREGATE-DELIVERY.md) establishes save -> active calculation -> admission reservation -> persisted order/position -> entry journal and reload in isolation. The review uses 0.02, 0 and 1.5 only as disposable contrasts; production stays 0.25. Runtime activation/natural entry and browser round-trip remain pending. Individual normal/absolute cap and learned-boost eligibility are separate controls; this delivery does not define or calibrate a boost policy.
+
+## December 23 — Confidence curve moves to the editable settings owner
+
+These existing numbers are preserved, with no profitability/calibration claim. The former `internals.confidenceSizing` object is removed. Customer surface: ordinary settings view/writer. Application: each new entry size calculation; existing trades are not resized. The same canonical leaves are available as typed backtest descriptor overrides. Settings revision27 / internals17.
+
+| Stable control | Canonical settings path | Exact value | Unit/effect |
+| --- | --- | ---: | --- |
+| PV-SIZE-CURVE-01 | positionSizing.confidenceSizing.minMultiplier | 0.5 | Lower multiplier bound |
+| PV-SIZE-CURVE-02 | positionSizing.confidenceSizing.maxMultiplier | 2.5 | Upper multiplier bound |
+| PV-SIZE-CURVE-03 | positionSizing.confidenceSizing.baseMultiplier | 0.5 | Multiplier at pivot |
+| PV-SIZE-CURVE-04 | positionSizing.confidenceSizing.confidencePivot | 0.5 | Confidence fraction at pivot |
+| PV-SIZE-CURVE-05 | positionSizing.confidenceSizing.multiplierSlope | 4 | Multiplier change per confidence fraction |
+
+The formula and existing dynamic-sizing switch, allocation/caps, strategy/confluence and quantity rules are unchanged. [Executed receipts](../../2026-12-23/confidence-sizing-controls/README.md) prove save/descriptor -> actual sizing -> fill/state/journal in isolation; the independent review also proves a fresh process reload. Numeric trial contrasts are disposable inputs, not production changes. Runtime activation, natural entry and customer browser proof remain pending. The curve is mechanically selectable; no trading score is thereby calibrated as a probability.

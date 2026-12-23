@@ -971,3 +971,10 @@ separate from proving these mechanisms.
 - **Path/surface:** ConfigLoader settings view/save -> positionSizing.maxTotalExposure -> OrderExecutor pendingEntries and StateManager active/unfilled order commitments -> ORDER_PLAN budget and executed/journaled quantity. Admission reserves before await; persisted owners count once.
 - **Evidence:** [Aggregate delivery](../../2026-12-23/exposure-delivery/AGGREGATE-DELIVERY.md), independent overlapping admission, reject/release, LIMIT/native fill/duplicate, journal reload and zero-setting exit-independence executions. Synthetic $200 budget finishes $190.045; source default remains 0.25.
 - **Limits:** Isolated entry-admission proof; no continuous mark-to-market guarantee, all-broker fill or browser/runtime claim. A separate historical-time exit/journal lead remains explicitly qualified in the report.
+
+### December 23 — Customer confidence curve reaches entry sizing (OBS-001, OBS-016, OBS-017, OBS-022)
+
+- **Question:** Did my confidence-size controls reach the next plan/fill, and which configuration supplied them?
+- **Path/surface:** settings.positionSizing.confidenceSizing -> ConfigLoader view/save or typed descriptor -> per-entry Executor curve -> plan/configuration receipt -> active decisionLedger.positionSizing and ENTRY journal. Sole owner is settings; the internals duplicate is removed.
+- **Evidence:** [Curve delivery](../../2026-12-23/confidence-sizing-controls/README.md): exact-source before/after actual entries, save/reload, invalid inputs and descriptor parity; independently selected planning/reload cases also pass. Defaults remain 0.5 minimum, 2.5 maximum, 0.5 pivot multiplier, 0.5 pivot confidence, slope4. Actual rounded fill is distinguished from pre-rounding budget.
+- **Limits:** Other declared sizing/cap controls still apply. Scores are not demonstrated win probabilities. Isolated proof does not establish runtime/browser use or calibration; activation/natural receipts pending.

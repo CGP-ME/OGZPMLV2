@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 16,
-  "confidenceSizing": {
-    "minMultiplier": 0.5,
-    "maxMultiplier": 2.5,
-    "baseMultiplier": 0.5,
-    "confidencePivot": 0.5,
-    "multiplierSlope": 4.0
-  },
+  "revision": 17,
   "orchestrator": {
     "marketRegimeVote": {
       "aligned": 1.0,

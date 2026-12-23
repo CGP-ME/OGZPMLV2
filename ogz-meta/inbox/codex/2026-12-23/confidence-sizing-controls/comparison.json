@@ -1,0 +1,186 @@
+{
+  "checks": [
+    {
+      "case": "baseline-long",
+      "economicsUnchanged": true
+    },
+    {
+      "case": "baseline-short",
+      "economicsUnchanged": true
+    },
+    {
+      "case": "minMultiplier",
+      "multiplier": 2,
+      "actualFillUsd": 195.09749999999997,
+      "journalMatches": true
+    },
+    {
+      "case": "maxMultiplier",
+      "multiplier": 1,
+      "actualFillUsd": 95.04749999999999,
+      "journalMatches": true
+    },
+    {
+      "case": "baseMultiplier",
+      "multiplier": 2.2,
+      "actualFillUsd": 215.1075,
+      "journalMatches": true
+    },
+    {
+      "case": "confidencePivot",
+      "multiplier": 1.3000000000000003,
+      "actualFillUsd": 125.06249999999999,
+      "journalMatches": true
+    },
+    {
+      "case": "multiplierSlope",
+      "multiplier": 1.1,
+      "actualFillUsd": 105.0525,
+      "journalMatches": true
+    },
+    {
+      "case": "descriptor-multiplierSlope",
+      "descriptorAndCustomerSizingMatch": true
+    },
+    {
+      "case": "descriptor-minMultiplier",
+      "descriptorAndCustomerSizingMatch": true
+    },
+    {
+      "case": "descriptor-maxMultiplier",
+      "descriptorAndCustomerSizingMatch": true
+    },
+    {
+      "case": "descriptor-baseMultiplier",
+      "descriptorAndCustomerSizingMatch": true
+    },
+    {
+      "case": "descriptor-confidencePivot",
+      "descriptorAndCustomerSizingMatch": true
+    }
+  ],
+  "domains": {
+    "checks": [
+      {
+        "kind": "boot",
+        "name": "missing",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.minMultiplier: missing_setting"
+      },
+      {
+        "kind": "boot",
+        "name": "negative_min",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.minMultiplier: invalid_setting_value"
+      },
+      {
+        "kind": "boot",
+        "name": "null",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.baseMultiplier: invalid_setting_value"
+      },
+      {
+        "kind": "boot",
+        "name": "string",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.maxMultiplier: invalid_setting_value"
+      },
+      {
+        "kind": "boot",
+        "name": "pivot_high",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.confidencePivot: invalid_setting_value"
+      },
+      {
+        "kind": "boot",
+        "name": "boolean",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing.multiplierSlope: invalid_setting_value"
+      },
+      {
+        "kind": "boot",
+        "name": "reversed_bounds",
+        "reason": "ConfigLoader: 1 validation errors: positionSizing.confidenceSizing: confidence_size_minimum_exceeds_maximum"
+      },
+      {
+        "kind": "save",
+        "name": "negative_min",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "null",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "string",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "infinity",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "nan",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "pivot_high",
+        "success": false,
+        "reason": "invalid_setting_value"
+      },
+      {
+        "kind": "save",
+        "name": "reversed_bounds",
+        "success": false,
+        "reason": "invalid_confidence_sizing_configuration",
+        "issues": [
+          {
+            "path": "positionSizing.confidenceSizing",
+            "reason": "confidence_size_minimum_exceeds_maximum"
+          }
+        ]
+      },
+      {
+        "kind": "save",
+        "name": "negative_slope",
+        "success": true,
+        "changed": true
+      },
+      {
+        "kind": "save",
+        "name": "zero_curve",
+        "success": true,
+        "changed": true
+      }
+    ],
+    "reloadMatches": true,
+    "oldOwnerAbsent": true
+  },
+  "sourcePin": {
+    "base": "5e6ad43834ab3a1f4122be57d065a7b931c9c593",
+    "candidate": "b2404b3ffebed5b904c050c4710720062a1546c5",
+    "head": "050334acb929b0cccdf2013dc34c1607b81ff59f",
+    "baseIncludesSeparatePendingDeliveries": [
+      "equity-delivery.patch",
+      "aggregate-delivery.patch"
+    ],
+    "paths": [
+      "core/OrderExecutor.js",
+      "foundation/ConfigLoader.js",
+      "config/settings.json",
+      "config/internals.json"
+    ],
+    "sourceSha256": {
+      "core/OrderExecutor.js": "0bff6aeb75d84967ab2a1d370beafe42167aca7b7054919b5a6af5ab4d8d896b",
+      "foundation/ConfigLoader.js": "1d6fd38678f95dabd4e745d9c3e086ab11a6d5bbaae5b1a0e66f9974cb8b6e65",
+      "config/settings.json": "c9df48b945e7e5982f233410fd037543f62ece339dd6a46d564f9a46acc16c07",
+      "config/internals.json": "ee2cdefd6c89132679ce1d721464300a40bf55914436509552c5b40adb24c7ff"
+    },
+    "descriptorSupport": "five canonical confidence curve leaves"
+  },
+  "limits": "Isolated actual production components and typed descriptors; no runtime activation/browser/calibration proof."
+}

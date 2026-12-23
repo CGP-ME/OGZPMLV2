@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 26,
+  "revision": 27,
   "observability": {
     "evalTraceEnabled": false,
     "diagnostics": {
@@ -1611,6 +1611,13 @@
     "querySimilarityThreshold": 0.8
   },
   "positionSizing": {
+    "confidenceSizing": {
+      "minMultiplier": 0.5,
+      "maxMultiplier": 2.5,
+      "baseMultiplier": 0.5,
+      "confidencePivot": 0.5,
+      "multiplierSlope": 4.0
+    },
     "basePositionSize": 0.01,
     "maxPositionSize": 0.05,
     "maxTotalExposure": 0.25,

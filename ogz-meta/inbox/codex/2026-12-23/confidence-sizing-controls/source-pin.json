@@ -1,0 +1,22 @@
+{
+  "base": "5e6ad43834ab3a1f4122be57d065a7b931c9c593",
+  "candidate": "b2404b3ffebed5b904c050c4710720062a1546c5",
+  "head": "050334acb929b0cccdf2013dc34c1607b81ff59f",
+  "baseIncludesSeparatePendingDeliveries": [
+    "equity-delivery.patch",
+    "aggregate-delivery.patch"
+  ],
+  "paths": [
+    "core/OrderExecutor.js",
+    "foundation/ConfigLoader.js",
+    "config/settings.json",
+    "config/internals.json"
+  ],
+  "sourceSha256": {
+    "core/OrderExecutor.js": "0bff6aeb75d84967ab2a1d370beafe42167aca7b7054919b5a6af5ab4d8d896b",
+    "foundation/ConfigLoader.js": "1d6fd38678f95dabd4e745d9c3e086ab11a6d5bbaae5b1a0e66f9974cb8b6e65",
+    "config/settings.json": "c9df48b945e7e5982f233410fd037543f62ece339dd6a46d564f9a46acc16c07",
+    "config/internals.json": "ee2cdefd6c89132679ce1d721464300a40bf55914436509552c5b40adb24c7ff"
+  },
+  "descriptorSupport": "five canonical confidence curve leaves"
+}
