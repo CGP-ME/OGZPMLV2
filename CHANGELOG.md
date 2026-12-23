@@ -1,3 +1,8 @@
+## 2026-12-23 — Complete retained learning-review fixture history
+
+- Added the independent review's initial descriptor-clock refusal log and the pre-correction fixture to the already delivered synthetic evidence archive. They were named in the review manifest but omitted by the parent's archive filter; this was an evidence-packaging omission, not a production-code or result change. The successful corrected descriptor case remains unchanged.
+- Verified every archived member against its SHA-256 and the ZIP integrity check; updated the archive/member manifest. No source, configuration, runtime, test or review verdict changed. This documentation-only correction requires no Mercury call or activation.
+
 ## 2026-12-23 — Connect qualified learned history to customer-owned position sizing
 
 - **Problem and root owner:** Completed-pattern history was reported as shadow evidence but could not supply Trey's requested configurable size adjustment. No pattern may originate BUY/SELL or silently increase both ranking and sizing. The existing memory owner now exposes retained complete net-dollar outcomes and optional direction/strategy filters; the Orchestrator applies one qualified factor only after selecting its winner.

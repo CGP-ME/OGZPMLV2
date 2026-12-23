@@ -1,7 +1,7 @@
 {
   "archive": "synthetic-evidence.zip",
-  "sha256": "bc49d924f88f68196d56b81e0d0a67647ce83c2ade45d1ac504df4cc2cd40b8b",
-  "bytes": 5681223,
+  "sha256": "0c03f8ccc71fd321ae5ef8ad40194a5807b042fb66a721d6c3b58fde322d53d8",
+  "bytes": 5698842,
   "members": [
     {
       "path": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/AUTHOR-REPORT.md",
@@ -477,6 +477,16 @@
       "path": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing-review/source-manifest.json",
       "bytes": 57747,
       "sha256": "f1b534663accce572b5a92aae986a15cc2765d2862053bddb68d19e958588c1d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing-review/descriptor-before-clock.log.gz",
+      "bytes": 12052,
+      "sha256": "a5dc99000cbbdff33f570bdac137aafa7e154799561fc3bad0b59a0b1554a20f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing-review/fixture-before-clock.cjs.gz",
+      "bytes": 5094,
+      "sha256": "55ac93ae2fdac68bb28e31f8033127868c2db468bdc26a7404976c6e962e06a5"
     }
   ]
 }
