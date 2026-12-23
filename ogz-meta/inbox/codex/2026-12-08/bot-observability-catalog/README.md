@@ -35,6 +35,13 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 23 — Strategy exit declarations reflect executable rules (OBS-010, OBS-017)
+
+- **Operator question:** Does a saved exit contract name a condition the production exit checker can actually act on?
+- **Producer/consumer:** ConfigLoader strategy defaults -> ExitContractManager -> frozen policy/StateManager position -> exit checker and saved-position inspection.
+- **Evidence:** [Exact-source declaration repair](../../2026-12-23/inherited-exit-declarations/DELIVERY.md) removes nine inert names from eight new contract defaults. Independent actual opens, cold restores and exit evaluations preserve working stop/profit/time/Donchian results. Existing positions retain their entry-time policy and original labels.
+- **Limits:** Isolated mechanism and persistence evidence; no new invalidation implementation, retrospective position rewrite, profitability or exact-revision runtime activation claim. Inspect entry configuration when reading older contracts.
+
 ### December 23 — Loaded batch and natural explanation receipts (OBS-001, OBS-002, OBS-005, OBS-006, OBS-007, OBS-010, OBS-013, OBS-016, OBS-017, OBS-018)
 
 - **Operator questions:** Which reviewed code/configuration loaded, were saved positions preserved, and do current prices, equity, strategy ownership and rejection explanations agree with their owners?

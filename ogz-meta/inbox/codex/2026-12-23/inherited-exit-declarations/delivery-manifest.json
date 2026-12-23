@@ -1,0 +1,158 @@
+{
+  "source": "root actual probe and independent Astra isolated review",
+  "date": "2026-12-23",
+  "whyKept": "Exact inherited invalidation declaration reconciliation and persistence evidence",
+  "base": "ed36aad3632a293932d3e20b154afa51e67c8766",
+  "candidateSettingsSha256": "f58e12cd26a56b84b3c43fd5cf7e8e9b709831af7efbfab4e118ebbd18290a26",
+  "archive": {
+    "bytes": 210264,
+    "sha256": "a7b3876e8c100d2420e125c4d85ac20923bca42af838a50e0a20c4adbd066f82"
+  },
+  "members": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/results.json",
+      "bytes": 7987,
+      "sha256": "4c87515e8b17f3b59b65570d7494272481ec0aefc3e5970536434907ea630ca3"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/behavior.log",
+      "bytes": 5752,
+      "sha256": "7ef608116f4d3916d9bcc04880f73649ba49bd4368d90cd3bca6cd5859603b5e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/source-start.json",
+      "bytes": 576,
+      "sha256": "84539e0d0cb02797c48e12edbf3f8fd23f63fd40fb9d2680804c8b495c7d8275"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/command.json",
+      "bytes": 438,
+      "sha256": "630569f7fbe2b391659c5e846d964f97afe4e4558acf2fe49484e1f9716b9eee"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/fixtures/check.cjs",
+      "bytes": 2144,
+      "sha256": "fa30cb7213c3ddf9a3bec8d8cf2978115d8429471e9aab22a765c21ddc02036b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/fixtures/declarations.json",
+      "bytes": 769,
+      "sha256": "44f8f312a5ff94d0a0efdf0f718e14e6c5fac16fb8438a0a6a42303c6289a21f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/review-input/candidate.patch",
+      "bytes": 2381,
+      "sha256": "8578f519b86367ae3e8426c9504b4a3bbe695dbb7a345795b81f8a9939e6067f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/review-input/source.json",
+      "bytes": 1909,
+      "sha256": "f70e757c79ebb636273b5a7c0d34d52bd1f74ee99f2b49ae2fb0c8d7a0ab2798"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/review-input/candidate-settings.json",
+      "bytes": 143879,
+      "sha256": "f58e12cd26a56b84b3c43fd5cf7e8e9b709831af7efbfab4e118ebbd18290a26"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/review-input/base-settings.json",
+      "bytes": 144186,
+      "sha256": "c9df48b945e7e5982f233410fd037543f62ece339dd6a46d564f9a46acc16c07"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/comparison.json",
+      "bytes": 43298,
+      "sha256": "e06f8a19d19581cb5d0a1d34a8820427defeb62793a9357947bb735343c8049c"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/README.md",
+      "bytes": 12190,
+      "sha256": "de63614547eea77f1467de756ac920baf2bce837bd3bdf0ae4a08e372e358ce3"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/upgrade-complete.log.gz",
+      "bytes": 13526,
+      "sha256": "6d1768428fc79d54c870b19e2d61a21f5f9a56de8cf76f21b907c92cecf3f2e1"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/candidate.patch",
+      "bytes": 2381,
+      "sha256": "8578f519b86367ae3e8426c9504b4a3bbe695dbb7a345795b81f8a9939e6067f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/preservation-before.json",
+      "bytes": 705,
+      "sha256": "b2cec7a4ed20cbe4223b9d5145e4169e03b6effdb114e01fdc17d90cbfb61587"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/base-complete.log.gz",
+      "bytes": 10486,
+      "sha256": "784844634c432fa0db9204578c4ee294b352afb4c1b04f95faf416063f61a7c1"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/base-final.log.gz",
+      "bytes": 11310,
+      "sha256": "d0969560b0d423362a21441147e91c18a929cc0658daa32a94bee6ece13b6695"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/candidate.log.gz",
+      "bytes": 789,
+      "sha256": "13053e2e12c052f6ee97566b27d8ea21e3a60806e7f7362b80506be847c1cd4f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/candidate-complete.log.gz",
+      "bytes": 10132,
+      "sha256": "11769952c2b21af0ae1a8eb201633f071e569b409f2c3596c5ddefd9439bc334"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/source-input.json",
+      "bytes": 1909,
+      "sha256": "f70e757c79ebb636273b5a7c0d34d52bd1f74ee99f2b49ae2fb0c8d7a0ab2798"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/upgrade-final.log.gz",
+      "bytes": 14387,
+      "sha256": "18724c7e4a9d8771f9ed7f256673dbaa95a46f3e46fb8823868630321632b7fe"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/source-manifest.json",
+      "bytes": 94409,
+      "sha256": "eba8fe7b66f5bdf17d0d45dbe515b6b504300c22b849cf2bbe9f7b5f177184ff"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/preservation.json",
+      "bytes": 1704,
+      "sha256": "3ea565b9003b22248deedc2337f05e03798c87dfbd808ba42bb7c1ed15d14b73"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/candidate-final.log.gz",
+      "bytes": 10858,
+      "sha256": "9aac3d061824eac71a91e7ea29f942196e324645868db4641b09965388e52eaf"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/fixtures/settings-variants.json",
+      "bytes": 384280,
+      "sha256": "40ed9e6faa66d11a7a4b1d0f0aebda33fe5414eb49a2eb66c59b254b4a05260f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/fixtures/compare.py",
+      "bytes": 5763,
+      "sha256": "16e0facff5228f4bd4e4c4c24fe0ea70ce6bef45bc07a3b4ed1ffca48eec9a21"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/fixtures/review.cjs",
+      "bytes": 7902,
+      "sha256": "629c0791af9d584b38aa10433ebdff0963f60331dc663007f06ef7a35117bc61"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations-review/fixtures/rebuild-source.py",
+      "bytes": 2797,
+      "sha256": "bcbe2133ff83935ff542aebefe6e573d7065459cc3ee33e55bb1458abf6cab40"
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+## 2026-12-23 — Stop advertising unimplemented strategy invalidations
+
+- **Problem/change:** Reconcile the inherited settings edit that removes nine names with no exit-checker implementation from eight strategy defaults. Keep all numerical settings and working exits; settings revision 28. Existing position instructions remain immutable. No replacement exit rule or additional guard is introduced.
+- **Actual evidence/review:** [Delivery and compact receipts](ogz-meta/inbox/codex/2026-12-23/inherited-exit-declarations/DELIVERY.md) retain root long/short checks and independent exact-source contract/policy/state/cold-restore/exit execution: 48 opens/restores, 454 full exit evaluations, 112 direct checks and 611 comparisons. Base declarations never trigger; stop/profit/time and implemented Donchian contrasts remain effective. Clean independent Astra review under Trey's Mercury exception.
+- **Limits:** This corrects declarations, not absent invalidation algorithms. Old positions keep their saved metadata. No real fill, full strategy-entry acceptance or profitability claim. Exact revision activation remains pending; the prior runtime manifest separately qualified inherited empty-array bytes. Other dirty settings, timing and EMA work excluded; catalog updated, no new provisional number or Jest test.
+
 ## 2026-12-23 — Activate the reviewed Stop 3 batch and reconcile real paper observations
 
 - **Activation:** All four canonical ecosystem processes restarted once with --update-env at 01:11 UTC, loading reviewed work through ed36aad3. Actual process environments, both configuration files, credentials identity and 679 source hashes reconciled. Known inherited working differences are separately identified; this does not deliver them.

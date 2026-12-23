@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 27,
+  "revision": 28,
   "observability": {
     "evalTraceEnabled": false,
     "diagnostics": {
@@ -1888,9 +1888,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "liquidity_absorbed"
-      ],
+      "invalidationConditions": [],
       "_validated": "2026-03-20"
     },
     "BreakRetest": {
@@ -1972,9 +1970,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "break_retest_invalidated"
-      ],
+      "invalidationConditions": [],
       "rewardRiskRatio": 1.5,
       "stopBufferAtrMultiplier": 0.2,
       "_validated": null
@@ -2142,9 +2138,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "sr_break"
-      ],
+      "invalidationConditions": [],
       "_validated": "2026-03-20"
     },
     "CandlePattern": {
@@ -2226,9 +2220,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "pattern_invalidated"
-      ]
+      "invalidationConditions": []
     },
     "MarketRegime": {
       "profitManagement": {
@@ -2473,10 +2465,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "fvg_filled",
-        "or_break_reversal"
-      ],
+      "invalidationConditions": [],
       "stopBufferPct": 0.05,
       "targetRR": 2
     },
@@ -2559,9 +2548,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "sweep_absorbed"
-      ]
+      "invalidationConditions": []
     },
     "DonchianBreakout": {
       "profitManagement": {
@@ -2730,9 +2717,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "ema_pullback_invalidated"
-      ],
+      "invalidationConditions": [],
       "_validated": null
     },
     "EMATrendRetest": {
@@ -2818,9 +2803,7 @@
         "fraction": 0.5,
         "remainderTrail": "atr"
       },
-      "invalidationConditions": [
-        "ema_retest_failed"
-      ],
+      "invalidationConditions": [],
       "_validated": null
     },
     "RSI2MeanReversion": {
