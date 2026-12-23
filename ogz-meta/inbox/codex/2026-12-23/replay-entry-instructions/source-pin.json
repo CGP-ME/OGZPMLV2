@@ -1,0 +1,8 @@
+{
+  "base": "bd20c4cee5c804397fdbf51b6e28fb481b744dfd",
+  "candidate": "bd0e5e8fd097e71c2c088650ad93d37836245578",
+  "paths": [
+    "core/TradeReplayCapture.js"
+  ],
+  "sourceSha256": "472e959195e1fc4d88238782e8f579e36c9500e825e28c53201930a2eb9c9490"
+}

@@ -181,6 +181,7 @@ class TradeReplayCapture {
           trend: nonEmptyStringOrNull(entryData.indicators?.trend),
           volatility: finiteNumberOrNull(entryData.indicators?.volatility)
         },
+        entryInstructions: jsonCloneOrNull(entryData.entryInstructions),
         entryStrategy: firstNonEmptyString(entryData.entryStrategy, entryData.strategy, entryData.winnerStrategy),
         winnerStrategy: firstNonEmptyString(entryData.winnerStrategy, entryData.entryStrategy, entryData.strategy),
         strategy: firstNonEmptyString(entryData.strategy, entryData.entryStrategy, entryData.winnerStrategy),

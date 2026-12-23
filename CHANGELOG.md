@@ -1,3 +1,10 @@
+## 2026-12-23 — Preserve requested and resolved entry instructions in replay
+
+- **Problem/repair:** Replay entry capture discarded instructions that the actual executor, saved position and ENTRY journal already retained. Store the same detached instruction object at TradeReplayCapture's entry producer; existing completion/reload carries it unchanged. One production line; no trading-policy or numeric changes.
+- **Executed proof:** [Exact source and receipts](ogz-meta/inbox/codex/2026-12-23/replay-entry-instructions/README.md) pin all 856 source files and execute four real paper entries on base/candidate: BUY/SELL_SHORT MARKET/LIMIT, normalized prices, state save/reload, real journal and replay persistence. Before replay loses instructions; after it matches the position/journal and survives completed replay reload. Synthetic exit facts verify storage, not a full trading exit. A source-drift fixture refusal is retained separately from successful reruns.
+- **Independent review:** [Astra review](ogz-meta/inbox/codex/2026-12-23/replay-entry-review/README.md) independently executes ordinary, absent and legacy inputs plus mutation/reload/post-exit cases. Clean within its named producer-source limits under Trey's Mercury exception; no paid call or new Jest tests. Existing saved entries remain historical unknowns, not inferred MARKET requests.
+- **Delivery limits:** Runtime activation and a natural new entry/replay observation remain pending under existing authorization. No browser or whole-bot acceptance claim. Observability catalog updated; no new provisional control. Unrelated dirty changes preserved.
+
 ## 2026-12-23 — Verify live strategy-owner delivery after paper activation
 
 - **Activation:** Reviewed/pushed MarketRegime d9d0ce4c and dashboard-owner 1b142440 loaded through the authorized bot-only ecosystem --update-env restart. The immediate saved state contained one naturally opened BTC paper long; it was preserved before restart, rather than relying on the earlier flat preflight.

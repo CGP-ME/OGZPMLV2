@@ -937,3 +937,10 @@ separate from proving these mechanisms.
 
 - **Actual observation:** [Authorized paper activation](../../2026-12-22/dashboard-position-owner/RUNTIME.md) yielded seven actual dashboard messages with the saved EMASMACrossover owner, seven reconciled account snapshots and preserved position/closed-history custody. All four services stayed online with one bot-only restart and 679 matching source files.
 - **Boundary:** Correct packet ownership is observed; strategy-label rendering remains unfinished. MarketRegime is loaded but remains operator-disabled, with enabled behavior proved only in isolation. No forced trade, new fill or browser proof; named startup/ntfy diagnostics remain explicit.
+
+### December 23 — Replay preserves entry-order intent (OBS-008, OBS-017)
+
+- **Question:** Which order type and limit did the strategy request, which instructions did execution resolve, and can the replay retain the distinction?
+- **Path/surface:** OrderExecutor instruction producer -> saved trade -> TradeJournalBridge -> ENTRY journal and TradeReplayCapture entry -> completed replay JSON.
+- **Evidence:** [Pinned before/after and independent review](../../2026-12-23/replay-entry-instructions/README.md) execute real long/short MARKET/LIMIT entries, normalization, saved state/journal and replay reload. The missing replay field is repaired without changing dispatch.
+- **Limits:** Existing historical entries remain unknown. Replay exit facts in this check are synthetic storage inputs. Runtime activation/natural new entry, browser rendering and actual broker fills remain unproved by this delivery. No new provisional value.
