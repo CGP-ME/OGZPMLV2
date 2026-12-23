@@ -1,3 +1,9 @@
+## 2026-12-23 — Reconcile the canonical absolute-position ceiling
+
+- **Change:** Deliver only `entryLogic.sizing.absoluteCapPercent: 0.15 -> 0.075` and settings revision 30 -> 31. This restores the recorded absolute ceiling through the existing customer-adjustable field, without hardwiring a broker fee or selecting profitable parameters. All other settings, including profile overrides, are identical.
+- **Verified behavior:** Root's two immutable variants execute six actual entries/exits each. Independent Astra executes 24 cases and 40 simulated entries through real configuration, strategy, sizing, state and ledger consumers; ordinary behavior, long/short ceilings, aggregate room, Save and cold reload are covered. The exact staged settings hash matches the reviewed candidate. [Commands, comparisons, complete evidence and limitations](ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/delivery/README.md).
+- **Review/limits:** Clean independent Astra review under Trey's Mercury exception. The 5% normal maximum remains binding and the 25% aggregate limit remains independent; this does not implement a boosted-entry exemption or claim a default 7.5% entry. Values and limits are recorded in the existing provisional-values register. No real broker, browser interaction or profitability claim. Runtime activation remains pending.
+
 ## 2026-12-23 — Reconcile inherited launch admission with paper-on-boot authority
 
 - **Problem/change:** The inherited ConfigLoader delta restricted launch profiles to paper/backtest but also removed a separate maximum-position check. Delivered only the paper-on-boot owner correction and its two now-unreachable live/TTP launch conditions. Live launch input is explicitly rejected, not silently converted. Existing runtime EvalRuleEngine behavior and customer settings remain unchanged.

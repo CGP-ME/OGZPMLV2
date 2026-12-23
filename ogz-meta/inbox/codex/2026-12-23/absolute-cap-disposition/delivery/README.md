@@ -1,0 +1,11 @@
+# Absolute-position cap delivery
+
+The canonical account-fraction setting `entryLogic.sizing.absoluteCapPercent` changes from 0.15 to 0.075, matching the recorded 7.5% absolute ceiling. Settings revision advances from 30 to 31. No fee, strategy, direction, profile override or other setting changes.
+
+The existing 5% normal maximum remains binding. This repair does not define a boosted-entry exemption or claim the default configuration can open a 7.5% position. The existing 25% aggregate ceiling remains separately enforced. The customer can adjust the existing absolute-cap field through the settings writer; it affects subsequent entry planning, not already-open positions.
+
+Root executed both pinned variants through mandatory isolation: six actual entries and six complete exits per variant, covering long/short disabled learning, a 2x request and a 20x contrast. With an explicitly saved larger normal maximum in isolation, long planned exposure fell from $1,490.24475 to $745.122375 and short from $1,476.611325 to $726.586525 on the synthetic $10,000 basis. This exposes the absolute ceiling rather than changing production's normal maximum. The actual state, entry/exit journal boundary and ledger agree.
+
+The independent [review](../../absolute-cap-review/README.md) executed 24 cases and 40 actual simulated entries: ordinary unchanged results, absolute ceiling, remaining aggregate room, settings Save, forced reload and a separate cold-process entry. It found no candidate-introduced blocker. Its 181 source hashes and both immutable settings variants are reconstructable from the retained scripts and patches. Root verified the staged settings bytes exactly match the reviewed candidate hash. The separately delivered paper-launch change does not alter these paper sizing inputs; its own direct configuration/planner checks are retained in the launch-admission packet.
+
+[Evidence archive](synthetic-evidence.zip) and [member manifest](evidence-manifest.json) retain root and independent commands, source pins, comparisons and outputs. Clean independent Astra review uses Trey's Mercury exception; no paid provider call was made. Runtime activation is pending. No real broker, browser Save, profitability, universal external-fill notional ceiling or boosted eligibility policy is claimed.

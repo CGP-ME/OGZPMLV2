@@ -1,0 +1,282 @@
+{
+  "archive": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/delivery/synthetic-evidence.zip",
+  "bytes": 1868434,
+  "sha256": "c33e013eb64df6387b16fc115f35e90d8dcd36b28ee1833ff272821a7acb87f3",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/base-receipt.json",
+      "bytes": 83850,
+      "sha256": "4cbffa40e48fac3dbde201993239385105fd7e009e12f2ebc0b0da68fb324db3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/base.log",
+      "bytes": 148673,
+      "sha256": "c9145cf0761d29c633a290229b7b6e81dacb92d46409ad8c8fa55dca6a98fd52"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/candidate-receipt.json",
+      "bytes": 83814,
+      "sha256": "2422f5eb5d55b4456db7d63b10690785684a63734d0ddc723484cfc36948cccf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/candidate.log",
+      "bytes": 148594,
+      "sha256": "72b82cd598bbca2c0b44864512f4e3daf0ef6102e01a29f1b366ded203923ecc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/candidate.patch",
+      "bytes": 444,
+      "sha256": "7c64935acfeb7e5d49ebcdef17013fdc40960789816563b90a6cd2d40c72f2a2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/delivery/MANIFEST.md",
+      "bytes": 302,
+      "sha256": "44bdb7dfdf7cf4bc60e91b3d74e28e509674e131fdfe58ae757aeeda1974050a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/delivery/README.md",
+      "bytes": 2303,
+      "sha256": "ae475dd3e837b56a6217168295991b536b14b8108913625dc92321a329ac035e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/fixtures/execution.cjs",
+      "bytes": 8790,
+      "sha256": "35eceed5a826c96f720453a08b22f3bf84e16d3ba8a200438a8994881f567875"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/fixtures/mechanism.cjs",
+      "bytes": 9068,
+      "sha256": "812869ecb6a3ed66b908a90494ae7c1587ef4e0918582d76faee443a40dd3aff"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/fixtures/pinned.cjs",
+      "bytes": 673,
+      "sha256": "609e04043ef01c0d3e09dd3172f8472abbbbad4382a371d8198af76c95895a68"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/fixtures/source.json",
+      "bytes": 1307650,
+      "sha256": "e258e8ef1bcb08e386c56655521b6bfe96d8eebbc52ab72cf669cfa353045f7e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/review-source-pin.json",
+      "bytes": 1002,
+      "sha256": "c3d778623d5be2d38daf9732f803929fb86aa54197a74692b902ec64843db1fa"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-disposition/run.py",
+      "bytes": 1247,
+      "sha256": "ebd4d627bf755a20259e0d11d009dc517e5c91992960442cd9bacd03dd1e4a93"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/MANIFEST.md",
+      "bytes": 5787,
+      "sha256": "3f30d261fa17bfe319c2262adfe362ada348f9f7177692f6313d0ccb337b69df"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/README.md",
+      "bytes": 11806,
+      "sha256": "91ecb98034e1b90fb768134ed2a65b4a3950f644038da6a306a61c37576db3bd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/candidate.patch",
+      "bytes": 444,
+      "sha256": "7c64935acfeb7e5d49ebcdef17013fdc40960789816563b90a6cd2d40c72f2a2"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/commands.json",
+      "bytes": 18475,
+      "sha256": "e4a40d5189e6df7336481a6af77eb31b412a49c2ae301f8f471fa95bc0bfe301"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/compare.py",
+      "bytes": 7248,
+      "sha256": "db28f66c107c0bb8d967c259b72d557141411f55e8447057f7884112c8aa283c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/comparison.json",
+      "bytes": 107016,
+      "sha256": "02192f5c5f26a74d2128b1f6383c49fe4d4815408bcf15af53b9c29d2ced78a0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-absolute-long.log.gz",
+      "bytes": 15234,
+      "sha256": "a020c9a857dc8a78ce04325d07942b929f7b9bbf079ab02fdf84ca353bda6ae3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-absolute-short.log.gz",
+      "bytes": 15263,
+      "sha256": "38962af8d66fafa10458d285817fc365018957d229017c9a605b5acc09c535d3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-aggregate-long.log.gz",
+      "bytes": 15865,
+      "sha256": "03dab515663e712f208f74b404bb8f268f1c6732f0f643fc2fc69613c2c9c896"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-aggregate-short.log.gz",
+      "bytes": 15907,
+      "sha256": "e131944375a454022543914c2f3a5d3b1b859553901596e5740eebdcdd6f9879"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-normal-long.log.gz",
+      "bytes": 15104,
+      "sha256": "5a552c3afa4392463fda6956ccbce7901c855d9a3286a09136f729b0288f4875"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-normal-short.log.gz",
+      "bytes": 15134,
+      "sha256": "1a874aae96172e97c75949219d131064e72e38cf98afa98fae3ec2c7d0ba5c44"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-ordinary-long.log.gz",
+      "bytes": 14859,
+      "sha256": "13a540e9c73addc920a0d41c233662f32efddeed3c1bc10107f6b80270ef2edc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-ordinary-short.log.gz",
+      "bytes": 14883,
+      "sha256": "f7fc9ebcbc9fd3ae865e90ef3ed3174cf3031fbd9d950cf2f72da0c02021dcae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-reload-long.log.gz",
+      "bytes": 29769,
+      "sha256": "b42af79798cb749cd84ea788ec0dcc1c4be2284702a1b74ad1ea1dd9938a2d80"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-reload-short.log.gz",
+      "bytes": 29856,
+      "sha256": "98e5535e113f0f763d67c25d0412f9b85761c4096e674526b8134f24a568f0ce"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-save-long.log.gz",
+      "bytes": 30073,
+      "sha256": "81d73b3ff70bf8abdde00448fc6de5939dffcd95148408514cd678ea7c36b20f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/base-save-short.log.gz",
+      "bytes": 30154,
+      "sha256": "d357534ccb7159023daafec10d1be14d1bc486012a073b933712227f3ea7909e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-absolute-long.log.gz",
+      "bytes": 15293,
+      "sha256": "b68700a74f6af114a6c4d1cd59c2cffd4bdb51aaf3745260a99986fbb5a01b3e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-absolute-short.log.gz",
+      "bytes": 15330,
+      "sha256": "f5119f476d769d7eb6365389dd119c51e3c55c169da730023842b55b1fe8820f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-aggregate-long.log.gz",
+      "bytes": 15924,
+      "sha256": "253948f0831a8d927acbe2eb7bf2cf28a84ad1f6346c217dc54a33064f73beaf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-aggregate-short.log.gz",
+      "bytes": 15972,
+      "sha256": "70dab4310364ded6f3f3cba1ada54de622d285fdd5dcbd5e948d81a55097e459"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-normal-long.log.gz",
+      "bytes": 15172,
+      "sha256": "95d5b7f2ca3b8c3266218f7a16b3e66567565457bf577f59ab55346e358dd7a3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-normal-short.log.gz",
+      "bytes": 15200,
+      "sha256": "d2d670d8bd2242131498401b1a03d2c5ac9ea8a80bd52983425ab46c18509ab3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-ordinary-long.log.gz",
+      "bytes": 14923,
+      "sha256": "0ea5516cd38aa6bb574548fe8f498995372cbf3f6b563abffed11d0dddb940b5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-ordinary-short.log.gz",
+      "bytes": 14951,
+      "sha256": "3f4a8bdad868ba4a135c8be1263f42dcab6ece1e83bd74e5f66c37fca66fea4d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-reload-long.log.gz",
+      "bytes": 29823,
+      "sha256": "04ba3af64169e80338ccc40eb8715f2c4eeb1b7daff60bf17d233fe5c4422575"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-reload-short.log.gz",
+      "bytes": 29926,
+      "sha256": "4541caacd73ac79f4aeb2aac02affd2cee49cf1f9b5a3339f9f8e7f433eee44f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-save-long.log.gz",
+      "bytes": 30117,
+      "sha256": "30fa93f59a772b3481c294e04f3ecc0689c6d8a1e05bb22bf6feca71847f9b1d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/candidate-save-short.log.gz",
+      "bytes": 30194,
+      "sha256": "5a878425653d855db91aa73264d1281a4030973ca31c755be74fe10a65e5f1f3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/evidence/receipts.json.gz",
+      "bytes": 373596,
+      "sha256": "651b6625b609d74aa2d7e6f37f8c90e52aa72df8b69b69cfbcaedc58793812db"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/final-run.log",
+      "bytes": 625,
+      "sha256": "05fd0b168e2f67d56f9c0c6ec73f65823829d4e8fe9574b89ee4cd8fcb430fef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/fixtures/review.cjs",
+      "bytes": 8042,
+      "sha256": "172df5c7429b26cf3f3740b9272671bd727bc32218ded3e30db45f74e8cefd33"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/fixtures/source-variant.py",
+      "bytes": 1859,
+      "sha256": "560d3c77add389bb79ea96c91e0a77ed71e50fbe4f40d3a23f69d5605137fbb6"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/frozen-dependencies.patch",
+      "bytes": 20937,
+      "sha256": "7c6ba6141369368962eba6a9106e0475d3547012c65198a595859aa3e751ce1b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/preservation-after.json",
+      "bytes": 737,
+      "sha256": "df5874c58bdaa00b731fa91a56b074cc660763456bc90d23e395787db2ddfe96"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/preservation-before.json",
+      "bytes": 410,
+      "sha256": "73b6a3602e7104ded7d515db78ca12fa28aca955b6f949a2b2ae4be84fa99956"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/rebuild-output.txt",
+      "bytes": 507,
+      "sha256": "8e90178b0a60a7bee3e9114c968f93b5cfb5e2a8766c07fba5e9c862ee6128bc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/rebuild-source.py",
+      "bytes": 2836,
+      "sha256": "615952f2bad9577c798cb9a76408b4a4bfd4013af87a06668dc5b90a36fc666e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/run-review.py",
+      "bytes": 3488,
+      "sha256": "18f8a6191a99bffb94bbfd1cd1dacffa6ae47e49e1be8508c41e95478a7f7ba8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/source-input.json",
+      "bytes": 1002,
+      "sha256": "c3d778623d5be2d38daf9732f803929fb86aa54197a74692b902ec64843db1fa"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/absolute-cap-review/source-manifest.json",
+      "bytes": 57741,
+      "sha256": "c4e4919fac035209410042a989cf37add5b89db20c1747765018f397574cdced"
+    }
+  ]
+}

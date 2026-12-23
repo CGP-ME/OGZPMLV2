@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 30,
+  "revision": 31,
   "observability": {
     "evalTraceEnabled": false,
     "diagnostics": {
@@ -3209,7 +3209,7 @@
   "entryLogic": {
     "warmupCandles": 15,
     "sizing": {
-      "absoluteCapPercent": 0.15,
+      "absoluteCapPercent": 0.075,
       "stockShareRange": {
         "enabled": true,
         "minShares": 2,

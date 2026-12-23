@@ -531,3 +531,9 @@ These controls belong to `config/settings.json:positionSizing.learningSizing`. E
 Thresholds are strictly increasing; the highest qualified tier supplies one factor. Complete net-dollar winners, losses and breakevens are explicit; legacy aggregate counters/incomplete outcomes do not qualify. Optional filtering does not create separate long/short banks. Existing account/position/book caps and share rounding still determine the final order and are named in its sizing budget. Metadata `operator_calibrated` is supported but no calibration is asserted or silently performed.
 
 [Actual staged-source execution and independent review](../../2026-12-23/learned-pattern-sizing/delivery/README.md) establish plumbing. The existing backtest harvest-only policy still prevents bank decision reads; descriptor admission alone does not establish an applied replay boost. Runtime activation, natural qualifying history, browser Save/render and profitable calibration remain separate. Current delivered baseline remains disabled.
+
+## December 23 — Absolute-position ceiling reconciliation
+
+`entryLogic.sizing.absoluteCapPercent` is delivered as `0.075` (7.5% of account equity), replacing the inherited committed `0.15`; settings revision 31. This is the recorded policy ceiling, not a calibrated recommendation. The existing editable customer descriptor and settings writer remain the owner. It constrains the next planned entry; existing positions are unchanged.
+
+The active normal ceiling remains `positionSizing.maxPositionSize=0.05`, and aggregate exposure remains `positionSizing.maxTotalExposure=0.25`. The ordinary 5% ceiling also constrains learned-size requests; no boosted-entry exemption was invented. Configurable mechanism and contrasting actual entries are verified in [the delivery packet](../../2026-12-23/absolute-cap-disposition/delivery/README.md). Runtime activation remains pending. Profile-specific backtest settings remain separate.
