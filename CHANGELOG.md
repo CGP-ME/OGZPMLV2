@@ -1,3 +1,10 @@
+## 2026-12-23 — Let secret scanning enumerate the actual repository
+
+- **Problem:** the mandatory scanner failed before scanning because synchronous Git enumeration exceeded its 1 MiB output buffer. This blocked a truthful full-repository scan.
+- **Change:** `scripts/scan-secrets.js` streams Git output asynchronously and awaits the unchanged tracked/staged file lists. Credential rules, content readers and failure propagation remain intact; no trading/runtime behavior changes.
+- **Verification/review:** root reproduced the baseline failure with a 1,104,390-byte real Git list. Independent Astra ran 22 actual scanner invocations: the candidate scanned all 4,501 files from 1,152,014-byte lists, detected the tail finding, preserved worktree/index selection and refused Git/content errors. Bounded review was clean; [receipts and limitations](ogz-meta/inbox/codex/2026-12-23/secret-scan-file-list/DELIVERY.md).
+- **Remaining:** the actual repository scan now completes but reports 264 unclassified existing findings across 86 files, none in the then-modified source files. This does not declare those findings harmless or the repository clean. No production activation is involved.
+
 ## 2026-12-23 — Persist completed-trade learning eligibility with accounting
 
 - **Problem/change:** Missing entry features previously left only a transient learning-skip message. The existing feature owner now supplies a named eligibility receipt to the existing full-completion state/ledger write and the later learning attempt. Available, missing and test-disabled inputs remain distinct; outcomeRecorded is null, not fabricated success.

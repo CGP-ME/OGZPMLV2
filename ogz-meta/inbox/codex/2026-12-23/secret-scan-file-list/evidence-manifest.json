@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "base": "913fc311d81a15c62d6ada5839b313b48a0de05a",
+  "candidateSha256": "856d407c6dcf5136bb957bfff473f4a3b30408eed911ff248dd221e1a91429a2",
+  "members": [
+    {
+      "path": "secret-scan-file-list/source.json",
+      "bytes": 267,
+      "sha256": "a3f39ac72f75277a35a5d3c30253c50b2b343f58b155163513cf91f58f72ea55"
+    },
+    {
+      "path": "secret-scan-file-list/execution-command.txt",
+      "bytes": 286,
+      "sha256": "c1606d8158a5920f107905931e3732ede2d44caf0f2437548f6a43c1759d8922"
+    },
+    {
+      "path": "secret-scan-file-list/execution-result.json",
+      "bytes": 199,
+      "sha256": "feb40e012bc4e7c4f105c6d49f8fe33deb550fc0e7bbcc978efa7ac0bfe63385"
+    },
+    {
+      "path": "secret-scan-file-list/scan-summary.json",
+      "bytes": 4551,
+      "sha256": "31f3425fcd04b8f27961cdcf278d1af8b78792c934bd61fce5a785f0d6b173fc"
+    },
+    {
+      "path": "secret-scan-file-list/complete-scan.json",
+      "bytes": 109,
+      "sha256": "d9acd32d42f5cc82225071a7cf6a7c317cee8cb5dbbcc6e6036fd03ce5df2a14"
+    },
+    {
+      "path": "secret-scan-file-list/fixtures/base-scanner.js",
+      "bytes": 16023,
+      "sha256": "e053d02e8989339f3f3398a6a4999a572b3f399b6773d8d60c55567c089ca12b"
+    },
+    {
+      "path": "secret-scan-file-list/fixtures/check.cjs",
+      "bytes": 2644,
+      "sha256": "7f46e81969134e61e69c7bb53fc39e5ead323fd1b7d8b2ae0259396c34015532"
+    },
+    {
+      "path": "secret-scan-file-list-review/source-receipt.json",
+      "bytes": 264,
+      "sha256": "1979290721079cb2d2e17d839bc0c640b7680a177d4fd4266735235ff1083dbe"
+    },
+    {
+      "path": "secret-scan-file-list-review/freeze-receipt.json",
+      "bytes": 714,
+      "sha256": "b97fe71a8ceec9f1d835fd30f5fd1f45f8a902585dd3002e428336b99cdffe50"
+    },
+    {
+      "path": "secret-scan-file-list-review/results.json",
+      "bytes": 14297,
+      "sha256": "03b2b50dc955084ba9a5658ab8e5b6dbb942fcf675266d883a301cafcc728e4a"
+    },
+    {
+      "path": "secret-scan-file-list-review/execution.log",
+      "bytes": 23758,
+      "sha256": "f43c632f140224e5474dc94647615ae3f443dc7e3b5e1ad60f2efe0c36146310"
+    },
+    {
+      "path": "secret-scan-file-list-review/fixtures/base.js",
+      "bytes": 16023,
+      "sha256": "e053d02e8989339f3f3398a6a4999a572b3f399b6773d8d60c55567c089ca12b"
+    },
+    {
+      "path": "secret-scan-file-list-review/fixtures/candidate.js",
+      "bytes": 16371,
+      "sha256": "856d407c6dcf5136bb957bfff473f4a3b30408eed911ff248dd221e1a91429a2"
+    },
+    {
+      "path": "secret-scan-file-list-review/fixtures/review.py",
+      "bytes": 6654,
+      "sha256": "ea7606071e76bb5588ba8dc53f25bae47961a7363e98f04c2b65ad6446849ce0"
+    }
+  ]
+}

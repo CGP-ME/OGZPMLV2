@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
-const { spawn, spawnSync } = require('child_process');
+const { spawn } = require('child_process');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
@@ -63,26 +63,32 @@ const CREDENTIAL_EXACT_NAMES = new Set([
 ]);
 
 function git(args) {
-  const result = spawnSync('git', args, {
-    encoding: 'utf8',
-    stdio: ['ignore', 'pipe', 'pipe']
+  return new Promise((resolve, reject) => {
+    const child = spawn('git', args, { stdio: ['ignore', 'pipe', 'pipe'] });
+    let stdout = '';
+    let stderr = '';
+    child.stdout.setEncoding('utf8');
+    child.stderr.setEncoding('utf8');
+    child.stdout.on('data', chunk => { stdout += chunk; });
+    child.stderr.on('data', chunk => { stderr += chunk; });
+    child.once('error', reject);
+    child.once('close', status => {
+      if (status !== 0) reject(new Error(stderr.trim() || `git ${args.join(' ')} failed with status ${status}`));
+      else resolve(stdout);
+    });
   });
-  if (result.status !== 0) {
-    throw new Error((result.stderr || result.stdout || `git ${args.join(' ')} failed`).trim());
-  }
-  return result.stdout;
 }
 
 function splitLines(output) {
   return output.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
 }
 
-function listTrackedFiles() {
-  return splitLines(git(['ls-files']));
+async function listTrackedFiles() {
+  return splitLines(await git(['ls-files']));
 }
 
-function listStagedFiles() {
-  return splitLines(git(['diff', '--cached', '--name-only', '--diff-filter=ACMR']));
+async function listStagedFiles() {
+  return splitLines(await git(['diff', '--cached', '--name-only', '--diff-filter=ACMR']));
 }
 
 function loadBurnedTokenHashes() {
@@ -492,7 +498,7 @@ async function scan(files, createStream, burnedTokenHashes) {
 
 async function main() {
   const mode = process.argv.includes('--staged') ? 'staged' : 'tracked';
-  const files = mode === 'staged' ? listStagedFiles() : listTrackedFiles();
+  const files = mode === 'staged' ? await listStagedFiles() : await listTrackedFiles();
   const burnedTokenHashes = loadBurnedTokenHashes();
   const result = await scan(
     files,
