@@ -1564,14 +1564,26 @@ class OGZPrimeV14Bot {
     this.webSocketManager.startHeartbeatPing();
   }
 
-  loadCandleHistory(symbol, timeframe, scopeEnvelope, workingStart) {
+  loadCandleHistory(symbol, timeframe, scopeEnvelope, incomingCandles) {
     const candleFile = require('path').join(__dirname, 'data', 'candle-history.json');
     const result = this._candleStore.loadFromDisk(candleFile, scopeEnvelope.brokerId, symbol, timeframe);
-    const existing = new Set(this._candleStore.getRetainedCandles(symbol, timeframe).map(c => c.t));
-    const restored = result.candles.filter(c => c.t < workingStart && !existing.has(c.t));
+    const workingLimit = this._candleStore.config.maxCandles;
+    const workingStart = incomingCandles[Math.max(0, incomingCandles.length - workingLimit)].t;
+    const existing = new Map(this._candleStore.getRetainedCandles(symbol, timeframe).map(c => [c.t, c]));
+    const olderNative = result.candles.filter(c => c.t < workingStart).sort((a, b) => a.t - b.t);
+    // Cache rows can fill a short REST working window; only older excess stays history-only.
+    const workingTimes = new Set([...new Set([
+      ...this._candleStore.getCandles(symbol, timeframe), ...olderNative, ...incomingCandles,
+    ].map(c => c.t))].sort((a, b) => a - b).slice(-workingLimit));
+    const restored = olderNative.filter(c => !existing.has(c.t)
+      || (existing.get(c.t).historyOnly === true && workingTimes.has(c.t)));
     this.candleProcessor.processHistoricalCandles(
-      restored.map(candle => ({ ...candle, ...scopeEnvelope, symbol, timeframe })),
-      { persist: false, retainOnly: true, source: 'native_history_cache' }
+      restored.map(candle => {
+        const previous = existing.get(candle.t);
+        const observation = previous?.historyObservedAt > candle.historyObservedAt ? previous : candle;
+        return { ...observation, ...scopeEnvelope, symbol, timeframe, historyOnly: !workingTimes.has(candle.t) };
+      }),
+      { persist: false, source: 'native_history_cache' }
     );
     const { candles, ...receipt } = result;
     emitTrace(this, 'NATIVE_HISTORY_RESTORE', { ...receipt, restored: restored.length, available: candles.length });
@@ -1853,8 +1865,7 @@ class OGZPrimeV14Bot {
 
       // Publish a symbol's histories only after all requested frames arrive.
       for (const { timeframe, timeframeMs, scopeEnvelope, restRequestStartedAt, hydrationLimit, candles } of frames) {
-        this.loadCandleHistory(symbol, timeframe, scopeEnvelope,
-          candles[Math.max(0, candles.length - this._candleStore.config.maxCandles)].t);
+        this.loadCandleHistory(symbol, timeframe, scopeEnvelope, candles);
         const history = candles.map((candle, index) => ({
           ...candle, ...scopeEnvelope,
           historyOrigin: 'broker_rest', historyObservedAt: restRequestStartedAt,

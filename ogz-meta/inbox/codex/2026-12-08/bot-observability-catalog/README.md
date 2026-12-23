@@ -35,6 +35,13 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 23 — Available native history reaches decision inputs (OBS-005, OBS-010, OBS-016)
+
+- **Operator question:** Did the next decision use the valid native history already available, or was it omitted from the working window?
+- **Path/surfaces:** Native CandleStore cache -> runner hydration -> CandleProcessor working history/indicators -> captured TradingLoop input -> strategy evaluation and feature availability. NATIVE_HISTORY_RESTORE and the existing decision/autopsy receipts identify restoration and readiness separately.
+- **Evidence:** [Delivered producer correction](../../2026-12-23/native-history-working-repair/DELIVERY.md) includes native-close author contrasts and independent chronological-reference checks. Short REST plus valid cached history now reaches the next actual decision; full REST is unchanged. No locally constructed candle is introduced.
+- **Limits:** Isolated production execution; activation and natural cache restoration remain pending. Cache absence, wrong venue or invalid provenance cannot supply missing history. A populated working buffer does not certify every strategy's requested history. Genuinely unavailable features and their completed-learning dispositions remain separately visible.
+
 ### December 23 — Actual reasons for candidate rejection (OBS-006, OBS-007, OBS-013)
 
 - **Operator question:** Did no strategy produce a signal, or was an actual candidate rejected before entry, and by which existing rule?
