@@ -3016,6 +3016,22 @@ class OrderExecutor {
       baseSizeUsd: positionSize,
       requestedSizeUsd,
       sizeUsd: plannedSizeUsd,
+      sizingBudget: {
+        baseSizeUsd: positionSize,
+        requestedSizeUsd,
+        accountEquity: currentEquity,
+        limits: {
+          absolutePositionCapUsd: absoluteCapSizeUsd,
+          configuredPositionMaximumUsd: maxPositionSizeUsd,
+          availableCapitalUsd: currentBalance,
+          aggregateRemainingUsd: remainingExposureUsd,
+        },
+        limitedSizeUsd: sizeUsd,
+        plannedSizeUsd,
+        budgetPrice,
+        orderQuantity,
+        quantityUnit,
+      },
       absoluteCapPercent: capPercent,
       absoluteCapSizeUsd,
       cappedByAbsoluteCap,
@@ -4555,11 +4571,12 @@ class OrderExecutor {
               confluenceMultiplier: sizingMultiplier,
               sizingContributors: entryPlan.sizingContributors,
               entryConfirmation: entryPlan.entryConfirmation,
+              sizingBudget: entryPlan.sizingBudget,
               finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
               accountBalance: currentBalance,
               accountEquity: currentEquity,
               finalSizeUsd: adjustedPositionSize,
-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} confidence × ${sizingMultiplier.toFixed(2)} combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} confidence × ${sizingMultiplier.toFixed(2)} combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
             };
           }
 
@@ -4832,11 +4849,12 @@ class OrderExecutor {
               confluenceMultiplier: sizingMultiplier,
               sizingContributors: entryPlan.sizingContributors,
               entryConfirmation: entryPlan.entryConfirmation,
+              sizingBudget: entryPlan.sizingBudget,
               finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
               accountBalance: currentBalance,
               accountEquity: currentEquity,
               finalSizeUsd: adjustedPositionSize,
-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} confidence × ${sizingMultiplier.toFixed(2)} combined strategy/confluence/regime multiplier; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} confidence × ${sizingMultiplier.toFixed(2)} combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
             };
           }
 

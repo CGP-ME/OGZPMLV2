@@ -12,18 +12,20 @@ const PositionEffectSchema = z.enum([
 ]);
 
 const LearningSnapshotSchema = z.object({
-  mode: z.literal('shadow'),
-  applied: z.literal(false),
-  decisionImpact: z.literal('none_shadow_only'),
+  mode: z.enum(['shadow', 'sizing']),
+  applied: z.boolean(),
+  decisionImpact: z.enum(['none_shadow_only', 'sizing_request_only']),
   candidateRole: z.enum(['candidate', 'winner', 'competitor']).optional(),
   featureSource: z.string().nullable(),
+  featureSchema: z.string().nullable().optional(),
   source: z.string(),
   status: z.string(),
   confidence: z.number().min(0).max(1).nullable(),
   wins: z.number().nullable(),
   losses: z.number().nullable(),
   sampleCount: z.number().nullable(),
-  modifier: z.null(),
+  modifier: z.number().min(1).nullable(),
+  sizingQualification: z.record(z.string(), z.unknown()).optional(),
   error: z.string().optional(),
 });
 
@@ -74,6 +76,7 @@ const PositionSizingSchema = z.object({
   confluenceMultiplier: z.number(),
   sizingContributors: z.record(z.string(), z.unknown()).optional(),
   entryConfirmation: z.record(z.string(), z.unknown()).optional(),
+  sizingBudget: z.record(z.string(), z.unknown()).optional(),
   finalPercent: z.number(),
   finalSizeUsd: z.number(),
   formula: z.string(),

@@ -405,7 +405,7 @@ class UnifiedPatternMemory {
    * @param {number[]} features - 9-element feature vector
    * @returns {Object|null} { confidence, source, status, stats } or null
    */
-  getConfidence(features, scopeInput = {}) {
+  getConfidence(features, scopeInput = {}, completedSelection = null) {
     if (!this.decisionReadsEnabled) return null;
     if (!this._validateFeatures(features)) return null;
 
@@ -424,8 +424,9 @@ class UnifiedPatternMemory {
         return {
           confidence: 0.5, // Neutral — not enough data
           source: 'insufficient_data',
+          similarity: 1,
           status: 'learning',
-          stats: this._getPatternStats(exactMatch),
+          stats: this._getPatternStats(exactMatch, completedSelection),
         };
       }
 
@@ -434,10 +435,11 @@ class UnifiedPatternMemory {
 
       return {
         confidence: decayedWR,
+        similarity: 1,
         source: decayedWR >= this.config.successThreshold ? 'learned_success' :
                 decayedWR < this.config.failureThreshold ? 'learned_failure' : 'neutral',
         status: exactMatch.status,
-        stats: this._getPatternStats(exactMatch),
+        stats: this._getPatternStats(exactMatch, completedSelection),
       };
     }
 
@@ -453,7 +455,7 @@ class UnifiedPatternMemory {
           source: 'dtw_insufficient',
           status: 'learning',
           similarity: dtwMatch.similarity,
-          stats: this._getPatternStats(dtwMatch.pattern),
+          stats: this._getPatternStats(dtwMatch.pattern, completedSelection),
         };
       }
 
@@ -467,7 +469,7 @@ class UnifiedPatternMemory {
                 decayedWR < this.config.failureThreshold ? 'dtw_failure' : 'dtw_neutral',
         status: dtwMatch.pattern.status,
         similarity: dtwMatch.similarity,
-        stats: this._getPatternStats(dtwMatch.pattern),
+        stats: this._getPatternStats(dtwMatch.pattern, completedSelection),
       };
     }
 
@@ -996,8 +998,31 @@ class UnifiedPatternMemory {
     return true;
   }
 
-  _getPatternStats(pattern) {
+  _getPatternStats(pattern, completedSelection = null) {
+    let completedEvidence;
+    if (completedSelection) {
+      const population = pattern.outcomes.filter(outcome => outcome.outcomeStatus === 'complete'
+        && Number.isFinite(outcome.netPnlDollars)
+        && outcome.scopeKey === pattern.scopeKey
+        && (!completedSelection.sameDirectionOnly || outcome.direction === completedSelection.direction)
+        && (!completedSelection.sameStrategyOnly || outcome.strategy === completedSelection.strategy));
+      const wins = population.filter(outcome => outcome.netPnlDollars > 0).length;
+      const losses = population.filter(outcome => outcome.netPnlDollars < 0).length;
+      completedEvidence = {
+        population: 'retained_completed_position_outcomes',
+        signature: pattern.signature, scopeKey: pattern.scopeKey,
+        featureSchema: pattern.featureSchema, patternStatus: pattern.status,
+        retainedOutcomes: pattern.outcomes.length,
+        retainedOutcomeLimit: this.config.recentResultCount,
+        sampleCount: population.length,
+        wins, losses, breakevens: population.length - wins - losses,
+        successRate: population.length > 0 ? wins / population.length : null,
+        directionFilter: completedSelection.sameDirectionOnly ? completedSelection.direction : null,
+        strategyFilter: completedSelection.sameStrategyOnly ? completedSelection.strategy : null,
+      };
+    }
     return {
+      ...(completedEvidence ? { completedEvidence } : {}),
       featureSchema: pattern.featureSchema ?? null,
       symbol: pattern.symbol || null,
       brokerId: pattern.brokerId || null,

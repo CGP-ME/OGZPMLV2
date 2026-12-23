@@ -509,3 +509,25 @@ This updates the December 16 gap above. Existing values remain unchanged and unc
 Customer surface: existing configuration panel and authenticated settings writer; typed backtest descriptor overrides use the same paths without the `settings.` prefix. Fast must be a positive integer below slow. Slow must fit the actual `internals.candleStore.maxCandles` capacity, currently 250; the panel metadata derives fast maximum 249/slow maximum 250 from that owner. This is physical input availability, not a tuned profitability ceiling. Existing positions keep the captured entry definition and measurements after later edits. The primary vote weight is unchanged at 1, now named `internals.strategies.EMASMACrossover.pairWeights.emaPrimary` rather than a hardcoded-period label; secondary pairs are unchanged.
 
 [Actual delivery, independent failure/recheck and parent native/replay evidence](../../2026-12-23/ema-period-controls/delivery/README.md) establish plumbing in isolation. Settings revision 29/internals 18; runtime activation and customer browser proof remain pending. Selection of profitable periods still requires strategy-specific unseen-window/ticker evidence; 9/20 are preserved existing values, not newly recommended defaults.
+
+## December 23 — Configurable learned-history sizing (provisional)
+
+These controls belong to `config/settings.json:positionSizing.learningSizing`. Every row is editable through the existing authenticated configuration settings panel/writer and accepted by typed descriptor overrides. Application is the next new entry sizing calculation; existing positions and strategy ranking/direction are unchanged. `calibration: provisional` appears in settings, field labels and captured qualification. No value below is a profitability recommendation.
+
+| Stable control | Leaf below positionSizing.learningSizing | Exact value | Unit/effect |
+| --- | --- | --- | --- |
+| PV-LEARN-SIZE-01 | enabled | false | Explicit enablement of historical size adjustment |
+| PV-LEARN-SIZE-02 | minimumSamples | 10 | Retained complete outcomes, maximum actual retention capacity 100 |
+| PV-LEARN-SIZE-03 | minimumSimilarity | 0.8 | Existing exact/DTW match similarity fraction |
+| PV-LEARN-SIZE-04 | sameDirectionOnly | true | Select completed outcomes in the proposed direction |
+| PV-LEARN-SIZE-05 | sameStrategyOnly | false | Optional filter to the proposing strategy within the same bank |
+| PV-LEARN-SIZE-06 | tiers.1.minimumSuccessRate | 0.7 | Net-winning fraction among selected complete outcomes |
+| PV-LEARN-SIZE-07 | tiers.1.multiplier | 1.2 | Requested size multiplier |
+| PV-LEARN-SIZE-08 | tiers.2.minimumSuccessRate | 0.8 | Net-winning fraction |
+| PV-LEARN-SIZE-09 | tiers.2.multiplier | 1.6 | Requested size multiplier |
+| PV-LEARN-SIZE-10 | tiers.3.minimumSuccessRate | 0.9 | Net-winning fraction |
+| PV-LEARN-SIZE-11 | tiers.3.multiplier | 2.0 | Requested size multiplier |
+
+Thresholds are strictly increasing; the highest qualified tier supplies one factor. Complete net-dollar winners, losses and breakevens are explicit; legacy aggregate counters/incomplete outcomes do not qualify. Optional filtering does not create separate long/short banks. Existing account/position/book caps and share rounding still determine the final order and are named in its sizing budget. Metadata `operator_calibrated` is supported but no calibration is asserted or silently performed.
+
+[Actual staged-source execution and independent review](../../2026-12-23/learned-pattern-sizing/delivery/README.md) establish plumbing. The existing backtest harvest-only policy still prevents bank decision reads; descriptor admission alone does not establish an applied replay boost. Runtime activation, natural qualifying history, browser Save/render and profitable calibration remain separate. Current delivered baseline remains disabled.

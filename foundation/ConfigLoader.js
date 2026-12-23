@@ -668,6 +668,7 @@ const DESCRIPTOR_OVERRIDE_PATHS = Object.freeze([
   /^confidence\.minTradeConfidence$/,
   /^positionSizing\.maxPositionSize$/,
   /^positionSizing\.confidenceSizing\.(minMultiplier|maxMultiplier|baseMultiplier|confidencePivot|multiplierSlope)$/,
+  /^positionSizing\.learningSizing\.(enabled|minimumSamples|minimumSimilarity|sameDirectionOnly|sameStrategyOnly|tiers\.[123]\.(minimumSuccessRate|multiplier))$/,
   /^filters\.(atrEnabled|atrMinPercent)$/,
   /^exitContracts\.[A-Za-z0-9_]+\.profitManagement\.(beScaleOut\.(enabled|triggerType|fixedPercentTrigger|scaleOutFraction)|breakEvenStop\.(enabled|triggerPercent)|tieredExit\.(enabled|tier1ExitFraction|tier2ExitFraction|tier3ExitFraction|enableMarketAdaptation|trendingTargetMultiplier|rangingTargetMultiplier|highConfidenceThreshold|highConfidenceMultiplier|lowConfidenceThreshold|lowConfidenceMultiplier|profitTiers\.(tier1|tier2|tier3|final))|trail\.(enabled|minActivationPercent|atrMultiplier|trendWidenMultiplier|structureTightenMultiplier|structureDistanceThreshold|profitRatchetThreshold|profitRatchetRate|profitRatchetFloor|minTrailPercent|maxTrailPercent|feeBufferPercent|roundNumberProximity|roundNumberTighten)|volatilityAdjustment\.(enabled|lowThresholdPercent|highThresholdPercent|lookbackPeriods)|contractVolatilityAdjustment\.(threshold|stopMultiplier|targetMultiplier))$/,
   /^trai\.enabled$/,
@@ -1818,6 +1819,7 @@ function validate(config, sources = {}, opts = {}) {
   }
   validateBotRuntimeContract(config, errors);
   for (const issue of confidenceSizingIssues(config)) errors.push(`${issue.path}: ${issue.reason}`);
+  for (const issue of learnedSizingIssues(config)) errors.push(`${issue.path}: ${issue.reason}`);
   const maxTotalExposure = readConfiguredPath(config, 'positionSizing.maxTotalExposure');
   const exposureDomain = EDITABLE_SETTINGS['positionSizing.maxTotalExposure'];
   if (!Number.isFinite(maxTotalExposure)
@@ -3452,6 +3454,31 @@ const EDITABLE_SETTINGS = deepFreeze({
     type: 'number', min, max, unit: key === 'confidencePivot' ? 'confidence fraction' : 'multiplier',
     label, effect: 'next_entry_size_calculation',
   }])),
+  ...Object.fromEntries([
+    ['enabled', 'Enable learned-history size adjustment'],
+    ['sameDirectionOnly', 'Use completed trades in the proposed direction'],
+    ['sameStrategyOnly', 'Use completed trades from the proposing strategy only'],
+  ].map(([key, label]) => [`positionSizing.learningSizing.${key}`, {
+    type: 'boolean', unit: 'boolean', label, effect: 'next_entry_size_calculation',
+  }])),
+  'positionSizing.learningSizing.minimumSamples': {
+    type: 'number', unit: 'retained completed trades', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true,
+    label: 'Minimum completed outcomes for learned sizing', effect: 'next_entry_size_calculation',
+  },
+  'positionSizing.learningSizing.minimumSimilarity': {
+    type: 'number', unit: 'similarity fraction', min: 0, max: 1,
+    label: 'Minimum pattern similarity for learned sizing', effect: 'next_entry_size_calculation',
+  },
+  ...Object.fromEntries([1, 2, 3].flatMap(tier => [
+    [`positionSizing.learningSizing.tiers.${tier}.minimumSuccessRate`, {
+      type: 'number', unit: 'net-winning completed-trade fraction', min: 0, max: 1,
+      label: `Learned size tier ${tier} minimum success rate`, effect: 'next_entry_size_calculation',
+    }],
+    [`positionSizing.learningSizing.tiers.${tier}.multiplier`, {
+      type: 'number', unit: 'size multiplier', min: 1, max: Number.MAX_VALUE,
+      label: `Learned size tier ${tier} multiplier`, effect: 'next_entry_size_calculation',
+    }],
+  ])),
   'positionSizing.basePositionSize': {
     type: 'number', unit: 'fraction', min: 0, exclusiveMin: true, max: 1,
     label: 'Base position size', effect: 'next_entry_decision',
@@ -4361,6 +4388,37 @@ function confidenceSizingIssues(config) {
   return issues;
 }
 
+function learnedSizingIssues(config) {
+  const path = 'positionSizing.learningSizing';
+  const policy = readConfiguredPath(config, path);
+  const issues = [];
+  for (const [key, domain] of Object.entries(EDITABLE_SETTINGS).filter(([key]) => key.startsWith(`${path}.`))) {
+    const value = readConfiguredPath(config, key);
+    if (typeof value !== domain.type || (domain.type === 'number'
+      && (!Number.isFinite(value) || value < domain.min || value > domain.max
+        || (domain.integer && !Number.isSafeInteger(value))))) {
+      issues.push({ path: key, reason: value === undefined ? 'missing_setting' : 'invalid_setting_value' });
+    }
+  }
+  if (!['provisional', 'operator_calibrated'].includes(policy?.calibration)) {
+    issues.push({ path: `${path}.calibration`, reason: 'learning_calibration_status_required' });
+  }
+  if (!isPlainObject(policy?.tiers) || Object.keys(policy.tiers).join(',') !== '1,2,3') {
+    issues.push({ path: `${path}.tiers`, reason: 'learned_sizing_requires_three_named_tiers' });
+  }
+  if (issues.length === 0) {
+    if (!(policy.tiers[1].minimumSuccessRate < policy.tiers[2].minimumSuccessRate
+      && policy.tiers[2].minimumSuccessRate < policy.tiers[3].minimumSuccessRate)) {
+      issues.push({ path: `${path}.tiers`, reason: 'learned_success_thresholds_must_increase' });
+    }
+    if (policy.minimumSamples > config.patternMemory.recentResultCount) {
+      issues.push({ path: `${path}.minimumSamples`, reason: 'required_outcomes_exceed_retained_window',
+        capacityPath: 'patternMemory.recentResultCount', capacity: config.patternMemory.recentResultCount });
+    }
+  }
+  return issues;
+}
+
 function buildEntrySizingInput(config) {
   const configured = readConfiguredPath(config, 'positionSizing.confluenceMultipliers');
   const mapIsObject = isPlainObject(configured);
@@ -4424,6 +4482,11 @@ function getSettingsView() {
       ...(['strategies.EMASMACrossover.fastPeriod', 'strategies.EMASMACrossover.slowPeriod'].includes(key)
         ? { max: _cached.config.internals.candleStore.maxCandles - (key.endsWith('.fastPeriod') ? 1 : 0),
           capacityPath: 'internals.candleStore.maxCandles' } : {}),
+      ...(key.startsWith('positionSizing.learningSizing.')
+        ? { calibration: _cached.config.positionSizing.learningSizing.calibration,
+          label: `${definition.label} (${_cached.config.positionSizing.learningSizing.calibration})` } : {}),
+      ...(key === 'positionSizing.learningSizing.minimumSamples'
+        ? { max: _cached.config.patternMemory.recentResultCount, capacityPath: 'patternMemory.recentResultCount' } : {}),
       editable: _cached.role === 'bot' && !_cached.runDescriptor,
     }])),
   };
@@ -4582,6 +4645,8 @@ function saveSettings(request) {
     const problem = propSafeConfidenceReplacementProblem(nextConfig);
     if (problem) return reject(problem.reason, { path: problem.path });
   }
+  const learnedIssues = learnedSizingIssues(nextConfig);
+  if (learnedIssues.length > 0) return reject('invalid_learned_sizing_configuration', { issues: learnedIssues });
   const curveIssues = confidenceSizingIssues(nextConfig);
   if (curveIssues.length > 0) return reject('invalid_confidence_sizing_configuration', { issues: curveIssues });
   const nextEntrySizing = buildEntrySizingInput(nextConfig);

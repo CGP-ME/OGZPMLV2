@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 29,
+  "revision": 30,
   "observability": {
     "evalTraceEnabled": false,
     "diagnostics": {
@@ -1611,6 +1611,28 @@
     "querySimilarityThreshold": 0.8
   },
   "positionSizing": {
+    "learningSizing": {
+      "calibration": "provisional",
+      "enabled": false,
+      "minimumSamples": 10,
+      "minimumSimilarity": 0.8,
+      "sameDirectionOnly": true,
+      "sameStrategyOnly": false,
+      "tiers": {
+        "1": {
+          "minimumSuccessRate": 0.7,
+          "multiplier": 1.2
+        },
+        "2": {
+          "minimumSuccessRate": 0.8,
+          "multiplier": 1.6
+        },
+        "3": {
+          "minimumSuccessRate": 0.9,
+          "multiplier": 2.0
+        }
+      }
+    },
     "confidenceSizing": {
       "minMultiplier": 0.5,
       "maxMultiplier": 2.5,

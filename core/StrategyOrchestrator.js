@@ -452,7 +452,33 @@ function firstFeatureVector(result, ctx) {
   return null;
 }
 
+function qualifyLearnedSizing(learned, configuration, unavailableReason = null) {
+  const evidence = learned?.stats?.completedEvidence || null;
+  const similarity = Number.isFinite(learned?.similarity) ? learned.similarity : null;
+  let reason = unavailableReason;
+  if (!configuration.enabled) reason = 'disabled_by_customer_setting';
+  else if (!reason && !evidence) reason = 'no_completed_outcome_evidence';
+  else if (!reason && (similarity === null || similarity < configuration.minimumSimilarity)) reason = 'match_similarity_below_requirement';
+  else if (!reason && evidence.sampleCount < configuration.minimumSamples) reason = 'insufficient_completed_outcomes';
+  let selectedTier = null;
+  if (!reason) {
+    Object.entries(configuration.tiers).forEach(([index, tier]) => {
+      if (evidence.successRate >= tier.minimumSuccessRate) selectedTier = { index, ...tier };
+    });
+    if (!selectedTier) reason = 'historical_success_rate_below_tiers';
+  }
+  return {
+    configuration: structuredClone(configuration), evidence, similarity,
+    eligible: selectedTier !== null,
+    reason: reason || 'qualified_completed_history',
+    selectedTier,
+    multiplier: selectedTier ? selectedTier.multiplier : 1,
+    directionAuthority: 'none', rankingImpact: 'none',
+  };
+}
+
 function buildLearningSnapshot(result, ctx) {
+  const sizingConfiguration = ConfigLoader.get('positionSizing.learningSizing');
   const memory = ctx?.extras?.patternMemory;
   if (!memory || typeof memory.getConfidence !== 'function') {
     return null;
@@ -466,6 +492,7 @@ function buildLearningSnapshot(result, ctx) {
       decisionImpact: 'none_shadow_only',
       featureSource: null,
       source: 'no_features',
+      sizingQualification: qualifyLearnedSizing(null, sizingConfiguration, 'no_entry_features'),
       status: 'unavailable',
       confidence: null,
       wins: null,
@@ -478,6 +505,11 @@ function buildLearningSnapshot(result, ctx) {
   try {
     const learned = memory.getConfidence(featureVector.features, {
       ...ctx.extras?.patternScope, featureSchema: featureVector.featureSchema,
+    }, {
+      sameDirectionOnly: sizingConfiguration.sameDirectionOnly,
+      sameStrategyOnly: sizingConfiguration.sameStrategyOnly,
+      direction: result.direction === 'buy' ? 'long' : result.direction === 'sell' ? 'short' : null,
+      strategy: result.strategyName,
     });
     const stats = learned?.stats || null;
     const wins = firstFiniteNumber(stats?.wins, stats?.successCount);
@@ -493,6 +525,7 @@ function buildLearningSnapshot(result, ctx) {
       featureSource: featureVector.source,
       featureSchema: featureVector.featureSchema ?? null,
       source: learned?.source || 'unknown',
+      sizingQualification: qualifyLearnedSizing(learned, sizingConfiguration),
       status: learned?.status || stats?.status || 'unknown',
       confidence: firstFiniteNumber(learned?.confidence),
       wins,
@@ -507,6 +540,7 @@ function buildLearningSnapshot(result, ctx) {
       decisionImpact: 'none_shadow_only',
       featureSource: featureVector.source,
       source: 'lookup_error',
+      sizingQualification: qualifyLearnedSizing(null, sizingConfiguration, 'lookup_error'),
       status: 'error',
       confidence: null,
       wins: null,
@@ -2783,12 +2817,22 @@ class StrategyOrchestrator {
     const cappedCount = Math.min(confluenceCount, confluenceConfig.maximumBucket);
     const confluenceSizing = entrySizingInput.multipliers;
     const rawSizingMultiplier = confluenceSizing[cappedCount];
-    const sizingMultiplier = rawSizingMultiplier * regimePositionMultiplier * winner.entryConfirmation.sizingMultiplier;
+    const learnedSizing = winner.learningSnapshot?.sizingQualification
+      || qualifyLearnedSizing(null, ConfigLoader.get('positionSizing.learningSizing'), 'pattern_memory_unavailable');
+    const learningMultiplier = learnedSizing.multiplier;
+    if (winner.learningSnapshot && learnedSizing.eligible) {
+      winner.learningSnapshot = { ...winner.learningSnapshot,
+        mode: 'sizing', applied: true, decisionImpact: 'sizing_request_only', modifier: learningMultiplier };
+    }
+    const sizingMultiplier = rawSizingMultiplier * regimePositionMultiplier
+      * winner.entryConfirmation.sizingMultiplier * learningMultiplier;
     const sizingContributors = {
       strategy: winner.strategyName,
       strategyEntryMultiplier: winner.entryConfirmation.sizingMultiplier,
       sameDirectionMultiplier: rawSizingMultiplier,
       regimeMultiplier: regimePositionMultiplier,
+      learningMultiplier,
+      learnedSizing,
       combinedMultiplier: sizingMultiplier,
     };
 
@@ -2905,6 +2949,7 @@ class StrategyOrchestrator {
       exitContract,
       sizingMultiplier,
       sizingContributors,
+      learningSnapshot: winner.learningSnapshot,
       entryConfirmation: winner.entryConfirmation,
       confluence: {
         count: confluenceCount,
