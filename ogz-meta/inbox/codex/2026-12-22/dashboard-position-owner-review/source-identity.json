@@ -1,0 +1,18 @@
+{
+  "base": "e11ab451516ca3540d46b6ca9acd23d74b7fc59f",
+  "candidate": "881174048caa0600e24bfcf5820d550a7c305e78",
+  "candidateStateManager": {
+    "gitBlob": "2a69c7a50cab3716213227418697f4eae0a234ad",
+    "sha256": "7d166f6f529094e40a75c6165f96cf500752c3d623ea9a5268613cf15b5b86d6"
+  },
+  "baseStateManagerSha256": "56669e573ea552b05bb807f5d8e38fae80fa772a1c7f9a57078e138e266f1c51",
+  "panel": {
+    "gitBlob": "faa53649319e123f86528cc4b515bce94bdf3e70",
+    "sha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef"
+  },
+  "fixtureSha256": "28bb863e6f253abf20ec3635aab48837d4d085aaddda6d6bd4ef052b6a5ff253",
+  "pinSha256": "2ad265d732fff257d2426fc77df9c00c8e1cfe3490454b6044ea77b501fd8ce9",
+  "minimalEditsCount": 59,
+  "minimalReplacementContentBytes": 5943,
+  "manifestFiles": 787
+}

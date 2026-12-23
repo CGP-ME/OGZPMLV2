@@ -1,0 +1,49 @@
+{
+  "recordedAtUtc": "2026-12-23T00:08:22.022185+00:00",
+  "start": {
+    "base": "e11ab451516ca3540d46b6ca9acd23d74b7fc59f",
+    "candidate": "881174048caa0600e24bfcf5820d550a7c305e78",
+    "branch": "codex/archive-legacy-env",
+    "head": "3e8a257e2297c1d2e167d42148151bded063c408",
+    "dirtyHashes": {
+      "CHANGELOG.md": "b2b3a6019c650c7f0bd3d832f1aad25439f95c59683fc99be644156e2f3c66a7",
+      "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "core/OrderExecutor.js": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664",
+      "core/StateManager.js": "dd12a6bce09ec054c24a92044c0fc6e9c6da087832bf826cd951471cf1f92007",
+      "core/StrategyOrchestrator.js": "0f223ea6648d4da13fd0cb0044ba8bd9c2a7c295d264117b5ae16b2c192645e9",
+      "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": "1ebb811b28aadc1b2cd6675b39522541017dd38e6db3f9337a36abd6afec8a95",
+      "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    },
+    "indexEntriesSha256": "9522b848945b706f7e677e73405424a4d23fe4d4c92c539470e0bc434b858801"
+  },
+  "end": {
+    "branch": "codex/archive-legacy-env",
+    "head": "d9d0ce4c0a9b9d42eb48e718026705a9270b81ec",
+    "dirtyHashes": {
+      "CHANGELOG.md": "37e1acf7e858e731851582a2729460aea0b124f025c58e2a7799ed9158462b5d",
+      "config/settings.json": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "core/OrderExecutor.js": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664",
+      "core/StateManager.js": "dd12a6bce09ec054c24a92044c0fc6e9c6da087832bf826cd951471cf1f92007",
+      "core/StrategyOrchestrator.js": "0f223ea6648d4da13fd0cb0044ba8bd9c2a7c295d264117b5ae16b2c192645e9",
+      "foundation/ConfigLoader.js": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md": "a79b3f1362a8e4d7efcebd60fb329301b9cbe8bc05f63abf4070e1673256c82a",
+      "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    },
+    "indexEntriesSha256": "0eeb1e30bd96ab483fa4b70b39054c83e32a16634a52057cbb6e2c3f61249c79"
+  },
+  "changedCapturedPaths": [
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md"
+  ],
+  "reviewerWrites": "Only assigned dashboard-position-owner-review inbox; no source/index/runtime mutations.",
+  "indexUnchanged": false
+}

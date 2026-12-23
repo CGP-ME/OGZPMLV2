@@ -1,0 +1,110 @@
+{
+  "comparisons": [
+    {
+      "stage": "empty",
+      "baseOwners": {},
+      "candidateOwners": {},
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "new_positions_unpriced",
+      "baseOwners": {
+        "canonical-long": null,
+        "conflicting-short": "older-alias"
+      },
+      "candidateOwners": {
+        "canonical-long": "EMASMACrossover",
+        "conflicting-short": "OpeningRangeBreakout"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "new_positions_priced",
+      "baseOwners": {
+        "canonical-long": null,
+        "conflicting-short": "older-alias"
+      },
+      "candidateOwners": {
+        "canonical-long": "EMASMACrossover",
+        "conflicting-short": "OpeningRangeBreakout"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "save_load_and_new_dashboard",
+      "baseOwners": {
+        "canonical-long": null,
+        "conflicting-short": "older-alias"
+      },
+      "candidateOwners": {
+        "canonical-long": "EMASMACrossover",
+        "conflicting-short": "OpeningRangeBreakout"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "partial_fill_retains_owner",
+      "baseOwners": {
+        "canonical-long": null,
+        "conflicting-short": "older-alias"
+      },
+      "candidateOwners": {
+        "canonical-long": "EMASMACrossover",
+        "conflicting-short": "OpeningRangeBreakout"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "full_close_removes_owner_row",
+      "baseOwners": {
+        "conflicting-short": "older-alias"
+      },
+      "candidateOwners": {
+        "conflicting-short": "OpeningRangeBreakout"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "all_closed",
+      "baseOwners": {},
+      "candidateOwners": {},
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    },
+    {
+      "stage": "legacy_restore_aliases_and_unknown",
+      "baseOwners": {
+        "legacy-strategy": "legacy-strategy-owner",
+        "legacy-source": "legacy-source-owner",
+        "legacy-unknown": null,
+        "legacy-empty": "empty-canonical-fallback",
+        "legacy-conflict": "retained-alias"
+      },
+      "candidateOwners": {
+        "legacy-strategy": "legacy-strategy-owner",
+        "legacy-source": "legacy-source-owner",
+        "legacy-unknown": null,
+        "legacy-empty": "empty-canonical-fallback",
+        "legacy-conflict": "retained-canonical-owner"
+      },
+      "allOtherComparedPositionFieldsEqual": true,
+      "baseAndCandidatePanelStateMatchPacket": true,
+      "strategyLabelRendered": false
+    }
+  ],
+  "baseAndCandidateSourceFilesVerified": 787,
+  "productionConsumerEvidence": "StateManager producer/persistence/broadcast; real OpenPositions state_update handler and template via DOM double; no broker/relay server/browser runtime"
+}

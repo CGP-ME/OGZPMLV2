@@ -1,0 +1,7 @@
+{
+  "base": "e11ab451516ca3540d46b6ca9acd23d74b7fc59f",
+  "candidate": "881174048caa0600e24bfcf5820d550a7c305e78",
+  "paths": [
+    "core/StateManager.js"
+  ]
+}

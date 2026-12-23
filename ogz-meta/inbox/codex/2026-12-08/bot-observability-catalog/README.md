@@ -926,3 +926,9 @@ separate from proving these mechanisms.
 - **Path:** IndicatorEngine / RegimeDetector -> TradingLoop captured projection -> retained MarketRegime registration -> orchestrator confirmation/selection/exit contract. ConfigLoader's existing enable switch remains the owner of participation.
 - **Evidence:** [Before/after producer-consumer execution](../../2026-12-22/market-regime-contract/README.md) and [independent exact-source review](../../2026-12-22/market-regime-review/README.md) establish directional mapping, contrasting regimes and disabled normal routing.
 - **Limits:** All seven operator profiles still disable MarketRegime. No natural enabled decision, fill, calibration or browser proof is claimed; activation remains separate. Unavailable/opposing confirmation receipts retain existing policy, not invented confirmations.
+
+### December 23 — Canonical position owner in dashboard data (OBS-008, OBS-013)
+
+- **Question/path:** Which strategy owns an active position? OrderExecutor entryStrategy -> persisted StateManager trade -> scoped position projection -> WebSocket position packet -> OpenPositions handler/state.
+- **Evidence:** [Executed entry/journal/reload/payload/consumer repair](../../2026-12-22/dashboard-position-owner/README.md) and [independent partial/full-exit review](../../2026-12-22/dashboard-position-owner-review/README.md). The canonical owner wins over stale aliases; supported legacy values remain and unknown stays null. Natural pre-repair BTC packets lost the saved RSI owner, joined privately by position identity.
+- **Limits:** source/isolated evidence plus natural before-repair transport; post-activation observation remains separate. The current row template does not display a strategy label, although panel data retains the field. No browser-visible ownership or whole Stop 3 acceptance is claimed.

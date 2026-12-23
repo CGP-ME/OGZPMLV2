@@ -1,0 +1,84 @@
+{
+  "dateUtc": "2026-12-23",
+  "source": {
+    "base": "e11ab451516ca3540d46b6ca9acd23d74b7fc59f",
+    "candidate": "881174048caa0600e24bfcf5820d550a7c305e78",
+    "candidateStateManager": {
+      "gitBlob": "2a69c7a50cab3716213227418697f4eae0a234ad",
+      "sha256": "7d166f6f529094e40a75c6165f96cf500752c3d623ea9a5268613cf15b5b86d6"
+    },
+    "baseStateManagerSha256": "56669e573ea552b05bb807f5d8e38fae80fa772a1c7f9a57078e138e266f1c51",
+    "panel": {
+      "gitBlob": "faa53649319e123f86528cc4b515bce94bdf3e70",
+      "sha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef"
+    },
+    "fixtureSha256": "28bb863e6f253abf20ec3635aab48837d4d085aaddda6d6bd4ef052b6a5ff253",
+    "pinSha256": "2ad265d732fff257d2426fc77df9c00c8e1cfe3490454b6044ea77b501fd8ce9",
+    "minimalEditsCount": 59,
+    "minimalReplacementContentBytes": 5943,
+    "manifestFiles": 787
+  },
+  "whyKept": "Independent pinned strategy-owner dashboard delivery review: causal producer/consumer/persistence contrasts, exact commands and results; no runtime or visible UI deployment claim.",
+  "files": {
+    "README.md": {
+      "sha256": "9741a4fd53a3ea1ba4a4ed4f6535b090c0ec828606dc9005d2ab683fcb95c15f",
+      "bytes": 10078
+    },
+    "base-attempt01.command.json": {
+      "sha256": "a7414585557021b16b7f266b362cdc3ae3ea0d0255d38e2e6032b4e41fa6f747",
+      "bytes": 647
+    },
+    "base-attempt01.log": {
+      "sha256": "2b4f6d4ccd090144c7f5f7421dff7615fa7cb1b4539996499576003aa4679664",
+      "bytes": 10969
+    },
+    "base-result.json": {
+      "sha256": "b014e2195e5a179973b8339d80ac5bb6a3bf5778c99a4bcbb37fa90f20dc8081",
+      "bytes": 11810
+    },
+    "candidate-attempt01.command.json": {
+      "sha256": "bd8d3e1cc7fb90036e22a297f0cb620634a5803a84811409e0d37e54a690a98a",
+      "bytes": 652
+    },
+    "candidate-attempt01.log": {
+      "sha256": "47cda438a07369f90afb47e0a0cc0422bb7195af8aff1b9df3a6c5d556534b2f",
+      "bytes": 11295
+    },
+    "candidate-result.json": {
+      "sha256": "67c6632c8d9e97d5f2909ef717f373deee5353fe3b62de4aa1191807f9c912f5",
+      "bytes": 12136
+    },
+    "candidate.patch": {
+      "sha256": "03cf1160b657c1458e35bfd794f9f58b3fa7257a12e94e92e0f22b7228ddf771",
+      "bytes": 604
+    },
+    "comparison.json": {
+      "sha256": "1df6ecb3a72bb814b07292985f05deccf877ba10568fdfee609f0081d7390c2b",
+      "bytes": 3573
+    },
+    "fixtures/owner-flow.cjs": {
+      "sha256": "28bb863e6f253abf20ec3635aab48837d4d085aaddda6d6bd4ef052b6a5ff253",
+      "bytes": 15064
+    },
+    "fixtures/source-pin.json": {
+      "sha256": "2ad265d732fff257d2426fc77df9c00c8e1cfe3490454b6044ea77b501fd8ce9",
+      "bytes": 168940
+    },
+    "prepare-source-pin.py": {
+      "sha256": "b2daa07a95e905e59658f6a4485741953506016562b58b8d5c25c988495450d6",
+      "bytes": 3953
+    },
+    "preservation.json": {
+      "sha256": "160f7f971e31706fa0b43604ea89e426058b0ae2e5bd387ae5ec7fb03bc96045",
+      "bytes": 3524
+    },
+    "review-start-identity.json": {
+      "sha256": "d2cbe2d4fa472f6930cd2c41cd92084ec07b7f5c476a44aa67c52634b0125d8b",
+      "bytes": 1608
+    },
+    "source-identity.json": {
+      "sha256": "abe1d0ec8a68e5f40b1bff8df09445ec257a1cbe5ffabe95d695b7286e391969",
+      "bytes": 807
+    }
+  }
+}

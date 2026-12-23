@@ -1,3 +1,11 @@
+## 2026-12-23 — Preserve the canonical strategy owner in active-position delivery
+
+- **Problem:** real paper dashboard messages lost an active BTC position's saved RSI owner because StateManager's position projection read only legacy strategy/source aliases. The position subsequently closed naturally; its completed record preserved RSI.
+- **Repair:** the projection now reads entryStrategy first, retaining existing legacy representations and null for unknown ownership. No strategy, size, price, exit, configuration or account decision changes.
+- **Executed verification:** [Pinned base/candidate and qualified-working evidence](ogz-meta/inbox/codex/2026-12-22/dashboard-position-owner/README.md) executes real long/short OrderExecutor entry, entry journal, StateManager save/reload/broadcast and actual OpenPositions handlers. Stored/journal owners agree with the corrected packet/panel data; conflicting aliases, legacy-only and unknown cases are explicit. The initial fixture's JSON-serialization comparison error and correction are retained.
+- **Independent review:** [Clean Astra review](ogz-meta/inbox/codex/2026-12-22/dashboard-position-owner-review/README.md) independently executes 16 snapshots on 787 pinned sources including partial/full exits and reconnection. Review is under Trey's unpaid-Mercury exception; no paid call, forced trade or new Jest test.
+- **Limits/status:** the existing position-row template does not render its strategy field. This is a corrected data producer, not a visible label or real-browser claim. Natural before-state joins are retained privately with sanitized summaries; source delivery precedes separately authorized activation. All unrelated inherited edits are preserved. No new provisional numerical control; Stop 3 remains open.
+
 ## 2026-12-23 — Repair MarketRegime consumption of actual directional labels
 
 - **Problem:** The strategy registration did not recognize `trending_up`/`trending_down` from the active RegimeDetector or `up`/`down` from IndicatorEngine. Its existing optional strategy therefore discarded current directional evidence when enabled.

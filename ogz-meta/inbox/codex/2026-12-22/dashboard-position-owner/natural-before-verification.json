@@ -1,0 +1,24 @@
+{
+  "rawEvidenceSha256": "6fb8dd4ca5d46a0cc98549bf48df3b9f4d0bd5a35d5e6ce67e135ad32e170b42",
+  "stateSha256": "a2a0bb68cd0715eabe02340279e1d2b006e9ef47535403393dbda98f432e755b",
+  "checks": [
+    {
+      "receivedAt": "2026-12-22T23:48:21.338Z",
+      "symbol": "BTC-USD",
+      "payloadOwner": null,
+      "recordedOwner": "RSI",
+      "joinedTo": "active_position"
+    },
+    {
+      "receivedAt": "2026-12-22T23:48:39.230Z",
+      "symbol": "BTC-USD",
+      "payloadOwner": null,
+      "recordedOwner": "RSI",
+      "joinedTo": "active_position"
+    }
+  ],
+  "limits": [
+    "Read-only live packet joined by actual trade ID to saved private position/closed record; public summary excludes IDs.",
+    "No new trade or configuration mutation."
+  ]
+}

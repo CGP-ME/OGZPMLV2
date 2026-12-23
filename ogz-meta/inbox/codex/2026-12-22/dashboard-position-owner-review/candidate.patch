@@ -1,0 +1,13 @@
+diff --git a/core/StateManager.js b/core/StateManager.js
+index 7cf6b3ee..2a69c7a5 100644
+--- a/core/StateManager.js
++++ b/core/StateManager.js
+@@ -5064,7 +5064,7 @@ class StateManager {
+         currentPrice,
+         unrealizedPnL,
+         openedAt: trade.entryTime || trade.timestamp || null,
+-        strategy: trade.strategy || trade.source || null,
++        strategy: trade.entryStrategy || trade.strategy || trade.source || null,
+         reason: trade.reason || null,
+         tradeRevision: trade.tradeRevision,
+         operatorStop: trade.operatorStop ? clonePlain(trade.operatorStop) : null,

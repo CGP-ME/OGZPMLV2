@@ -5064,7 +5064,7 @@ class StateManager {
         currentPrice,
         unrealizedPnL,
         openedAt: trade.entryTime || trade.timestamp || null,
-        strategy: trade.strategy || trade.source || null,
+        strategy: trade.entryStrategy || trade.strategy || trade.source || null,
         reason: trade.reason || null,
         tradeRevision: trade.tradeRevision,
         operatorStop: trade.operatorStop ? clonePlain(trade.operatorStop) : null,
