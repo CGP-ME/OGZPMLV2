@@ -1,0 +1,123 @@
+{
+  "startedAt": "2026-12-23T01:11:37.366Z",
+  "durationMs": 240000,
+  "sessionAuthentication": true,
+  "messageCounts": {
+    "auth_success": 1,
+    "state_update": 9,
+    "broker_status": 153,
+    "depth_update": 2892,
+    "settings_result": 16,
+    "price": 2008,
+    "ticker_price": 503,
+    "trace_event": 12851,
+    "market_internals": 695,
+    "cvd_update": 204,
+    "divergence": 30,
+    "pattern_analysis": 6,
+    "narrator_event": 8,
+    "signal_analysis": 6,
+    "bot_thinking": 12,
+    "golden_setup_state": 6,
+    "journal_snapshot": 7,
+    "bot_state": 4
+  },
+  "traceEventCounts": {
+    "CANDLE_HISTORY_APPLIED": 14,
+    "NATIVE_HISTORY_RESTORE": 7,
+    "CANDLE_ACCEPTED": 3248,
+    "BOOT_REST_HYDRATION_CANDLE": 3056,
+    "LAST_PRICE_INFLUENCE": 1512,
+    "CANDLE_INGRESS": 1505,
+    "CANDLE_NORMALIZED": 1505,
+    "CANDLE_PROCESSOR_RECEIVED": 1505,
+    "CANDLE_OBSERVATION_ONLY": 430,
+    "NATIVE_HISTORY_SAVE": 2,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 6,
+    "ANALYSIS_START": 6,
+    "STRATEGY_HISTORY": 6,
+    "STRATEGY_DECISION": 6,
+    "DECISION_SKIP": 6,
+    "DECISION_AUTOPSY": 21,
+    "EXIT_ONLY_START": 15
+  },
+  "rawTraceSelection": [
+    "LAST_PRICE_INFLUENCE",
+    "LAST_PRICE_REJECTED",
+    "LAST_PRICE_RESTORE_REJECTED",
+    "NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED",
+    "NATIVE_FEED_SYMBOL_ALARM",
+    "NATIVE_FEED_SYMBOL_HALT",
+    "NATIVE_FEED_RECOVERED",
+    "ORDER_PLAN"
+  ],
+  "unavailableSettingsResponses": [],
+  "settingsVerified": true,
+  "settingsMismatches": [],
+  "observedControls": {
+    "positionSizing.maxTotalExposure": {
+      "value": 0.25,
+      "label": "Maximum aggregate entry exposure",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "account fraction"
+    },
+    "positionSizing.confidenceSizing.minMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size minimum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.maxMultiplier": {
+      "value": 2.5,
+      "label": "Confidence size maximum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.baseMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size multiplier at pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.confidencePivot": {
+      "value": 0.5,
+      "label": "Confidence size pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "confidence fraction"
+    },
+    "positionSizing.confidenceSizing.multiplierSlope": {
+      "value": 4,
+      "label": "Confidence size slope",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    }
+  },
+  "settingsFingerprints": [
+    {
+      "fingerprint": "4198599a6c273659ea934b1b507a019c7ac7e61d093e19e5d5beaa216b243acb",
+      "role": "bot",
+      "settings": 27,
+      "internals": 17,
+      "settingsHash": "1f7e20bdca95552951e61594dda4a9e163bb89f3a561d503760e262ec6da7cab",
+      "internalsHash": "2ea9c6b73262bf6c190c0754628ee36410054d9585eafcbd82b1e3d1de9913b5"
+    }
+  ],
+  "naturalAnalysisCount": 6,
+  "connectionErrors": [],
+  "completedObservationWindow": true,
+  "completedAt": "2026-12-23T01:15:37.378Z",
+  "rawBytes": 2275111
+}

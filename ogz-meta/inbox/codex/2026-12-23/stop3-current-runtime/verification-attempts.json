@@ -1,0 +1,1 @@
+{"firstAttempt":"Python JSON numeric serialization did not match JavaScript for internals; settings matched. Replaced only receipt-side canonical serialization with builtin-only Node JSON/crypto, no production import or source change."}

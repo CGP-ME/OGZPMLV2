@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "ed36aad3632a293932d3e20b154afa51e67c8766",
+  "sourceCount": 679,
+  "allBeforeAfterObservedMatch": true,
+  "changedSincePreviousActivation": [
+    {
+      "path": "config/internals.json",
+      "previouslyActivatedSha256": "07298e42eca88f463ba81459919dfd34135aae67bfd86c4540c7568eed06925c",
+      "activatedSha256": "ee2cdefd6c89132679ce1d721464300a40bf55914436509552c5b40adb24c7ff"
+    },
+    {
+      "path": "config/settings.json",
+      "previouslyActivatedSha256": "ab36130be536543100fd4cdf1fe65ac73d36f543d900c142cd805323046137f5",
+      "activatedSha256": "7b588e00c435e5bc70d7664ca900192b548130413b4a2d3b0334f44138059dfc"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "previouslyActivatedSha256": "fe98383b2f22c40899f1386d85d3b420c21d9711148de16259666cc856433664",
+      "activatedSha256": "0bf2e1f41a05562d583ddfae930c6ce1f395450afaea077e28a17b4cddef3177"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "previouslyActivatedSha256": "0f223ea6648d4da13fd0cb0044ba8bd9c2a7c295d264117b5ae16b2c192645e9",
+      "activatedSha256": "79c6efb15bc95ede8d0ff91b759f69190739c1c97f877a404f831799fa840640"
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "previouslyActivatedSha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "activatedSha256": "472e959195e1fc4d88238782e8f579e36c9500e825e28c53201930a2eb9c9490"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "previouslyActivatedSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+      "activatedSha256": "2dd3bac04260db5cc1f3859ec964a06b9d5f8e63e06e39dd14da078192e29832"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "previouslyActivatedSha256": "c8343747b7f253bcc9ec051ed9265b0db850070ecb6372862aaacba104b0c52c",
+      "activatedSha256": "c2b7f624821d553201fc5157820ff05936e03a9e64f19b5b66f7e7e071a3aa93"
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "previouslyActivatedSha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "activatedSha256": "a11a8ce496a9464d5bb41e0d116ece501b4481e1c503139faa0618a8cf990480"
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "previouslyActivatedSha256": "7f298a42896e0093f5a616fd339efbf1657605570e415f9a09884c62c944f1ef",
+      "activatedSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "previouslyActivatedSha256": "469aa06d0816b185ab56ecd301ca1a6149f931bfb9d71d51515736fb8bae5429",
+      "activatedSha256": "876ff89af9ab297fa5389fde74ff7275a205ce90ed05416e388cd8e0c08cd6e3"
+    }
+  ],
+  "inheritedWorkingDifferencesFromCommit": [
+    {
+      "path": "config/settings.json",
+      "committedSha256": "c9df48b945e7e5982f233410fd037543f62ece339dd6a46d564f9a46acc16c07",
+      "activatedSha256": "7b588e00c435e5bc70d7664ca900192b548130413b4a2d3b0334f44138059dfc"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "committedSha256": "0bff6aeb75d84967ab2a1d370beafe42167aca7b7054919b5a6af5ab4d8d896b",
+      "activatedSha256": "0bf2e1f41a05562d583ddfae930c6ce1f395450afaea077e28a17b4cddef3177"
+    },
+    {
+      "path": "core/StateManager.js",
+      "committedSha256": "7d166f6f529094e40a75c6165f96cf500752c3d623ea9a5268613cf15b5b86d6",
+      "activatedSha256": "dd12a6bce09ec054c24a92044c0fc6e9c6da087832bf826cd951471cf1f92007"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "committedSha256": "1d6fd38678f95dabd4e745d9c3e086ab11a6d5bbaae5b1a0e66f9974cb8b6e65",
+      "activatedSha256": "c2b7f624821d553201fc5157820ff05936e03a9e64f19b5b66f7e7e071a3aa93"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "committedSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "activatedSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "committedSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "activatedSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "committedSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "activatedSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "committedSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "activatedSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "committedSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "activatedSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "verifiedAt": "2026-12-23T01:16:16.494413+00:00",
+  "sourceCommit": "ed36aad3632a293932d3e20b154afa51e67c8766",
+  "allFourProcessesRestartedOnce": true,
+  "noFurtherRestartDuringObservation": true,
+  "sourceFilesUnchangedDuringObservation": 679,
+  "configAndCredentialFilesUnchangedDuringActivation": true,
+  "authenticatedBotConfigurationMatchesBothCanonicalFiles": true,
+  "configurationReceipts": [
+    {
+      "fingerprint": "4198599a6c273659ea934b1b507a019c7ac7e61d093e19e5d5beaa216b243acb",
+      "role": "bot",
+      "settings": 27,
+      "internals": 17,
+      "settingsHash": "1f7e20bdca95552951e61594dda4a9e163bb89f3a561d503760e262ec6da7cab",
+      "internalsHash": "2ea9c6b73262bf6c190c0754628ee36410054d9585eafcbd82b1e3d1de9913b5"
+    }
+  ],
+  "controls": {
+    "positionSizing.maxTotalExposure": {
+      "value": 0.25,
+      "label": "Maximum aggregate entry exposure",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "account fraction"
+    },
+    "positionSizing.confidenceSizing.minMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size minimum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.maxMultiplier": {
+      "value": 2.5,
+      "label": "Confidence size maximum multiplier",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.baseMultiplier": {
+      "value": 0.5,
+      "label": "Confidence size multiplier at pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    },
+    "positionSizing.confidenceSizing.confidencePivot": {
+      "value": 0.5,
+      "label": "Confidence size pivot",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "confidence fraction"
+    },
+    "positionSizing.confidenceSizing.multiplierSlope": {
+      "value": 4,
+      "label": "Confidence size slope",
+      "editable": true,
+      "source": "config:settings.json:positionSizing",
+      "effect": "next_entry_size_calculation",
+      "unit": "multiplier"
+    }
+  },
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "status": "preserved",
+      "verifiedFields": 16,
+      "remainingQuantityBefore": 0.006672374030523769,
+      "remainingQuantityAfter": 0.006672374030523769
+    }
+  ],
+  "priorClosedRecordsPreserved": 2280,
+  "newClosedRecords": 0,
+  "symbolHaltCountBefore": 0,
+  "symbolHaltCountAfter": 0,
+  "admittedNativeMarks": 1505,
+  "timeframeObservations": {
+    "15m": 216,
+    "1m": 216,
+    "5m": 216,
+    "30m": 216,
+    "1h": 216,
+    "4h": 216,
+    "1d": 216
+  },
+  "equityFramesChecked": 9,
+  "unavailableEquityFrames": 0,
+  "ownerFramesCompared": 9,
+  "naturalSignalMessages": 6,
+  "naturalOrderPlans": 0,
+  "postRestartMessageCounts": {
+    "state_update": 9,
+    "price": 2008,
+    "trace_event": 1512,
+    "signal_analysis": 6,
+    "bot_thinking": 12
+  },
+  "capturedTraceCounts": {
+    "LAST_PRICE_INFLUENCE": 1512
+  },
+  "rawObservationBytes": 2275111,
+  "rawObservationSha256": "a49801480b9b3fd57b01a1ea0fe90103cba7cfb48ff0adceba2c62b488e6ca00",
+  "limits": [
+    "Authenticated bot settings receipt is direct runtime evidence; other roles have source, launch-environment and fresh-process evidence, not exported in-memory snapshots.",
+    "No forced trade, broker outage or malformed input was injected into production.",
+    "No browser rendering or settings Save was exercised in this observation.",
+    "The nine isolated cache contrasts remain separate from naturally occurring startup history.",
+    "Known inherited working differences remain qualified by the source manifest."
+  ]
+}

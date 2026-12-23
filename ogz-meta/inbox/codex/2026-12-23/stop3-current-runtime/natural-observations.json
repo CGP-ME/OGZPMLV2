@@ -1,0 +1,231 @@
+{
+  "note": "Read-only natural paper window; account identifiers omitted. Filled history does not prove all strategy lookbacks. Rejection is not entry.",
+  "analysis": [
+    {
+      "receivedAt": "2026-12-23T01:12:00.471Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: MADynamicSR 1m sell by atr_pre_entry_filter: ATR 0.141% below 0.4%",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.141% below 0.4%"
+      ],
+      "filtered": [
+        {
+          "name": "MADynamicSR",
+          "direction": "sell",
+          "confidence": 0.6941729679434734,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.141% below 0.4%",
+          "entryConfirmation": {
+            "owner": "MADynamicSR",
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        },
+        {
+          "name": "EMASMACrossover",
+          "direction": "sell",
+          "confidence": 0.9,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.141% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T01:13:00.805Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.145% below 0.4%"
+      ],
+      "filtered": [
+        {
+          "name": "EMASMACrossover",
+          "direction": "sell",
+          "confidence": 0.9,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.145% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T01:14:01.763Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: OpeningRangeBreakout 1m buy by atr_pre_entry_filter: ATR 0.140% below 0.4%",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.140% below 0.4%"
+      ],
+      "filtered": [
+        {
+          "name": "OpeningRangeBreakout",
+          "direction": "buy",
+          "confidence": 0.5,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.140% below 0.4%",
+          "entryConfirmation": {
+            "owner": "OpeningRangeBreakout",
+            "confirmedCount": 1,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        },
+        {
+          "name": "EMASMACrossover",
+          "direction": "sell",
+          "confidence": 0.9,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.140% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T01:15:00.485Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.134% below 0.4%"
+      ],
+      "filtered": [
+        {
+          "name": "EMASMACrossover",
+          "direction": "sell",
+          "confidence": 0.9,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.134% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true
+          }
+        }
+      ]
+    },
+    {
+      "receivedAt": "2026-12-23T01:15:00.582Z",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "direction": "buy",
+      "reasons": [
+        "Winner: EMASMACrossover 5m (84%) \u2014 EMA/SMA Alignment buy (no fresh crosses) + Fib 50.0% (near level)",
+        "Selection: ranking_score; ranking score 0.8399713114754097; 1 strategy-owned higher-timeframe confirmations",
+        "Confluence: 3 strategies agree on BUY",
+        "Sizing: 2x base position",
+        "  Supporting: TimeSeriesMomentum: return(100)=4.41% momentum buy versus SMA200",
+        "  Supporting: RSI: RSI(5) mean reversion buy (29.9 < 35) above 200MA",
+        "  Opposing: CandlePattern says sell (70%)",
+        "  Opposing: MADynamicSR says sell (58%)"
+      ],
+      "filtered": []
+    },
+    {
+      "receivedAt": "2026-12-23T01:15:00.667Z",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "direction": "buy",
+      "reasons": [
+        "Winner: RSI 15m (80%) \u2014 RSI(5) mean reversion buy (25.1 < 35) above 200MA",
+        "Selection: ranking_score; ranking score 0.7976321323732241; 0 strategy-owned higher-timeframe confirmations",
+        "Confluence: 4 strategies agree on BUY",
+        "Sizing: 2.5x base position",
+        "  Supporting: EMASMACrossover: EMA/SMA Alignment buy (no fresh crosses)",
+        "  Supporting: TimeSeriesMomentum: return(100)=5.43% momentum buy versus SMA200",
+        "  Supporting: RSI2MeanReversion: RSI(2)=4.6 mean reversion buy versus SMA200"
+      ],
+      "filtered": []
+    }
+  ],
+  "nativeRestores": [
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 54,
+      "available": 303
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1952,
+      "available": 2201
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 314,
+      "available": 563
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    },
+    {
+      "brokerId": "kraken",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "source": "native_history_cache",
+      "status": "loaded",
+      "restored": 1,
+      "available": 250
+    }
+  ]
+}

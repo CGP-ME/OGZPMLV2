@@ -35,6 +35,12 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 23 — Loaded batch and natural explanation receipts (OBS-001, OBS-002, OBS-005, OBS-006, OBS-007, OBS-010, OBS-013, OBS-016, OBS-017, OBS-018)
+
+- **Operator questions:** Which reviewed code/configuration loaded, were saved positions preserved, and do current prices, equity, strategy ownership and rejection explanations agree with their owners?
+- **Actual paper evidence:** [Four-minute authenticated observation](../../2026-12-23/stop3-current-runtime/README.md) reconciles all four restarts/launch environments, 679 source hashes, both canonical config hashes, 16 position fields and 2,280 prior completed records. Nine equity/owner snapshots and all seven native frames agree. Six natural decisions preserve actual rejected candidates, confidence and ATR reasons; all six sizing controls are delivered as editable with their owner/value.
+- **Limits:** No natural new entry, browser Save/rendering or live short-REST scenario in this window. Other service snapshots are not exported bot-settings receipts. Bot stderr continuity was lost; historical messages are not claimed as current incidents. The source manifest explicitly qualifies inherited work. Isolated fills and cached-history contrasts retain their independent proof level; Stop 3 remains open.
+
 ### December 23 — Available native history reaches decision inputs (OBS-005, OBS-010, OBS-016)
 
 - **Operator question:** Did the next decision use the valid native history already available, or was it omitted from the working window?

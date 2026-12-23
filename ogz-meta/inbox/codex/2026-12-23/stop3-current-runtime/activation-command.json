@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-23T01:11:24.802971+00:00",
+  "completedAt": "2026-12-23T01:11:26.508633+00:00",
+  "sourceCommit": "ed36aad3632a293932d3e20b154afa51e67c8766",
+  "remoteCommit": "ed36aad3632a293932d3e20b154afa51e67c8766",
+  "exitCode": 0,
+  "stateBeforeSha256": "3b61e0d9ac6b5feeb6485684d0e2de4084cdc148aed93dc0f2529bb8373100ff",
+  "stdoutAndStderrSha256": "1cf5fd82f441fb71bca78245f69b88488c92e5d6326849d63242bcc920686557",
+  "sourceManifestSha256": "ff0f1dd2c053ab998890d27a8a75c7c863ce11a23b6df4edddff8e46ec0c2399",
+  "authorization": "Trey standing authorization for necessary reviewed paper restarts and environment reloads in this repair list"
+}
