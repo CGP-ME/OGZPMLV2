@@ -2666,10 +2666,7 @@ class StrategyOrchestrator {
         console.log(`[ORCH][FILTER_EMPTY] eval=${this.evalCount} rawCandidates=${rawStrategyResults.length} afterFilters=0 raw=${rawList}`);
       }
       const unavailableCount = unavailableStrategies.length;
-      const emptyReason = unavailableCount > 0
-        ? `${unavailableCount} strategy/service unavailable; remaining strategies returned null or conf=0`
-        : 'all returned null or conf=0';
-      console.log(`[ORCH] 0 strategies returned signals (${emptyReason})`);
+      console.log(`[ORCH] 0 candidates reached selection (${filteredResults.length} rejected before selection; ${unavailableCount} strategy/service unavailable; ${noSignalStrategies.length} without a signal)`);
       this._logNoSignalSummary(ctx, noSignalStrategies, thrownStrategies);
     }
 
@@ -2727,19 +2724,33 @@ class StrategyOrchestrator {
     const publicResults = results.map(publicResult);
     const publicFilteredResults = filteredResults.map(publicResult);
     const publicUnavailableStrategies = unavailableStrategies.map(item => ({ ...item }));
+    const filteredReasons = publicFilteredResults.map(result => {
+      const confirmation = result.rejectedBy === 'strategy_entry_confirmation' ? result.entryConfirmation : null;
+      const confirmationDetails = confirmation
+        ? `; confirmations ${confirmation.confirmedCount}/${confirmation.policy.minimumConfirmations} required, ${confirmation.unavailableCount} unavailable (${confirmation.checks.map(check => `${check.timeframe}: ${check.status}${check.reason ? ` - ${check.reason}` : ''}`).join(', ')})`
+        : '';
+      return `Rejected before selection: ${result.strategyName} ${result.timeframe} ${result.direction} by ${result.rejectedBy}: ${result.rejectReason}${confirmationDetails}`;
+    });
+    const unavailableReasons = publicUnavailableStrategies.map(item =>
+      `Strategy unavailable: ${item.strategyName}: ${item.reason}`);
 
     if (qualified.length === 0) {
       const reasons = results.length > 0
         ? [`No strategy above ${(this.minStrategyConfidence * 100).toFixed(0)}% ranking threshold (best: ${results[0]?.strategyName} confidence ${(boundedConfidenceFromRankingScore(results[0]?.rankingScore, `${results[0]?.strategyName}.bestRankingScore`) * 100).toFixed(0)}%)`]
-        : (publicUnavailableStrategies.length > 0
-          ? [`No executable strategy signals; unavailable strategies: ${publicUnavailableStrategies.map(item => `${item.strategyName}:${item.reason}`).join(', ')}`]
-          : ['No signals detected']);
+        : publicFilteredResults.length > 0
+          ? ['No candidates eligible for selection after entry filters']
+          : publicUnavailableStrategies.length > 0
+            ? ['No executable strategy signals']
+            : ['No signals detected'];
+      reasons.push(...filteredReasons, ...unavailableReasons);
       this.lastEvaluation = {
         action: 'HOLD',
         results: publicResults,
+        filteredResults: publicFilteredResults,
         qualified: [],
         historyReadiness,
         unavailableStrategies: publicUnavailableStrategies,
+        reasons,
       };
       return {
         action: 'HOLD',
@@ -2865,6 +2876,8 @@ class StrategyOrchestrator {
       `Selection: ${selectionBasis}; ranking score ${winner.rankingScore}; ${winner.entryConfirmation.confirmedCount} strategy-owned higher-timeframe confirmations${pendingTieBreaker ? '; potential-upside comparison pending' : ''}`,
       `Confluence: ${confluenceCount} strategies agree on ${winner.direction.toUpperCase()}`,
       `Sizing: ${sizingMultiplier}x base position`,
+      ...filteredReasons,
+      ...unavailableReasons,
     ];
 
     // Add supporting strategies

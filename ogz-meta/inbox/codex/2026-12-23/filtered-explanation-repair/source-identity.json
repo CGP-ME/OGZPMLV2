@@ -1,0 +1,36 @@
+{
+  "baseRef": "1b1424400f52c8b7eeef1b9dad0cee8bb1903073",
+  "sourceFiles": {
+    "core/StrategyOrchestrator.js": {
+      "baseSha256": "0f223ea6648d4da13fd0cb0044ba8bd9c2a7c295d264117b5ae16b2c192645e9",
+      "candidateSha256": "79c6efb15bc95ede8d0ff91b759f69190739c1c97f877a404f831799fa840640"
+    },
+    "core/TradingLoop.js": {
+      "baseSha256": "a5f97669a5aabfdfa253ea0ee4c5057a3ae53f41392828b81eb83060089ab7eb",
+      "candidateSha256": "2dd3bac04260db5cc1f3859ec964a06b9d5f8e63e06e39dd14da078192e29832"
+    },
+    "public/js/panels/confidence-heatbar.js": {
+      "baseSha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "candidateSha256": "a11a8ce496a9464d5bb41e0d116ece501b4481e1c503139faa0618a8cf990480"
+    }
+  },
+  "baselineCommand": "family-before-attempt08.command.json",
+  "candidateCommand": "family-after-attempt02.command.json",
+  "fixtureHashes": {
+    "fixtures/regression-before.cjs": "1c78fe2dd4957488552c5d6a132ac34d658d59a68d21b3901863754f12f0d0b0",
+    "fixtures/reproduce.cjs": "599a4e81a48169bb32c17de4979e289f5232807713781404a2ee6f9bbab128a3",
+    "fixtures/source-before.json": "afc43080ca3c10871d0a3998b87c6d95a5f7d4d8078883d597e9d128ec3f6b8e",
+    "fixtures/family.cjs": "c72c65472679aca93a552ad90e08ea001f4258730935da7fd940863402eb1ea7",
+    "fixtures/frontend.cjs": "69a3788f8cc371973667135b07a70ef3bf27ff6e323059d8f05e7c0f78f7a24c"
+  },
+  "patchSha256": "06d8596df82fc50ffeaa4f685ab9ae88b9ae293dfbd29e91509edf5f03c1e197",
+  "commonJsFilesHashed": 54,
+  "browserFilesHashed": 3,
+  "sourceHashDifferences": [
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "public/js/panels/confidence-heatbar.js"
+  ],
+  "reviewBase": "bd20c4cee5c804397fdbf51b6e28fb481b744dfd",
+  "reviewBaseOwnedPathsMatchOriginalBaseline": true
+}

@@ -1,3 +1,9 @@
+## 2026-12-23 — Preserve actual candidate rejection explanations
+
+- **Problem/repair:** Real strategy candidates rejected by ATR, their own confidence contract or required higher-timeframe confirmation were presented as no signal or 0% confidence. Carry the existing producer's rejection through orchestration, TradingLoop, autopsy and the confidence heatbar; retain rejected siblings beside a winner and name direction-filter blocks correctly. Remove the obsolete broadcast helper. No selection/sizing/exit rule or number changes.
+- **Verification:** [Delivery and compact evidence](ogz-meta/inbox/codex/2026-12-23/filtered-explanation-repair/DELIVERY.md): 17 author before/after cases; independent 13-case base/candidate execution, 26 persisted autopsies and 80 comparisons on 856 pinned source files. Decisions and handoffs agree. No new Jest tests. Fixture setup failures and the unchanged LiveReport classification gap are retained explicitly.
+- **Review/limits:** [Independent Astra](ogz-meta/inbox/codex/2026-12-23/filtered-explanation-review/README.md) found no candidate-introduced blocker under Trey's Mercury exception. Service-only absence remains in the thinking message, while the heatbar roster lists strategies; winner means selection, not fill. Actual paper activation/natural rejection and browser rendering are pending. Catalog updated; unrelated dirty work preserved.
+
 ## 2026-12-23 — Display strategy ownership on each active-position row
 
 - **Problem/repair:** Correct strategy-owner data was already delivered and retained in the panel but omitted by its template. The existing position row now displays Strategy with that owner, or explicit Unavailable. Assignment uses textContent; no order, accounting, setting or strategy rule changes.

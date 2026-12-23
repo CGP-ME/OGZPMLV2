@@ -58,6 +58,11 @@
                     name: String(name),
                     confidence: normConf(s.confidence),
                     direction: directionOf(s),
+                    rejected: s.rejected === true || Boolean(s.rejectedBy),
+                    rejectedBy: s.rejectedBy || null,
+                    rejectReason: s.rejectReason || null,
+                    status: s.status || null,
+                    reason: s.reason || null,
                 };
             })
             .filter(Boolean);
@@ -264,11 +269,14 @@
             const seg = document.createElement('div');
             const isWinner = winnerName && s.id === winnerName;
             const isOpposing = leaderDir && s.direction && s.direction !== leaderDir;
+            const status = s.rejected ? 'REJECTED' : s.status === 'unavailable' ? 'UNAVAILABLE' : null;
             seg.className = 'hb-segment'
                 + (isWinner ? ' hb-winner' : '')
                 + (isOpposing ? ' hb-opposing' : '');
             seg.style.flexGrow = String(0.6 + s.confidence * 2.2);
-            seg.title = `${s.name} · ${(s.confidence * 100).toFixed(0)}%${s.direction ? ' ' + s.direction.toUpperCase() : ''}`;
+            seg.title = (s.status === 'unavailable' && !s.rejected ? s.name
+                : `${s.name} · ${(s.confidence * 100).toFixed(0)}%${s.direction ? ' ' + s.direction.toUpperCase() : ''}`)
+                + (status ? ` · ${status}: ${s.rejectedBy ? s.rejectedBy + ': ' : ''}${s.rejectReason || s.reason || ''}` : '');
 
             const fill = document.createElement('div');
             fill.className = 'hb-fill';
@@ -282,7 +290,8 @@
 
             const conf = document.createElement('span');
             conf.className = 'hb-conf';
-            conf.textContent = `${(s.confidence * 100).toFixed(0)}%`;
+            conf.textContent = s.status === 'unavailable' && !s.rejected ? status
+                : `${(s.confidence * 100).toFixed(0)}%${status ? ' · ' + status : ''}`;
             seg.appendChild(conf);
 
             frag.appendChild(seg);
@@ -334,10 +343,11 @@
                 socket.registerHandler('signal_analysis', (d) => {
                     try {
                         if (!d) return;
-                        const signals = d.signal && Array.isArray(d.signal.signals) ? d.signal.signals : null;
-                        if (!signals || signals.length === 0) return;
+                        if (!d.signal) return;
+                        const signals = [...(d.signal.signals || []), ...(d.signal.filteredResults || []),
+                            ...(d.signal.unavailableStrategies || []).filter(item =>
+                                !(d.signal.filteredResults || []).some(result => result.name === item.strategyName))];
                         const stack = normalizeStack(signals);
-                        if (stack.length === 0) return;
                         const winner = (d.modules && d.modules.orchestrator && d.modules.orchestrator.winner)
                             || (d.signal && d.signal.winner)
                             || null;

@@ -35,6 +35,13 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 23 — Actual reasons for candidate rejection (OBS-006, OBS-007, OBS-013)
+
+- **Operator question:** Did no strategy produce a signal, or was an actual candidate rejected before entry, and by which existing rule?
+- **Path/surfaces:** StrategyOrchestrator filteredResults/unavailability -> TradingLoop signal_analysis/bot_thinking and persisted autopsy -> confidence heatbar rejection/status/title. Actual confidence and higher-frame confirmation counts survive; direction-filter blocks name their cause. Rejected siblings remain visible beside the selected winner.
+- **Evidence:** [Pinned delivery](../../2026-12-23/filtered-explanation-repair/DELIVERY.md), 17 author contrasts and independent 13 per-version scenarios with 26 persisted autopsies. Selection/handoffs are unchanged. This is isolated production execution plus DOM shim, not browser/live proof.
+- **Limits:** A winner is selection, not a fill. Service-only unavailability is named in the thinking message but not retained in the strategy roster. Runtime activation and natural rejection observations remain pending; no new calibration value.
+
 ### December 16 — Current settings inventory and acceptance boundary (OBS-001, OBS-002, OBS-022)
 
 - **Question:** Which numbers are configured, where can they be adjusted, and which

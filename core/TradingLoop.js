@@ -1506,7 +1506,9 @@ class TradingLoop {
         timeframe: analysisTimeframe,
       });
       console.log(`[DIRECTION-GATE] Blocked ${finalDirection}: reason=${directionGate.reason} filter=${directionFilter}`);
-      this._broadcastAndReturn(symbol, price, indicators, patterns, regime, orchResult, confidenceData, marketData, analysisTimeframe);
+      this._broadcastDecision(symbol, price, indicators, patterns, regime, orchResult,
+        { action: 'HOLD', confidence: orchResult.confidence, blockReason: directionGate.reason },
+        confidenceData, minConfidence, marketData, analysisTimeframe);
       return;
     }
 
@@ -2205,10 +2207,6 @@ class TradingLoop {
   // DASHBOARD BROADCAST
   // ═══════════════════════════════════════════════════════════════
 
-  _broadcastAndReturn(symbol, price, indicators, patterns, regime, orchResult, confidenceData, marketData = null, timeframe) {
-    this._broadcastDecision(symbol, price, indicators, patterns, regime, orchResult, { action: 'HOLD' }, confidenceData, 0, marketData, timeframe);
-  }
-
   _finiteDashboardNumber(...values) {
     for (const value of values) {
       const numeric = Number(value);
@@ -2238,7 +2236,23 @@ class TradingLoop {
     const winnerSignalData = winnerResult?.signalData || {};
 
     // Signal analysis broadcast
-    const signals = orchResult?.signalBreakdown?.signals || [];
+    const projectSignal = result => ({
+      name: result.strategyName,
+      direction: result.direction,
+      timeframe: result.timeframe || null,
+      confidence: result.confidence,
+      reason: result.reason,
+      decisionAttribution: result.decisionAttribution,
+      signalBasis: result.signalData?.signalBasis || null,
+      crossoverCount: result.signalData?.crossoverCount ?? null,
+      rejected: result.rejected === true || Boolean(result.rejectedBy),
+      rejectedBy: result.rejectedBy || null,
+      rejectReason: result.rejectReason || null,
+      entryConfirmation: result.entryConfirmation || null,
+    });
+    const signals = (orchResult.allResults || []).map(projectSignal);
+    const filteredResults = (orchResult.filteredResults || []).map(projectSignal);
+    const unavailableStrategies = orchResult.unavailableStrategies || [];
     this._sendDashboardFrame({
       type: 'signal_analysis',
       timestamp: Date.now(),
@@ -2248,8 +2262,10 @@ class TradingLoop {
         direction: orchResult.direction,
         confidence: orchResult.confidence,
         reasons: orchResult.reasons || [],
-        meta: { signalsFired: signals.length, bullishCount: signals.filter(s => s.direction === 'buy').length, bearishCount: signals.filter(s => s.direction === 'sell').length },
-        signals
+        meta: { signalsFired: signals.length + filteredResults.length, bullishCount: [...signals, ...filteredResults].filter(s => s.direction === 'buy').length, bearishCount: [...signals, ...filteredResults].filter(s => s.direction === 'sell').length },
+        signals,
+        filteredResults,
+        unavailableStrategies,
       },
       modules: {
         orchestrator: orchResult ? {
@@ -2271,7 +2287,9 @@ class TradingLoop {
     const reasoning = decision.action === 'HOLD'
       ? (decision.blockReason
         ? `Blocked: ${decision.blockReason}`
-        : `Waiting: Confidence ${decision.confidence?.toFixed(1) || 0}% < ${(minConfidence * 100).toFixed(0)}% minimum`)
+        : orchResult.winnerStrategy && Number.isFinite(decision.confidence) && decision.confidence < minConfidence * 100
+          ? `Waiting: Confidence ${decision.confidence.toFixed(1)}% < ${(minConfidence * 100).toFixed(0)}% minimum`
+          : `Waiting: ${(orchResult.reasons || []).join('; ')}`)
       : `${decision.action}: Confidence ${decision.confidence?.toFixed(1)}% | ${orchResult.winnerStrategy || 'signal'}`;
     this._sendDashboardFrame({
       type: 'bot_thinking',
@@ -2300,10 +2318,13 @@ class TradingLoop {
         const labelOf = narrator && typeof narrator.labelFor === 'function'
           ? n => narrator.labelFor(n)
           : n => n;
-        const firing = new Map((orchResult.allResults || []).map(r => [r.strategyName, r]));
+        const firing = new Map([...(orchResult.allResults || []), ...(orchResult.filteredResults || [])]
+          .map(r => [r.strategyName, r]));
+        const unavailable = new Map(unavailableStrategies.map(item => [item.strategyName, item]));
         return orch.strategies
           .map(s => {
             const fired = firing.get(s.name);
+            const absence = unavailable.get(s.name);
             const directionState = this._dashboardStrategyDirection(fired);
             return {
               id: s.name,
@@ -2313,6 +2334,12 @@ class TradingLoop {
               direction: directionState.direction,
               directionIntegrityRefusal: directionState.directionIntegrityRefusal,
               refusalCode: directionState.refusalCode,
+              rejected: fired?.rejected === true || Boolean(fired?.rejectedBy),
+              rejectedBy: fired?.rejectedBy || null,
+              rejectReason: fired?.rejectReason || null,
+              entryConfirmation: fired?.entryConfirmation || null,
+              status: absence?.status || null,
+              reason: absence?.reason || fired?.reason || null,
               signalBasis: fired?.signalData?.signalBasis || null,
               crossoverCount: fired?.signalData?.crossoverCount ?? null
             };
