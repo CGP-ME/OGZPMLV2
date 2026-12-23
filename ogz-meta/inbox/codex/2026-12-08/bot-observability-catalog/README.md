@@ -1012,3 +1012,10 @@ separate from proving these mechanisms.
 - **Path/surface:** OrderExecutor's preserved entry-feature selector -> execution fill -> StateManager completed record and decision-ledger outcome -> existing later memory attempt. Inspect learningOutcomeEligibility.status/reason/featureSchema/featureCount.
 - **Evidence:** [Delivery and independent cold reload](../../2026-12-23/completed-learning-eligibility/DELIVERY.md) preserve accounting across both directions and partial/full exits; valid and truly unavailable features were executed.
 - **Limits:** outcomeRecorded:null is eligibility, not a successful or disk-persisted memory write. Historical records remain unlabeled. Isolated proof; runtime and browser observation pending.
+
+### December 23 — Primary EMA period ownership (OBS-008, OBS-016, OBS-018, OBS-022)
+
+- **Question:** Did my chosen primary EMA periods produce this entry, and will the saved trade use its own periods after I change the settings?
+- **Path/surface:** settings.strategies.EMASMACrossover.fastPeriod/slowPeriod -> ConfigLoader settings/typed descriptor -> EMASMACrossoverSignal -> selected exit contract -> frozen position policy -> ExitContractManager reversal -> actual SELL/COVER. Inspect the configuration receipt, EMA definition and entry measurements, and reversal observation. Current customer field maxima expose the actual working-history capacity.
+- **Evidence:** [Exact delivery and independent review](../../2026-12-23/ema-period-controls/delivery/README.md) reproduce the initially invalid 9/300 owner, then prove explicit admission failure above capacity and valid 9/250 entries, persistence and owner-specific exits. Parent composed-candidate runs include native history and a complete custom-period replay.
+- **Limits:** These are isolated and completed-replay observations. Current runtime activation, natural reversal and customer browser Save/render remain pending. Defaults stay 9/20 and are not a profitability recommendation.

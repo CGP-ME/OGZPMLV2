@@ -1,0 +1,15 @@
+# EMA primary periods: delivered plumbing and evidence
+
+The existing 9/20 primary EMA pair now belongs to `settings.strategies.EMASMACrossover.fastPeriod` and `slowPeriod`. The same configured pair drives new entry observations and is captured with its actual measurements in the selected trade's frozen reversal policy. Later customer edits affect new observations, not existing position instructions. Fixed secondary vote pairs remain separate; there is no global EMA override.
+
+The initial candidate allowed a 300-period owner despite a 250-candle working store. Independent execution reproduced an entry whose saved slow measurement was null. The correction ties configuration admission to the actual store capacity and includes the primary slow period in the producer's warmup. A 251/300 request is explicitly refused; a valid 250-period owner waits for 250 observations. No value is silently clamped, no history capacity is changed, and no guard or substitute exit is added.
+
+The independent revised review executed thirteen pinned cases, including both directional entries, save/reload, changed current settings, actual owner reversal and SELL/COVER, default parity and baseline-created legacy positions. The original failure remains retained. Root then executed the **actual five-file staged candidate** independently of inherited working changes: native long and short 9/250 entry/save/reload/exit, configuration admission, and a complete 300-candle 5/13 replay. All four completed with their asserted production behavior. This verifies the composed delivery; it does not turn the author's older dependency snapshot into the delivered tree.
+
+- Independent review: [revision-2 report](../../ema-period-owner-review/revision-2/README.md), source pin `e8f79397c6765eadffc0e88010950b54114611cfd27e6777020c9dc3966c9dbf`.
+- Exact parent candidate: staged source tree `86afc1f10143955c61e0c82ef76f206eb0baa85c`, built on `d1d5b201c28d93bdfb1525721e325fba33c5a4e2`. Settings revision advances 28 to 29; internals 17 to 18. Other inherited configuration edits are excluded.
+- [Synthetic evidence archive](synthetic-evidence.zip) and [member/hash manifest](evidence-manifest.json) retain commands, exact source inputs, before/after failures, independent results and parent composition receipts. Archive paths preserve their repository-relative names. No private state, credentials or real bank data is included.
+
+Customer surface is the existing authenticated configuration settings view/writer. The field bounds expose the actual working limit, and the source allows typed run-descriptor overrides. Backtester operating notes and the provisional-values register name the exact paths. Defaults remain fast 9 and slow 20; no profitability calibration was performed.
+
+Review uses Trey's clean-Astra exception while Mercury is unavailable. Runtime activation is still pending for this delivery. No naturally triggered EMA reversal, current customer browser Save/render or real broker fill is claimed by the isolated evidence. Existing positions retain their captured definitions; previously invalid historical records are not silently rewritten.

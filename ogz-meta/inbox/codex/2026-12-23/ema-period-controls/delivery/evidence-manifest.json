@@ -1,0 +1,501 @@
+{
+  "artifact": "synthetic-evidence.zip",
+  "sha256": "c9948e35686c3dcbe4f812c9557f300d2755ddb7122f367c071af8e07de1e288",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/additional-source.json",
+      "bytes": 54527,
+      "sha256": "817116165ee39369d49c748ecfe82c8d68b48980e2ae0db689aa07250cb775ae"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/source.json",
+      "bytes": 1478926,
+      "sha256": "6a5bf085135779a81bc94d3968b8dd830de07de231a8ef5e0396a8dcfb29c9ef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/admission.json",
+      "bytes": 51319,
+      "sha256": "239f7ddd8c28318f98a13bbba5677eb67bfa45101767853045e399a32ea1b998"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/admission.log",
+      "bytes": 17756,
+      "sha256": "ac494a1df4658ec4db3067f1cbe2349e30cd63ff12c47fadb32f8160bf53eb2a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/admission.cjs",
+      "bytes": 5489,
+      "sha256": "b8547098b1c15113215985512af6f8938a06cdc93655aaa9ac9e0f94d274766a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/bootstrap.cjs",
+      "bytes": 3074,
+      "sha256": "306b3600e05ed85a11085e02fa7ff235e82ae320e7f860f6a2d38d1260c98acb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/capacity.cjs",
+      "bytes": 2291,
+      "sha256": "321950b442776534b6479c4e1ae50fb3cec44037a0a90ec1a60c9f7f03090323"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/legacy-trade.json",
+      "bytes": 10694,
+      "sha256": "ba0c33081c7b2479d15c5805cc928a69ac7de320c3185552c967544c7403a825"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/native-owner.cjs",
+      "bytes": 8152,
+      "sha256": "817557bdf1a6adfee3383f8c48af9cfe0d5ec5f16f0e14141fcdcef6ebe34190"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/replay.cjs",
+      "bytes": 3781,
+      "sha256": "579533dc0dce66ef60d09904b0566f6b0d0a80a72ccfc9098f3f9a88656b28fc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/source.json",
+      "bytes": 1251651,
+      "sha256": "9485602a9e172e9613e7320f38442d04cd09f16d2f464e74a7f59fb52c763a66"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/native-long.json",
+      "bytes": 779064,
+      "sha256": "7c6014291a3c4bf66211efc742c10b60e7e0c5687a25d873205807a909c3ced0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/native-long.log",
+      "bytes": 169145,
+      "sha256": "544271ac59973db621c9706709bb8f4a3ff0dc6bf828b949fdb05e088e61b7cf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/native-short.json",
+      "bytes": 779128,
+      "sha256": "d4d41f362bcfe82234ec4bd90fc94aa7aa28753c502bed2f0e75b82213d7bb8d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/native-short.log",
+      "bytes": 168964,
+      "sha256": "51095133810ca8bd4b1b2ec98db819ec59a92b82bc6e9cee2f578ace0182ca6a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/replay-custom.json",
+      "bytes": 108670,
+      "sha256": "d227a6b5249e9ac1251c2d15f3b8f0cb7a92829fd3a19eafc7c3f00afd42632e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/replay-custom.log",
+      "bytes": 32054,
+      "sha256": "1749c3a28859ed0496b268f2f27d5e703d6be562adcfbb147a4e46f76b433128"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/source-pin.json",
+      "bytes": 18845,
+      "sha256": "0976788bbd084b74981ccbedfb1993a45cfb080f1857dc1e638fcebafd4c3829"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/verification-summary.json",
+      "bytes": 452,
+      "sha256": "4ac3b7465f3ae6733dec47f06f4cd06137461c63ffe94cc3e2e500f459d8e792"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/AUTHOR-REPORT.md",
+      "bytes": 8604,
+      "sha256": "b733ea296f8e2c80d15733b435faf16038e20bc57ab92afbc41df62468655dff"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/MANIFEST.md",
+      "bytes": 1317,
+      "sha256": "5293860932682e86858408338c2c4f8c2bd6013fd8899aa81fd1a91c2a4591ad"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/admission.command.json",
+      "bytes": 2206,
+      "sha256": "32dd1ed76b9fc18c631e9e768fc7627d7c1c78be73f8f8d9eb8ad0d19ef627e0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/admission.log",
+      "bytes": 18801,
+      "sha256": "af88580455db7cf0b760089568cd25653104ae4f6a73f8f8497b164571b9e542"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/admission.results.json",
+      "bytes": 49545,
+      "sha256": "ff76e26ee2e41c1ce0c7c1d7e1e5697d3a0fb81b88811c6ddd016c3ca9b87366"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/candidate.patch",
+      "bytes": 14324,
+      "sha256": "66982a9ee105e7e870a9e706caac5796caf769cc83104bca3dacc17ab3c46223"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/capacity.command.json",
+      "bytes": 2203,
+      "sha256": "cab567dc9cfdd21b26a5892c93ce87c30f318ebcec652c727351aa1d3b082a46"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/capacity.log",
+      "bytes": 15407,
+      "sha256": "19ff450a9e45773285f355c50d6ad5c553151797893a0356e2d37dfd59d5e0d0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/capacity.results.json",
+      "bytes": 24622,
+      "sha256": "040471ae61889328da4420e555b9d968ff87abf2d8187675a1a04b6f4bb82788"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/compare.py",
+      "bytes": 5400,
+      "sha256": "49ce445f4dc6d7ae2ee1d5a8c934fb8e0dce7d21bb5ab980176d076c5e7f3843"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/admission.cjs",
+      "bytes": 5489,
+      "sha256": "b8547098b1c15113215985512af6f8938a06cdc93655aaa9ac9e0f94d274766a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/bootstrap.cjs",
+      "bytes": 3886,
+      "sha256": "26beba4b4edba5f169916d63305f84612aa51521372cfe8df50a852b018b8789"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/capacity.cjs",
+      "bytes": 2291,
+      "sha256": "321950b442776534b6479c4e1ae50fb3cec44037a0a90ec1a60c9f7f03090323"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/legacy-trade.json",
+      "bytes": 10694,
+      "sha256": "ba0c33081c7b2479d15c5805cc928a69ac7de320c3185552c967544c7403a825"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/mechanism.cjs",
+      "bytes": 13073,
+      "sha256": "9b5db3eb145080f0619d1d2ca10cabc6dfd873afe86e369f84d68b860b19c1db"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/native-owner.cjs",
+      "bytes": 8152,
+      "sha256": "817557bdf1a6adfee3383f8c48af9cfe0d5ec5f16f0e14141fcdcef6ebe34190"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/owned-source.json",
+      "bytes": 368039,
+      "sha256": "52791b4daf35805bb9f6d36089be0ae9a2166b4d419561f2ce65b30b8f03bd83"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/replay.cjs",
+      "bytes": 3781,
+      "sha256": "579533dc0dce66ef60d09904b0566f6b0d0a80a72ccfc9098f3f9a88656b28fc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/fixtures/source-hashes.json",
+      "bytes": 1575,
+      "sha256": "9e66454855d42fea236f4fdeca386c53d5e27e14c642cd6c72af645d3199343b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-base.command.json",
+      "bytes": 2228,
+      "sha256": "b679788fab37c1d81b7b75489fcabfe95c4686713a731c6ee91abbaf6535a093"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-base.log",
+      "bytes": 668347,
+      "sha256": "6296843c096797e66d7d1a1943cd481ab05c71aed236d3e4c9f3afa9766c8aef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-base.results.json",
+      "bytes": 1146129,
+      "sha256": "955935e14d7fcf8cb5d7373034a3fbe9d6570751e935c4994520d53c2764f86c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-default.command.json",
+      "bytes": 2231,
+      "sha256": "1d9e580d83ab7e17a545eff0b098bb634713be9699ca20d1684bea7023e48199"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-default.log",
+      "bytes": 1134447,
+      "sha256": "b1375d9c48c717c3b6781559bf30a019f7c3735c2c1224ab976bbb146c732ed4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-default.results.json",
+      "bytes": 1776390,
+      "sha256": "bd8d1f5d334313cee3bb6675a339d5ca442219da93b154e868e594e817ab32d3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-duplicate.command.json",
+      "bytes": 2232,
+      "sha256": "61a69b8d3f8b27a95b8bab8f029674095f02dd4cec730b92c91124dee6cf596e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-duplicate.log",
+      "bytes": 1113111,
+      "sha256": "76e1e2439afe11e98530644e8a015c73ebebf515e0034aff02f734a126d98071"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/mechanism-duplicate.results.json",
+      "bytes": 1741755,
+      "sha256": "7b768adde4c77cd78da58f9b8667cc6d045881cd2f2d2ff78deccf682cbf599d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-long-final.command.json",
+      "bytes": 2238,
+      "sha256": "5a9d4d62c9281a6b6eb184015e07cd8a2c4380a2c7379319b55907268441a5be"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-long-final.log",
+      "bytes": 169986,
+      "sha256": "e23a6aeb9cd2863afb36ebffd20f90d96f609dafd9955c993784ccf740644c03"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-long-final.results.json",
+      "bytes": 739846,
+      "sha256": "8885aa5de561cd95970db81972cc6523bda4c2fd3d62433a430de4eb22616be1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-short-final.command.json",
+      "bytes": 2239,
+      "sha256": "47c6ebe905ba4cbc8e1edd92b06b12a70a43cd1288581590605eb46b3482c9fc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-short-final.log",
+      "bytes": 169809,
+      "sha256": "205113a47c1cd7c5e133981a2c0698db225298b0607c667fb8b58573836871bd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/native-short-final.results.json",
+      "bytes": 739909,
+      "sha256": "89110c1734303d0c7f1979362785edcb3a7d61f0d73a76db586f7074163270e9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-long-v2.command.json",
+      "bytes": 2236,
+      "sha256": "af4dc002491c7106cc7cc369932df3699baa122b30dd71d849facc4ed837b704"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-long-v2.log",
+      "bytes": 142040,
+      "sha256": "2a927e2b65317943b67b3b61f63aabb1f325e5184b78feb1cf9cbc4508219d45"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-long-v2.results.json",
+      "bytes": 780783,
+      "sha256": "9bcc624ddab10a57f708542109bc2ca7ca0b564737d54d4ae37f3292d709ef7e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-short-v2.command.json",
+      "bytes": 2237,
+      "sha256": "4be14b0ce5af5335bbde66b63da9bf0b84eedcc4d5543a6aa2f553b243a20ca0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-short-v2.log",
+      "bytes": 142072,
+      "sha256": "492c22a3115c8abe64c0ef868f3753b2b5d26e31237412ffc3936b9472096670"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/prior-native-short-v2.results.json",
+      "bytes": 780846,
+      "sha256": "f44f936ecfc69265ba4fb9e90b2a61e3f13777b232e1c4d84f7d7ede47d22dbe"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-base.command.json",
+      "bytes": 2206,
+      "sha256": "3ba02de9d778a2366cc2f40033b54be4109a1ba485b13d84cf21cb427ad824f5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-base.log",
+      "bytes": 33059,
+      "sha256": "cc29485e96c8b9ccd621243e03c8767622226b8a1364bb77d20d2846e1247199"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-base.results.json",
+      "bytes": 105270,
+      "sha256": "e111b29c5b4f93652c151863896fdeb7e8c76dd3af5741c6f8802fcdc690e487"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-custom.command.json",
+      "bytes": 2209,
+      "sha256": "94474f239b56afc4a544b674f88ff382033c7f05f9dd4052ae20615ff85f2705"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-custom.log",
+      "bytes": 33087,
+      "sha256": "24e8a9c118c5d00bace4e2ff1a972ed6a981728f6568accb8cfd5bada18712eb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-custom.results.json",
+      "bytes": 105276,
+      "sha256": "d63083ca4ede3f250e7c6d105eab15fd02f84cd99f96b18db7d48496ade60a36"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-default.command.json",
+      "bytes": 2209,
+      "sha256": "d68d61498d12ca8680d31bb9cd24f8d381af3a91f26bbec2c40c5d05cd500b8c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-default.log",
+      "bytes": 33067,
+      "sha256": "910e31ec117286e32d1045f83a120f7b9a17dba33aa7d1a145e8428359582297"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-default.results.json",
+      "bytes": 105273,
+      "sha256": "b5e2dd63d110d040acf195241578f7945967cf1d3b0c3e6a0afa9d61619b5b95"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-duplicate.command.json",
+      "bytes": 2210,
+      "sha256": "e8e600987690b0bd622e53edb107c155bb1898043bf1a8338bac4529c4c5a9f3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-duplicate.log",
+      "bytes": 33127,
+      "sha256": "51f3f5d5a76221a0cfb3e2e5d147eb089973063c842b2f12e43e016f7b3b839a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/replay-duplicate.results.json",
+      "bytes": 105277,
+      "sha256": "2fe59d03ed1fea3d8703579529eb1d05568d107f5d57cfe93005d69dc3f419a1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/review-source-pin.json",
+      "bytes": 23435,
+      "sha256": "e8f79397c6765eadffc0e88010950b54114611cfd27e6777020c9dc3966c9dbf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/revision.patch",
+      "bytes": 3230,
+      "sha256": "cd75f7edb0285c6720918cbb0de1b7e9719ee54b4f6dcbb72caf7b3f3747b657"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/run.py",
+      "bytes": 1914,
+      "sha256": "57d921f7b3beea5f47ca256b8c5e8b40afbdae3f94766ca224b2e9646f8115ab"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/revision-2/verification-summary.json",
+      "bytes": 8219,
+      "sha256": "00e1d59b8bc61275dd70570bad1304a40856fd753ea794145cc7d6140adc870a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/README.md",
+      "bytes": 9055,
+      "sha256": "b470da1765a27be552eb687b962220f724db64d68527effd36052c6db314dead"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/MANIFEST.md",
+      "bytes": 456,
+      "sha256": "bde8630fa3cb9a9ed90051dd477dac43dc426fde7638bd8d4b0521fc8982be42"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/README.md",
+      "bytes": 8520,
+      "sha256": "7dd4508d276db7e8523283508df91eecbadf925542bcb95adac5dbea3a0ddc40"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-base-entry-long.log",
+      "bytes": 81155,
+      "sha256": "ee34b0c376de24a4c0f92bff9fbc4f41a5d45e798720f7e3433d2a7d27dbc1be"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-base-warmup-long.log",
+      "bytes": 64995,
+      "sha256": "c92c31cc29bdc0b1bb340c98008dc249d6ed87ce5df9bb9c5d7764e2988db613"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-capacity-long.log",
+      "bytes": 40769,
+      "sha256": "506ee328b4bb665a5517e5528543ab1a54b689d17b8a7cfed20d384f7bc99773"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-capacity-short.log",
+      "bytes": 40550,
+      "sha256": "15c05720d36b01aada4afeb584f3f996551ae0e8d8f0a76d386884ccbeefd946"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-config-long.log",
+      "bytes": 25303,
+      "sha256": "daa15f41774b16453adb976e961d4577fe524e8b6579646d8cd1877be989d9de"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-entry-long.log",
+      "bytes": 82216,
+      "sha256": "25edf7f6fe58ee94c273b30f64060eb65bd96c25af1f5fd09f570a199ea9eb6a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-legacy-long.log",
+      "bytes": 25494,
+      "sha256": "ad89cf94dcf956b31b2f823de7640cc8c287914522ce796065b5b2f08a94e741"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-owner-long.log",
+      "bytes": 62150,
+      "sha256": "31a9a117e82b3d91f5aff553b5f2e4b75ea5fbc8b8fae0f4dd12783eecf2ab64"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-owner-short.log",
+      "bytes": 61871,
+      "sha256": "2254a6e7ff495c7d0a8a2c40964f0e43ae8b98d1e6ec53c7c8b562ab540df9e9"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-warmup-long.log",
+      "bytes": 65155,
+      "sha256": "c66c41d03c31d253e5a79f72b68fd800642c1ae0e2e3e6af4d67e3dd54ca5e3e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-candidate-warmup-short.log",
+      "bytes": 65171,
+      "sha256": "0db9d2572032e59d1a0e1bb30d05ddeff2608c6c3d5bcb70a4e572ba1bd0bd0e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-prior-warmup-long.log",
+      "bytes": 65415,
+      "sha256": "4fa9921ca395ef2287ad723641800701235fb2375115b6314f83b5824ee3cae3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-prior-warmup-short.log",
+      "bytes": 65338,
+      "sha256": "b4d2f8d370b1b04dca6149cb948785628dc780862e01b4a962dc4c8149de043c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/final-results.json",
+      "bytes": 857057,
+      "sha256": "331947309969995c7b873bb608eef1e4f46ed2c193c1f1bd40432bedf65b7e41"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/fixtures/legacy-state.json",
+      "bytes": 38602,
+      "sha256": "6786e596ae1c3c3fe60b36839fa811164c448ed7346fbc8b361cfc31be60fd28"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/fixtures/probe.cjs",
+      "bytes": 20144,
+      "sha256": "756466c5b92c97b4c5fdfa65248916d9f36f487a329902cb79b47cba7f248e4e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/fixtures/source.json",
+      "bytes": 1491270,
+      "sha256": "e5c486172662579a4a6cc19c05ff23f53754c55ac1baa8cc401bcf424468f59c"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/freeze-receipt.json",
+      "bytes": 916,
+      "sha256": "a0152379a4e9de09c438f1bf0cb0df29d0e671bf90b29f988297a107f5c85cf8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/run-review.py",
+      "bytes": 3954,
+      "sha256": "45621a7023ff88692d171f25dd4c3ad05aaf1ce3213902d078f0e429d4006e60"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/source-receipt.json",
+      "bytes": 22558,
+      "sha256": "d0c7cf01feda4b85fae4d3f441af71996f24762149763421e78662b19cacd31a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/ema-period-owner-review/revision-2/verification-summary.json",
+      "bytes": 538,
+      "sha256": "0ddea80b41ea43c5ceec58119a012632cb15b73dded7c25b5c434f638a45475f"
+    }
+  ]
+}

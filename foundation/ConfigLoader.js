@@ -1671,6 +1671,12 @@ function validateMarketDataToolRole(config, errors) {
 }
 
 function validateBotRuntimeContract(config, errors) {
+  const emaPeriodsProblem = emaCrossoverPeriodsProblem(config);
+  if (emaPeriodsProblem) {
+    const detail = emaPeriodsProblem.maximum === undefined ? emaPeriodsProblem.reason
+      : `${emaPeriodsProblem.reason}; maximum ${emaPeriodsProblem.maximum} from ${emaPeriodsProblem.capacityPath}`;
+    roleError(errors, emaPeriodsProblem.path, detail);
+  }
   requireRoleString(errors, config, 'misc.botTier');
   requireRoleString(errors, config, 'misc.subscriptionTier');
   const botTier = roleConfigValue(config, 'misc.botTier');
@@ -2428,6 +2434,28 @@ function snapshot(sourceEnv = process.env, opts = {}) {
   return buildSnapshot(sourceEnv, opts);
 }
 
+function emaCrossoverPeriodsProblem(config) {
+  const cfg = config.strategies?.EMASMACrossover;
+  for (const key of ['fastPeriod', 'slowPeriod']) {
+    if (!Number.isSafeInteger(cfg?.[key]) || cfg[key] <= 0) {
+      return { reason: 'invalid_ema_crossover_period', path: `strategies.EMASMACrossover.${key}` };
+    }
+  }
+  if (cfg.fastPeriod >= cfg.slowPeriod) {
+    return { reason: 'ema_crossover_fast_period_must_be_below_slow_period', path: 'strategies.EMASMACrossover.fastPeriod' };
+  }
+  const capacityPath = 'internals.candleStore.maxCandles';
+  const maximum = config.internals?.candleStore?.maxCandles;
+  if (!Number.isSafeInteger(maximum) || maximum < 2) {
+    return { reason: 'invalid_ema_crossover_working_history_capacity', path: capacityPath };
+  }
+  if (cfg.slowPeriod > maximum) {
+    return { reason: 'ema_crossover_period_exceeds_working_history_capacity',
+      path: 'strategies.EMASMACrossover.slowPeriod', maximum, capacityPath };
+  }
+  return null;
+}
+
 function emaConfidenceReplacementProblem(config) {
   const cfg = config.strategies?.EMASMACrossover;
   const confidence = {};
@@ -2585,7 +2613,16 @@ function load(opts = {}) {
 
   const previousSettings = settingsConfigFile;
   const previousInternals = internalsConfigFile;
-  const candidate = buildSnapshot(process.env, opts);
+  let candidate;
+  try {
+    candidate = buildSnapshot(process.env, opts);
+  } finally {
+    // A rejected external configuration must not replace the loaded file owner.
+    if (!candidate) {
+      settingsConfigFile = previousSettings;
+      internalsConfigFile = previousInternals;
+    }
+  }
   if (_cached && opts.force && requestedRole === 'bot') {
     const problem = emaConfidenceReplacementProblem(candidate.config)
       || maDynamicSRConfidenceReplacementProblem(candidate.config)
@@ -3228,6 +3265,13 @@ const EDITABLE_SETTINGS = deepFreeze({
     sessionOpenMinute: { integer: true, max: 59, unit: 'UTC minute', min: 0, label: 'Liquidity sweep session-open minute', effect: 'next_UTC_session_open_observation' },
   }).map(([key, definition]) => [`strategies.LiquiditySweep.${key}`, {
     type: 'number', max: Number.MAX_VALUE, ...definition,
+  }])),
+  ...Object.fromEntries([
+    ['fastPeriod', 'EMA primary crossover and new-trade reversal fast period'],
+    ['slowPeriod', 'EMA primary crossover and new-trade reversal slow period'],
+  ].map(([key, label]) => [`strategies.EMASMACrossover.${key}`, {
+    type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true,
+    label, effect: 'next_EMASMACrossover_observation_and_new_trade_reversal_policy',
   }])),
   ...Object.fromEntries([
     ['baseConfidence', 'EMA crossover base confidence'],
@@ -4377,6 +4421,9 @@ function getSettingsView() {
     profile: _cached.config.mode.launchProfile,
     fields: Object.fromEntries(Object.entries(EDITABLE_SETTINGS).map(([key, definition]) => [key, {
       ...definition, value: get(key), source: getSource(key),
+      ...(['strategies.EMASMACrossover.fastPeriod', 'strategies.EMASMACrossover.slowPeriod'].includes(key)
+        ? { max: _cached.config.internals.candleStore.maxCandles - (key.endsWith('.fastPeriod') ? 1 : 0),
+          capacityPath: 'internals.candleStore.maxCandles' } : {}),
       editable: _cached.role === 'bot' && !_cached.runDescriptor,
     }])),
   };
@@ -4502,6 +4549,13 @@ function saveSettings(request) {
       } catch (error) {
         return reject('ema_retest_session_time_zone_must_be_iana', { path: key });
       }
+    }
+  }
+  if (entries.some(([key]) => key.startsWith('strategies.EMASMACrossover.'))) {
+    const problem = emaCrossoverPeriodsProblem(nextConfig);
+    if (problem) {
+      const { reason, ...details } = problem;
+      return reject(reason, details);
     }
   }
   if (entries.some(([key]) => key.startsWith('strategies.EMASMACrossover.'))

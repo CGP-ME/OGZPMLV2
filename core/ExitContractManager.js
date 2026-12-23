@@ -501,11 +501,16 @@ class ExitContractManager {
           }
           const input = trade.frozenExitPolicy?.contract?.emaCrossReversal;
           const definition = input?.definition;
-          const expectedDefinition = EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION;
+          const expectedAlgorithm = EMASMACrossoverSignal.EMA_REVERSAL_ALGORITHM;
+          const supportedDefinition = definition
+            && Object.keys(expectedAlgorithm).every(key => definition[key] === expectedAlgorithm[key])
+            && Number.isSafeInteger(definition.fastPeriod) && definition.fastPeriod > 0
+            && Number.isSafeInteger(definition.slowPeriod) && definition.slowPeriod > definition.fastPeriod
+            && definition.pair === `ema${definition.fastPeriod}_${definition.slowPeriod}`;
           const candles = Array.isArray(context.priceHistory) ? context.priceHistory : [];
           const closes = candles.map(strategyCandleClose);
           let unavailable = !input ? 'missing_entry_ema_reversal_input'
-            : !definition || Object.keys(expectedDefinition).some(key => definition[key] !== expectedDefinition[key])
+            : !supportedDefinition
               ? 'unsupported_entry_ema_definition'
               : !Number.isFinite(input.entry?.fastValue) || !Number.isFinite(input.entry?.slowValue)
                 ? 'missing_entry_ema_values'
@@ -513,14 +518,14 @@ class ExitContractManager {
                   ? 'ema_reversal_timeframe_mismatch'
                   : closes.length < definition.slowPeriod ? 'insufficient_ema_reversal_history'
                     : !closes.every(Number.isFinite) ? 'invalid_ema_reversal_history' : null;
-          const currentEma9 = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.fastPeriod);
-          const currentEma20 = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.slowPeriod);
-          if (!unavailable && (!Number.isFinite(currentEma9) || !Number.isFinite(currentEma20))) {
+          const currentFastEma = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.fastPeriod);
+          const currentSlowEma = unavailable ? null : EMASMACrossoverSignal.calculateEMA(closes, definition.slowPeriod);
+          if (!unavailable && (!Number.isFinite(currentFastEma) || !Number.isFinite(currentSlowEma))) {
             unavailable = 'invalid_ema_reversal_measurement';
           }
           emaCrossReversal = { available: unavailable === null, reason: unavailable,
             definition: definition || null, entry: input?.entry || null, timeframe: input?.timeframe || null,
-            current: { fastValue: currentEma9, slowValue: currentEma20, historyLength: closes.length,
+            current: { fastValue: currentFastEma, slowValue: currentSlowEma, historyLength: closes.length,
               observedAtMs: candles.at(-1)?.etime ?? null } };
           if (unavailable) {
             console.error(`[EXIT-POLICY] trade ${trade.id || trade.orderId}: ${unavailable}; EMA reversal unevaluated, other exits remain active`);
@@ -532,12 +537,12 @@ class ExitContractManager {
             });
             break;
           }
-          const entryEma9 = input.entry.fastValue;
-          const entryEma20 = input.entry.slowValue;
-          const enteredBullishOrFlat = entryEma9 >= entryEma20;
-          const enteredBearishOrFlat = entryEma9 <= entryEma20;
-          const currentBullish = currentEma9 > currentEma20;
-          const currentBearish = currentEma9 < currentEma20;
+          const entryFastEma = input.entry.fastValue;
+          const entrySlowEma = input.entry.slowValue;
+          const enteredBullishOrFlat = entryFastEma >= entrySlowEma;
+          const enteredBearishOrFlat = entryFastEma <= entrySlowEma;
+          const currentBullish = currentFastEma > currentSlowEma;
+          const currentBearish = currentFastEma < currentSlowEma;
           if (direction === 'long' && enteredBullishOrFlat && currentBearish) {
             return { triggered: true, reason: 'EMA cross reversed against long (bullish/flat to bearish)', emaCrossReversal };
           }

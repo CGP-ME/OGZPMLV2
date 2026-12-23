@@ -496,3 +496,16 @@ These existing numbers are preserved, with no profitability/calibration claim. T
 | PV-SIZE-CURVE-05 | positionSizing.confidenceSizing.multiplierSlope | 4 | Multiplier change per confidence fraction |
 
 The formula and existing dynamic-sizing switch, allocation/caps, strategy/confluence and quantity rules are unchanged. [Executed receipts](../../2026-12-23/confidence-sizing-controls/README.md) prove save/descriptor -> actual sizing -> fill/state/journal in isolation; the independent review also proves a fresh process reload. Numeric trial contrasts are disposable inputs, not production changes. Runtime activation, natural entry and customer browser proof remain pending. The curve is mechanically selectable; no trading score is thereby calibrated as a probability.
+
+## December 23 — Primary EMA period controls replace the source-owned gap
+
+This updates the December 16 gap above. Existing values remain unchanged and uncalibrated; the pair is now customer-adjustable for this strategy only.
+
+| Stable control | Canonical owner | Exact value | Unit and effect |
+| --- | --- | ---: | --- |
+| PV-EMA-PRIMARY-01 | settings.strategies.EMASMACrossover.fastPeriod | 9 | Candles in the primary EMA fast calculation; next observation/new position |
+| PV-EMA-PRIMARY-02 | settings.strategies.EMASMACrossover.slowPeriod | 20 | Candles in the primary EMA slow calculation and minimum producer warmup; next observation/new position |
+
+Customer surface: existing configuration panel and authenticated settings writer; typed backtest descriptor overrides use the same paths without the `settings.` prefix. Fast must be a positive integer below slow. Slow must fit the actual `internals.candleStore.maxCandles` capacity, currently 250; the panel metadata derives fast maximum 249/slow maximum 250 from that owner. This is physical input availability, not a tuned profitability ceiling. Existing positions keep the captured entry definition and measurements after later edits. The primary vote weight is unchanged at 1, now named `internals.strategies.EMASMACrossover.pairWeights.emaPrimary` rather than a hardcoded-period label; secondary pairs are unchanged.
+
+[Actual delivery, independent failure/recheck and parent native/replay evidence](../../2026-12-23/ema-period-controls/delivery/README.md) establish plumbing in isolation. Settings revision 29/internals 18; runtime activation and customer browser proof remain pending. Selection of profitable periods still requires strategy-specific unseen-window/ticker evidence; 9/20 are preserved existing values, not newly recommended defaults.

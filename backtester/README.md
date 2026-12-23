@@ -561,3 +561,18 @@ A typed run descriptor can select those five exact scalar leaves in its existing
 This is an excerpt, not a complete descriptor. Keep the required identity/data/report/state/services/fee fields described above. Descriptor values have explicit descriptor provenance and remain read-only to the runtime settings writer. The executor uses the same formula and existing cap/rounding rules in both paths. This change adds no general CLI flag or new automatic Matrix axis; a supported descriptor can hold a selected curve for a run. Do not interpret an unsupported planner axis as an applied value.
 
 [Actual component receipts](../ogz-meta/inbox/codex/2026-12-23/confidence-sizing-controls/README.md) show each selected descriptor leaf producing the same sizing and simulated fill as the equivalent paper-owner save. That establishes plumbing, not a completed long-history experiment or profitable parameters.
+
+## Primary EMA period controls — December 23
+
+The same production EMASMACrossover owner now accepts typed run-descriptor overrides `strategies.EMASMACrossover.fastPeriod` and `strategies.EMASMACrossover.slowPeriod`. For example, the descriptor's `overrides` object can contain:
+
+```json
+{
+  "strategies.EMASMACrossover.fastPeriod": 5,
+  "strategies.EMASMACrossover.slowPeriod": 13
+}
+```
+
+These values configure the primary entry pair and the reversal definition captured by each new trade. They do not alter fixed secondary vote pairs or existing positions' captured instructions. Fast must be positive and below slow; slow must fit the canonical working-history capacity, currently 250. Replay duration can still span years; the 250-row working window is separate from the dataset's duration. The producer waits for enough rows. Unsupported settings are explicitly rejected rather than substituted.
+
+This is a typed descriptor control, not a newly added command-line flag or automatic Matrix axis. Preserve each run's descriptor, configuration and source receipts. Defaults remain 9/20; the 5/13 example is a plumbing contrast, not a recommended trading setting. [Actual native-owner/replay verification](../ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/README.md).

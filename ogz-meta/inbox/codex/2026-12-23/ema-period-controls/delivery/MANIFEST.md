@@ -1,0 +1,3 @@
+# Evidence custody
+
+Source: production files at HEAD d1d5b201 plus the five-file EMA period-control delta; actual isolated author, independent reviewer and exact staged-candidate executions. Date: 2026-12-23 UTC. Kept to show the original defect, corrected owner behavior, source identity, delivery composition and remaining activation limits. Synthetic evidence only. Raw repeated development iterations remain local historical evidence; the archive contains the final reproductions and execution inputs needed for this claim. This is an inbox receipt, not canonical trading policy or public marketing.

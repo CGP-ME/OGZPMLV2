@@ -1,3 +1,12 @@
+## 2026-12-23 — Make the primary EMA periods customer-owned through entry and exit
+
+- Problem: EMASMACrossover's primary 9/20 pair was source-owned; changing generic indicator periods did not configure this strategy's entry or its saved reversal definition.
+- Change: expose exact strategy-owned fast/slow periods in canonical settings, existing authenticated settings and typed backtest descriptors; apply changes at the next observation and freeze actual entry measurements/definition for the position's own reversal. Keep older positions and secondary fixed vote pairs independent. Preserve default 9/20; no profitability values chosen.
+- Review correction: the first candidate accepted a slow period beyond the real 250-row working store and could enter with a null frozen measurement. Independent actual execution caught it. The revised producer waits for its slow period and existing configuration admission explicitly rejects periods beyond the physical store capacity. No clamp, new history store or fallback exit was added.
+- Verification: thirteen independent revised-source runs cover base failure, both directions, warmup, finite saved measurements, cold state, changed current controls, actual reversal SELL/COVER, defaults and older owners. Root additionally executed the exact staged five-file delivery through both actual native-history entry/save/exit paths, admission and a complete 300-candle custom-period replay; all four passed their behavior assertions.
+- Delivery: one logical five-file change; settings revision 29/internals 18. Inherited config edits, deferred-entry repair and learned sizing are excluded. Clean independent Astra review used under Trey's Mercury exception. [Evidence and source manifest](ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/README.md).
+- Limits: isolated producer/consumer and replay evidence, not new paper activation, browser Save/render, real broker execution or profitable calibration. Activation remains due under standing authorization. The observability catalog, provisional register and backtester guide identify the new controls and these limits.
+
 ## 2026-12-23 — Let secret scanning enumerate the actual repository
 
 - **Problem:** the mandatory scanner failed before scanning because synchronous Git enumeration exceeded its 1 MiB output buffer. This blocked a truthful full-repository scan.

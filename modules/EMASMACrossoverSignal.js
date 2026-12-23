@@ -26,12 +26,9 @@
 const { c } = require('../core/CandleHelper');
 const ConfigLoader = require('../foundation/ConfigLoader');
 
-const EMA_REVERSAL_DEFINITION = Object.freeze({
+const EMA_REVERSAL_ALGORITHM = Object.freeze({
   source: 'EMASMACrossoverSignal.calculateEMA',
   version: 1,
-  pair: 'ema9_20',
-  fastPeriod: 9,
-  slowPeriod: 20,
   priceInput: 'CandleHelper.c',
   seed: 'first_period_sma',
   history: 'supplied_history',
@@ -105,6 +102,8 @@ function readConfig(config) {
   }
 
   const normalized = {
+    fastPeriod: cfg.fastPeriod,
+    slowPeriod: cfg.slowPeriod,
     entryEventsOnly: cfg.entryEventsOnly,
     confirmBars: nonNegativeInteger(cfg.confirmBars, 'strategyBehavior.emaCrossover.confirmBars'),
     warmupBars: positiveInteger(cfg.warmupBars, 'strategyBehavior.emaCrossover.warmupBars'),
@@ -144,6 +143,8 @@ function clamp(value, min, max) {
 function configReceipt(cfg, warmupBars) {
   return Object.freeze({
     module: 'EMASMACrossover',
+    fastPeriod: cfg.fastPeriod,
+    slowPeriod: cfg.slowPeriod,
     entryEventsOnly: cfg.entryEventsOnly,
     confirmBars: cfg.confirmBars,
     warmupBars,
@@ -162,11 +163,12 @@ function configReceipt(cfg, warmupBars) {
 
 class EMASMACrossoverSignal {
   constructor(config, configProvider = null) {
-    // MA pair definitions — period pairs + type
+    const normalizedConfig = readConfig(config);
+    // Primary role stays distinct when its periods equal a fixed pair.
     const pairWeights = ConfigLoader.getInternalsFileValue('strategies.EMASMACrossover.pairWeights');
     this.pairs = [
-      { id: EMA_REVERSAL_DEFINITION.pair, fast: EMA_REVERSAL_DEFINITION.fastPeriod,
-        slow: EMA_REVERSAL_DEFINITION.slowPeriod, type: 'ema', weight: pairWeights.ema9_20 },
+      { id: 'ema_primary', fast: normalizedConfig.fastPeriod,
+        slow: normalizedConfig.slowPeriod, type: 'ema', weight: pairWeights.emaPrimary },
       { id: 'ema20_50',  fast: 20,  slow: 50,  type: 'ema', weight: pairWeights.ema20_50 },
       { id: 'ema50_200', fast: 50,  slow: 200, type: 'ema', weight: pairWeights.ema50_200 },
       { id: 'sma20_50',  fast: 20,  slow: 50,  type: 'sma', weight: pairWeights.sma20_50 },
@@ -174,8 +176,6 @@ class EMASMACrossoverSignal {
     ];
 
     this.configProvider = configProvider;
-    this.slowestPair = this.pairs.reduce((max, pair) => Math.max(max, pair.slow), 0);
-    this._applyConfig(readConfig(config));
 
     // --- internal state ---
     this.crossoverState = {};      // { pairId: { side, barsAgo } }
@@ -201,14 +201,31 @@ class EMASMACrossoverSignal {
       this.divergenceHistory[p.id] = [];
     }
 
+    this._applyConfig(normalizedConfig);
     console.log(`[EMASMACrossover][CONFIG] ${JSON.stringify(this.configReceipt)}`);
   }
 
   _applyConfig(cfg) {
+    const primaryPair = this.pairs[0];
+    if (primaryPair.fast !== cfg.fastPeriod || primaryPair.slow !== cfg.slowPeriod) {
+      primaryPair.fast = cfg.fastPeriod;
+      primaryPair.slow = cfg.slowPeriod;
+      this.crossoverState[primaryPair.id] = { side: 'none', barsAgo: 999, crossPrice: null, crossBarIndex: null };
+      this.prevSpreads[primaryPair.id] = null;
+      this.divergenceHistory[primaryPair.id] = [];
+    }
+    this.slowestPair = this.pairs.reduce((max, pair) => Math.max(max, pair.slow), 0);
+    this.emaReversalDefinition = Object.freeze({
+      ...EMA_REVERSAL_ALGORITHM,
+      pair: `ema${cfg.fastPeriod}_${cfg.slowPeriod}`,
+      fastPeriod: cfg.fastPeriod,
+      slowPeriod: cfg.slowPeriod,
+    });
     this.cfg = cfg;
     this.entryEventsOnly = cfg.entryEventsOnly;
     this.confirmBars = cfg.confirmBars;
-    this.warmupBars = Math.max(cfg.warmupBars, this.entryEventsOnly ? this.slowestPair : 1);
+    // Every new position freezes this primary pair's entry measurements for its reversal exit.
+    this.warmupBars = Math.max(cfg.warmupBars, cfg.slowPeriod, this.entryEventsOnly ? this.slowestPair : 1);
     this.configReceipt = configReceipt(cfg, this.warmupBars);
   }
 
@@ -402,10 +419,10 @@ class EMASMACrossoverSignal {
       diagnostics: funnel,
       maValues,              // expose raw MA values for dashboard
       emaCrossReversal: {
-        definition: EMA_REVERSAL_DEFINITION,
+        definition: this.emaReversalDefinition,
         entry: {
-          fastValue: maValues[`ema${EMA_REVERSAL_DEFINITION.fastPeriod}`],
-          slowValue: maValues[`ema${EMA_REVERSAL_DEFINITION.slowPeriod}`],
+          fastValue: maValues[`ema${this.cfg.fastPeriod}`],
+          slowValue: maValues[`ema${this.cfg.slowPeriod}`],
           observedAtMs: candle.etime ?? null,
           historyLength: closes.length,
         },
@@ -669,6 +686,6 @@ class EMASMACrossoverSignal {
   }
 }
 
-EMASMACrossoverSignal.EMA_REVERSAL_DEFINITION = EMA_REVERSAL_DEFINITION;
+EMASMACrossoverSignal.EMA_REVERSAL_ALGORITHM = EMA_REVERSAL_ALGORITHM;
 
 module.exports = EMASMACrossoverSignal;
