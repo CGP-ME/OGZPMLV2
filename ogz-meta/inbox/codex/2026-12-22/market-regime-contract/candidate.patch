@@ -1,0 +1,34 @@
+diff --git a/core/StrategyOrchestrator.js b/core/StrategyOrchestrator.js
+index 7f4c13dc..851a13cb 100644
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -1750,14 +1750,16 @@ class StrategyOrchestrator {
+ 
+         const regimeConf = regime.confidence || 0;
+         const regimeName = regime.currentRegime.toLowerCase();
+-        const isBullRegime = regimeName.includes('bull') || regimeName.includes('uptrend') || regimeName.includes('accumulation');
+-        const isBearRegime = regimeName.includes('bear') || regimeName.includes('downtrend') || regimeName.includes('distribution');
++        // TradingLoop preserves RegimeDetector's directional labels here.
++        const isBullRegime = regimeName === 'trending_up' || regimeName.includes('bull') || regimeName.includes('uptrend') || regimeName.includes('accumulation');
++        const isBearRegime = regimeName === 'trending_down' || regimeName.includes('bear') || regimeName.includes('downtrend') || regimeName.includes('distribution');
+ 
+         // Structural: no directional regime (ranging/volatile/unknown) → no directional vote
+         if (!isBullRegime && !isBearRegime) return null;
+ 
+-        const isBullTrend = trend === 'bullish' || trend === 'uptrend';
+-        const isBearTrend = trend === 'bearish' || trend === 'downtrend';
++        // IndicatorEngine SuperTrend reaches this strategy as 'up' or 'down'.
++        const isBullTrend = trend === 'up' || trend === 'bullish' || trend === 'uptrend';
++        const isBearTrend = trend === 'down' || trend === 'bearish' || trend === 'downtrend';
+ 
+         // Trend alignment modulates confidence — multipliers, not gates (let it flow)
+         let trendMult;
+@@ -2140,7 +2142,7 @@ class StrategyOrchestrator {
+    * 
+    * @param {Object} indicators - From IndicatorEngine.getSnapshot()
+    * @param {Array} patterns - From EnhancedPatternRecognition.analyzePatterns()
+-   * @param {Object} regime - From MarketRegimeDetector.analyzeMarket()
++   * @param {Object} regime - TradingLoop projection of RegimeDetector.detect()
+    * @param {Array} priceHistory - Candle history
+    * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, mtf, tpoResult, price }
+    * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }

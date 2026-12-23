@@ -1,3 +1,11 @@
+## 2026-12-23 — Repair MarketRegime consumption of actual directional labels
+
+- **Problem:** The strategy registration did not recognize `trending_up`/`trending_down` from the active RegimeDetector or `up`/`down` from IndicatorEngine. Its existing optional strategy therefore discarded current directional evidence when enabled.
+- **Change:** Correct the existing consumer mapping and stale producer comment in StrategyOrchestrator; preserve legacy labels, numeric confidence/confirmation/sizing values and all seven disabled profile switches. No new strategy policy or wrapper.
+- **Executed evidence:** [Author before/after](ogz-meta/inbox/codex/2026-12-22/market-regime-contract/README.md) exercises actual indicators/detector, retained registration, full orchestrator, sandbox settings save and exit contract across 15 cases. Strong directions change from no candidate to corresponding 0.8 votes; ranging/unavailable/disabled cases remain holds, opposing evidence retains existing treatment.
+- **Independent review:** [Exact pinned Astra comparison](ogz-meta/inbox/codex/2026-12-22/market-regime-review/README.md) independently executes actual TradingLoop capture/gather projection, producers and consumer in 23 cases per tree; 106 comparisons pass. Clean scoped disposition under Trey's Mercury exception. Normal routing still makes zero MarketRegime calls; no paid Mercury call.
+- **Limits/activation:** This is isolated mechanism verification, including an enabled sandbox, not a paper fill or profitability claim. Production remains disabled; no PM2 restart or config change occurred for this delivery. The under-warmup diagnostic is explicitly not a natural entry. Customer Save/browser and later enabled runtime behavior remain separately unproved. Existing values are recorded in the running register; complete receipts are compact archives.
+
 ## 2026-12-23 — Deliver explicit optional fees and the zero modeled default
 
 - **Problem/authority:** The inherited root fee settings still differed from Git: Trey repeatedly specified zero modeled stock commission by default and optional backtest fee flags, not hardwired broker charges. Deliver only that existing fee-object correction; other inherited sizing/exit changes remain separate.

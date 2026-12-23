@@ -1,0 +1,55 @@
+{
+  "archiveSha256": "9af8d06d894b4573316ebd404f90f07d823af10ecb13997efcf5dafbfb711928",
+  "members": [
+    {
+      "path": "after-command.json",
+      "bytes": 334,
+      "sha256": "87665a5c7709343fc36edd0a8b5236b55766b4db1cea5cea3b25cd8002285ad4"
+    },
+    {
+      "path": "after.log",
+      "bytes": 140205,
+      "sha256": "e7224a4f34208733829037f00fdc4f79bf1c42712dca9ea48ad6b6f4ec74bc9d"
+    },
+    {
+      "path": "before-command.json",
+      "bytes": 335,
+      "sha256": "c5b4b9f7714e40279d313e2f2fa1a1bacc24cdaf5584d156bba17ce2613719a5"
+    },
+    {
+      "path": "before.log",
+      "bytes": 39967,
+      "sha256": "78957ef6949d333a605a2b1e52442cbc1cc47c3ffb5f72b78ba789c4ac41660c"
+    },
+    {
+      "path": "comparison.json",
+      "bytes": 20019,
+      "sha256": "367674928d34bed4507977814283f5aea3dce8f81a7257554d724ad050b0ede3"
+    },
+    {
+      "path": "setup-failure-01-before-command.json",
+      "bytes": 335,
+      "sha256": "46a8ae1b92d2906d0fd6401cf3eb10603e7b0944e4b8af62218c180e72ad2668"
+    },
+    {
+      "path": "setup-failure-01-before.log",
+      "bytes": 1523,
+      "sha256": "d291927ee8f8c9fe1d6202fcfc4191346f0d7240d570ef765a80870518066568"
+    },
+    {
+      "path": "setup-failure-02-before-command.json",
+      "bytes": 335,
+      "sha256": "46a8ae1b92d2906d0fd6401cf3eb10603e7b0944e4b8af62218c180e72ad2668"
+    },
+    {
+      "path": "setup-failure-02-before.log",
+      "bytes": 1523,
+      "sha256": "60ab4192f8c30272a73c312de1fa923d08afea7627f7d753a5a76344c89980fd"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 6463,
+      "sha256": "643de210b43ba042447f668deb96073f1ea0ed4e74369613e81a14cf6369ea7e"
+    }
+  ]
+}

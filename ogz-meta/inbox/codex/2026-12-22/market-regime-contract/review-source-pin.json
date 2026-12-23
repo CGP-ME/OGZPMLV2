@@ -1,0 +1,7 @@
+{
+  "base": "c652b6e95458336dffddf9153fc762eeb2b70efa",
+  "candidate": "276327f74f4d745b55cff9b2e7cf42638b23b994",
+  "paths": [
+    "core/StrategyOrchestrator.js"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "archiveSha256": "889f12e67b24add408ed352aa24f78a64ac0779d574bb004966d439c4f6960d0",
+  "members": [
+    {
+      "path": "base-results.json",
+      "bytes": 24242,
+      "sha256": "3ccb0482429d5a09061ee9fa5ca7c37622b445768d4d702c9434a243fccb0aff"
+    },
+    {
+      "path": "base-run-1-command.json",
+      "bytes": 810,
+      "sha256": "78916fa6f4e96ab23057b72f3b7fce82468957b70b12a82188c313105f3c7645"
+    },
+    {
+      "path": "base-run-1.log",
+      "bytes": 21417,
+      "sha256": "39d54bd8a08fa0c8cca2d1778aca8cc58e68b3fde9229ea5f823862ec8801650"
+    },
+    {
+      "path": "candidate-results.json",
+      "bytes": 36916,
+      "sha256": "4eaa1f61f80bbb83f4c10c2fd77d43067a9d714c7d08cebfdd762796f234258d"
+    },
+    {
+      "path": "candidate-run-1-command.json",
+      "bytes": 733,
+      "sha256": "fb980d9e517caa698cab50762933d35bc72ae80c0b020c06f74b7efe9b295000"
+    },
+    {
+      "path": "candidate-run-1.log",
+      "bytes": 2498,
+      "sha256": "0bed6cd3901d3e5fdedeb63ac890ba46a5d0c650625ed77334ef1fb0102473a4"
+    },
+    {
+      "path": "candidate-run-2-command.json",
+      "bytes": 733,
+      "sha256": "683a9df62f0ecf936d3b5975139dc745a3a846f3f5b6971f06ff1e177a57cd5e"
+    },
+    {
+      "path": "candidate-run-2.log",
+      "bytes": 29661,
+      "sha256": "e01d9f8b1b2dbab8bf301a53f90a9c96862c1316663eccfd5ed90b94da7e458a"
+    },
+    {
+      "path": "candidate-run-3-command.json",
+      "bytes": 820,
+      "sha256": "adbc1033d7c71bed937b49c80191d607728d596e042cd8a031180655e2d2d03f"
+    },
+    {
+      "path": "candidate-run-3.log",
+      "bytes": 29703,
+      "sha256": "dac1804ce2ef89d698e30d2da3f79ef106c308e7574e1e823333abd049980144"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 195534,
+      "sha256": "98c9946eb00dad0b76c066062a4cab90c04bbb36b0bddd9883506352eab736ad"
+    },
+    {
+      "path": "verified-results.json",
+      "bytes": 4589,
+      "sha256": "62481bd9ca5d1fa389133eb0cc4a8f26314cf6a37c06ee99d0bab926afaac881"
+    }
+  ]
+}

@@ -919,3 +919,10 @@ separate from proving these mechanisms.
 - **Producer/consumer:** Canonical `fees` / named fee-profile descriptor -> ConfigLoader -> FeeModel -> OrderExecutor/StateManager -> journal and BacktestRecorder. The authenticated settings response exposes model, maker/taker, per-share/minimum and slippage controls.
 - **Evidence:** [Default delivery and replay](../../2026-12-22/fees-default-delivery/README.md), [independent execution](../../2026-12-22/fees-default-review/README.md). Ordinary default commissions are zero; explicit existing profiles remain selectable. The December 23 read-only runtime response matches the six exposed canonical controls.
 - **Limits:** Loaded controls are not a natural new fill or browser Save/render proof. Broker actual fees versus configured estimates and the separately reproduced legacy short-close fee-sign defect remain explicit; no broker rates or profitability were certified.
+
+### December 23 — MarketRegime directional provenance (OBS-002, OBS-006)
+
+- **Question:** Does the optional MarketRegime strategy recognize the regime and indicator directions that the actual producers emit?
+- **Path:** IndicatorEngine / RegimeDetector -> TradingLoop captured projection -> retained MarketRegime registration -> orchestrator confirmation/selection/exit contract. ConfigLoader's existing enable switch remains the owner of participation.
+- **Evidence:** [Before/after producer-consumer execution](../../2026-12-22/market-regime-contract/README.md) and [independent exact-source review](../../2026-12-22/market-regime-review/README.md) establish directional mapping, contrasting regimes and disabled normal routing.
+- **Limits:** All seven operator profiles still disable MarketRegime. No natural enabled decision, fill, calibration or browser proof is claimed; activation remains separate. Unavailable/opposing confirmation receipts retain existing policy, not invented confirmations.
