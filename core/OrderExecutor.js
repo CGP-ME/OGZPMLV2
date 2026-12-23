@@ -2265,20 +2265,34 @@ class OrderExecutor {
     return this.ctx.config.tradingMode === 'TEST' || this.ctx.testMode === true;
   }
 
+  _patternOutcomeEvidence(trade) {
+    const pattern = this._firstPatternWithOutcomeFeatures(trade);
+    const eligibility = {
+      status: !pattern ? 'unavailable' : (this._patternOutcomeRecordingDisabled() ? 'disabled' : 'eligible'),
+      reason: !pattern ? 'no_entry_features' : (this._patternOutcomeRecordingDisabled() ? 'test_mode' : 'entry_features_available'),
+      featureSchema: pattern?.featureSchema ?? null,
+      featureCount: pattern ? pattern.features.length : 0,
+      // Eligibility is captured with completed accounting; it is not a claim
+      // that the subsequent memory write succeeded.
+      outcomeRecorded: null,
+    };
+    return { pattern, eligibility };
+  }
+
   _recordClosedTradePatternOutcome(trade, completedTrade) {
     // StateManager produces this record only after the whole position closes.
     // A fill's price return is not the completed position's net result.
     if (!completedTrade) return false;
-    const pattern = this._firstPatternWithOutcomeFeatures(trade);
+    const { pattern, eligibility } = this._patternOutcomeEvidence(trade);
     const patternName = this._firstNonEmptyString(pattern?.name, trade?.entryStrategy, trade?.strategy);
 
-    if (!pattern) {
+    if (eligibility.status === 'unavailable') {
       console.error(`[PATTERN][OUTCOME] skipped tradeId=${completedTrade.tradeId} reason=no_entry_features`);
       this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
       return false;
     }
 
-    if (this._patternOutcomeRecordingDisabled()) {
+    if (eligibility.status === 'disabled') {
       console.log('TEST MODE: Would record P&L pattern but SKIPPING - pattern base protected');
       return false;
     }
@@ -2533,7 +2547,7 @@ class OrderExecutor {
     return stopPercent;
   }
 
-  _buildExecutionFill({ exitPlan, executedExitPlan, tradeResult, fillPrice, fee, exitIntent, lifecycleState, confirmedAtMs, eventTimeMs, simulated, recordingFailure }) {
+  _buildExecutionFill({ exitPlan, executedExitPlan, tradeResult, fillPrice, fee, exitIntent, lifecycleState, confirmedAtMs, eventTimeMs, simulated, recordingFailure, learningOutcomeEligibility }) {
     const tradeId = this._firstNonEmptyString(executedExitPlan?.tradeId, exitPlan?.tradeId);
     const intentId = this._firstNonEmptyString(exitIntent?.intentId);
     const brokerOrderId = this._firstNonEmptyString(tradeResult?.orderId);
@@ -2588,6 +2602,7 @@ class OrderExecutor {
       expectedTradeRevision: exitIntent.tradeRevision,
       executionMode: executedExitPlan.executionMode,
       simulated,
+      learningOutcomeEligibility,
       ...(recordingFailure ? { recordingFailure } : {}),
     };
   }
@@ -5105,6 +5120,7 @@ class OrderExecutor {
               eventTimeMs: exitTimestamp,
               simulated: this.ctx.backtestMode === true || this.ctx.paperTrading === true,
               recordingFailure: backtestRecordResult?.failure || null,
+              learningOutcomeEligibility: this._patternOutcomeEvidence(buyTrade).eligibility,
             }));
 
             // Confirmed execution fill is the only active-trade mutation path.
@@ -5711,6 +5727,7 @@ class OrderExecutor {
             eventTimeMs: exitTimestamp,
             simulated: this.ctx.backtestMode === true || this.ctx.paperTrading === true,
             recordingFailure: backtestRecordResult?.failure || null,
+            learningOutcomeEligibility: this._patternOutcomeEvidence(shortTrade).eligibility,
           }));
 
           if (!closeResult.success) {

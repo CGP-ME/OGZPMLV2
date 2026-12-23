@@ -1,3 +1,9 @@
+## 2026-12-23 — Persist completed-trade learning eligibility with accounting
+
+- **Problem/change:** Missing entry features previously left only a transient learning-skip message. The existing feature owner now supplies a named eligibility receipt to the existing full-completion state/ledger write and the later learning attempt. Available, missing and test-disabled inputs remain distinct; outcomeRecorded is null, not fabricated success.
+- **Actual verification/review:** [Delivery](ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/DELIVERY.md) includes actual long/short entry, partial/full exit, journal and ledger checks. Independent Astra executed six base/candidate contrasts with real feature availability and separate-process state restore;26 execution and22 completion fields per contrast preserve economics. Root separately executed all six cases on the exact two-file delivery candidate after excluding unrelated pending timing work. Clean review under Trey's Mercury exception.
+- **Limits:** No additional persistence path or trade blocking. The later learning write remains separate from eligibility; automatic bank persistence and crash gaps are not claimed solved. Existing records are not retroactively labeled. New runtime/customer-visible observation remains pending. No numerical or strategy policy change; other inherited edits preserved.
+
 ## 2026-12-23 — Keep dashboard viewers from claiming the bot role
 
 - **Problem/change:** The authenticated identify handler accepted a session-ticket viewer as the trading bot. Require its existing bot-authenticated credential result before role assignment. Normal viewers and the production bot retain their paths; reconcile only this inherited four-line change.

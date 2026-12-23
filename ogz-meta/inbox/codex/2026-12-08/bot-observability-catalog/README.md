@@ -1005,3 +1005,10 @@ separate from proving these mechanisms.
 - **Path/surface:** HTTP session ticket -> WebSocket authentication -> identify role owner -> relay/cache and journal/settings request targets. Role requires the existing bot credential result.
 - **Evidence:** [Delivery and independent actual server/client cases](../../2026-12-23/dashboard-bot-identity/DELIVERY.md) reproduce the old role claim and verify refusal, real-bot replies, retained cache and continuing dashboard use.
 - **Limits:** Isolated role verification; local HTTP token containment passes. Public hostname unreachable; repository-wide scan has historical unclassified flags. This does not establish runtime activation, browser display or OS process identity.
+
+### December 23 — Completed-trade learning eligibility
+
+- **Question:** Was the completed position eligible to teach pattern memory, and if not, were its entry features missing or recording explicitly disabled?
+- **Path/surface:** OrderExecutor's preserved entry-feature selector -> execution fill -> StateManager completed record and decision-ledger outcome -> existing later memory attempt. Inspect learningOutcomeEligibility.status/reason/featureSchema/featureCount.
+- **Evidence:** [Delivery and independent cold reload](../../2026-12-23/completed-learning-eligibility/DELIVERY.md) preserve accounting across both directions and partial/full exits; valid and truly unavailable features were executed.
+- **Limits:** outcomeRecorded:null is eligibility, not a successful or disk-persisted memory write. Historical records remain unlabeled. Isolated proof; runtime and browser observation pending.

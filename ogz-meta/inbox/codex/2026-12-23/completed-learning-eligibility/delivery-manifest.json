@@ -1,0 +1,436 @@
+{
+  "source": "Root actual entry/exit/journal/ledger execution and independent completed-position review",
+  "date": "2026-12-23",
+  "whyKept": "Durable completed learning eligibility without changing accounting",
+  "deliveryBase": "84603505d43b18b23347c979fb75d085f095cd6f",
+  "deliveredSource": {
+    "core/OrderExecutor.js": "03f5b34dce312866358d94f8470197a8f8aa8a0ccacdcb2d21fb4b80f59ce5f5",
+    "core/StateManager.js": "7902e9623222e1e8b467e71d37cd9469b88dfc4048f367d447e96716563c3c7f"
+  },
+  "archive": {
+    "bytes": 2235433,
+    "sha256": "d2e308d63720cd5f405c781e7aa9b8e93023055292989023303d365cd79d69be"
+  },
+  "members": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/README.md",
+      "bytes": 2832,
+      "sha256": "978514986b32444faaad9447540c55533bbcd11e308127437eda673ceb094bc8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/base-02.command.json",
+      "bytes": 458,
+      "sha256": "3856c1682f29440db4bce4ecfb14f78fc0c9810b677cebe5a44cd31a51013a04"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/base-02.log",
+      "bytes": 47970,
+      "sha256": "13410442d709542dfe2c6af72b76a39f4b2cd2045e3744e6b6bf5cfd64847518"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/base-02.results.json",
+      "bytes": 18915,
+      "sha256": "295177d0a95d2c0db4f6794b10dd41f95eac6907c32a50d9a2f37df675055edc"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/candidate-02.command.json",
+      "bytes": 463,
+      "sha256": "8f2d71eefe73cfbc7c8d661034c8171ce86bf0137abfd1b97fd6400a3da965a5"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/candidate-02.log",
+      "bytes": 50171,
+      "sha256": "756237a97916c909b7bb8e0a457a57c13ef33efcd51046cb7f367c866d72613f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/candidate-02.results.json",
+      "bytes": 22064,
+      "sha256": "0e97dc42715801b7cc3bfdfd75383b3c9036be10d6976faa75d9f86596571366"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/comparison.json",
+      "bytes": 7476,
+      "sha256": "54d3936eefa9ab4e6c2006652e67512f3b944e3d6994acdfe23cd47345e2f97c"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+      "bytes": 11981,
+      "sha256": "01114ab2398e48203644330e86a6738e078839a9796b7c0446f9d6a1f8fdd7b9"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/base-source.json",
+      "bytes": 531201,
+      "sha256": "e26f0d7fb99a42eb7991c93bd1095a98c184f03ba2572783421e33ab847a93fe"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/delivery.cjs",
+      "bytes": 240,
+      "sha256": "122f92c1eddf066fb1e5c8738b9ad2a411cde31800d84ba1f4568206057c8e60"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/delivery-source.json",
+      "bytes": 521979,
+      "sha256": "eef4eb70ca69c917eae538347bb1e22cb746ab1de1103afd02c9c0257bcf0e3e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/delivery-execution.command.json",
+      "bytes": 562,
+      "sha256": "8b0c66dc672fb875b028ac9895de909e6621ef96e360ff7567b87733096fb694"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/delivery-execution.log",
+      "bytes": 50324,
+      "sha256": "483a2147a1bf490bc1429cbc300bd67b6b36120695df73c5f2db881686267307"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/delivery-execution.results.json",
+      "bytes": 22223,
+      "sha256": "5910714f337131bd982fb15e3dca48e9e9102a20fffc345bd24bf36792313684"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/review-input/candidate.patch",
+      "bytes": 4483,
+      "sha256": "2a3e10cd4dce548c19618b84bddadb8d042e1bbf3afabd40d0a886ec33d1e914"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/review-input/manifest.json",
+      "bytes": 39140,
+      "sha256": "8a73982e134c3933c729069dec0cf84e434bdac9eed00919c79ee61f2aba5e13"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-unavailable-v1.command.json",
+      "bytes": 709,
+      "sha256": "a005cb99fa7f7b9aee9fedd3bc91431a1295541503220c770a64a9c70655acce"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-unavailable-v1.result.json",
+      "bytes": 88278,
+      "sha256": "eced9165bb1f0692d2cb23cf53c9d1a5a33445e07e2a0a730b6cedebdc137d47"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-disabled-v1.result.json",
+      "bytes": 95588,
+      "sha256": "4488018ab9770318758a2b7a61062047548937af47f822a604ea896f90de42fa"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/README.md",
+      "bytes": 6572,
+      "sha256": "dfd174a3a88a700df086fe3b82661bfaf79fda4299587202fcf451e4235c9384"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v6.command.json",
+      "bytes": 708,
+      "sha256": "e824b1dcfaed72491a8585a69d90b05e5f2ecf01f81404cd6896b6a3f1a700b7"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v2.command.json",
+      "bytes": 829,
+      "sha256": "fc1a38c5f7ea24e5decc18c03e831f357c528b1c29059a42c12c563b0552dddd"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-disabled-v1.result.json",
+      "bytes": 94445,
+      "sha256": "ee716a13863fa11f5385b365b85dfbfa0dafafbfc75f335c15d155521d2bcba6"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v1.log",
+      "bytes": 99842,
+      "sha256": "811c872d0b4370c25b28f1779c2c7f170397a299bc3ba2f415e0c7aa01080756"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v1.result.json",
+      "bytes": 94458,
+      "sha256": "b7e2beeccf319eaa949717d3b221a8dd3f4b694011c90145810bc41e283f94ea"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-disabled-v1.log",
+      "bytes": 99948,
+      "sha256": "a797f106d41c3d665f194610bbeaf0eaa282e1fa9e188988163418f2bc5d2e12"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-disabled-v1.log",
+      "bytes": 99858,
+      "sha256": "e9c1f1a5dcfe1265811aeffa0ebc8c3fec9791c5cb6f9a0c71b3afff37fcdddd"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v6.result.json",
+      "bytes": 95586,
+      "sha256": "bcdc9c5eead7aec1e9d771a206782ab30a70ee2b46efefd5d8a866d2dadd9601"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v7.log",
+      "bytes": 99966,
+      "sha256": "c886aa849c21c31c950a3877d3b06b2c2b744e008c031d127a821fb7c9925cc6"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-unavailable-v1.result.json",
+      "bytes": 89140,
+      "sha256": "9364ac187e45c1626b781468a0ee8de173c430d340e4bbe6f637e0e5d9a2d440"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v4.log",
+      "bytes": 70345,
+      "sha256": "9528d9133ff7538a163ac1d05120f64fce8b49bb17cf3bab412c7c8f555e5088"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-valid-v1.command.json",
+      "bytes": 709,
+      "sha256": "0be1774d5a41ba6861206e8e52ad1806ef2110ebc4ec5253b49f1db1825853dc"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-disabled-v1.command.json",
+      "bytes": 707,
+      "sha256": "6f09abcb2735b189b83c26d67cf119d7f570dc6948c69cedef63d2ea42e2325b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v3.log",
+      "bytes": 69998,
+      "sha256": "4cfdbe91f4967b4c610ebcca3ee5aba72ad99b3d9bd8af37e4bdd49bdb1f15e1"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-valid-v1.result.json",
+      "bytes": 95661,
+      "sha256": "a75bb615af07efecbfdb7d12d5f8db664afa46afc1747660da474e9f48701efa"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v6.log",
+      "bytes": 99978,
+      "sha256": "f0a88c8235004edf0c4c29e0ee5d4242901f804d5f1614ce822f7b5466d5c825"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v2.result.json",
+      "bytes": 94458,
+      "sha256": "4c4dd08b825e9ab049e7e79e72ecb487805c47fb1ccae126fbad10269d1d83b6"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/compare.py",
+      "bytes": 4091,
+      "sha256": "4a4aa60598466273acc0169412dc224f7e580a731f26d39cc8b45378a8da42cb"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-unavailable-v1.command.json",
+      "bytes": 715,
+      "sha256": "ba52b710737f8c3b92bc108e4242af225fad696ef057f5f2bcb527dcacfcf0e8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v1.log",
+      "bytes": 70035,
+      "sha256": "85003242a30ccf8bc3609b5bfdfbe09e5ff04527c3bab30bc2535b76efd5f804"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v4.command.json",
+      "bytes": 708,
+      "sha256": "e824b1dcfaed72491a8585a69d90b05e5f2ecf01f81404cd6896b6a3f1a700b7"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-unavailable-v1.log",
+      "bytes": 99802,
+      "sha256": "97373480d4e84150dd1f08a88c490cf00413693808c354edbba018ea2b5106a4"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v3.command.json",
+      "bytes": 708,
+      "sha256": "97f10ac93cd9463bf05f16ba6a681d31b26ec998d81f511d202a8dcd9e434493"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-disabled-v1.result.json",
+      "bytes": 95513,
+      "sha256": "a4e8aa9eaecf8b5cc5bb5604da33d9aad8a9752139ebb49e56f95f3afffa1e56"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v2.log",
+      "bytes": 1179,
+      "sha256": "1a3eceb68618715032291c145f8cb0d0fdc57c0f2056469a401e81c6ef1ec73a"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-disabled-v1.log",
+      "bytes": 100524,
+      "sha256": "dac768b88f32e52a0a05279ef65fd7d0fb3fc1c6b9a283f3b4535d250eaaf22e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-unavailable-v1.log",
+      "bytes": 99779,
+      "sha256": "b13f83434c46373e2e3cc15fe5e09e89026423da28ad36e2cf23a2e3a8dac224"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v1.command.json",
+      "bytes": 708,
+      "sha256": "97f10ac93cd9463bf05f16ba6a681d31b26ec998d81f511d202a8dcd9e434493"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v5.command.json",
+      "bytes": 708,
+      "sha256": "e824b1dcfaed72491a8585a69d90b05e5f2ecf01f81404cd6896b6a3f1a700b7"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-valid-v1.log",
+      "bytes": 99868,
+      "sha256": "9a04b2cfd87e33110ee1ab3dcde6a8289c9ee3a1409028109d4f445e5db04f2d"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-disabled-v1.log",
+      "bytes": 99970,
+      "sha256": "d5e972515dbc52d09fb4012d5fc89972aa0dbb87b6e3d06a6cc34c590a97c136"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v5.log",
+      "bytes": 135881,
+      "sha256": "41709b9c1d794b30a90a5ef7f65180c4a7d38d00718fc7fdc8d3b93c314acd68"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-valid-v1.command.json",
+      "bytes": 704,
+      "sha256": "14d235271feae7e221eefeeaa1270ad6f0feab77311225f6eaab39576c4391ca"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/artifact-manifest.json",
+      "bytes": 6858,
+      "sha256": "4a21a936778b656e0751dad5f5efd20fe1aa97e18e5c7a8f5147d6c4ab7b4bcc"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-valid-v1.result.json",
+      "bytes": 94533,
+      "sha256": "780f70bb2851e1376e1d8de72b121467c89d7cbcddac648f4cb60e4253d42069"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-disabled-v1.command.json",
+      "bytes": 711,
+      "sha256": "c6359d78ca7294e53a7642b68a86bea925e09ced294546a65dd9592e4043b671"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-unavailable-v1.command.json",
+      "bytes": 714,
+      "sha256": "87380cb84784050fe717c8243a5f29495f8428e5a8b505f08f4ddbdfebc2f634"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v7.command.json",
+      "bytes": 834,
+      "sha256": "3b607446dd29d9c86bddc7c26324b856ae664323c36eb2a851f9e4f60c84d4bd"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/source-pin.json",
+      "bytes": 40263,
+      "sha256": "8263cc8d90c5ca7837058abbf9081cc6ca484b7b53b1b4691e162d3bc7f5b7d1"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-unavailable-v1.command.json",
+      "bytes": 710,
+      "sha256": "57365cd4828917689d8c007c64e82ecd5b70f3c1e748ca7e3bbfd5af586c57ae"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-disabled-v1.command.json",
+      "bytes": 712,
+      "sha256": "0450dd0a81653b789e6171ed2a9ba642fea55bff07e003e655d163c2cd990da3"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-valid-v1.log",
+      "bytes": 100000,
+      "sha256": "0901cee24cda3b7cb434965fcd9ae04557edced40a46c54480933482f7a731b7"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-unavailable-v1.result.json",
+      "bytes": 88203,
+      "sha256": "dae9cfbe1c82391db54e9f71da8d8fbd567ac1323e7a2b5db4a4b645cf51a40b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-short-disabled-v1.result.json",
+      "bytes": 94520,
+      "sha256": "1633a7db5f9f0cba509c5c821cf83e1962469e6ab1a49ae39ef0f91b1a30bbb9"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid.command.json",
+      "bytes": 708,
+      "sha256": "97f10ac93cd9463bf05f16ba6a681d31b26ec998d81f511d202a8dcd9e434493"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v2.log",
+      "bytes": 99838,
+      "sha256": "7c820cfac38622daf9b9df4aee9efc5f1674a8919810e9ddccc48a21df04b667"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid.log",
+      "bytes": 1263,
+      "sha256": "5af78c5b0464ccd3b039f2aa30a46f5e231c734c01cd1245647a451068b0720e"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-valid-v1.command.json",
+      "bytes": 703,
+      "sha256": "bc809379cbaf2d738f34994d5b494a94a49452a943cfa1d1a7b1461e0d98f95b"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/freeze-receipt.json",
+      "bytes": 788,
+      "sha256": "1fff4e3eab7aa97fb0813b3c8fd547a387041b38a82d82fd02f5d0586ed2cdf8"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/run.py",
+      "bytes": 1351,
+      "sha256": "076376d1741c568f8e193265842971e18f24d1dcb718ce51a946ccae67650104"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v2.command.json",
+      "bytes": 708,
+      "sha256": "97f10ac93cd9463bf05f16ba6a681d31b26ec998d81f511d202a8dcd9e434493"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-unavailable-v1.result.json",
+      "bytes": 89065,
+      "sha256": "4cad20b74a93ff2832a6110dcff74672d01093ed11cf7d8a248d674b903f931f"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-short-unavailable-v1.log",
+      "bytes": 99922,
+      "sha256": "f28af6938c86f18b803c2d8805d9fe6c2bfe8994ebd37723262f73d4041071fc"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/verification-summary.json",
+      "bytes": 7133,
+      "sha256": "758ed4dd8b635918a27a586440c018acbf7a57023e511a1e76f19affc47b196d"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-valid-v7.result.json",
+      "bytes": 95586,
+      "sha256": "818c5dc978747b0868d160eaabb7c637b25fb03d6eef44d60bc50b8f098eb632"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/MANIFEST.md",
+      "bytes": 974,
+      "sha256": "cc09f3d00b9b147eef533f9758e737d4c1bb44eb9ce75819f6b9a533fd28cbb5"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/candidate-long-unavailable-v1.log",
+      "bytes": 99907,
+      "sha256": "ec82312286a78f7c4e6465b7ed5e87be6c314d300ddc993742d4d9eaba69f578"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/base-long-disabled-v1.command.json",
+      "bytes": 706,
+      "sha256": "163ec4a9a9e53828e85d1c70f74ec900948bcd52f8b66f6105d1e0156e48967d"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/restore.cjs",
+      "bytes": 370,
+      "sha256": "67fb07adee45caf4b1e1f064281223a1dfb37e9c86d11f0e06796fbc83e8215c"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/source.json",
+      "bytes": 1478926,
+      "sha256": "6a5bf085135779a81bc94d3968b8dd830de07de231a8ef5e0396a8dcfb29c9ef"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/additional-source.json",
+      "bytes": 54527,
+      "sha256": "817116165ee39369d49c748ecfe82c8d68b48980e2ae0db689aa07250cb775ae"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/bootstrap.cjs",
+      "bytes": 2411,
+      "sha256": "55f43f717aa712bd92ac69ad2e61ebc268dfe0f12a4096ed9d31302156a06af5"
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility-review/fixtures/probe.cjs",
+      "bytes": 5882,
+      "sha256": "f7ba20d7aefe14c52c1f5dea50eb62de7fc7ae7a0300199b2ae4744c7c97763f"
+    }
+  ]
+}

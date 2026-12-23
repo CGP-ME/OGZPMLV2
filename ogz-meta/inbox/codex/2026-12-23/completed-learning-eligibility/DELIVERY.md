@@ -1,0 +1,11 @@
+# Completed-position learning eligibility delivery
+
+The existing OrderExecutor entry-feature selector now produces the eligibility receipt used by both the later learning attempt and the completed accounting write. StateManager persists that receipt alongside its existing completed position and decision-ledger outcome. There is no extra state write, restart mechanism, trade gate or replacement learning owner.
+
+Statuses distinguish available entry features, missing entry features and the existing test-mode guard. `outcomeRecorded:null` is deliberate: eligibility does not assert that the later memory write succeeded or reached disk. Partial closes do not publish completed eligibility. Old records are not guessed or rewritten.
+
+Root executed actual entries, half/final exits, state save/load, TradeJournal and ledger consumers for six long/short cases. Independent Astra used its own histories/features and full runner construction, executed six base/candidate contrasts, and cold-loaded the saved state in a separate process. All26 execution and22 completed economic/identity comparisons per contrast match. Valid features produce exactly one in-memory learning outcome;19-bar unavailable features and the test guard produce none. No eligibility case blocks an exit. The independent fixture opened through StateManager and therefore did not establish a TradeJournal entry; its unmatched journal-exit refusal is explicitly documented, while root's separate entry fixture covers the joined journal path.
+
+The independent review qualified the existing timing/EMA working-source dependencies. For atomic delivery, root applied only the reviewed metadata delta onto HEAD84603505, excluded timing and inherited hunks, then executed this exact two-file delivery candidate in all six actual entry/exit cases successfully. Source hashes and commands are retained. No new Jest tests or paid Mercury calls; clean independent Astra review under Trey's exception.
+
+This is isolated behavior and persistence proof. Automatic bank persistence, crash-between-accounting-and-learning, browser rendering, real fills and runtime activation remain separate. No new provisional number was introduced. See ../completed-learning-eligibility-review/README.md for the complete independent result.
