@@ -1,0 +1,79 @@
+{
+  "startedAt": "2026-12-23T00:00:41.089Z",
+  "durationMs": 12000,
+  "sessionAuthentication": true,
+  "messageCounts": {
+    "auth_success": 1,
+    "state_update": 1,
+    "bot_thinking": 1,
+    "broker_status": 9,
+    "settings_result": 1,
+    "depth_update": 138,
+    "market_internals": 36,
+    "price": 297,
+    "ticker_price": 59,
+    "trace_event": 1258,
+    "cvd_update": 13
+  },
+  "traceEventCounts": {
+    "CANDLE_INGRESS": 238,
+    "CANDLE_NORMALIZED": 238,
+    "LAST_PRICE_INFLUENCE": 238,
+    "CANDLE_PROCESSOR_RECEIVED": 238,
+    "CANDLE_ACCEPTED": 238,
+    "CANDLE_OBSERVATION_ONLY": 68
+  },
+  "rawTraceSelection": [
+    "LAST_PRICE_INFLUENCE",
+    "LAST_PRICE_REJECTED",
+    "LAST_PRICE_RESTORE_REJECTED",
+    "NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED",
+    "NATIVE_FEED_SYMBOL_ALARM",
+    "NATIVE_FEED_SYMBOL_HALT",
+    "NATIVE_FEED_RECOVERED"
+  ],
+  "unavailableSettingsResponses": [],
+  "settingsVerified": true,
+  "settingsMismatches": [],
+  "observedControls": {
+    "fees.model": {
+      "value": "percent",
+      "label": "Trading fee model"
+    },
+    "fees.makerFee": {
+      "value": 0,
+      "label": "Maker fee"
+    },
+    "fees.takerFee": {
+      "value": 0,
+      "label": "Taker fee"
+    },
+    "fees.perShare": {
+      "value": 0,
+      "label": "Per-share fee"
+    },
+    "fees.minOrderFee": {
+      "value": 0,
+      "label": "Minimum order fee"
+    },
+    "fees.slippage": {
+      "value": 0.0005,
+      "label": "Simulated fill slippage"
+    }
+  },
+  "settingsFingerprints": [
+    {
+      "fingerprint": "23af35670c403e86e119787a7f75e9008199620ba80079a4e289ff490de1ffb3",
+      "role": "bot",
+      "settings": 26,
+      "internals": 16,
+      "settingsHash": "c27381fb9b9bc5d240cb81e0f1b7069d6f91e3f1c6e9d336436feec8bc60a62b",
+      "internalsHash": "419119a28de4614c544d131c3f3da5c5f21f5ec79591f83fff121141d0014363"
+    }
+  ],
+  "naturalAnalysisCount": 0,
+  "connectionErrors": [],
+  "completedObservationWindow": true,
+  "completedAt": "2026-12-23T00:00:53.132Z",
+  "rawBytes": 330960
+}

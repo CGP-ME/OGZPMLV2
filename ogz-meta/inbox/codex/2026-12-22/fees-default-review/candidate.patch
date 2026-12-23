@@ -1,0 +1,24 @@
+diff --git a/config/settings.json b/config/settings.json
+index 5f05564a..5e8663ef 100644
+--- a/config/settings.json
++++ b/config/settings.json
+@@ -3910,14 +3910,14 @@
+     }
+   },
+   "fees": {
+-    "model": "per_share_minimum",
++    "model": "percent",
+     "makerFee": 0,
+     "takerFee": 0,
+-    "perShare": 0.005,
+-    "minOrderFee": 0.75,
++    "perShare": 0,
++    "minOrderFee": 0,
+     "slippage": 0.0005,
+-    "totalRoundTrip": 0.005,
+-    "safetyBuffer": 0.001
++    "totalRoundTrip": 0,
++    "safetyBuffer": 0
+   },
+   "filters": {
+     "atrEnabled": true,

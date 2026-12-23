@@ -1,0 +1,70 @@
+{
+  "archiveSha256": "78337d85b78d269c119fa7f2ed40fbf3be171f6a1636a4dff0d81021464277b7",
+  "members": [
+    {
+      "path": "base-command.json",
+      "bytes": 1005,
+      "sha256": "fc2e7a14b8ed65b55cbfdc035c86712d288b12c665ca67f5df5249d6b138f4c0"
+    },
+    {
+      "path": "base-result.json",
+      "bytes": 5433,
+      "sha256": "f234220cbb2b5ec67345f90e20549053ee6b4510ddddefa3cd3f6cdbbf9662a1"
+    },
+    {
+      "path": "base.log",
+      "bytes": 9196,
+      "sha256": "9f6568c934eb52b669f5ab3e7e8e6f0a35d7c09b04eaee5585248bfd7595b4e2"
+    },
+    {
+      "path": "candidate-command.json",
+      "bytes": 1015,
+      "sha256": "53b4b305567b0eadedf5627f09549f9c7c8560366d3eaf19e0ff113c79646dd9"
+    },
+    {
+      "path": "candidate-result.json",
+      "bytes": 5272,
+      "sha256": "d9333422588f86f66d217ae3392b22af392c4ed302ea4b587f8418a3071aea56"
+    },
+    {
+      "path": "candidate.log",
+      "bytes": 9038,
+      "sha256": "fb901ac52d1f95116799d645ce45a8ebe8b12d4175fbb3d09029994e11f385e5"
+    },
+    {
+      "path": "fee-profile-replay-command.json",
+      "bytes": 1200,
+      "sha256": "227cc84b3f71e6ea0672a8fd0047dd982a2fa0e7cc2b26bc06ad20645e2e190d"
+    },
+    {
+      "path": "fee-profile-replay-result.json",
+      "bytes": 1814139,
+      "sha256": "ee984d7d2d3478d9bc5eaf54459e27b3c830c7a727c65544ef5b24c1cea21e0e"
+    },
+    {
+      "path": "fee-profile-replay.log",
+      "bytes": 1003542,
+      "sha256": "22270d99fd1a2481d258f1e1632fc91fb083a01f95185f4759c6ce541f45dbae"
+    },
+    {
+      "path": "fixture-profile-save-refusal-command.json",
+      "bytes": 1005,
+      "sha256": "32a0e4321376eb33245dd9237c3f52282a1e2f19aba8b644f6c776358815c639"
+    },
+    {
+      "path": "fixture-profile-save-refusal.log",
+      "bytes": 6256,
+      "sha256": "2c089a09d3291d66c43a4add32e342669a7a43228aca04f9abbd03667b1e055a"
+    },
+    {
+      "path": "qualified-working.command.json",
+      "bytes": 946,
+      "sha256": "80a5d733701a2c818cd22e36810e180958041d433955cb96a5052f1c6d2c1244"
+    },
+    {
+      "path": "qualified-working.log",
+      "bytes": 8643,
+      "sha256": "585aebd8899e3c968a7ca78307feeb6a8317704ef4a0f075990909a161919cb9"
+    }
+  ]
+}

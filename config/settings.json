@@ -3910,14 +3910,14 @@
     }
   },
   "fees": {
-    "model": "per_share_minimum",
+    "model": "percent",
     "makerFee": 0,
     "takerFee": 0,
-    "perShare": 0.005,
-    "minOrderFee": 0.75,
+    "perShare": 0,
+    "minOrderFee": 0,
     "slippage": 0.0005,
-    "totalRoundTrip": 0.005,
-    "safetyBuffer": 0.001
+    "totalRoundTrip": 0,
+    "safetyBuffer": 0
   },
   "filters": {
     "atrEnabled": true,
