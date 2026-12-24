@@ -1,0 +1,10 @@
+'use strict';
+require(process.cwd() + '/test/helpers/require-isolation.cjs')();
+const fs = require('node:fs');
+const path = require('node:path');
+const target = 'core/StateManager.js';
+const original = fs.readFileSync(target, 'utf8');
+const needle = '        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null\n';
+if (original.split(needle).length !== 2) throw new Error('Expected one existing dashboard position projection');
+fs.writeFileSync(target, original.replace(needle, '        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,\n        entrySizing: trade.decisionLedger?.positionSizing ? clonePlain(trade.decisionLedger.positionSizing) : null\n'));
+fs.copyFileSync(path.join(__dirname, 'size-preview.candidate.js'), 'public/js/panels/size-preview.js');

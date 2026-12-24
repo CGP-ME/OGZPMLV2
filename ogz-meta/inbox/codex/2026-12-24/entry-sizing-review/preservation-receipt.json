@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-12-24T01:57:17.230052+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "9a08431b5f9f3b917585ff0166c6172cbc36780d",
+  "trackedStatus": " M CHANGELOG.md\n M core/StateManager.js\n M ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md\n M ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/README.md\n M ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/browser-observe.cjs\n M public/js/panels/size-preview.js\n",
+  "reviewedProductionHostHashes": {
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "public/js/panels/size-preview.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  },
+  "reviewedProductionFilesMatchCandidateAtFinalCheck": true,
+  "reviewerAppliedCandidateToHost": false,
+  "authorSourceFixturesStillPinned": true,
+  "executionSource": "210-file immutable base overlay; exact two-file candidate applied by reviewer only in mandatory isolation",
+  "reviewerWrites": "Only this assigned entry-sizing-review packet",
+  "concurrentWork": "Earlier host verification saw base bytes. After completed outcome was sent, parent delivery applied exactly the reviewed candidate and changed delivery documentation. This final observation qualifies that shared-tree drift; it is not a reviewer edit or fresh runtime proof."
+}

@@ -35,6 +35,13 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 24 — Saved entry sizing reaches the dashboard (OBS-002, OBS-008, OBS-018)
+
+- **Operator question:** What amount did this strategy actually enter, which equity and multipliers determined it, and which limits applied at that entry?
+- **Authoritative path:** OrderExecutor entry receipt -> saved StateManager decision ledger and journal -> scoped dashboard position `entrySizing` -> Entry sizing receipts panel. The panel formats recorded data and no longer calculates its own price/confidence/ATR policy.
+- **Evidence:** [Before/after and independent source review](../../2026-12-24/stop3-customer-browser/README.md) execute long/short entries, journal/state/projection joins, partial/full exits, cold reload and Socket/renderer custody. The recorded entry survives unrelated ticks; missing/flat/disconnected states remain explicit.
+- **Limits:** Isolated synthetic execution and DOM/transport evidence at the source delivery. Running-owner activation and real public-browser amount joins are pending and must be recorded separately. This shows historical entry sizing, not a new order, future risk guarantee or profitability result.
+
 ### December 24 — Customer Save identity and truthful mixed timing (OBS-001, OBS-002, OBS-022)
 
 - **Operator question:** Which bot owns these settings, did it acknowledge my Save, and does the page accurately say when the setting takes effect?

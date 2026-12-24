@@ -142,6 +142,18 @@ async function main() {
     const dashResponse = await dashboard.goto('https://ogzprime.com/unified-dashboard-v2.html', { waitUntil: 'domcontentloaded' });
     receipt.dashboardPage = { status: dashResponse.status(), cacheControl: dashResponse.headers()['cache-control'] };
     await dashboard.waitForTimeout(65000);
+    if (afterDelivery) {
+      for (const detail of await dashboard.locator('#sizePreview details').all()) {
+        if (!(await detail.evaluate(el => el.open))) await detail.locator('summary').click();
+      }
+      receipt.sizingRows = await dashboard.locator('#sizePreview .sp-position').evaluateAll(rows => rows.map(row => ({
+        tradeId: row.dataset.tradeId,
+        identity: row.querySelector('strong')?.textContent,
+        cells: Object.fromEntries([...row.querySelectorAll('.sp-cell')].map(cell => [cell.querySelector('.sp-cell-k').textContent, cell.querySelector('.sp-cell-v').textContent])),
+        detailVisible: row.querySelector('details')?.open,
+        text: row.innerText
+      })));
+    }
     receipt.dashboardText = await dashboard.locator('body').innerText();
     receipt.sizingText = await dashboard.locator('#sizePreview').innerText();
     await dashboard.screenshot({ path: path.join(privateDir, afterDelivery ? 'dashboard-after.png' : 'dashboard-before.png'), fullPage: true });

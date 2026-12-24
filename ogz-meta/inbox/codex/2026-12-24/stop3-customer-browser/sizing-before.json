@@ -1,0 +1,96 @@
+{
+  "before": true,
+  "source": {
+    "core/StateManager.js": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+    "public/js/panels/size-preview.js": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff"
+  },
+  "observations": [
+    {
+      "case": "flat_hold",
+      "text": "\n            <div class=\"sp-head\">\n                <span>Size Preview</span>\n                <span class=\"sp-stance\" style=\"color:#60a5fa;border-color:#60a5fa60;\">\n                    Low \u00b7 \u00d70.5\n                </span>\n            </div>\n            <div class=\"sp-grid\">\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Shares</div><div class=\"sp-cell-v\">3.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Position $</div><div class=\"sp-cell-v\">$333.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Max Loss</div><div class=\"sp-cell-v\" style=\"color:#ef4444\">-$5.00</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Stop Distance</div><div class=\"sp-cell-v\">$1.50 (1.50%)</div></div>\n            </div>\n            <div class=\"sp-stance-row\">\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:9px;color:#a1a1aa;text-transform:uppercase;letter-spacing:0.08em;\">Confidence</span>\n                <div class=\"sp-conf-bar\"><div class=\"sp-conf-fill\" style=\"width:0%;\"></div></div>\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:11px;color:#e4e4e7;min-width:32px;text-align:right;\">0%</span>\n            </div>\n            <div class=\"sp-foot\">\n                Preview \u00b7 1R risk \u00b7 ATR-scaled stop \u00b7 cap 50% equity\n            </div>\n        ",
+      "compute": {
+        "ready": true,
+        "shares": 3.333333333333334,
+        "notional": 333.33333333333337,
+        "oneR": 5.000000000000001,
+        "slDist": 1.5,
+        "slPct": 1.5,
+        "stance": {
+          "max": 0.45,
+          "label": "Low",
+          "mult": 0.5,
+          "color": "#60a5fa"
+        },
+        "confidence": 0,
+        "capped": false
+      }
+    },
+    {
+      "case": "long",
+      "source": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 17,
+          "requestedSizeUsd": 20.4,
+          "accountEquity": 1000,
+          "limits": {
+            "absolutePositionCapUsd": 75,
+            "configuredPositionMaximumUsd": 50,
+            "availableCapitalUsd": 1000,
+            "aggregateRemainingUsd": 250
+          },
+          "limitedSizeUsd": 20.4,
+          "plannedSizeUsd": 20.4,
+          "budgetPrice": 50025,
+          "orderQuantity": 0.0004077961019490255,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.020399999999999998,
+        "accountBalance": 1000,
+        "accountEquity": 1000,
+        "finalSizeUsd": 20.4,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "projected": null,
+      "text": "\n            <div class=\"sp-head\">\n                <span>Size Preview</span>\n                <span class=\"sp-stance\" style=\"color:#60a5fa;border-color:#60a5fa60;\">\n                    Low \u00b7 \u00d70.5\n                </span>\n            </div>\n            <div class=\"sp-grid\">\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Shares</div><div class=\"sp-cell-v\">3.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Position $</div><div class=\"sp-cell-v\">$333.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Max Loss</div><div class=\"sp-cell-v\" style=\"color:#ef4444\">-$5.00</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Stop Distance</div><div class=\"sp-cell-v\">$1.50 (1.50%)</div></div>\n            </div>\n            <div class=\"sp-stance-row\">\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:9px;color:#a1a1aa;text-transform:uppercase;letter-spacing:0.08em;\">Confidence</span>\n                <div class=\"sp-conf-bar\"><div class=\"sp-conf-fill\" style=\"width:0%;\"></div></div>\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:11px;color:#e4e4e7;min-width:32px;text-align:right;\">0%</span>\n            </div>\n            <div class=\"sp-foot\">\n                Preview \u00b7 1R risk \u00b7 ATR-scaled stop \u00b7 cap 50% equity\n            </div>\n        "
+    },
+    {
+      "case": "short",
+      "source": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 16.99982668665667,
+          "requestedSizeUsd": 20.399792023988006,
+          "accountEquity": 999.9898050974513,
+          "limits": {
+            "absolutePositionCapUsd": 74.99923538230884,
+            "configuredPositionMaximumUsd": 49.99949025487257,
+            "availableCapitalUsd": 979.5898050974513,
+            "aggregateRemainingUsd": 229.59745127436284
+          },
+          "limitedSizeUsd": 20.399792023988006,
+          "plannedSizeUsd": 20.399792023988006,
+          "budgetPrice": 1999,
+          "orderQuantity": 0.010204998511249628,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.0204,
+        "accountBalance": 979.5898050974513,
+        "accountEquity": 999.9898050974513,
+        "finalSizeUsd": 20.399792023988006,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "projected": null,
+      "text": "\n            <div class=\"sp-head\">\n                <span>Size Preview</span>\n                <span class=\"sp-stance\" style=\"color:#60a5fa;border-color:#60a5fa60;\">\n                    Low \u00b7 \u00d70.5\n                </span>\n            </div>\n            <div class=\"sp-grid\">\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Shares</div><div class=\"sp-cell-v\">3.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Position $</div><div class=\"sp-cell-v\">$333.33</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Max Loss</div><div class=\"sp-cell-v\" style=\"color:#ef4444\">-$5.00</div></div>\n                <div class=\"sp-cell\"><div class=\"sp-cell-k\">Stop Distance</div><div class=\"sp-cell-v\">$1.50 (1.50%)</div></div>\n            </div>\n            <div class=\"sp-stance-row\">\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:9px;color:#a1a1aa;text-transform:uppercase;letter-spacing:0.08em;\">Confidence</span>\n                <div class=\"sp-conf-bar\"><div class=\"sp-conf-fill\" style=\"width:0%;\"></div></div>\n                <span style=\"font-family:'JetBrains Mono',monospace;font-size:11px;color:#e4e4e7;min-width:32px;text-align:right;\">0%</span>\n            </div>\n            <div class=\"sp-foot\">\n                Preview \u00b7 1R risk \u00b7 ATR-scaled stop \u00b7 cap 50% equity\n            </div>\n        "
+    }
+  ],
+  "limits": "Synthetic actual executor/state/journal/persistence and production renderer with recording DOM/socket. Live Chromium observation is separate."
+}

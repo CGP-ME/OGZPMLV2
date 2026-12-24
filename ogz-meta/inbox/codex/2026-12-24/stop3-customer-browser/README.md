@@ -44,13 +44,51 @@ for this panel. The retained screenshot was visually inspected. The first browse
 assertion incorrectly expected mixed-case innerText despite uppercase CSS; that
 failed helper receipt is preserved, followed by the corrected successful capture.
 
-## Separate sizing repair in progress
+## Entry sizing — authoritative receipt projection and display
 
 The same real browser observation found Size Preview computing $360.84 and a
 50%-of-equity cap from an independent formula while the latest decision was HOLD.
-The executor already preserves actual entry-sizing evidence. Projection and
-display repair are being independently reviewed; they are not yet delivered or
-activated by the timing correction. Their final receipts will be added here.
+The actual saved paper entry was $181.86306752718627. The executor already
+preserves actual entry-sizing evidence in both its position and journal.
+
+The correction adds `decisionLedger.positionSizing` to the existing scoped
+StateManager position projection and formats that saved evidence in the existing
+panel mount. The display is now explicitly Entry sizing receipts. It shows entry
+identity, executed amount, equity/allocation at entry, the recorded multipliers,
+formula, requested/limited/rounded amounts and actual entry-time limits. It does
+not independently choose a size or use current ticks to recalculate history.
+Missing receipts/values and disconnected/flat states are named. Owner replacement
+replaces the whole displayed snapshot rather than retaining another owner's data.
+
+[Author before/after evidence](sizing-source-identity.json) identifies both source
+versions, actual Executor/StateManager/TradeJournalBridge execution and renderer
+contrasts. The isolated $1,000 account's long entry is $20.40; the short entry is
+$20.399792023988006 after the account's existing mark changes. Both projections,
+journals and saved receipts agree. The fixture also checks reload, missing receipt,
+missing amount, owner replacement, flat/closed snapshots, unrelated updates and
+disconnect/reconnect. These are disposable inputs, not changes to operator settings.
+
+[Independent Astra review](../entry-sizing-review/README.md) executes the actual
+producer/consumer path, partial/full exits, cold reload and Socket/panel/relay-cache
+behavior independently. Its proof limits remain distinct from the public browser.
+No paid Mercury call was made under Trey's existing clean-Astra exception.
+
+Reviewed candidate hashes: StateManager
+`40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23`;
+size-preview
+`17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701`.
+Runtime activation and corrected real-browser sizing joins are pending at the
+source delivery; their completed evidence will be added here. No entry/exit/sizing
+policy or calibration value changes as part of this display repair.
+
+The author probe can execute the delivered working code with:
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/entry-sizing.cjs -- node ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/entry-sizing.cjs
+```
+
+The retained `before` and `candidate` variant receipts were run at the named base;
+applying the inert candidate again to already corrected source is not a valid rerun.
 
 ## Explicit boundaries and follow-ups
 

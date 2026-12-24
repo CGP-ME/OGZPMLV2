@@ -1,0 +1,36 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/bootstrap.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/restore.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/apply-sizing-candidate.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.candidate.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs",
+    "candidate"
+  ],
+  "startedAt": "2026-12-24T01:47:40.129600+00:00",
+  "finishedAt": "2026-12-24T01:47:43.543215+00:00",
+  "exitCode": 1,
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/bootstrap.cjs": "e6bdc9cc4b8a3347a5629d1213aaf57d95690513819d0375a41484311a9b267a",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs": "d3a37dc666fdbd35e55eac37600edc6e2bdd2fc9287b58d8b92636511bf69cd3",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/restore.cjs": "9c86de7447b9d63453fdeb19e0c276fdc18a148946497e963c91826a6c60ae6f",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source.json": "67ce13f7b329108de334c4f1bd17f0eed79c32e7481caa2329d33222d4fdabae",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source-pin.json": "483b41feae52939c01f41d032957f16930be2c2e649be4d57647bb94b3c8d95c",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/apply-sizing-candidate.cjs": "7d272087ab4459b47cbbadb1449d19872277a859cb5ecd2e4f46d35325f0b05b",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.candidate.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  }
+}

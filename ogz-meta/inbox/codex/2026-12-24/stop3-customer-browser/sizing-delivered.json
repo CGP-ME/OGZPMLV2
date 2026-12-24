@@ -1,0 +1,138 @@
+{
+  "before": false,
+  "source": {
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "public/js/panels/size-preview.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  },
+  "observations": [
+    {
+      "case": "flat_hold",
+      "text": "Entry sizing receipts\nLatest snapshot from bot synthetic-bot-A\nSnapshot 2026-12-24T12:00:00.000Z\nNo open positions. No current entry sizing receipt."
+    },
+    {
+      "case": "long",
+      "source": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 17,
+          "requestedSizeUsd": 20.4,
+          "accountEquity": 1000,
+          "limits": {
+            "absolutePositionCapUsd": 75,
+            "configuredPositionMaximumUsd": 50,
+            "availableCapitalUsd": 1000,
+            "aggregateRemainingUsd": 250
+          },
+          "limitedSizeUsd": 20.4,
+          "plannedSizeUsd": 20.4,
+          "budgetPrice": 50025,
+          "orderQuantity": 0.0004077961019490255,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.020399999999999998,
+        "accountBalance": 1000,
+        "accountEquity": 1000,
+        "finalSizeUsd": 20.4,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "projected": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 17,
+          "requestedSizeUsd": 20.4,
+          "accountEquity": 1000,
+          "limits": {
+            "absolutePositionCapUsd": 75,
+            "configuredPositionMaximumUsd": 50,
+            "availableCapitalUsd": 1000,
+            "aggregateRemainingUsd": 250
+          },
+          "limitedSizeUsd": 20.4,
+          "plannedSizeUsd": 20.4,
+          "budgetPrice": 50025,
+          "orderQuantity": 0.0004077961019490255,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.020399999999999998,
+        "accountBalance": 1000,
+        "accountEquity": 1000,
+        "finalSizeUsd": 20.4,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "text": "Entry sizing receipts\nLatest snapshot from bot synthetic-bot-A\nSnapshot 2026-12-24T12:00:01.000Z\nBTC-USD \u00b7 long \u00b7 BreakRetest \u00b7 5m\nkraken \u00b7 paper \u00b7 Trade SIM_1798113601000_rrzmaz\nEntry 2026-12-24T12:00:01.000Z\nExecuted entry\n$20.40\nEquity at entry\n$1000.00\nEntry allocation\n2.04%\nConfidence size factor\n1.7000x\nCombined size factor\n1.2000x\nConfigured base\n1.00%\nSizing calculation and limits\n1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40\nRequested\n$20.40\nAfter limits\n$20.40\nRounded plan\n$20.40\nPosition maximum\n$50.00\nAbsolute position cap\n$75.00\nRemaining book allowance\n$250.00\nAvailable capital at entry\n$1000.00\nRecorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss."
+    },
+    {
+      "case": "short",
+      "source": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 16.99982668665667,
+          "requestedSizeUsd": 20.399792023988006,
+          "accountEquity": 999.9898050974513,
+          "limits": {
+            "absolutePositionCapUsd": 74.99923538230884,
+            "configuredPositionMaximumUsd": 49.99949025487257,
+            "availableCapitalUsd": 979.5898050974513,
+            "aggregateRemainingUsd": 229.59745127436284
+          },
+          "limitedSizeUsd": 20.399792023988006,
+          "plannedSizeUsd": 20.399792023988006,
+          "budgetPrice": 1999,
+          "orderQuantity": 0.010204998511249628,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.0204,
+        "accountBalance": 979.5898050974513,
+        "accountEquity": 999.9898050974513,
+        "finalSizeUsd": 20.399792023988006,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "projected": {
+        "basePercent": 0.01,
+        "confidenceMultiplier": 1.7000000000000002,
+        "confidencePercent": 0.017,
+        "confluenceMultiplier": 1.2,
+        "sizingContributors": {},
+        "sizingBudget": {
+          "baseSizeUsd": 16.99982668665667,
+          "requestedSizeUsd": 20.399792023988006,
+          "accountEquity": 999.9898050974513,
+          "limits": {
+            "absolutePositionCapUsd": 74.99923538230884,
+            "configuredPositionMaximumUsd": 49.99949025487257,
+            "availableCapitalUsd": 979.5898050974513,
+            "aggregateRemainingUsd": 229.59745127436284
+          },
+          "limitedSizeUsd": 20.399792023988006,
+          "plannedSizeUsd": 20.399792023988006,
+          "budgetPrice": 1999,
+          "orderQuantity": 0.010204998511249628,
+          "quantityUnit": "base"
+        },
+        "finalPercent": 0.0204,
+        "accountBalance": 979.5898050974513,
+        "accountEquity": 999.9898050974513,
+        "finalSizeUsd": 20.399792023988006,
+        "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40"
+      },
+      "text": "Entry sizing receipts\nLatest snapshot from bot synthetic-bot-A\nSnapshot 2026-12-24T12:00:02.000Z\nBTC-USD \u00b7 long \u00b7 BreakRetest \u00b7 5m\nkraken \u00b7 paper \u00b7 Trade SIM_1798113601000_rrzmaz\nEntry 2026-12-24T12:00:01.000Z\nExecuted entry\n$20.40\nEquity at entry\n$1000.00\nEntry allocation\n2.04%\nConfidence size factor\n1.7000x\nCombined size factor\n1.2000x\nConfigured base\n1.00%\nSizing calculation and limits\n1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40\nRequested\n$20.40\nAfter limits\n$20.40\nRounded plan\n$20.40\nPosition maximum\n$50.00\nAbsolute position cap\n$75.00\nRemaining book allowance\n$250.00\nAvailable capital at entry\n$1000.00\nRecorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.\nETH-USD \u00b7 short \u00b7 BreakRetest \u00b7 5m\nkraken \u00b7 paper \u00b7 Trade SIM_1798113602000_lamxpg\nEntry 2026-12-24T12:00:02.000Z\nExecuted entry\n$20.40\nEquity at entry\n$999.99\nEntry allocation\n2.04%\nConfidence size factor\n1.7000x\nCombined size factor\n1.2000x\nConfigured base\n1.00%\nSizing calculation and limits\n1.0% base \u00d7 1.70 confidence \u00d7 1.20 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.04% of equity $1000 = $20.40\nRequested\n$20.40\nAfter limits\n$20.40\nRounded plan\n$20.40\nPosition maximum\n$50.00\nAbsolute position cap\n$75.00\nRemaining book allowance\n$229.60\nAvailable capital at entry\n$979.59\nRecorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss."
+    },
+    {
+      "case": "contrasts",
+      "result": "tick/hold independence, reload, missing receipt, absent value, disconnect/reconnect, flat, missing owner"
+    }
+  ],
+  "limits": "Synthetic actual executor/state/journal/persistence and production renderer with recording DOM/socket. Live Chromium observation is separate."
+}

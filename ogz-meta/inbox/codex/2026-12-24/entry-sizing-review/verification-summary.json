@@ -1,0 +1,1043 @@
+{
+  "date": "2026-12-24",
+  "question": "Does the customer entry-sizing display faithfully preserve the executor's saved sizing evidence and position/owner scope through projection, snapshot updates and reload?",
+  "disposition": "clean within the executed isolated display-custody scope",
+  "blockingFindings": [],
+  "baseHead": "e2a0f090a62105f58d12985b1680b22f51936038",
+  "candidateHashes": {
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "public/js/panels/size-preview.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  },
+  "baseHashes": {
+    "core/StateManager.js": "7e4ad4e6128d552e2c8dd58928052d31bedcd6759254cdb1eb0a180dd9811166",
+    "public/js/panels/size-preview.js": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff"
+  },
+  "identicalEntryReceiptsAcrossVariants": true,
+  "identicalEconomicsAcrossNineNativeSnapshots": true,
+  "identicalFixtureConfigurationHash": "2e30a7cfce37553cfc34c2ea8a91454b8168668946f4c68e55cbc8ee355bdd38",
+  "configurationChanges": {
+    "trai.enabled": false,
+    "launchProfiles.paper.sessionRouter.mode": "static",
+    "launchProfiles.paper.sessionRouter.staticSession": "stocks",
+    "services.dashboard.enabled": false,
+    "services.notifications.enabled": false
+  },
+  "entryReceipts": {
+    "TSLA": {
+      "basePercent": 0.01,
+      "confidenceMultiplier": 1.7000000000000002,
+      "confidencePercent": 0.017,
+      "confluenceMultiplier": 1.5,
+      "sizingContributors": {
+        "strategy": 1.5,
+        "confluence": 1,
+        "regime": 1,
+        "learning": 1
+      },
+      "entryConfirmation": {
+        "requiredCount": 0,
+        "confirmedCount": 0,
+        "availableCount": 0
+      },
+      "sizingBudget": {
+        "baseSizeUsd": 170,
+        "requestedSizeUsd": 255,
+        "accountEquity": 10000,
+        "limits": {
+          "absolutePositionCapUsd": 750,
+          "configuredPositionMaximumUsd": 500,
+          "availableCapitalUsd": 10000,
+          "aggregateRemainingUsd": 2500
+        },
+        "limitedSizeUsd": 255,
+        "plannedSizeUsd": 240.11999999999998,
+        "budgetPrice": 20.009999999999998,
+        "orderQuantity": 12,
+        "quantityUnit": "shares"
+      },
+      "finalPercent": 0.024012,
+      "accountBalance": 10000,
+      "accountEquity": 10000,
+      "finalSizeUsd": 240.11999999999998,
+      "formula": "1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12"
+    },
+    "NVDA": {
+      "basePercent": 0.01,
+      "confidenceMultiplier": 2.1,
+      "confidencePercent": 0.021,
+      "confluenceMultiplier": 0.8,
+      "sizingContributors": {
+        "strategy": 0.8,
+        "confluence": 1,
+        "regime": 1,
+        "learning": 1
+      },
+      "entryConfirmation": {
+        "requiredCount": 0,
+        "confirmedCount": 0,
+        "availableCount": 0
+      },
+      "sizingBudget": {
+        "baseSizeUsd": 209.99748,
+        "requestedSizeUsd": 167.997984,
+        "accountEquity": 9999.88,
+        "limits": {
+          "absolutePositionCapUsd": 749.9909999999999,
+          "configuredPositionMaximumUsd": 499.99399999999997,
+          "availableCapitalUsd": 9759.759999999998,
+          "aggregateRemainingUsd": 2259.849999999999
+        },
+        "limitedSizeUsd": 167.997984,
+        "plannedSizeUsd": 149.925,
+        "budgetPrice": 29.985000000000003,
+        "orderQuantity": 5,
+        "quantityUnit": "shares"
+      },
+      "finalPercent": 0.014992679912158947,
+      "accountBalance": 9759.759999999998,
+      "accountEquity": 9999.88,
+      "finalSizeUsd": 149.925,
+      "formula": "1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93"
+    }
+  },
+  "economicContrasts": [
+    {
+      "name": "initial_empty",
+      "balance": 10000,
+      "equity": 10000,
+      "realizedPnL": 0,
+      "positions": []
+    },
+    {
+      "name": "long_entry",
+      "balance": 10000,
+      "equity": 9999.88,
+      "realizedPnL": 0,
+      "positions": [
+        {
+          "symbol": "TSLA",
+          "side": "long",
+          "sizeUsd": 240.11999999999998,
+          "entryPrice": 20.009999999999998,
+          "currentPrice": 20,
+          "unrealizedPnL": -0.11999999999997614,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:TSLA:15m"
+        }
+      ]
+    },
+    {
+      "name": "two_positions",
+      "balance": 10000,
+      "equity": 9999.805,
+      "realizedPnL": 0,
+      "positions": [
+        {
+          "symbol": "TSLA",
+          "side": "long",
+          "sizeUsd": 240.11999999999998,
+          "entryPrice": 20.009999999999998,
+          "currentPrice": 20,
+          "unrealizedPnL": -0.11999999999997614,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:TSLA:15m"
+        },
+        {
+          "symbol": "NVDA",
+          "side": "short",
+          "sizeUsd": 149.925,
+          "entryPrice": 29.985000000000003,
+          "currentPrice": 30,
+          "unrealizedPnL": -0.07499999999998508,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:NVDA:15m"
+        }
+      ]
+    },
+    {
+      "name": "partial_long_exit",
+      "balance": 10000,
+      "equity": 10011.742,
+      "realizedPnL": 5.8770000000000095,
+      "positions": [
+        {
+          "symbol": "TSLA",
+          "side": "long",
+          "sizeUsd": 120.05999999999999,
+          "entryPrice": 20.009999999999998,
+          "currentPrice": 21,
+          "unrealizedPnL": 5.940000000000012,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:TSLA:15m"
+        },
+        {
+          "symbol": "NVDA",
+          "side": "short",
+          "sizeUsd": 149.925,
+          "entryPrice": 29.985000000000003,
+          "currentPrice": 30,
+          "unrealizedPnL": -0.07499999999998508,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:NVDA:15m"
+        }
+      ]
+    },
+    {
+      "name": "legacy_receipt_absent",
+      "balance": 10000,
+      "equity": 10011.742,
+      "realizedPnL": 5.8770000000000095,
+      "positions": [
+        {
+          "symbol": "TSLA",
+          "side": "long",
+          "sizeUsd": 120.05999999999999,
+          "entryPrice": 20.009999999999998,
+          "currentPrice": 21,
+          "unrealizedPnL": 5.940000000000012,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:TSLA:15m"
+        },
+        {
+          "symbol": "NVDA",
+          "side": "short",
+          "sizeUsd": 149.925,
+          "entryPrice": 29.985000000000003,
+          "currentPrice": 30,
+          "unrealizedPnL": -0.07499999999998508,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:NVDA:15m"
+        },
+        {
+          "symbol": "COIN",
+          "side": "long",
+          "sizeUsd": 40,
+          "entryPrice": 20,
+          "currentPrice": 20,
+          "unrealizedPnL": 0,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:COIN:15m"
+        }
+      ]
+    },
+    {
+      "name": "after_reload_source_unchanged",
+      "balance": 10000,
+      "equity": 10011.742,
+      "realizedPnL": 5.8770000000000095,
+      "positions": [
+        {
+          "symbol": "TSLA",
+          "side": "long",
+          "sizeUsd": 120.05999999999999,
+          "entryPrice": 20.009999999999998,
+          "currentPrice": 21,
+          "unrealizedPnL": 5.940000000000012,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:TSLA:15m"
+        },
+        {
+          "symbol": "NVDA",
+          "side": "short",
+          "sizeUsd": 149.925,
+          "entryPrice": 29.985000000000003,
+          "currentPrice": 30,
+          "unrealizedPnL": -0.07499999999998508,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:NVDA:15m"
+        },
+        {
+          "symbol": "COIN",
+          "side": "long",
+          "sizeUsd": 40,
+          "entryPrice": 20,
+          "currentPrice": 20,
+          "unrealizedPnL": 0,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:COIN:15m"
+        }
+      ]
+    },
+    {
+      "name": "long_removed",
+      "balance": 10000,
+      "equity": 10011.679,
+      "realizedPnL": 11.754000000000019,
+      "positions": [
+        {
+          "symbol": "NVDA",
+          "side": "short",
+          "sizeUsd": 149.925,
+          "entryPrice": 29.985000000000003,
+          "currentPrice": 30,
+          "unrealizedPnL": -0.07499999999998508,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:NVDA:15m"
+        },
+        {
+          "symbol": "COIN",
+          "side": "long",
+          "sizeUsd": 40,
+          "entryPrice": 20,
+          "currentPrice": 20,
+          "unrealizedPnL": 0,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:COIN:15m"
+        }
+      ]
+    },
+    {
+      "name": "short_removed",
+      "balance": 10000,
+      "equity": 10016.6065,
+      "realizedPnL": 16.60650000000004,
+      "positions": [
+        {
+          "symbol": "COIN",
+          "side": "long",
+          "sizeUsd": 40,
+          "entryPrice": 20,
+          "currentPrice": 20,
+          "unrealizedPnL": 0,
+          "strategy": "RSI",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-sizing-account-a",
+          "executionMode": "paper",
+          "timeframe": "15m",
+          "scopeKey": "paper:alpaca:synthetic-sizing-account-a:stocks:COIN:15m"
+        }
+      ]
+    },
+    {
+      "name": "all_positions_closed",
+      "balance": 10000,
+      "equity": 10018.5855,
+      "realizedPnL": 18.58550000000004,
+      "positions": []
+    }
+  ],
+  "outcomes": {
+    "base": {
+      "exitCode": 0,
+      "localImports": 161,
+      "allLocalImportsPinned": true,
+      "coldReloadLocalImports": 11,
+      "allColdReloadImportsPinned": true,
+      "entries": 2,
+      "partialAndFullExits": 4,
+      "snapshots": 9,
+      "coldReload": true,
+      "renderer": {
+        "nativeSnapshots": 9,
+        "capturedViews": 22,
+        "nativeProjectionChecks": true,
+        "coldReloadCacheReplay": true,
+        "ownerReplacement": true,
+        "socketDisconnectAndReconnect": true,
+        "botCloseCacheInvalidation": true,
+        "browser": false,
+        "fullServerAuthentication": false
+      }
+    },
+    "candidate": {
+      "exitCode": 0,
+      "localImports": 161,
+      "allLocalImportsPinned": true,
+      "coldReloadLocalImports": 11,
+      "allColdReloadImportsPinned": true,
+      "entries": 2,
+      "partialAndFullExits": 4,
+      "snapshots": 9,
+      "coldReload": true,
+      "renderer": {
+        "nativeSnapshots": 9,
+        "capturedViews": 23,
+        "nativeProjectionChecks": true,
+        "coldReloadCacheReplay": true,
+        "ownerReplacement": true,
+        "socketDisconnectAndReconnect": true,
+        "botCloseCacheInvalidation": true,
+        "browser": false,
+        "fullServerAuthentication": false
+      }
+    }
+  },
+  "rendererExecutedSources": [
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+    },
+    {
+      "path": "public/js/panels/size-preview.js",
+      "sha256": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062"
+    }
+  ],
+  "relayExecutedSourceBlocks": {
+    "fanout": {
+      "lines": [
+        2187,
+        2220
+      ],
+      "sha256": "d3f5eba48cac45f71478e39c65071d1fa5b8b3f2ff9245b16dbda5f8abf18f8a"
+    },
+    "replay": {
+      "lines": [
+        1984,
+        1998
+      ],
+      "sha256": "bca2fe61296dae0ba62dc12fcb02d57c878c78af8722aedc28db590df2593bb2"
+    },
+    "botClose": {
+      "lines": [
+        2233,
+        2238
+      ],
+      "sha256": "e11396f6f2e93989985cc1c3343abcf3fb616b466a5457f9f73b48e43dcf4fa9"
+    }
+  },
+  "displayEvidence": [
+    {
+      "name": "before_connection",
+      "text": "Entry sizing receiptsWaiting for the bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "connected_before_snapshot",
+      "text": "Entry sizing receiptsWaiting for the bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "initial_empty",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZNo open positions. No current entry sizing receipt.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "long_entry",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "two_positions",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "partial_long_exit",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "legacy_receipt_absent",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "after_reload_source_unchanged",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "long_removed",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZNVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "short_removed",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZCOIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "all_positions_closed",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZNo open positions. No current entry sizing receipt.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "after_unrelated_equity_price_confidence_chart_updates",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "relay_replaces_supplied_owner",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-bSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "different_owner_empty_snapshot_replaces_prior_rows",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-cSnapshot 2026-12-24T01:00:00.000ZNo open positions. No current entry sizing receipt.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "fresh_page_before_connection",
+      "text": "Entry sizing receiptsWaiting for the bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "fresh_page_cached_cold_state_reload",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-after-restartSnapshot 2026-12-24T01:53:10.898ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "actual_socket_onclose",
+      "text": "Entry sizing receiptsDisconnected. Waiting for a fresh bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "reconnected_before_snapshot",
+      "text": "Entry sizing receiptsDisconnected. Waiting for a fresh bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "reconnected_cached_snapshot",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-after-restartSnapshot 2026-12-24T01:53:10.898ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entry$240.12Equity at entry$10000.00Entry allocation2.40%Confidence size factor1.7000xCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12Requested$255.00After limits$255.00Rounded plan$240.12Position maximum$500.00Absolute position cap$750.00Remaining book allowance$2500.00Available capital at entry$10000.00Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "text": "NVDA \u00b7 short \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_2ajwiiEntry 2026-12-24T01:00:00.000ZExecuted entry$149.93Equity at entry$9999.88Entry allocation1.50%Confidence size factor2.1000xCombined size factor0.8000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 2.10 confidence \u00d7 0.80 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 1.50% of equity $10000 = $149.93Requested$168.00After limits$168.00Rounded plan$149.93Position maximum$499.99Absolute position cap$749.99Remaining book allowance$2259.85Available capital at entry$9759.76Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "text": "COIN \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade legacy-without-sizingEntry 2026-12-24T00:59:00.000ZSizing receipt unavailable for this position.",
+          "cells": {}
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "missing_owner",
+      "text": "Entry sizing receiptsBot owner unavailable; sizing cannot be attributed.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "missing_position_array",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZPosition snapshot unavailable; sizing cannot be displayed.",
+      "rows": [],
+      "baseComputation": null
+    },
+    {
+      "name": "unavailable_receipt_fields",
+      "text": "Entry sizing receiptsLatest snapshot from bot synthetic-bot-aSnapshot 2026-12-24T01:00:00.000ZTSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entryUnavailableEquity at entry$10000.00Entry allocation2.40%Confidence size factorUnavailableCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12RequestedUnavailableAfter limitsUnavailableRounded planUnavailablePosition maximumUnavailableAbsolute position capUnavailableRemaining book allowanceUnavailableAvailable capital at entryUnavailableRecorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+      "rows": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "text": "TSLA \u00b7 long \u00b7 RSI \u00b7 15malpaca \u00b7 paper \u00b7 Trade SIM_1798074000000_326l8bEntry 2026-12-24T01:00:00.000ZExecuted entryUnavailableEquity at entry$10000.00Entry allocation2.40%Confidence size factorUnavailableCombined size factor1.5000xConfigured base1.00%Sizing calculation and limits1.0% base \u00d7 1.70 confidence \u00d7 1.50 combined strategy/confluence/regime/learning multiplier; after position/book caps and quantity rounding: 2.40% of equity $10000 = $240.12RequestedUnavailableAfter limitsUnavailableRounded planUnavailablePosition maximumUnavailableAbsolute position capUnavailableRemaining book allowanceUnavailableAvailable capital at entryUnavailableRecorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.",
+          "cells": {
+            "Executed entry": "Unavailable",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "Unavailable",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "Unavailable",
+            "After limits": "Unavailable",
+            "Rounded plan": "Unavailable",
+            "Position maximum": "Unavailable",
+            "Absolute position cap": "Unavailable",
+            "Remaining book allowance": "Unavailable",
+            "Available capital at entry": "Unavailable"
+          }
+        }
+      ],
+      "baseComputation": null
+    },
+    {
+      "name": "fresh_page_after_bot_cache_invalidation",
+      "text": "Entry sizing receiptsWaiting for the bot position snapshot.",
+      "rows": [],
+      "baseComputation": null
+    }
+  ],
+  "baselineDisplayContrast": {
+    "name": "after_unrelated_equity_price_confidence_chart_updates",
+    "text": "Size Preview Max Allocation \u00b7 \u00d71.8 Shares60.00 Position $$30000.00 \u2022 Max Loss-$180.00 Stop Distance$3.00 (0.60%) Confidence 95% Preview \u00b7 1R risk \u00b7 ATR-scaled stop \u00b7 cap 50% equity",
+    "rows": [],
+    "baseComputation": {
+      "ready": true,
+      "shares": 60,
+      "notional": 30000,
+      "oneR": 180,
+      "slDist": 3,
+      "slPct": 0.6,
+      "stance": {
+        "max": null,
+        "label": "Max Allocation",
+        "mult": 1.8,
+        "color": "#ef4444"
+      },
+      "confidence": 0.95,
+      "capped": true
+    }
+  },
+  "projectionCloneMutationPreservedSavedReceipt": true,
+  "initialAttemptDisposition": {
+    "baseExitCode": 1,
+    "candidateExitCode": 1,
+    "cause": "Reviewer fixture compared a cold JSON reload with pre-serialization Infinity and undefined fields in the whole trade object. Both variants stopped at the same assertion. Final fixture captures the JSON serialization boundary and independently snapshots the original sizing receipt; no production correction was needed."
+  },
+  "limits": [
+    "Native paper executor with synthetic decisions, account and candles; no strategy-selection, broker or live-position proof.",
+    "Complete Socket and panel modules execute with a minimal DOM and synthetic WebSocket/timers; no browser layout, authenticated HTTP session, deployment or public customer proof.",
+    "Server relay, cache replay and bot-disconnect invalidation execute as exact pinned source blocks with synthetic bindings; the full server authentication and network startup were not executed.",
+    "The panel shows the latest received bot snapshot. Owner replacement was exercised; this does not establish an aggregate all-bot portfolio or a currently connected bot.",
+    "The wire preserves accountId and scopeKey. Visible identity is latest bot, symbol, side, strategy, timeframe, broker, mode and tradeId; accountId and scopeKey are not printed by this panel.",
+    "The receipt is an entry record. Partial-close current remaining notional is separate; the panel does not claim new-order sizing or guaranteed maximum loss.",
+    "Missing owner/array/nonnumeric-field checks are direct renderer contract inputs; ordinary receipts and the legacy absence case came through native producers."
+  ]
+}

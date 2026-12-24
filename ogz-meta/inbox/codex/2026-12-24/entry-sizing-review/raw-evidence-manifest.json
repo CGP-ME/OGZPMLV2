@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-24",
+  "source": "Independent reviewer-owned mandatory-isolation commands; all accounts, credentials, orders, candles and transport are synthetic. No operator state or model transport.",
+  "whyKept": "Preserve both initial fixture failures and completed base/candidate execution without treating raw failures as successful receipts. Originals remain unchanged locally.",
+  "archive": "raw-attempt-evidence.tar.gz",
+  "archiveSha256": "8d3bb1f0b2a960f270e364a836b68e696a53fbd2386d28f0ecea80c0f9d33c1f",
+  "files": {
+    "base-complete-attempt2.log": {
+      "sha256": "8784463fdb4aa9a6309bb6b2f6b2b8bdb26340fe9550036457896e65f39d6537",
+      "bytes": 147116
+    },
+    "base-complete-attempt2.results.json": {
+      "sha256": "c7474e877bf6bbf6aaa894dd1ea2d5a13000954001c6c36190b8d40052d6a94c",
+      "bytes": 600478
+    },
+    "base-native-attempt1.log": {
+      "sha256": "678f4843ba32a4284c4ca0a27c9dd302c13738b25b3e7c0647818ddedc7b1cbb",
+      "bytes": 138151
+    },
+    "base-native-attempt1.results.json": {
+      "sha256": "babff741bde8c11c511948a2ed934b068b6c176d4c1fe353e1b772433bf7f7a9",
+      "bytes": 507319
+    },
+    "candidate-complete-attempt2.log": {
+      "sha256": "0945be21649edecea4e8b93b218e22283811fbcbebde64a6fed74025c1d1758d",
+      "bytes": 149156
+    },
+    "candidate-complete-attempt2.results.json": {
+      "sha256": "8cf1688cf7f4ff56b89838a359907b1f9db6e0598298d11c0d82bf3a68a41f4d",
+      "bytes": 690157
+    },
+    "candidate-native-attempt1.log": {
+      "sha256": "0e1c3fc3ccd0edeff301e53e5b9024d172222049dadbdef8efb85d230e0eff68",
+      "bytes": 139195
+    },
+    "candidate-native-attempt1.results.json": {
+      "sha256": "8eef125f009390bfc86b11d96651bab4f0b3f9c9ffabb0ab496679fc34cbe7a2",
+      "bytes": 542949
+    },
+    "retained-attempts/bootstrap.cjs.native-attempt1.txt": {
+      "sha256": "e6bdc9cc4b8a3347a5629d1213aaf57d95690513819d0375a41484311a9b267a",
+      "bytes": 3840
+    },
+    "retained-attempts/probe.cjs.native-attempt1.txt": {
+      "sha256": "d3a37dc666fdbd35e55eac37600edc6e2bdd2fc9287b58d8b92636511bf69cd3",
+      "bytes": 7316
+    }
+  }
+}

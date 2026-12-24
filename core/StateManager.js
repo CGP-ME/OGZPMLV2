@@ -5080,7 +5080,8 @@ class StateManager {
         tradeRevision: trade.tradeRevision,
         operatorStop: trade.operatorStop ? clonePlain(trade.operatorStop) : null,
         entryConfiguration: trade.frozenExitPolicy?.configuration ?? null,
-        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null
+        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
+        entrySizing: trade.decisionLedger?.positionSizing ? clonePlain(trade.decisionLedger.positionSizing) : null
       };
     });
   }

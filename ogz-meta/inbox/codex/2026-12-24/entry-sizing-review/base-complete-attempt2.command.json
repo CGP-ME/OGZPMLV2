@@ -1,0 +1,39 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/bootstrap.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/renderer.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/restore.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/apply-sizing-candidate.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.candidate.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs",
+    "base"
+  ],
+  "startedAt": "2026-12-24T01:53:08.107973+00:00",
+  "finishedAt": "2026-12-24T01:53:11.085962+00:00",
+  "exitCode": 0,
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/bootstrap.cjs": "5cac4b832b9119a079d8ec10860837c8b8353edd716b3b0aa104169874042b58",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/probe.cjs": "ca3118bf9040f98e349f7842acd7e9347171b94c2afec906ee4840b98a7b3150",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/renderer.cjs": "33aa2e649d85986de37a3662487c50904f92549e83c27c198c7677117a919469",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/restore.cjs": "9c86de7447b9d63453fdeb19e0c276fdc18a148946497e963c91826a6c60ae6f",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source.json": "67ce13f7b329108de334c4f1bd17f0eed79c32e7481caa2329d33222d4fdabae",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/fixtures/source-pin.json": "483b41feae52939c01f41d032957f16930be2c2e649be4d57647bb94b3c8d95c",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/apply-sizing-candidate.cjs": "7d272087ab4459b47cbbadb1449d19872277a859cb5ecd2e4f46d35325f0b05b",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.candidate.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  }
+}

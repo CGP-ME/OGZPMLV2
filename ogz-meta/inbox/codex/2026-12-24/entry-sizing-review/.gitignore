@@ -1,0 +1,5 @@
+# Retained local raw execution evidence and regenerable pinned source.
+/*.log
+/*.results.json
+/fixtures/source.json
+/retained-attempts/*.txt
