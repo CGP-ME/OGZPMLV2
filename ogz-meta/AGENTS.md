@@ -52,6 +52,88 @@ Before adding any throw, the agent must:
 
 A throw guarding an internal invariant is an admission of an unfixed bug. Fix the bug.
 
+## Carry an agreed repair through to observed completion
+
+Trey's instruction, December 24, 2026 (UTC): the coordinator owns the authorized
+repair through delivery and observation. Read this section at startup and before
+delegating; it applies to the coordinator, writers and independent reviewers.
+
+1. **Keep the agreement intact.** Read the current task and its existing
+   disposition. Carry forward Trey's decisions and every original requirement,
+   with its owner, status, evidence and remaining limits. Do not replace the list
+   with a smaller one, silently drop a requirement, or label it deferred without
+   Trey's agreement. Superseded findings retain their original evidence and an
+   explicit link to the correcting evidence. For the current Stop 3 work, use
+   [the existing disposition](inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md).
+2. **Make technical decisions inside that agreement.** Do not ask Trey to repeat
+   a decision or approve routine implementation already within scope. If a finding
+   expands scope, changes intended behavior, drops or defers a requirement, or
+   changes the shape of the agreed deliverable, bring that part to Trey before
+   proceeding. Explain the finding, its consequence and the recommended action.
+   Keep unaffected authorized work moving. Neither this instruction nor a bug-family
+   finding grants a new trading policy, refactor or runtime authorization.
+3. **Reproduce before repairing.** Pin current source and working-tree ownership;
+   execute the relevant production code through the required isolation, with a
+   reachable input and an ordinary or contrasting case. Retain the command,
+   inputs, output and source identity. Distinguish a reproduced defect, a
+   contradicted claim, an already repaired finding and an unverified claim with
+   a specific blocker. A static concern is not a demonstrated incident.
+4. **Fix the authoritative owner and check the affected family.** Trace the
+   invalid value, instruction or meaning from producer through actual consumers.
+   Correct the existing owner instead of adding a wrapper, fallback, hidden
+   override or downstream guard around an unfixed producer. Exercise relevant
+   sibling producers/consumers and alternate paths sharing that cause, including
+   state, journal, recovery and customer reporting where affected. Bound this
+   work by the causal path; do not convert it into speculative whole-bot redesign.
+5. **Coordinate and challenge delegated work.** The parent verifies complete
+   subagent alignment before task release, assigns bounded responsibilities and
+   file ownership, prevents overlapping writers, and checks actual progress and
+   executable evidence. Do not merely forward an agent's conclusion to Trey.
+   Challenge findings against current code, contrasts and downstream results;
+   stop drift and reconcile disagreements with evidence. Keep every original
+   requirement visible in the same disposition.
+6. **Review independently.** Use the required reviewer or Trey's explicitly
+   authorized exception. Supply one neutral behavior/question and exact source
+   identity, without the author's diagnosis, preferred fix or desired verdict.
+   Require execution of the current relevant production path, not a hypothetical
+   report. Inspect the complete review, address reproduced failures within scope,
+   and verify the revised candidate. Preserve disagreements, unavailable seats,
+   helper failures and proof limits; do not call self-review independent.
+7. **Deliver each logical change.** Show and inspect the scoped diff, record the
+   problem, correction, execution, review and limits in `CHANGELOG.md`, then
+   commit and push each logical change separately. Keep necessary producer and
+   consumer edits together; do not mix unrelated repairs or inherited work.
+   Verify the remote SHA. Maintain the existing observability catalog and
+   provisional-values register when affected; avoid duplicate evidence piles.
+8. **Observe the delivered result and hand it over complete.** Source delivery,
+   isolated behavior, completed replay, paper runtime and customer-visible proof
+   are separate. Use existing runtime authorization when applicable; otherwise
+   obtain the required activation decision. Verify the intended owner loaded the
+   reviewed bytes, preserved config/state, and exercised the repaired behavior.
+   For a customer display, inspect the actual served page, data and interactions,
+   including relevant refresh/reconnect behavior; a DOM shim is not that proof.
+   Investigate any reproduced same-scope failure and repeat its affected checks.
+   Give Trey the completed change, receipts, exact delivered/activated identity
+   and honest remaining limits for review. A green test, clean review, push,
+   online process or absent error does not finish the task. If a required event
+   remains unobserved, keep that requirement open with the exact evidence gap.
+
+**Concrete example — the completed customer settings/sizing repair:**
+[The December 24 packet](inbox/codex/2026-12-24/stop3-customer-browser/README.md)
+records the full chain. The actual page invented a $360.84 sizing preview while
+the executor's saved entry was $181.86. The fix exposed the existing saved
+receipt through StateManager and formatted it in the existing panel; it did
+not invent a sizing rule or change customer values. Actual long/short entry,
+state/journal, reload and consumer contrasts plus independent execution checked
+the affected family. Separate logical commits delivered mixed timing labels
+(`9a08431b`), authoritative sizing (`28ecdd4b`) and refresh interaction
+(`e43d0791`), with each pushed. After the authorized bot activation, state,
+journal, fresh snapshots and the real public browser agreed on the saved entry.
+The browser also reproduced details closing on a natural refresh; that defect
+was independently checked, corrected and verified on the served page before
+handoff. The packet explicitly excludes new broker fills, profitable calibration
+and whole-Stop-3 acceptance. Follow this process, not those dated amounts as policy.
+
 ## Startup Ritual
 Before non-trivial work, read the relevant current context. Do not pretend memory is current.
 
@@ -122,6 +204,10 @@ Incorrect work and repairing it both stop forward progress.
   agent whose alignment is incomplete; refresh changed instructions or lost
   context before continuing. Checking actual conduct remains the parent's
   responsibility. Do not rely on Trey to catch omissions or remind the team.
+- Apply "Carry an agreed repair through to observed completion" above. The
+  checkpoint must identify the existing disposition and carried-forward decisions;
+  task release must include executable verification and the relevant customer
+  surface, with the independent review's conclusions left open.
 
 ## Claude Persistent Memory
 - On the VPS, Claude Code keeps appended session memory under `/home/linuxuser/.claude/projects/-opt-ogzprime-OGZPMLV2/memory/`.

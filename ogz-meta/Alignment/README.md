@@ -4,6 +4,19 @@ This folder is the cold-start doorway for an AI agent entering OGZPMLV2.
 
 It is not, by itself, the source of truth. The source of truth is live repo state verified in the current session. These docs tell you what to read, what to distrust, and how to become useful without inventing project state.
 
+## Required repair workflow — Trey, December 24, 2026 (UTC)
+
+Read [Carry an agreed repair through to observed completion](../AGENTS.md#carry-an-agreed-repair-through-to-observed-completion)
+before work or delegation. Keep Trey's existing decisions and every original
+requirement in the [current disposition](../inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md).
+The coordinator carries authorized work through reproduction, owner correction,
+affected-family verification, independent review, atomic delivery and observation
+on the actual running/customer surface. Technical choices within the agreement
+belong to the executor. Changes to scope, intended behavior, requirements or the
+deliverable require Trey's decision first; keep unaffected work moving. The linked
+workflow uses the completed settings/sizing repair and its honest limits as the
+example, not as blanket acceptance of the bot.
+
 ## Delivery instruction — reaffirmed by Trey, 2026-11-09
 
 "when you get done with your work and its verified you push it periood"

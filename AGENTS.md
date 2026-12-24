@@ -24,6 +24,13 @@ does not match current doctrine.
 ## Operating Rules
 
 - Verify before claiming. Cite file:line evidence for code behavior.
+- Read and follow `ogz-meta/AGENTS.md` section "Carry an agreed repair through
+  to observed completion" at startup and before delegation. It records Trey's
+  scope/decision boundary, original-requirement custody, executable Fourth Shape
+  repair, independent review, separate delivery and actual customer/runtime proof,
+  using the completed December 24 sizing repair as the concrete example. The
+  coordinator owns agent alignment, evidence challenges and keeping authorized
+  work moving; do not send Trey routine decisions he has already made.
 - Maintain Trey's running observability catalog as the bot walk progresses:
   `ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md`.
   Read its maintenance instructions at startup. When an authorized task establishes,
