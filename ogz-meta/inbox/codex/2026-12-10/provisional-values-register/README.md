@@ -36,6 +36,23 @@ limits; recording them does not change their configuration or calibration status
   Profitability calibration is later work. Record absent controls and hardcoded
   trading values explicitly; do not hide them behind a tuning-pending label.
 
+## December 24 — Actual customer control surface and effect timing
+
+[Public-browser receipts](../../2026-12-24/stop3-customer-browser/README.md) observe
+the existing twenty selected controls: aggregate `0.25`, absolute cap `0.075`,
+confidence curve `0.5 / 2.5 / 0.5 / 0.5 / 4`, EMA periods `9 / 20`, and learning
+`enabled=false`, minimum samples `10`, similarity `0.8`, same direction `true`,
+same strategy `false`, tiers `0.7 -> 1.2`, `0.8 -> 1.6`, `0.9 -> 2.0`.
+All match the selected owner's current descriptors and canonical values; all
+eleven learning controls retain visible provisional labels. No value was changed
+or calibrated. Settings revision remains 31 and internals revision 18.
+
+Mixed controls now display both Next evaluation and New trades and appear in both
+filters. Real unchanged-value Save and reload preserve identity/value; independent
+isolated changed Save 9 -> 10 reaches an existing EMA detector on its next
+observation. These separate proof levels close the demonstrated timing-display
+fault without claiming every control or a live changed-policy trial.
+
 ## December 16 reconciliation — plumbing first
 
 Trey reaffirmed that supported controls must let customers choose their own values.

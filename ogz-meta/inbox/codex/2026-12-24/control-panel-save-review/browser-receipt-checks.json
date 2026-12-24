@@ -1,0 +1,261 @@
+{
+  "sourceHead": "e2a0f090a62105f58d12985b1680b22f51936038",
+  "privateInputs": {
+    "browser-first.json": {
+      "sha256": "38e4672531a75abcaef3f2aa655698f12fb7ef4b2f8a2c18130e7ac5df405284",
+      "bytes": 42215
+    },
+    "browser-save.json": {
+      "sha256": "2a524aa6a8f438d55f1548b07c8ee050bf1fa4f383eacc415d210af85cef9a5d",
+      "bytes": 644159
+    }
+  },
+  "checks": [
+    {
+      "name": "browser-first.json: completed observation has no page errors",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: control HTML served 200 and no-store",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: one available owner",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: settings and internals unchanged during observation",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: config/settings.json equals committed bytes",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: config/internals.json equals committed bytes",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: all four control assets observed",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: delivered /css/panels/configuration-settings.css matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: delivered /js/core.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: delivered /js/panels/configuration-settings.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-first.json: delivered /js/websocket.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: completed observation has no page errors",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: control HTML served 200 and no-store",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: one available owner",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: settings and internals unchanged during observation",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: config/settings.json equals committed bytes",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: config/internals.json equals committed bytes",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: all four control assets observed",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: delivered /css/panels/configuration-settings.css matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: delivered /js/core.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: delivered /js/panels/configuration-settings.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "browser-save.json: delivered /js/websocket.js matches pin",
+      "passed": true
+    },
+    {
+      "name": "exactly one live Save, carrying numeric 9",
+      "passed": true
+    },
+    {
+      "name": "request joins returned owner and request ID",
+      "passed": true
+    },
+    {
+      "name": "request uses displayed revision/hash",
+      "passed": true
+    },
+    {
+      "name": "actual reply confirms saved/applied but unchanged",
+      "passed": true
+    },
+    {
+      "name": "reply values match requested value",
+      "passed": true
+    },
+    {
+      "name": "full configuration identity equal before/reply/after/reload",
+      "passed": true
+    },
+    {
+      "name": "UI value returns to canonical 9 with Save disabled and survives reload",
+      "passed": true
+    },
+    {
+      "name": "invalid draft names validation and sends no request",
+      "passed": true
+    },
+    {
+      "name": "review shows typed 9.0 before save",
+      "passed": true
+    },
+    {
+      "name": "confirmation identifies the replying owner and qualifies effect/trade proof",
+      "passed": true
+    },
+    {
+      "name": "first and save observations share the same full config identity",
+      "passed": true
+    },
+    {
+      "name": "twenty distinct controls present and enabled",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.maxTotalExposure",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: entryLogic.sizing.absoluteCapPercent",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.confidenceSizing.minMultiplier",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.confidenceSizing.maxMultiplier",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.confidenceSizing.baseMultiplier",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.confidenceSizing.confidencePivot",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.confidenceSizing.multiplierSlope",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: strategies.EMASMACrossover.fastPeriod",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: strategies.EMASMACrossover.slowPeriod",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.enabled",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.minimumSamples",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.minimumSimilarity",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.sameDirectionOnly",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.sameStrategyOnly",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.1.minimumSuccessRate",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.1.multiplier",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.2.minimumSuccessRate",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.2.multiplier",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.3.minimumSuccessRate",
+      "passed": true
+    },
+    {
+      "name": "rendered value joins bot field: positionSizing.learningSizing.tiers.3.multiplier",
+      "passed": true
+    },
+    {
+      "name": "real browser also shows the mixed-timing badge discrepancy",
+      "passed": true
+    }
+  ],
+  "limits": [
+    "Retained Chromium observations, not an independent new browser session.",
+    "Live Save changes only raw text 9 to 9.0; the submitted numeric value remains 9 and changed is false.",
+    "One available live bot; independent multiple-owner, changed-value, stale and transport contrasts are isolated evidence.",
+    "HTTP authentication startup rejections exist; no claim of an error-free browser console.",
+    "Recorded response digests are compared to committed bytes; response bodies are not re-fetched here."
+  ],
+  "facts": {
+    "controls": 20,
+    "liveSaveRequests": 1,
+    "numericValueBeforeAndAfter": 9,
+    "changed": false,
+    "revision": 31,
+    "browserVersion": "156.0.8078.4",
+    "invalidDraftRequests": 0,
+    "pageErrors": 0,
+    "consoleErrorCount": 2,
+    "recordedHttpStatusCounts": {
+      "401": 2
+    },
+    "mixedTimingBadges": [
+      "New trades only",
+      "New trades only"
+    ]
+  },
+  "failed": []
+}

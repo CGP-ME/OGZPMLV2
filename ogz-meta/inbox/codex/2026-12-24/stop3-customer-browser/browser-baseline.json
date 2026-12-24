@@ -1,0 +1,775 @@
+{
+  "sourceHead": "e2a0f090a62105f58d12985b1680b22f51936038",
+  "browser": "156.0.8078.4",
+  "observationStartedAt": "2026-12-24T01:28:39.830Z",
+  "observationFinishedAt": "2026-12-24T01:29:49.953Z",
+  "controlPage": {
+    "status": 200,
+    "cacheControl": "no-store\nno-store"
+  },
+  "dashboardPage": {
+    "status": 200,
+    "cacheControl": "no-store\nno-store"
+  },
+  "controls": [
+    {
+      "path": "positionSizing.maxTotalExposure",
+      "value": 0.25,
+      "browserValue": "0.25",
+      "editable": true,
+      "label": "Maximum aggregate entry exposure",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "entryLogic.sizing.absoluteCapPercent",
+      "value": 0.075,
+      "browserValue": "0.075",
+      "editable": true,
+      "label": "Absolute position-size cap",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:entryLogic",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.confidenceSizing.minMultiplier",
+      "value": 0.5,
+      "browserValue": "0.5",
+      "editable": true,
+      "label": "Confidence size minimum multiplier",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.confidenceSizing.maxMultiplier",
+      "value": 2.5,
+      "browserValue": "2.5",
+      "editable": true,
+      "label": "Confidence size maximum multiplier",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.confidenceSizing.baseMultiplier",
+      "value": 0.5,
+      "browserValue": "0.5",
+      "editable": true,
+      "label": "Confidence size multiplier at pivot",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.confidenceSizing.confidencePivot",
+      "value": 0.5,
+      "browserValue": "0.5",
+      "editable": true,
+      "label": "Confidence size pivot",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.confidenceSizing.multiplierSlope",
+      "value": 4.0,
+      "browserValue": "4",
+      "editable": true,
+      "label": "Confidence size slope",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "strategies.EMASMACrossover.fastPeriod",
+      "value": 9,
+      "browserValue": "9",
+      "editable": true,
+      "label": "EMA primary crossover and new-trade reversal fast period",
+      "displayedTiming": "New trades only",
+      "source": "config:settings.json:strategies",
+      "declaredEffect": "next_EMASMACrossover_observation_and_new_trade_reversal_policy"
+    },
+    {
+      "path": "strategies.EMASMACrossover.slowPeriod",
+      "value": 20,
+      "browserValue": "20",
+      "editable": true,
+      "label": "EMA primary crossover and new-trade reversal slow period",
+      "displayedTiming": "New trades only",
+      "source": "config:settings.json:strategies",
+      "declaredEffect": "next_EMASMACrossover_observation_and_new_trade_reversal_policy"
+    },
+    {
+      "path": "positionSizing.learningSizing.enabled",
+      "value": false,
+      "browserValue": "false",
+      "editable": true,
+      "label": "Enable learned-history size adjustment (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.minimumSamples",
+      "value": 10,
+      "browserValue": "10",
+      "editable": true,
+      "label": "Minimum completed outcomes for learned sizing (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.minimumSimilarity",
+      "value": 0.8,
+      "browserValue": "0.8",
+      "editable": true,
+      "label": "Minimum pattern similarity for learned sizing (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.sameDirectionOnly",
+      "value": true,
+      "browserValue": "true",
+      "editable": true,
+      "label": "Use completed trades in the proposed direction (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.sameStrategyOnly",
+      "value": false,
+      "browserValue": "false",
+      "editable": true,
+      "label": "Use completed trades from the proposing strategy only (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.1.minimumSuccessRate",
+      "value": 0.7,
+      "browserValue": "0.7",
+      "editable": true,
+      "label": "Learned size tier 1 minimum success rate (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.1.multiplier",
+      "value": 1.2,
+      "browserValue": "1.2",
+      "editable": true,
+      "label": "Learned size tier 1 multiplier (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.2.minimumSuccessRate",
+      "value": 0.8,
+      "browserValue": "0.8",
+      "editable": true,
+      "label": "Learned size tier 2 minimum success rate (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.2.multiplier",
+      "value": 1.6,
+      "browserValue": "1.6",
+      "editable": true,
+      "label": "Learned size tier 2 multiplier (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.3.minimumSuccessRate",
+      "value": 0.9,
+      "browserValue": "0.9",
+      "editable": true,
+      "label": "Learned size tier 3 minimum success rate (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    },
+    {
+      "path": "positionSizing.learningSizing.tiers.3.multiplier",
+      "value": 2.0,
+      "browserValue": "2",
+      "editable": true,
+      "label": "Learned size tier 3 multiplier (provisional)",
+      "displayedTiming": "Next evaluation",
+      "source": "config:settings.json:positionSizing",
+      "declaredEffect": "next_entry_size_calculation"
+    }
+  ],
+  "configuration": {
+    "fingerprint": "141bf95133f42de6e17ca64a1a745c3bdb17f7546ff173cf73ee372bcd79529f",
+    "role": "bot",
+    "settings": 31,
+    "internals": 18,
+    "settingsHash": "68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79",
+    "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+  },
+  "canonicalFileHashes": {
+    "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+  },
+  "filesUnchanged": true,
+  "sourceResponses": [
+    {
+      "page": "controls",
+      "path": "/css/panels/configuration-settings.css",
+      "status": 200,
+      "deliveredSha256": "9c27c8f8905c959d0c103b7ba145e5adb5af092db37fcf05fd2b0308bc5e631f",
+      "localSha256": "9c27c8f8905c959d0c103b7ba145e5adb5af092db37fcf05fd2b0308bc5e631f"
+    },
+    {
+      "page": "controls",
+      "path": "/js/core.js",
+      "status": 200,
+      "deliveredSha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "localSha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90"
+    },
+    {
+      "page": "controls",
+      "path": "/js/websocket.js",
+      "status": 200,
+      "deliveredSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "localSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+    },
+    {
+      "page": "controls",
+      "path": "/js/panels/configuration-settings.js",
+      "status": 200,
+      "deliveredSha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "localSha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43"
+    },
+    {
+      "page": "controls",
+      "path": "/js/panels/supervisor-recovery.js",
+      "status": 200,
+      "deliveredSha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "localSha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/header-brand.css",
+      "status": 200,
+      "deliveredSha256": "a8a0c965d22eefac65096df8b29d3bc58d81c5beb2d61b8f2a7bbaef0bae16c3",
+      "localSha256": "a8a0c965d22eefac65096df8b29d3bc58d81c5beb2d61b8f2a7bbaef0bae16c3"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/asset-tf-card.css",
+      "status": 200,
+      "deliveredSha256": "1b68ebc4c3b17ab075fc33ec9dcae830235d156b5e0ebaa35c53f441dc628b1c",
+      "localSha256": "1b68ebc4c3b17ab075fc33ec9dcae830235d156b5e0ebaa35c53f441dc628b1c"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/pattern-sparkline.css",
+      "status": 200,
+      "deliveredSha256": "e43a74ce00b5443185dca5a6304d42f04de3966a38aaedd88a2d8729f44c6031",
+      "localSha256": "e43a74ce00b5443185dca5a6304d42f04de3966a38aaedd88a2d8729f44c6031"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/news-ticker.css",
+      "status": 200,
+      "deliveredSha256": "c56253a0630b86802e1b49c982a418aaeb579b65704fdd239bfc961e799c5566",
+      "localSha256": "c56253a0630b86802e1b49c982a418aaeb579b65704fdd239bfc961e799c5566"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/dashboard.css",
+      "status": 200,
+      "deliveredSha256": "8437fa01cf7585b65a2aed1d9323046e538067474a350b6a154b2c735cbb9fca",
+      "localSha256": "8437fa01cf7585b65a2aed1d9323046e538067474a350b6a154b2c735cbb9fca"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/trading-panel.css",
+      "status": 200,
+      "deliveredSha256": "3e141f620806978193d57a220f78aaf2fa75e4ca2f5942e4cf2590b6306409fd",
+      "localSha256": "3e141f620806978193d57a220f78aaf2fa75e4ca2f5942e4cf2590b6306409fd"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/golden-proximity.css",
+      "status": 200,
+      "deliveredSha256": "728f9e80eac7db64c9dfcc35c7e0e5e6bcd714b26be8e4f6fa6c6f1b676a81dc",
+      "localSha256": "728f9e80eac7db64c9dfcc35c7e0e5e6bcd714b26be8e4f6fa6c6f1b676a81dc"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/watchlist-strip.css",
+      "status": 200,
+      "deliveredSha256": "d4f8fcde280893354d437e6f5b11be2e24682a112e9e9d63a826e3143acdb151",
+      "localSha256": "d4f8fcde280893354d437e6f5b11be2e24682a112e9e9d63a826e3143acdb151"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/posthog-init.js",
+      "status": 200,
+      "deliveredSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "localSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/pattern-card.css",
+      "status": 200,
+      "deliveredSha256": "873f3e66f494db3e4b79e7cc5e9abe169904ff8b26da6ea8295eef1252f49657",
+      "localSha256": "873f3e66f494db3e4b79e7cc5e9abe169904ff8b26da6ea8295eef1252f49657"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/header-strip.css",
+      "status": 200,
+      "deliveredSha256": "c16d6bf77d04738ec87567294078fcd979326b4142156017854e368b24970ceb",
+      "localSha256": "c16d6bf77d04738ec87567294078fcd979326b4142156017854e368b24970ceb"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/trai-brain.css",
+      "status": 200,
+      "deliveredSha256": "d5121ed18c18c464e0598c83836457d817e96caf2d8adcb45e93c210362c1987",
+      "localSha256": "d5121ed18c18c464e0598c83836457d817e96caf2d8adcb45e93c210362c1987"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/equity-curve.css",
+      "status": 200,
+      "deliveredSha256": "69d00671913ec88f0fa3093ae7c479c0605629b5ce8cae2641dee70d39719328",
+      "localSha256": "69d00671913ec88f0fa3093ae7c479c0605629b5ce8cae2641dee70d39719328"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/system-health.css",
+      "status": 200,
+      "deliveredSha256": "28c9eebe9492ac9ae78a83807fc6a3b36f143276e597271bd5de20f56c946307",
+      "localSha256": "28c9eebe9492ac9ae78a83807fc6a3b36f143276e597271bd5de20f56c946307"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/live-readouts.css",
+      "status": 200,
+      "deliveredSha256": "4f42f5869a79e19864949c45bfa5903817478bb46e685d2a327d7c6856740bf1",
+      "localSha256": "4f42f5869a79e19864949c45bfa5903817478bb46e685d2a327d7c6856740bf1"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/open-positions.css",
+      "status": 200,
+      "deliveredSha256": "6090196fbbdaa99f4ea9b7907c16aae1fc03441305d4b9faa4d7816d80b4e1d1",
+      "localSha256": "6090196fbbdaa99f4ea9b7907c16aae1fc03441305d4b9faa4d7816d80b4e1d1"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/chain-of-thought.css",
+      "status": 200,
+      "deliveredSha256": "e476d1a800ac36a97417a87537bed7a6ef819ee3196592c3a1a276f996387447",
+      "localSha256": "e476d1a800ac36a97417a87537bed7a6ef819ee3196592c3a1a276f996387447"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/cyberpunk-polish.css",
+      "status": 200,
+      "deliveredSha256": "6d7654756ffa36961c40fc372271ca514a4474493cdab961e410929d93396372",
+      "localSha256": "6d7654756ffa36961c40fc372271ca514a4474493cdab961e410929d93396372"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/chart-panel.css",
+      "status": 200,
+      "deliveredSha256": "bdb5dfbe3ec217710cedb6e9953abdabf4872f27bc02b98e0ff63f58f28b019b",
+      "localSha256": "bdb5dfbe3ec217710cedb6e9953abdabf4872f27bc02b98e0ff63f58f28b019b"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/panels/edge-analytics-panel.css",
+      "status": 200,
+      "deliveredSha256": "3f3d1f6f87ef734643f2a239b29a0bf63e1239f5e7af7ab972cb54c0cb9e16f6",
+      "localSha256": "3f3d1f6f87ef734643f2a239b29a0bf63e1239f5e7af7ab972cb54c0cb9e16f6"
+    },
+    {
+      "page": "dashboard",
+      "path": "/css/layouts.css",
+      "status": 200,
+      "deliveredSha256": "798a3abf731793ad8f076b09bfc658eb351526ff380ff51171f82de17e500be7",
+      "localSha256": "798a3abf731793ad8f076b09bfc658eb351526ff380ff51171f82de17e500be7"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/core.js",
+      "status": 200,
+      "deliveredSha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "localSha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/indicators.js",
+      "status": 200,
+      "deliveredSha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+      "localSha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/websocket.js",
+      "status": 200,
+      "deliveredSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "localSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/drawing-tools.js",
+      "status": 200,
+      "deliveredSha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+      "localSha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/theme-customizer.js",
+      "status": 200,
+      "deliveredSha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+      "localSha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/command-palette.js",
+      "status": 200,
+      "deliveredSha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "localSha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/operator/trade-manager.js",
+      "status": 200,
+      "deliveredSha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "localSha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/rail-resize.js",
+      "status": 200,
+      "deliveredSha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+      "localSha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/system-snapshot.js",
+      "status": 200,
+      "deliveredSha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+      "localSha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/asset-tf-card.js",
+      "status": 200,
+      "deliveredSha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+      "localSha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/pattern-sparkline.js",
+      "status": 200,
+      "deliveredSha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+      "localSha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/risk-gauge.js",
+      "status": 200,
+      "deliveredSha256": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+      "localSha256": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/confidence-heatbar.js",
+      "status": 200,
+      "deliveredSha256": "a11a8ce496a9464d5bb41e0d116ece501b4481e1c503139faa0618a8cf990480",
+      "localSha256": "a11a8ce496a9464d5bb41e0d116ece501b4481e1c503139faa0618a8cf990480"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/candle-countdown.js",
+      "status": 200,
+      "deliveredSha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+      "localSha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/session-phase.js",
+      "status": 200,
+      "deliveredSha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+      "localSha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/size-preview.js",
+      "status": 200,
+      "deliveredSha256": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff",
+      "localSha256": "5152fd3fbe9e44eb43effa69a3c7ec5c6346f72175d09055da402ab7fb26d3ff"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/strategy-leaderboard.js",
+      "status": 200,
+      "deliveredSha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+      "localSha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/trade-log.js",
+      "status": 200,
+      "deliveredSha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+      "localSha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/news-ticker.js",
+      "status": 200,
+      "deliveredSha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "localSha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/pattern-card.js",
+      "status": 200,
+      "deliveredSha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "localSha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/watchlist-strip.js",
+      "status": 200,
+      "deliveredSha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+      "localSha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/header-strip.js",
+      "status": 200,
+      "deliveredSha256": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+      "localSha256": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/open-positions.js",
+      "status": 200,
+      "deliveredSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0",
+      "localSha256": "af94e5f59235302c5433e7b6bb9f63cfc76dd02548ed5dbd9c1708c158bd2ab0"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/chain-of-thought.js",
+      "status": 200,
+      "deliveredSha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "localSha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/live-report.js",
+      "status": 200,
+      "deliveredSha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+      "localSha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/gate-meter.js",
+      "status": 200,
+      "deliveredSha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+      "localSha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/equity-curve.js",
+      "status": 200,
+      "deliveredSha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+      "localSha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/trai-brain.js",
+      "status": 200,
+      "deliveredSha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "localSha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/system-health.js",
+      "status": 200,
+      "deliveredSha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "localSha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/live-readouts.js",
+      "status": 200,
+      "deliveredSha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "localSha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/celebration.js",
+      "status": 200,
+      "deliveredSha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+      "localSha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/custom-alerts.js",
+      "status": 200,
+      "deliveredSha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+      "localSha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/victory-animations.js",
+      "status": 200,
+      "deliveredSha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+      "localSha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/loss-recovery.js",
+      "status": 200,
+      "deliveredSha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+      "localSha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/milestone-effects.js",
+      "status": 200,
+      "deliveredSha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+      "localSha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/voice-manager.js",
+      "status": 200,
+      "deliveredSha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+      "localSha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/voice-fx.js",
+      "status": 200,
+      "deliveredSha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+      "localSha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/ambient-fx.js",
+      "status": 200,
+      "deliveredSha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+      "localSha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/trade-replay.js",
+      "status": 200,
+      "deliveredSha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "localSha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/edge-analytics-panel.js",
+      "status": 200,
+      "deliveredSha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+      "localSha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/run-frontend-empire-v2.js",
+      "status": 200,
+      "deliveredSha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "localSha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/layout-switcher.js",
+      "status": 200,
+      "deliveredSha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+      "localSha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/chart-panel.js",
+      "status": 200,
+      "deliveredSha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+      "localSha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6"
+    },
+    {
+      "page": "dashboard",
+      "path": "/trai-widget.js",
+      "status": 200,
+      "deliveredSha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "localSha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc"
+    },
+    {
+      "page": "dashboard",
+      "path": "/js/panels/supervisor-recovery.js",
+      "status": 200,
+      "deliveredSha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "localSha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca"
+    }
+  ],
+  "pageErrors": [],
+  "initialUnauthenticatedHttpResponses": [
+    {
+      "page": "controls",
+      "path": "/api/supervisor/recovery",
+      "status": 401
+    },
+    {
+      "page": "controls",
+      "path": "/api/dashboard/session-ticket",
+      "status": 401
+    }
+  ],
+  "save": {
+    "invalidDraft": {
+      "message": "Invalid value for EMA primary crossover and new-trade reversal fast period. Check its units and range. Edits preserved.",
+      "requestsSent": 0
+    },
+    "requestsSent": 1,
+    "changes": {
+      "strategies.EMASMACrossover.fastPeriod": 9
+    },
+    "result": {
+      "success": true,
+      "saved": true,
+      "applied": true,
+      "changed": false
+    },
+    "configurationUnchangedAcrossSaveAndReload": true,
+    "reloadValue": "9",
+    "boundary": "Live Save submitted the existing numeric value. Changed-value Save and consumer adoption are independently executed in isolation."
+  },
+  "customerFindings": {
+    "sizing": "Size Preview displayed a separately computed $360.84 and cap 50% equity while the received decision was hold. Real sizing source repair under review.",
+    "timing": "EMA fast/slow badges say New trades only despite next-observation plus new-trade effect.",
+    "separateFollowups": [
+      "Header labels received lifetime totalPnL as session P&L. Not part of sizing/control-timing repairs.",
+      "Live Report exposes CANDLE_OBSERVATION_ONLY as an unmapped trace event. Not repaired by this packet."
+    ]
+  },
+  "rawEvidence": "Private local browser captures excluded from Git; hashes below identify those retained captures.",
+  "privateReceiptHashes": {
+    "browser-first.json": "38e4672531a75abcaef3f2aa655698f12fb7ef4b2f8a2c18130e7ac5df405284",
+    "browser-save.json": "2a524aa6a8f438d55f1548b07c8ee050bf1fa4f383eacc415d210af85cef9a5d",
+    "browser-frames-first.json": "811aa5a9fc7f2183d37fb0adab88bdaf24cf33a920a87bdae957517925f993d4",
+    "browser-frames-save.json": "61cbe0b54a0879c08fec988d9dfa4720ac29a27db6bb1a5e115592129d351918"
+  }
+}

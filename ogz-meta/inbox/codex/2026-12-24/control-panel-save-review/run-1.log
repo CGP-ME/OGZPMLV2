@@ -1,0 +1,32 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[WebSocketManager] Initialized (Phase 20 - exact copy)
+
+[WebSocketManager] Connecting to Dashboard WebSocket at ws://127.0.0.1:3010/ws...
+[WebSocketManager] Dashboard WebSocket connected
+[WebSocketManager] Sent authentication to dashboard
+[WebSocketManager] Dashboard authentication successful
+[StateManager] Dashboard WebSocket connected
+[WebSocketManager] Heartbeat started (ping every 15s, pong timeout 30s, data timeout 60s)
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","fastPeriod":9,"slowPeriod":20,"entryEventsOnly":false,"confirmBars":0,"warmupBars":20,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+REVIEW_FAILURE Error: Fixture attempted disabled click: Save edited settings
+    at Element.event (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/control-panel-save-review/fixtures/review.cjs:43:42)
+    at Object.save (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/control-panel-save-review/fixtures/review.cjs:99:50)
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/control-panel-save-review/fixtures/review.cjs:207:27)
+ISOLATED_SERVER_TAIL 102a5d3dccec80","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"cb2e76f33656e7429bcd6f2be05aaef09632e06336af8d8ddc0f6a74b5dc5b94","role":"bot","settings":32,"internals":18,"settingsHash":"f2d3b4500810033b4323db46ef58d6a50cd77f0daaac801f92102a5d3dccec80","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"9c82fdb088fda612a918956cbcb496bb82e74fab3f1fc99e2e4685d81902ce92","role":"bot","settings":33,"internals":18,"settingsHash":"cff9abf57a1bee41be56c3ca14d228c573788c39c24ed2c72615507e9c982a38","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"7c2a28c5620239a5ac5574fae89a085cf0c41a44a59f0615ca640ca717e4c08b","role":"bot","settings":34,"internals":18,"settingsHash":"d73428081a1c98c814836f329da919c0db2e89e9c20d0eecc3881bac9466c70f","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"7c2a28c5620239a5ac5574fae89a085cf0c41a44a59f0615ca640ca717e4c08b","role":"bot","settings":34,"internals":18,"settingsHash":"d73428081a1c98c814836f329da919c0db2e89e9c20d0eecc3881bac9466c70f","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[CryptoFeed] Socket error: getaddrinfo EAI_AGAIN ws.kraken.com
+[CryptoFeed] Reconnecting in 2000ms
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033356_dj7leydq8","configuration":{"fingerprint":"671a087e95b5722d99e74584ab625639928ace82f5950bcf76dbf7fd749f2a0b","role":"bot","settings":31,"internals":18,"settingsHash":"68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"be1172c744dc975cb967098b46313dd2507ed50b25dda9b56b4036dbc4b2fe0c","role":"bot","settings":35,"internals":18,"settingsHash":"3a579da6c1c74d050d0175df65c0108012bff4347ca8136c62410d996430629d","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033356_dj7leydq8","configuration":{"fingerprint":"326188eb948daa3b3a4aaa43eb6252f7f65449280478e40065c024f8eca88661","role":"bot","settings":36,"internals":18,"settingsHash":"e72b9b383232a90d1821b1ab62217af308439cda6f24d17885c3f5b915046a61","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"326188eb948daa3b3a4aaa43eb6252f7f65449280478e40065c024f8eca88661","role":"bot","settings":36,"internals":18,"settingsHash":"e72b9b383232a90d1821b1ab62217af308439cda6f24d17885c3f5b915046a61","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033302_mi7aycphb","configuration":{"fingerprint":"326188eb948daa3b3a4aaa43eb6252f7f65449280478e40065c024f8eca88661","role":"bot","settings":36,"internals":18,"settingsHash":"e72b9b383232a90d1821b1ab62217af308439cda6f24d17885c3f5b915046a61","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+[TRAI_REQUEST_CONFIGURATION] {"ownerId":"client_1798076033356_dj7leydq8","configuration":{"fingerprint":"671a087e95b5722d99e74584ab625639928ace82f5950bcf76dbf7fd749f2a0b","role":"bot","settings":31,"internals":18,"settingsHash":"68c786647da750b26e24d2cfd427324153d64c2a2d37af890c15fe151abb8e79","internalsHash":"07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"}}
+

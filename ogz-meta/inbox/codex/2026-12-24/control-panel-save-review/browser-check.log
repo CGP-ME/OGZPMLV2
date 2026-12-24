@@ -1,0 +1,22 @@
+{
+  "checks": 55,
+  "failed": [],
+  "facts": {
+    "controls": 20,
+    "liveSaveRequests": 1,
+    "numericValueBeforeAndAfter": 9,
+    "changed": false,
+    "revision": 31,
+    "browserVersion": "156.0.8078.4",
+    "invalidDraftRequests": 0,
+    "pageErrors": 0,
+    "consoleErrorCount": 2,
+    "recordedHttpStatusCounts": {
+      "401": 2
+    },
+    "mixedTimingBadges": [
+      "New trades only",
+      "New trades only"
+    ]
+  }
+}

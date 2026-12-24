@@ -35,6 +35,13 @@ The separate [provisional-values register](../../2026-12-10/provisional-values-r
 tracks which adjustable numbers and choices still need calibration. Keep its value
 status separate from the observable-mechanism evidence recorded here.
 
+### December 24 — Customer Save identity and truthful mixed timing (OBS-001, OBS-002, OBS-022)
+
+- **Operator question:** Which bot owns these settings, did it acknowledge my Save, and does the page accurately say when the setting takes effect?
+- **Path/surface:** ConfigLoader descriptors -> selected-owner WebSocket response -> configuration-settings field/review badges and filters -> Save -> actual owner writer/acknowledgement -> reload.
+- **Evidence:** [Browser and independent execution packet](../../2026-12-24/stop3-customer-browser/README.md) observes twenty selected controls and their canonical values, eleven provisional learning labels, invalid-input refusal, a correlated unchanged-value Save and reload. The mixed-timing correction is visible in both real browser filters and review; served bytes equal the reviewed candidate. Independent isolated changed Save 9 -> 10 reaches the existing EMA consumer on its next observation.
+- **Limits:** The live Save does not change trading policy. Isolated changed-value evidence and real browser no-op evidence are distinct; this does not certify every control, profitable values or whole-dashboard accuracy. Sizing preview, lifetime P&L/session labeling and unmapped trace observations retain their separately named dispositions in the packet.
+
 ### December 23 — Strategy exit declarations reflect executable rules (OBS-010, OBS-017)
 
 - **Operator question:** Does a saved exit contract name a condition the production exit checker can actually act on?

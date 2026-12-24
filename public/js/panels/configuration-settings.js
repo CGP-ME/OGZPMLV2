@@ -138,16 +138,17 @@
     // ── Rendering layer (v2) ───────────────────────────────────────────
     // Draft values stay raw strings keyed by canonical path, exactly as before,
     // so save() parses and validates them unchanged.
-    function effectBucket(effect) {
+    function effectBuckets(effect) {
         const e = String(effect ?? '');
-        if (/restart/i.test(e)) return 'restart';
-        if (/^new_|new[_ ]?trade|new_exit_contract/i.test(e)) return 'new';
-        if (/(?:scheduled|rebuild|initialization|detector|engine|feature[_ ]extraction|pattern[_ ]memory|performance[_ ]analyzer)/i.test(e)) return 'lifecycle';
-        return 'next';
+        if (/restart/i.test(e)) return ['restart'];
+        if (/(?:^next_|_and_next_)/i.test(e) && /(?:^new_|_and_new_(?:trade|exit_contract))/i.test(e)) return ['next', 'new'];
+        if (/^new_|new[_ ]?trade|new_exit_contract/i.test(e)) return ['new'];
+        if (/(?:scheduled|rebuild|initialization|detector|engine|feature[_ ]extraction|pattern[_ ]memory|performance[_ ]analyzer)/i.test(e)) return ['lifecycle'];
+        return ['next'];
     }
     const BUCKET_LABEL = {
         restart: 'Restart required',
-        new: 'New trades only',
+        new: 'New trades',
         lifecycle: 'Lifecycle / scheduled',
         next: 'Next evaluation'
     };
@@ -158,7 +159,7 @@
         return (m && m[1] ? m[1].length : 0) + (m && m[2] ? Number(m[2]) : 0);
     }
     function matchesView(path, field) {
-        if (effectFilter !== 'all' && effectBucket(field.effect) !== effectFilter) return false;
+        if (effectFilter !== 'all' && !effectBuckets(field.effect).includes(effectFilter)) return false;
         if (!query) return true;
         const q = query.toLowerCase();
         return path.toLowerCase().includes(q) || String(field.label || '').toLowerCase().includes(q);
@@ -176,7 +177,7 @@
     }
     function appendField(owner, path, field, container) {
         const id = `setting-${path.replace(/[^a-zA-Z0-9_-]/g, '-')}`;
-        const bucket = effectBucket(field.effect);
+        const buckets = effectBuckets(field.effect);
         const enumerated = Array.isArray(field.values);
         const supported = ['number', 'boolean', 'string', 'array'].includes(field.type);
         const disabled = field.editable !== true || !supported || !!pending;
@@ -188,8 +189,8 @@
         const label = node('label');
         label.htmlFor = id;
         label.append(node('strong', field.label || path));
-        const badge = node('span', BUCKET_LABEL[bucket], 'settings-effect');
-        badge.dataset.bucket = bucket;
+        const badge = node('span', buckets.map(bucket => BUCKET_LABEL[bucket]).join(' / '), 'settings-effect');
+        badge.dataset.bucket = buckets[0];
         badge.title = 'Effect: ' + String(field.effect ?? 'not supplied').replace(/_/g, ' ');
         head.append(label, badge);
 
@@ -301,7 +302,7 @@
         const fieldEntries = owner?.view ? Object.entries(owner.view.fields) : [];
         for (const [name] of SECTIONS) {
             const dirty = owner ? Object.keys(owner.draft).filter(path => sectionFor(path) === name).length : 0;
-            const count = fieldEntries.filter(([path, field]) => sectionFor(path) === name && (effectFilter === 'all' || effectBucket(field.effect) === effectFilter)).length;
+            const count = fieldEntries.filter(([path, field]) => sectionFor(path) === name && (effectFilter === 'all' || effectBuckets(field.effect).includes(effectFilter))).length;
             const active = !query && name === activeSection;
             const button = node('button', undefined, `settings-section${active ? ' is-active' : ''}${dirty ? ' has-dirty' : ''}`);
             button.type = 'button';
@@ -338,7 +339,7 @@
             const field = owner.view?.fields[path];
             const line = node('div', undefined, 'settings-review-row');
             line.append(node('span', field?.label || path, 'settings-review-label'));
-            if (field) { const b = node('span', BUCKET_LABEL[effectBucket(field.effect)], 'settings-effect'); b.dataset.bucket = effectBucket(field.effect); line.append(b); }
+            if (field) { const buckets = effectBuckets(field.effect); const b = node('span', buckets.map(bucket => BUCKET_LABEL[bucket]).join(' / '), 'settings-effect'); b.dataset.bucket = buckets[0]; line.append(b); }
             line.append(node('code', path, 'settings-path'));
             const delta = node('span', undefined, 'settings-review-delta');
             delta.append(node('span', field ? (originalRaw(field) || 'unset') : 'unavailable', 'settings-review-from'), node('span', ' → '), node('span', owner.draft[path] === '' ? 'unset' : owner.draft[path], 'settings-review-to'));

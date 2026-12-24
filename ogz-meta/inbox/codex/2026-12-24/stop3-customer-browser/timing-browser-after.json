@@ -1,0 +1,76 @@
+{
+  "startedAt": "2026-12-24T01:43:52.339Z",
+  "finishedAt": "2026-12-24T01:43:56.398Z",
+  "browserVersion": "156.0.8078.4",
+  "controlPage": {
+    "status": 200,
+    "cacheControl": "no-store\nno-store"
+  },
+  "configFileHashesUnchanged": true,
+  "configurationIdentityUnchanged": true,
+  "effectFilters": [
+    {
+      "bucket": "next",
+      "visible": true,
+      "label": "NEXT EVALUATION / NEW TRADES"
+    },
+    {
+      "bucket": "new",
+      "visible": true,
+      "label": "NEXT EVALUATION / NEW TRADES"
+    }
+  ],
+  "reviewText": "CHANGES SAVE WILL SEND\nEMA primary crossover and new-trade reversal fast period\nNEXT EVALUATION / NEW TRADES\nstrategies.EMASMACrossover.fastPeriod\n9 \u2192 9.0",
+  "invalidDraft": {
+    "message": "Invalid value for EMA primary crossover and new-trade reversal fast period. Check its units and range. Edits preserved.",
+    "requestsSent": 0
+  },
+  "saveRequests": 1,
+  "saveChanges": {
+    "strategies.EMASMACrossover.fastPeriod": 9
+  },
+  "saveResult": {
+    "success": true,
+    "saved": true,
+    "applied": true,
+    "changed": false
+  },
+  "reloadValue": "9",
+  "noUnsavedDraft": true,
+  "pageErrors": [],
+  "initialUnauthenticatedResponses": [
+    {
+      "page": "controls",
+      "path": "/api/supervisor/recovery",
+      "status": 401
+    },
+    {
+      "page": "controls",
+      "path": "/api/dashboard/session-ticket",
+      "status": 401
+    }
+  ],
+  "panelSources": [
+    {
+      "page": "controls",
+      "path": "/js/panels/configuration-settings.js",
+      "status": 200,
+      "deliveredSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+      "localSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6"
+    },
+    {
+      "page": "controls",
+      "path": "/js/panels/configuration-settings.js",
+      "status": 200,
+      "deliveredSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+      "localSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6"
+    }
+  ],
+  "privateEvidenceSha256": {
+    "browser-save-after.json": "d25bd9c74b8de2b08b249fee527182b00e6bdff0a1dc4906053865b990dd6572",
+    "browser-frames-save-after.json": "0aa826a702614f7d20f347e02bab78300338395d30c6dae81400007a079118d5",
+    "controls-timing-after.png": "58811f0b2026f84f43a0437affa0f8ce5c2a950a408bb56b32d9a4f0112737bc",
+    "browser-save-after-css-case-attempt.json": "efa71dd62a25b725d1e710d55155b20bd7a380ead8e34e903116b42cfc7ed2e8"
+  },
+  "limits": "Real unchanged-value Save only; changed-value Save and EMA consumer adoption are independently executed in isolation. First after-delivery fixture expected mixed-case innerText, while CSS renders uppercase; original failed fixture receipt retained. No production correction was needed for that assertion."
+}
