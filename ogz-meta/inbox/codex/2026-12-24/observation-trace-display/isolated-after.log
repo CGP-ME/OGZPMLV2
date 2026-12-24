@@ -1,0 +1,180 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+{
+  "phase": "after",
+  "source": {
+    "public/js/panels/live-report.js": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "run-empire-v2.js": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05"
+  },
+  "cases": [
+    {
+      "name": "observation-30m",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_OBSERVATION_ONLY",
+        "timestamp": 1798095474876,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-observation-30m",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "configured_for_observation_not_entry"
+        }
+      },
+      "result": {
+        "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+        "meta": "BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-observation-30m  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "observation-1d",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_OBSERVATION_ONLY",
+        "timestamp": 1798095474900,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "traceId": "synthetic-observation-1d",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "configured_for_observation_not_entry"
+        }
+      },
+      "result": {
+        "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+        "meta": "BTC-USD  ·  1d  ·  broker kraken  ·  mode paper  ·  trace synthetic-observation-1d  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "unknown",
+      "frame": {
+        "type": "trace_event",
+        "event": "SYNTHETIC_UNKNOWN",
+        "timestamp": 1798095474900,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-unknown",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "retain_unknown_reason"
+        }
+      },
+      "result": {
+        "summary": "UNMAPPED_TRACE_EVENT | event SYNTHETIC_UNKNOWN | action required add trace vocabulary | reason retain_unknown_reason",
+        "meta": "field keys brokerId,executionMode,reason,symbol,timeframe,traceId  ·  BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-unknown  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "missing",
+      "frame": {
+        "type": "trace_event",
+        "timestamp": 1798095474901,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-missing",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "retain_missing_event_reason"
+        }
+      },
+      "result": {
+        "summary": "TRACE_SCHEMA_ERROR | missing required field event | reason retain_missing_event_reason",
+        "meta": "event field missing  ·  schema path trace_event.event  ·  field keys brokerId,executionMode,reason,symbol,timeframe,traceId  ·  BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-missing  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s  ·  action required fix trace payload schema",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "rejected",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_SCOPE_REJECTED",
+        "timestamp": 1798095474901,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-rejected",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "synthetic_owner_mismatch"
+        }
+      },
+      "result": {
+        "summary": "CANDLE_SCOPE_REJECTED | reason synthetic_owner_mismatch",
+        "meta": "BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-rejected  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "action-required",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_OBSERVATION_ONLY",
+        "timestamp": 1798095474902,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-action-required",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "configured_for_observation_not_entry",
+          "operatorActionRequired": true
+        }
+      },
+      "result": {
+        "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry | operator action required true",
+        "meta": "BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-action-required  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s  ·  action required inspect recorded failure",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "different-reason",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_OBSERVATION_ONLY",
+        "timestamp": 1798095474902,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-different-reason",
+          "brokerId": "kraken",
+          "executionMode": "paper",
+          "reason": "synthetic_unrecognized_reason"
+        }
+      },
+      "result": {
+        "summary": "CANDLE_OBSERVATION_ONLY | reason synthetic_unrecognized_reason",
+        "meta": "BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-different-reason  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s",
+        "hasTrace": true
+      }
+    },
+    {
+      "name": "absent-reason",
+      "frame": {
+        "type": "trace_event",
+        "event": "CANDLE_OBSERVATION_ONLY",
+        "timestamp": 1798095474903,
+        "fields": {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "traceId": "synthetic-absent-reason",
+          "brokerId": "kraken",
+          "executionMode": "paper"
+        }
+      },
+      "result": {
+        "summary": "CANDLE_OBSERVATION_ONLY",
+        "meta": "BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-absent-reason  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s",
+        "hasTrace": true
+      }
+    }
+  ],
+  "completed": true,
+  "limits": "Synthetic socket transport and DOM; actual browser and native producer evidence retained separately."
+}

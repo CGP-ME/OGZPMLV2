@@ -53,6 +53,7 @@
         'CANDLE_ACCEPTED',
         'CANDLE_INGRESS',
         'CANDLE_NORMALIZED',
+        'CANDLE_OBSERVATION_ONLY',
         'CANDLE_PROCESSOR_RECEIVED',
         'CANDLE_SCOPE_REJECTED',
         'DECISION_AUTOPSY',
@@ -1077,6 +1078,9 @@
 
         if (action != null) bits.push('action ' + eventText(action));
         if (direction != null) bits.push('direction ' + eventText(direction));
+        if (normalizedName === 'CANDLE_OBSERVATION_ONLY' && reason === 'configured_for_observation_not_entry') {
+            bits.push('Candle received for observation; this timeframe does not trigger entries');
+        }
         if (reason != null) bits.push('reason ' + eventText(reason));
         if (winner != null) bits.push('winner ' + eventText(winner));
         if (status != null) bits.push('status ' + eventText(status));

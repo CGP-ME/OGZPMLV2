@@ -1,0 +1,693 @@
+{
+  "sourceVersion": {
+    "base": "20e5db9ac4c4ba301bf39dd381fb7f3bd74529c1",
+    "candidateTree": "fbec8e6c6bae279a0b30eab4d801b7698771c412"
+  },
+  "cases": [
+    {
+      "name": "actual producer reaches observation-only branch and preserves full event scope",
+      "status": "PASS",
+      "evidence": {
+        "frame": {
+          "type": "trace_event",
+          "timestamp": 1798095891598,
+          "event": "CANDLE_OBSERVATION_ONLY",
+          "traceId": "synthetic-BTC-USD-1h",
+          "signalId": null,
+          "decisionId": null,
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "brokerId": "kraken",
+          "accountId": "synthetic-review-account",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "scopeKey": null,
+          "action": null,
+          "positionEffect": null,
+          "fields": {
+            "brokerId": "kraken",
+            "accountId": "synthetic-review-account",
+            "accountIdSource": "fixture",
+            "assetClass": "crypto",
+            "executionMode": "paper",
+            "timeframe": "1h",
+            "sessionRouterEpoch": 7,
+            "traceId": "synthetic-BTC-USD-1h",
+            "symbol": "BTC-USD",
+            "reason": "configured_for_observation_not_entry"
+          }
+        },
+        "events": [
+          "CANDLE_INGRESS",
+          "CANDLE_NORMALIZED",
+          "LAST_PRICE_INFLUENCE",
+          "CANDLE_OBSERVATION_ONLY"
+        ],
+        "calls": [
+          {
+            "method": "updateLastPrice",
+            "args": [
+              "BTC-USD",
+              100.5,
+              1798095891493,
+              1798095891597
+            ]
+          },
+          {
+            "method": "handleMarketData",
+            "symbol": "BTC-USD",
+            "timeframe": "1h"
+          }
+        ]
+      }
+    },
+    {
+      "name": "baseline mismatch and candidate correction through exact relay Socket and mounted LiveReport",
+      "status": "PASS",
+      "evidence": {
+        "baseline": {
+          "trace": "UNMAPPED_TRACE_EVENT | event CANDLE_OBSERVATION_ONLY | action required add trace vocabulary | reason configured_for_observation_not_entry",
+          "meta": "field keys accountId,accountIdSource,assetClass,brokerId,executionMode,reason,sessionRouterEpoch,symbol,timeframe,traceId  ·  BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        },
+        "candidate": {
+          "trace": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+          "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        },
+        "logs": [
+          {
+            "level": "log",
+            "message": "[Socket] Connecting to wss://fixture.invalid/ws..."
+          },
+          {
+            "level": "log",
+            "message": "[Socket] Connected. Authenticating..."
+          }
+        ]
+      }
+    },
+    {
+      "name": "entry-eligible completed bar is not labeled observation-only",
+      "status": "PASS",
+      "evidence": {
+        "events": [
+          "CANDLE_INGRESS",
+          "CANDLE_NORMALIZED",
+          "LAST_PRICE_INFLUENCE"
+        ],
+        "calls": [
+          {
+            "method": "updateLastPrice",
+            "args": [
+              "BTC-USD",
+              100.5,
+              1798095891543,
+              1798095891644
+            ]
+          },
+          {
+            "method": "syncDashboardRuntimeScope",
+            "args": [
+              "BTC-USD",
+              {
+                "brokerId": "kraken",
+                "accountId": "synthetic-review-account",
+                "accountIdSource": "fixture",
+                "assetClass": "crypto",
+                "executionMode": "paper",
+                "timeframe": "15m",
+                "sessionRouterEpoch": 7
+              }
+            ]
+          },
+          {
+            "method": "handleMarketData",
+            "symbol": "BTC-USD",
+            "timeframe": "15m"
+          },
+          {
+            "method": "recordClosedCandle",
+            "candle": {
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "accountIdSource": "fixture",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "symbol": "BTC-USD",
+              "t": 1798094700000,
+              "etime": 1798095600000
+            }
+          },
+          {
+            "method": "_trackRuntimeOperation",
+            "name": "candle_analysis:BTC-USD:synthetic-BTC-USD-15m"
+          },
+          {
+            "method": "runTradingCycle",
+            "symbol": "BTC-USD",
+            "timeframe": "15m"
+          }
+        ]
+      }
+    },
+    {
+      "name": "same timeframe configured for entry follows the entry branch",
+      "status": "PASS",
+      "evidence": {
+        "events": [
+          "CANDLE_INGRESS",
+          "CANDLE_NORMALIZED",
+          "LAST_PRICE_INFLUENCE"
+        ],
+        "calls": [
+          {
+            "method": "updateLastPrice",
+            "args": [
+              "BTC-USD",
+              100.5,
+              1798095891546,
+              1798095891646
+            ]
+          },
+          {
+            "method": "handleMarketData",
+            "symbol": "BTC-USD",
+            "timeframe": "1h"
+          },
+          {
+            "method": "recordClosedCandle",
+            "candle": {
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "accountIdSource": "fixture",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "timeframe": "1h",
+              "symbol": "BTC-USD",
+              "t": 1798092000000,
+              "etime": 1798095600000
+            }
+          },
+          {
+            "method": "_trackRuntimeOperation",
+            "name": "candle_analysis:BTC-USD:synthetic-BTC-USD-1h"
+          },
+          {
+            "method": "runTradingCycle",
+            "symbol": "BTC-USD",
+            "timeframe": "1h"
+          }
+        ]
+      }
+    },
+    {
+      "name": "entry-eligible forming bar reaches native observation without an observation-only claim",
+      "status": "PASS",
+      "evidence": {
+        "events": [
+          "CANDLE_INGRESS",
+          "CANDLE_NORMALIZED",
+          "LAST_PRICE_INFLUENCE"
+        ],
+        "calls": [
+          {
+            "method": "updateLastPrice",
+            "args": [
+              "BTC-USD",
+              100.5,
+              1798095891548,
+              1798095891649
+            ]
+          },
+          {
+            "method": "syncDashboardRuntimeScope",
+            "args": [
+              "BTC-USD",
+              {
+                "brokerId": "kraken",
+                "accountId": "synthetic-review-account",
+                "accountIdSource": "fixture",
+                "assetClass": "crypto",
+                "executionMode": "paper",
+                "timeframe": "15m",
+                "sessionRouterEpoch": 7
+              }
+            ]
+          },
+          {
+            "method": "handleMarketData",
+            "symbol": "BTC-USD",
+            "timeframe": "15m"
+          },
+          {
+            "method": "_trackRuntimeOperation",
+            "name": "native_entry:BTC-USD:synthetic-BTC-USD-15m"
+          },
+          {
+            "method": "observeNativeEntry",
+            "observation": {
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "accountIdSource": "fixture",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "sessionRouterEpoch": 7,
+              "symbol": "BTC-USD",
+              "price": 100.5,
+              "eventTimeMs": 1798095891548,
+              "observedAtMs": 1798095891649,
+              "candleStartMs": 1798095600000,
+              "source": "native_forming_candle"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "unconfigured timeframe is dropped instead of acquiring the observation explanation",
+      "status": "PASS",
+      "evidence": {
+        "events": [
+          "CANDLE_INGRESS",
+          "CANDLE_NORMALIZED",
+          "LAST_PRICE_INFLUENCE",
+          "UNCONFIGURED_TIMEFRAME_DROPPED"
+        ],
+        "display": {
+          "trace": "UNMAPPED_TRACE_EVENT | event UNCONFIGURED_TIMEFRAME_DROPPED | action required add trace vocabulary | reason timeframe_not_configured_for_observation",
+          "meta": "field keys accountId,activeTimeframe,assetClass,brokerId,executionMode,reason,source,sourceTimeframe,symbol,timeframe,traceId  ·  BTC-USD  ·  15m  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-2h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        }
+      }
+    },
+    {
+      "name": "missing timeframe and future price timestamp do not manufacture observation-only evidence",
+      "status": "PASS",
+      "evidence": {
+        "missing": {
+          "frames": [],
+          "calls": [],
+          "logs": [
+            {
+              "level": "error",
+              "message": "[OHLC][TIMEFRAME-MISSING] dropped SessionRouter payload with missing timeframe count=1"
+            }
+          ],
+          "diagnostics": {
+            "missingSessionRouterTimeframeDrops": 1,
+            "nonActiveTimeframeDrops": 0
+          }
+        },
+        "invalid": {
+          "frames": [
+            {
+              "type": "trace_event",
+              "timestamp": 1798095891665,
+              "event": "CANDLE_INGRESS",
+              "traceId": "synthetic-BTC-USD-1h",
+              "signalId": null,
+              "decisionId": null,
+              "symbol": "BTC-USD",
+              "timeframe": "1h",
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "scopeKey": null,
+              "action": null,
+              "positionEffect": null,
+              "fields": {
+                "traceId": "synthetic-BTC-USD-1h",
+                "source": "sessionRouter:crypto",
+                "brokerId": "kraken",
+                "symbol": "BTC-USD",
+                "symbolSource": "event.symbol",
+                "timeframe": "1h",
+                "payloadSymbol": "BTC-USD",
+                "candleRevision": false,
+                "accountId": "synthetic-review-account",
+                "assetClass": "crypto",
+                "executionMode": "paper"
+              }
+            },
+            {
+              "type": "trace_event",
+              "timestamp": 1798095891665,
+              "event": "CANDLE_NORMALIZED",
+              "traceId": "synthetic-BTC-USD-1h",
+              "signalId": null,
+              "decisionId": null,
+              "symbol": "BTC-USD",
+              "timeframe": "1h",
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "scopeKey": null,
+              "action": null,
+              "positionEffect": null,
+              "fields": {
+                "brokerId": "kraken",
+                "accountId": "synthetic-review-account",
+                "accountIdSource": "fixture",
+                "assetClass": "crypto",
+                "executionMode": "paper",
+                "timeframe": "1h",
+                "sessionRouterEpoch": 7,
+                "traceId": "synthetic-BTC-USD-1h",
+                "source": "sessionRouter:crypto",
+                "symbol": "BTC-USD",
+                "close": 100.5,
+                "etime": 1798095600
+              }
+            },
+            {
+              "type": "trace_event",
+              "timestamp": 1798095891665,
+              "event": "LAST_PRICE_INFLUENCE",
+              "traceId": "synthetic-BTC-USD-1h",
+              "signalId": null,
+              "decisionId": null,
+              "symbol": "BTC-USD",
+              "timeframe": "1h",
+              "brokerId": "kraken",
+              "accountId": "synthetic-review-account",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "scopeKey": null,
+              "action": null,
+              "positionEffect": null,
+              "fields": {
+                "brokerId": "kraken",
+                "accountId": "synthetic-review-account",
+                "accountIdSource": "fixture",
+                "assetClass": "crypto",
+                "executionMode": "paper",
+                "timeframe": "1h",
+                "sessionRouterEpoch": 7,
+                "traceId": "synthetic-BTC-USD-1h",
+                "source": "sessionRouter:crypto",
+                "symbol": "BTC-USD",
+                "sourceTimeframe": "1h",
+                "activeTimeframe": "15m",
+                "close": 100.5,
+                "eventTime": 1798095951665,
+                "observedAtMs": 1798095891665,
+                "candleEndTime": 1798095600000,
+                "markUpdated": true,
+                "markAttempted": true,
+                "strategyEligible": false,
+                "influence": "mark_updated"
+              }
+            }
+          ],
+          "calls": [
+            {
+              "method": "updateLastPrice",
+              "args": [
+                "BTC-USD",
+                100.5,
+                1798095951665,
+                1798095891665
+              ]
+            },
+            {
+              "method": "_trackRuntimeOperation",
+              "name": "native_price_time:BTC-USD"
+            },
+            {
+              "method": "_quarantineCandleDataSymbol",
+              "symbol": "BTC-USD",
+              "timeframe": "1h",
+              "reason": "invalid price observation time: eventTimeMs=1798095951665 observedAtMs=1798095891665"
+            }
+          ],
+          "logs": [],
+          "diagnostics": {
+            "missingSessionRouterTimeframeDrops": 0,
+            "nonActiveTimeframeDrops": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "stock observation frame retains its own symbol and broker when chart selection differs",
+      "status": "PASS",
+      "evidence": {
+        "frame": {
+          "type": "trace_event",
+          "timestamp": 1798095891667,
+          "event": "CANDLE_OBSERVATION_ONLY",
+          "traceId": "synthetic-AAPL-1d",
+          "signalId": null,
+          "decisionId": null,
+          "symbol": "AAPL",
+          "timeframe": "1d",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-review-account",
+          "assetClass": "stocks",
+          "executionMode": "paper",
+          "scopeKey": null,
+          "action": null,
+          "positionEffect": null,
+          "fields": {
+            "brokerId": "alpaca",
+            "accountId": "synthetic-review-account",
+            "accountIdSource": "fixture",
+            "assetClass": "stocks",
+            "executionMode": "paper",
+            "timeframe": "1d",
+            "sessionRouterEpoch": 7,
+            "traceId": "synthetic-AAPL-1d",
+            "symbol": "AAPL",
+            "reason": "configured_for_observation_not_entry"
+          }
+        },
+        "display": {
+          "trace": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+          "meta": "AAPL  ·  1d  ·  broker alpaca  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-AAPL-1d  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        }
+      }
+    },
+    {
+      "name": "an observation event cannot overwrite bot reasoning or imply a trade",
+      "status": "PASS",
+      "evidence": {
+        "reasoning": "Waiting for the configured 15m close",
+        "display": {
+          "trace": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+          "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        },
+        "state": {
+          "mounted": true,
+          "lastMsgAt": 1798095891676,
+          "hasAsset": false,
+          "hasAccount": false,
+          "hasThinking": true,
+          "hasTrace": true,
+          "hasJournal": false,
+          "tradeRows": 0
+        }
+      }
+    },
+    {
+      "name": "missing or different reason does not receive the configured-reason explanation",
+      "status": "PASS",
+      "evidence": [
+        {
+          "inputReason": "absent",
+          "display": {
+            "trace": "CANDLE_OBSERVATION_ONLY",
+            "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+            "freshness": "live",
+            "displayedTimeframe": "15m"
+          }
+        },
+        {
+          "inputReason": "new_observation_policy",
+          "display": {
+            "trace": "CANDLE_OBSERVATION_ONLY | reason new_observation_policy",
+            "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+            "freshness": "live",
+            "displayedTimeframe": "15m"
+          }
+        },
+        {
+          "inputReason": "CONFIGURED_FOR_OBSERVATION_NOT_ENTRY",
+          "display": {
+            "trace": "CANDLE_OBSERVATION_ONLY | reason CONFIGURED_FOR_OBSERVATION_NOT_ENTRY",
+            "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+            "freshness": "live",
+            "displayedTimeframe": "15m"
+          }
+        }
+      ]
+    },
+    {
+      "name": "unknown event and absent event retain vocabulary and schema alarms",
+      "status": "PASS",
+      "evidence": [
+        {
+          "trace": "UNMAPPED_TRACE_EVENT | event CANDLE_FUTURE_UNRECOGNIZED | action required add trace vocabulary | reason configured_for_observation_not_entry",
+          "meta": "field keys accountId,accountIdSource,assetClass,brokerId,executionMode,reason,sessionRouterEpoch,symbol,timeframe,traceId  ·  BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        },
+        {
+          "trace": "TRACE_SCHEMA_ERROR | missing required field event | reason configured_for_observation_not_entry",
+          "meta": "event field missing  ·  schema path trace_event.event  ·  field keys accountId,accountIdSource,assetClass,brokerId,executionMode,reason,sessionRouterEpoch,symbol,timeframe,traceId  ·  BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s  ·  action required fix trace payload schema",
+          "freshness": "live",
+          "displayedTimeframe": "15m"
+        }
+      ]
+    },
+    {
+      "name": "older observation preserves event age separately from fresh transport arrival",
+      "status": "PASS",
+      "evidence": {
+        "trace": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+        "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:03 AM  ·  received 0s ago  ·  trace stale 1m",
+        "freshness": "live",
+        "displayedTimeframe": "15m"
+      }
+    },
+    {
+      "name": "recorded integrity flags remain visible despite the recognized observation event",
+      "status": "PASS",
+      "evidence": {
+        "trace": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry | state saved false | reconciliation required true",
+        "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s  ·  action required reconcile recorded integrity failure",
+        "freshness": "live",
+        "displayedTimeframe": "15m"
+      }
+    },
+    {
+      "name": "a subsequent supported pipeline event replaces the latest observation rather than becoming a history record",
+      "status": "PASS",
+      "evidence": {
+        "trace": "CANDLE_NORMALIZED",
+        "meta": "BTC-USD  ·  1h  ·  broker kraken  ·  account synthetic-review-account  ·  mode paper  ·  trace synthetic-BTC-USD-1h  ·  02:04 AM  ·  received 0s ago  ·  trace age 0s",
+        "freshness": "live",
+        "displayedTimeframe": "15m"
+      }
+    }
+  ],
+  "extractions": [
+    {
+      "path": "run-empire-v2.js",
+      "label": "complete native OHLC callback",
+      "firstLine": 860,
+      "lastLine": 1071,
+      "sha256": "c7b91b6fa05f1e533e71e49707b9da54fc9acf935d71be76320af952f9b6ea12"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "label": "normalizeRuntimeSymbol",
+      "firstLine": 568,
+      "lastLine": 575,
+      "sha256": "9497d19952f3cb0765325ba991b9d68f60ef9fcdeac8f3696f5bfe61d1952e0b"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "label": "describeSymbolContexts",
+      "firstLine": 587,
+      "lastLine": 590,
+      "sha256": "7b28684ebee466108c053dc7ef8d9f75436f06f601f86386e2ae9d6c169e0411"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "label": "ohlcTimestampMs",
+      "firstLine": 592,
+      "lastLine": 594,
+      "sha256": "a2cb1da352daf36628c003c2ea14c5ac9ea01f7dfcd285d54cec17dc78198784"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "label": "normalizeOhlcForProcessor",
+      "firstLine": 596,
+      "lastLine": 606,
+      "sha256": "4455a62c2d54e1931d665016e4c0c9890b28da510cb4ac1bdd3e0eaf9d825b59"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "label": "getCandleScopeEnvelope",
+      "firstLine": 2304,
+      "lastLine": 2363,
+      "sha256": "b912760830181fcd1ae82cb9705010e41081ce34c892a2997802155d5d3c295d"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "label": "bot-to-dashboard relay branch",
+      "firstLine": 2187,
+      "lastLine": 2220,
+      "sha256": "3684bdcf4afe8cb61ae36dc39ecc4d1793d61d84c0c34b70990e53938377c39d"
+    }
+  ],
+  "sources": [
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05",
+      "lines": 4069
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+      "lines": 2407
+    },
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "lines": 541
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-24/observation-trace-review/fixtures/baseline-live-report.js",
+      "sha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+      "lines": 1257
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+      "lines": 1261
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "lines": 401
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "lines": 32
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "lines": 112
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "lines": 17
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0
+  }
+}

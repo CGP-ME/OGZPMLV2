@@ -1,0 +1,39 @@
+{
+  "phase": "after",
+  "startedAt": "2026-12-24T06:58:49.009Z",
+  "pageErrors": [],
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "browserVersion": "156.0.8078.4",
+  "servedPanelSha256": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+  "pageStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-24T06:58:52.203Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "15917d293a17dbdfe417223651339460d932f94b33c8de311702117c2d1fce67"
+    },
+    {
+      "observedAt": "2026-12-24T06:58:52.334Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "f0bb78ccfe3adba641f7a7859c0ced3221696d21b0aad6296606817220811c54"
+    }
+  ],
+  "configurationAndCredentialsUnchanged": true,
+  "completed": true,
+  "finishedAt": "2026-12-24T06:58:53.579Z"
+}

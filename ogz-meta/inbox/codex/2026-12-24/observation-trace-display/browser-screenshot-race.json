@@ -1,0 +1,41 @@
+{
+  "phase": "after",
+  "startedAt": "2026-12-24T06:59:45.398Z",
+  "pageErrors": [],
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "browserVersion": "156.0.8078.4",
+  "servedPanelSha256": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+  "pageStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-24T06:59:51.754Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "2684cdd6f4f9a6c510786d047d44ec69dfa7b7bdb61243c7693b37efe88607c4"
+    },
+    {
+      "observedAt": "2026-12-24T06:59:51.813Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "2220ad1cc3ba1fb73a08f2a4ae59ad479318e6b0055b4b6b4418accabe090012"
+    }
+  ],
+  "traceVisible": true,
+  "traceTextAtScreenshot": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+  "traceTextAfterScreenshot": "DECISION_AUTOPSY | action HOLD | status skip | skip no_exit_condition",
+  "failure": "The input did not match the regular expression /Candle received for observation/. Input:\n\n'DECISION_AUTOPSY | action HOLD | status skip | skip no_exit_condition'\n",
+  "finishedAt": "2026-12-24T06:59:52.988Z"
+}

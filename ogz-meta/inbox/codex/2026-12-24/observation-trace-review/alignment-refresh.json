@@ -1,0 +1,60 @@
+{
+  "status": "Prior complete alignment retained; changed-current-context refresh accepted by parent before behavior investigation.",
+  "priorInventory": "ogz-meta/inbox/codex/2026-12-24/header-disconnect-review/alignment-inventory.json",
+  "priorInventorySha256": "d536865ca680cc2c271fa6fafc3f02c1ea673eececd041fb195b009c5cbc343f",
+  "acceptedCheckpointManifestSha256": "1eeb55a022f44504ca469716946739e72577af622714dff7a49a182dc0290af1",
+  "acceptedReadCoverage": {
+    "completeFiles": 43,
+    "partialRollingFiles": 5,
+    "linesRead": 8523
+  },
+  "refreshSource": {
+    "head": "20e5db9ac4c4ba301bf39dd381fb7f3bd74529c1",
+    "branch": "codex/archive-legacy-env",
+    "trackedState": "clean before candidate; inherited unrelated untracked material preserved"
+  },
+  "unchangedRecords": 45,
+  "totalPriorRecords": 48,
+  "changedRecordsRefreshed": [
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md",
+      "lines": 57,
+      "sha256": "d04708c211a2925377682da5cb4a0de2107ebc97ca562b6bee0d244777993d6d",
+      "refresh": "Complete changed continuation and original-eight-item reconciliation in baseline-to-HEAD diff; earlier unchanged lines retained from accepted read."
+    },
+    {
+      "file": "CHANGELOG.md",
+      "lines": 14423,
+      "sha256": "c96f460c6c1e558c8e66dc435bb7c01a91750aa579cc1afb9fca5a3f4ee72f01",
+      "refresh": "Current lines 1-26; prior current entries retained from accepted read; no claim to full historical rolling log."
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "lines": 1066,
+      "sha256": "ebec30e6ce6c8f3cf8f9061344f44898200ef99ce0b7745c630db984fd1e7ac5",
+      "refresh": "Changed disconnect closeout at line 1066; maintenance instructions and prior read ranges unchanged."
+    }
+  ],
+  "namedGaps": [
+    "/home/linuxuser/.claude/projects/-opt-ogzprime-OGZPMLV2/memory/MEMORY.md absent.",
+    "Legacy lowercase claude.md links absent: 00_intent, 01_purpose, 02_architecture, 03_modules, 06_recent-changes, 07_trey-brain-lessons, CLAUDITO-COMMANDS, ledger/SESSION-HANDOFF-FORM; current governing docs read.",
+    "Old sessions and multi-runtime-latest receipt are historical; current code/runtime freshness not inferred.",
+    "No current Mercury index freshness claim; standing independent Astra exception used; no providers invoked.",
+    "Historical work queues beyond named current ranges not read; parent explicitly limited rolling-record coverage."
+  ],
+  "exposure": [
+    "Required current disposition and prior customer receipts disclosed that CANDLE_OBSERVATION_ONLY appeared unmapped before this source review. Perfect blinding is not claimed.",
+    "Prior disconnect source review and later explicitly authorized receipt review occurred in this same agent.",
+    "No observation-repair author fixture, results or repair writeup was read before this independent source conclusion.",
+    "Historical ZIP material was guidance only; no archived production code was treated as current."
+  ],
+  "currentScope": [
+    "One neutral question: How can Live Report treatment of a configured observation-only candle mislead the customer in production?",
+    "Read-only production; execute current consumer and relevant producer through mandatory isolation; write only this review packet.",
+    "No production/runtime/provider/broker operations, stage/commit/push, further delegation, or changes to configuration/trading semantics.",
+    "Fourth Shape: preserve authoritative producer semantics, no invented fallback data, internal guard or throw to conceal an upstream failure.",
+    "Independently select evidence and contrasts; no required defect or desired verdict; inspect exact source identity.",
+    "Atomic source/evidence delivery and catalog/register maintenance belong to parent; separate source, isolated, runtime and actual customer proof."
+  ],
+  "concurrentParentWork": "Parent later modified the existing observability catalog during this review. No author closeout evidence was used for the independent source verdict."
+}

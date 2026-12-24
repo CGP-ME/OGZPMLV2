@@ -1,0 +1,13 @@
+# Separate browser receipt check — December 24, 2026
+
+**Conclusion: no correction required for the narrow observed display claim.** This comparison occurred after the independent source verdict. Only [browser-before.json](../observation-trace-display/browser-before.json) and [browser-after.json](../observation-trace-display/browser-after.json) were read; no author fixture or repair implementation was used for the source verdict.
+
+- Before receipt SHA256: `c68a093e2b0968b418f2032677852fb76b76d8a44843ed50dadc59a2b85e63d9`. Served panel SHA256 `9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef` matches the reviewed baseline. Connected BTC `30m` and `1d` observation events at 06:54:26 UTC carry the configured reason and render as unmapped/action-required.
+- After receipt SHA256: `c678fe8be99fafe7925afeefbb0ddb23556edc7be097434936f0d8ca44e11823`. Served panel SHA256 `3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293` matches the reviewed candidate. Connected BTC `30m` and `1d` events at 07:00:36 UTC render the configured observation explanation with `actionRequired=false`.
+- Both receipts report HTTP 200/no-store, no page errors, no source override, no fabricated frames and no settings change. The event names, reasons and resulting text agree with the independently executed source contract.
+
+**Screenshot/race boundary:** The after receipt records a visible trace and the same text immediately before and after its screenshot. I did not inspect the screenshot pixels. The parent separately confirms visual inspection of the trace-only screenshot showing the exact explanation. Neither this check nor that confirmation binds the pixels to one unique `30m`/`1d` raw frame: successive frames have identical summary text, and equal endpoint text cannot exclude an intervening same-text event. The before public receipt contains no equivalent screenshot-visibility join. No unique-frame screenshot claim is made.
+
+**Preservation boundary:** Configuration/credential preservation appears as a boolean assertion in the published receipts. The parent confirms its helper compared fingerprints in-process; full fingerprint comparisons are not independently retained in this public pair. This review therefore validates consistency of the display claims, not an independent reconstruction of every preservation comparison. It makes no new process-activation, strategy, order/fill or whole-Stop-3 acceptance claim.
+
+No code, runtime, provider, Git or production-state action accompanied this receipt check. The original independent source verdict and its declared seams remain separate.

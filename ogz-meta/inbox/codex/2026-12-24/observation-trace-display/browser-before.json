@@ -1,0 +1,39 @@
+{
+  "phase": "before",
+  "startedAt": "2026-12-24T06:54:20.618Z",
+  "pageErrors": [],
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "browserVersion": "156.0.8078.4",
+  "servedPanelSha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+  "pageStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-24T06:54:26.333Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "UNMAPPED_TRACE_EVENT | event CANDLE_OBSERVATION_ONLY | action required add trace vocabulary | reason configured_for_observation_not_entry",
+      "actionRequired": true,
+      "rawFrameSha256": "9d5017682610ab92a5aed760fbe57879fe91b3ef5f40fdd84a08106aeb3b26c0"
+    },
+    {
+      "observedAt": "2026-12-24T06:54:26.377Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "UNMAPPED_TRACE_EVENT | event CANDLE_OBSERVATION_ONLY | action required add trace vocabulary | reason configured_for_observation_not_entry",
+      "actionRequired": true,
+      "rawFrameSha256": "77299c41404deef4da85b440690926981885596d8f6cf4f74a48139a797ea414"
+    }
+  ],
+  "configurationAndCredentialsUnchanged": true,
+  "completed": true,
+  "finishedAt": "2026-12-24T06:54:26.947Z"
+}

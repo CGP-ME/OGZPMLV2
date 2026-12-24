@@ -1,0 +1,70 @@
+{
+  "base": "20e5db9ac4c4ba301bf39dd381fb7f3bd74529c1",
+  "candidateTree": "fbec8e6c6bae279a0b30eab4d801b7698771c412",
+  "baselineConsumerSha256": "9d9f5c313ef167b567ab5ca6ee630dc2c93b80fa63a2e2e7e9ba51f47767b0ef",
+  "sources": [
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+      "lines": 1261,
+      "bytes": 57720,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "lines": 541,
+      "bytes": 19769,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05",
+      "lines": 4069,
+      "bytes": 193534,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+      "lines": 401,
+      "bytes": 15297,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "lines": 32,
+      "bytes": 1482,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "lines": 112,
+      "bytes": 4546,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+      "lines": 2407,
+      "bytes": 97917,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114,
+      "bytes": 6207,
+      "matchesCandidateTree": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "lines": 17,
+      "bytes": 853,
+      "matchesCandidateTree": true
+    }
+  ]
+}

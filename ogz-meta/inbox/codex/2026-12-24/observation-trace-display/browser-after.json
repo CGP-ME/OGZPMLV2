@@ -1,0 +1,49 @@
+{
+  "phase": "after",
+  "startedAt": "2026-12-24T07:00:32.680Z",
+  "pageErrors": [],
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "browserVersion": "156.0.8078.4",
+  "servedPanelSha256": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293",
+  "pageStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-24T07:00:36.283Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "76e9c7e79076319ee0e9fb846ccb9044e0edfe921957d2501806a521fae6c9af"
+    },
+    {
+      "observedAt": "2026-12-24T07:00:36.336Z",
+      "connected": true,
+      "event": "CANDLE_OBSERVATION_ONLY",
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "reason": "configured_for_observation_not_entry",
+      "summary": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "actionRequired": false,
+      "rawFrameSha256": "23480ab851fca1d90cceba4af55e8c3973c4e6d84f25bbc6794734a1d751ca0a"
+    }
+  ],
+  "traceVisible": true,
+  "screenshotAttempts": [
+    {
+      "attempt": 1,
+      "before": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+      "after": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry"
+    }
+  ],
+  "traceTextAtScreenshot": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+  "traceTextAfterScreenshot": "CANDLE_OBSERVATION_ONLY | Candle received for observation; this timeframe does not trigger entries | reason configured_for_observation_not_entry",
+  "configurationAndCredentialsUnchanged": true,
+  "completed": true,
+  "finishedAt": "2026-12-24T07:00:37.429Z"
+}

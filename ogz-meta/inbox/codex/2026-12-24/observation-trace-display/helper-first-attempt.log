@@ -1,0 +1,27 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+node:assert:883
+    throw err;
+    ^
+
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /action required inspect recorded failure/. Input:
+
+'field keys brokerId,executionMode,operatorActionRequired,reason,symbol,timeframe,traceId  ·  BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-action-required  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary'
+
+    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/observation-trace-display/fixtures/trace-observe.cjs:111:8)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'field keys brokerId,executionMode,operatorActionRequired,reason,symbol,timeframe,traceId  ·  BTC-USD  ·  30m  ·  broker kraken  ·  mode paper  ·  trace synthetic-action-required  ·  01:57 AM  ·  received 0s ago  ·  trace age 0s  ·  action required add trace vocabulary',
+  expected: /action required inspect recorded failure/,
+  operator: 'match',
+  diff: 'simple'
+}
+
+Node.js v22.22.1
