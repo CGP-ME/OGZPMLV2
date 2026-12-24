@@ -1,0 +1,36 @@
+{
+  "startedAt": "2026-12-24T02:08:51.700Z",
+  "browserVersion": "156.0.8078.4",
+  "pageErrors": [],
+  "observations": [
+    {
+      "label": "Executed entry",
+      "value": "$181.86",
+      "visibleHeight": 45,
+      "height": 45,
+      "visibleWidth": 133,
+      "width": 133,
+      "screenshotSha256": "0d8c8e62bb1c0cb878adabbb7eab9df8ddaf1fe4f3d7c65fc54f100aff9350ce"
+    },
+    {
+      "label": "Confidence size factor",
+      "value": "1.9200x",
+      "visibleHeight": 45,
+      "height": 45,
+      "visibleWidth": 133,
+      "width": 133,
+      "screenshotSha256": "7c93967e902820b1097518c5a3ad4801e2090f1138e118515f1a5d8005ead221"
+    },
+    {
+      "label": "Available capital at entry",
+      "value": "$6314.69",
+      "visibleHeight": 57,
+      "height": 57,
+      "visibleWidth": 133,
+      "width": 133,
+      "screenshotSha256": "c20eed3057939b5d302243fee87ef6c8a722e1159956e268c0df8985d37f9bc8"
+    }
+  ],
+  "completed": true,
+  "finishedAt": "2026-12-24T02:08:57.883Z"
+}

@@ -1,0 +1,27 @@
+{
+  "startedAt": "2026-12-24T02:05:28.339Z",
+  "pageErrors": [],
+  "snapshots": [
+    {
+      "receivedAt": "2026-12-24T02:05:30.560Z",
+      "timestamp": 1798077904367
+    },
+    {
+      "receivedAt": "2026-12-24T02:05:31.164Z",
+      "timestamp": 1798077904367
+    },
+    {
+      "receivedAt": "2026-12-24T02:05:34.346Z",
+      "timestamp": 1798077934329
+    }
+  ],
+  "localPanelOverride": true,
+  "servedPanelSha256": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9",
+  "openBefore": true,
+  "snapshotBefore": "Snapshot 2026-12-24T02:05:04.367Z",
+  "openAfter": true,
+  "snapshotAfter": "Snapshot 2026-12-24T02:05:34.329Z",
+  "amount": "EXECUTED ENTRY\n$181.86",
+  "completed": true,
+  "finishedAt": "2026-12-24T02:05:34.400Z"
+}

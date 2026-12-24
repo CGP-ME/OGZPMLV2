@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "scope": "Retained original visual-helper attempts; no production test outcome overwritten",
+  "attempts": [
+    {
+      "path": "private/first-attempt-browser-sizing-visibility.json",
+      "bytes": 1074,
+      "sha256": "c3c03571959db8cb350fe89ff97a90683eb930f5aa9b9867e1008453c2bcadf6"
+    },
+    {
+      "path": "private/first-visibility-fixture.cjs",
+      "bytes": 4728,
+      "sha256": "9327d1a0ba7e05485b922e5fd82e6cdf8b44c06d20ca118beade3f7db087290f"
+    },
+    {
+      "path": "private/browser-sizing-candidate-route-miss.json",
+      "bytes": 789,
+      "sha256": "7c84937fb04623112ad620444f065e0526bf15dd19c4da81b28c946821cfd9d5"
+    },
+    {
+      "path": "private/browser-sizing-refresh-route-miss.cjs",
+      "bytes": 4039,
+      "sha256": "24e9afe145d9861b3580ba2f68582aded78f741c72a3994093fc8fa53b9a046d"
+    }
+  ],
+  "interpretation": {
+    "firstVisibility": "The first two cells were fully visible. A natural snapshot detached the third cell while scrolling. The subsequent refresh-specific observation separately reproduced opened details becoming closed.",
+    "candidateRouteMiss": "The first local browser override missed the script cache query suffix. Served hash identified the old production panel, so this is not candidate evidence. URL-path matching was corrected and the exact served candidate hash was required before continuing. The subsequent candidate observation passed."
+  }
+}

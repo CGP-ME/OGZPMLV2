@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "files": {
+    ".gitignore": {
+      "sha256": "8237b0bca5b65fcc9cc1503a006602efd29ee01b40155513568644eeacf9339f",
+      "bytes": 23
+    },
+    "MANIFEST.md": {
+      "sha256": "7c34d19fd84f15430ea6e1a9c7f3ddbdba557ce74f55a4cfcc219749067cdb52",
+      "bytes": 1469
+    },
+    "README.md": {
+      "sha256": "49e4f748f107a27b07ead52bf88d7dad61c9cc16a7993892f03026f4e56c07a6",
+      "bytes": 4719
+    },
+    "base.command.json": {
+      "sha256": "3d9e18c399a1f17747401e3f3eab7a2b5b1569819c6b178ad79877f3396d79a1",
+      "bytes": 1770
+    },
+    "base.log": {
+      "sha256": "29f7883ee76a9eb52d0ff46fd5d1168a1e82f3b0d5962bb13b78e370944dc6e5",
+      "bytes": 44060
+    },
+    "base.results.json": {
+      "sha256": "262f2459ccaafed27b941e03747044ca122779ec2f53976042c4031fb1a1bae0",
+      "bytes": 54954
+    },
+    "candidate.command.json": {
+      "sha256": "b963c387f485f02545e7d6aa018fa821f65e315b43ce949ed67897e8768c87b1",
+      "bytes": 1775
+    },
+    "candidate.log": {
+      "sha256": "06b830a99fa866bc080a7f9b7a78cfac4952cc6d94e668d44fef307c20522616",
+      "bytes": 44328
+    },
+    "candidate.results.json": {
+      "sha256": "633f207200acb2c8ab252d043e98087a97f23a30bd39d6f817c2032ea3e54632",
+      "bytes": 55232
+    },
+    "fixtures/native-frames.json": {
+      "sha256": "de545b227355f73fc2af929762dbd5af84136938e0eb244837ad1359d707ae8b",
+      "bytes": 34555
+    },
+    "fixtures/review.cjs": {
+      "sha256": "27e8ea7a7c26ecdd5d7d08454d39f4e93d108010d3043278f1b297ab29220fed",
+      "bytes": 13864
+    },
+    "fixtures/source-pin.json": {
+      "sha256": "666efe68adbcdbfc4089a2d399f059c329ba183e21e6491234055f17a0785f2a",
+      "bytes": 1283
+    },
+    "fixtures/source.json": {
+      "sha256": "92e9f72e52b4ff647350d6f7cf8676ca2498488c03ebb7d05b60067b9dd645c5",
+      "bytes": 28250
+    },
+    "preservation.json": {
+      "sha256": "00d2bf0a1e4e322932e4177bd929e76dee81b2401524714247a77e6026ef7d63",
+      "bytes": 950
+    },
+    "raw-evidence-manifest.json": {
+      "sha256": "d561d43726ee8af1ee474af12b78b8ca24bf6ded6be4b66df0778301431d4919",
+      "bytes": 958
+    },
+    "raw-renderer-evidence.tar.gz": {
+      "sha256": "c962639f4a42b111454d08ae55ec38a4e09b05799de49cd0f80263edbba066f6",
+      "bytes": 10046
+    },
+    "run.py": {
+      "sha256": "60f89f702bd6573892018ae08776326bb24b9afba891bc1a1ca8b12a5bde7c2f",
+      "bytes": 1459
+    },
+    "summary.json": {
+      "sha256": "92901db4cb3d25c146507219331b1ae0565609d5912454ab1b34fb777fb5c343",
+      "bytes": 29817
+    }
+  }
+}

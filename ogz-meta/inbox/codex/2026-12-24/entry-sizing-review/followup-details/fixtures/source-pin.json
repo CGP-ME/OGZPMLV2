@@ -1,0 +1,19 @@
+{
+  "createdAt": "2026-12-24T02:06:47.396636+00:00",
+  "parentReportedDeliveredCommit": "28ecdd4b",
+  "directGitCommandsRun": false,
+  "baseHashes": {
+    "public/js/panels/size-preview.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+  },
+  "candidatePath": "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.refresh-candidate.js",
+  "candidateSha256": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9",
+  "sourceBundleSha256": "92e9f72e52b4ff647350d6f7cf8676ca2498488c03ebb7d05b60067b9dd645c5",
+  "nativeFramesSha256": "de545b227355f73fc2af929762dbd5af84136938e0eb244837ad1359d707ae8b",
+  "unalteredProductionDependencies": {
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062"
+  },
+  "originalFrozenArtifactManifestSha256": "87cc596990e671c2cb64de2f70697aeda12859a5fd6995e8b11cbefb2776d775",
+  "priorExposure": "Parent reported interrupted customer scroll on recurring snapshots; prior saved-data review is retained. No author browser-refresh output or new results read."
+}

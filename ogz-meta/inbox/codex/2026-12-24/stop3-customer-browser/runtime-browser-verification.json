@@ -1,0 +1,98 @@
+{
+  "sourceCommit": "28ecdd4b012e209e07c67dfba110c2509864acba",
+  "remoteCommitAtActivation": "28ecdd4b012e209e07c67dfba110c2509864acba",
+  "activation": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "observedAt": "2026-12-24T02:01:28.675741+00:00",
+  "onlyBotRestartedOnce": true,
+  "stableAfterActivation": true,
+  "canonicalLaunchEnvironmentsMatch": true,
+  "sourceFilesMatched": 679,
+  "canonicalConfigsAndCredentialsUnchanged": true,
+  "savedPositionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "executionMode": "paper",
+      "verifiedEntryFields": 16,
+      "remainingQuantity": 0.0038700128474382905,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2309,
+  "completedRecordCountAfter": 2309,
+  "stateSizingJournalBrowserJoins": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "strategy": "EMASMACrossover",
+      "timeframe": "1h",
+      "executionMode": "paper",
+      "matchingSnapshots": 3,
+      "displayedCells": {
+        "Executed entry": "$181.86",
+        "Equity at entry": "$6314.69",
+        "Entry allocation": "2.88%",
+        "Confidence size factor": "1.9200x",
+        "Combined size factor": "1.5000x",
+        "Configured base": "1.00%",
+        "Requested": "$181.86",
+        "After limits": "$181.86",
+        "Rounded plan": "$181.86",
+        "Position maximum": "$315.73",
+        "Absolute position cap": "$473.60",
+        "Remaining book allowance": "$1578.67",
+        "Available capital at entry": "$6314.69"
+      },
+      "receiptStateJournalAndBrowserAgree": true,
+      "journalReceiptSha256": "a3deed7e506cc80e8bb2a0b6d063e028fd9c3df7fac234b2a3ab6b9a92b02ce3"
+    }
+  ],
+  "browser": {
+    "version": "156.0.8078.4",
+    "startedAt": "2026-12-24T02:00:08.340Z",
+    "finishedAt": "2026-12-24T02:01:20.134Z",
+    "controlPage": {
+      "status": 200,
+      "cacheControl": "no-store\nno-store"
+    },
+    "dashboardPage": {
+      "status": 200,
+      "cacheControl": "no-store\nno-store"
+    },
+    "controlsObserved": 20,
+    "controlValuesUnchanged": true,
+    "pageErrors": [],
+    "initialUnauthenticatedResponses": [
+      {
+        "page": "controls",
+        "path": "/api/supervisor/recovery",
+        "status": 401
+      },
+      {
+        "page": "controls",
+        "path": "/api/dashboard/session-ticket",
+        "status": 401
+      }
+    ],
+    "sourceFilesDelivered": 71
+  },
+  "pauseReason": null,
+  "symbolHaltCount": 3,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "privateEvidenceHashes": {
+    "browser-first-after.json": "abd029d170aade22a0627e25dd7e06e80e08b3a7adca565f56bf76cff0879351",
+    "browser-frames-first-after.json": "2e946dc2bd078827d4804bc00c00da54bf2b36bb5db20a6c98a9a5b0bab89587",
+    "sizing-after.png": "b648c3f41bab961ef8934f7e5fba637229e5f57dc67f7dce877a6a5436eb7214"
+  },
+  "limits": "Real public Chromium and running paper owner. Live unchanged-value Save is separate; no live changed-policy application, broker fill, profitability or whole-dashboard acceptance is claimed."
+}

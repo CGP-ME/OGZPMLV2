@@ -1,0 +1,30 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/native-frames.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/review.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.refresh-candidate.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/review.cjs",
+    "candidate"
+  ],
+  "startedAt": "2026-12-24T02:08:20.682238+00:00",
+  "finishedAt": "2026-12-24T02:08:21.456038+00:00",
+  "exitCode": 0,
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/native-frames.json": "de545b227355f73fc2af929762dbd5af84136938e0eb244837ad1359d707ae8b",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/review.cjs": "27e8ea7a7c26ecdd5d7d08454d39f4e93d108010d3043278f1b297ab29220fed",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/source-pin.json": "666efe68adbcdbfc4089a2d399f059c329ba183e21e6491234055f17a0785f2a",
+    "ogz-meta/inbox/codex/2026-12-24/entry-sizing-review/followup-details/fixtures/source.json": "92e9f72e52b4ff647350d6f7cf8676ca2498488c03ebb7d05b60067b9dd645c5",
+    "ogz-meta/inbox/codex/2026-12-24/stop3-customer-browser/fixtures/size-preview.refresh-candidate.js": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9"
+  }
+}

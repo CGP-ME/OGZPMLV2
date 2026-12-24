@@ -8,7 +8,7 @@ private = packet / 'private'
 private.mkdir(exist_ok=True)
 private.chmod(0o700)
 label = sys.argv[1]
-assert label in ('preflight', 'before', 'after', 'observed')
+assert label in ('preflight', 'before', 'after', 'observed', 'final')
 
 def digest(body):
     return hashlib.sha256(body).hexdigest()

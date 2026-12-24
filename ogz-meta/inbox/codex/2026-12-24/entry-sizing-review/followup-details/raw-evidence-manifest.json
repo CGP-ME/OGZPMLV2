@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "source": "Independent isolated unchanged Socket plus base/candidate panel; previous synthetic native snapshots",
+  "whyKept": "Retain the exact reproduced baseline collapse and bounded candidate state checks; not browser or runtime acceptance.",
+  "archiveSha256": "c962639f4a42b111454d08ae55ec38a4e09b05799de49cd0f80263edbba066f6",
+  "files": {
+    "base.log": {
+      "sha256": "29f7883ee76a9eb52d0ff46fd5d1168a1e82f3b0d5962bb13b78e370944dc6e5",
+      "bytes": 44060
+    },
+    "base.results.json": {
+      "sha256": "262f2459ccaafed27b941e03747044ca122779ec2f53976042c4031fb1a1bae0",
+      "bytes": 54954
+    },
+    "candidate.log": {
+      "sha256": "06b830a99fa866bc080a7f9b7a78cfac4952cc6d94e668d44fef307c20522616",
+      "bytes": 44328
+    },
+    "candidate.results.json": {
+      "sha256": "633f207200acb2c8ab252d043e98087a97f23a30bd39d6f817c2032ea3e54632",
+      "bytes": 55232
+    }
+  },
+  "originalsPreserved": true
+}

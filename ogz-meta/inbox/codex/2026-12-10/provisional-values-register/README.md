@@ -53,6 +53,14 @@ isolated changed Save 9 -> 10 reaches an existing EMA detector on its next
 observation. These separate proof levels close the demonstrated timing-display
 fault without claiming every control or a live changed-policy trial.
 
+The [same delivery's paper activation and browser/state/journal join](../../2026-12-24/stop3-customer-browser/runtime-browser-verification.json)
+also replaces the unrelated frontend sizing formula with saved executor entry
+evidence. It introduces no configurable number. The displayed base, confidence
+factor, combined factor, allocation and limits belong to the actual historical
+entry; they are not new baseline recommendations. The twenty controls above
+remain at the same exact values after activation. Live changed-value application,
+calibration and profitability remain distinct from this observed display proof.
+
 ## December 16 reconciliation — plumbing first
 
 Trey reaffirmed that supported controls must let customers choose their own values.

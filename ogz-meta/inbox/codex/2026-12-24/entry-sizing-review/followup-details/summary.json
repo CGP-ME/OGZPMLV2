@@ -1,0 +1,890 @@
+{
+  "date": "2026-12-24",
+  "disposition": "clean within isolated details/owner/trade interaction scope",
+  "findings": [],
+  "basePanelSha256": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701",
+  "candidatePanelSha256": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9",
+  "socketSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+  "baselineReproduction": {
+    "openBefore": true,
+    "openAfter": false,
+    "sameRowNode": false
+  },
+  "candidateOutcome": {
+    "openBefore": true,
+    "openAfter": true,
+    "sameRowNode": false
+  },
+  "runs": {
+    "base": {
+      "checks": 27,
+      "views": 22,
+      "noErrors": true,
+      "completePanelAndSocketModulesExecuted": true,
+      "fullBotRerun": false,
+      "browserGeometryFocusAndAnchoring": false
+    },
+    "candidate": {
+      "checks": 29,
+      "views": 22,
+      "noErrors": true,
+      "completePanelAndSocketModulesExecuted": true,
+      "fullBotRerun": false,
+      "browserGeometryFocusAndAnchoring": false
+    }
+  },
+  "candidateChecks": [
+    "initial details closed",
+    "expected base failure versus candidate retention",
+    "closed sibling stays closed",
+    "panel scrollTop reassigned to saved value",
+    "candidate survives repeated updates",
+    "customer closed state retained",
+    "customer newly opened sibling retained",
+    "expansion follows trade identity rather than position index",
+    "both saved receipt amounts still map to correct rows",
+    "fresh receipt text is rendered",
+    "fresh snapshot timestamp is rendered",
+    "removed trade leaves no detail or row",
+    "removed trade expansion is not retained offscreen",
+    "owner replacement resets all expansions",
+    "old owner absent from visible text",
+    "new owner starts with panel scrollTop zero",
+    "empty snapshot has no stale rows",
+    "empty interval clears expansion memory",
+    "missing owner clears receipt display",
+    "unattributed interval clears expansions",
+    "unavailable positions clear details",
+    "unavailable interval does not restore stale expansion",
+    "missing receipt shows no old details",
+    "restored receipt starts closed",
+    "legacy row remains unavailable",
+    "actual Socket disconnect clears rows",
+    "reconnect does not invent cached details",
+    "disconnection clears expansion state",
+    "fresh page starts closed"
+  ],
+  "candidateStates": [
+    {
+      "name": "before_connection",
+      "ownerId": null,
+      "scrollTop": 0,
+      "lastScrollWrite": null,
+      "positions": []
+    },
+    {
+      "name": "initial_snapshot",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 11,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 60,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "same_owner_fresh_snapshot",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 113,
+          "detailsPresent": true,
+          "open": true,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 162,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "four_more_recurring_snapshots",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 521,
+          "detailsPresent": true,
+          "open": true,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 570,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "customer_closes_long_opens_short",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 623,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 672,
+          "detailsPresent": true,
+          "open": true,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "reordered_positions",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 725,
+          "detailsPresent": true,
+          "open": true,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 774,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fresh_text_while_open",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 827,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 876,
+          "detailsPresent": true,
+          "open": true,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "open_trade_removed",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 929,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        }
+      ]
+    },
+    {
+      "name": "removed_id_reintroduced",
+      "ownerId": "synthetic-bot-a",
+      "scrollTop": 180,
+      "lastScrollWrite": 180,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 982,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1031,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "different_owner_same_trade_ids",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1084,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1133,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "empty_position_snapshot",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": []
+    },
+    {
+      "name": "repopulate_after_empty",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1191,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1240,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "missing_owner",
+      "ownerId": null,
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": []
+    },
+    {
+      "name": "owner_restored",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1295,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1344,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "positions_unavailable",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": []
+    },
+    {
+      "name": "positions_available_again",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1402,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1451,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "receipt_unavailable",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1504,
+          "detailsPresent": false,
+          "open": null,
+          "cells": {}
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1509,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "receipt_restored_and_legacy_without_receipt",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1562,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1611,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        },
+        {
+          "tradeId": "legacy-without-sizing",
+          "nodeId": 1660,
+          "detailsPresent": false,
+          "open": null,
+          "cells": {}
+        }
+      ]
+    },
+    {
+      "name": "actual_socket_disconnect",
+      "ownerId": null,
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": []
+    },
+    {
+      "name": "reconnect_without_snapshot",
+      "ownerId": null,
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": []
+    },
+    {
+      "name": "reconnected_snapshot",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1671,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1720,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    },
+    {
+      "name": "fresh_page_first_snapshot",
+      "ownerId": "synthetic-bot-b",
+      "scrollTop": 0,
+      "lastScrollWrite": 0,
+      "positions": [
+        {
+          "tradeId": "SIM_1798074000000_326l8b",
+          "nodeId": 1779,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$240.12",
+            "Equity at entry": "$10000.00",
+            "Entry allocation": "2.40%",
+            "Confidence size factor": "1.7000x",
+            "Combined size factor": "1.5000x",
+            "Configured base": "1.00%",
+            "Requested": "$255.00",
+            "After limits": "$255.00",
+            "Rounded plan": "$240.12",
+            "Position maximum": "$500.00",
+            "Absolute position cap": "$750.00",
+            "Remaining book allowance": "$2500.00",
+            "Available capital at entry": "$10000.00"
+          }
+        },
+        {
+          "tradeId": "SIM_1798074000000_2ajwii",
+          "nodeId": 1828,
+          "detailsPresent": true,
+          "open": false,
+          "cells": {
+            "Executed entry": "$149.93",
+            "Equity at entry": "$9999.88",
+            "Entry allocation": "1.50%",
+            "Confidence size factor": "2.1000x",
+            "Combined size factor": "0.8000x",
+            "Configured base": "1.00%",
+            "Requested": "$168.00",
+            "After limits": "$168.00",
+            "Rounded plan": "$149.93",
+            "Position maximum": "$499.99",
+            "Absolute position cap": "$749.99",
+            "Remaining book allowance": "$2259.85",
+            "Available capital at entry": "$9759.76"
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Complete panel and Socket modules execute in mandatory isolation with a minimal DOM and synthetic transport.",
+    "DOM models details.open, DOMStringMap, queries and assigned scrollTop; browser geometry, scroll anchoring, focus and native click interaction are not modeled.",
+    "Saved receipt values come from the retained previous native executor run; no new executor, server authentication, runtime or broker verification is claimed.",
+    "Direct unavailable-data and same-ID owner contrasts are renderer boundary inputs, not claims about native production incidents."
+  ],
+  "authorResultsRead": false
+}

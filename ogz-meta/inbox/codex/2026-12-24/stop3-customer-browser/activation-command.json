@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-24T01:59:58.908322+00:00",
+  "completedAt": "2026-12-24T02:00:00.520661+00:00",
+  "sourceCommit": "28ecdd4b012e209e07c67dfba110c2509864acba",
+  "remoteCommit": "28ecdd4b012e209e07c67dfba110c2509864acba",
+  "exitCode": 0,
+  "stateBeforeSha256": "4e026fadabcab98606a3cd39bea3888cbbbca80948ab729fafd58f1b300957df",
+  "sourceManifestSha256": "4de74aad99da106d3f0690e7ba6f22e78fcd1efd8c4f6be9d58754595739a5fe",
+  "stdoutAndStderrSha256": "cdae9209a8ec7b6188483a522c4900a35adbbbc70452345579e448aaabb3c677",
+  "authorizedSourceChanges": {
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "public/js/panels/configuration-settings.js": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+    "public/js/panels/size-preview.js": "17f5fab7b1053b0eca68d7dcc658abde0789f90aaef56a9950a68018f2ac3701"
+  },
+  "authorization": "Trey standing approval for necessary reviewed paper restart and environment reload, followed by actual verification"
+}

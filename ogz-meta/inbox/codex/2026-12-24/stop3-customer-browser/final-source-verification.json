@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-24T02:10:11.110203+00:00",
+  "baseAtCapture": "28ecdd4b012e209e07c67dfba110c2509864acba",
+  "productionChangesSinceBackendActivation": {
+    "public/js/panels/size-preview.js": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9"
+  },
+  "sameFourProcessesAfterBackendActivation": true,
+  "canonicalConfigsAndCredentialsUnchanged": true,
+  "sourceFilesChecked": 679,
+  "independentReview": "../entry-sizing-review/followup-details/README.md",
+  "servedPanelHash": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9",
+  "publicBrowserLocalOverride": false,
+  "note": "Frontend candidate was applied and actually served before its delivery commit; the exact hash identifies that code. No additional backend activation occurred."
+}

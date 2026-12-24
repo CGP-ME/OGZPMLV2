@@ -30,6 +30,14 @@
     function render() {
         const root = document.getElementById(ROOT_ID);
         if (!root) return;
+        const sameOwner = root.dataset.ownerId === latestSnapshot?.ownerId;
+        const scrollTop = sameOwner ? root.scrollTop : 0;
+        const expandedTrades = new Set(sameOwner
+            ? [...root.querySelectorAll('.sp-position')]
+                .filter(row => row.querySelector('details')?.open)
+                .map(row => row.dataset.tradeId)
+            : []);
+        root.dataset.ownerId = latestSnapshot?.ownerId ?? '';
         root.replaceChildren(element('div', 'Entry sizing receipts', 'sp-head'));
         if (!latestSnapshot) {
             root.append(element('p', connection, 'sp-foot'));
@@ -72,6 +80,7 @@
                 cell(grid, 'Configured base', percent(receipt.basePercent));
                 row.append(grid);
                 const detail = element('details', undefined, 'sp-detail');
+                detail.open = expandedTrades.has(String(position.tradeId));
                 detail.append(element('summary', 'Sizing calculation and limits'));
                 if (typeof receipt.formula === 'string') detail.append(element('p', receipt.formula, 'sp-foot'));
                 const budget = receipt.sizingBudget;
@@ -88,6 +97,7 @@
                 row.append(detail, element('p', 'Recorded entry decision. Amounts and limits belong to that entry; they are not a new order or a guaranteed maximum loss.', 'sp-foot'));
             }
         }
+        root.scrollTop = scrollTop;
     }
 
     function init() {

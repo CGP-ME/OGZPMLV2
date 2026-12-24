@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-24T02:09:35.985538+00:00",
+  "originalFrozenPacketFilesChecked": 29,
+  "originalPacketChangedPaths": [],
+  "originalArtifactManifestUnchanged": true,
+  "currentProductionHashes": {
+    "public/js/panels/size-preview.js": "c334b3657a4c0b3000839e3074a64726264a98d75ff88107454d64c30c8373e9",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062"
+  },
+  "reviewerProductionWrites": false,
+  "directGitCommandsRun": false,
+  "mandatoryLauncherInternalGitRead": "The required launcher performs read-only git ls-files to enumerate its disposable snapshot; no direct Git command or Git mutation was performed.",
+  "authorCandidateStillPinned": true,
+  "authorBrowserRefreshResultsRead": false
+}
