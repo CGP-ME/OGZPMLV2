@@ -1,0 +1,173 @@
+{
+  "completedAt": "2026-12-24T07:26:51.326348+00:00",
+  "reviewer": "astra_learning_closeout",
+  "question": "How does the ATR entry-minimum evaluation fail or cost money in production?",
+  "base": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "candidateTree": "658e8989e6a36f53f2ab1387aa1e56f954d0137b",
+  "candidateSha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+  "result": "No actionable candidate defect found within the bounded ATR entry-minimum review. Baseline zero-ATR bypass reproduced; candidate corrects it. Existing unavailable/invalid-input skip policy remains explicit.",
+  "runs": [
+    {
+      "version": "baseline",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/review.cjs -- node ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/review.cjs baseline > ogz-meta/inbox/codex/2026-12-24/atr-zero-review/baseline.log 2>&1",
+      "exitCode": 0,
+      "caseCount": 23,
+      "checkCount": 35,
+      "failedCount": 0,
+      "insideSandboxSourceHashes": {
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/UnifiedPatternMemory.js": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+        "modules/EMASMACrossoverSignal.js": "bf2ba0cc762afac756e1902e9753d1291f23023d0dfb4b4082a1343d51758f20",
+        "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+      }
+    },
+    {
+      "version": "candidate",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/review.cjs -- node ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/review.cjs candidate > ogz-meta/inbox/codex/2026-12-24/atr-zero-review/candidate.log 2>&1",
+      "exitCode": 0,
+      "caseCount": 23,
+      "checkCount": 46,
+      "failedCount": 0,
+      "insideSandboxSourceHashes": {
+        "core/StrategyOrchestrator.js": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+        "core/UnifiedPatternMemory.js": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+        "modules/EMASMACrossoverSignal.js": "bf2ba0cc762afac756e1902e9753d1291f23023d0dfb4b4082a1343d51758f20",
+        "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+      }
+    }
+  ],
+  "artifacts": {
+    "README.md": {
+      "bytes": 12262,
+      "sha256": "b739e1dc3356a5ee8e62e989c2b86ce6bf8ae77637cd86530dcb515c7bd0dff3",
+      "lines": 82
+    },
+    "source-manifest.json": {
+      "bytes": 1927,
+      "lines": 33,
+      "sha256": "008a1b124f8975335503fe649e5bd8c6a8b4dec12414beae62370cb5705bd18f"
+    },
+    "fixtures/pinned-sources.cjs": {
+      "bytes": 96955,
+      "lines": 2,
+      "sha256": "d1350bd9ff7dcfa449260277a67ec7ee251609803408f8de45357074378c7965"
+    },
+    "fixtures/review.cjs": {
+      "bytes": 12189,
+      "lines": 203,
+      "sha256": "555b069357f046cdf638106cc285072d25c42b197dacbf9f88c1a719183f3e89"
+    },
+    "baseline.log": {
+      "bytes": 1669469,
+      "lines": 17605,
+      "sha256": "f8d2bed087ce6c53f3e67ded3225e8666a19e665c5ecc4275fd251b25a9608b0",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "baseline.log"
+      },
+      "rawOriginalPreserved": true
+    },
+    "baseline.json": {
+      "bytes": 558465,
+      "lines": 15770,
+      "sha256": "ecbfccb1bdd53bff3a104e1901abe3132a56a9a0d659cc3ef5ccde5288cbc483",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "baseline.json"
+      },
+      "rawOriginalPreserved": true
+    },
+    "candidate.log": {
+      "bytes": 1676544,
+      "lines": 17565,
+      "sha256": "58556afb083e59b2f8dcfff32ac35039a932ed8911f2e0694ee4880d6f036b9f",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "candidate.log"
+      },
+      "rawOriginalPreserved": true
+    },
+    "candidate.json": {
+      "bytes": 577252,
+      "lines": 16397,
+      "sha256": "15b7ed38fde8b34f787c3aa6335c5d03cebec7a9c31d1bb6b926dc3c6ce280ee",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "candidate.json"
+      },
+      "rawOriginalPreserved": true
+    },
+    "exploratory-baseline.log": {
+      "bytes": 254433,
+      "lines": 2682,
+      "sha256": "ca297c96f067ca180a848181c4df880c622e807674e727323eaa30f2592a4546",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "exploratory-baseline.log"
+      },
+      "rawOriginalPreserved": true
+    },
+    "exploratory-baseline.json": {
+      "bytes": 79201,
+      "lines": 2247,
+      "sha256": "2978da764926168e5d44e1b182318d95061f63e0478382d45da5c96fd960b7e8",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "exploratory-baseline.json"
+      },
+      "rawOriginalPreserved": true
+    },
+    "exploratory-candidate.log": {
+      "bytes": 255517,
+      "lines": 2674,
+      "sha256": "f6320190d0885a8e8573b91dcd577c91d17f24d2ac2b5d64a99d393eb8ebac47",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "exploratory-candidate.log"
+      },
+      "rawOriginalPreserved": true
+    },
+    "exploratory-candidate.json": {
+      "bytes": 82394,
+      "lines": 2344,
+      "sha256": "d0b95849281c0eec46a7d2eacf6ff4f3420abf645431d1685274367c48b1d531",
+      "deliveryLocation": {
+        "archive": "raw-evidence.tar.gz",
+        "member": "exploratory-candidate.json"
+      },
+      "rawOriginalPreserved": true
+    },
+    "raw-evidence.tar.gz": {
+      "bytes": 149729,
+      "sha256": "1902e4d4bbecea54ff0dad56f13514c215581b082463305267b2bf5ea1c7b578"
+    },
+    "evidence-manifest.json": {
+      "bytes": 2139,
+      "sha256": "b26c78202f5816fff942a962bd2b1c75c02418e70d42c14ae92520498dcc99fb",
+      "lines": 58
+    }
+  },
+  "hostSettingsPreserved": true,
+  "learnedSizingRemainsDisabled": true,
+  "noProductionEdits": true,
+  "noAuthorAtrPacketRead": true,
+  "noLiveOrProviderAccess": true,
+  "reviewFrozen": true,
+  "evidencePackaging": {
+    "archive": "raw-evidence.tar.gz",
+    "manifest": "evidence-manifest.json",
+    "decompressedMemberCountVerified": 8,
+    "rawOriginalsDeleted": false,
+    "indexChangedByReviewer": false
+  }
+}

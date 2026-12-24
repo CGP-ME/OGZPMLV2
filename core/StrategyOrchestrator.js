@@ -2430,26 +2430,23 @@ class StrategyOrchestrator {
       }
       results.length = 0;
     }
-    // CRIT-10: Distinguish missing ATR from genuine zero. Previously
-    // `indicators?.atr || 0` silently turned a missing/undefined ATR
-    // into 0, then the gate at `filterATRpct > 0` skipped the filter
-    // — invisible bypass. Now: `??` preserves the "missing" semantic,
-    // and we emit a warning so the bypass is observable. (Asymmetric
-    // with CRIT-09: missing price = catastrophic halt; missing ATR =
-    // benign warmup edge, log + skip.)
+    // Zero is a measured ATR and must be compared with the configured floor.
+    // Unavailable ATR retains the existing explicitly reported skip policy;
+    // its percentage is unknown, not a measured zero.
     const filterATR = indicators?.atr ?? null;
     if (filterATR === null) {
       console.warn('[FILTER:atr] ATR unavailable — filter cannot evaluate (likely warmup or upstream gap). Skipping ATR gate.');
     }
     const hasFiniteFilterAtr = Number.isFinite(filterATR);
-    const filterATRpct = (hasFiniteFilterAtr && filterPrice > 0) ? (filterATR / filterPrice) * 100 : 0;
+    const filterATRpct = (hasFiniteFilterAtr && filterATR >= 0 && filterPrice > 0)
+      ? (filterATR / filterPrice) * 100 : null;
 
     // ATR filter: Per-strategy threshold via effective exitContracts.{strategy}.atrMinPercent
     // null = fall back to global filters.atrMinPercent (zero behavior change default)
     const atrFilterEnabled = ConfigLoader.get('filters.atrEnabled');
     const globalAtrMin = ConfigLoader.get('filters.atrMinPercent');
     const atrDropped = [];
-    if (atrFilterEnabled && filterATRpct > 0 && results.length > 0) {
+    if (atrFilterEnabled && filterATRpct !== null && results.length > 0) {
       for (let i = results.length - 1; i >= 0; i--) {
         const r = results[i];
         const contractAtrMin = getContractAtrMinPercent(r.strategyName, r.timeframe);

@@ -1,0 +1,9 @@
+{
+  "base": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "candidateTree": "658e8989e6a36f53f2ab1387aa1e56f954d0137b",
+  "changePaths": [
+    "core/StrategyOrchestrator.js"
+  ],
+  "sourceSha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+  "sharedIndexUnchanged": true
+}

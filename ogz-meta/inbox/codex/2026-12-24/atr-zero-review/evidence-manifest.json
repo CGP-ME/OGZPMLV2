@@ -1,0 +1,58 @@
+{
+  "createdAt": "2026-12-24T07:27:34.551096+00:00",
+  "archive": "raw-evidence.tar.gz",
+  "archiveBytes": 149729,
+  "archiveSha256": "1902e4d4bbecea54ff0dad56f13514c215581b082463305267b2bf5ea1c7b578",
+  "verification": "Every decompressed member compared byte for byte with its retained raw original; all matched.",
+  "members": [
+    {
+      "member": "baseline.log",
+      "bytes": 1669469,
+      "sha256": "f8d2bed087ce6c53f3e67ded3225e8666a19e665c5ecc4275fd251b25a9608b0",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "baseline.json",
+      "bytes": 558465,
+      "sha256": "ecbfccb1bdd53bff3a104e1901abe3132a56a9a0d659cc3ef5ccde5288cbc483",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "candidate.log",
+      "bytes": 1676544,
+      "sha256": "58556afb083e59b2f8dcfff32ac35039a932ed8911f2e0694ee4880d6f036b9f",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "candidate.json",
+      "bytes": 577252,
+      "sha256": "15b7ed38fde8b34f787c3aa6335c5d03cebec7a9c31d1bb6b926dc3c6ce280ee",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "exploratory-baseline.log",
+      "bytes": 254433,
+      "sha256": "ca297c96f067ca180a848181c4df880c622e807674e727323eaa30f2592a4546",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "exploratory-baseline.json",
+      "bytes": 79201,
+      "sha256": "2978da764926168e5d44e1b182318d95061f63e0478382d45da5c96fd960b7e8",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "exploratory-candidate.log",
+      "bytes": 255517,
+      "sha256": "f6320190d0885a8e8573b91dcd577c91d17f24d2ac2b5d64a99d393eb8ebac47",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "exploratory-candidate.json",
+      "bytes": 82394,
+      "sha256": "d0b95849281c0eec46a7d2eacf6ff4f3420abf645431d1685274367c48b1d531",
+      "rawOriginalPreserved": true
+    }
+  ],
+  "deliveryLayout": "Keep README, fixtures, source-manifest, execution-receipt and this manifest readable. Deliver raw-evidence.tar.gz instead of repeated raw stdout/parsed-result files. Raw originals remain on disk and were not deleted or staged."
+}
