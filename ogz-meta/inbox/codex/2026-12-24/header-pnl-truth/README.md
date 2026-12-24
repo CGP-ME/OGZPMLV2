@@ -4,7 +4,9 @@ The authorized repair corrects the dashboard header's account-performance period
 baseline and affected display consumers. It does not introduce session accounting,
 change execution or risk policy, select trading values, or certify the whole dashboard.
 The exact reviewed source is applied and observed on the actual public page.
-Atomic Git delivery is being completed with this packet.
+Delivered as `911ec34aa4b34f19bdc5f99428587bf9678e0b2e`; the local commit and
+remote `codex/archive-legacy-env` matched after push. The tracked tree and index
+were clean. Unrelated inherited untracked material was not changed.
 
 ## What actually failed
 
