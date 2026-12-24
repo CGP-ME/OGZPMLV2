@@ -1,0 +1,738 @@
+{
+  "status": "Alignment completed before release; parent accepted checkpoint before code investigation or tests. This file transcribes accepted read coverage and recomputes current metadata, not a substitute for that completed reading.",
+  "acceptedCheckpointManifestSha256": "1eeb55a022f44504ca469716946739e72577af622714dff7a49a182dc0290af1",
+  "acceptedCoverage": {
+    "completeFiles": 43,
+    "partialRollingFiles": 5,
+    "linesRead": 8523
+  },
+  "reconstructedInventoryCounts": {
+    "completeFiles": 43,
+    "partialRollingFiles": 5,
+    "linesRepresented": 8523
+  },
+  "sourceAtAlignment": {
+    "branch": "codex/archive-legacy-env",
+    "HEAD": "1eec358495e1f57df17c7c87110d22d6b7b6e295",
+    "tracked": "clean before author work",
+    "untrackedStatusRecords": 4659,
+    "inheritedUntracked": "preserved, owned by others",
+    "stash": "stash@{0}: On astra-era: codex-stop1-history-repair-20260921, not opened"
+  },
+  "historicalExposure": [
+    "Required batch/current changelog and prior header-pnl-review README disclose prior H5 disconnect finding; not perfectly blind.",
+    "ZIP MEMORY read as historical guidance only. No archived source analyzed as current.",
+    "Author header-disconnect fixture/results and prior header-pnl-review fixture/results not read.",
+    "One oversized filename-discovery query listed archived filenames only; no archived content was used."
+  ],
+  "namedGaps": [
+    "/home/linuxuser/.claude/projects/-opt-ogzprime-OGZPMLV2/memory/MEMORY.md absent.",
+    "Legacy lowercase claude.md links absent: 00_intent, 01_purpose, 02_architecture, 03_modules, 06_recent-changes, 07_trey-brain-lessons, CLAUDITO-COMMANDS, ledger/SESSION-HANDOFF-FORM; current governing docs read.",
+    "Old sessions and multi-runtime-latest receipt are historical; current code/runtime freshness not inferred.",
+    "No current Mercury index freshness claim; standing independent Astra exception used; no providers invoked.",
+    "Historical work queues beyond named current ranges not read; parent explicitly limited rolling-record coverage."
+  ],
+  "rulesApplied": [
+    "Scope is bot-close notification, account-header consumer and reconnect recovery; no trading/accounting/config or unrelated connection edits.",
+    "Fourth Shape: authoritative producer/consumer repair; no new internal guard/default/throw substitutes; external transport failure must produce explicit observable unavailability.",
+    "Run executable helper only through mandatory test-isolated.py; fixtures synthetic; no real state, journals, credentials, learned banks or PM2 sockets.",
+    "Independent evidence selection and execution with historical H5 exposure disclosed; no author result access, no required defect or desired verdict.",
+    "One logical change includes required producer/consumer edits; reviewed scoped diff then atomic commit and confirmed push belong to parent, not this read-only review role.",
+    "Source, isolated behavior, runtime activation and actual customer/browser proof remain separate.",
+    "Observe catalog/values maintenance rules; parent owns updates because writer restricted to review packet."
+  ],
+  "records": [
+    {
+      "file": "AGENTS.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          261
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 261,
+        "sha256": "125ec606179c2aca8c0dd928b90ac954739e316ed46293de5bf04af733e68439"
+      }
+    },
+    {
+      "file": "ogz-meta/AGENTS.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          615
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 615,
+        "sha256": "42d90f9622e143df77fa4e630512a2003700df4e58d89b4400983f62a7c46924"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/README.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          246
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 246,
+        "sha256": "7c2507e6112763682996a98f67de251f132fa6d5909cd1bd5fc589f4fa86f769"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          539
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 539,
+        "sha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          81
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 81,
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          49
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 49,
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          405
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 405,
+        "sha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88"
+      }
+    },
+    {
+      "file": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          452
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 452,
+        "sha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7"
+      }
+    },
+    {
+      "file": "claude.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          39
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 39,
+        "sha256": "d66123861188bde6d4cbf2d85c8e9222b6b31506a6c94c1b0c8281e2ce1e642d"
+      }
+    },
+    {
+      "file": "CLAUDE.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          304
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 304,
+        "sha256": "f41f25ebd8b3d512a93c69cf20b072f3c3646ef52a8f6f42576d47a91df206ee"
+      }
+    },
+    {
+      "file": "ogz-meta/04_guardrails-and-rules.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          152
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 152,
+        "sha256": "719b924ab0ec4439b539e909415100ce5586378ce9e17a483c4160e9b19f736b"
+      }
+    },
+    {
+      "file": "ogz-meta/05_landmines-and-gotchas.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          521
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 521,
+        "sha256": "41c65a30837f43be26f2da52b21f16a13d5f11105054aac79de4b5fd8fdc2002"
+      }
+    },
+    {
+      "file": "ogz-meta/claudito_context.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          1300
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 1300,
+        "sha256": "ba169d1924d3f99d1ee2e3d1d5f294478822c238ed8221d904e257785da83f63"
+      }
+    },
+    {
+      "file": "ogz-meta/GRAND-SCHEME.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          185
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 185,
+        "sha256": "948273f67c25b6070584b5be108ddab8020df5b199774421815b543f9765af78"
+      }
+    },
+    {
+      "file": "ogz-meta/ROUTING.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          24
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 24,
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647"
+      }
+    },
+    {
+      "file": "ogz-meta/ledger/ogzprime-architecture.mermaid",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          175
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 175,
+        "sha256": "14f2eba5e629a9b3087953ca11bc4d6b2054787dbd0c11ebd4113c90425e4bcf"
+      }
+    },
+    {
+      "file": "ogz-meta/ledger/ogzprime-broker-chain.mermaid",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          87
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 87,
+        "sha256": "f938c8f583e66dc2f4544e4831d937545b022e464d785d3af5a5fdb8b64a0c05"
+      }
+    },
+    {
+      "file": "ogz-meta/ledger/ogzprime-data-structures.mermaid",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          89
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 89,
+        "sha256": "02d34580b8d52a50bd2070f0d9b66161fbd69853d771b6eb897923d6d962e838"
+      }
+    },
+    {
+      "file": "trai_brain/mercury-bridge/README.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          287
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 287,
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a"
+      }
+    },
+    {
+      "file": "trai_brain/mercury-bridge/config.js",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          676
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 676,
+        "sha256": "a841f41ec893322d55fdaead1b61b16b8eb20bb7e54a375ec63dfda1b3d52ba7"
+      }
+    },
+    {
+      "file": "mercury.config.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          318
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 318,
+        "sha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b"
+      }
+    },
+    {
+      "file": "mercury.ignore",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          53
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 53,
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840"
+      }
+    },
+    {
+      "file": "ogz-meta/cognition/mercury-rules/no-banned-report-language.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          10
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 10,
+        "sha256": "4bce74aecb0a491a68218ab3438f6f49faca4675a3ba433771d456f8d1c3b2a5"
+      }
+    },
+    {
+      "file": "ogz-meta/cognition/mercury-rules/no-proof-partial-as-full-close.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          10
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 10,
+        "sha256": "37f2ac50307a909838bdd2f0ad640002635e811ee5a4b8244c329d43f342138d"
+      }
+    },
+    {
+      "file": "ogz-meta/cognition/mercury-rules/no-public-dashboard-websocket-token.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          10
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 10,
+        "sha256": "424adbabcf598e2e5c39379d8a78e98f73d1a5e44673088ea27e63aa17257f4a"
+      }
+    },
+    {
+      "file": "ogz-meta/cognition/mercury-rules/no-swallowed-trading-path-fallback.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          10
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 10,
+        "sha256": "89f37e00af299d44b277bab6649ac240297bc50397c61300d1a3577806fe9ca3"
+      }
+    },
+    {
+      "file": ".claude/hookify.edit-needs-approval.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          22
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 22,
+        "sha256": "3d0f8ad1cc459d726e18145c3aa346ca2a467d918a6df9f73e60b54c482da939"
+      }
+    },
+    {
+      "file": ".claude/hookify.git-commit-no-bundling.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          21
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 21,
+        "sha256": "390ae4f93cc694a6dcdbaa63e8d5fc01d56a82327153957499c814a0b4941edc"
+      }
+    },
+    {
+      "file": ".claude/hookify.git-push-needs-trey.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          20
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 20,
+        "sha256": "09255ec25ef76e0013e79d4ee02698bef606d4868c09d67a272c02a5c1e24335"
+      }
+    },
+    {
+      "file": ".claude/hookify.mercury-attack-not-verify.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          29
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 29,
+        "sha256": "43148466cb65f1085774b92d823b2e364c624b340fe75e258544275f51ce30ef"
+      }
+    },
+    {
+      "file": ".claude/hookify.mercury-max-tokens.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          29
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 29,
+        "sha256": "68c700793dda8936a25262141800f94a68bef32d4cb3bd8d94f7c0bad9c8fde4"
+      }
+    },
+    {
+      "file": ".claude/hookify.mercury-one-at-a-time.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          32
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 32,
+        "sha256": "7315c8026a28931bb71141f26496945e52d5ba23c1efc5d66f309108f63f2379"
+      }
+    },
+    {
+      "file": ".claude/hookify.mercury-rarely-wrong.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          28
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 28,
+        "sha256": "1af5f7dac8e064db6e3449204f1bca135c15188b763597feb55852ff13584083"
+      }
+    },
+    {
+      "file": ".claude/hookify.no-fake-data.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          25
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 25,
+        "sha256": "2a4bfbf7545481a6e96b5fd23419f32f1f992d3b87aa9f7575af0209cc185fbb"
+      }
+    },
+    {
+      "file": ".claude/hookify.review-priors.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          26
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 26,
+        "sha256": "7d03567f382afdc2993354bb92ff997a4d0dbb9620b5d63eebd5128a4fdd0090"
+      }
+    },
+    {
+      "file": ".claude/hookify.working-vs-correct.local.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          32
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 32,
+        "sha256": "86943a0a6944722b711c229bdc7bbed14248c4c86ba6231d545458dd40b8be8c"
+      }
+    },
+    {
+      "file": "ogz-meta/sessions/session-2026-08-20-session-recording-resumed.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          165
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 165,
+        "sha256": "96ba6eec3859d2e915ac53c34a695c4d9d23e1011dde46a3355593140cf20fe9"
+      }
+    },
+    {
+      "file": "ogz-meta/sessions/session-2026-08-03-06-posthog-p0-removal-directional-audit.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          108
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 108,
+        "sha256": "b3f900acd534338f84133da444a0346ba5e4aeb4247f9c35b8cbaf5581e946a0"
+      }
+    },
+    {
+      "file": "ogz-meta/sessions/session-2026-07-07-proof-honesty-and-marketing-lanes.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          64
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 64,
+        "sha256": "de41107704e83fe9c73cb72fd67681ba93d55b8784d5631b7a2f0947dc1dabc6"
+      }
+    },
+    {
+      "file": "ogz-meta/gates/runs/multi-runtime-latest.json",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          87
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 87,
+        "sha256": "21e08e1f983bd8fe8d3601e30e17368acfd21d9a97e43ec8dc34f1542a3c590b"
+      }
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          40
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 40,
+        "sha256": "f4f28820ed69f07eb4b114cddda1e6d70a109832141cba97208c6677c9e266a1"
+      }
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-24/header-pnl-review/README.md",
+      "coverage": "complete",
+      "readLines": [
+        [
+          1,
+          61
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 61,
+        "sha256": "c1330f33f43560f0dcb1e0e95d45f09188a5c231a4356743b902711ece75fbe4"
+      }
+    },
+    {
+      "file": "CHANGELOG.md",
+      "coverage": "current relevant ranges",
+      "readLines": [
+        [
+          1,
+          93
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 14401,
+        "sha256": "27a9515f6c1db62043f99978176d44f3d228bc3fd2cf88807244c29deecf1b54"
+      }
+    },
+    {
+      "file": "ogz-meta/MASTER-ROLLOUT.md",
+      "coverage": "current relevant ranges",
+      "readLines": [
+        [
+          1,
+          72
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 511,
+        "sha256": "414c70114846d738e58e38faac2ed9e131f88621b9072c8910cd84beab07bcc4"
+      }
+    },
+    {
+      "file": "ogz-meta/recent-changes.md",
+      "coverage": "current relevant ranges",
+      "readLines": [
+        [
+          1,
+          50
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 357,
+        "sha256": "ff2c1136b67ffd5cbf65bdcbbc3a5a248794d5c5c2474134722e651b82e0d0e5"
+      }
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+      "coverage": "current relevant ranges",
+      "readLines": [
+        [
+          1,
+          130
+        ],
+        [
+          429,
+          451
+        ],
+        [
+          492,
+          554
+        ],
+        [
+          653,
+          711
+        ],
+        [
+          1031,
+          1066
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 1066,
+        "sha256": "3c0c6447adb35d9445a7ce756602ee9a15d5002f01d1f160387266ce816fbf77"
+      }
+    },
+    {
+      "file": "ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md",
+      "coverage": "current relevant ranges",
+      "readLines": [
+        [
+          1,
+          145
+        ],
+        [
+          505,
+          584
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 584,
+        "sha256": "be9ea2eb5059da79d862f09f42c0091ffa1bc01fd6acba77c3aea07f2337686b"
+      }
+    },
+    {
+      "file": "ogz-meta/claudememories.zip!claudememories/MEMORY.md",
+      "coverage": "complete, historical guidance only",
+      "readLines": [
+        [
+          1,
+          85
+        ]
+      ],
+      "metadataCapturedAfterReview": {
+        "lineCount": 85,
+        "sha256": "96e643d45dc8d6d884bb12611c1c3805d5a0c88223d2ab750e0327e008b291e7"
+      }
+    }
+  ]
+}

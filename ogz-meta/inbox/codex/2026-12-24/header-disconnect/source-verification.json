@@ -1,0 +1,25 @@
+{
+  "baselineCommit": "1eec358495e1f57df17c7c87110d22d6b7b6e295",
+  "changedProductionFiles": [
+    "ogzprime-ssl-server.js",
+    "public/js/panels/header-strip.js"
+  ],
+  "verifiedSourceHashes": {
+    "public/js/panels/header-strip.js": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+    "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "preflightSourceManifestCount": 679,
+  "preflightComparedToHead": "Only the two approved files differ; all other captured runtime source/config bytes match HEAD.",
+  "verification": "Baseline, candidate, and actual working-source ten-case lifecycle observations; no host trading-module import.",
+  "syntaxChecks": [
+    "isolated node --check ogzprime-ssl-server.js",
+    "isolated node --check fixtures/browser-disconnect.cjs",
+    "Python runtime helpers compiled without execution"
+  ],
+  "sourceManifestSha256": "c5f0ea896cce6834f96172c659e2bdf18d16f8b5702176cdcf63949d330ae1c7"
+}

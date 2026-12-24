@@ -1,0 +1,1069 @@
+{
+  "outcome": "PASS",
+  "question": "How can account-header availability across a bot disconnect and reconnection fail or mislead a customer in production?",
+  "sourceIdentity": {
+    "ogzprime-ssl-server.js": {
+      "sha256": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+      "lines": 2407
+    },
+    "public/js/panels/header-strip.js": {
+      "sha256": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57",
+      "lines": 1017
+    },
+    "public/js/websocket.js": {
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "lines": 541
+    },
+    "core/StateManager.js": {
+      "sha256": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+      "lines": 5266
+    },
+    "core/WebSocketManager.js": {
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "lines": 527
+    }
+  },
+  "extraction": [
+    {
+      "file": "ogzprime-ssl-server.js",
+      "description": "cache declaration",
+      "start": 1243,
+      "end": 1246,
+      "sha256": "12dcb39e6bc998b570c2619c3146a91cf0a8931b2967f869b8888668409f5b83"
+    },
+    {
+      "file": "ogzprime-ssl-server.js",
+      "description": "complete connection listener",
+      "start": 1864,
+      "end": 2258,
+      "sha256": "5db1a588b3be08dce08dcef846be1f4855fe0ea4627bb23ec5dac2a6c6dafacc"
+    },
+    {
+      "file": "ogzprime-ssl-server.js",
+      "description": "market-only fanout",
+      "start": 2270,
+      "end": 2284,
+      "sha256": "626c4381a3f074085d1e41541ed071c6ac2de78ae1783c2f2eb1f4e3cc140697"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager.setDashboardWs",
+      "start": 4901,
+      "end": 4916,
+      "sha256": "e47b281d3041465f7d0896968a2f8e340246ab2906c8cdfe37b28ef3148946c1"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._dashboardStateHeartbeatMs",
+      "start": 4918,
+      "end": 4924,
+      "sha256": "f51dc868640d9566ad0ac04ca0b395428ca05b3adb701b4fd4d2f6ec51608c12"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._startDashboardStateHeartbeat",
+      "start": 4926,
+      "end": 4944,
+      "sha256": "448f4ba226305fd980145cc829d12bf2bcb4298ae6cb345d845b18eafb8fc778"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._clearDashboardStateHeartbeat",
+      "start": 4946,
+      "end": 4951,
+      "sha256": "5dc680fe6f08dd0ece5a5d06dc35c089866bac02f6d4bed3138af94b1cc334b8"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._dashboardSocketCloseMethod",
+      "start": 4953,
+      "end": 4961,
+      "sha256": "e2d6d18a830c83b985ed9c998306531d1bce7f528cb96b9d9df7adc083b17c25"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._assertDashboardSocketCanSend",
+      "start": 4963,
+      "end": 4967,
+      "sha256": "eec2a1a3e0c80f72d29df9629cfd33544d4d3a64e5883a77202289aa6921dea0"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._assertDashboardSocketOpen",
+      "start": 4969,
+      "end": 4973,
+      "sha256": "4a8ed4fb47c860ace39bb77b90177b6b551e300eab8c40d7fed71faa7e08d957"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager._bindDashboardSocketClose",
+      "start": 4975,
+      "end": 4990,
+      "sha256": "352bb1f3ca60a10b95311974bb732de7564d29469f16bb1eec72c6c182c21cef"
+    },
+    {
+      "file": "core/StateManager.js",
+      "description": "StateManager.broadcastToDashboard",
+      "start": 5121,
+      "end": 5220,
+      "sha256": "b482b81389be31d0f8048f5c94d4203efb79023f463fb4bcae80f85435d9392c"
+    },
+    {
+      "file": "core/WebSocketManager.js",
+      "description": "WebSocketManager.initializeDashboardWebSocket",
+      "start": 159,
+      "end": 372,
+      "sha256": "e74ece6eb29122fa4c1856cbd3269fc528d6e69b22e6ee415cae96b02e8e2fc7"
+    }
+  ],
+  "caseCount": 11,
+  "receipts": [
+    {
+      "case": "cold browser without bot snapshot",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "initialBalance": null,
+          "tradeCount": null,
+          "ownerId": null,
+          "riskBudget": null,
+          "riskLevel": "WAIT",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": null,
+          "trades": null,
+          "wins": null,
+          "losses": null
+        },
+        "dom": {
+          "amount": "$--.--",
+          "pnl": "Account P&L unavailable; awaiting snapshot",
+          "trades": "--",
+          "win": "--",
+          "unrealized": "--",
+          "risk": "--",
+          "level": "WAIT",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "auth -> identify -> actual setDashboardWs/broadcast -> relay -> actual Socket/Header",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "new browser receives current cached owner snapshot",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "other bot with no account snapshot closes; active owner remains",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093238426_ncvdeh785",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "owner closes while browser sockets stay open; account displays and cache clear",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ],
+      "excludedRecipients": {
+        "unauthenticated": [],
+        "authenticatedUnidentified": [
+          {
+            "type": "auth_success",
+            "connectionId": "client_1798093238463_ivnu2d1jd",
+            "message": "Authentication successful"
+          }
+        ]
+      }
+    },
+    {
+      "case": "continuing independent market data cannot restore account numbers; new offline browser remains unavailable",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093238502
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "case": "actual bot reconnect callback authenticates new owner and publishes changed account fields",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": 9300,
+            "unrealizedPnL": -200,
+            "totalPnL": -700,
+            "initialBalance": 10000,
+            "tradeCount": 9,
+            "ownerId": "client_1798093238519_51p11ghjn",
+            "riskBudget": 7.000000000000001,
+            "riskLevel": "SAFE",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093238502
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": 9300,
+            "unrealizedPnL": -200,
+            "totalPnL": -700,
+            "totalPnLPercent": -7.000000000000001,
+            "initialBalance": 10000,
+            "ownerId": "client_1798093238519_51p11ghjn",
+            "trades": 9,
+            "wins": 6,
+            "losses": 3
+          },
+          "dom": {
+            "amount": "$9,300.00",
+            "pnl": "$-700.00 (-7.00%) since start",
+            "trades": "9",
+            "win": "67%",
+            "unrealized": "$-200.00",
+            "risk": "7%",
+            "level": "SAFE",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": 9300,
+            "unrealizedPnL": -200,
+            "totalPnL": -700,
+            "initialBalance": 10000,
+            "tradeCount": 9,
+            "ownerId": "client_1798093238519_51p11ghjn",
+            "riskBudget": 7.000000000000001,
+            "riskLevel": "SAFE",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": 9300,
+            "unrealizedPnL": -200,
+            "totalPnL": -700,
+            "totalPnLPercent": -7.000000000000001,
+            "initialBalance": 10000,
+            "ownerId": "client_1798093238519_51p11ghjn",
+            "trades": 9,
+            "wins": 6,
+            "losses": 3
+          },
+          "dom": {
+            "amount": "$9,300.00",
+            "pnl": "$-700.00 (-7.00%) since start",
+            "trades": "9",
+            "win": "67%",
+            "unrealized": "$-200.00",
+            "risk": "7%",
+            "level": "SAFE",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "case": "older owner close after replacement snapshot does not erase replacement in open or new browser",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": 10450,
+            "unrealizedPnL": 0,
+            "totalPnL": 450,
+            "initialBalance": 10000,
+            "tradeCount": 9,
+            "ownerId": "client_1798093238529_20pmjyju7",
+            "riskBudget": 0,
+            "riskLevel": "SAFE",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093238502
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": 10450,
+            "unrealizedPnL": 0,
+            "totalPnL": 450,
+            "totalPnLPercent": 4.5,
+            "initialBalance": 10000,
+            "ownerId": "client_1798093238529_20pmjyju7",
+            "trades": 9,
+            "wins": 6,
+            "losses": 3
+          },
+          "dom": {
+            "amount": "$10,450.00",
+            "pnl": "+$450.00 (+4.50%) since start",
+            "trades": "9",
+            "win": "67%",
+            "unrealized": "+$0.00",
+            "risk": "0%",
+            "level": "SAFE",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": 10450,
+            "unrealizedPnL": 0,
+            "totalPnL": 450,
+            "initialBalance": 10000,
+            "tradeCount": 9,
+            "ownerId": "client_1798093238529_20pmjyju7",
+            "riskBudget": 0,
+            "riskLevel": "SAFE",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": 10450,
+            "unrealizedPnL": 0,
+            "totalPnL": 450,
+            "totalPnLPercent": 4.5,
+            "initialBalance": 10000,
+            "ownerId": "client_1798093238529_20pmjyju7",
+            "trades": 9,
+            "wins": 6,
+            "losses": 3
+          },
+          "dom": {
+            "amount": "$10,450.00",
+            "pnl": "+$450.00 (+4.50%) since start",
+            "trades": "9",
+            "win": "67%",
+            "unrealized": "+$0.00",
+            "risk": "0%",
+            "level": "SAFE",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ]
+    },
+    {
+      "case": "dashboard socket close clears its own fields without invalidating bot cache; reconnect hydrates",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 10450,
+          "unrealizedPnL": 0,
+          "totalPnL": 450,
+          "initialBalance": 10000,
+          "tradeCount": 9,
+          "ownerId": "client_1798093238529_20pmjyju7",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": true,
+              "error": false,
+              "lastPulse": 1798093238502
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 10450,
+          "unrealizedPnL": 0,
+          "totalPnL": 450,
+          "totalPnLPercent": 4.5,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093238529_20pmjyju7",
+          "trades": 9,
+          "wins": 6,
+          "losses": 3
+        },
+        "dom": {
+          "amount": "$10,450.00",
+          "pnl": "+$450.00 (+4.50%) since start",
+          "trades": "9",
+          "win": "67%",
+          "unrealized": "+$0.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "notification send callback error terminates affected dashboard; socket close clears it, other recipient still notified",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093238502
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": false
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093238502
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ],
+      "failuresInjected": 1
+    },
+    {
+      "case": "reconnected producer with unavailable equity is not reconstructed from stale figures",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "initialBalance": 10000,
+          "tradeCount": 11,
+          "ownerId": "client_1798093238574_mkbjsevca",
+          "riskBudget": null,
+          "riskLevel": "WAIT",
+          "statusLights": {
+            "data": {
+              "active": true,
+              "error": false,
+              "lastPulse": 1798093238502
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093238574_mkbjsevca",
+          "trades": 11,
+          "wins": 6,
+          "losses": 3
+        },
+        "dom": {
+          "amount": "$--.--",
+          "pnl": "Account P&L unavailable; awaiting snapshot",
+          "trades": "11",
+          "win": "55%",
+          "unrealized": "--",
+          "risk": "--",
+          "level": "WAIT",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    }
+  ],
+  "transport": "Real ws client/server over loopback inside mandatory isolated network namespace; no external service contacted.",
+  "seams": [
+    "Synthetic authentication token and equality-only token verifier; not an authentication/security review.",
+    "Full browser websocket.js and header-strip.js run in VM with minimal DOM shim; not actual browser layout or HTTP asset proof.",
+    "Complete exact relay connection listener, cache declaration and broadcastCryptoFrame extracted by AST; unrelated server startup/network adapters not run.",
+    "Exact production WebSocketManager.initializeDashboardWebSocket and StateManager connection/broadcast methods executed; state getters use controlled synthetic account records, no accounting correctness claim.",
+    "Bot heartbeat/posture, settings and history callbacks are no-ops; stock-history classification seam returns false to avoid external history fetch. Fake timers explicitly fire real reconnect callbacks; normal browser data-watchdog registration executes.",
+    "One send callback failure injected at transport boundary; real ws handles successful sends and termination.",
+    "No half-open network or silently hung bot diagnosis, production PM2 activation, browser HTTP cache, actual account or trading behavior proof."
+  ],
+  "loggedExpectedWriteFailure": [
+    {
+      "who": "relay",
+      "level": "error",
+      "text": "[WS] Bot-disconnect notification failed: fixture write failure"
+    }
+  ],
+  "handlerErrors": []
+}

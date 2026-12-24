@@ -1,0 +1,693 @@
+{
+  "outcome": "HELPER_OR_BEHAVIOR_FAILURE",
+  "error": "AssertionError [ERR_ASSERTION]: timer exists: 2000\n    at Object.fire (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/header-disconnect-review/fixtures/review-lifecycle.cjs:78:14)\n    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-24/header-disconnect-review/fixtures/review-lifecycle.cjs:297:14)",
+  "completed": [
+    {
+      "case": "cold browser without bot snapshot",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "initialBalance": null,
+          "tradeCount": null,
+          "ownerId": null,
+          "riskBudget": null,
+          "riskLevel": "WAIT",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": null,
+          "trades": null,
+          "wins": null,
+          "losses": null
+        },
+        "dom": {
+          "amount": "$--.--",
+          "pnl": "Account P&L unavailable; awaiting snapshot",
+          "trades": "--",
+          "win": "--",
+          "unrealized": "--",
+          "risk": "--",
+          "level": "WAIT",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "auth -> identify -> actual setDashboardWs/broadcast -> relay -> actual Socket/Header",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "new browser receives current cached owner snapshot",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "other bot with no account snapshot closes; active owner remains",
+      "outcome": "PASS",
+      "evidence": {
+        "state": {
+          "mounted": true,
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "initialBalance": 10000,
+          "tradeCount": 8,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "riskBudget": 0,
+          "riskLevel": "SAFE",
+          "statusLights": {
+            "data": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "bot": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            },
+            "trai": {
+              "active": false,
+              "error": false,
+              "lastPulse": 0
+            }
+          },
+          "botState": null,
+          "currentAccount": "default"
+        },
+        "equity": {
+          "equity": 12600,
+          "unrealizedPnL": 600,
+          "totalPnL": 2600,
+          "totalPnLPercent": 26,
+          "initialBalance": 10000,
+          "ownerId": "client_1798093201360_hi3n5yhld",
+          "trades": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "dom": {
+          "amount": "$12,600.00",
+          "pnl": "+$2600.00 (+26.00%) since start",
+          "trades": "8",
+          "win": "75%",
+          "unrealized": "+$600.00",
+          "risk": "0%",
+          "level": "SAFE",
+          "bot": "BOT STATE AWAITING"
+        },
+        "connected": true
+      }
+    },
+    {
+      "case": "owner closes while browser sockets stay open; account displays and cache clear",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ],
+      "excludedRecipients": {
+        "unauthenticated": [],
+        "authenticatedUnidentified": [
+          {
+            "type": "auth_success",
+            "connectionId": "client_1798093201427_hnrlq97hb",
+            "message": "Authentication successful"
+          }
+        ]
+      }
+    },
+    {
+      "case": "continuing independent market data cannot restore account numbers; new offline browser remains unavailable",
+      "outcome": "PASS",
+      "evidence": [
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": true,
+                "error": false,
+                "lastPulse": 1798093201474
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        },
+        {
+          "state": {
+            "mounted": true,
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "initialBalance": null,
+            "tradeCount": null,
+            "ownerId": null,
+            "riskBudget": null,
+            "riskLevel": "WAIT",
+            "statusLights": {
+              "data": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "bot": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              },
+              "trai": {
+                "active": false,
+                "error": false,
+                "lastPulse": 0
+              }
+            },
+            "botState": null,
+            "currentAccount": "default"
+          },
+          "equity": {
+            "equity": null,
+            "unrealizedPnL": null,
+            "totalPnL": null,
+            "totalPnLPercent": null,
+            "initialBalance": null,
+            "ownerId": null,
+            "trades": null,
+            "wins": null,
+            "losses": null
+          },
+          "dom": {
+            "amount": "$--.--",
+            "pnl": "Account P&L unavailable; awaiting snapshot",
+            "trades": "--",
+            "win": "--",
+            "unrealized": "--",
+            "risk": "--",
+            "level": "WAIT",
+            "bot": "BOT STATE AWAITING"
+          },
+          "connected": true
+        }
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connecting to ws://127.0.0.1:39195/ws..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201313_rf69g86pn"
+    },
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connected. Authenticating..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201313_rf69g86pn authenticated successfully"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard identified"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard asset_change TSLA kept display-only; not relayed to bot runtime"
+    },
+    {
+      "who": "relay",
+      "level": "error",
+      "text": "[StockAdapter] Module error: DASHBOARD_STOCK_DATA_CONFIG is not defined"
+    },
+    {
+      "who": "bot",
+      "level": "log",
+      "text": "\n[WebSocketManager] Connecting to Dashboard WebSocket at ws://127.0.0.1:39195/ws..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201360_hi3n5yhld"
+    },
+    {
+      "who": "bot",
+      "level": "log",
+      "text": "[WebSocketManager] Dashboard WebSocket connected"
+    },
+    {
+      "who": "bot",
+      "level": "log",
+      "text": "[WebSocketManager] Sent authentication to dashboard"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201360_hi3n5yhld authenticated successfully"
+    },
+    {
+      "who": "bot",
+      "level": "log",
+      "text": "[WebSocketManager] Dashboard authentication successful"
+    },
+    {
+      "who": "state",
+      "level": "log",
+      "text": "[StateManager] Dashboard WebSocket connected"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Trading bot identified"
+    },
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connecting to ws://127.0.0.1:39195/ws..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201409_11gf3ga74"
+    },
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connected. Authenticating..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201409_11gf3ga74 authenticated successfully"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard identified"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Replayed 1 cached snapshot events to client_1798093201409_11gf3ga74"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard asset_change TSLA kept display-only; not relayed to bot runtime"
+    },
+    {
+      "who": "relay",
+      "level": "error",
+      "text": "[StockAdapter] Module error: DASHBOARD_STOCK_DATA_CONFIG is not defined"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Relayed request_historical (15m) to bot"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201421_gfq8yjtj2"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201427_hnrlq97hb"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201427_hnrlq97hb authenticated successfully"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201438_ftz21ikf1"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201438_ftz21ikf1 authenticated successfully"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Trading bot identified"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Client disconnected: client_1798093201438_ftz21ikf1"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Bot disconnected - invalidating dashboard owner client_1798093201438_ftz21ikf1"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Client disconnected: client_1798093201360_hi3n5yhld"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Bot disconnected - invalidating dashboard owner client_1798093201360_hi3n5yhld"
+    },
+    {
+      "who": "bot",
+      "level": "log",
+      "text": "[WebSocketManager] Dashboard WebSocket closed - reconnecting in 2s"
+    },
+    {
+      "who": "state",
+      "level": "warn",
+      "text": "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped"
+    },
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connecting to ws://127.0.0.1:39195/ws..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] New WebSocket connection: client_1798093201485_20xz0ye8w"
+    },
+    {
+      "who": "browser",
+      "level": "log",
+      "text": "[Socket] Connected. Authenticating..."
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[AUTH] Client client_1798093201485_20xz0ye8w authenticated successfully"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard identified"
+    },
+    {
+      "who": "relay",
+      "level": "log",
+      "text": "[WS] Dashboard asset_change TSLA kept display-only; not relayed to bot runtime"
+    },
+    {
+      "who": "relay",
+      "level": "error",
+      "text": "[StockAdapter] Module error: DASHBOARD_STOCK_DATA_CONFIG is not defined"
+    }
+  ]
+}

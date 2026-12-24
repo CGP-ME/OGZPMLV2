@@ -28,6 +28,7 @@
  *                        balance, totalBalance, realizedPnL, unrealizedPnL, totalPnL,
  *                        tradeCount, dailyTradeCount, recoveryMode }, timestamp }
  *   - 'socket_disconnected' -> clear account figures until a fresh snapshot
+ *   - 'bot_disconnected' -> clear figures belonging to that bot connection
  *   - 'bot_state'      -> runtime posture banner. Shape:
  *                        { type:'bot_state', mode, reason, next_active_at,
  *                          active_strategies, active_brokers, timestamp }
@@ -903,6 +904,9 @@
                 socket.registerHandler('price', (e) => { try { handlePrice(e); } catch (_) {} });
                 socket.registerHandler('state_update', handleStateUpdate);
                 socket.registerHandler('socket_disconnected', () => handleStateUpdate(null));
+                socket.registerHandler('bot_disconnected', message => {
+                    if (message.ownerId === state.ownerId) handleStateUpdate(null);
+                });
                 socket.registerHandler('bot_state', (e) => { try { handleBotState(e); } catch (_) {} });
                 socket.registerHandler('bot_thinking', (e) => { try { handleBotThinking(e); } catch (_) {} });
                 socket.registerHandler('narrator_event', (e) => { try { handleNarratorEvent(e); } catch (_) {} });

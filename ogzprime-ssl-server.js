@@ -2227,13 +2227,27 @@ wss.on('connection', (ws, req) => {
   // Handle disconnection
   ws.on('close', () => {
     console.log(`[WS] Client disconnected: ${connectionId}`);
-    // If the bot disconnects, invalidate the snapshot cache. Without this,
-    // a dashboard reload after a bot crash would replay stale state and lie
-    // to the user about what's currently happening on the bot side.
+    // Invalidate the disconnected owner's snapshot for both retained and new viewers.
+    // A delayed old connection close must not erase a replacement owner's snapshot.
     if (ws.clientType === 'bot') {
-      console.log('[WS] Bot disconnected - clearing dashboard snapshot cache');
-      for (const key of Object.keys(dashboardSnapshotCache)) {
-        dashboardSnapshotCache[key] = null;
+      if (dashboardSnapshotCache.state_update === null ||
+          dashboardSnapshotCache.state_update.ownerId === ws.connectionId) {
+        for (const key of Object.keys(dashboardSnapshotCache)) {
+          dashboardSnapshotCache[key] = null;
+        }
+      }
+      console.log(`[WS] Bot disconnected - invalidating dashboard owner ${ws.connectionId}`);
+      const notification = JSON.stringify({
+        type: 'bot_disconnected', ownerId: ws.connectionId, timestamp: Date.now()
+      });
+      for (const client of wss.clients) {
+        if (client.readyState !== WebSocket.OPEN || !client.authenticated ||
+            client.clientType !== 'dashboard') continue;
+        client.send(notification, err => {
+          if (!err) return;
+          console.error('[WS] Bot-disconnect notification failed:', err.message);
+          client.terminate();
+        });
       }
     }
   });

@@ -1,0 +1,47 @@
+{
+  "archive": "synthetic-evidence.tar.gz",
+  "sha256": "3deb3879285d367253b1fd5bb5fb2d4ab7f849c781a7a3a569bdf6a68621f115",
+  "bytes": 37918,
+  "members": [
+    {
+      "path": "before.log",
+      "bytes": 8512,
+      "sha256": "f495ced39145ba5973e2e2421db94d1152ba53f8a15d9112c140385c70980fac"
+    },
+    {
+      "path": "candidate.log",
+      "bytes": 8979,
+      "sha256": "91243483cecf39bdd0afdd706a6337411fc2496b77dbf6852cd7fcf1caec848d"
+    },
+    {
+      "path": "working.log",
+      "bytes": 8877,
+      "sha256": "be0c0382997673e79870474588ad49a2a1257345ce8354253d6c8a070ce2f959"
+    },
+    {
+      "path": "results-before.json",
+      "bytes": 11000,
+      "sha256": "176d0b9a6bcfd1ed7f063db52a610d6537bbc77ac6e4818042f47a7c0d733267"
+    },
+    {
+      "path": "results-candidate.json",
+      "bytes": 11676,
+      "sha256": "13aea0dbc4bdbf7a35c587d5c97d479c4d9f0434edd25abb95ed685b8f5ef957"
+    },
+    {
+      "path": "results-working.json",
+      "bytes": 11574,
+      "sha256": "a9a5e04bb7c77838f5ef6bbebfc2cb98ec30dc809c4c6b48fca3c744faae03e1"
+    },
+    {
+      "path": "fixtures/header.candidate.js",
+      "bytes": 41961,
+      "sha256": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57"
+    },
+    {
+      "path": "fixtures/server.candidate.js",
+      "bytes": 97917,
+      "sha256": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2"
+    }
+  ]
+}
