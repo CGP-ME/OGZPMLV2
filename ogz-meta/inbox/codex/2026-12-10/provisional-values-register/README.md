@@ -582,3 +582,19 @@ The [current numeric inventory](current-numeric-inventory.csv) now reflects deli
 [Actual paper activation](../../2026-12-23/stop3-final-batch-runtime/README.md) verifies all twenty selected controls through sixteen authenticated running-bot replies: the five confidence-size leaves, aggregate ceiling, absolute ceiling, EMA fast/slow periods and eleven learned-sizing leaves. Each matches the canonical value, provenance and editable descriptor. Learning remains explicitly disabled and provisional; no value was tuned. The existing 5% normal ceiling still applies; the later natural entry does not reach it. Conditional enabled effects were proved separately in the retained isolated executions; no natural learned boost, browser Save or profitability is claimed.
 
 The [later natural EMA entry](../../2026-12-23/stop3-final-batch-runtime/natural-followup.json) also uses this configuration identity: its confidence multiplier is 2.3649426229508195, size is $224.07969060311137 against $6,316.7054858895335 equity, and ordinary/absolute/aggregate limits reconcile to the configured percentages. State, journal and replay retain the same owned EMA 9/20 exit settings. Learned sizing states `disabled_by_customer_setting` with factor 1. These are observed mechanisms at the existing values, not profitability calibration.
+
+### December 24 — OGZTPO inactive vote controls retired by Trey
+
+The earlier inactive-control finding is resolved at the existing settings/integration owners. These five values are removed, not recalibrated or replaced. Their exact historical values remain recorded here:
+
+| Canonical path | Retired value | Effect/disposition |
+|---|---:|---|
+| `strategies.OGZTPO.voteWeight` | 0.25 | Unused vote path; removed |
+| `strategies.OGZTPO.confluenceBonusStrength` | 0.1 | Unused confluence vote path; removed |
+| `strategies.OGZTPO.modes.conservative.voteMultiplier` | 0.8 | Unused vote path; removed |
+| `strategies.OGZTPO.modes.standard.voteMultiplier` | 1 | Unused vote path; removed |
+| `strategies.OGZTPO.modes.aggressive.voteMultiplier` | 1.2 | Unused vote path; removed |
+
+- **Owner/surface:** `config/settings.json` → ConfigLoader editable descriptors → customer control panel; `core/OgzTpoIntegration.js` normalization and orphan `getVotes()` removed together. Active strategy still consumes `update().signal`. Removed Save keys receive the existing `setting_not_hot_editable` response without mutation.
+- **Evidence/status:** [Author production-method execution](../../2026-12-24/tpo-control-removal/delivery/REPORT.md) and [independent execution](../../2026-12-24/tpo-control-removal-review/delivery/VERDICT.md) prove no effect from the removed values and preserve all 30 other descriptors, active Save/reload and long/short/no-entry decisions. Source is being delivered with this entry; actual activation/customer disappearance is pending the separate runtime receipt.
+- **Calibration:** The active multiplier 10, mode strengths 0.03/0.02/0.01, dynamic-level multipliers 2/1.5/1, periods 20/25/20, lag 4, history 200, TTL 0 and MTF multipliers 1.12/1.08 are unchanged. Their existing calibration status remains open. Removing ineffective controls does not select profitable values or alter strategy-owned entry/exit rules.

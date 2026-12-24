@@ -7,7 +7,7 @@
  *
  * ARCHITECTURAL ROLE:
  * - Wraps the pure-function ogzTwoPoleOscillator for stateful use
- * - Provides voting system integration for ensemble decisions
+ * - Provides signals for the registered OGZTPO strategy
  * - Manages dual-TPO A/B testing (new vs existing)
  * - Calculates dynamic SL/TP using ATR
  * - Ready for Empire V2 migration (modular, feature-flagged)
@@ -106,7 +106,6 @@ function normalizeModeSettings(modes) {
         normalized[mode] = {
             minStrength: requireFiniteNumber(cfg.minStrength, `${modePath}.minStrength`, { minInclusive: 0 }),
             zoneRequired: requireBoolean(cfg.zoneRequired, `${modePath}.zoneRequired`),
-            voteMultiplier: requireFiniteNumber(cfg.voteMultiplier, `${modePath}.voteMultiplier`, { minExclusive: 0 }),
         };
     }
     return normalized;
@@ -136,7 +135,6 @@ function normalizeConfig(config) {
         mode,
         dynamicSL: requireBoolean(source.dynamicSL, 'strategies.OGZTPO.dynamicSL'),
         confluence: requireBoolean(source.confluence, 'strategies.OGZTPO.confluence'),
-        voteWeight: requireFiniteNumber(source.voteWeight, 'strategies.OGZTPO.voteWeight', { minInclusive: 0 }),
         adaptive: requireBoolean(source.adaptive, 'strategies.OGZTPO.adaptive'),
         tpoLength: requireFiniteNumber(source.tpoLength, 'strategies.OGZTPO.tpoLength', { minExclusive: 0 }),
         normLength: requireFiniteNumber(source.normLength, 'strategies.OGZTPO.normLength', { minExclusive: 0 }),
@@ -144,7 +142,6 @@ function normalizeConfig(config) {
         lagBars: requireFiniteNumber(source.lagBars, 'strategies.OGZTPO.lagBars', { minInclusive: 1 }),
         maxHistory: requireFiniteNumber(source.maxHistory, 'strategies.OGZTPO.maxHistory', { minExclusive: 0 }),
         lastSignalTtlBars: requireInteger(source.lastSignalTtlBars, 'strategies.OGZTPO.lastSignalTtlBars', { minInclusive: 0 }),
-        confluenceBonusStrength: requireFiniteNumber(source.confluenceBonusStrength, 'strategies.OGZTPO.confluenceBonusStrength', { minInclusive: 0 }),
         strengthConfidenceMultiplier: requireFiniteNumber(source.strengthConfidenceMultiplier, 'strategies.OGZTPO.strengthConfidenceMultiplier', { minExclusive: 0 }),
         modes: normalizeModeSettings(source.modes),
         dynamicLevelMultipliers: normalizeDynamicLevelMultipliers(source.dynamicLevelMultipliers),
@@ -193,7 +190,6 @@ class OgzTpoIntegration extends EventEmitter {
         console.log(`   Mode: ${this.config.mode}`);
         console.log(`   Dynamic SL: ${this.config.dynamicSL ? 'YES' : 'NO'}`);
         console.log(`   Confluence: ${this.config.confluence ? 'ENABLED' : 'DISABLED'}`);
-        console.log(`   Vote Weight: ${this.config.voteWeight}`);
     }
     
     /**
@@ -224,7 +220,7 @@ class OgzTpoIntegration extends EventEmitter {
     /**
      * Update with new candle data
      * @param {Object} candle - OHLC candle {o, h, l, c, t}
-     * @returns {Object} Update result with signals and votes
+     * @returns {Object} Update result with signal and oscillator state
      */
     update(candle, entriesEnabled) {
         this.config = normalizeConfig(this.configProvider());
@@ -432,49 +428,6 @@ class OgzTpoIntegration extends EventEmitter {
     }
     
     /**
-     * Get votes for the ensemble voting system
-     * Compatible with OptimizedIndicators.getAllVotes()
-     * @returns {Array} Array of vote objects
-     */
-    getVotes() {
-        this.config = normalizeConfig(this.configProvider());
-        const activeSignal = this._expireLastSignal();
-        if (!activeSignal || !this.entriesEnabled) {
-            return [];
-        }
-        
-        const votes = [];
-        const modeSettings = this.config.modes[this.config.mode] || this.config.modes.standard;
-        const weight = this.config.voteWeight * modeSettings.voteMultiplier;
-        
-        // Main signal vote
-        if (activeSignal.action === 'BUY') {
-            votes.push({
-                tag: `TPO:${activeSignal.zone}`,
-                vote: 1,
-                strength: weight * (activeSignal.highProbability ? 1.5 : 1.0)
-            });
-        } else if (activeSignal.action === 'SELL') {
-            votes.push({
-                tag: `TPO:${activeSignal.zone}`,
-                vote: -1,
-                strength: weight * (activeSignal.highProbability ? 1.5 : 1.0)
-            });
-        }
-        
-        // Confluence bonus vote
-        if (activeSignal.confluenceConfirmed) {
-            votes.push({
-                tag: 'TPO:confluence',
-                vote: activeSignal.action === 'BUY' ? 1 : -1,
-                strength: this.config.confluenceBonusStrength
-            });
-        }
-        
-        return votes;
-    }
-    
-    /**
      * Get TPO state for dashboard/visualization
      * @returns {Object} Current TPO state
      */
@@ -563,7 +516,6 @@ class OgzTpoIntegration extends EventEmitter {
             mode: this.config.mode,
             dynamicSL: this.config.dynamicSL,
             confluence: this.config.confluence,
-            voteWeight: this.config.voteWeight,
             strengthConfidenceMultiplier: this.config.strengthConfidenceMultiplier,
             lastSignalTtlBars: this.config.lastSignalTtlBars,
             parameters: {

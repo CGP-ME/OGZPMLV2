@@ -3653,7 +3653,6 @@
       "mode": "standard",
       "dynamicSL": true,
       "confluence": false,
-      "voteWeight": 0.25,
       "adaptive": false,
       "tpoLength": 20,
       "normLength": 25,
@@ -3661,7 +3660,6 @@
       "lagBars": 4,
       "maxHistory": 200,
       "lastSignalTtlBars": 0,
-      "confluenceBonusStrength": 0.1,
       "strengthConfidenceMultiplier": 10,
       "dynamicLevelMultipliers": {
         "conservative": 2,
@@ -3671,18 +3669,15 @@
       "modes": {
         "conservative": {
           "minStrength": 0.03,
-          "zoneRequired": true,
-          "voteMultiplier": 0.8
+          "zoneRequired": true
         },
         "standard": {
           "minStrength": 0.02,
-          "zoneRequired": false,
-          "voteMultiplier": 1
+          "zoneRequired": false
         },
         "aggressive": {
           "minStrength": 0.01,
-          "zoneRequired": false,
-          "voteMultiplier": 1.2
+          "zoneRequired": false
         }
       },
       "confluenceBoost": {

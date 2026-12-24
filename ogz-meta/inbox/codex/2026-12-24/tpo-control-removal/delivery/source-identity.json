@@ -1,0 +1,80 @@
+{
+  "timestamp_utc": "2026-12-24T07:55:24.187698+00:00",
+  "head": "a70a04a0d64b329194188fa3397fa39e77c4dd8a",
+  "files": [
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+      "bytes": 20407,
+      "lines": 535
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+      "bytes": 283024,
+      "lines": 4941
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+      "bytes": 144280,
+      "lines": 4219
+    },
+    {
+      "path": "test/ogz-tpo-integration.test.js",
+      "sha256": "34c51410c47da647e60e4798bccfb8bd882c1089a80967ae08b772b682d0d7b2",
+      "bytes": 10792,
+      "lines": 351
+    },
+    {
+      "path": "test/strategy-orchestrator-pipeline-toggles.test.js",
+      "sha256": "1b29c8151ecc41113f9d5b248e129cf8584e8fa4592c96057dbe96884cb22f0e",
+      "bytes": 11790,
+      "lines": 358
+    }
+  ],
+  "unchanged_active_sources": [
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7"
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906"
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e"
+    }
+  ],
+  "baseline_manifest_verified_count": 20,
+  "baseline_files_preserved": [
+    "BASELINE-SUMMARY.json",
+    "COMMANDS.json",
+    "README.md",
+    "baseline/baseline.json",
+    "baseline/baseline.log",
+    "baseline/custody-comparison.json",
+    "baseline/disabled.json",
+    "baseline/disabled.log",
+    "baseline/mirror.json",
+    "baseline/mirror.log",
+    "baseline/settings-contract.json",
+    "baseline/settings-contract.log",
+    "baseline/tpo-strength.json",
+    "baseline/tpo-strength.log",
+    "baseline/tpo-unused-controls.json",
+    "baseline/tpo-unused-controls.log",
+    "fixtures/loop-probe.cjs",
+    "fixtures/settings-contract.cjs",
+    "proposal-source-identity.json",
+    "proposed-removal.patch"
+  ],
+  "settings_semantic_diff": "Exactly the five retired control leaves removed; all other values including revision equal pre-removal a70a04a0.",
+  "approved_patch_sha256": "e58110061d09a14cd393a8de9f6147386e5043592519f89f16e2a3f02fa50c2a",
+  "applied_git_diff_sha256": "f2f13c0c590b8a51fe15601165350b841477ac8592bfa3ef1c6b41e058288f07",
+  "git_diff_check_exit": 0,
+  "git_diff_stat": " config/settings.json                               | 11 ++---\n core/OgzTpoIntegration.js                          | 52 +---------------------\n foundation/ConfigLoader.js                         |  3 --\n test/ogz-tpo-integration.test.js                   | 22 +++++----\n .../strategy-orchestrator-pipeline-toggles.test.js |  2 -\n 5 files changed, 15 insertions(+), 75 deletions(-)\n",
+  "independent_review": "Pending coordinator; implementer receipt is not independent approval.",
+  "runtime": "Not activated by this subagent. Running process/customer proof remains with coordinator."
+}

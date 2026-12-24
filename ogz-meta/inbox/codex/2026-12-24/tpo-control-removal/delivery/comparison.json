@@ -1,0 +1,204 @@
+{
+  "status": "isolated actual-method and settings-owner checks completed; independent review and runtime delivery remain with coordinator",
+  "variants": [
+    {
+      "variant": "baseline",
+      "baseline_sha256": "7205944f43969bb220e1731431e986ea502174892f93f310fae650fbe42bcf49",
+      "after_sha256": "d4250db22b8d5a01d8dbd8ed0b76ea0574440b187b8c3d06957c02cab48a7362",
+      "all_evaluations_exact": true,
+      "bar_position_sequence_exact": true,
+      "processed_bars": 60,
+      "evaluations": 46,
+      "execution_count": 1,
+      "saved_positions": 1,
+      "remaining_tpo_settings_exact": true,
+      "remaining_tpo_descriptors_exact": true,
+      "full_receipt_differences": 59,
+      "unaccounted_differences": [],
+      "loaded_source_count": 69,
+      "loaded_source_changes": [
+        {
+          "path": "core/OgzTpoIntegration.js",
+          "before": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+          "after": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "before": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+          "after": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+        }
+      ],
+      "frozen_exit_policy_provenance_differences": [
+        {
+          "path": "configuration.fingerprint",
+          "before": "57c734e6db447c6c4cf0d59707680fbb6f4aed42caa6d459bc190e4ce6b81f67",
+          "after": "542a6d56328fc2ea5bcb3a0d43b545d3c8e765ea420de52a7c441bf4afdffdfd"
+        },
+        {
+          "path": "configuration.settingsHash",
+          "before": "bae769c6dcc5a57645b1561285f339b0068cf1ff96988664fecf45c5104c9a0b",
+          "after": "f7c0cc025eb698191361e8462dcdba1074a1d372ea3e6ed7bc9f76e9fe432c4f"
+        },
+        {
+          "path": "policyHash",
+          "before": "6fe479b549e107188d865d4675bfdf4de4c0d8aa6aabec02a01a6d00af165b5b",
+          "after": "dd8904fc59b5abf16387f41ad15dd7b7727658797f880378ad63e91217fcfe81"
+        }
+      ],
+      "final_action": "BUY",
+      "final_confidence": 79.65032625246103,
+      "saved_entry": {
+        "action": "BUY",
+        "direction": "long",
+        "entryPrice": 111.66354499254577,
+        "confidence": 79.65032625246103,
+        "sizeUsd": 1674.9531748881866,
+        "entryOrderQuantity": 15,
+        "entryOrderQuantityUnit": "shares",
+        "currentStop": 110.23505772435144,
+        "initialStop": 110.23505772435144
+      },
+      "saved_exit_contract_sha256": "cffdd2be879b74adffb3b3b6fd740b5a122cd6cfa983e199c483f9051817b36e"
+    },
+    {
+      "variant": "mirror",
+      "baseline_sha256": "a0838cf3f787ec3444de44f242be61af33726e01d8ab473945494bd5f0ee3383",
+      "after_sha256": "0f5f113df55fd6d993f751f9762eba64f81c7559421e1f1bec768e3272d57673",
+      "all_evaluations_exact": true,
+      "bar_position_sequence_exact": true,
+      "processed_bars": 60,
+      "evaluations": 46,
+      "execution_count": 1,
+      "saved_positions": 1,
+      "remaining_tpo_settings_exact": true,
+      "remaining_tpo_descriptors_exact": true,
+      "full_receipt_differences": 59,
+      "unaccounted_differences": [],
+      "loaded_source_count": 69,
+      "loaded_source_changes": [
+        {
+          "path": "core/OgzTpoIntegration.js",
+          "before": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+          "after": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "before": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+          "after": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+        }
+      ],
+      "frozen_exit_policy_provenance_differences": [
+        {
+          "path": "configuration.fingerprint",
+          "before": "57c734e6db447c6c4cf0d59707680fbb6f4aed42caa6d459bc190e4ce6b81f67",
+          "after": "542a6d56328fc2ea5bcb3a0d43b545d3c8e765ea420de52a7c441bf4afdffdfd"
+        },
+        {
+          "path": "configuration.settingsHash",
+          "before": "bae769c6dcc5a57645b1561285f339b0068cf1ff96988664fecf45c5104c9a0b",
+          "after": "f7c0cc025eb698191361e8462dcdba1074a1d372ea3e6ed7bc9f76e9fe432c4f"
+        },
+        {
+          "path": "policyHash",
+          "before": "018723a44d64af31370050a3a2c405726a2e801bbda7f110f3a14c7dd1db6218",
+          "after": "d0daaba4dc602e1088c22d9aa3f5846ea4d4b3270a3ed90ed01b1db2b388e7e6"
+        }
+      ],
+      "final_action": "SELL",
+      "final_confidence": 79.650326252459,
+      "saved_entry": {
+        "action": "SELL_SHORT",
+        "direction": "short",
+        "entryPrice": 128.32806274857623,
+        "confidence": 79.650326252459,
+        "sizeUsd": 1668.264815731491,
+        "entryOrderQuantity": 13,
+        "entryOrderQuantityUnit": "shares",
+        "currentStop": 129.75512224338905,
+        "initialStop": 129.75512224338905
+      },
+      "saved_exit_contract_sha256": "ef09fced1b50a6588ebdf88ec69a5313c31b67969a303f5478ae738ebf62e383"
+    },
+    {
+      "variant": "tpo-strength",
+      "baseline_sha256": "6c7fc801ed0b52c90de4ff10f63ae8bb41e979fd1e75437761fbd597263062b5",
+      "after_sha256": "9043ac557993a18c6d03f840a389580a2d30490917edc44f7a851c12161fa4b1",
+      "all_evaluations_exact": true,
+      "bar_position_sequence_exact": true,
+      "processed_bars": 240,
+      "evaluations": 226,
+      "execution_count": 0,
+      "saved_positions": 0,
+      "remaining_tpo_settings_exact": true,
+      "remaining_tpo_descriptors_exact": true,
+      "full_receipt_differences": 14,
+      "unaccounted_differences": [],
+      "loaded_source_count": 68,
+      "loaded_source_changes": [
+        {
+          "path": "core/OgzTpoIntegration.js",
+          "before": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+          "after": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "before": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+          "after": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+        }
+      ],
+      "frozen_exit_policy_provenance_differences": [],
+      "final_action": "HOLD",
+      "final_confidence": 0
+    },
+    {
+      "variant": "disabled",
+      "baseline_sha256": "e01e42a2cb4c833df948574abf75b432ae8d3213752e49ab81be6beaaac7bb7e",
+      "after_sha256": "a6a580ac937233edcbea34dc499142fbf99d326a715dd7d4cb3c2f969b9aa042",
+      "all_evaluations_exact": true,
+      "bar_position_sequence_exact": true,
+      "processed_bars": 240,
+      "evaluations": 226,
+      "execution_count": 0,
+      "saved_positions": 0,
+      "remaining_tpo_settings_exact": true,
+      "remaining_tpo_descriptors_exact": true,
+      "full_receipt_differences": 14,
+      "unaccounted_differences": [],
+      "loaded_source_count": 68,
+      "loaded_source_changes": [
+        {
+          "path": "core/OgzTpoIntegration.js",
+          "before": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+          "after": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "before": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+          "after": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+        }
+      ],
+      "frozen_exit_policy_provenance_differences": [],
+      "final_action": "HOLD",
+      "final_confidence": 0
+    }
+  ],
+  "settings_owner": {
+    "baseline_descriptor_count": 35,
+    "candidate_descriptor_count": 30,
+    "all_retained_descriptors_values_sources_editability_exact": true,
+    "retired_saves_rejected_without_write_or_revision": 5,
+    "active_save_consumed_values": [
+      1,
+      10
+    ],
+    "fresh_reload_exact": true,
+    "orphan_method_absent": true
+  },
+  "limits": [
+    "Synthetic candles, disposable state, actual production methods and paper order execution only.",
+    "Fixture stops after first position; no completed exit is forced.",
+    "Exit-contract construction, dynamic levels, saved custody and reload are compared; final exit execution is not claimed.",
+    "No provider, production configuration Save, PM2 restart, public endpoint or actual browser check in this subagent lane.",
+    "Changed configuration/policy fingerprints and nondeterministic identifiers are explicitly retained in full-receipt-differences.json."
+  ]
+}

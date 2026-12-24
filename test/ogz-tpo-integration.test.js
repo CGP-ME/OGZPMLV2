@@ -24,7 +24,6 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
   test('constructor consumes explicit OGZTPO config values without hidden defaults', () => {
     const strategy = new OgzTpoIntegration(() => cloneOgzTpoConfig({
       mode: 'aggressive',
-      voteWeight: 0.42,
       lastSignalTtlBars: 2,
       strengthConfidenceMultiplier: 8,
       dynamicLevelMultipliers: {
@@ -35,7 +34,6 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
     }));
 
     expect(strategy.config.mode).toBe('aggressive');
-    expect(strategy.config.voteWeight).toBe(0.42);
     expect(strategy.config.lastSignalTtlBars).toBe(2);
     expect(strategy.config.strengthConfidenceMultiplier).toBe(8);
     expect(strategy._dynamicLevelMultiplier()).toBe(1.25);
@@ -139,7 +137,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
     }));
   });
 
-  test('stale lastSignal past configured TTL contributes no votes', () => {
+  test('stale lastSignal past configured TTL expires', () => {
     const strategy = new OgzTpoIntegration(() => cloneOgzTpoConfig({
       lastSignalTtlBars: 0,
     }));
@@ -153,11 +151,11 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
     strategy.lastSignalBarIndex = 1;
     strategy.candleHistory.closes = [100];
 
-    expect(strategy.getVotes()).toHaveLength(2);
+    expect(strategy._expireLastSignal()).not.toBeNull();
 
     strategy.barCounter = 2;
     strategy.candleHistory.closes = [100, 101];
-    expect(strategy.getVotes()).toEqual([]);
+    expect(strategy._expireLastSignal()).toBeNull();
     expect(strategy.lastSignal).toBeNull();
     expect(strategy.lastSignalBarIndex).toBeNull();
   });
@@ -177,11 +175,11 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
     strategy.lastSignalBarIndex = 10;
     strategy.candleHistory.closes = [100];
 
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
 
     strategy.barCounter = 11;
     strategy.candleHistory.closes = [101];
-    expect(strategy.getVotes()).toEqual([]);
+    expect(strategy._expireLastSignal()).toBeNull();
     expect(strategy.lastSignal).toBeNull();
     expect(strategy.lastSignalBarIndex).toBeNull();
   });
@@ -214,7 +212,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
 
     expect(strategy.barCounter).toBe(10);
     expect(strategy.candleHistory.closes).toEqual([101]);
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
     expect(strategy.lastSignal).not.toBeNull();
     expect(strategy.lastSignalBarIndex).toBe(10);
   });
@@ -247,7 +245,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
 
     expect(strategy.barCounter).toBe(3);
     expect(strategy.candleHistory.closes).toEqual([99]);
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
     expect(strategy.lastSignal).not.toBeNull();
     expect(strategy.lastSignalBarIndex).toBe(3);
   });
@@ -279,7 +277,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
 
     expect(strategy.barCounter).toBe(7);
     expect(strategy.candleHistory.closes).toEqual([102]);
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
     expect(strategy.lastSignal).not.toBeNull();
     expect(strategy.lastSignalBarIndex).toBe(7);
   });
@@ -313,7 +311,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
 
     expect(strategy.barCounter).toBe(12);
     expect(strategy.candleHistory.closes).toEqual([103]);
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
     expect(strategy.lastSignal).not.toBeNull();
     expect(strategy.lastSignalBarIndex).toBe(12);
   });
@@ -346,7 +344,7 @@ describe('OgzTpoIntegration restored filters and config ownership', () => {
 
     expect(strategy.barCounter).toBe(15);
     expect(strategy.candleHistory.closes).toEqual([96]);
-    expect(strategy.getVotes()).toHaveLength(1);
+    expect(strategy._expireLastSignal()).not.toBeNull();
     expect(strategy.lastSignal).not.toBeNull();
     expect(strategy.lastSignalBarIndex).toBe(15);
   });

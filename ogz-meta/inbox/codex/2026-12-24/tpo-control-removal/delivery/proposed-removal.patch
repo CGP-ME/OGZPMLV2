@@ -1,0 +1,292 @@
+--- a/core/OgzTpoIntegration.js
++++ b/core/OgzTpoIntegration.js
+@@ -7,7 +7,7 @@
+  *
+  * ARCHITECTURAL ROLE:
+  * - Wraps the pure-function ogzTwoPoleOscillator for stateful use
+- * - Provides voting system integration for ensemble decisions
++ * - Provides signals for the registered OGZTPO strategy
+  * - Manages dual-TPO A/B testing (new vs existing)
+  * - Calculates dynamic SL/TP using ATR
+  * - Ready for Empire V2 migration (modular, feature-flagged)
+@@ -106,7 +106,6 @@
+         normalized[mode] = {
+             minStrength: requireFiniteNumber(cfg.minStrength, `${modePath}.minStrength`, { minInclusive: 0 }),
+             zoneRequired: requireBoolean(cfg.zoneRequired, `${modePath}.zoneRequired`),
+-            voteMultiplier: requireFiniteNumber(cfg.voteMultiplier, `${modePath}.voteMultiplier`, { minExclusive: 0 }),
+         };
+     }
+     return normalized;
+@@ -136,7 +135,6 @@
+         mode,
+         dynamicSL: requireBoolean(source.dynamicSL, 'strategies.OGZTPO.dynamicSL'),
+         confluence: requireBoolean(source.confluence, 'strategies.OGZTPO.confluence'),
+-        voteWeight: requireFiniteNumber(source.voteWeight, 'strategies.OGZTPO.voteWeight', { minInclusive: 0 }),
+         adaptive: requireBoolean(source.adaptive, 'strategies.OGZTPO.adaptive'),
+         tpoLength: requireFiniteNumber(source.tpoLength, 'strategies.OGZTPO.tpoLength', { minExclusive: 0 }),
+         normLength: requireFiniteNumber(source.normLength, 'strategies.OGZTPO.normLength', { minExclusive: 0 }),
+@@ -144,7 +142,6 @@
+         lagBars: requireFiniteNumber(source.lagBars, 'strategies.OGZTPO.lagBars', { minInclusive: 1 }),
+         maxHistory: requireFiniteNumber(source.maxHistory, 'strategies.OGZTPO.maxHistory', { minExclusive: 0 }),
+         lastSignalTtlBars: requireInteger(source.lastSignalTtlBars, 'strategies.OGZTPO.lastSignalTtlBars', { minInclusive: 0 }),
+-        confluenceBonusStrength: requireFiniteNumber(source.confluenceBonusStrength, 'strategies.OGZTPO.confluenceBonusStrength', { minInclusive: 0 }),
+         strengthConfidenceMultiplier: requireFiniteNumber(source.strengthConfidenceMultiplier, 'strategies.OGZTPO.strengthConfidenceMultiplier', { minExclusive: 0 }),
+         modes: normalizeModeSettings(source.modes),
+         dynamicLevelMultipliers: normalizeDynamicLevelMultipliers(source.dynamicLevelMultipliers),
+@@ -193,7 +190,6 @@
+         console.log(`   Mode: ${this.config.mode}`);
+         console.log(`   Dynamic SL: ${this.config.dynamicSL ? 'YES' : 'NO'}`);
+         console.log(`   Confluence: ${this.config.confluence ? 'ENABLED' : 'DISABLED'}`);
+-        console.log(`   Vote Weight: ${this.config.voteWeight}`);
+     }
+     
+     /**
+@@ -224,7 +220,7 @@
+     /**
+      * Update with new candle data
+      * @param {Object} candle - OHLC candle {o, h, l, c, t}
+-     * @returns {Object} Update result with signals and votes
++     * @returns {Object} Update result with signal and oscillator state
+      */
+     update(candle, entriesEnabled) {
+         this.config = normalizeConfig(this.configProvider());
+@@ -429,49 +425,6 @@
+         this.lastSignal = null;
+         this.lastSignalBarIndex = null;
+         return null;
+-    }
+-    
+-    /**
+-     * Get votes for the ensemble voting system
+-     * Compatible with OptimizedIndicators.getAllVotes()
+-     * @returns {Array} Array of vote objects
+-     */
+-    getVotes() {
+-        this.config = normalizeConfig(this.configProvider());
+-        const activeSignal = this._expireLastSignal();
+-        if (!activeSignal || !this.entriesEnabled) {
+-            return [];
+-        }
+-        
+-        const votes = [];
+-        const modeSettings = this.config.modes[this.config.mode] || this.config.modes.standard;
+-        const weight = this.config.voteWeight * modeSettings.voteMultiplier;
+-        
+-        // Main signal vote
+-        if (activeSignal.action === 'BUY') {
+-            votes.push({
+-                tag: `TPO:${activeSignal.zone}`,
+-                vote: 1,
+-                strength: weight * (activeSignal.highProbability ? 1.5 : 1.0)
+-            });
+-        } else if (activeSignal.action === 'SELL') {
+-            votes.push({
+-                tag: `TPO:${activeSignal.zone}`,
+-                vote: -1,
+-                strength: weight * (activeSignal.highProbability ? 1.5 : 1.0)
+-            });
+-        }
+-        
+-        // Confluence bonus vote
+-        if (activeSignal.confluenceConfirmed) {
+-            votes.push({
+-                tag: 'TPO:confluence',
+-                vote: activeSignal.action === 'BUY' ? 1 : -1,
+-                strength: this.config.confluenceBonusStrength
+-            });
+-        }
+-        
+-        return votes;
+     }
+     
+     /**
+@@ -563,7 +516,6 @@
+             mode: this.config.mode,
+             dynamicSL: this.config.dynamicSL,
+             confluence: this.config.confluence,
+-            voteWeight: this.config.voteWeight,
+             strengthConfidenceMultiplier: this.config.strengthConfidenceMultiplier,
+             lastSignalTtlBars: this.config.lastSignalTtlBars,
+             parameters: {
+--- a/foundation/ConfigLoader.js
++++ b/foundation/ConfigLoader.js
+@@ -3750,21 +3750,18 @@
+     ['dynamicSL', 'OGZTPO dynamic levels'], ['confluence', 'OGZTPO confluence requirement'],
+   ].map(([key, label]) => [`strategies.OGZTPO.${key}`, { type: 'boolean', unit: 'boolean', label, effect: 'next_OGZTPO_signal_evaluation' }])),
+   ...Object.fromEntries([
+-    ['voteWeight', 'OGZTPO vote weight', 'weight', 0, false, 'next_OGZTPO_vote_evaluation'],
+     ['tpoLength', 'OGZTPO oscillator length', 'candles', 0, true, 'next_OGZTPO_update_and_calculation'],
+     ['normLength', 'OGZTPO normalization length', 'candles', 0, true, 'next_OGZTPO_update_and_calculation', true],
+     ['volLength', 'OGZTPO volatility length', 'candles', 0, true, 'next_OGZTPO_update_and_calculation', true],
+     ['lagBars', 'OGZTPO lag bars', 'candles', 1, false, 'next_OGZTPO_update_and_calculation', true],
+     ['maxHistory', 'OGZTPO retained history', 'candles', 0, true, 'next_OGZTPO_update_history_bound', true],
+     ['lastSignalTtlBars', 'OGZTPO signal TTL', 'candles', 0, false, 'next_OGZTPO_signal_freshness_evaluation', true],
+-    ['confluenceBonusStrength', 'OGZTPO confluence vote strength', 'strength_points', 0, false, 'next_OGZTPO_vote_evaluation'],
+     ['strengthConfidenceMultiplier', 'OGZTPO signal confidence multiplier', 'multiplier', 0, true, 'next_OGZTPO_entry_evaluation'],
+   ].map(([key, label, unit, min, exclusiveMin, effect, integer]) => [`strategies.OGZTPO.${key}`, { type: 'number', unit, min, max: Number.MAX_VALUE, exclusiveMin, ...(integer ? { integer: true } : {}), label, effect }])),
+   ...Object.fromEntries(['conservative', 'standard', 'aggressive'].flatMap((mode) => [
+     [`strategies.OGZTPO.dynamicLevelMultipliers.${mode}`, { type: 'number', unit: 'multiplier', min: 0, max: Number.MAX_VALUE, exclusiveMin: true, label: `OGZTPO ${mode} dynamic-level multiplier`, effect: 'next_OGZTPO_signal_evaluation' }],
+     [`strategies.OGZTPO.modes.${mode}.minStrength`, { type: 'number', unit: 'fraction', min: 0, max: Number.MAX_VALUE, label: `OGZTPO ${mode} minimum strength`, effect: 'next_OGZTPO_signal_evaluation' }],
+     [`strategies.OGZTPO.modes.${mode}.zoneRequired`, { type: 'boolean', unit: 'boolean', label: `OGZTPO ${mode} zone requirement`, effect: 'next_OGZTPO_signal_evaluation' }],
+-    [`strategies.OGZTPO.modes.${mode}.voteMultiplier`, { type: 'number', unit: 'multiplier', min: 0, max: Number.MAX_VALUE, exclusiveMin: true, label: `OGZTPO ${mode} vote multiplier`, effect: 'next_OGZTPO_vote_evaluation' }],
+   ])),
+   'strategies.NoWickImbalance.confluenceBoost.enabled': {
+     type: 'boolean', unit: 'boolean',
+--- a/config/settings.json
++++ b/config/settings.json
+@@ -3653,7 +3653,6 @@
+       "mode": "standard",
+       "dynamicSL": true,
+       "confluence": false,
+-      "voteWeight": 0.25,
+       "adaptive": false,
+       "tpoLength": 20,
+       "normLength": 25,
+@@ -3661,7 +3660,6 @@
+       "lagBars": 4,
+       "maxHistory": 200,
+       "lastSignalTtlBars": 0,
+-      "confluenceBonusStrength": 0.1,
+       "strengthConfidenceMultiplier": 10,
+       "dynamicLevelMultipliers": {
+         "conservative": 2,
+@@ -3671,18 +3669,15 @@
+       "modes": {
+         "conservative": {
+           "minStrength": 0.03,
+-          "zoneRequired": true,
+-          "voteMultiplier": 0.8
++          "zoneRequired": true
+         },
+         "standard": {
+           "minStrength": 0.02,
+-          "zoneRequired": false,
+-          "voteMultiplier": 1
++          "zoneRequired": false
+         },
+         "aggressive": {
+           "minStrength": 0.01,
+-          "zoneRequired": false,
+-          "voteMultiplier": 1.2
++          "zoneRequired": false
+         }
+       },
+       "confluenceBoost": {
+--- a/test/ogz-tpo-integration.test.js
++++ b/test/ogz-tpo-integration.test.js
+@@ -24,7 +24,6 @@
+   test('constructor consumes explicit OGZTPO config values without hidden defaults', () => {
+     const strategy = new OgzTpoIntegration(() => cloneOgzTpoConfig({
+       mode: 'aggressive',
+-      voteWeight: 0.42,
+       lastSignalTtlBars: 2,
+       strengthConfidenceMultiplier: 8,
+       dynamicLevelMultipliers: {
+@@ -35,7 +34,6 @@
+     }));
+ 
+     expect(strategy.config.mode).toBe('aggressive');
+-    expect(strategy.config.voteWeight).toBe(0.42);
+     expect(strategy.config.lastSignalTtlBars).toBe(2);
+     expect(strategy.config.strengthConfidenceMultiplier).toBe(8);
+     expect(strategy._dynamicLevelMultiplier()).toBe(1.25);
+@@ -139,7 +137,7 @@
+     }));
+   });
+ 
+-  test('stale lastSignal past configured TTL contributes no votes', () => {
++  test('stale lastSignal past configured TTL expires', () => {
+     const strategy = new OgzTpoIntegration(() => cloneOgzTpoConfig({
+       lastSignalTtlBars: 0,
+     }));
+@@ -153,11 +151,11 @@
+     strategy.lastSignalBarIndex = 1;
+     strategy.candleHistory.closes = [100];
+ 
+-    expect(strategy.getVotes()).toHaveLength(2);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+ 
+     strategy.barCounter = 2;
+     strategy.candleHistory.closes = [100, 101];
+-    expect(strategy.getVotes()).toEqual([]);
++    expect(strategy._expireLastSignal()).toBeNull();
+     expect(strategy.lastSignal).toBeNull();
+     expect(strategy.lastSignalBarIndex).toBeNull();
+   });
+@@ -177,11 +175,11 @@
+     strategy.lastSignalBarIndex = 10;
+     strategy.candleHistory.closes = [100];
+ 
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+ 
+     strategy.barCounter = 11;
+     strategy.candleHistory.closes = [101];
+-    expect(strategy.getVotes()).toEqual([]);
++    expect(strategy._expireLastSignal()).toBeNull();
+     expect(strategy.lastSignal).toBeNull();
+     expect(strategy.lastSignalBarIndex).toBeNull();
+   });
+@@ -214,7 +212,7 @@
+ 
+     expect(strategy.barCounter).toBe(10);
+     expect(strategy.candleHistory.closes).toEqual([101]);
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+     expect(strategy.lastSignal).not.toBeNull();
+     expect(strategy.lastSignalBarIndex).toBe(10);
+   });
+@@ -247,7 +245,7 @@
+ 
+     expect(strategy.barCounter).toBe(3);
+     expect(strategy.candleHistory.closes).toEqual([99]);
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+     expect(strategy.lastSignal).not.toBeNull();
+     expect(strategy.lastSignalBarIndex).toBe(3);
+   });
+@@ -279,7 +277,7 @@
+ 
+     expect(strategy.barCounter).toBe(7);
+     expect(strategy.candleHistory.closes).toEqual([102]);
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+     expect(strategy.lastSignal).not.toBeNull();
+     expect(strategy.lastSignalBarIndex).toBe(7);
+   });
+@@ -313,7 +311,7 @@
+ 
+     expect(strategy.barCounter).toBe(12);
+     expect(strategy.candleHistory.closes).toEqual([103]);
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+     expect(strategy.lastSignal).not.toBeNull();
+     expect(strategy.lastSignalBarIndex).toBe(12);
+   });
+@@ -346,7 +344,7 @@
+ 
+     expect(strategy.barCounter).toBe(15);
+     expect(strategy.candleHistory.closes).toEqual([96]);
+-    expect(strategy.getVotes()).toHaveLength(1);
++    expect(strategy._expireLastSignal()).not.toBeNull();
+     expect(strategy.lastSignal).not.toBeNull();
+     expect(strategy.lastSignalBarIndex).toBe(15);
+   });
+--- a/test/strategy-orchestrator-pipeline-toggles.test.js
++++ b/test/strategy-orchestrator-pipeline-toggles.test.js
+@@ -176,7 +176,6 @@
+           mode: tpoConfig.mode,
+           dynamicSL: tpoConfig.dynamicSL,
+           confluence: tpoConfig.confluence,
+-          voteWeight: tpoConfig.voteWeight,
+           adaptive: tpoConfig.adaptive,
+           tpoLength: tpoConfig.tpoLength,
+           normLength: tpoConfig.normLength,
+@@ -184,7 +183,6 @@
+           lagBars: tpoConfig.lagBars,
+           maxHistory: tpoConfig.maxHistory,
+           lastSignalTtlBars: tpoConfig.lastSignalTtlBars,
+-          confluenceBonusStrength: tpoConfig.confluenceBonusStrength,
+           strengthConfidenceMultiplier: tpoConfig.strengthConfidenceMultiplier,
+           dynamicLevelMultipliers: tpoConfig.dynamicLevelMultipliers,
+           modes: tpoConfig.modes,

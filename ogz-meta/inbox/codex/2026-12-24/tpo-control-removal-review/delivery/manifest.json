@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-24",
+  "owner": "Independent Astra reviewer",
+  "candidateTree": "0c91ef522887d9ee132e1401059682c1732ba2aa",
+  "base": "bb1c5dbd8cbbe0ed23d51f3d85ab978f831c22d4",
+  "independentBaseline": "3b8abbf067172ac09c8b8cd2ebdc4b008025d035",
+  "archive": {
+    "path": "evidence.tar.gz",
+    "bytes": 469038,
+    "sha256": "34ac1ffd3e6eade1f9d99cd71239ba33b5db55d3fb388679c8c717c6c02247ad",
+    "memberCount": 22,
+    "uncompressedMemberBytes": 2829740,
+    "allMembersByteVerifiedAgainstOriginals": true,
+    "allOriginalsRecheckedUnchanged": true
+  },
+  "readableCopies": [
+    {
+      "path": "VERDICT.md",
+      "bytes": 7201,
+      "sha256": "468f575c74162abb3d5fb72b39319473b0dabd8ec1e86b71ebdd962968d6b388"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2936,
+      "sha256": "832d5deda4840bf45eb3ba6c0875d1300b234d524a2be426ffd14380d33b5720"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 2639,
+      "sha256": "21eb55331b23cd73f38842cec87aa5fce874c5f48de37ce91a6737cde8b1b252"
+    }
+  ],
+  "members": [
+    {
+      "path": "BASELINE.md",
+      "member": "tpo-control-removal-review/BASELINE.md",
+      "bytes": 3960,
+      "sha256": "5cb0aad0010511d03a1e42fde2035e5ecd4e4f4610232f29324c4d5152242239"
+    },
+    {
+      "path": "README.md",
+      "member": "tpo-control-removal-review/README.md",
+      "bytes": 6857,
+      "sha256": "2ca9fd18aec243eaff8f4a0fd9027847d9617a8784f3fdb0dcf1a44de616b5e9"
+    },
+    {
+      "path": "alignment-refresh.json",
+      "member": "tpo-control-removal-review/alignment-refresh.json",
+      "bytes": 3376,
+      "sha256": "33d4d4902d91cb8ed7a36127d9e9bed71e0e76f5d02de5265b9bcc202f564761"
+    },
+    {
+      "path": "baseline-attempt-01.json",
+      "member": "tpo-control-removal-review/baseline-attempt-01.json",
+      "bytes": 41714,
+      "sha256": "e3800e11264feacf44690ffb4c61a605e75a303f45fb8e79e36db69d435195a2"
+    },
+    {
+      "path": "baseline-attempt-01.stderr",
+      "member": "tpo-control-removal-review/baseline-attempt-01.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "baseline-attempt-02.json",
+      "member": "tpo-control-removal-review/baseline-attempt-02.json",
+      "bytes": 138128,
+      "sha256": "bd06b78e7c41ecf5023705b8d929e1c84d339d413613cfbcacdb2c935711dc74"
+    },
+    {
+      "path": "baseline-attempt-02.stderr",
+      "member": "tpo-control-removal-review/baseline-attempt-02.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "baseline-caller-search.json",
+      "member": "tpo-control-removal-review/baseline-caller-search.json",
+      "bytes": 5087,
+      "sha256": "ddae4fbb64ce4c4a7159c9bb5e8d309be2294d1902d45c96eeb89a224d5a6b5e"
+    },
+    {
+      "path": "baseline-candidate-comparison.json",
+      "member": "tpo-control-removal-review/baseline-candidate-comparison.json",
+      "bytes": 27734,
+      "sha256": "2f51a747a7a7e327ba5faed39930fc613e6203ae39aea6fcc2b555ab35bb9df2"
+    },
+    {
+      "path": "baseline-receipt-manifest.json",
+      "member": "tpo-control-removal-review/baseline-receipt-manifest.json",
+      "bytes": 2394,
+      "sha256": "9acfae9d617091c430f0705c99b2e7abf4b9a5f4e088159b2c2521bf8e97fae7"
+    },
+    {
+      "path": "candidate-attempt-01.json",
+      "member": "tpo-control-removal-review/candidate-attempt-01.json",
+      "bytes": 157513,
+      "sha256": "adb72843051afe1df91cb83ad2516310e051ccc71a3c580bf54ab1b30550358b"
+    },
+    {
+      "path": "candidate-attempt-01.stderr",
+      "member": "tpo-control-removal-review/candidate-attempt-01.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "candidate-caller-search.json",
+      "member": "tpo-control-removal-review/candidate-caller-search.json",
+      "bytes": 5479,
+      "sha256": "25031f3b301589205bd26ed5fccf2f5f606d4045e0639cce08404b4d3c7e03e1"
+    },
+    {
+      "path": "execution-environment.json",
+      "member": "tpo-control-removal-review/execution-environment.json",
+      "bytes": 1749,
+      "sha256": "3153788680e62f80b2f6d42046b58950ca78be630b47648603f22187b6168a03"
+    },
+    {
+      "path": "fixtures/baseline-sources.json",
+      "member": "tpo-control-removal-review/fixtures/baseline-sources.json",
+      "bytes": 1187963,
+      "sha256": "9fcd93a257e04cfac3adb512ea6ccba0443de4b9d7ee6130aa4b95b9ba3e8b9c"
+    },
+    {
+      "path": "fixtures/candidate-sources.json",
+      "member": "tpo-control-removal-review/fixtures/candidate-sources.json",
+      "bytes": 1185440,
+      "sha256": "87dfb80e80ee4d4437f7ade603af45480e343d301d789883c6e40dbd704c5a8b"
+    },
+    {
+      "path": "fixtures/review-candidate.cjs",
+      "member": "tpo-control-removal-review/fixtures/review-candidate.cjs",
+      "bytes": 20670,
+      "sha256": "8e36b8fe1a144f886c2b57af1331e63039edea19f399f69c8912413e5e128233"
+    },
+    {
+      "path": "fixtures/review-controls-attempt-01.cjs",
+      "member": "tpo-control-removal-review/fixtures/review-controls-attempt-01.cjs",
+      "bytes": 14513,
+      "sha256": "18f14971b0ec30516297d1bf108c00895c49a026d8bf635bd3f4b13a353fe853"
+    },
+    {
+      "path": "fixtures/review-controls.cjs",
+      "member": "tpo-control-removal-review/fixtures/review-controls.cjs",
+      "bytes": 14920,
+      "sha256": "7db525b6fb93e616c2b984dae117f62adcfe656c8e24a384992c064b00755680"
+    },
+    {
+      "path": "reproduce.md",
+      "member": "tpo-control-removal-review/reproduce.md",
+      "bytes": 2936,
+      "sha256": "832d5deda4840bf45eb3ba6c0875d1300b234d524a2be426ffd14380d33b5720"
+    },
+    {
+      "path": "source-baseline.json",
+      "member": "tpo-control-removal-review/source-baseline.json",
+      "bytes": 3654,
+      "sha256": "7e5aeda76a0c38e72f3524b9620bb57984bd9c51f27df89ab5727811b2b11b61"
+    },
+    {
+      "path": "source-candidate.json",
+      "member": "tpo-control-removal-review/source-candidate.json",
+      "bytes": 5371,
+      "sha256": "72df3f710c74b33cde0c9d20db6dd15f35cd477636d6a0dd2f3a764f91cbd163"
+    }
+  ],
+  "sourceIdentities": [
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+      "lines": 535,
+      "baseSha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "lines": 354,
+      "baseSha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "lines": 361,
+      "baseSha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "lines": 104,
+      "baseSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "lines": 57,
+      "baseSha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+      "lines": 4941,
+      "baseSha256": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+      "lines": 4219,
+      "baseSha256": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+      "lines": 2935,
+      "baseSha256": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+      "lines": 3055,
+      "baseSha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "lines": 1731,
+      "baseSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/ogzTwoPoleOscillator.js",
+      "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "lines": 349,
+      "baseSha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "sha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+      "lines": 658,
+      "baseSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+      "lines": 2380,
+      "baseSha256": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05",
+      "lines": 4069,
+      "baseSha256": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05",
+      "matchesIndependentBaselineAtBase": true,
+      "matchedWorkingAtCapture": true
+    }
+  ],
+  "proof": "Source plus mandatory isolated behavior only; no runtime/browser/order/fill/profitability claim.",
+  "copyPolicy": "VERDICT.md changes only relative supporting-link targets from archived README.md. REPRODUCE.md is byte-identical to archived reproduce.md. Raw originals remain unchanged."
+}

@@ -1,0 +1,28 @@
+{
+  "classification": "Both non-TPO failures reproduced identically on pre-removal a70a04a0 and candidate; no repair attempted.",
+  "failure_blocks_exact": true,
+  "failure_blocks": [
+    "\u25cf StrategyOrchestrator pipeline toggles \u203a CandlePattern fails loudly if its pipeline toggle is missing\n\n    expect(received).toThrow(expected)\n\n    Expected pattern: /CandlePattern pipeline toggle must be boolean/\n\n    Received function did not throw\n\n      107 |       const { StrategyOrchestrator } = require('../core/StrategyOrchestrator');\n      108 |       expect(() => new StrategyOrchestrator({ minConfluenceCount: 1, mtfBaseTimeframe: '15m' }))\n    > 109 |         .toThrow(/CandlePattern pipeline toggle must be boolean/);\n          |          ^\n      110 |     } finally {\n      111 |       process.env = originalEnv;\n      112 |     }\n\n      at Object.toThrow (test/strategy-orchestrator-pipeline-toggles.test.js:109:10)",
+    "\u25cf StrategyOrchestrator pipeline toggles \u203a default pipeline brings every entry strategy lane online while MarketRegime stays confluence-only\n\n    expect(received).toEqual(expected) // deep equality\n\n    - Expected  - 9\n    + Received  + 1\n\n    @@ -1,8 +1,6 @@\n    - ObjectContaining {\n    -   \"almostTouchPct\": 0.05,\n    -   \"confidence\": 0.7,\n    + Object {\n        \"confluenceBoost\": Object {\n          \"enabled\": false,\n          \"weight\": 0,\n        },\n        \"debug\": false,\n    @@ -19,12 +17,6 @@\n            \"1h\",\n            \"4h\",\n            \"1d\",\n          ],\n        },\n    -   \"entryMode\": \"rejection\",\n    -   \"entrySideWickMaxPct\": 5,\n    -   \"maxCandleAge\": 9,\n    -   \"minBodyPercent\": 0.3,\n    -   \"swingExtremeLookback\": 20,\n    -   \"swingLookback\": 20,\n      }\n\n      168 |       expect(orchestrator.strategies.map((s) => s.name)).toEqual(expectedStrategies);\n      169 |       expect(orchestrator.strategies.map((s) => s.name)).not.toContain('MultiTimeframe');\n    > 170 |       expect(orchestrator.noWickModule.cfg).toEqual(\n          |                                             ^\n      171 |         expect.objectContaining(ConfigLoader.get('strategies.NoWickImbalance'))\n      172 |       );\n      173 |       const tpoConfig = ConfigLoader.get('strategies.OGZTPO');\n\n      at Object.toEqual (test/strategy-orchestrator-pipeline-toggles.test.js:170:45)"
+  ],
+  "before": {
+    "log": "existing-focused-tests-before.log",
+    "command": "existing-focused-tests-before.command.json",
+    "tests_passed": 19,
+    "tests_failed": 2,
+    "ogztpo_integration_suite": "passed"
+  },
+  "candidate": {
+    "log": "existing-focused-tests-dotenv.log",
+    "command": "existing-focused-tests-dotenv.command.json",
+    "tests_passed": 19,
+    "tests_failed": 2,
+    "ogztpo_integration_suite": "passed"
+  },
+  "bootstrap_attempts_preserved": [
+    "existing-focused-tests.log",
+    "existing-focused-tests-synthetic.log"
+  ],
+  "bootstrap_cause": "Default ConfigLoader loadDotenv:true takes credentials from dotenvValues at foundation/ConfigLoader.js:2364. Synthetic process-env strings alone do not satisfy that owner. Corrected fixture writes only synthetic .env within disposable isolation; normal Jest globalSetup/setupFiles preserved.",
+  "limits": "Existing pipeline suite is not all green. No claim of unrelated CandlePattern or NoWick repair."
+}
