@@ -1,0 +1,8 @@
+{
+  "command": "node ogz-meta/inbox/codex/2026-12-24/measurement-learning-activation/fixtures/browser-observe.cjs",
+  "exitCode": 1,
+  "stage": "Chromium launch before any page request",
+  "error": "libatk-1.0.so.0: cannot open shared object file: No such file or directory",
+  "classification": "Browser helper omitted the existing isolated browser-library environment; no product observation occurred.",
+  "correction": "Run with the already installed per-browser LD_LIBRARY_PATH documented in stop3-customer-browser/README.md; no host installation or bot environment change."
+}

@@ -1,0 +1,69 @@
+{
+  "sourceCommit": "a70a04a0d64b329194188fa3397fa39e77c4dd8a",
+  "remoteCommitAtActivation": "a70a04a0d64b329194188fa3397fa39e77c4dd8a",
+  "observedAt": "2026-12-24T07:45:46.557403+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1434786,
+      "status": "online",
+      "startedAtMs": 1797994039050,
+      "restartCount": 2,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1735240,
+      "status": "online",
+      "startedAtMs": 1798093505469,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1434784,
+      "status": "online",
+      "startedAtMs": 1797994039002,
+      "restartCount": 2,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1771252,
+      "status": "online",
+      "startedAtMs": 1798098221640,
+      "restartCount": 10,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "botRestartedOnce": true,
+  "websocketSupervisorAndCheckoutNotRestarted": true,
+  "sourceFilesMatched": 679,
+  "canonicalConfigsAndCredentialsUnchanged": true,
+  "savedPositionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.006619647931353077,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2310,
+  "completedRecordCountAfter": 2310,
+  "actualBrowserNaturalRejectionObserved": true,
+  "pauseReason": null,
+  "symbolHaltCount": 3,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "privateBrowserEvidenceSha256": "e6399301f29c6bbea9400892b486e89a0605d4842d03b7b81fef7c8bd8d734c3",
+  "limits": "Actual public Chromium observes natural ATR-filter reasons after the controlled paper-bot restart. Zero-ATR and promoted-cap triggers remain isolated evidence; no forced production data, forced trade, real broker fill or whole-learning/Stop-3 acceptance."
+}

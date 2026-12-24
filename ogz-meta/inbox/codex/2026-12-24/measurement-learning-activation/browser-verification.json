@@ -1,0 +1,142 @@
+{
+  "startedAt": "2026-12-24T07:44:13.201Z",
+  "pageErrors": [],
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "a11a8ce496a9464d5bb41e0d116ece501b4481e1c503139faa0618a8cf990480",
+    "public/js/panels/live-report.js": "3bdf456a7ed33c8a9dd60feea40f5d9c2e3fe94226e4de43a20af10ca3b08293"
+  },
+  "browserVersion": "156.0.8078.4",
+  "pageStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "naturalSignalCount": 3,
+  "observations": [
+    {
+      "observedAt": "2026-12-24T07:45:00.936Z",
+      "connected": true,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "direction": "hold",
+      "rejected": [
+        {
+          "name": "TimeSeriesMomentum",
+          "rejectedBy": "exit_contract_confidence_gate",
+          "rejectReason": "confidence 50.9% below exit contract min 60.0%"
+        },
+        {
+          "name": "EMASMACrossover",
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.060% below 0.4%"
+        }
+      ],
+      "displayedSegments": [
+        {
+          "text": "TimeSeriesMomentum51% · REJECTED",
+          "title": "TimeSeriesMomentum · 51% BUY · REJECTED: exit_contract_confidence_gate: confidence 50.9% below exit contract min 60.0%"
+        },
+        {
+          "text": "EMASMACrossover90% · REJECTED",
+          "title": "EMASMACrossover · 90% BUY · REJECTED: atr_pre_entry_filter: ATR 0.060% below 0.4%"
+        }
+      ],
+      "rawFrameSha256": "e8abd0b33b056aa06a48ea17793a5ecbfe59c504855b47b98d7e865007727953"
+    },
+    {
+      "observedAt": "2026-12-24T07:45:01.044Z",
+      "connected": true,
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "direction": "hold",
+      "rejected": [
+        {
+          "name": "TimeSeriesMomentum",
+          "rejectedBy": "exit_contract_confidence_gate",
+          "rejectReason": "confidence 56.1% below exit contract min 60.0%"
+        },
+        {
+          "name": "MADynamicSR",
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.207% below 0.4%"
+        },
+        {
+          "name": "EMASMACrossover",
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.207% below 0.4%"
+        }
+      ],
+      "displayedSegments": [
+        {
+          "text": "TimeSeriesMomentum56% · REJECTED",
+          "title": "TimeSeriesMomentum · 56% BUY · REJECTED: exit_contract_confidence_gate: confidence 56.1% below exit contract min 60.0%"
+        },
+        {
+          "text": "MADynamicSR64% · REJECTED",
+          "title": "MADynamicSR · 64% BUY · REJECTED: atr_pre_entry_filter: ATR 0.207% below 0.4%"
+        },
+        {
+          "text": "EMASMACrossover90% · REJECTED",
+          "title": "EMASMACrossover · 90% BUY · REJECTED: atr_pre_entry_filter: ATR 0.207% below 0.4%"
+        }
+      ],
+      "rawFrameSha256": "96dd0c85422cdb253c01436a21281e5d4b09877edbd50784f05576ad12d099f2"
+    },
+    {
+      "observedAt": "2026-12-24T07:45:01.126Z",
+      "connected": true,
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "direction": "hold",
+      "rejected": [
+        {
+          "name": "TimeSeriesMomentum",
+          "rejectedBy": "exit_contract_confidence_gate",
+          "rejectReason": "confidence 55.5% below exit contract min 60.0%"
+        },
+        {
+          "name": "MADynamicSR",
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.339% below 0.4%"
+        },
+        {
+          "name": "EMASMACrossover",
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.339% below 0.4%"
+        }
+      ],
+      "displayedSegments": [
+        {
+          "text": "TimeSeriesMomentum55% · REJECTED",
+          "title": "TimeSeriesMomentum · 55% BUY · REJECTED: exit_contract_confidence_gate: confidence 55.5% below exit contract min 60.0%"
+        },
+        {
+          "text": "MADynamicSR56% · REJECTED",
+          "title": "MADynamicSR · 56% BUY · REJECTED: atr_pre_entry_filter: ATR 0.339% below 0.4%"
+        },
+        {
+          "text": "EMASMACrossover90% · REJECTED",
+          "title": "EMASMACrossover · 90% BUY · REJECTED: atr_pre_entry_filter: ATR 0.339% below 0.4%"
+        }
+      ],
+      "rawFrameSha256": "a4a7a6b040af0ed184356b1193c75a5f8642b2cae1014dadfa19b974f8c5850d"
+    }
+  ],
+  "heatbarVisible": true,
+  "visibleRejections": [
+    {
+      "text": "Strategy-A90% · REJECTED",
+      "title": "Strategy-A · 90% BUY · REJECTED: atr_pre_entry_filter: ATR 0.339% below 0.4%"
+    },
+    {
+      "text": "Strategy-G56% · REJECTED",
+      "title": "Strategy-G · 56% BUY · REJECTED: atr_pre_entry_filter: ATR 0.339% below 0.4%"
+    }
+  ],
+  "screenshotSha256": "cbcaa3fe9d8e9b80c0df3d13719ade8aea98ba19ed63d933978f270646481a74",
+  "latestBotReason": "Holding: 0.0% confidence (base 0.0%, TRAI observed 25.8%), 100.0% risk. Waiting for clearer setup. Market: RSI 66.6, up trend, 162.024 volatility.",
+  "configurationAndCredentialsUnchanged": true,
+  "completed": true,
+  "limits": "Natural ordinary ATR rejection and actual page rendering; no forced zero ATR, setting change, trade, real broker fill or visible capacity rejection.",
+  "finishedAt": "2026-12-24T07:45:02.760Z"
+}

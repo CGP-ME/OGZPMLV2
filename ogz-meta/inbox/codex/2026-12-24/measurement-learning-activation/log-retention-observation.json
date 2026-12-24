@@ -1,0 +1,30 @@
+{
+  "observations": [
+    {
+      "capturedAt": "2026-12-24T07:44:53.496288+00:00",
+      "process": "ogz-websocket",
+      "stream": "pm_out_log_path",
+      "sampledSizes": [
+        118533271,
+        118538769,
+        118530589
+      ],
+      "sameInode": true,
+      "source": "The earlier capture-runtime.py observed and capture-log-window.py exec output (exec session 32514, initial chunk 92b922); the private observed-offset file was subsequently refreshed. This receipt transcribes that retained tool result, not an untouched on-disk snapshot.",
+      "consequence": "Later same-inode regrowth cannot restore continuity from the original byte offset. Relay stdout is excluded from continuous-window assertions.",
+      "cause": "Shrink observed; this receipt does not independently identify its actor."
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_out_log_path",
+      "savedObservedSize": 132785097,
+      "laterCapturedSize": 132775306,
+      "priorActivationSize": 132668439,
+      "capturedBytes": 106867,
+      "sameInode": true,
+      "source": "Independent comparison of private/observed-log-offsets.json with final log-window.json and saved bounded byte count.",
+      "consequence": "Final bot stdout remains affirmative event evidence with its PID and exact hash, but is not a complete continuous window.",
+      "cause": "Shrink observed; actor not inferred."
+    }
+  ]
+}

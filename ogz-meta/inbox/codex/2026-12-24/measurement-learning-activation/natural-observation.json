@@ -1,0 +1,71 @@
+{
+  "source": "bounded new bot stdout after activation",
+  "sourceSha256": "bfc4c1aaf3118e3133a5815a5a6043417e97cbb39977031d25d7e1b175a34236",
+  "events": [
+    {
+      "line": 22,
+      "message": "[UnifiedPatternMemory] Loaded 10000 patterns from disk"
+    },
+    {
+      "line": 23,
+      "message": "[UnifiedPatternMemory] Initialized: 10000 patterns, mode=paper, persist=true"
+    },
+    {
+      "line": 205,
+      "message": "[UnifiedPatternMemory] Loaded 10000 patterns from disk"
+    },
+    {
+      "line": 407,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 408,
+      "message": "[PATTERN][OBSERVE] recorded=1 total=1"
+    },
+    {
+      "line": 418,
+      "message": "[ORCH] 0 candidates reached selection (2 rejected before selection; 0 strategy/service unavailable; 13 without a signal)"
+    },
+    {
+      "line": 476,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 479,
+      "message": "[ORCH] 0 candidates reached selection (2 rejected before selection; 0 strategy/service unavailable; 13 without a signal)"
+    },
+    {
+      "line": 509,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 519,
+      "message": "[ORCH] 0 candidates reached selection (3 rejected before selection; 0 strategy/service unavailable; 12 without a signal)"
+    },
+    {
+      "line": 549,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 559,
+      "message": "[ORCH] 0 candidates reached selection (3 rejected before selection; 0 strategy/service unavailable; 12 without a signal)"
+    },
+    {
+      "line": 638,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 640,
+      "message": "[ORCH] 0 candidates reached selection (2 rejected before selection; 0 strategy/service unavailable; 13 without a signal)"
+    },
+    {
+      "line": 694,
+      "message": "[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 10000"
+    },
+    {
+      "line": 696,
+      "message": "[ORCH] 0 candidates reached selection (2 rejected before selection; 0 strategy/service unavailable; 13 without a signal)"
+    }
+  ],
+  "limits": "Natural ordinary capacity pruning/observation/selection. No full-promoted-bank or rejected-write incident was forced or observed. Saved bank snapshot after restart may reflect shutdown persistence; these lines establish new-process behavior, not crash durability."
+}

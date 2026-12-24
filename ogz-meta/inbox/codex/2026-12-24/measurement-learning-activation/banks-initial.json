@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2026-12-24T07:19:48.537057+00:00",
+  "mode": "read_only_saved_metadata",
+  "banks": [
+    {
+      "bucket": "crypto",
+      "path": "data/unified-patterns.paper.crypto.json",
+      "sha256": "ddf18f2e2508125c23517fc041bac6d58524dc444171072dd86c29bb5c1f269d",
+      "bytes": 14968687,
+      "version": 2,
+      "patternCount": 10000,
+      "statusCounts": {
+        "learning": 10000
+      },
+      "lastPruneTime": 1798096533926,
+      "observations": 79638,
+      "outcomes": 697
+    },
+    {
+      "bucket": "stocks",
+      "path": "data/unified-patterns.paper.stocks.json",
+      "sha256": "fb899b0914aa35a3f48f0c87b753e89bd301b6fa750a813c83e49f4de686769c",
+      "bytes": 15520558,
+      "version": 2,
+      "patternCount": 10000,
+      "statusCounts": {
+        "learning": 10000
+      },
+      "lastPruneTime": 1798059441830,
+      "observations": 87723,
+      "outcomes": 1524
+    }
+  ],
+  "limits": "Saved metadata is not a dump of in-memory state or proof of a particular eviction."
+}
