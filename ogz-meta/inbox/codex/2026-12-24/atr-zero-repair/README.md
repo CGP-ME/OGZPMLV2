@@ -81,7 +81,7 @@ activation are pending at this writing. These synthetic checks do not establish
 a full runner/session, submitted order, broker fill, realized loss, naturally
 flat live market or actual customer-browser occurrence. The separate volume
 requirement now has an executed producer/recovery consequence in
-[its scope proposal](../measurement-closeout/volume-repair/SCOPE-PROPOSAL.md);
+[its scope proposal](../measurement-closeout/delivery/SCOPE-PROPOSAL.md);
 no volume production edit has been included in this ATR repair. The broader
 original requirements remain open; this document does not replace or silently
 narrow them. No host setting or provisional value changed.
