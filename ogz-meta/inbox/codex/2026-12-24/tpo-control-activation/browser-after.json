@@ -1,0 +1,539 @@
+{
+  "startedAt": "2026-12-24T08:03:58.349Z",
+  "label": "after",
+  "pageErrors": [],
+  "settingSaves": 0,
+  "injectedFrames": false,
+  "sourceReplacement": false,
+  "browserVersion": "156.0.8078.4",
+  "servedSettingsJsSha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "configuration": {
+    "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+    "role": "bot",
+    "settings": 31,
+    "internals": 18,
+    "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+    "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+  },
+  "profile": "paper",
+  "ownerIdSha256": "747dcc532688636d0ca4f2bc09b1b69e5474afe3185a933ea4ed95a0f2b7347e",
+  "frameSha256": "65d24f6dcae8bff255a4d5484749ff73e6478eb7c61d845634234ccc51f52696",
+  "fields": {
+    "strategies.OGZTPO.entryConfirmation.calibration": {
+      "type": "string",
+      "values": [
+        "provisional",
+        "operator_calibrated"
+      ],
+      "unit": "calibration status",
+      "label": "OGZTPO entry confirmation: calibration",
+      "effect": "next_strategy_entry_proposal",
+      "value": "provisional",
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.timeframes": {
+      "type": "array",
+      "itemType": "string",
+      "minItems": 0,
+      "maxItems": 7,
+      "unit": "broker-native frames",
+      "label": "OGZTPO entry confirmation: timeframes",
+      "effect": "next_strategy_entry_proposal",
+      "value": [
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.check": {
+      "type": "string",
+      "values": [
+        "trend_alignment",
+        "macd_alignment",
+        "rsi_extreme"
+      ],
+      "unit": "confirmation method",
+      "label": "OGZTPO entry confirmation: check",
+      "effect": "next_strategy_entry_proposal",
+      "value": "macd_alignment",
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.minimumConfirmations": {
+      "type": "number",
+      "integer": true,
+      "min": 0,
+      "max": 7,
+      "unit": "confirmed higher frames",
+      "label": "OGZTPO entry confirmation: minimumConfirmations",
+      "effect": "next_strategy_entry_proposal",
+      "value": 0,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.scoreBonusPerConfirmation": {
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "unit": "selection score points",
+      "label": "OGZTPO entry confirmation: scoreBonusPerConfirmation",
+      "effect": "next_strategy_entry_proposal",
+      "value": 0,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.baseSizeMultiplier": {
+      "type": "number",
+      "min": 0,
+      "exclusiveMin": true,
+      "max": 1125899906842623.9,
+      "unit": "multiplier",
+      "label": "OGZTPO entry confirmation: baseSizeMultiplier",
+      "effect": "next_strategy_entry_proposal",
+      "value": 1,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.sizeBonusPerConfirmation": {
+      "type": "number",
+      "min": 0,
+      "max": 1125899906842623.9,
+      "unit": "multiplier increment",
+      "label": "OGZTPO entry confirmation: sizeBonusPerConfirmation",
+      "effect": "next_strategy_entry_proposal",
+      "value": 0,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.rsiBuyMax": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "unit": "RSI",
+      "label": "OGZTPO entry confirmation: rsiBuyMax",
+      "effect": "next_strategy_entry_proposal",
+      "value": 40,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.entryConfirmation.rsiSellMin": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "unit": "RSI",
+      "label": "OGZTPO entry confirmation: rsiSellMin",
+      "effect": "next_strategy_entry_proposal",
+      "value": 60,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.confluenceBoost.enabled": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO MTF confluence contribution",
+      "effect": "next_entry_evaluation_ranking",
+      "value": false,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.confluenceBoost.weight": {
+      "type": "number",
+      "unit": "weight",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "label": "OGZTPO MTF confluence weight",
+      "effect": "next_entry_evaluation_ranking",
+      "value": 0,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.mode": {
+      "type": "string",
+      "unit": "mode",
+      "values": [
+        "conservative",
+        "standard",
+        "aggressive"
+      ],
+      "label": "OGZTPO operating mode",
+      "effect": "next_OGZTPO_update_and_signal_evaluation",
+      "value": "standard",
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.dynamicSL": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO dynamic levels",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": true,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.confluence": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO confluence requirement",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": false,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.tpoLength": {
+      "type": "number",
+      "unit": "candles",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "label": "OGZTPO oscillator length",
+      "effect": "next_OGZTPO_update_and_calculation",
+      "value": 20,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.normLength": {
+      "type": "number",
+      "unit": "candles",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "integer": true,
+      "label": "OGZTPO normalization length",
+      "effect": "next_OGZTPO_update_and_calculation",
+      "value": 25,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.volLength": {
+      "type": "number",
+      "unit": "candles",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "integer": true,
+      "label": "OGZTPO volatility length",
+      "effect": "next_OGZTPO_update_and_calculation",
+      "value": 20,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.lagBars": {
+      "type": "number",
+      "unit": "candles",
+      "min": 1,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": false,
+      "integer": true,
+      "label": "OGZTPO lag bars",
+      "effect": "next_OGZTPO_update_and_calculation",
+      "value": 4,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.maxHistory": {
+      "type": "number",
+      "unit": "candles",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "integer": true,
+      "label": "OGZTPO retained history",
+      "effect": "next_OGZTPO_update_history_bound",
+      "value": 200,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.lastSignalTtlBars": {
+      "type": "number",
+      "unit": "candles",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": false,
+      "integer": true,
+      "label": "OGZTPO signal TTL",
+      "effect": "next_OGZTPO_signal_freshness_evaluation",
+      "value": 0,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.strengthConfidenceMultiplier": {
+      "type": "number",
+      "unit": "multiplier",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "label": "OGZTPO signal confidence multiplier",
+      "effect": "next_OGZTPO_entry_evaluation",
+      "value": 10,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.dynamicLevelMultipliers.conservative": {
+      "type": "number",
+      "unit": "multiplier",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "label": "OGZTPO conservative dynamic-level multiplier",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 2,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.conservative.minStrength": {
+      "type": "number",
+      "unit": "fraction",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "label": "OGZTPO conservative minimum strength",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 0.03,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.conservative.zoneRequired": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO conservative zone requirement",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": true,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.dynamicLevelMultipliers.standard": {
+      "type": "number",
+      "unit": "multiplier",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "label": "OGZTPO standard dynamic-level multiplier",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 1.5,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.standard.minStrength": {
+      "type": "number",
+      "unit": "fraction",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "label": "OGZTPO standard minimum strength",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 0.02,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.standard.zoneRequired": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO standard zone requirement",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": false,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.dynamicLevelMultipliers.aggressive": {
+      "type": "number",
+      "unit": "multiplier",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "exclusiveMin": true,
+      "label": "OGZTPO aggressive dynamic-level multiplier",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 1,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.aggressive.minStrength": {
+      "type": "number",
+      "unit": "fraction",
+      "min": 0,
+      "max": 1.7976931348623157e+308,
+      "label": "OGZTPO aggressive minimum strength",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": 0.01,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    },
+    "strategies.OGZTPO.modes.aggressive.zoneRequired": {
+      "type": "boolean",
+      "unit": "boolean",
+      "label": "OGZTPO aggressive zone requirement",
+      "effect": "next_OGZTPO_signal_evaluation",
+      "value": false,
+      "source": "config:settings.json:strategies",
+      "editable": true
+    }
+  },
+  "renderedFields": [
+    {
+      "path": "strategies.OGZTPO.confluence",
+      "value": "false",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.confluenceBoost.enabled",
+      "value": "false",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.confluenceBoost.weight",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.dynamicLevelMultipliers.aggressive",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.dynamicLevelMultipliers.conservative",
+      "value": "2",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.dynamicLevelMultipliers.standard",
+      "value": "1.5",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.dynamicSL",
+      "value": "true",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.baseSizeMultiplier",
+      "value": "1",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.calibration",
+      "value": "provisional",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.check",
+      "value": "macd_alignment",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.minimumConfirmations",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.rsiBuyMax",
+      "value": "40",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.rsiSellMin",
+      "value": "60",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.scoreBonusPerConfirmation",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.sizeBonusPerConfirmation",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.entryConfirmation.timeframes",
+      "value": "1h,4h,1d",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.lagBars",
+      "value": "4",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.lastSignalTtlBars",
+      "value": "0",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.maxHistory",
+      "value": "200",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.mode",
+      "value": "standard",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.aggressive.minStrength",
+      "value": "0.01",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.aggressive.zoneRequired",
+      "value": "false",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.conservative.minStrength",
+      "value": "0.03",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.conservative.zoneRequired",
+      "value": "true",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.standard.minStrength",
+      "value": "0.02",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.modes.standard.zoneRequired",
+      "value": "false",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.normLength",
+      "value": "25",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.strengthConfidenceMultiplier",
+      "value": "10",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.tpoLength",
+      "value": "20",
+      "disabled": false
+    },
+    {
+      "path": "strategies.OGZTPO.volLength",
+      "value": "20",
+      "disabled": false
+    }
+  ],
+  "fieldCount": 30,
+  "retiredFields": [
+    "strategies.OGZTPO.voteWeight",
+    "strategies.OGZTPO.confluenceBonusStrength",
+    "strategies.OGZTPO.modes.conservative.voteMultiplier",
+    "strategies.OGZTPO.modes.standard.voteMultiplier",
+    "strategies.OGZTPO.modes.aggressive.voteMultiplier"
+  ],
+  "screenshotSha256": "daa8b1f219706a5d1ed8d1670c77cba42e87b28e5ea82ac51e79bb8f17e3d1a0",
+  "noFileOrSettingsMutation": true,
+  "connected": true,
+  "completed": true,
+  "limits": "Actual public settings view and values; no live parameter Save, oscillator trade or profitability claim. Real Save/decision effects are separately exercised in isolation.",
+  "finishedAt": "2026-12-24T08:04:16.864Z"
+}

@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-24T08:03:38.845736+00:00",
+  "completedAt": "2026-12-24T08:03:40.638851+00:00",
+  "sourceCommit": "df3b4e0bbd9234b84ad00dfc0170fc2e558710cc",
+  "remoteCommit": "df3b4e0bbd9234b84ad00dfc0170fc2e558710cc",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "core/OgzTpoIntegration.js": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+    "test/ogz-tpo-integration.test.js": "34c51410c47da647e60e4798bccfb8bd882c1089a80967ae08b772b682d0d7b2",
+    "test/strategy-orchestrator-pipeline-toggles.test.js": "1b29c8151ecc41113f9d5b248e129cf8584e8fa4592c96057dbe96884cb22f0e"
+  },
+  "stateBeforeSha256": "17a045b38030b999cb739b297943b517e4a119f493ede4b8afe326a985fa5763",
+  "sourceManifestSha256": "29ce22ea4125e26e71ff91b08f05f500b3a3c4f27efcc369174a0316cc6297eb",
+  "stdoutAndStderrSha256": "6c613e49e6dd5f4a0c1bffaf1432b55f8244ba52c822a4f05304c80f14e86366",
+  "purpose": "Load reviewed TPO cleanup and refresh shared canonical configuration snapshots; verify actual customer settings",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

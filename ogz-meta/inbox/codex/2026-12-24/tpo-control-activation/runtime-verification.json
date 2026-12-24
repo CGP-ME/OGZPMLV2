@@ -1,0 +1,79 @@
+{
+  "sourceCommit": "df3b4e0bbd9234b84ad00dfc0170fc2e558710cc",
+  "remoteCommitAtActivation": "df3b4e0bbd9234b84ad00dfc0170fc2e558710cc",
+  "observedAt": "2026-12-24T08:04:25.388485+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1781779,
+      "status": "online",
+      "startedAtMs": 1798099420584,
+      "restartCount": 11,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "allFourRestartedOnce": true,
+  "sourceFilesMatched": 679,
+  "canonicalInputsAndCredentialsPreservedDuringActivation": true,
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.006619647931353077,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2310,
+  "completedRecordCountAfter": 2310,
+  "actualCustomerControls": {
+    "before": 35,
+    "after": 30
+  },
+  "remainingControlValuesAndDescriptorsUnchanged": true,
+  "customerConfiguration": {
+    "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+    "role": "bot",
+    "settings": 31,
+    "internals": 18,
+    "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+    "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+  },
+  "pauseReason": null,
+  "symbolHaltCount": 3,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "limits": "Actual canonical-process activation and public settings response/rendering. No live Save, forced TPO event, natural TPO fill, completed exit or calibration claim. Isolated execution separately proves retained controls reach the real strategy."
+}
