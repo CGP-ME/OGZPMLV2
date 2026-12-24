@@ -1,0 +1,20 @@
+{
+  "fixtureSha256": "95a2766af36f6d1bfed26d582b221a3642a91ce129de25d769878349437ea9b3",
+  "versions": [
+    "baseline",
+    "rejected",
+    "candidate"
+  ],
+  "exitCodes": [
+    2,
+    2,
+    2
+  ],
+  "logs": [
+    "consumers-baseline.log",
+    "consumers-rejected.log",
+    "consumers-candidate.log"
+  ],
+  "classification": "Fixture setup error in final TRAI sibling contrast: attempted assignment to getter-only patternMemory. Prior output is retained, but incomplete runs are not counted as completed consumer verification.",
+  "correction": "Use the actual TRAICore singleton getter and its real record method without running provider initialization."
+}

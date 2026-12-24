@@ -1,0 +1,240 @@
+{
+  "completedAt": "2026-12-24T07:37:37.276393+00:00",
+  "role": "Author consumer follow-up; separate independent review still required.",
+  "base": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "candidateTree": "5eed7b2f19e054bdd637e0e5ccf6eb11b84eef75",
+  "candidateSha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+  "runs": [
+    {
+      "version": "baseline",
+      "lane": "rank-family",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/rank-family.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs baseline rank-family > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-baseline.log 2>&1",
+      "exitCode": 1,
+      "checkCount": 21,
+      "failedCount": 12,
+      "caseCount": 12,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "rank-baseline.json",
+      "archiveLogMember": "rank-baseline.log"
+    },
+    {
+      "version": "baseline",
+      "lane": "consumers",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/consumers.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs baseline consumers > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-baseline.log 2>&1",
+      "exitCode": 1,
+      "checkCount": 99,
+      "failedCount": 25,
+      "caseCount": 22,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "consumers-02-baseline.json",
+      "archiveLogMember": "consumers-02-baseline.log"
+    },
+    {
+      "version": "rejected",
+      "lane": "rank-family",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/rank-family.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs rejected rank-family > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-rejected.log 2>&1",
+      "exitCode": 1,
+      "checkCount": 21,
+      "failedCount": 2,
+      "caseCount": 12,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "rank-rejected.json",
+      "archiveLogMember": "rank-rejected.log"
+    },
+    {
+      "version": "rejected",
+      "lane": "consumers",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/consumers.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs rejected consumers > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-rejected.log 2>&1",
+      "exitCode": 1,
+      "checkCount": 98,
+      "failedCount": 23,
+      "caseCount": 22,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "consumers-02-rejected.json",
+      "archiveLogMember": "consumers-02-rejected.log"
+    },
+    {
+      "version": "candidate",
+      "lane": "rank-family",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/rank-family.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs candidate rank-family > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-candidate.log 2>&1",
+      "exitCode": 0,
+      "checkCount": 21,
+      "failedCount": 0,
+      "caseCount": 12,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "rank-candidate.json",
+      "archiveLogMember": "rank-candidate.log"
+    },
+    {
+      "version": "candidate",
+      "lane": "consumers",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-sources.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/consumers.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/pinned-entry.cjs candidate consumers > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-candidate.log 2>&1",
+      "exitCode": 0,
+      "checkCount": 100,
+      "failedCount": 0,
+      "caseCount": 22,
+      "insideSandboxSourceHashes": {
+        "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+        "core/StrategyOrchestrator.js": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec",
+        "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+        "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+        "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+        "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      "archiveResultMember": "consumers-02-candidate.json",
+      "archiveLogMember": "consumers-02-candidate.log"
+    }
+  ],
+  "attempts": [
+    {
+      "source": "Parent unchanged original pruning fixture",
+      "exitCode": 2,
+      "archiveMember": "parent-after-acknowledgment.log",
+      "reason": "Stale assertion that a capacity-discarded outcome returns true."
+    },
+    {
+      "versions": [
+        "baseline",
+        "rejected",
+        "candidate"
+      ],
+      "exitCodes": [
+        2,
+        2,
+        2
+      ],
+      "manifest": "consumer-attempt-01.json",
+      "reason": "Fixture assigned getter-only TRAICore.patternMemory; corrected fixture uses actual singleton getter. Incomplete attempts not counted as verification."
+    }
+  ],
+  "readableArtifacts": {
+    "README.md": {
+      "bytes": 11950,
+      "sha256": "12680a440246f38d0657c40dcc6e3d53abadc0f8fa3809629b1405da0987fbdc"
+    },
+    "candidate.diff": {
+      "bytes": 2596,
+      "sha256": "007a031147fdedd30553386804291bc0235dc91ce2545cdc26c9221955488d10"
+    },
+    "source-manifest.json": {
+      "bytes": 2470,
+      "sha256": "7eac58b7105cf70fa5ae024a1e63283aca431f19a695b9e9263457a84e6a48af"
+    },
+    "consumer-attempt-01.json": {
+      "bytes": 660,
+      "sha256": "a5af82c836cbdf15ef43386e19a92d0194608adac546d950d983cbc2fef71701"
+    },
+    "evidence-manifest.json": {
+      "bytes": 5629,
+      "sha256": "b3b371ad1f9431eb954d280206cc0437828529c537bd01790ba15604d088ec11"
+    },
+    "fixtures/pinned-sources.cjs": {
+      "bytes": 89007,
+      "sha256": "5a6a15e0ec4ccd81a75cd0b19d6de1076c3a1ecb1affa0ee3df45c676a550265"
+    },
+    "fixtures/pinned-entry.cjs": {
+      "bytes": 1340,
+      "sha256": "886cb888f8716effff313ff75d8c106a30e372d6345336766afaf3f5ccfba823"
+    },
+    "fixtures/rank-family.cjs": {
+      "bytes": 13900,
+      "sha256": "ef78fd643256a69027a43f5705382a9f0c43e5fee026c41c3031b7d5dfebde77"
+    },
+    "fixtures/consumers.cjs": {
+      "bytes": 14025,
+      "sha256": "e1bb92a1a6c7debd1b20e0bce99dc4b97259c155a72024177d73bc03d1564313"
+    },
+    "fixtures/consumers-attempt-01.cjs": {
+      "bytes": 13262,
+      "sha256": "95a2766af36f6d1bfed26d582b221a3642a91ce129de25d769878349437ea9b3"
+    }
+  },
+  "rawEvidence": {
+    "archive": "raw-evidence.tar.gz",
+    "bytes": 66333,
+    "sha256": "3a31a1e214cc6f2879ac72f3168c50e4cb5b5b1c6f53f0a9cff5bc11f69f6f59",
+    "manifest": "evidence-manifest.json",
+    "verifiedMembers": 16
+  },
+  "preservation": {
+    "originalPruningFixtureUnchanged": true,
+    "rawOriginalsPreserved": true,
+    "hostConfigurationUnchanged": true,
+    "hostLearnedSizingDisabled": true,
+    "productionWritesByThisFollowup": false,
+    "indexChangesByThisFollowup": false,
+    "runtimeProviderOrPm2Access": false
+  },
+  "frozen": true
+}

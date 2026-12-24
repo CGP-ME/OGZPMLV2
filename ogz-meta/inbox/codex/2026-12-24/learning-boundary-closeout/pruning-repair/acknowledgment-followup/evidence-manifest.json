@@ -1,0 +1,120 @@
+{
+  "archive": "raw-evidence.tar.gz",
+  "archiveBytes": 66333,
+  "archiveSha256": "3a31a1e214cc6f2879ac72f3168c50e4cb5b5b1c6f53f0a9cff5bc11f69f6f59",
+  "verification": "All 16 decompressed members match their retained originals byte for byte.",
+  "members": [
+    {
+      "member": "rank-baseline.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-baseline.log",
+      "bytes": 83626,
+      "sha256": "71cecefa3085d4f012d5dd1645222fec938a40804b8c89b95953aebc28238abb",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "rank-baseline.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-baseline.json",
+      "bytes": 47981,
+      "sha256": "c4dc886f33229feff5adde486f951eb882a829eb9606a890d8486c3e30da97e9",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-baseline.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-baseline.log",
+      "bytes": 72527,
+      "sha256": "7bb470f7686e91ddce7e6fb16a7f200570089ac08ed1814956c93a12d6ecb2e4",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-baseline.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-baseline.json",
+      "bytes": 105266,
+      "sha256": "f82af10ada1541a29c6fc422b78a27fdbea4404d556d772372c54abd73d64a71",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-baseline.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-baseline.log",
+      "bytes": 12817,
+      "sha256": "16c3daaae66b314f0fd1f087f43a6b0dc71e710f2e5caf065e686b4a32cd6f16",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "rank-rejected.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-rejected.log",
+      "bytes": 83617,
+      "sha256": "ee0c4b573bb6fca75c24b2be998dbfc0d7bd07bcf479978b4dd1adcdddc2a01d",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "rank-rejected.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-rejected.json",
+      "bytes": 48110,
+      "sha256": "721cfa4a6914c1059d88d95387388c082a15c4e724b7235c9ee60881db6f2b54",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-rejected.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-rejected.log",
+      "bytes": 73416,
+      "sha256": "a4b4402ac84c2d9cd6b4fecbc4c72fc4779e610137f23da76d70af744da99c41",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-rejected.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-rejected.json",
+      "bytes": 107245,
+      "sha256": "7c0fd4f31e5ba6390f68f1774980b9e121ffbcf3a2d9d0c8a78a965c86afebbe",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-rejected.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-rejected.log",
+      "bytes": 12768,
+      "sha256": "a17db102e9a3f2ae6dd5e3eb1fe3648ff834b934edd537c2b8b099b5b3d5f44f",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "rank-candidate.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-candidate.log",
+      "bytes": 83814,
+      "sha256": "797053d0b9309c69a6833b9c9a7f98f0722f7d2d99902360e300f373a1e9e0b0",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "rank-candidate.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/rank-candidate.json",
+      "bytes": 47853,
+      "sha256": "0b577f921c45ac02364dc5c4340a8bda7583d431cdf9ad900861b8117acc4ec6",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-candidate.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-candidate.log",
+      "bytes": 76905,
+      "sha256": "e9fe59cc50815a6b9c69b349bd4493ab299c8b640e275105c5600d63ab32e11d",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-02-candidate.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-02-candidate.json",
+      "bytes": 110034,
+      "sha256": "5a8953f68be380118f00c66cd077d044f2373c00f055f3df2a39204edb44d154",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "consumers-candidate.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/consumers-candidate.log",
+      "bytes": 14375,
+      "sha256": "8872e63a566602c538a482c7bb8fd1a0a42410226bff7a494e1f4b9af7c84769",
+      "rawOriginalPreserved": true
+    },
+    {
+      "member": "parent-after-acknowledgment.log",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/after-acknowledgment.log",
+      "bytes": 17494,
+      "sha256": "51cbbc62d603facf1c234b690899374b7734ee995dc95693dad4faf94930f90f",
+      "rawOriginalPreserved": true
+    }
+  ]
+}

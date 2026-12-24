@@ -1,0 +1,230 @@
+{
+  "purpose": "Compact delivery of original blocked review and revised independent follow-up; packaging only, no new behavior review or execution.",
+  "archive": {
+    "file": "evidence.tar.gz",
+    "bytes": 94017,
+    "sha256": "7ecdbe5c004c427406844876a244c49114bbf66600c41bbf7f4fc5260fbe93ca",
+    "memberCount": 20,
+    "uncompressedMemberBytes": 513202
+  },
+  "originalVerdict": {
+    "status": "BLOCKED",
+    "tree": "95214b2aa2a6936e753517d6ca3a5b10b179701c",
+    "sourceSha256": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097"
+  },
+  "revisedVerdict": {
+    "status": "No remaining actionable finding in scoped capacity-write contract",
+    "tree": "5eed7b2f19e054bdd637e0e5ccf6eb11b84eef75",
+    "sourceSha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac"
+  },
+  "verification": {
+    "originalInventoriedHashesMatched": true,
+    "archiveMemberSetExact": true,
+    "all20MembersByteEqualToOriginalsAfterReopeningArchive": true,
+    "originalFilesUnchangedAfterPackaging": true,
+    "readableCopiesDifferOnlyInMarkdownLinkDestinations": true,
+    "sourceOrBehaviorExecutionDuringPackaging": false
+  },
+  "reports": [
+    {
+      "file": "ORIGINAL-VERDICT.md",
+      "sourceMember": "learning-prune-review/README.md",
+      "sourceSha256": "76c58977b7cfa76db66e2df69c6cd64fb88527c9742f2a7ad31a189b624a2614",
+      "deliverySha256": "3a3b33cd8d3a9c76731efb02bd00c387bc224612a8b87964191d855e93a53c94",
+      "changes": "Markdown link destinations only",
+      "links": [
+        {
+          "originalTarget": "source-identity.json",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/source-identity.json",
+          "member": "learning-prune-review/source-identity.json"
+        },
+        {
+          "originalTarget": "results-run1.json",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/results-run1.json",
+          "member": "learning-prune-review/results-run1.json"
+        },
+        {
+          "originalTarget": "results-caller.json",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/results-caller.json",
+          "member": "learning-prune-review/results-caller.json"
+        }
+      ]
+    },
+    {
+      "file": "REVISED-VERDICT.md",
+      "sourceMember": "learning-prune-review/follow-up/README.md",
+      "sourceSha256": "6f0a60ded3c5afd4209fbad76aa0cba984792e50f67115da4787dd6930376645",
+      "deliverySha256": "66df1809e4a994c34600d868f648dcffa62ca16713289fa9a96f4ba8c64b7419",
+      "changes": "Markdown link destinations only",
+      "links": [
+        {
+          "originalTarget": "../README.md",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/README.md",
+          "member": "learning-prune-review/README.md"
+        },
+        {
+          "originalTarget": "results.json",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/follow-up/results.json",
+          "member": "learning-prune-review/follow-up/results.json"
+        },
+        {
+          "originalTarget": "source-identity.json",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/follow-up/source-identity.json",
+          "member": "learning-prune-review/follow-up/source-identity.json"
+        },
+        {
+          "originalTarget": "results.stderr",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/follow-up/results.stderr",
+          "member": "learning-prune-review/follow-up/results.stderr"
+        },
+        {
+          "originalTarget": "../ALIGNMENT-REFRESH.md",
+          "deliveryTarget": "evidence.tar.gz#learning-prune-review/ALIGNMENT-REFRESH.md",
+          "member": "learning-prune-review/ALIGNMENT-REFRESH.md"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "member": "learning-prune-review/ALIGNMENT-REFRESH.md",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/ALIGNMENT-REFRESH.md",
+      "bytes": 2759,
+      "lines": 9,
+      "sha256": "b40d097309d0713ac0e9f1efb5f1e9f96d1392e25c15ff07f816532cdab0d573"
+    },
+    {
+      "member": "learning-prune-review/README.md",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/README.md",
+      "bytes": 7364,
+      "lines": 27,
+      "sha256": "76c58977b7cfa76db66e2df69c6cd64fb88527c9742f2a7ad31a189b624a2614"
+    },
+    {
+      "member": "learning-prune-review/fixtures/baseline-memory.js",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/fixtures/baseline-memory.js",
+      "bytes": 53258,
+      "lines": 1292,
+      "sha256": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d"
+    },
+    {
+      "member": "learning-prune-review/fixtures/candidate-memory.js",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/fixtures/candidate-memory.js",
+      "bytes": 53258,
+      "lines": 1292,
+      "sha256": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097"
+    },
+    {
+      "member": "learning-prune-review/fixtures/pinned-orchestrator.js",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/fixtures/pinned-orchestrator.js",
+      "bytes": 138368,
+      "lines": 3058,
+      "sha256": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec"
+    },
+    {
+      "member": "learning-prune-review/fixtures/review-caller.cjs",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/fixtures/review-caller.cjs",
+      "bytes": 14735,
+      "lines": 232,
+      "sha256": "a4ab7efa512f1497ef1e517aef758f67110b9968917dfa4dc2f71c9418b4f325"
+    },
+    {
+      "member": "learning-prune-review/fixtures/review-prune.cjs",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/fixtures/review-prune.cjs",
+      "bytes": 16481,
+      "lines": 265,
+      "sha256": "dde7a76f448d74cff5adb129bcab490c3790b4614f30f3e6f42a0c7eaaab674c"
+    },
+    {
+      "member": "learning-prune-review/follow-up/README.md",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/README.md",
+      "bytes": 5881,
+      "lines": 23,
+      "sha256": "6f0a60ded3c5afd4209fbad76aa0cba984792e50f67115da4787dd6930376645"
+    },
+    {
+      "member": "learning-prune-review/follow-up/fixtures/review-follow-up.cjs",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/fixtures/review-follow-up.cjs",
+      "bytes": 22713,
+      "lines": 356,
+      "sha256": "09acc649d30be174a31fffac5abbe0847202640794d8633cf0616df738b6947b"
+    },
+    {
+      "member": "learning-prune-review/follow-up/fixtures/revised-memory.js",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/fixtures/revised-memory.js",
+      "bytes": 53747,
+      "lines": 1300,
+      "sha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac"
+    },
+    {
+      "member": "learning-prune-review/follow-up/receipt-manifest.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/receipt-manifest.json",
+      "bytes": 1205,
+      "lines": 42,
+      "sha256": "89cdc83b54903db5de34810ad9603b91815a4ffec5ba238e009736e0a3009627"
+    },
+    {
+      "member": "learning-prune-review/follow-up/results.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/results.json",
+      "bytes": 74240,
+      "lines": 2351,
+      "sha256": "d7b6803da31081391934083c8bfde3742b4e4c0bd52955b96c7d45a1760bd679"
+    },
+    {
+      "member": "learning-prune-review/follow-up/results.stderr",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/results.stderr",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "member": "learning-prune-review/follow-up/source-identity.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/follow-up/source-identity.json",
+      "bytes": 4869,
+      "lines": 142,
+      "sha256": "fa74100fbc6df261389dad9f8d8b0118f3df4de8c66fcff3ec1bf6c0e55cef0f"
+    },
+    {
+      "member": "learning-prune-review/receipt-manifest.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/receipt-manifest.json",
+      "bytes": 2293,
+      "lines": 78,
+      "sha256": "6e5b8ff5be4c20267917e4d66342d759f5a8433cbfeffe540b39faf7fe75cffb"
+    },
+    {
+      "member": "learning-prune-review/results-caller.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/results-caller.json",
+      "bytes": 25350,
+      "lines": 716,
+      "sha256": "851f4f99842d98cc35748f90c3ba524df4dd89d2c1529fa7e2b304fb78882ff9"
+    },
+    {
+      "member": "learning-prune-review/results-caller.stderr",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/results-caller.stderr",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "member": "learning-prune-review/results-run1.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/results-run1.json",
+      "bytes": 31391,
+      "lines": 1009,
+      "sha256": "0cdb80fe7f76f56bcff261d2e5ef34ab47ef93eafbae8a6dcf1da02f013d0ee9"
+    },
+    {
+      "member": "learning-prune-review/results-run1.stderr",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/results-run1.stderr",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "member": "learning-prune-review/source-identity.json",
+      "source": "ogz-meta/inbox/codex/2026-12-24/learning-prune-review/source-identity.json",
+      "bytes": 5008,
+      "lines": 130,
+      "sha256": "0d07cd747a32fd5ebd10c6cf04f450526da1e6aebc5b3d29ef39780fc5e92638"
+    }
+  ]
+}

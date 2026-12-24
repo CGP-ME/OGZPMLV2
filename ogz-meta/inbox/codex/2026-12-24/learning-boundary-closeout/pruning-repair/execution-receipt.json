@@ -1,0 +1,92 @@
+{
+  "recordedAt": "2026-12-24T07:17:47.193499+00:00",
+  "base": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "candidateSourceSha256": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097",
+  "productionWritesFrozen": true,
+  "hostLearnedSizingEnabled": false,
+  "runs": [
+    {
+      "name": "before",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/before.log 2>&1",
+      "exitCode": 1,
+      "checks": 19,
+      "failedChecks": 10
+    },
+    {
+      "name": "after",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/after.log 2>&1",
+      "exitCode": 0,
+      "checks": 19,
+      "failedChecks": 0
+    },
+    {
+      "name": "qualified-after",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs --fixture ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/source-qualified.cjs -- node ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/source-qualified.cjs > ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/qualified-after.log 2>&1",
+      "exitCode": 0,
+      "checks": 19,
+      "failedChecks": 0
+    }
+  ],
+  "artifacts": {
+    "README.md": {
+      "bytes": 7528,
+      "lines": 129,
+      "sha256": "437dd9d70a71cf8bbcf08d4735586de1ec86b8c0a57b68e012772704487fb205"
+    },
+    "after.json": {
+      "bytes": 43747,
+      "lines": 1292,
+      "sha256": "1028004812f0434637ba20c894d3f016e46902bc32e790b1ed3e92e75f8dda33"
+    },
+    "after.log": {
+      "bytes": 82089,
+      "lines": 616,
+      "sha256": "db1fffd46328330aedd39a892d58732f2b19f276990008da19d7d488c355544e"
+    },
+    "before.json": {
+      "bytes": 43634,
+      "lines": 1284,
+      "sha256": "f3ab5eb6068f0f7fb16791372d2cc8c995e34adbc44cd3cdd3fbb9ba83b43bd3"
+    },
+    "before.log": {
+      "bytes": 82098,
+      "lines": 616,
+      "sha256": "c70dd1a9b3161b25bde0731c9775c28a40dcce63dd05aaad4534b45a902efab8"
+    },
+    "candidate.diff": {
+      "bytes": 721,
+      "lines": 13,
+      "sha256": "4cdc8377f6e53cd36df8ba00355cc21431c0aa2e3975fdb7eabead22fd3b8481"
+    },
+    "fixtures/pruning.cjs": {
+      "bytes": 13423,
+      "lines": 211,
+      "sha256": "1b2e0ecf7f04a85531d97a48a23f3b5830f4cbc0f0c4880051cad168aeb980af"
+    },
+    "fixtures/source-qualified.cjs": {
+      "bytes": 689,
+      "lines": 11,
+      "sha256": "47c49e928fc0c6070001c0e866d44e5eb5083e6f5ec851bf0c65643ab41d02e5"
+    },
+    "qualified-after.json": {
+      "bytes": 47387,
+      "lines": 1306,
+      "sha256": "2211bd539b83f3c8ba0a6e8b36faf1be39a7fcad88edc3c488878c9986e9dc31"
+    },
+    "qualified-after.log": {
+      "bytes": 83062,
+      "lines": 617,
+      "sha256": "2727393717839ad16ca84f32e8e6e5702b1e41f42d12ad63436977f35a9a7135"
+    },
+    "source-after.json": {
+      "bytes": 2287,
+      "lines": 63,
+      "sha256": "10e455a90eb9d364bce471a777d3672f40db29e49d18c8c67f2c20eef24ad008"
+    },
+    "source-before.json": {
+      "bytes": 2120,
+      "lines": 59,
+      "sha256": "2ea12eae49a091a92f78fa94e1f266fadcde34288fc477cbae280041dd41f562"
+    }
+  }
+}

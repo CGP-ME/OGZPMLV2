@@ -1,0 +1,53 @@
+{
+  "purpose": "Compact delivery of the superseded first pruning candidate evidence; historical results only.",
+  "archive": {
+    "path": "original-evidence.tar.gz",
+    "bytes": 26178,
+    "sha256": "3fa0fffba5f142becda061ed427641d84337f9b4e2fcb1c874500caac91f54dc"
+  },
+  "verification": {
+    "method": "Reopened the written gzip tar archive and compared every decompressed member byte-for-byte against its unchanged raw original.",
+    "allMembersMatchOriginalBytes": true,
+    "rawOriginalsPreserved": true,
+    "memberCount": 6,
+    "uncompressedBytes": 382017
+  },
+  "members": [
+    {
+      "member": "before.log",
+      "rawOriginal": "before.log",
+      "bytes": 82098,
+      "sha256": "c70dd1a9b3161b25bde0731c9775c28a40dcce63dd05aaad4534b45a902efab8"
+    },
+    {
+      "member": "after.log",
+      "rawOriginal": "after.log",
+      "bytes": 82089,
+      "sha256": "db1fffd46328330aedd39a892d58732f2b19f276990008da19d7d488c355544e"
+    },
+    {
+      "member": "qualified-after.log",
+      "rawOriginal": "qualified-after.log",
+      "bytes": 83062,
+      "sha256": "2727393717839ad16ca84f32e8e6e5702b1e41f42d12ad63436977f35a9a7135"
+    },
+    {
+      "member": "before.json",
+      "rawOriginal": "before.json",
+      "bytes": 43634,
+      "sha256": "f3ab5eb6068f0f7fb16791372d2cc8c995e34adbc44cd3cdd3fbb9ba83b43bd3"
+    },
+    {
+      "member": "after.json",
+      "rawOriginal": "after.json",
+      "bytes": 43747,
+      "sha256": "1028004812f0434637ba20c894d3f016e46902bc32e790b1ed3e92e75f8dda33"
+    },
+    {
+      "member": "qualified-after.json",
+      "rawOriginal": "qualified-after.json",
+      "bytes": 47387,
+      "sha256": "2211bd539b83f3c8ba0a6e8b36faf1be39a7fcad88edc3c488878c9986e9dc31"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+diff --git a/core/UnifiedPatternMemory.js b/core/UnifiedPatternMemory.js
+index 544c65a4..13af83c5 100644
+--- a/core/UnifiedPatternMemory.js
++++ b/core/UnifiedPatternMemory.js
+@@ -282,7 +282,7 @@ class UnifiedPatternMemory {
+    * 
+    * @param {number[]} features - 9-element feature vector
+    * @param {Object} metadata - { timestamp, strategy, price, scope fields }
+-   * @returns {string|null} Pattern signature
++   * @returns {string|null} Retained pattern signature, or null when not retained
+    */
+   recordObservation(features, metadata = {}) {
+     if (!this._validateFeatures(features)) return null;
+@@ -302,9 +302,13 @@ class UnifiedPatternMemory {
+     const p = this.#patterns[sig];
+     p.timesSeen++;
+     p.lastSeen = Date.now();
+-    this.stats.observations++;
+     if (created) this._enforcePatternCapAfterMutation();
++    if (!this.#patterns[sig]) {
++      console.log(`[UnifiedPatternMemory] Observation not retained: signature=${sig} reason=pattern_capacity maxPatterns=${this.config.maxPatterns}`);
++      return null;
++    }
+ 
++    this.stats.observations++;
+     return sig;
+   }
+ 
+@@ -314,7 +318,7 @@ class UnifiedPatternMemory {
+    * 
+    * @param {number[]} features - 9-element feature vector from entry
+    * @param {Object} outcome - { pnl: number, pnlPercent: number, holdTimeMs: number, exitReason: string, strategy: string, scope fields }
+-   * @returns {boolean} Success
++   * @returns {boolean} Whether the outcome remains in the pattern bank
+    */
+   recordOutcome(features, outcome) {
+     if (!this._validateFeatures(features)) return false;
+@@ -385,8 +389,12 @@ class UnifiedPatternMemory {
+     // Check promotion / quarantine
+     this._evaluateStatus(p);
+ 
+-    this.stats.outcomes++;
+     if (created) this._enforcePatternCapAfterMutation();
++    if (!this.#patterns[sig]) {
++      console.log(`[UnifiedPatternMemory] Outcome not retained: signature=${sig} reason=pattern_capacity maxPatterns=${this.config.maxPatterns}`);
++      return false;
++    }
++    this.stats.outcomes++;
+     return true;
+   }
+ 
+@@ -630,7 +638,7 @@ class UnifiedPatternMemory {
+       // Sort by usefulness: promoted > neutral > quarantined, then by recency
+       entries.sort((a, b) => {
+         const statusOrder = { promoted: 0, neutral: 1, learning: 2, quarantined: 3 };
+-        const statusDiff = (statusOrder[a[1].status] || 2) - (statusOrder[b[1].status] || 2);
++        const statusDiff = (statusOrder[a[1].status] ?? 2) - (statusOrder[b[1].status] ?? 2);
+         if (statusDiff !== 0) return statusDiff;
+         return b[1].lastSeen - a[1].lastSeen;
+       });

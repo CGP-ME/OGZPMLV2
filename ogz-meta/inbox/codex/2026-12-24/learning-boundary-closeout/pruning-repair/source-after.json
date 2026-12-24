@@ -1,0 +1,63 @@
+{
+  "capturedAt": "2026-12-24T07:15:06.538927+00:00",
+  "head": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "trackedStatus": " M core/StrategyOrchestrator.js\n M core/UnifiedPatternMemory.js\n",
+  "files": {
+    "core/UnifiedPatternMemory.js": {
+      "sha256": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097",
+      "lines": 1292
+    },
+    "core/FeatureExtractor.js": {
+      "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "lines": 361
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+      "lines": 3055
+    },
+    "core/indicators/IndicatorEngine.js": {
+      "sha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "lines": 1731
+    },
+    "core/RegimeDetector.js": {
+      "sha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+      "lines": 348
+    },
+    "core/PatternScope.js": {
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "lines": 93
+    },
+    "modules/EMASMACrossoverSignal.js": {
+      "sha256": "bf2ba0cc762afac756e1902e9753d1291f23023d0dfb4b4082a1343d51758f20",
+      "lines": 691
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+      "lines": 4944
+    },
+    "config/settings.json": {
+      "sha256": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+      "lines": 4224
+    },
+    "config/internals.json": {
+      "sha256": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+      "lines": 2935
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    },
+    "test/helpers/require-isolation.cjs": {
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "lines": 17
+    },
+    "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/fixtures/pruning.cjs": {
+      "sha256": "1b2e0ecf7f04a85531d97a48a23f3b5830f4cbc0f0c4880051cad168aeb980af",
+      "lines": 211
+    }
+  },
+  "changedFromBefore": [
+    "core/UnifiedPatternMemory.js",
+    "core/StrategyOrchestrator.js"
+  ]
+}

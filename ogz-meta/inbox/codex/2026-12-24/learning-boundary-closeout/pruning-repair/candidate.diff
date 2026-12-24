@@ -1,0 +1,13 @@
+diff --git a/core/UnifiedPatternMemory.js b/core/UnifiedPatternMemory.js
+index 544c65a4..03a4d5f4 100644
+--- a/core/UnifiedPatternMemory.js
++++ b/core/UnifiedPatternMemory.js
+@@ -630,7 +630,7 @@ class UnifiedPatternMemory {
+       // Sort by usefulness: promoted > neutral > quarantined, then by recency
+       entries.sort((a, b) => {
+         const statusOrder = { promoted: 0, neutral: 1, learning: 2, quarantined: 3 };
+-        const statusDiff = (statusOrder[a[1].status] || 2) - (statusOrder[b[1].status] || 2);
++        const statusDiff = (statusOrder[a[1].status] ?? 2) - (statusOrder[b[1].status] ?? 2);
+         if (statusDiff !== 0) return statusDiff;
+         return b[1].lastSeen - a[1].lastSeen;
+       });

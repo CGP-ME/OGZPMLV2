@@ -1,0 +1,42 @@
+{
+  "capturedAt": "2026-12-24T07:30:27.561156+00:00",
+  "base": "8efaffb1b1c72ee1d9488009ef463824c46e5ecb",
+  "candidateTree": "5eed7b2f19e054bdd637e0e5ccf6eb11b84eef75",
+  "pinned": {
+    "baseline": {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "9c8578cbea0f0951b00cfbf045e75b486703e484620f8f88d4ecf8b79c3b990d"
+    },
+    "rejected": {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "0b79d0eb46d330ab43029b0538315ac53a78f10ac9ebeb97c17d2a616e696097"
+    },
+    "candidate": {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac"
+    },
+    "orchestrator": {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "23a3b3c89b0670a848ce775a2900a9a2413a458a173ed01926e172df50b4ccec"
+    }
+  },
+  "hostFiles": {
+    "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+    "core/StrategyOrchestrator.js": "3fa33987d5017879b1a5dc73e2e4d47be6345769ded528b0a5a809060a45caf7",
+    "core/TradingLoop.js": "00cec4d75e7b81ca96b5437eb97b47f1b408e6295ca875cf067547332326ca63",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+    "core/trai_core.js": "c8fdc877805e0ae992d6638c2c933203d323dbc9698bf6ae70ecd219a0880b92",
+    "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "core/PatternMaturity.js": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "originalFixture": {
+    "path": "../fixtures/pruning.cjs",
+    "sha256": "1b2e0ecf7f04a85531d97a48a23f3b5830f4cbc0f0c4880051cad168aeb980af"
+  },
+  "rankFixtureDifference": "Retain the 19 rank/age/timer/persistence/sizing checks; replace the rejected-outcome seed assertion with a direct real method call and add explicit observation/outcome retained-acknowledgment checks. Original fixture and root exit-2 run remain untouched."
+}
