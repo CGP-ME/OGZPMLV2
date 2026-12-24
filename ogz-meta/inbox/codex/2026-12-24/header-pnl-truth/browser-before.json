@@ -1,0 +1,92 @@
+{
+  "startedAt": "2026-12-24T05:16:32.664Z",
+  "phase": "before",
+  "localSourceOverride": false,
+  "pageErrors": [],
+  "observations": [
+    {
+      "label": "initial",
+      "observedAt": "2026-12-24T05:16:35.679Z",
+      "snapshot": {
+        "timestamp": 1798089365648,
+        "initialBalance": 10000,
+        "equity": 6315.492157568439,
+        "totalPnL": -3684.5078424315607,
+        "unrealizedPnL": 0.8023128744712267,
+        "tradeCount": 2310,
+        "closedTradeCount": 2309,
+        "winningTrades": null
+      },
+      "view": {
+        "equity": "$6,315.49",
+        "pnl": "$-3684.51 (-36.85%) session",
+        "pnlTitle": "",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "riskTitle": "Risk budget - how much of your session-opening equity has been drawn down. The percentage is current drawdown; the label escalates SAFE -> WARN -> DANGER as it grows.",
+        "api": {
+          "equity": 6315.492157568439,
+          "unrealizedPnL": 0.8023128744712267,
+          "sessionPnL": -3684.5078424315607,
+          "sessionPnLPercent": -36.84507842431561,
+          "sessionOpenEquity": 10000,
+          "trades": 2310,
+          "wins": 0,
+          "losses": 0
+        },
+        "geometry": {
+          "x": 0,
+          "y": 182,
+          "width": 1600,
+          "height": 97
+        }
+      }
+    },
+    {
+      "label": "natural-refresh",
+      "observedAt": "2026-12-24T05:17:05.720Z",
+      "snapshot": {
+        "timestamp": 1798089425649,
+        "initialBalance": 10000,
+        "equity": 6315.616771982127,
+        "totalPnL": -3684.383228017873,
+        "unrealizedPnL": 0.9269272881588222,
+        "tradeCount": 2310,
+        "closedTradeCount": 2309,
+        "winningTrades": null
+      },
+      "view": {
+        "equity": "$6,315.62",
+        "pnl": "$-3684.38 (-36.84%) session",
+        "pnlTitle": "",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "riskTitle": "Risk budget - how much of your session-opening equity has been drawn down. The percentage is current drawdown; the label escalates SAFE -> WARN -> DANGER as it grows.",
+        "api": {
+          "equity": 6315.616771982127,
+          "unrealizedPnL": 0.9269272881588222,
+          "sessionPnL": -3684.383228017873,
+          "sessionPnLPercent": -36.84383228017873,
+          "sessionOpenEquity": 10000,
+          "trades": 2310,
+          "wins": 0,
+          "losses": 0
+        },
+        "geometry": {
+          "x": 0,
+          "y": 182,
+          "width": 1600,
+          "height": 97
+        }
+      }
+    }
+  ],
+  "servedHeaderSha256": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+  "pageStatus": 200,
+  "pageCacheControl": "no-store\nno-store",
+  "preservedFiles": [
+    ".env"
+  ],
+  "completed": true,
+  "finishedAt": "2026-12-24T05:17:06.053Z"
+}

@@ -1,0 +1,213 @@
+{
+  "variant": "candidate",
+  "source": {
+    "header": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+    "StateManager": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23"
+  },
+  "limits": "Actual production projection/header in isolation. Synthetic StateManager input and DOM/socket recorder; no trading account changes, real broker fill or browser geometry claim.",
+  "observations": [
+    {
+      "case": "before_snapshot",
+      "observed": {
+        "hero": "$--.--",
+        "pnl": "Account P&L unavailable; awaiting snapshot",
+        "risk": "--",
+        "riskLevel": "WAIT",
+        "trades": "--",
+        "win": "--",
+        "api": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": null,
+          "trades": null,
+          "wins": null,
+          "losses": null
+        }
+      }
+    },
+    {
+      "case": "A_loss",
+      "observed": {
+        "hero": "$950.00",
+        "pnl": "$-50.00 (-5.00%) since start",
+        "risk": "5%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 950,
+          "unrealizedPnL": 0,
+          "totalPnL": -50,
+          "totalPnLPercent": -5,
+          "initialBalance": 1000,
+          "ownerId": "synthetic-A",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 1000,
+        "equity": 950,
+        "totalPnL": -50,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "B_owner_replacement",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$100.00 (+5.00%) since start",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "totalPnL": 100,
+          "totalPnLPercent": 5,
+          "initialBalance": 2000,
+          "ownerId": "synthetic-B",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 2000,
+        "equity": 2100,
+        "totalPnL": 100,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "B_loss_same_owner",
+      "observed": {
+        "hero": "$1,900.00",
+        "pnl": "$-100.00 (-5.00%) since start",
+        "risk": "5%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 1900,
+          "unrealizedPnL": 0,
+          "totalPnL": -100,
+          "totalPnLPercent": -5,
+          "initialBalance": 2000,
+          "ownerId": "synthetic-B",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 2000,
+        "equity": 1900,
+        "totalPnL": -100,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "unavailable_performance",
+      "observed": {
+        "hero": "$1,900.00",
+        "pnl": "Account P&L unavailable; awaiting snapshot",
+        "risk": "--",
+        "riskLevel": "WAIT",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 1900,
+          "unrealizedPnL": 0,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": "synthetic-B",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "disconnect",
+      "observed": {
+        "hero": "$--.--",
+        "pnl": "Account P&L unavailable; awaiting snapshot",
+        "risk": "--",
+        "riskLevel": "WAIT",
+        "trades": "--",
+        "win": "--",
+        "api": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": null,
+          "trades": null,
+          "wins": null,
+          "losses": null
+        }
+      }
+    },
+    {
+      "case": "reconnect_current_owner",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$100.00 (+5.00%) since start",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "totalPnL": 100,
+          "totalPnLPercent": 5,
+          "initialBalance": 2000,
+          "ownerId": "synthetic-B",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "new_browser_same_snapshot",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$100.00 (+5.00%) since start",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "totalPnL": 100,
+          "totalPnLPercent": 5,
+          "initialBalance": 2000,
+          "ownerId": "synthetic-B",
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    }
+  ]
+}

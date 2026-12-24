@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-24T05:29:30.509640+00:00",
+  "allFourProcessesUnchanged": true,
+  "unchangedProducerTransportAndConfigs": [
+    "core/StateManager.js",
+    "ogzprime-ssl-server.js",
+    "public/js/websocket.js",
+    "config/settings.json",
+    "config/internals.json"
+  ],
+  "privateFilesComparedWithoutPublishingValues": [
+    ".env",
+    "config/internals.json",
+    "config/settings.json"
+  ],
+  "privateFileComparisonsPassed": true,
+  "headerMatchesReviewedCandidate": true
+}

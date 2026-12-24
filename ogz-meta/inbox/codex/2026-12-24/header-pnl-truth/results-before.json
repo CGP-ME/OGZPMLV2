@@ -1,0 +1,205 @@
+{
+  "variant": "before",
+  "source": {
+    "header": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+    "StateManager": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23"
+  },
+  "limits": "Actual production projection/header in isolation. Synthetic StateManager input and DOM/socket recorder; no trading account changes, real broker fill or browser geometry claim.",
+  "observations": [
+    {
+      "case": "before_snapshot",
+      "observed": {
+        "hero": "$--.--",
+        "pnl": "awaiting state_update",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "sessionPnL": null,
+          "sessionPnLPercent": null,
+          "sessionOpenEquity": 0,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "A_loss",
+      "observed": {
+        "hero": "$950.00",
+        "pnl": "$-50.00 (-5.00%) session",
+        "risk": "5%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 950,
+          "unrealizedPnL": 0,
+          "sessionPnL": -50,
+          "sessionPnLPercent": -5,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 1000,
+        "equity": 950,
+        "totalPnL": -50,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "B_owner_replacement",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$1100.00 (+110.00%) session",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "sessionPnL": 1100,
+          "sessionPnLPercent": 110.00000000000001,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 2000,
+        "equity": 2100,
+        "totalPnL": 100,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "B_loss_same_owner",
+      "observed": {
+        "hero": "$1,900.00",
+        "pnl": "+$900.00 (+90.00%) session",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 1900,
+          "unrealizedPnL": 0,
+          "sessionPnL": 900,
+          "sessionPnLPercent": 90,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      },
+      "authoritative": {
+        "initialBalance": 2000,
+        "equity": 1900,
+        "totalPnL": -100,
+        "unrealizedPnL": 0,
+        "tradeCount": 0,
+        "closedTradeCount": 0,
+        "winningTrades": 0
+      }
+    },
+    {
+      "case": "unavailable_performance",
+      "observed": {
+        "hero": "$1,900.00",
+        "pnl": "+$900.00 (+90.00%) session",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 1900,
+          "unrealizedPnL": 0,
+          "sessionPnL": 900,
+          "sessionPnLPercent": 90,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "disconnect",
+      "observed": {
+        "hero": "$950.00",
+        "pnl": "$-50.00 (-5.00%) session",
+        "risk": "5%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 950,
+          "unrealizedPnL": 0,
+          "sessionPnL": -50,
+          "sessionPnLPercent": -5,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "reconnect_current_owner",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$1100.00 (+110.00%) session",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "sessionPnL": 1100,
+          "sessionPnLPercent": 110.00000000000001,
+          "sessionOpenEquity": 1000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    {
+      "case": "new_browser_same_snapshot",
+      "observed": {
+        "hero": "$2,100.00",
+        "pnl": "+$100.00 (+5.00%) session",
+        "risk": "0%",
+        "riskLevel": "SAFE",
+        "trades": "0",
+        "win": "--",
+        "api": {
+          "equity": 2100,
+          "unrealizedPnL": 0,
+          "sessionPnL": 100,
+          "sessionPnLPercent": 5,
+          "sessionOpenEquity": 2000,
+          "trades": 0,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    }
+  ]
+}

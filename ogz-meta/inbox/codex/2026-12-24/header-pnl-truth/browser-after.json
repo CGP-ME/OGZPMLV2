@@ -1,0 +1,135 @@
+{
+  "startedAt": "2026-12-24T05:27:14.312Z",
+  "phase": "after",
+  "localSourceOverride": false,
+  "pageErrors": [],
+  "observations": [
+    {
+      "label": "initial",
+      "observedAt": "2026-12-24T05:27:17.488Z",
+      "snapshot": {
+        "timestamp": 1798090026195,
+        "initialBalance": 10000,
+        "equity": 6316.085817539236,
+        "totalPnL": -3683.914182460764,
+        "unrealizedPnL": 1.3959728452678064,
+        "tradeCount": 2310,
+        "closedTradeCount": 2309,
+        "winningTrades": null
+      },
+      "view": {
+        "equity": "$6,316.09",
+        "pnl": "$-3683.91 (-36.84%) since start",
+        "pnlTitle": "StateManager totalPnL since the saved account starting balance; includes realized and unrealized P&L. Not browser-session or daily P&L.",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "riskTitle": "Loss below the saved account starting balance, capped at 100%. This header display is not a session loss limit or an execution permission. Existing display bands: SAFE below 20%, WARN from 20%, DANGER from 50%.",
+        "api": {
+          "equity": 6316.085817539236,
+          "unrealizedPnL": 1.3959728452678064,
+          "totalPnL": -3683.914182460764,
+          "totalPnLPercent": -36.839141824607644,
+          "initialBalance": 10000,
+          "trades": 2310,
+          "wins": null,
+          "losses": null,
+          "ownerIdPresent": true
+        },
+        "geometry": {
+          "x": 0,
+          "y": 182,
+          "width": 1600,
+          "height": 97
+        }
+      }
+    },
+    {
+      "label": "natural-refresh",
+      "observedAt": "2026-12-24T05:27:36.305Z",
+      "snapshot": {
+        "timestamp": 1798090056199,
+        "initialBalance": 10000,
+        "equity": 6316.119873652294,
+        "totalPnL": -3683.880126347706,
+        "unrealizedPnL": 1.4300289583256927,
+        "tradeCount": 2310,
+        "closedTradeCount": 2309,
+        "winningTrades": null
+      },
+      "view": {
+        "equity": "$6,316.12",
+        "pnl": "$-3683.88 (-36.84%) since start",
+        "pnlTitle": "StateManager totalPnL since the saved account starting balance; includes realized and unrealized P&L. Not browser-session or daily P&L.",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "riskTitle": "Loss below the saved account starting balance, capped at 100%. This header display is not a session loss limit or an execution permission. Existing display bands: SAFE below 20%, WARN from 20%, DANGER from 50%.",
+        "api": {
+          "equity": 6316.119873652294,
+          "unrealizedPnL": 1.4300289583256927,
+          "totalPnL": -3683.880126347706,
+          "totalPnLPercent": -36.83880126347706,
+          "initialBalance": 10000,
+          "trades": 2310,
+          "wins": null,
+          "losses": null,
+          "ownerIdPresent": true
+        },
+        "geometry": {
+          "x": 0,
+          "y": 182,
+          "width": 1600,
+          "height": 97
+        }
+      }
+    },
+    {
+      "label": "reload",
+      "observedAt": "2026-12-24T05:27:37.144Z",
+      "snapshot": {
+        "timestamp": 1798090056199,
+        "initialBalance": 10000,
+        "equity": 6316.119873652294,
+        "totalPnL": -3683.880126347706,
+        "unrealizedPnL": 1.4300289583256927,
+        "tradeCount": 2310,
+        "closedTradeCount": 2309,
+        "winningTrades": null
+      },
+      "view": {
+        "equity": "$6,316.12",
+        "pnl": "$-3683.88 (-36.84%) since start",
+        "pnlTitle": "StateManager totalPnL since the saved account starting balance; includes realized and unrealized P&L. Not browser-session or daily P&L.",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "riskTitle": "Loss below the saved account starting balance, capped at 100%. This header display is not a session loss limit or an execution permission. Existing display bands: SAFE below 20%, WARN from 20%, DANGER from 50%.",
+        "api": {
+          "equity": 6316.119873652294,
+          "unrealizedPnL": 1.4300289583256927,
+          "totalPnL": -3683.880126347706,
+          "totalPnLPercent": -36.83880126347706,
+          "initialBalance": 10000,
+          "trades": 2310,
+          "wins": null,
+          "losses": null,
+          "ownerIdPresent": true
+        },
+        "geometry": {
+          "x": 0,
+          "y": 182,
+          "width": 1600,
+          "height": 97
+        }
+      }
+    }
+  ],
+  "servedHeaderSha256": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+  "pageStatus": 200,
+  "pageCacheControl": "no-store\nno-store",
+  "preservedFiles": [
+    "config/settings.json",
+    "config/internals.json",
+    ".env"
+  ],
+  "completed": true,
+  "finishedAt": "2026-12-24T05:27:37.696Z"
+}

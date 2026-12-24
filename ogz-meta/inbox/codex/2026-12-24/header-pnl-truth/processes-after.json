@@ -1,0 +1,50 @@
+{
+  "capturedAt": "2026-12-24T05:29:01.021001+00:00",
+  "head": "0b0d94e2748c258161ddee6514b4f0b2bafef70a",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1434786,
+      "status": "online",
+      "restartCount": 2,
+      "uptime": 1797994039050,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1434776,
+      "status": "online",
+      "restartCount": 2,
+      "uptime": 1797994038856,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1434784,
+      "status": "online",
+      "restartCount": 2,
+      "uptime": 1797994039002,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1675281,
+      "status": "online",
+      "restartCount": 8,
+      "uptime": 1798077600447,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+    }
+  ],
+  "sourceHashes": {
+    "public/js/panels/header-strip.js": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+  }
+}

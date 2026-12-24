@@ -1,0 +1,461 @@
+{
+  "baselineRef": "0b0d94e2748c258161ddee6514b4f0b2bafef70a",
+  "baselineSources": {
+    "public/js/panels/header-strip.js": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+    "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "candidateSources": {
+    "ogz-meta/inbox/codex/2026-12-24/header-pnl-truth/fixtures/header-strip.candidate.js": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+    "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "fixture": {
+    "path": "ogz-meta/inbox/codex/2026-12-24/header-pnl-review/fixtures/account-performance-review.cjs",
+    "sha256": "5b94af185c33e42f5a7ec075df8db065fdd2a491de00478756147837117c6f64"
+  },
+  "proofLevel": "isolated production-method execution with exact relay source fragments and synthetic DOM/WebSocket endpoints",
+  "caseCount": 18,
+  "cases": [
+    {
+      "name": "cold_page_before_account_frame",
+      "baseline": {
+        "hero": "$--.--",
+        "performance": "awaiting state_update",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$--.--",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "--",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "fresh_account",
+      "baseline": {
+        "hero": "$10,000.00",
+        "performance": "+$0.00 (+0.00%) session",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$10,000.00",
+        "performance": "+$0.00 (+0.00%) since start",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "open_position_without_observed_mark",
+      "baseline": {
+        "hero": "$--.--",
+        "performance": "awaiting state_update",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$--.--",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "open_position_with_observed_gain",
+      "baseline": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$100.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$100.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "closed_gain_after_daily_reset",
+      "baseline": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) session",
+        "trades": "1",
+        "win": "100%",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) since start",
+        "trades": "1",
+        "win": "100%",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "new_page_replays_prior_account_gain",
+      "baseline": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) session",
+        "trades": "1",
+        "win": "100%",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) since start",
+        "trades": "1",
+        "win": "100%",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "socket_disconnected_after_priced_account",
+      "baseline": {
+        "hero": "$10,100.00",
+        "performance": "+$100.00 (+1.00%) session",
+        "trades": "1",
+        "win": "100%",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": false
+      },
+      "candidate": {
+        "hero": "$--.--",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "--",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": false
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "retained_page_new_account_baseline",
+      "baseline": {
+        "hero": "$1,000.00",
+        "performance": "$-9000.00 (-90.00%) session",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "90%",
+        "riskLevel": "DANGER",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$1,000.00",
+        "performance": "+$0.00 (+0.00%) since start",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "new_page_same_new_account",
+      "baseline": {
+        "hero": "$1,000.00",
+        "performance": "+$0.00 (+0.00%) session",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$1,000.00",
+        "performance": "+$0.00 (+0.00%) since start",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "short_open_loss",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "$-50.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "$-50.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "closed_loss",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "0%",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) since start",
+        "trades": "1",
+        "win": "0%",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "legacy_unknown_outcome_clears_win_rate",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "Synthetic legacy closed-trade record; actual statistic producer and renderer execute."
+    },
+    {
+      "name": "bot_disconnect_market_stream_continues_120s",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "fresh_page_after_bot_disconnect",
+      "baseline": {
+        "hero": "$--.--",
+        "performance": "awaiting state_update",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "0%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$--.--",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "--",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "actual producer/transport path using synthetic inputs"
+    },
+    {
+      "name": "legacy_compatibility_inputs_after_owned_snapshot",
+      "baseline": {
+        "hero": "$123,456.00",
+        "performance": "+$122456.00 (+12245.60%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "100%",
+        "riskLevel": "DANGER",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "boundary": "No active production producer found for balance_update or risk:update; tests ownership exclusion only."
+    },
+    {
+      "name": "unrelayed_state_frame_without_owner",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$--.--",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "--",
+        "win": "--",
+        "unrealized": "--",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "Direct naked frame; current customer relay stamps ownerId."
+    },
+    {
+      "name": "partial_frame_missing_baseline",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (percentage unavailable) since start",
+        "trades": "1",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "Malformed boundary fixture; current StateManager normally emits initialBalance."
+    },
+    {
+      "name": "partial_frame_missing_pnl_counts",
+      "baseline": {
+        "hero": "$950.00",
+        "performance": "$-50.00 (-5.00%) session",
+        "trades": "0",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "5%",
+        "riskLevel": "SAFE",
+        "connected": true
+      },
+      "candidate": {
+        "hero": "$950.00",
+        "performance": "Account P&L unavailable; awaiting snapshot",
+        "trades": "--",
+        "win": "--",
+        "unrealized": "+$0.00",
+        "riskPercent": "--",
+        "riskLevel": "WAIT",
+        "connected": true
+      },
+      "boundary": "Malformed boundary fixture; current StateManager emits these fields."
+    }
+  ]
+}

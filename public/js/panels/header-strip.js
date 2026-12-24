@@ -2,18 +2,18 @@
  * header-strip.js - HeaderStrip: Dashboard Header Panel
  *
  * The topmost persistent UI element containing brand identity, live system state,
- * and account/session context.
+ * and saved account context.
  *
  * What it renders:
  *   [LEFT]   OGZPrime logo + tagline ("Neural Ensemble - Real-Time Data")
- *   [CENTER] Hero: total account equity, session P&L, session trade count + win rate
+ *   [CENTER] Hero: total account equity, P&L since saved start, trade count + win rate
  *   [RIGHT]  Status cluster: DATA/BOT/TRAI lights, Risk Budget meter, Account selector
  *
  * State tracking:
  *   - Account equity: explicit state_update.equity
- *   - Session P&L: totalPnL since session open
- *   - Session trade count + win rate (from state_update.tradeCount + tradePNL ledger)
- *   - Risk budget: drawdown from session-open as percentage of session-open equity
+ *   - Account P&L: explicit totalPnL, relative to explicit initialBalance
+ *   - Trade count + win rate: authoritative state_update closed-trade statistics
+ *   - Header loss meter: loss below saved initialBalance, not a session risk limit
  *   - Three status lights: DATA (price ticks), BOT (bot_thinking), TRAI (narrator_event)
  *
  * Self-registers as OGZ.HeaderStrip via OGZ.register().
@@ -27,7 +27,7 @@
  *                        Shape: { type:'state_update', state:{ position, equity,
  *                        balance, totalBalance, realizedPnL, unrealizedPnL, totalPnL,
  *                        tradeCount, dailyTradeCount, recoveryMode }, timestamp }
- *   - 'balance_update' -> equity fallback: { type:'balance_update', equity }
+ *   - 'socket_disconnected' -> clear account figures until a fresh snapshot
  *   - 'bot_state'      -> runtime posture banner. Shape:
  *                        { type:'bot_state', mode, reason, next_active_at,
  *                          active_strategies, active_brokers, timestamp }
@@ -36,14 +36,9 @@
  *                        data:{ reasoning, price, regime, module }, strategy_stack }
  *   - 'narrator_event' -> TradeNarrator.broadcast. TRAI-light heartbeat.
  *                        Shape: { type:'narrator_event', subtype, text, timestamp }
- *   - 'trade'          -> OrderExecutor; session win/loss tally.
- *                        Shape: { type:'trade', action, direction, price, pnl,
- *                        timestamp, confidence }
  *
  * Listens to OGZ.bus events:
  *   - account:change - when dropdown selects a new account
- *   - risk:update    - when an external RiskGauge module reports new budget
- *                      (overrides the auto-derived value)
  *
  * Graceful fallback: displays "--" placeholders if no events arrive.
  * No console.log in production code.
@@ -54,14 +49,13 @@
  *   getAccount() - return current account name
  *   getEquity() - return the current equity snapshot
  *   setStatusLight(name, active, error) - update DATA/BOT/TRAI state
- *   setRiskBudget(percent, level) - update risk gauge (SAFE/WARN/DANGER)
  *   teardown() - remove DOM, listeners, styles
  *   _compute() - debug helper: return internal state snapshot
  *
  * @typedef {Object} HeaderState
  * @property {number} equity - current account equity
- * @property {number} equityDelta - session P&L in dollars
- * @property {number} equityDeltaPercent - session P&L in percent
+ * @property {number} totalPnL - account P&L since saved start in dollars
+ * @property {number} totalPnLPercent - account P&L relative to saved initialBalance
  * @property {number} riskBudget - 0..100 percentage
  * @property {string} riskLevel - 'SAFE' | 'WARN' | 'DANGER'
  * @property {Object} statusLights - {data, bot, trai}; each {active: bool, error: bool}
@@ -97,22 +91,20 @@
         // Account equity hero (real account dollars, NOT asset price)
         equity: null,              // explicit account equity; null means unavailable
         unrealizedPnL: null,
-        sessionTotalPnL: 0,        // totalPnL since session open
-        sessionOpenEquity: 0,      // captured on first state_update - for risk %
-        sessionTradeCount: 0,
-        sessionWins: 0,
-        sessionLosses: 0,
+        totalPnL: null,            // same authoritative snapshot as equity
+        initialBalance: null,     // saved account starting balance, not browser/session open
+        tradeCount: null,
+        ownerId: null,
         // Authoritative win stats from state_update (StateManager closedTrades
         // ledger). null until the first frame carrying them arrives — the
         // header renders '--' rather than a fabricated 0%.
         closedTradeCount: null,
         winningTrades: null,
+        losingTrades: null,
         priceHistory: [],          // for DATA-light idle detection
-        externalRiskOverride: null,// non-null = use external RiskGauge value
-
-        // Risk budget - auto-derived unless external override fires
-        riskBudget: 0,             // 0..100 (% of session-open equity burned)
-        riskLevel: 'SAFE',         // 'SAFE' | 'WARN' | 'DANGER'
+        // Account loss display; execution risk belongs to the backend.
+        riskBudget: null,          // 0..100 (% loss below saved starting balance)
+        riskLevel: 'WAIT',         // 'WAIT' | 'SAFE' | 'WARN' | 'DANGER'
 
         // Status lights
         statusLights: {
@@ -527,9 +519,9 @@
                 <div class="hs-hero-price-main" id="hsHeroPriceMain">$--.--</div>
                 <div class="hs-hero-price-delta" id="hsHeroPriceDelta">awaiting state_update</div>
                 <div class="hs-hero-session-meta" id="hsHeroSessionMeta">
-                    <span class="hs-meta-key">trades</span><span class="hs-meta-val" data-k="trades">0</span>
+                    <span class="hs-meta-key">trades</span><span class="hs-meta-val" data-k="trades">--</span>
                     <span class="hs-meta-key">win</span><span class="hs-meta-val" data-k="win">--</span>
-                    <span class="hs-meta-key">unr</span><span class="hs-meta-val" data-k="unr">$0.00</span>
+                    <span class="hs-meta-key">unr</span><span class="hs-meta-val" data-k="unr">--</span>
                 </div>
             </div>
 
@@ -551,9 +543,9 @@
                     </div>
                 </div>
 
-                <div class="hs-risk-budget" title="Risk budget - how much of your session-opening equity has been drawn down. The percentage is current drawdown; the label escalates SAFE -> WARN -> DANGER as it grows.">
-                    <div class="hs-risk-budget-percent" id="hsRiskPercent">0%</div>
-                    <div class="hs-risk-budget-level" id="hsRiskLevel">SAFE</div>
+                <div class="hs-risk-budget" title="Loss below the saved account starting balance, capped at 100%. This header display is not a session loss limit or an execution permission. Existing display bands: SAFE below 20%, WARN from 20%, DANGER from 50%.">
+                    <div class="hs-risk-budget-percent" id="hsRiskPercent">--</div>
+                    <div class="hs-risk-budget-level" id="hsRiskLevel">WAIT</div>
                 </div>
 
                 <select class="hs-account-selector" id="hsAccountSelector">
@@ -600,32 +592,33 @@
             } else {
                 state.domRefs.heroPriceMain.textContent = '$--.--';
             }
-            state.domRefs.heroPriceMain.classList.toggle('neg', Number.isFinite(state.equity) && state.equity < state.sessionOpenEquity);
+            state.domRefs.heroPriceMain.classList.toggle('neg', Number.isFinite(state.totalPnL) && state.totalPnL < 0);
         }
 
-        // Delta: session P&L vs session-open equity
+        // The producer supplies P&L since the saved account start. Do not reconstruct a baseline.
         if (state.domRefs.heroPriceDelta) {
-            if (Number.isFinite(state.equity) && state.sessionOpenEquity > 0) {
-                const delta = state.equity - state.sessionOpenEquity;
-                const deltaPct = (delta / state.sessionOpenEquity) * 100;
+            state.domRefs.heroPriceDelta.title = 'StateManager totalPnL since the saved account starting balance; includes realized and unrealized P&L. Not browser-session or daily P&L.';
+            if (Number.isFinite(state.totalPnL)) {
+                const delta = state.totalPnL;
+                const deltaPct = state.initialBalance > 0 ? (delta / state.initialBalance) * 100 : null;
                 const sign = delta >= 0 ? '+' : '';
                 state.domRefs.heroPriceDelta.textContent =
-                    `${sign}$${delta.toFixed(2)} (${sign}${deltaPct.toFixed(2)}%) session`;
+                    `${sign}$${delta.toFixed(2)} (${deltaPct === null ? 'percentage unavailable' : sign + deltaPct.toFixed(2) + '%'}) since start`;
                 const isNeg = delta < 0;
                 state.domRefs.heroPriceDelta.classList.toggle('pos', !isNeg);
                 state.domRefs.heroPriceDelta.classList.toggle('neg', isNeg);
             } else {
-                state.domRefs.heroPriceDelta.textContent = 'awaiting state_update';
+                state.domRefs.heroPriceDelta.textContent = 'Account P&L unavailable; awaiting snapshot';
                 state.domRefs.heroPriceDelta.classList.remove('pos', 'neg');
             }
         }
 
-        // Session meta line: trades, win%, unrealized P&L
+        // Account snapshot statistics, not a separate browser-session tally.
         if (state.domRefs.heroSessionMeta) {
             const tradesEl = state.domRefs.heroSessionMeta.querySelector('[data-k="trades"]');
             const winEl    = state.domRefs.heroSessionMeta.querySelector('[data-k="win"]');
             const unrEl    = state.domRefs.heroSessionMeta.querySelector('[data-k="unr"]');
-            if (tradesEl) tradesEl.textContent = String(state.sessionTradeCount);
+            if (tradesEl) tradesEl.textContent = Number.isFinite(state.tradeCount) ? String(state.tradeCount) : '--';
             if (winEl) {
                 // Win% truth (2026-07-01): authoritative stats from
                 // state_update (StateManager closedTrades ledger). The old
@@ -737,22 +730,16 @@
         el.className = `hs-bot-state-banner ${classifyBotState(state.botState.mode)}`;
     }
 
-    // Auto-derive risk meter from session drawdown (if no external override).
-    // Risk = % of session-open equity currently burned (cap at 100).
+    // Header loss display uses the same account snapshot as the P&L headline.
+    // Existing display bands are not backend risk policy or a session loss limit.
     function recomputeRiskBudget() {
-        if (state.externalRiskOverride != null) return; // external module wins
-        if (!Number.isFinite(state.equity)) {
+        if (!Number.isFinite(state.totalPnL) || !(state.initialBalance > 0)) {
             state.riskBudget = null;
             state.riskLevel = 'WAIT';
             return;
         }
-        if (state.sessionOpenEquity <= 0) {
-            state.riskBudget = 0;
-            state.riskLevel = 'SAFE';
-            return;
-        }
-        const drawdown = Math.max(0, state.sessionOpenEquity - state.equity);
-        const pct = Math.min(100, (drawdown / state.sessionOpenEquity) * 100);
+        const drawdown = Math.max(0, -state.totalPnL);
+        const pct = Math.min(100, (drawdown / state.initialBalance) * 100);
         state.riskBudget = pct;
         if (pct >= 50) state.riskLevel = 'DANGER';
         else if (pct >= 20) state.riskLevel = 'WARN';
@@ -805,79 +792,44 @@
     }
 
     // 'state_update' - StateManager's authoritative account snapshot.
-    // Drives equity hero, session P&L delta, win-rate, risk meter.
+    // Replaces all account fields together; no first-frame/browser baseline survives.
     function handleStateUpdate(d) {
-        try {
-            const s = d && d.state ? d.state : (d && d.data && d.data.state) ? d.data.state : null;
-            if (!s) return;
+        const ownerId = typeof d?.ownerId === 'string' && d.ownerId ? d.ownerId : null;
+        const s = ownerId && (d.state || d.data?.state) || {};
+        const equity = Number.isFinite(s.equity) ? s.equity : null;
+        const unr = Number.isFinite(s.unrealizedPnL) ? s.unrealizedPnL : null;
+        const totPnL = Number.isFinite(s.totalPnL) ? s.totalPnL : null;
+        const trades = Number.isFinite(s.tradeCount) ? s.tradeCount : null;
 
-            if (!Object.prototype.hasOwnProperty.call(s, 'equity')) return;
-            const equity = Number.isFinite(s.equity) ? s.equity : null;
-            const unr = Number.isFinite(s.unrealizedPnL) ? s.unrealizedPnL : null;
-            const totPnL = Number.isFinite(s.totalPnL) ? s.totalPnL : null;
-            const trades  = Number(s.tradeCount || 0);
+        const prevEquity = state.equity;
+        state.ownerId = ownerId;
+        state.unrealizedPnL = unr;
+        state.equity = equity;
+        state.totalPnL = totPnL;
+        state.initialBalance = Number.isFinite(s.initialBalance) && s.initialBalance > 0 ? s.initialBalance : null;
+        state.tradeCount = trades;
 
-            const prevEquity = state.equity;
-            state.unrealizedPnL = unr;
-            state.equity = equity;
-            state.sessionTotalPnL = totPnL;
-            state.sessionTradeCount = trades;
+        // Authoritative win stats (StateManager closedTrades ledger).
+        // An explicit unavailable outcome clears stale percentages.
+        // null must not become a fabricated zero through Number(null).
+        state.closedTradeCount = Number.isFinite(s.closedTradeCount) ? s.closedTradeCount : null;
+        state.winningTrades = Number.isFinite(s.winningTrades) ? s.winningTrades : null;
+        state.losingTrades = Number.isFinite(s.losingTrades) ? s.losingTrades : null;
 
-            // Authoritative win stats (StateManager closedTrades ledger).
-            // An explicit unavailable outcome clears stale percentages.
-            // null must not become a fabricated zero through Number(null).
-            if ('closedTradeCount' in s || 'winningTrades' in s) {
-                state.closedTradeCount = Number.isFinite(s.closedTradeCount) ? s.closedTradeCount : null;
-                state.winningTrades = Number.isFinite(s.winningTrades) ? s.winningTrades : null;
-            }
+        recomputeRiskBudget();
 
-            // Capture session-open equity on first real state_update.
-            // Walk back to the pre-PnL principal so the % delta is correct
-            // regardless of when the dashboard joined the session.
-            if (state.sessionOpenEquity === 0 && equity !== null && totPnL !== null) {
-                state.sessionOpenEquity = equity - totPnL;
-                if (state.sessionOpenEquity <= 0) state.sessionOpenEquity = equity;
-            }
+        // Flash hero on equity change
+        if (state.domRefs.heroPriceMain && equity !== null && prevEquity !== null && Math.abs(state.equity - prevEquity) > 0.005) {
+            const dir = state.equity >= prevEquity ? 'flash-up' : 'flash-down';
+            state.domRefs.heroPriceMain.classList.remove('flash-up', 'flash-down');
+            state.domRefs.heroPriceMain.classList.add(dir);
+            setTimeout(() => {
+                state.domRefs.heroPriceMain &&
+                    state.domRefs.heroPriceMain.classList.remove(dir);
+            }, PRICE_FLASH_MS);
+        }
 
-            // Recovery mode = bot self-flagged drawdown trigger -> DANGER lock
-            if (s.recoveryMode && state.externalRiskOverride == null) {
-                state.riskLevel = 'DANGER';
-                state.riskBudget = Math.max(state.riskBudget, 50);
-            } else {
-                recomputeRiskBudget();
-            }
-
-            // Flash hero on equity change
-            if (state.domRefs.heroPriceMain && equity !== null && prevEquity !== null && Math.abs(state.equity - prevEquity) > 0.005) {
-                const dir = state.equity >= prevEquity ? 'flash-up' : 'flash-down';
-                state.domRefs.heroPriceMain.classList.remove('flash-up', 'flash-down');
-                state.domRefs.heroPriceMain.classList.add(dir);
-                setTimeout(() => {
-                    state.domRefs.heroPriceMain &&
-                        state.domRefs.heroPriceMain.classList.remove(dir);
-                }, PRICE_FLASH_MS);
-            }
-
-            updateDisplay();
-        } catch (_) { /* swallow */ }
-    }
-
-    // 'balance_update' - equity fallback for dashboards that arrive after StateManager.
-    // Shape: { type:'balance_update', equity }
-    function handleBalanceUpdate(d) {
-        try {
-            const data = (d && d.data) ? d.data : d;
-            if (!data || !Object.prototype.hasOwnProperty.call(data, 'equity')) return;
-            const equity = Number.isFinite(data.equity) ? data.equity : null;
-            state.equity = equity;
-            if (state.sessionOpenEquity === 0 && equity !== null) state.sessionOpenEquity = equity;
-            if (equity === null) {
-                state.unrealizedPnL = null;
-                state.sessionTotalPnL = null;
-            }
-            recomputeRiskBudget();
-            updateDisplay();
-        } catch (_) { /* swallow */ }
+        updateDisplay();
     }
 
     function handleBotState(d) {
@@ -912,43 +864,9 @@
         updateDisplay();
     }
 
-    // 'trade' - session win/loss tally. Bot shape:
-    //   { type:'trade', action:'BUY'|'SELL', direction, price, pnl, timestamp, confidence }
-    // Only SELL events carry final pnl (BUY pnl is 0). Count both as a trade
-    // increment; classify win/loss strictly by SELL.pnl sign.
-    function handleTrade(d) {
-        try {
-            const data = (d && d.data) ? d.data : d;
-            if (data.action === 'SELL') {
-                const pnl = Number(data.pnl || 0);
-                if (pnl > 0) state.sessionWins++;
-                else if (pnl < 0) state.sessionLosses++;
-            }
-            // Do not increment sessionTradeCount here - state_update.tradeCount
-            // is authoritative and arrives right after each trade. Avoids
-            // double-counting if both fire.
-            updateDisplay();
-        } catch (_) { /* swallow */ }
-    }
-
-    // External RiskGauge override (bus event)
-    function handleRiskUpdate(data) {
-        try {
-            if (typeof data === 'string') data = JSON.parse(data);
-            const pct = Number(data && data.percent);
-            const lvl = data && data.level;
-            if (!isFinite(pct)) return;
-            state.externalRiskOverride = pct;
-            state.riskBudget = Math.max(0, Math.min(100, pct));
-            state.riskLevel = lvl || (pct >= 50 ? 'DANGER' : pct >= 20 ? 'WARN' : 'SAFE');
-            updateDisplay();
-        } catch (_) { /* swallow */ }
-    }
-
     // ─── Bus Event Listeners ────────────────────────────────────────────
     function subscribeToEvents() {
         if (OGZ && OGZ.bus) {
-            OGZ.bus.on('risk:update', handleRiskUpdate);
             OGZ.bus.on('account:change', (data) => {
                 if (data && data.account) {
                     state.currentAccount = data.account;
@@ -983,15 +901,14 @@
                     return;
                 }
                 socket.registerHandler('price', (e) => { try { handlePrice(e); } catch (_) {} });
-                socket.registerHandler('state_update', (e) => { try { handleStateUpdate(e); } catch (_) {} });
-                socket.registerHandler('balance_update', (e) => { try { handleBalanceUpdate(e); } catch (_) {} });
+                socket.registerHandler('state_update', handleStateUpdate);
+                socket.registerHandler('socket_disconnected', () => handleStateUpdate(null));
                 socket.registerHandler('bot_state', (e) => { try { handleBotState(e); } catch (_) {} });
                 socket.registerHandler('bot_thinking', (e) => { try { handleBotThinking(e); } catch (_) {} });
                 socket.registerHandler('narrator_event', (e) => { try { handleNarratorEvent(e); } catch (_) {} });
-                socket.registerHandler('trade', (e) => { try { handleTrade(e); } catch (_) {} });
             })();
 
-            // Subscribe to bus events (account:change, risk:update)
+            // Subscribe to account selector events.
             subscribeToEvents();
 
             state.mounted = true;
@@ -1013,14 +930,15 @@
             return {
                 equity: state.equity,
                 unrealizedPnL: state.unrealizedPnL,
-                sessionPnL: state.equity === null ? null : state.equity - state.sessionOpenEquity,
-                sessionPnLPercent: state.equity !== null && state.sessionOpenEquity > 0
-                    ? ((state.equity - state.sessionOpenEquity) / state.sessionOpenEquity) * 100
+                totalPnL: state.totalPnL,
+                totalPnLPercent: state.totalPnL !== null && state.initialBalance > 0
+                    ? (state.totalPnL / state.initialBalance) * 100
                     : null,
-                sessionOpenEquity: state.sessionOpenEquity,
-                trades: state.sessionTradeCount,
-                wins: state.sessionWins,
-                losses: state.sessionLosses,
+                initialBalance: state.initialBalance,
+                ownerId: state.ownerId,
+                trades: state.tradeCount,
+                wins: state.winningTrades,
+                losses: state.losingTrades,
             };
         },
 
@@ -1030,12 +948,6 @@
                 state.statusLights[name].error = !!error;
                 updateDisplay();
             }
-        },
-
-        setRiskBudget(percent, level) {
-            state.riskBudget = Math.max(0, Math.min(100, percent || 0));
-            state.riskLevel = level || 'SAFE';
-            updateDisplay();
         },
 
         teardown() {
@@ -1078,14 +990,12 @@
                 mounted: state.mounted,
                 equity: state.equity,
                 unrealizedPnL: state.unrealizedPnL,
-                sessionTotalPnL: state.sessionTotalPnL,
-                sessionOpenEquity: state.sessionOpenEquity,
-                sessionTradeCount: state.sessionTradeCount,
-                sessionWins: state.sessionWins,
-                sessionLosses: state.sessionLosses,
+                totalPnL: state.totalPnL,
+                initialBalance: state.initialBalance,
+                tradeCount: state.tradeCount,
+                ownerId: state.ownerId,
                 riskBudget: state.riskBudget,
                 riskLevel: state.riskLevel,
-                externalRiskOverride: state.externalRiskOverride,
                 statusLights: JSON.parse(JSON.stringify(state.statusLights)),
                 botState: state.botState ? { ...state.botState } : null,
                 currentAccount: state.currentAccount,

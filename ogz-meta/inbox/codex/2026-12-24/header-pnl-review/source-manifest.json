@@ -1,0 +1,116 @@
+{
+  "baselineRef": "0b0d94e2748c258161ddee6514b4f0b2bafef70a",
+  "baselineTree": "0f5759c1cf13ce4f3acee023496ce63f4278b3a8",
+  "baselineSources": {
+    "public/js/panels/header-strip.js": "eabf75976a36d0f0f1f6871dbec727295562e954065967bd9f0aeec1fc810075",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+    "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "candidateSources": {
+    "ogz-meta/inbox/codex/2026-12-24/header-pnl-truth/fixtures/header-strip.candidate.js": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+    "ogzprime-ssl-server.js": "ecbd1706ebcb553db231ec3e6dc600778e97469eab67528420efcc5c2e8c6062",
+    "foundation/ConfigLoader.js": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd",
+    "core/FeeModel.js": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "loadedProductionModules": [
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "c46954da3e5ccfe0e63963d0c6daa736954d0660848014c3ba9e508da247b3dd"
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+    },
+    {
+      "path": "core/TradeNarrator.js",
+      "sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878"
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa"
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4"
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f"
+    }
+  ],
+  "additionalReadSources": {
+    "config/settings.json": "755739207ae7ab2da0f99ffb9790ded88f2d4dc34abb83e70f3d376649cb53ff",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+    "core/dto/ExitContractOwnership.js": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+    "public/js/core.js": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+    "public/js/panels/risk-gauge.js": "14cfff4a0c38851548d338cff9140f6df2600be688e92b75a546661c0a756da6",
+    "public/js/run-frontend-empire-v2.js": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+    "public/unified-dashboard-v2.html": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f"
+  },
+  "fixture": {
+    "path": "ogz-meta/inbox/codex/2026-12-24/header-pnl-review/fixtures/account-performance-review.cjs",
+    "sha256": "5b94af185c33e42f5a7ec075df8db065fdd2a491de00478756147837117c6f64"
+  },
+  "archive": {
+    "path": "ogz-meta/inbox/codex/2026-12-24/header-pnl-review/execution-evidence.tar.gz",
+    "sha256": "0d8ba170154453a5114bf0e91c4a41ecca0168bde3cabc5ab12159ab1f361944",
+    "bytes": 15252,
+    "verifiedMembers": {
+      "baseline-run-1.log": {
+        "sha256": "d8cab955cdbc803b7b9b2c7621e3c400ffc08ae8c976f97b2d5891663221d275",
+        "bytes": 1923
+      },
+      "baseline-run-2.log": {
+        "sha256": "d8cab955cdbc803b7b9b2c7621e3c400ffc08ae8c976f97b2d5891663221d275",
+        "bytes": 1923
+      },
+      "baseline-run-3.log": {
+        "sha256": "52e045084e01debf12ceac14c110a11cd4d8aac0aea1edfe66184571c7e71c05",
+        "bytes": 14839
+      },
+      "baseline-run-4.log": {
+        "sha256": "c2cc53cbfead457bd2bb85a1e1d706012fa316e908b9ed1245fe61afec3ef0cf",
+        "bytes": 20273
+      },
+      "candidate-run-1.log": {
+        "sha256": "e860d30970f5788eeb07c9336a87f8b5e747cc552fe9f95bd8af1bae76d58af8",
+        "bytes": 15769
+      },
+      "candidate-run-2.log": {
+        "sha256": "b2606fb38dc6906830b8c858af604cdc059ea73c9b2fda5ab420ceced9047164",
+        "bytes": 21691
+      },
+      "fixtures/header-strip.candidate-1d2d1af.js": {
+        "sha256": "1d2d1af7a3ca32f8e80b6df9f86963e3f61afd7b58aae42fd16bca20a31ba118",
+        "bytes": 41709
+      }
+    }
+  }
+}

@@ -36,6 +36,18 @@ limits; recording them does not change their configuration or calibration status
   Profitability calibration is later work. Record absent controls and hardcoded
   trading values explicitly; do not hide them behind a tuning-pending label.
 
+## December 24 — Header display bands are not trading controls
+
+The [account P&L header repair](../../2026-12-24/header-pnl-truth/README.md)
+introduces no provisional trading value. It preserves the existing hardcoded
+header display bands: SAFE below **20%**, WARN from **20%**, DANGER from **50%**,
+with displayed loss capped at **100%**. The denominator is the current snapshot's
+saved `initialBalance`; the numerator is loss below that saved start. These labels
+are display-only, are not command-center controls, and do not govern order
+permission or a session loss limit. The tooltip now states that distinction.
+No calibration, recommended risk percentage or new configurable policy is implied.
+The separate RiskGauge and actual backend risk controls are unchanged.
+
 ## December 24 — Actual customer control surface and effect timing
 
 [Public-browser receipts](../../2026-12-24/stop3-customer-browser/README.md) observe
