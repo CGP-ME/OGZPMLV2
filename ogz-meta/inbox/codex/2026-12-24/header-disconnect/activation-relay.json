@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-websocket",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-24T06:25:04.267857+00:00",
+  "completedAt": "2026-12-24T06:25:05.556359+00:00",
+  "sourceCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "remoteCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "exitCode": 0,
+  "stateBeforeSha256": "6bd5809f10b0b9322cfab2cead00b4d1356de690769fb4d657f28f5c753b7666",
+  "sourceManifestSha256": "c5f0ea896cce6834f96172c659e2bdf18d16f8b5702176cdcf63949d330ae1c7",
+  "stdoutAndStderrSha256": "2063ea63e61de09b69b9920bf7607c5dabb46ed5042c301d7aff0e030e900349",
+  "purpose": "Load reviewed server notification",
+  "authorization": "Trey standing necessary paper-restart approval and explicit disconnect-repair actual-browser verification approval"
+}

@@ -1,0 +1,69 @@
+{
+  "sourceCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "remoteCommitAtActivation": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "observedAt": "2026-12-24T06:26:09.929563+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1434786,
+      "status": "online",
+      "startedAtMs": 1797994039050,
+      "restartCount": 2,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1735240,
+      "status": "online",
+      "startedAtMs": 1798093505469,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1434784,
+      "status": "online",
+      "startedAtMs": 1797994039002,
+      "restartCount": 2,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 1735515,
+      "status": "online",
+      "startedAtMs": 1798093531833,
+      "restartCount": 9,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "relayAndBotEachRestartedOnce": true,
+  "supervisorAndCheckoutNotRestarted": true,
+  "sourceFilesMatched": 679,
+  "canonicalConfigsAndCredentialsUnchanged": true,
+  "savedPositionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.006619647931353077,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2310,
+  "completedRecordCountAfter": 2310,
+  "actualBrowserDisconnectRecoveryPassed": true,
+  "pauseReason": null,
+  "symbolHaltCount": 3,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "privateBrowserEvidenceSha256": "d3cc25003bda260aa499f64236a9d4ae173a9089fec4c051c4a83d0a992e660f",
+  "limits": "Actual public Chromium with retained dashboard transport and a controlled paper-bot restart; no forced trade, real broker fill or whole-dashboard/Stop-3 acceptance."
+}

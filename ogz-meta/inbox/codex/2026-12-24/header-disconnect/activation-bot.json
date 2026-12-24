@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-24T06:25:30.323425+00:00",
+  "completedAt": "2026-12-24T06:25:31.878159+00:00",
+  "sourceCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "remoteCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+  "exitCode": 0,
+  "stateBeforeSha256": "6bd5809f10b0b9322cfab2cead00b4d1356de690769fb4d657f28f5c753b7666",
+  "sourceManifestSha256": "c5f0ea896cce6834f96172c659e2bdf18d16f8b5702176cdcf63949d330ae1c7",
+  "stdoutAndStderrSha256": "83b86eeb3064a31a25f9b14fdefd48c4030a8bec928a830d478c89f0806d67bf",
+  "purpose": "Observe actual bot disconnect/reconnect while public dashboard remains connected",
+  "authorization": "Trey standing necessary paper-restart approval and explicit disconnect-repair actual-browser verification approval"
+}

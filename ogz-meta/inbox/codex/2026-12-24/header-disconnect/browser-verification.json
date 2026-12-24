@@ -1,0 +1,143 @@
+{
+  "startedAt": "2026-12-24T06:25:15.833Z",
+  "pageErrors": [],
+  "localSourceOverride": false,
+  "fabricatedFrames": false,
+  "observations": [
+    {
+      "event": "initial",
+      "observedAt": "2026-12-24T06:25:19.148Z",
+      "connected": true,
+      "message": null,
+      "view": {
+        "equity": "$6,317.82",
+        "pnl": "$-3682.18 (-36.82%) since start",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "api": {
+          "equity": 6317.823966857444,
+          "unrealizedPnL": 1.1780077221837928,
+          "totalPnL": -3682.1760331425558,
+          "totalPnLPercent": -36.82176033142556,
+          "initialBalance": 10000,
+          "ownerId": "connection-1",
+          "trades": 2311,
+          "wins": null,
+          "losses": null
+        }
+      }
+    },
+    {
+      "event": "bot_disconnected",
+      "observedAt": "2026-12-24T06:25:31.257Z",
+      "connected": true,
+      "message": {
+        "type": "bot_disconnected",
+        "ownerId": "connection-1",
+        "timestamp": 1798093531256
+      },
+      "view": {
+        "equity": "$--.--",
+        "pnl": "Account P&L unavailable; awaiting snapshot",
+        "risk": "--",
+        "riskLevel": "WAIT",
+        "api": {
+          "equity": null,
+          "unrealizedPnL": null,
+          "totalPnL": null,
+          "totalPnLPercent": null,
+          "initialBalance": null,
+          "ownerId": null,
+          "trades": null,
+          "wins": null,
+          "losses": null
+        }
+      }
+    },
+    {
+      "event": "state_update",
+      "observedAt": "2026-12-24T06:25:34.195Z",
+      "connected": true,
+      "message": {
+        "type": "state_update",
+        "ownerId": "connection-2",
+        "timestamp": 1798093534175,
+        "state": {
+          "equity": 6317.616771877193,
+          "totalPnL": -3682.383228122807,
+          "initialBalance": 10000,
+          "unrealizedPnL": 0.9708127419326047,
+          "tradeCount": 2311,
+          "closedTradeCount": 2310,
+          "winningTrades": null,
+          "losingTrades": null
+        }
+      },
+      "view": {
+        "equity": "$6,317.62",
+        "pnl": "$-3682.38 (-36.82%) since start",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "api": {
+          "equity": 6317.616771877193,
+          "unrealizedPnL": 0.9708127419326047,
+          "totalPnL": -3682.383228122807,
+          "totalPnLPercent": -36.82383228122807,
+          "initialBalance": 10000,
+          "ownerId": "connection-2",
+          "trades": 2311,
+          "wins": null,
+          "losses": null
+        }
+      }
+    },
+    {
+      "event": "state_update",
+      "observedAt": "2026-12-24T06:26:04.350Z",
+      "connected": true,
+      "message": {
+        "type": "state_update",
+        "ownerId": "connection-2",
+        "timestamp": 1798093564201,
+        "state": {
+          "equity": 6317.5929411446405,
+          "totalPnL": -3682.4070588553595,
+          "initialBalance": 10000,
+          "unrealizedPnL": 0.9469820093800081,
+          "tradeCount": 2311,
+          "closedTradeCount": 2310,
+          "winningTrades": null,
+          "losingTrades": null
+        }
+      },
+      "view": {
+        "equity": "$6,317.59",
+        "pnl": "$-3682.41 (-36.82%) since start",
+        "risk": "37%",
+        "riskLevel": "WARN",
+        "api": {
+          "equity": 6317.5929411446405,
+          "unrealizedPnL": 0.9469820093800081,
+          "totalPnL": -3682.4070588553595,
+          "totalPnLPercent": -36.824070588553596,
+          "initialBalance": 10000,
+          "ownerId": "connection-2",
+          "trades": 2311,
+          "wins": null,
+          "losses": null
+        }
+      }
+    }
+  ],
+  "dashboardSocketOpened": 1,
+  "dashboardSocketClosed": 0,
+  "browserVersion": "156.0.8078.4",
+  "servedHeaderSha256": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57",
+  "pageStatus": 200,
+  "pageCacheControl": "no-store\nno-store",
+  "disconnectScreenshotCapturedWhileUnavailable": true,
+  "canonicalConfigsAndCredentialsUnchanged": true,
+  "completed": true,
+  "finishedAt": "2026-12-24T06:26:04.404Z",
+  "ownerIdentifiers": "Stable aliases; exact frame identities retained privately."
+}

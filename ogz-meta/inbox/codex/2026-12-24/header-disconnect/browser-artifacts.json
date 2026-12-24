@@ -1,0 +1,28 @@
+{
+  "renderedScreenshotsVisuallyInspected": [
+    "header-bot-disconnected.png",
+    "header-bot-reconnected.png"
+  ],
+  "artifacts": [
+    {
+      "privatePath": "private/header-before-disconnect.png",
+      "bytes": 50234,
+      "sha256": "64b8afa59e9e95655fe94ae9ad4ce5e93670b2c821add183b169ff52dd0cdf43"
+    },
+    {
+      "privatePath": "private/header-bot-disconnected.png",
+      "bytes": 42794,
+      "sha256": "39a6c3f52041231c38b1775434bb1c13bb108fb662efdbc763efe2fc36c93237"
+    },
+    {
+      "privatePath": "private/header-bot-reconnected.png",
+      "bytes": 51766,
+      "sha256": "6493e80fa4986e23989b19e7183f4d68822a055aaad6b584fad18b879b9106ab"
+    },
+    {
+      "privatePath": "private/browser-full.json",
+      "bytes": 4193,
+      "sha256": "d3cc25003bda260aa499f64236a9d4ae173a9089fec4c051c4a83d0a992e660f"
+    }
+  ]
+}

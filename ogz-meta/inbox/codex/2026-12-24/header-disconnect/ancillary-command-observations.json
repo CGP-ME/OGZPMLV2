@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-24T06:30:30.261285+00:00",
+  "disk": {
+    "argv": [
+      "df",
+      "-h",
+      "/"
+    ],
+    "exitCode": 0,
+    "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/vda2       328G  182G  133G  58% /\n"
+  },
+  "pushObservation": {
+    "argv": [
+      "git",
+      "push",
+      "origin",
+      "codex/archive-legacy-env"
+    ],
+    "deliveredCommit": "dad3177d5aca4cc295d111737c51eacfc54a0c3b",
+    "source": "Parent transcription of completed exec tool output (session 23799, final chunk dc836f); not a fresh dependency audit.",
+    "exitCode": 0,
+    "reportedDefaultBranchAdvisories": {
+      "total": 122,
+      "critical": 2,
+      "high": 42,
+      "moderate": 67,
+      "low": 11
+    },
+    "providerLink": "https://github.com/CGP-ME/OGZPMLV2/security/dependabot"
+  }
+}
