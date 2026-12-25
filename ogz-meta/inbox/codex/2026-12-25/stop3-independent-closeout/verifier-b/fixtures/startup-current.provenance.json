@@ -1,0 +1,7 @@
+{
+  "source": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/fixtures/startup-qualified-price.cjs",
+  "sha256": "fbc817d11ed8fb11f6dc1a5e76afb66b5b58ad33f0c422c87aa9eda467eff77e",
+  "changes": [
+    "Added synthetic subscribeToTicker transport method required by current SessionRouter; no logic owner replaced"
+  ]
+}

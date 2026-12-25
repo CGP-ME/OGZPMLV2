@@ -1,0 +1,71 @@
+{
+  "label": "item8-learned-domain",
+  "startedUtc": "2026-12-25T06:49:01.861776+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "tree": "235e4a55cfc15cca268373068cf0bdcfeb9feec5",
+  "branch": "codex/archive-legacy-env",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-mechanism-current.cjs",
+    "--",
+    "node",
+    "--require",
+    "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs": "38feedcbe18f276a172832e44104ea380a8814f7b218336e3092cb95fd387e31",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-mechanism-current.cjs": "7dd6b0e29ca1dcbbc18fb3d2f3ae0d82adea7d40f5bd4d411da9cc771ae00697"
+  },
+  "sourceBefore": {
+    "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+    "core/StrategyOrchestrator.js": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+    "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+  },
+  "exitCode": 0,
+  "seconds": 3.1437952872365713,
+  "endedUtc": "2026-12-25T06:49:05.014419+00:00",
+  "sourceAfter": {
+    "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+    "core/StrategyOrchestrator.js": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+    "core/OrderExecutor.js": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+  },
+  "headAfter": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "trackedStatusAfter": "",
+  "stdout.log": {
+    "sha256": "74d21952a942944e2869b870c50d73eb1c601f386a9c663259894099b9eda840",
+    "bytes": 7069
+  },
+  "stderr.log": {
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  },
+  "loadedSourceRecords": [
+    {
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724,
+        "equalsDisk": true
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "bytes": 283024,
+        "equalsDisk": true
+      },
+      "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs": {
+        "sha256": "38feedcbe18f276a172832e44104ea380a8814f7b218336e3092cb95fd387e31",
+        "bytes": 3826,
+        "equalsDisk": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "checkedFixtureCount": 43,
+  "counts": {
+    "exact_committed_pin_bytes": 10,
+    "external_uncommitted_exact_provenance_copy": 5,
+    "lane_delivery_fixture": 28
+  },
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/breakretest-chronology/fixtures/chronology.cjs",
+      "bytes": 13641,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item2-chronology"
+      ],
+      "sha256": "e8aa4eae8438276f6a646ddf800b8dbdca0309b9ebcf85c88db645873ad926fc"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/breakretest-level-chronology/fixtures/levels.cjs",
+      "bytes": 10193,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item2-chronology"
+      ],
+      "sha256": "f16fb9415518809343eaec6b07f4c39e8742595f640f28f5574ebcbbfa674ccb"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/fixtures/trend-contract.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/candle-pattern-trend-input/fixtures/trend-contract.cjs",
+      "bytes": 7869,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item5-candle-direction"
+      ],
+      "sha256": "fc45a60454a9a580b33f0f3eabd8eab7728bbce4af2aa97cdfbf438c963913c1"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/fixtures/native-history.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/liquidity-native-history/fixtures/native-history.cjs",
+      "bytes": 15059,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item4-liquidity-history"
+      ],
+      "sha256": "1be0d4278a94f9c1894e0d0cc058d356de0066c4d35fcbcda013e598abbe32a2"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/orb-native-window/fixtures/window.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/orb-native-window/fixtures/window.cjs",
+      "bytes": 13028,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item4-orb-window"
+      ],
+      "sha256": "160248c2e0ad95a68eadcf86c42f4c849f1b6570ca395bb37ed5de9755f2d01d"
+    },
+    "ogz-meta/inbox/codex/2026-12-16/startup-ownership/fixtures/startup-qualified-price.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/fixtures/startup-qualified-price.cjs",
+      "bytes": 14395,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item1-startup"
+      ],
+      "sha256": "fbc817d11ed8fb11f6dc1a5e76afb66b5b58ad33f0c422c87aa9eda467eff77e"
+    },
+    "ogz-meta/inbox/codex/2026-12-22/market-regime-review/fixtures/regime-review.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-22/market-regime-review/fixtures/regime-review.cjs",
+      "bytes": 8892,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item5-market-regime"
+      ],
+      "sha256": "fb07c6d057ed976f70e724e6310c4f1b4dffafec8c7a20d232a81d52fd5e2c03"
+    },
+    "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+      "bytes": 11981,
+      "custody": "external_uncommitted_exact_provenance_copy",
+      "originalPreserved": true,
+      "runs": [
+        "item8-completed-eligibility"
+      ],
+      "sha256": "01114ab2398e48203644330e86a6738e078839a9796b7c0446f9d6a1f8fdd7b9"
+    },
+    "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs",
+      "bytes": 13371,
+      "custody": "external_uncommitted_exact_provenance_copy",
+      "originalPreserved": true,
+      "runs": [
+        "item8-boundaries"
+      ],
+      "sha256": "fb427ef1b0cbf96163ef1fd816fd8aee692b2c683d5eb372ee7bc5dcb1829a45"
+    },
+    "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/consumers.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/consumers.cjs",
+      "bytes": 14025,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item8-l02-consumers-author"
+      ],
+      "sha256": "e1bb92a1a6c7debd1b20e0bce99dc4b97259c155a72024177d73bc03d1564313"
+    },
+    "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/rank-family.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/pruning-repair/acknowledgment-followup/fixtures/rank-family.cjs",
+      "bytes": 13900,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item8-l02-rank-author"
+      ],
+      "sha256": "ef78fd643256a69027a43f5705382a9f0c43e5fee026c41c3031b7d5dfebde77"
+    },
+    "ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs",
+      "bytes": 4358,
+      "custody": "external_uncommitted_exact_provenance_copy",
+      "originalPreserved": true,
+      "runs": [
+        "item6-volume-admission"
+      ],
+      "sha256": "44f67c897eaf8f22fda2a1a8e4166a60ae62aad57ae0c746ddfdbf6f6c08d643"
+    },
+    "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs",
+      "bytes": 4786,
+      "custody": "external_uncommitted_exact_provenance_copy",
+      "originalPreserved": true,
+      "runs": [
+        "item7-tpo-controls"
+      ],
+      "sha256": "13b831f3fd5434a37fd79e18e1efc5d1bbfd720fbf4731e1e29eabcc3fa0362d"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs",
+      "bytes": 13348,
+      "custody": "external_uncommitted_exact_provenance_copy",
+      "originalPreserved": true,
+      "runs": [
+        "item7-masr-controls"
+      ],
+      "sha256": "318fe0cb5bd4b9659eef9598c60bc5f97eb0cf253cd9c0fcbcda4570d3bd9bdf"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/atr-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/atr-current.cjs",
+      "bytes": 11983,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item6-atr"
+      ],
+      "sha256": "5ccbf99672631c107442da9d91396ee66d4936100a51ae7b26c305d8477108e0"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/capability.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/capability.cjs",
+      "bytes": 685,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "capability"
+      ],
+      "sha256": "6c64ecdde1cc3a083db243cd298326a8947ba36454f381016ae6265a862364b1"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/custody-current-v2.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/custody-current-v2.cjs",
+      "bytes": 10931,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-custody-health-consumer"
+      ],
+      "sha256": "07d230a3fd31bfed5a5138f64e3144b7dd8e00a360167887999ca06c67739e57"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/custody-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/custody-current.cjs",
+      "bytes": 10400,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-custody"
+      ],
+      "sha256": "19d31f18fd62aac38c42c2f741d122b04bfe49af949c00c5262a61ec7e37feb6"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/display-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/display-current.cjs",
+      "bytes": 3280,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item7-display"
+      ],
+      "sha256": "834a059c192f197cd7b3fbe2ca41ea1596cf013edf1edaf5247a79ce0a8ebc58"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/display-inputs.json": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/display-inputs.json",
+      "bytes": 90649,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item7-display"
+      ],
+      "sha256": "b94450f0a825bcfd03e9286fcad8180b54922d9b3ca51ba71b866e64325e5b84"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/ema-bootstrap.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/ema-bootstrap.cjs",
+      "bytes": 3191,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item5-ema-long",
+        "item5-ema-short"
+      ],
+      "sha256": "f58ec6e342c8cc469828c1813fc39b4c6f5b9867c7552ad26f601bbf80274140"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/ema-native-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/ema-native-current.cjs",
+      "bytes": 8219,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item5-ema-long",
+        "item5-ema-short"
+      ],
+      "sha256": "d5ea9004faf2bd751da5795e22ce193ade6dc76a9dc748b0880a6cfde985d264"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current-v2.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current-v2.cjs",
+      "bytes": 17034,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item7-header-disconnect-current"
+      ],
+      "sha256": "f4a9447b61fab7b19c16946d5ad2a7a1c14f29e13be0718f80813976674214cb"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs",
+      "bytes": 16921,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item7-header"
+      ],
+      "sha256": "0029e92a8a986a5ca5aba477f0c1492a52719e59a6f97cb26d2ec76a8e890a8a"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/hydration-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/hydration-current.cjs",
+      "bytes": 15536,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item4-working-history"
+      ],
+      "sha256": "22f1c155d6c2cb459cc356a11f24ba03ae13f06a07d2d3c15a7b8ba720f01bd2"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+      "bytes": 1000,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "capability",
+        "item1-startup",
+        "item1-startup-clock",
+        "item1-startup-current",
+        "item2-chronology",
+        "item3-4-8-contracts",
+        "item3-4-8-contracts-current",
+        "item3-native-long-delayed",
+        "item3-native-long-end",
+        "item3-native-long-ordinary",
+        "item3-native-short-cold-ordinary",
+        "item3-native-short-ordinary",
+        "item3-native-short-saved-gap",
+        "item3-orb-limit",
+        "item3-replay-long-end-hammer",
+        "item3-replay-long-next-engulfing",
+        "item3-replay-long-next-hammer",
+        "item3-replay-short-next-engulfing",
+        "item3-replay-short-next-hammer",
+        "item3-replay-short-no-next-hammer",
+        "item4-liquidity-history",
+        "item4-orb-window",
+        "item4-sms-window",
+        "item4-working-history",
+        "item5-candle-direction",
+        "item5-ema-long",
+        "item5-ema-short",
+        "item5-market-regime",
+        "item5-regime-exit",
+        "item6-atr",
+        "item6-volume",
+        "item6-volume-admission",
+        "item7-all-baseline",
+        "item7-candlepattern-baseline",
+        "item7-candlepattern-threshold-high",
+        "item7-display",
+        "item7-emasmacrossover-baseline",
+        "item7-emasmacrossover-threshold-high",
+        "item7-header",
+        "item7-header-disconnect-current",
+        "item7-madynamicsr-baseline",
+        "item7-madynamicsr-threshold-high",
+        "item7-masr-controls",
+        "item7-ogztpo-baseline",
+        "item7-ogztpo-threshold-high",
+        "item7-openingrangebreakout-baseline",
+        "item7-openingrangebreakout-threshold-high",
+        "item7-smartmoneysweep-baseline",
+        "item7-smartmoneysweep-threshold-high",
+        "item7-tpo-controls",
+        "item8-backtest-policy",
+        "item8-boundaries",
+        "item8-completed-eligibility",
+        "item8-custody",
+        "item8-custody-health-consumer",
+        "item8-l02-consumers-author",
+        "item8-l02-rank-author",
+        "item8-learned-domain",
+        "item8-learned-execution",
+        "item8-learned-mechanism",
+        "item8-learned-persistence",
+        "item8-matching-producer"
+      ],
+      "sha256": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-descriptor-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-descriptor-current.cjs",
+      "bytes": 3419,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-backtest-policy"
+      ],
+      "sha256": "841df54df92cdc680c3f41cb6eee457a533cd2855523b612312de19f2466d7c6"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs",
+      "bytes": 3826,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-learned-domain"
+      ],
+      "sha256": "38feedcbe18f276a172832e44104ea380a8814f7b218336e3092cb95fd387e31"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-execution-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-execution-current.cjs",
+      "bytes": 8234,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-learned-execution"
+      ],
+      "sha256": "f329b97b0c44181431d9699f4a319a23e2429dbfcc2586a9fde658efcca4952e"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-mechanism-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-mechanism-current.cjs",
+      "bytes": 9043,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-learned-domain",
+        "item8-learned-execution",
+        "item8-learned-mechanism",
+        "item8-learned-persistence",
+        "item8-matching-producer"
+      ],
+      "sha256": "7dd6b0e29ca1dcbbc18fb3d2f3ae0d82adea7d40f5bd4d411da9cc771ae00697"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-persistence-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-persistence-current.cjs",
+      "bytes": 2101,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-learned-persistence"
+      ],
+      "sha256": "376c984c3e8766880e4c3ecb73dd8c1c4117fa51140e05c4c9e9c7c1db5f637e"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/matching-producer.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/matching-producer.cjs",
+      "bytes": 2445,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item8-matching-producer"
+      ],
+      "sha256": "955eb21fbcf92094cbb7a4bec9b83426b7d553bc561b29270aa440fadbc1760c"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/measurement-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/measurement-current.cjs",
+      "bytes": 10849,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item6-volume"
+      ],
+      "sha256": "e3351303d5acf9cbf68b1ad60dbe6ce5e328558b4da5f1607d07b230f1ee6248"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/orb-limit-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/orb-limit-current.cjs",
+      "bytes": 8855,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item3-orb-limit"
+      ],
+      "sha256": "517495dd0374c715f4fcc0e50b8a5e6e968b4a27ff067703dc8e1cb208fea84f"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/paper-interval-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/paper-interval-current.cjs",
+      "bytes": 14487,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item3-native-long-delayed",
+        "item3-native-long-end",
+        "item3-native-long-ordinary",
+        "item3-native-short-cold-ordinary",
+        "item3-native-short-ordinary",
+        "item3-native-short-saved-gap"
+      ],
+      "sha256": "e80b3f908735ed91cee6d2b05f8f64953dc9bc282660852a543edef0baaaf20e"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/regime-exit-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/regime-exit-current.cjs",
+      "bytes": 10486,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item5-regime-exit"
+      ],
+      "sha256": "8ad308dee894d6976f298a802516970c071da6ebec03eab48160dc0ca14cb77f"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts-v2.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts-v2.cjs",
+      "bytes": 5307,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item3-4-8-contracts-current"
+      ],
+      "sha256": "30861c2ebeb0bc3726217c88ea9faa7f3b75bb9dbbd8e2f68e46e55a61b171cf"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs",
+      "bytes": 5221,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item3-4-8-contracts"
+      ],
+      "sha256": "d09cffa583bb5510467ac5dfc1c9cdf23e7ec69222f10c71e4b18f612b924a76"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/runner-interval-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/runner-interval-current.cjs",
+      "bytes": 8494,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item3-replay-long-end-hammer",
+        "item3-replay-long-next-engulfing",
+        "item3-replay-long-next-hammer",
+        "item3-replay-short-next-engulfing",
+        "item3-replay-short-next-hammer",
+        "item3-replay-short-no-next-hammer"
+      ],
+      "sha256": "62b7c0cc5945a636aeada958433de2eefab990a2547b9c5727e490a60471a994"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/sms-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/sms-current.cjs",
+      "bytes": 14370,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item4-sms-window"
+      ],
+      "sha256": "33afe6a1e5c872ae2fe9dc2346792b3db488bcd8c46cf0e0ddd6330e2746c8dc"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/startup-current-v2.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/startup-current-v2.cjs",
+      "bytes": 14672,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item1-startup-clock"
+      ],
+      "sha256": "b30729ae76173eb1cfbe30cbe544ef5c7e4c678edc9bc3e934e046129620342a"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/startup-current.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/startup-current.cjs",
+      "bytes": 14574,
+      "custody": "lane_delivery_fixture",
+      "runs": [
+        "item1-startup-current"
+      ],
+      "sha256": "84810558a171f26ce6744afbc5eced6895e42b9487cf83fa47ddbb3e19b6d1b8"
+    },
+    "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs": {
+      "availableAt": "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs",
+      "bytes": 15673,
+      "custody": "exact_committed_pin_bytes",
+      "runs": [
+        "item7-all-baseline",
+        "item7-candlepattern-baseline",
+        "item7-candlepattern-threshold-high",
+        "item7-emasmacrossover-baseline",
+        "item7-emasmacrossover-threshold-high",
+        "item7-madynamicsr-baseline",
+        "item7-madynamicsr-threshold-high",
+        "item7-ogztpo-baseline",
+        "item7-ogztpo-threshold-high",
+        "item7-openingrangebreakout-baseline",
+        "item7-openingrangebreakout-threshold-high",
+        "item7-smartmoneysweep-baseline",
+        "item7-smartmoneysweep-threshold-high"
+      ],
+      "sha256": "0b998928cdb54a5ae7bc81056df9260e0cfa41442019ac32f1283357af8eefaf"
+    }
+  },
+  "frozenIdentitiesPreserved": {
+    "CENSUS.md": "50a292082c38d7e5a361b843794395e42ff9a454a9bb96c38f3e4ac0d23e249c",
+    "REPORT.md": "6bdedb3834212a47d26cc08b980a41569eef9a2c0ab12e2c4ac2da494a1734c9",
+    "SOURCE-MANIFEST.json": "2c4ffc80d3ddfe8e88aff87b7ff3b6175dd0c592b1bd505dad38b52d23f2f381",
+    "execution-evidence.tar.gz": "61afb2f05dc91dfc018fd9891530ddb3ab8f39c7f18333352ef13a5ca73211a3"
+  },
+  "limits": [
+    "Original command receipts and frozen evidence are unchanged. Five path-relocated command arrays are supplied separately for the provenance-copy locations; they were not executed in this exchange.",
+    "The copied completed-learning fixture has an unused historical base branch requiring base-source.json. The retained command uses its candidate branch, which does not read or write that source overlay; no base branch execution is supported by this packet.",
+    "All retained commands still require the named pinned source, installed dependencies and mandatory isolation capability. No inherited original is proposed for staging."
+  ],
+  "pin": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "unaccountedUntrackedCompiledPaths": []
+}

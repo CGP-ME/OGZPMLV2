@@ -1,0 +1,124 @@
+[
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-16/smart-money-native-window/fixtures/window.cjs",
+    "sourceSha256": "f21023338f0a6c717f25fb5f6e4ffc738180236bad3526ec8a1635d2e2a17c93",
+    "fixture": "sms-current.cjs",
+    "changes": [
+      "Accept current explicit no_signal receipt as non-entry; raw strategy/IVB/scoring methods unchanged",
+      "Omit three separate legacy Pine parity CLI probes; no parity conclusion"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/native-history-working-repair/fixtures/hydration.cjs",
+    "sourceSha256": "41e56e684fbc2516e69cadef9dfcf2ba26bd7af59d22b4fa4915d0618b956710",
+    "fixture": "hydration-current.cjs",
+    "changes": [
+      "Remove historical source overlay/pin; require current source unchanged",
+      "Existing synthetic history/transport and blocked final entry gate retained"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/paper-interval.cjs",
+    "sourceSha256": "6f7187b6fda399a833e61fc929739ab4ac5f106db1e9a660de2967dc227e666f",
+    "fixture": "paper-interval-current.cjs",
+    "changes": [
+      "Remove historical production source overlay; all owner methods loaded from current isolation snapshot",
+      "Retain historical candidate branch as expected delivered interval contract; synthetic indicators and transport seams retained"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/liquidity-entry-timing-repair/delivery/fixtures/runner-interval.cjs",
+    "sourceSha256": "789541443c28ec503b6de6b1bbe2a1b554887335fc8439c22ba290f453be8790",
+    "fixture": "runner-interval-current.cjs",
+    "changes": [
+      "Remove historical production source overlay; all owner methods loaded from current isolation snapshot",
+      "Retain historical candidate branch as expected delivered interval contract; synthetic indicators and transport seams retained"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/bootstrap.cjs",
+    "sourceSha256": "306b3600e05ed85a11085e02fa7ff235e82ae320e7f860f6a2d38d1260c98acb",
+    "fixture": "ema-bootstrap.cjs",
+    "changes": [
+      "Remove historical source rewrite; current source bytes and settings captured unchanged before fixture-local Save"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/ema-period-controls/delivery/fixtures/native-owner.cjs",
+    "sourceSha256": "817557bdf1a6adfee3383f8c48af9cfe0d5ec5f16f0e14141fcdcef6ebe34190",
+    "fixture": "ema-native-current.cjs",
+    "changes": [
+      "Use current-source bootstrap; all synthetic history, actual Save, entry/exit/state contracts retained"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-16/regime-input-independent-review/fixtures/probe.cjs",
+    "sourceSha256": "0cc32084053616799396b1503921e1b32ff854c2f785d53ea8c933178aced89f",
+    "fixture": "regime-exit-current.cjs",
+    "changes": [
+      "Remove historical stdin/source overlay; actual current production modules loaded"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-24/atr-zero-review/fixtures/review.cjs",
+    "sourceSha256": "555b069357f046cdf638106cc285072d25c42b197dacbf9f88c1a719183f3e89",
+    "fixture": "atr-current.cjs",
+    "changes": [
+      "Remove prior baseline/candidate source overlays, including unrelated UPM; current source only",
+      "Retain actual IndicatorEngine native-zero and controlled DTO contrasts; synthetic Save settings"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-16/stop3-paper-verification/fixtures/current-limit-budget.cjs",
+    "sourceSha256": "41242c3bb8801922f43f2a4e0914af6ceac32ce8daeb95540dc66bc04d022d65",
+    "fixture": "orb-limit-current.cjs",
+    "changes": [
+      "Current original planner/fill/reload checks retained",
+      "Add both-direction instruction preservation, cancellation and next-session expiry that would otherwise hit; actual executor and state"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-24/measurement-closeout/fixtures/measurement-contracts.cjs",
+    "sourceSha256": "591a1851cb235e412cdf2222a7d35fba96ec21dadf33fa0455a1f5feb921ff7c",
+    "fixture": "measurement-current.cjs",
+    "changes": [
+      "ATR zero BUY/SELL expectations changed to delivered HOLD; all volume diagnostic assertions unchanged"
+    ]
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/delivery/fixtures/mechanism.cjs",
+    "sha256": "812869ecb6a3ed66b908a90494ae7c1587ef4e0918582d76faee443a40dd3aff",
+    "changes": [
+      "Remove historical source overlay; use pinned current checkout bytes.",
+      "Route local mechanism dependency to current adapted fixture."
+    ],
+    "fixture": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-mechanism-current.cjs"
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/delivery/fixtures/domain.cjs",
+    "sha256": "28f5e5fda66180664c6fc8ed849a1cb1341096041aa6296e9c2a7eea8070af13",
+    "changes": [
+      "Remove historical source overlay; use pinned current checkout bytes.",
+      "Route local mechanism dependency to current adapted fixture."
+    ],
+    "fixture": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-domain-current.cjs"
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/delivery/fixtures/execution.cjs",
+    "sha256": "63c68596a0dfba7a0c1b6eb41f8f6abbad5f9e789cfd9a3f19eca25320492e68",
+    "changes": [
+      "Remove historical source overlay; use pinned current checkout bytes.",
+      "Route local mechanism dependency to current adapted fixture."
+    ],
+    "fixture": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-execution-current.cjs"
+  },
+  {
+    "source": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/delivery/fixtures/persistence.cjs",
+    "sha256": "857b77c88f73c99d6b2af4755738b297b5c86af733142c483d314b81e90be557",
+    "changes": [
+      "Remove historical source overlay; use pinned current checkout bytes.",
+      "Route local mechanism dependency to current adapted fixture."
+    ],
+    "fixture": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/learned-persistence-current.cjs"
+  }
+]

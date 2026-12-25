@@ -1,0 +1,166 @@
+{
+  "commands": [
+    {
+      "label": "item6-volume-admission",
+      "originalCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs"
+      ],
+      "relocatedCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs"
+      ],
+      "relocatedCommandShell": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs -- node --require ./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs"
+    },
+    {
+      "label": "item7-masr-controls",
+      "originalCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs"
+      ],
+      "relocatedCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs"
+      ],
+      "relocatedCommandShell": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs -- node --require ./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs"
+    },
+    {
+      "label": "item7-tpo-controls",
+      "originalCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs"
+      ],
+      "relocatedCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs"
+      ],
+      "relocatedCommandShell": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs -- node --require ./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs"
+    },
+    {
+      "label": "item8-boundaries",
+      "originalCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs"
+      ],
+      "relocatedCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs"
+      ],
+      "relocatedCommandShell": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs -- node --require ./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs"
+    },
+    {
+      "label": "item8-completed-eligibility",
+      "originalCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+        "current"
+      ],
+      "relocatedCommand": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+        "--",
+        "node",
+        "--require",
+        "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+        "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+        "current"
+      ],
+      "relocatedCommandShell": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs --fixture ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs -- node --require ./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs current"
+    }
+  ],
+  "executedDuringExchange": false,
+  "mapping": {
+    "ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-23/completed-learning-eligibility/fixtures/check.cjs",
+    "ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/learning-boundary-closeout/fixtures/boundaries.cjs",
+    "ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs",
+    "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs",
+    "ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs": "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-25/masr-control-effects/fixtures/control-effects.cjs"
+  },
+  "reason": "Five external uncommitted fixture originals are retained byte-for-byte under this lane. Substitute only their fixture and node-entry path arguments when reproducing from proposed delivery.",
+  "sourceIdentityAndFixtureBytesUnchanged": true
+}

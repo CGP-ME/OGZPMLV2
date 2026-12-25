@@ -1,0 +1,10 @@
+'use strict';
+const fs = require('fs');
+const assert = require('assert/strict');
+require(process.cwd() + '/test/helpers/require-isolation.cjs')();
+const marker = JSON.parse(fs.readFileSync('/run/ogz-helper-isolation.json', 'utf8'));
+const namespaces = Object.fromEntries(['mnt', 'net', 'pid'].map(n => [n, fs.readlinkSync('/proc/self/ns/' + n)]));
+const unavailable = ['.env', '.git', 'data/state.json', '/root/.pm2/rpc.sock', '/home/linuxuser/.pm2/rpc.sock'];
+for (const p of unavailable) assert.equal(fs.existsSync(p), false, p);
+assert.equal(process.env.HOME, '/tmp/home');
+console.log(JSON.stringify({case: 'isolation capability', marker, namespaces, unavailable, passed: true}));

@@ -1,0 +1,40 @@
+{
+  "observedAt": "2026-12-25T06:32:31.941716+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "branch": "codex/archive-legacy-env",
+  "trackedStatus": "",
+  "sourceReceipt": "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/runtime/source-manifest.json",
+  "sourceReceiptSHA256": "91c413c6c988da161f351b81b8c12070fabf5bd3d101b831563580a81d7512d6",
+  "comparedPaths": 679,
+  "currentMatches": 678,
+  "changed": [
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "activationReceiptHash": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5",
+      "currentHash": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750"
+    }
+  ],
+  "missing": [],
+  "freeGiB": 131.46,
+  "limit": "Comparison with retained activation manifest, not a new activation or complete current runtime proof.",
+  "canonicalConfigurationHashes": {
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+  },
+  "documentedDifference": {
+    "commit": "c67eb22f7396848aa88e35efd9b8ca0af8da113b",
+    "path": "public/js/panels/confidence-heatbar.js",
+    "purpose": "Readability correction delivered after the retained activation manifest; own browser receipts retained."
+  },
+  "localReferenceCheck": {
+    "existingDisposition": {
+      "checked": 36,
+      "absent": 0
+    },
+    "originalInventory": {
+      "checked": 15,
+      "absent": 0
+    },
+    "limit": "Filesystem targets exist; this does not establish truth of their claims."
+  }
+}

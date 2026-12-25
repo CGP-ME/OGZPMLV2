@@ -1,0 +1,396 @@
+{
+  "label": "item7-ogztpo-baseline",
+  "startedUtc": "2026-12-25T06:48:07.333547+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "tree": "235e4a55cfc15cca268373068cf0bdcfeb9feec5",
+  "branch": "codex/archive-legacy-env",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs",
+    "--",
+    "node",
+    "--require",
+    "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs",
+    "OGZTPO",
+    "tpo",
+    "100000",
+    "baseline",
+    "current"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4",
+    "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs": "0b998928cdb54a5ae7bc81056df9260e0cfa41442019ac32f1283357af8eefaf"
+  },
+  "sourceBefore": {
+    "core/StrategyOrchestrator.js": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+  },
+  "exitCode": 0,
+  "seconds": 2.4999894546344876,
+  "endedUtc": "2026-12-25T06:48:09.845370+00:00",
+  "sourceAfter": {
+    "core/StrategyOrchestrator.js": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054"
+  },
+  "headAfter": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "trackedStatusAfter": "",
+  "stdout.log": {
+    "sha256": "d4444c823136870e8322eab7d22da826e9051e0f69159404e7b3c8dd928f13a7",
+    "bytes": 106677
+  },
+  "stderr.log": {
+    "sha256": "baa6f237b91d3ca8d1e3e776fec7c3fcbc1b490937da955c2a2ebb9641f2e392",
+    "bytes": 1064
+  },
+  "loadedSourceRecords": [
+    {
+      "brokers/AlpacaAdapter.js": {
+        "sha256": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff",
+        "bytes": 62651,
+        "equalsDisk": true
+      },
+      "brokers/BrokerRegistry.js": {
+        "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+        "bytes": 8650,
+        "equalsDisk": true
+      },
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724,
+        "equalsDisk": true
+      },
+      "core/AuthFailureGuard.js": {
+        "sha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+        "bytes": 5804,
+        "equalsDisk": true
+      },
+      "core/CandleHelper.js": {
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "bytes": 3845,
+        "equalsDisk": true
+      },
+      "core/CandlePatternDetector.js": {
+        "sha256": "583bb1f46049967b475d211ee873b7395091b89e7b2e894aa7eb3f798c8d9114",
+        "bytes": 29641,
+        "equalsDisk": true
+      },
+      "core/ContractValidator.js": {
+        "sha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+        "bytes": 15266,
+        "equalsDisk": true
+      },
+      "core/DecisionAutopsyLogger.js": {
+        "sha256": "654a99b8e88e15d648a2eb39498a6826ade988ee9feba11a99271b631c40fe7c",
+        "bytes": 2802,
+        "equalsDisk": true
+      },
+      "core/EnhancedPatternRecognition.js": {
+        "sha256": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+        "bytes": 19685,
+        "equalsDisk": true
+      },
+      "core/ExitContractManager.js": {
+        "sha256": "4f880c41e4add66d9f2cbe22b9f22f5ec8f20e37bf39e485626b5864e24b53f6",
+        "bytes": 53220,
+        "equalsDisk": true
+      },
+      "core/FeatureExtractor.js": {
+        "sha256": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+        "bytes": 14220,
+        "equalsDisk": true
+      },
+      "core/FeatureFlagManager.js": {
+        "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+        "bytes": 9170,
+        "equalsDisk": true
+      },
+      "core/FeeModel.js": {
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+        "bytes": 5238,
+        "equalsDisk": true
+      },
+      "core/IndicatorCalculator.js": {
+        "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "bytes": 19723,
+        "equalsDisk": true
+      },
+      "core/OgzTpoIntegration.js": {
+        "sha256": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+        "bytes": 20407,
+        "equalsDisk": true
+      },
+      "core/OrderExecutor.js": {
+        "sha256": "8b9c32859db9f84931478118120d1ec58278aa884f3b115c41f14fe61ce3eb61",
+        "bytes": 300455,
+        "equalsDisk": true
+      },
+      "core/OrderRouter.js": {
+        "sha256": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+        "bytes": 27077,
+        "equalsDisk": true
+      },
+      "core/OutputPaths.js": {
+        "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+        "bytes": 2815,
+        "equalsDisk": true
+      },
+      "core/PatternMaturity.js": {
+        "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "bytes": 2970,
+        "equalsDisk": true
+      },
+      "core/PatternScope.js": {
+        "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+        "bytes": 3091,
+        "equalsDisk": true
+      },
+      "core/PolicyBuilder.js": {
+        "sha256": "f95dfff5a035188fffbc21ad60e42add73c91074a8ba3fa63b4100c23b35fdca",
+        "bytes": 24110,
+        "equalsDisk": true
+      },
+      "core/PositionEffect.js": {
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+        "bytes": 1250,
+        "equalsDisk": true
+      },
+      "core/ProfitExitPlanner.js": {
+        "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+        "bytes": 12233,
+        "equalsDisk": true
+      },
+      "core/RegimeDetector.js": {
+        "sha256": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+        "bytes": 14715,
+        "equalsDisk": true
+      },
+      "core/StateManager.js": {
+        "sha256": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+        "bytes": 217768,
+        "equalsDisk": true
+      },
+      "core/StrategyOrchestrator.js": {
+        "sha256": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+        "bytes": 141596,
+        "equalsDisk": true
+      },
+      "core/TimeframeEngine.js": {
+        "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+        "bytes": 13496,
+        "equalsDisk": true
+      },
+      "core/TraceSpine.js": {
+        "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+        "bytes": 15297,
+        "equalsDisk": true
+      },
+      "core/TradeJournal.js": {
+        "sha256": "fe1f81288bb673c4aa4e53869b4ec95315d665403f3467956a68129dbb219304",
+        "bytes": 66846,
+        "equalsDisk": true
+      },
+      "core/TradeJournalBridge.js": {
+        "sha256": "48439ba9ea487f0b85b0fb5aa4b65e633399590026c72d33c25c9bf727f20f5a",
+        "bytes": 80638,
+        "equalsDisk": true
+      },
+      "core/TradeNarrator.js": {
+        "sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+        "bytes": 35962,
+        "equalsDisk": true
+      },
+      "core/TradeReplayCapture.js": {
+        "sha256": "472e959195e1fc4d88238782e8f579e36c9500e825e28c53201930a2eb9c9490",
+        "bytes": 18885,
+        "equalsDisk": true
+      },
+      "core/TradingLoop.js": {
+        "sha256": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+        "bytes": 106185,
+        "equalsDisk": true
+      },
+      "core/UnifiedPatternMemory.js": {
+        "sha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+        "bytes": 53747,
+        "equalsDisk": true
+      },
+      "core/VolumeProfile.js": {
+        "sha256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+        "bytes": 15127,
+        "equalsDisk": true
+      },
+      "core/dto/DecisionLedgerSchema.js": {
+        "sha256": "c23ec0947f4bf19b8eb5c3ddfd8948627b43c024eb1b3f4bb3d276fe5675a6ac",
+        "bytes": 8500,
+        "equalsDisk": true
+      },
+      "core/dto/ExitContractOwnership.js": {
+        "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+        "bytes": 661,
+        "equalsDisk": true
+      },
+      "core/dto/FrozenExitPolicy.js": {
+        "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+        "bytes": 1475,
+        "equalsDisk": true
+      },
+      "core/dto/IndicatorSnapshotDTO.js": {
+        "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+        "bytes": 3180,
+        "equalsDisk": true
+      },
+      "core/exit/BreakEvenManager.js": {
+        "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+        "bytes": 2726,
+        "equalsDisk": true
+      },
+      "core/exit/MaxHoldChecker.js": {
+        "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+        "bytes": 1830,
+        "equalsDisk": true
+      },
+      "core/exit/StopLossChecker.js": {
+        "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+        "bytes": 3244,
+        "equalsDisk": true
+      },
+      "core/exit/TakeProfitChecker.js": {
+        "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+        "bytes": 1130,
+        "equalsDisk": true
+      },
+      "core/indicators/IndicatorEngine.js": {
+        "sha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+        "bytes": 60117,
+        "equalsDisk": true
+      },
+      "core/indicators/TwoPoleOscillator.js": {
+        "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+        "bytes": 12020,
+        "equalsDisk": true
+      },
+      "core/ogzTwoPoleOscillator.js": {
+        "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+        "bytes": 12327,
+        "equalsDisk": true
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "bytes": 283024,
+        "equalsDisk": true
+      },
+      "foundation/IBrokerAdapter.js": {
+        "sha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+        "bytes": 14663,
+        "equalsDisk": true
+      },
+      "foundation/MarketCalendar.js": {
+        "sha256": "748fed7bb62ca5bd6d324b1eaedfd80e90e90da9b2851e8f598310fe406d706c",
+        "bytes": 16494,
+        "equalsDisk": true
+      },
+      "foundation/ResilientWebSocket.js": {
+        "sha256": "aa3ceb00c034dd43496f6c62d3aa541cc7058459eae6f70bb5ff6d1751612d72",
+        "bytes": 20892,
+        "equalsDisk": true
+      },
+      "modules/BreakAndRetest.js": {
+        "sha256": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+        "bytes": 27970,
+        "equalsDisk": true
+      },
+      "modules/DonchianBreakout.js": {
+        "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "bytes": 6627,
+        "equalsDisk": true
+      },
+      "modules/EMASMACrossoverSignal.js": {
+        "sha256": "bf2ba0cc762afac756e1902e9753d1291f23023d0dfb4b4082a1343d51758f20",
+        "bytes": 25990,
+        "equalsDisk": true
+      },
+      "modules/EMATrendRetest.js": {
+        "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "bytes": 12569,
+        "equalsDisk": true
+      },
+      "modules/FairValueGapDetector.js": {
+        "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+        "bytes": 6684,
+        "equalsDisk": true
+      },
+      "modules/LiquiditySweepDetector.js": {
+        "sha256": "53fe3284e15771ffbc3136c1dbd294c03ca44a6e2ac81f1fe7f2145122648657",
+        "bytes": 24544,
+        "equalsDisk": true
+      },
+      "modules/MADynamicSR.js": {
+        "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+        "bytes": 39770,
+        "equalsDisk": true
+      },
+      "modules/MultiTimeframeAdapter.js": {
+        "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "bytes": 21568,
+        "equalsDisk": true
+      },
+      "modules/NoWickImbalance.js": {
+        "sha256": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+        "bytes": 19695,
+        "equalsDisk": true
+      },
+      "modules/OpeningRangeBreakout.js": {
+        "sha256": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+        "bytes": 22028,
+        "equalsDisk": true
+      },
+      "modules/PropSafeEMAPullback.js": {
+        "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "bytes": 13948,
+        "equalsDisk": true
+      },
+      "modules/RSI2MeanReversion.js": {
+        "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "bytes": 6912,
+        "equalsDisk": true
+      },
+      "modules/RSIStrategy.js": {
+        "sha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+        "bytes": 7836,
+        "equalsDisk": true
+      },
+      "modules/SmartMoneySweep.js": {
+        "sha256": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+        "bytes": 49355,
+        "equalsDisk": true
+      },
+      "modules/TimeSeriesMomentum.js": {
+        "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "bytes": 7525,
+        "equalsDisk": true
+      },
+      "ogz-meta/claudito-logger.js": {
+        "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+        "bytes": 33254,
+        "equalsDisk": true
+      },
+      "ogz-meta/inbox/codex/2026-12-25/strategy-nonfiring-reasons/fixtures/loop-probe.cjs": {
+        "sha256": "0b998928cdb54a5ae7bc81056df9260e0cfa41442019ac32f1283357af8eefaf",
+        "bytes": 15673,
+        "equalsDisk": true
+      },
+      "src/indicators/ogzTwoPoleOscillator.js": {
+        "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+        "bytes": 12614,
+        "equalsDisk": true
+      }
+    }
+  ]
+}

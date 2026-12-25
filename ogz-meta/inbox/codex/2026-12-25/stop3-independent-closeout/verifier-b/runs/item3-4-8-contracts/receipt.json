@@ -1,0 +1,80 @@
+{
+  "label": "item3-4-8-contracts",
+  "startedUtc": "2026-12-25T06:53:10.553803+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "tree": "235e4a55cfc15cca268373068cf0bdcfeb9feec5",
+  "branch": "codex/archive-legacy-env",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs",
+    "--",
+    "node",
+    "--require",
+    "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs": "d09cffa583bb5510467ac5dfc1c9cdf23e7ec69222f10c71e4b18f612b924a76"
+  },
+  "sourceBefore": {
+    "modules/LiquiditySweepDetector.js": "53fe3284e15771ffbc3136c1dbd294c03ca44a6e2ac81f1fe7f2145122648657",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "brokers/KrakenIBrokerAdapter.js": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+    "brokers/AlpacaAdapter.js": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff"
+  },
+  "exitCode": 1,
+  "seconds": 1.0481667667627335,
+  "endedUtc": "2026-12-25T06:53:11.612895+00:00",
+  "sourceAfter": {
+    "modules/LiquiditySweepDetector.js": "53fe3284e15771ffbc3136c1dbd294c03ca44a6e2ac81f1fe7f2145122648657",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "core/OrderRouter.js": "a8c6ebb189f465154d96266345b8e4963c3708da144822ab4c6b7f49c0c336a7",
+    "brokers/KrakenIBrokerAdapter.js": "01240d6893aa1871c52916d5149cdf60fd5dbb5e91a4cef7346428ca97896bf4",
+    "brokers/AlpacaAdapter.js": "f4ba640a8cd73ced64713efab0d273c9bdff85506eb003c2c3e944f1f6931bff"
+  },
+  "headAfter": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "trackedStatusAfter": "",
+  "stdout.log": {
+    "sha256": "2b40d7a7395ca9425dc6a7e656e55ec54272a25afef18abc8aa05e3245d5d49f",
+    "bytes": 791
+  },
+  "stderr.log": {
+    "sha256": "2c52df72c92ddba631dad0e9daceea5ac3b4ac8a2597d5b565abf3d99681f943",
+    "bytes": 1211
+  },
+  "loadedSourceRecords": [
+    {
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724,
+        "equalsDisk": true
+      },
+      "core/CandleHelper.js": {
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "bytes": 3845,
+        "equalsDisk": true
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "bytes": 283024,
+        "equalsDisk": true
+      },
+      "modules/LiquiditySweepDetector.js": {
+        "sha256": "53fe3284e15771ffbc3136c1dbd294c03ca44a6e2ac81f1fe7f2145122648657",
+        "bytes": 24544,
+        "equalsDisk": true
+      },
+      "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/remaining-contracts.cjs": {
+        "sha256": "d09cffa583bb5510467ac5dfc1c9cdf23e7ec69222f10c71e4b18f612b924a76",
+        "bytes": 5221,
+        "equalsDisk": true
+      }
+    }
+  ]
+}

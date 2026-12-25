@@ -1,5 +1,7 @@
 # Provisional values to revisit during backtesting
 
+**December 25 verification note:** The [independent Stop 3 pass](../../2026-12-25/stop3-independent-closeout/README.md) changes no value or calibration status. Both canonical configuration hashes match the previous runtime receipt. Current learned sizing remains `enabled=false`; its existing minimum samples `10`, minimum similarity `0.8`, same-direction `true`, same-strategy `false`, and success/multiplier tiers `0.7→1.2`, `0.8→1.6`, `0.9→2.0` are preserved. Isolated explicit enablement proves the mechanism can affect sizing; neither a controlled-coordinate match nor one ordinary 0.969849 similarity observation calibrates these values. Ten wins plus ten breakevens correctly yields `0.5` completed success. Existing matching/provenance, volume admission and MASR wording/eligibility boundaries remain in the disposition; no new policy is substituted for them.
+
 Running sheet requested by Trey on December 10, 2026 (Pacific). The entry-scaffold
 values make the adjustable mechanisms operable. They are **PROVISIONAL — calibration
 open**, not recommended trading settings or established win probabilities. Earlier

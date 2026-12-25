@@ -1,0 +1,42 @@
+{
+  "observedAt": "2026-12-25T06:32:53.852333+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "restartCount": 3,
+      "startedAtMs": 1798099419663,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "execPath": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js"
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "restartCount": 4,
+      "startedAtMs": 1798099419466,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "execPath": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js"
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "restartCount": 3,
+      "startedAtMs": 1798099419626,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "execPath": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 2007358,
+      "status": "online",
+      "restartCount": 12,
+      "startedAtMs": 1798170933116,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "execPath": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+    }
+  ],
+  "limit": "PM2 metadata is process observation only; no behavior or loaded environment acceptance inferred."
+}

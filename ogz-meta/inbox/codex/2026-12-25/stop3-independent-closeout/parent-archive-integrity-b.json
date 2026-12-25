@@ -1,0 +1,9 @@
+{
+  "verifiedAt": "2026-12-25T07:08:50.197495+00:00",
+  "lane": "verifier-b",
+  "archiveSHA256": "61afb2f05dc91dfc018fd9891530ddb3ab8f39c7f18333352ef13a5ca73211a3",
+  "memberCount": 166,
+  "uncompressedBytes": 25501781,
+  "byteComparisonErrors": [],
+  "limit": "Complete archive bytes compared with local original members; no behavioral conclusion follows."
+}

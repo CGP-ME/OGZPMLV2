@@ -1,0 +1,108 @@
+{
+  "label": "item7-header",
+  "startedUtc": "2026-12-25T06:52:15.101092+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "tree": "235e4a55cfc15cca268373068cf0bdcfeb9feec5",
+  "branch": "codex/archive-legacy-env",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs",
+    "--",
+    "node",
+    "--require",
+    "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs": "0029e92a8a986a5ca5aba477f0c1492a52719e59a6f97cb26d2ec76a8e890a8a"
+  },
+  "sourceBefore": {
+    "public/js/panels/header-strip.js": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "ogzprime-ssl-server.js": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23"
+  },
+  "exitCode": 0,
+  "seconds": 1.1080451682209969,
+  "endedUtc": "2026-12-25T06:52:16.219895+00:00",
+  "sourceAfter": {
+    "public/js/panels/header-strip.js": "5a4596a78a3d3cfd5259d04088e1cf10a8ba8530ad79e55a3e9319abb47d6a57",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "ogzprime-ssl-server.js": "5bbd322462532925e4d38b5006f672692083c6845aecd4eb666094e1ed217ad2",
+    "core/StateManager.js": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23"
+  },
+  "headAfter": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "trackedStatusAfter": "",
+  "stdout.log": {
+    "sha256": "b8f94554be881409c49bb48e2f2f0f11939bc05f70e0c1d5bb005c29909600fa",
+    "bytes": 22982
+  },
+  "stderr.log": {
+    "sha256": "4cd2537957fac5b45430725417122e33dd189c31fe54ceaf6d19a7e4604a5449",
+    "bytes": 260
+  },
+  "loadedSourceRecords": [
+    {
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724,
+        "equalsDisk": true
+      },
+      "core/FeeModel.js": {
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+        "bytes": 5238,
+        "equalsDisk": true
+      },
+      "core/PatternMaturity.js": {
+        "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "bytes": 2970,
+        "equalsDisk": true
+      },
+      "core/PositionEffect.js": {
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+        "bytes": 1250,
+        "equalsDisk": true
+      },
+      "core/StateManager.js": {
+        "sha256": "40a2f7b7464b3793fb368353ba3aeb69820abf6a33f0cca3302b866f7812db23",
+        "bytes": 217768,
+        "equalsDisk": true
+      },
+      "core/TraceSpine.js": {
+        "sha256": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f",
+        "bytes": 15297,
+        "equalsDisk": true
+      },
+      "core/TradeNarrator.js": {
+        "sha256": "a8302c605083328d3cbd7f6954df11259822e46e87e700f47835f256c56c7bd4",
+        "bytes": 35962,
+        "equalsDisk": true
+      },
+      "core/dto/ExitContractOwnership.js": {
+        "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+        "bytes": 661,
+        "equalsDisk": true
+      },
+      "core/dto/FrozenExitPolicy.js": {
+        "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+        "bytes": 1475,
+        "equalsDisk": true
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "bytes": 283024,
+        "equalsDisk": true
+      },
+      "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/header-current.cjs": {
+        "sha256": "0029e92a8a986a5ca5aba477f0c1492a52719e59a6f97cb26d2ec76a8e890a8a",
+        "bytes": 16921,
+        "equalsDisk": true
+      }
+    }
+  ]
+}

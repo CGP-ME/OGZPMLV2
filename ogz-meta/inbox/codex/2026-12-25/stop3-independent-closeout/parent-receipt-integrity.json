@@ -1,0 +1,72 @@
+{
+  "verifiedAt": "2026-12-25T07:04:53.854462+00:00",
+  "sourceHead": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "lanes": {
+    "verifier-a": {
+      "receiptCount": 47,
+      "logFilesChecked": 92,
+      "uniqueLoadedSources": 160,
+      "nonzeroRuns": [
+        {
+          "label": "learning-store-current-2",
+          "exitCode": 1
+        },
+        {
+          "label": "learning-store-current",
+          "exitCode": 1
+        },
+        {
+          "label": "limit-current",
+          "exitCode": 1
+        },
+        {
+          "label": "native-windows-current-2",
+          "exitCode": 1
+        },
+        {
+          "label": "native-windows-current",
+          "exitCode": 1
+        },
+        {
+          "label": "timing-paper-native",
+          "exitCode": 1
+        },
+        {
+          "label": "vocabulary-current",
+          "exitCode": 1
+        }
+      ],
+      "errors": [],
+      "embeddedOutputReceipts": [
+        {
+          "receipt": "results/isolation-capability.json",
+          "stdout": "{\"cwd\":\"/opt/ogzprime/OGZPMLV2\",\"node\":\"v22.22.1\",\"pid\":2,\"credentialPresent\":false,\"nodeEnv\":\"test\"}\n",
+          "stderr": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+          "launcherMatches": true
+        }
+      ],
+      "schemaNote": "Capability receipt embeds its output rather than supplying external log files. Initial generic file-log comparison was corrected for that documented schema."
+    },
+    "verifier-b": {
+      "receiptCount": 62,
+      "logFilesChecked": 124,
+      "uniqueLoadedSources": 202,
+      "nonzeroRuns": [
+        {
+          "label": "item1-startup",
+          "exitCode": 1
+        },
+        {
+          "label": "item1-startup-current",
+          "exitCode": 1
+        },
+        {
+          "label": "item3-4-8-contracts",
+          "exitCode": 1
+        }
+      ],
+      "errors": []
+    }
+  },
+  "limit": "Receipt bytes and loaded-source identity checks only, not independent repetition or acceptance of every assertion."
+}

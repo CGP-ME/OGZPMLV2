@@ -1,0 +1,67 @@
+{
+  "purpose": "Fixture provenance and seams for verifier B; exact executed bytes are recorded independently in every run receipt.",
+  "baseline": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "common": [
+    "All target probes run inside scripts/test-isolated.py. run.py and package_receipts.py are host artifact/receipt tools and never import trading modules.",
+    "Actual production JavaScript was loaded without historical before/after overlays. Fixture-local settings writes and synthetic state remain confined to the disposable snapshot.",
+    "adaptations.json records inspected historical source fixtures and the source-overlay removals. Per-run receipt fixtures identify unchanged historical fixtures supplied directly to isolation.",
+    "This is not a blind review. Historical fixture reuse is explicit; independent contrast extensions are identified below. L-02 is author verification."
+  ],
+  "additionalFixtures": [
+    {
+      "fixtures": ["startup-current.cjs", "startup-current-v2.cjs"],
+      "source": "ogz-meta/inbox/codex/2026-12-16/startup-ownership/fixtures/startup-qualified-price.cjs",
+      "changes": ["Add subscribeToTicker to the synthetic adapter port required by current startup.", "In v2, align Date.now with each synthetic weekly transition time so actual LastPrice freshness sees a consistent clock."],
+      "seams": ["Synthetic adapter/REST/account/transport, reconciler and pattern port.", "Actual SessionRouter, TransitionStore and StateManager save/load/close; exit callback does not run full OrderExecutor."],
+      "failedAttemptsRetained": ["item1-startup", "item1-startup-current"]
+    },
+    {
+      "fixtures": ["header-current.cjs", "header-current-v2.cjs"],
+      "source": "ogz-meta/inbox/codex/2026-12-24/header-pnl-review/fixtures/account-performance-review.cjs",
+      "changes": ["Run actual current source and the current bot-close branch with required lexical ports.", "v2 supplies an authenticated existing synthetic viewer to the branch, so it actually delivers bot_status to the retained page."],
+      "seams": ["Synthetic browser DOM/websocket/clock.", "Actual StateManager accounting and frame production, exact extracted relay admission/replay/close branches, full current Socket and header modules.", "The original empty-client seam does not prove disconnect clearing and is retained as an incomplete attempt, not a code failure."]
+    },
+    {
+      "fixtures": ["learned-descriptor-current.cjs"],
+      "source": "ogz-meta/inbox/codex/2026-12-23/learned-pattern-sizing/delivery/fixtures/descriptor.cjs",
+      "changes": ["Remove historical pinned source overlay.", "Add ten valid synthetic completed outcomes under an explicit synthetic nine-coordinate schema and prove backtest decision reads remain disabled."],
+      "seams": ["Synthetic canonical backtest descriptor/configuration and completed-outcome DTOs.", "Actual ConfigLoader typed admission and UPM harvest/read policy, not a full replay or an indicator-derived feature case."]
+    },
+    {
+      "fixtures": ["custody-current.cjs", "custody-current-v2.cjs"],
+      "origin": "Verifier B independent bounded fixture for original L-03 through L-10; current methods selected after reading owners/consumers.",
+      "v2Change": "Call actual OrderExecutor._checkPatternOutcomeHealth after the synthetic filesystem save fault at its configured cadence.",
+      "seams": ["Small synthetic banks/outcomes and an isolated ENOTDIR filesystem fault; abrupt child process exit before scheduled save.", "Actual IndicatorEngine constructor recipe contrast and FeatureExtractor, not overridden RSI DTO fields.", "A deliberately altered synthetic persisted v2 row; not a current ordinary writer producing invalid data.", "Actual imported runner prototype broadcast/normalization with synthetic websocket/scope/raw-indicator ports.", "Actual optional pack builder given a synthetic aggregate; collector and installed live pack not exercised.", "Actual standalone PID instance with explicit warmup/interval overrides; no active order consumer asserted."]
+    },
+    {
+      "fixtures": ["remaining-contracts.cjs", "remaining-contracts-v2.cjs"],
+      "origin": "Verifier B independent bounded fixture for S07 clock, L-05 occurrence counts and S03 venue price rules.",
+      "v2Change": "Supply one prior closed native bar so the actual LiquiditySweep method can derive its interval before the first opening-window assertion.",
+      "seams": ["Synthetic July/December native bars and clock.", "Actual gather called directly repeatedly; no claim that the ordinary runner admits duplicate input.", "Actual Alpaca price rule and Kraken prototype-only metadata rule using a synthetic AssetPair cache and symbol map; no connection/provider."],
+      "failedAttemptsRetained": ["item3-4-8-contracts"]
+    },
+    {
+      "fixtures": ["matching-producer.cjs"],
+      "origin": "Verifier B independently chose one ordinary producer-derived contrast after the controlled DTO matching run; no extreme-match search.",
+      "driver": "learned-mechanism-current.cjs",
+      "change": "Change only final closed candle h/l by plus/minus 0.3 and divide volume by ten; actual IndicatorEngine/FeatureExtractor produce differing vectors.",
+      "seams": ["Synthetic histories and ten completed wins; actual EMA/orchestrator/sizing and customer Save inside isolation.", "The separate near-perfect matching case still controls indicator DTO fields. This contrast does not make that case ordinary or demonstrate that 0.969849 similarity is wrong."]
+    },
+    {
+      "fixtures": ["display-current.cjs", "display-inputs.json"],
+      "origin": "Verifier B created a compact input set from thirty retained outputs of its own current item7 loop executions.",
+      "seams": ["Full current heatbar and legacy bot-intelligence modules run in VM with a synthetic DOM.", "Tests actual produced owner/status/score/reason content; no CSS layout, mounted public legacy container or new natural browser proof."]
+    },
+    {
+      "fixtures": ["capability.cjs", "identity.cjs", "run.py", "package_receipts.py"],
+      "origin": "Verifier B receipt/isolation tooling.",
+      "seams": ["identity.cjs wraps Module._compile only to hash the unchanged source and compare it with disk; it returns the original compile operation unchanged.", "Capability excludes host runtime/private paths and credentials within the launcher; not a claim host users cannot deliberately bypass isolation.", "Packaging verifies existing artifacts, preserves raw originals and makes no Git/index/runtime changes."]
+    }
+  ],
+  "retainedFailedOrIncompleteAttempts": [
+    {"label": "item1-startup", "kind": "fixture_missing_adapter_port", "exit": 1},
+    {"label": "item1-startup-current", "kind": "fixture_clock_mismatch", "exit": 1},
+    {"label": "item3-4-8-contracts", "kind": "fixture_missing_interval_predecessor", "exit": 1},
+    {"label": "item7-header", "kind": "incomplete_disconnect_transport_seam", "exit": 0}
+  ]
+}

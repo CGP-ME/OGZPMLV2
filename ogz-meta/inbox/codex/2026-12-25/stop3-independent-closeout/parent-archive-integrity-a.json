@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-12-25T07:19:37.251620+00:00",
+  "lane": "verifier-a",
+  "archiveSHA256": "5b96e9cb1e7e7c69731a37c9ccad7bc0eb574e87af11d942389ea05f273fa7d5",
+  "archiveBytes": 936028,
+  "memberCount": 186,
+  "uncompressedBytes": 11323717,
+  "byteComparisonErrors": [],
+  "limit": "Archive bytes independently compared with local originals; no additional behavior execution."
+}

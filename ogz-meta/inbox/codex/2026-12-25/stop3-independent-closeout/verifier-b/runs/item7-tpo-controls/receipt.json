@@ -1,0 +1,89 @@
+{
+  "label": "item7-tpo-controls",
+  "startedUtc": "2026-12-25T06:47:28.756905+00:00",
+  "head": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "tree": "235e4a55cfc15cca268373068cf0bdcfeb9feec5",
+  "branch": "codex/archive-legacy-env",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs",
+    "--",
+    "node",
+    "--require",
+    "./ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs",
+    "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/identity.cjs": "d14fcb0667176fc0c23bdfd166e2c1309f667c6d231535149430dc63569d97d4",
+    "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs": "13b831f3fd5434a37fd79e18e1efc5d1bbfd720fbf4731e1e29eabcc3fa0362d"
+  },
+  "sourceBefore": {
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+    "core/OgzTpoIntegration.js": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+  },
+  "exitCode": 0,
+  "seconds": 1.2713630748912692,
+  "endedUtc": "2026-12-25T06:47:30.035329+00:00",
+  "sourceAfter": {
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+    "core/OgzTpoIntegration.js": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a"
+  },
+  "headAfter": "3b751e40ca8ecd6a5bea2c12bbc562268f12067f",
+  "trackedStatusAfter": "",
+  "stdout.log": {
+    "sha256": "72ae06e01a8a646d2725834adc669e0b75dcf3efb8af7777b3303d40e19cdbd5",
+    "bytes": 26598
+  },
+  "stderr.log": {
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  },
+  "loadedSourceRecords": [
+    {
+      "core/AtomicWrite.js": {
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "bytes": 1724,
+        "equalsDisk": true
+      },
+      "core/CandleHelper.js": {
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "bytes": 3845,
+        "equalsDisk": true
+      },
+      "core/FeatureFlagManager.js": {
+        "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+        "bytes": 9170,
+        "equalsDisk": true
+      },
+      "core/OgzTpoIntegration.js": {
+        "sha256": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+        "bytes": 20407,
+        "equalsDisk": true
+      },
+      "core/indicators/TwoPoleOscillator.js": {
+        "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+        "bytes": 12020,
+        "equalsDisk": true
+      },
+      "foundation/ConfigLoader.js": {
+        "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "bytes": 283024,
+        "equalsDisk": true
+      },
+      "ogz-meta/inbox/codex/2026-12-24/tpo-control-removal/fixtures/settings-contract-after.cjs": {
+        "sha256": "13b831f3fd5434a37fd79e18e1efc5d1bbfd720fbf4731e1e29eabcc3fa0362d",
+        "bytes": 4786,
+        "equalsDisk": true
+      },
+      "src/indicators/ogzTwoPoleOscillator.js": {
+        "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+        "bytes": 12614,
+        "equalsDisk": true
+      }
+    }
+  ]
+}
