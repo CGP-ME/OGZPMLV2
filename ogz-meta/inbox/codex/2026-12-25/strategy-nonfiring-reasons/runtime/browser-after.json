@@ -1,0 +1,1147 @@
+{
+  "phase": "after",
+  "startedAt": "2026-12-25T03:55:49.955Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5"
+  },
+  "browserVersion": "156.0.8078.4",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-25T03:56:00.509Z",
+      "timestamp": 1798170960495,
+      "type": "signal_analysis",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "trend_slope_flat",
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "LiquiditySweep",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "BreakRetest",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "RSI",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "OGZTPO",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "OpeningRangeBreakout",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "SmartMoneySweep",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "NoWickImbalance",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "DonchianBreakout",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "PropSafeEMAPullback",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "EMATrendRetest",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "RSI2MeanReversion",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "TimeSeriesMomentum",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        }
+      ],
+      "strategyStack": [],
+      "signalReasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.060% below 0.4%",
+        "No candidate: MADynamicSR 1m: trend_slope_flat"
+      ],
+      "message": null,
+      "displayed": [
+        {
+          "text": "EMASMACrossover86% · REJECTED",
+          "title": "EMASMACrossover · 86% BUY · REJECTED: atr_pre_entry_filter: ATR 0.060% below 0.4%",
+          "name": "EMASMACrossover",
+          "score": "86% · REJECTED"
+        },
+        {
+          "text": "MADynamicSRNO CANDIDATE",
+          "title": "MADynamicSR · NO CANDIDATE: trend_slope_flat",
+          "name": "MADynamicSR",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "LiquiditySweepNO CANDIDATE",
+          "title": "LiquiditySweep · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "LiquiditySweep",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "BreakRetestNO CANDIDATE",
+          "title": "BreakRetest · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "BreakRetest",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "RSINO CANDIDATE",
+          "title": "RSI · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "RSI",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "CandlePatternNO CANDIDATE",
+          "title": "CandlePattern · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "CandlePattern",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "OGZTPONO CANDIDATE",
+          "title": "OGZTPO · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "OGZTPO",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "OpeningRangeBreakoutNO CANDIDATE",
+          "title": "OpeningRangeBreakout · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "OpeningRangeBreakout",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "SmartMoneySweepNO CANDIDATE",
+          "title": "SmartMoneySweep · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "SmartMoneySweep",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "NoWickImbalanceNO CANDIDATE",
+          "title": "NoWickImbalance · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "NoWickImbalance",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "DonchianBreakoutNO CANDIDATE",
+          "title": "DonchianBreakout · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "DonchianBreakout",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "PropSafeEMAPullbackNO CANDIDATE",
+          "title": "PropSafeEMAPullback · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "PropSafeEMAPullback",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "EMATrendRetestNO CANDIDATE",
+          "title": "EMATrendRetest · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "EMATrendRetest",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "RSI2MeanReversionNO CANDIDATE",
+          "title": "RSI2MeanReversion · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "RSI2MeanReversion",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "TimeSeriesMomentumNO CANDIDATE",
+          "title": "TimeSeriesMomentum · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "TimeSeriesMomentum",
+          "score": "NO CANDIDATE"
+        }
+      ],
+      "rawFrameSha256": "bed6b4862e5a9077bda233cac4c6d37bc522f0b2df8e2ed96bbc8eb6b4b30513"
+    },
+    {
+      "observedAt": "2026-12-25T03:56:00.513Z",
+      "timestamp": 1798170960497,
+      "type": "bot_thinking",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [],
+      "strategyStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 0.8581967213114755,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.060% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "1m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1798170960000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 49009.34999999999,
+                  "smaSlow": 47762.15
+                },
+                "candleEndTime": 1798167600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 47785.51,
+                  "smaSlow": 46208.59400000001
+                },
+                "candleEndTime": 1798156800000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "not_confirmed",
+                "values": {
+                  "smaFast": 46128.85,
+                  "smaSlow": 57129.37200000002
+                },
+                "candleEndTime": 1798156800000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 2,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "EMA/SMA Alignment buy (no fresh crosses) + Fib 61.8% (GOLDEN ZONE)",
+          "signalBasis": "ma_alignment",
+          "crossoverCount": 0
+        },
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": "trend_slope_flat",
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "LiquiditySweep",
+          "realName": "LiquiditySweep",
+          "name": "Strategy-B",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "BreakRetest",
+          "realName": "BreakRetest",
+          "name": "Strategy-H",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "RSI",
+          "realName": "RSI",
+          "name": "Strategy-I",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-J",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "OGZTPO",
+          "realName": "OGZTPO",
+          "name": "Strategy-C",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "OpeningRangeBreakout",
+          "realName": "OpeningRangeBreakout",
+          "name": "Strategy-D",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "SmartMoneySweep",
+          "realName": "SmartMoneySweep",
+          "name": "Strategy-E",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "NoWickImbalance",
+          "realName": "NoWickImbalance",
+          "name": "Strategy-F",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "DonchianBreakout",
+          "realName": "DonchianBreakout",
+          "name": "Strategy-11",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "PropSafeEMAPullback",
+          "realName": "PropSafeEMAPullback",
+          "name": "Strategy-12",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "EMATrendRetest",
+          "realName": "EMATrendRetest",
+          "name": "Strategy-13",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "RSI2MeanReversion",
+          "realName": "RSI2MeanReversion",
+          "name": "Strategy-14",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "TimeSeriesMomentum",
+          "realName": "TimeSeriesMomentum",
+          "name": "Strategy-15",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "signalReasons": null,
+      "message": "Waiting: No candidates eligible for selection after entry filters; Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.060% below 0.4%; No candidate: MADynamicSR 1m: trend_slope_flat",
+      "displayed": [
+        {
+          "text": "Strategy-A86% · REJECTED",
+          "title": "Strategy-A · 86% BUY · REJECTED: atr_pre_entry_filter: ATR 0.060% below 0.4%",
+          "name": "Strategy-A",
+          "score": "86% · REJECTED"
+        },
+        {
+          "text": "Strategy-GNO CANDIDATE",
+          "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+          "name": "Strategy-G",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-BNO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-B",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-HNO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-H",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-INO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-I",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-JNO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-J",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-CNO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-C",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-DNO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-D",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-ENO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-E",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-FNO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-F",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-11NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-11",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-12NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-12",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-13NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-13",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-14NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-14",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-15NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-15",
+          "score": "NO CANDIDATE"
+        }
+      ],
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "observedAt": "2026-12-25T03:56:00.526Z",
+      "timestamp": 1798170960513,
+      "type": "bot_thinking",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [],
+      "strategyStack": [],
+      "signalReasons": null,
+      "message": "Holding: 0.0% confidence (base 0.0%, TRAI observed 25.8%), 100.0% risk. Waiting for clearer setup. Market: RSI 48.6, up trend, 29.421 volatility.",
+      "displayed": [
+        {
+          "text": "Strategy-A86% · REJECTED",
+          "title": "Strategy-A · 86% BUY · REJECTED: atr_pre_entry_filter: ATR 0.060% below 0.4%",
+          "name": "Strategy-A",
+          "score": "86% · REJECTED"
+        },
+        {
+          "text": "Strategy-GNO CANDIDATE",
+          "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+          "name": "Strategy-G",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-BNO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-B",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-HNO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-H",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-INO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-I",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-JNO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-J",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-CNO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-C",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-DNO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-D",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-ENO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-E",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-FNO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-F",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-11NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-11",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-12NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-12",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-13NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-13",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-14NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-14",
+          "score": "NO CANDIDATE"
+        },
+        {
+          "text": "Strategy-15NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+          "name": "Strategy-15",
+          "score": "NO CANDIDATE"
+        }
+      ],
+      "rawFrameSha256": "7a6bb673004effe076f081869d8bd00e583ff6c95b5e9f2564f4a7d3823b448c"
+    }
+  ],
+  "ownerDisplayJoins": [
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "MADynamicSR",
+      "publicLabel": "Strategy-G",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "trend_slope_flat",
+      "display": {
+        "text": "Strategy-GNO CANDIDATE",
+        "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+        "name": "Strategy-G",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "LiquiditySweep",
+      "publicLabel": "Strategy-B",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-BNO CANDIDATE",
+        "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-B",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "BreakRetest",
+      "publicLabel": "Strategy-H",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-HNO CANDIDATE",
+        "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-H",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "RSI",
+      "publicLabel": "Strategy-I",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-INO CANDIDATE",
+        "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-I",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "CandlePattern",
+      "publicLabel": "Strategy-J",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-JNO CANDIDATE",
+        "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-J",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "OGZTPO",
+      "publicLabel": "Strategy-C",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-CNO CANDIDATE",
+        "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-C",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "OpeningRangeBreakout",
+      "publicLabel": "Strategy-D",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-DNO CANDIDATE",
+        "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-D",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "SmartMoneySweep",
+      "publicLabel": "Strategy-E",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-ENO CANDIDATE",
+        "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-E",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "NoWickImbalance",
+      "publicLabel": "Strategy-F",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-FNO CANDIDATE",
+        "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-F",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "DonchianBreakout",
+      "publicLabel": "Strategy-11",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-11NO CANDIDATE",
+        "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-11",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "PropSafeEMAPullback",
+      "publicLabel": "Strategy-12",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-12NO CANDIDATE",
+        "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-12",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "EMATrendRetest",
+      "publicLabel": "Strategy-13",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-13NO CANDIDATE",
+        "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-13",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "RSI2MeanReversion",
+      "publicLabel": "Strategy-14",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-14NO CANDIDATE",
+        "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-14",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    },
+    {
+      "timestamp": 1798170960497,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "strategyId": "TimeSeriesMomentum",
+      "publicLabel": "Strategy-15",
+      "confidence": null,
+      "status": "no_signal",
+      "expectedScore": "NO CANDIDATE",
+      "expectedReason": "Strategy did not supply a reason",
+      "display": {
+        "text": "Strategy-15NO CANDIDATE",
+        "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+        "name": "Strategy-15",
+        "score": "NO CANDIDATE"
+      },
+      "matches": true,
+      "rawFrameSha256": "453cc7eed696f38eff1b7d938bd64bc7b8ddde7f8a208afd7c0a7df305e1ee04"
+    }
+  ],
+  "observationTimedOut": false,
+  "heatbarVisible": true,
+  "screenshotSha256": "638bfec56ba4e0ac871a8897ddab5381f6c1e0e4f12e34a880bbabc4688d0d7f",
+  "finalDisplayed": [
+    {
+      "text": "Strategy-A86% · REJECTED",
+      "title": "Strategy-A · 86% BUY · REJECTED: atr_pre_entry_filter: ATR 0.060% below 0.4%",
+      "name": "Strategy-A",
+      "score": "86% · REJECTED"
+    },
+    {
+      "text": "Strategy-GNO CANDIDATE",
+      "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+      "name": "Strategy-G",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-BNO CANDIDATE",
+      "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-B",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-HNO CANDIDATE",
+      "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-H",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-INO CANDIDATE",
+      "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-I",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-JNO CANDIDATE",
+      "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-J",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-CNO CANDIDATE",
+      "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-C",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-DNO CANDIDATE",
+      "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-D",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-ENO CANDIDATE",
+      "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-E",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-FNO CANDIDATE",
+      "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-F",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-11NO CANDIDATE",
+      "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-11",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-12NO CANDIDATE",
+      "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-12",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-13NO CANDIDATE",
+      "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-13",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-14NO CANDIDATE",
+      "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-14",
+      "score": "NO CANDIDATE"
+    },
+    {
+      "text": "Strategy-15NO CANDIDATE",
+      "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+      "name": "Strategy-15",
+      "score": "NO CANDIDATE"
+    }
+  ],
+  "configurationAndCredentialsPreserved": true,
+  "completed": true,
+  "finishedAt": "2026-12-25T03:56:01.972Z",
+  "limits": "Natural paper frames on the actual served customer page. No forced threshold, synthetic frame, Save, native broker fill or complete strategy acceptance."
+}

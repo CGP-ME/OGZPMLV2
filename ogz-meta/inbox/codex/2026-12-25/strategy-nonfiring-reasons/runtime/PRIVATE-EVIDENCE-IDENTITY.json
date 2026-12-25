@@ -1,0 +1,165 @@
+{
+  "purpose": "Local-only operational artifacts supporting the published projections; their contents are deliberately not staged. These hashes identify exact retained files, not public copies.",
+  "files": [
+    {
+      "path": "private/activation.log",
+      "bytes": 2863,
+      "sha256": "42726425f153bd4336f3584461a4a906d198af5c104596c0529e18ced53b6890"
+    },
+    {
+      "path": "private/after-closed-hashes.json",
+      "bytes": 180477,
+      "sha256": "f3781144830bf94953e59a8f314fbffcc19bc4e11489e79f1078bfb0b1d78fa3"
+    },
+    {
+      "path": "private/after-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "49cabbac9ec732e2f1cc3cdc6914910df49f5512920a4e6a22479073807356ca"
+    },
+    {
+      "path": "private/after-positions.json",
+      "bytes": 208950,
+      "sha256": "8cc7d9cb1ac261fb334924e292d9661bbe301125440a701a9ba305daeff6dfbd"
+    },
+    {
+      "path": "private/after-source.json",
+      "bytes": 73202,
+      "sha256": "91c413c6c988da161f351b81b8c12070fabf5bd3d101b831563580a81d7512d6"
+    },
+    {
+      "path": "private/before-closed-hashes.json",
+      "bytes": 180477,
+      "sha256": "f3781144830bf94953e59a8f314fbffcc19bc4e11489e79f1078bfb0b1d78fa3"
+    },
+    {
+      "path": "private/before-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "193b0a94dada5722fdbf403261a1e1070e7238d4c4677517d4d5d01a498de6bd"
+    },
+    {
+      "path": "private/before-positions.json",
+      "bytes": 208910,
+      "sha256": "dda48df2a8d336d2f134976d838702f13065373d97bd3b26e86ac06354d7b716"
+    },
+    {
+      "path": "private/before-source.json",
+      "bytes": 73202,
+      "sha256": "91c413c6c988da161f351b81b8c12070fabf5bd3d101b831563580a81d7512d6"
+    },
+    {
+      "path": "private/browser-frames-after.json",
+      "bytes": 48355,
+      "sha256": "cfe90a73a30220c37089cb91193c4dbcc8a27654e7c89d4be31e28ddd90b4374"
+    },
+    {
+      "path": "private/heatbar-after.png",
+      "bytes": 10750,
+      "sha256": "638bfec56ba4e0ac871a8897ddab5381f6c1e0e4f12e34a880bbabc4688d0d7f"
+    },
+    {
+      "path": "private/heatbar-before.png",
+      "bytes": 12626,
+      "sha256": "b3f45c3b254b803ef9e8421a41707d98ff65c4773019d410757f8f769f2e635f"
+    },
+    {
+      "path": "private/layout-after-1280.png",
+      "bytes": 6617,
+      "sha256": "f456f3a77dd1856e8be70a3219c1cf9775d6086c73adc1fa450e0cd0fb4efdca"
+    },
+    {
+      "path": "private/layout-after-1920.png",
+      "bytes": 7782,
+      "sha256": "e5df0ceb7d1a2232c20afe529593731d2527d7901ae639d0ea8a82296abb8bfe"
+    },
+    {
+      "path": "private/layout-after-390.png",
+      "bytes": 4868,
+      "sha256": "c9741388b839dae46da72012e5a7b44602ae3d0ecfd26c4f5c137921d5c9aa29"
+    },
+    {
+      "path": "private/layout-before-1280.png",
+      "bytes": 8987,
+      "sha256": "9f237667d8999be2192a465a635b2f2b2e46b4a3b1fca9554bbb4d4d73a76357"
+    },
+    {
+      "path": "private/layout-before-1920.png",
+      "bytes": 10306,
+      "sha256": "82da4526ae01f1a1134f26aaf2215300ab25e32350b67176e8e73109ffcd7487"
+    },
+    {
+      "path": "private/layout-before-390.png",
+      "bytes": 6044,
+      "sha256": "5d9af09778a5405ecca902f6c66811a26b0242956efa9e02cd8285e8de799dfb"
+    },
+    {
+      "path": "private/observed-closed-hashes.json",
+      "bytes": 180477,
+      "sha256": "f3781144830bf94953e59a8f314fbffcc19bc4e11489e79f1078bfb0b1d78fa3"
+    },
+    {
+      "path": "private/observed-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "19649e427d75f19884ebdc2dbe73693b64d2686937a12f8bf847242e37a56d56"
+    },
+    {
+      "path": "private/observed-positions.json",
+      "bytes": 208950,
+      "sha256": "8cc7d9cb1ac261fb334924e292d9661bbe301125440a701a9ba305daeff6dfbd"
+    },
+    {
+      "path": "private/observed-source.json",
+      "bytes": 73202,
+      "sha256": "91c413c6c988da161f351b81b8c12070fabf5bd3d101b831563580a81d7512d6"
+    },
+    {
+      "path": "private/ogz-prime-v2-pm_err_log_path-window.log",
+      "bytes": 75,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e"
+    },
+    {
+      "path": "private/ogz-stripe-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-stripe-pm_out_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-supervisor-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-supervisor-pm_out_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-websocket-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/preflight-closed-hashes.json",
+      "bytes": 180477,
+      "sha256": "f3781144830bf94953e59a8f314fbffcc19bc4e11489e79f1078bfb0b1d78fa3"
+    },
+    {
+      "path": "private/preflight-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "ce1687fae4cecc787c0af2ed7bbe876056650e03cf402b4cc624a9d52d5410dd"
+    },
+    {
+      "path": "private/preflight-positions.json",
+      "bytes": 208910,
+      "sha256": "dda48df2a8d336d2f134976d838702f13065373d97bd3b26e86ac06354d7b716"
+    },
+    {
+      "path": "private/preflight-source.json",
+      "bytes": 73202,
+      "sha256": "d2e9435822b527275d3bb2f9a33e6513a814efc206f0cd23b54b5341a97b3132"
+    }
+  ]
+}

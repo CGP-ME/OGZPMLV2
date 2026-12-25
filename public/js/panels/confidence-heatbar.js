@@ -98,15 +98,20 @@
             }
             #${ROOT_ID} .hb-track {
                 display: flex;
-                align-items: stretch;
+                align-items: center;
                 gap: 4px;
                 flex: 1 1 auto;
-                height: 18px;
+                min-width: 0;
+                height: 26px;
+                overflow-x: auto;
+                overflow-y: hidden;
+                scrollbar-width: thin;
             }
             #${ROOT_ID} .hb-segment {
                 position: relative;
-                height: 100%;
-                min-width: 28px;
+                height: 18px;
+                min-width: max-content;
+                flex-shrink: 0;
                 padding: 0 6px;
                 display: flex;
                 align-items: center;
@@ -147,6 +152,8 @@
                 color: #a1a1aa;
                 font-size: 9px;
                 letter-spacing: 0.04em;
+                white-space: nowrap;
+                flex-shrink: 0;
             }
             #${ROOT_ID} .hb-segment.hb-opposing {
                 filter: saturate(0) opacity(0.55);

@@ -1,0 +1,9 @@
+# Evidence and reproduction boundary
+
+The archive preserves the exact pinned baseline/candidate/served JavaScript, final identity check, CSS diff, three actual-page runner versions, all three run receipts, twelve heatbar-only PNGs and the separate overlay source/coordinate receipt. Member paths are relative to the review packet; SHA256 and byte lengths are in `manifest.json`.
+
+The successful runner is archive member `fixtures/public-browser.cjs`; its receipt is `authenticated-browser.json`. It launches the installed Chromium/Playwright, uses the explicitly authorized private local credential in memory for the existing control-panel login, waits for Settings owner options, and navigates to the public dashboard. It observes natural incoming frames, changes viewport size, performs horizontal wheel input, measures rendered DOM and captures only the heatbar. It does not substitute frames or source. The 110-second natural-frame ceiling is asynchronous. The two earlier runner versions and failed receipts preserve the unauthenticated attempts; their original stack traces refer to the then-current runner filename.
+
+Do not treat this fixture as an offline isolated test or automatically rerun it without the same read-only public-runtime/auth authorization. It depends on the local Playwright/Chromium paths and authorized credential availability; it contains no credential value. Runtime frames and pixel results are time-dependent. No extra browser installation or launcher bypass for synthetic execution was used.
+
+Archive integrity can be checked without any runtime access: decompress members in memory, compare each SHA256 and length with `manifest.json`, and compare member names with the manifest. Creation performed this byte comparison against every original file. The source-only style comparison replaces the one `const css =` template string in both pinned versions with the same marker and compares all remaining bytes.

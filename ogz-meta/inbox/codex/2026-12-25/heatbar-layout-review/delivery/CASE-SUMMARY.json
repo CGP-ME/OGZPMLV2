@@ -1,0 +1,132 @@
+{
+  "verdict": "No candidate-specific blocker found for the scoped label/scroll correction; the observed 320px pre-existing floating-control occlusion remains explicit.",
+  "source": {
+    "checkedAt": "2026-12-25T04:09:03.988326+00:00",
+    "baselineCommit": "7f203581d52f62b9eba7806c6c83a489eee5c01c",
+    "candidateTree": "266e7e06c605244a2f49f90aeca9324fce983bb9",
+    "path": "public/js/panels/confidence-heatbar.js",
+    "baselineSha256": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5",
+    "candidateWorkingServedSha256": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+    "candidateWorkingServedExactBytesEqual": true,
+    "nonStyleBytesEqual": true,
+    "stagedProductionPaths": [
+      "public/js/panels/confidence-heatbar.js"
+    ]
+  },
+  "actualObservation": {
+    "url": "https://ogzprime.com/unified-dashboard-v2.html",
+    "startedAt": "2026-12-25T04:04:22.239Z",
+    "finishedAt": "2026-12-25T04:05:12.761Z",
+    "exactServedSource": [
+      {
+        "path": "/js/panels/confidence-heatbar.js",
+        "status": 200,
+        "sha256": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+        "bytes": 16679,
+        "matchesPinnedCandidate": true
+      }
+    ],
+    "authenticatedOwnerOptionsObserved": true,
+    "naturalProjectedFrames": 8,
+    "views": 12,
+    "pageErrors": [],
+    "observedBadges": [
+      "58% \u00b7 REJECTED",
+      "83% \u00b7 REJECTED",
+      "NO CANDIDATE"
+    ],
+    "dimensions": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "rootWidth": 1416,
+        "trackClientWidth": 1328,
+        "trackClientHeight": 26,
+        "trackScrollWidth": 2117,
+        "leftScrollLeft": 0,
+        "rightScrollLeft": 789,
+        "rightReachedEnd": true,
+        "allScoreLabelsSingleLine": true,
+        "allScoreLabelsContainedByOwnSegment": true,
+        "allScoreLabelsNarrowerThanTrack": true,
+        "visualQualification": "Inspected left/right screenshots: labels unobscured within the visible scroll window; partial edge cells require scrolling"
+      },
+      {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "rootWidth": 752,
+        "trackClientWidth": 664,
+        "trackClientHeight": 26,
+        "trackScrollWidth": 2117,
+        "leftScrollLeft": 0,
+        "rightScrollLeft": 1453,
+        "rightReachedEnd": true,
+        "allScoreLabelsSingleLine": true,
+        "allScoreLabelsContainedByOwnSegment": true,
+        "allScoreLabelsNarrowerThanTrack": true,
+        "visualQualification": "Inspected left/right screenshots: labels unobscured within the visible scroll window; partial edge cells require scrolling"
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "rootWidth": 378,
+        "trackClientWidth": 290,
+        "trackClientHeight": 26,
+        "trackScrollWidth": 2117,
+        "leftScrollLeft": 0,
+        "rightScrollLeft": 1827,
+        "rightReachedEnd": true,
+        "allScoreLabelsSingleLine": true,
+        "allScoreLabelsContainedByOwnSegment": true,
+        "allScoreLabelsNarrowerThanTrack": true,
+        "visualQualification": "Inspected left/right screenshots: labels unobscured within the visible scroll window; partial edge cells require scrolling"
+      },
+      {
+        "viewport": {
+          "width": 320,
+          "height": 700
+        },
+        "rootWidth": 308,
+        "trackClientWidth": 220,
+        "trackClientHeight": 26,
+        "trackScrollWidth": 2117,
+        "leftScrollLeft": 0,
+        "rightScrollLeft": 1897,
+        "rightReachedEnd": true,
+        "allScoreLabelsSingleLine": true,
+        "allScoreLabelsContainedByOwnSegment": true,
+        "allScoreLabelsNarrowerThanTrack": true,
+        "visualQualification": "Floating TRAI control occludes status area; do not claim all labels unobscured"
+      }
+    ]
+  },
+  "limits": [
+    "Actual Chromium public-page execution under explicit runtime authorization, not a test-isolated.py synthetic reconstruction.",
+    "No baseline browser execution in this review; baseline is pinned source comparison.",
+    "Natural frames continued while geometry and screenshots were captured; nearest observed frame is contextual, not a unique synchronized frame-to-pixels join.",
+    "No winner or UNAVAILABLE state observed; no touch, keyboard-only, other browser, other viewport or full-dashboard usability proof.",
+    "320px floating TRAI chat control occlusion retained; no mitigation tested.",
+    "thoughtDisplay absent from observed V2 page remains a separate legacy-container limit.",
+    "No Save, strategy/config edits, broker/trading request, restart, index mutation or provider call."
+  ],
+  "failedAttempts": [
+    {
+      "receipt": "attempt1-public-browser.json",
+      "fixture": "fixtures/attempt1-public-browser.cjs",
+      "timeoutMs": 45000,
+      "reason": "Fresh unauthenticated context; no strategy frames. Not a producer failure."
+    },
+    {
+      "receipt": "public-browser.json",
+      "fixture": "fixtures/attempt2-public-browser.cjs",
+      "timeoutMs": 75000,
+      "reason": "Fresh unauthenticated context; zero WebSocket connections and frames. Not a producer failure."
+    }
+  ]
+}

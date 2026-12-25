@@ -1,0 +1,2211 @@
+{
+  "phase": "before",
+  "startedAt": "2026-12-25T03:57:55.956Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "viewports": [
+    {
+      "width": 1920,
+      "root": {
+        "x": 12,
+        "y": 457,
+        "width": 1896,
+        "height": 38,
+        "right": 1908,
+        "bottom": 495
+      },
+      "track": {
+        "x": 81.09375,
+        "y": 467,
+        "width": 1849.15625,
+        "height": 18,
+        "right": 1930.25,
+        "bottom": 485
+      },
+      "trackScrollWidth": 1849,
+      "trackClientWidth": 1849,
+      "horizontalOverflow": "visible",
+      "endScrollLeft": 0,
+      "lastReachable": true,
+      "rows": [
+        {
+          "name": "Strategy-A",
+          "score": "76% · REJECTED",
+          "title": "Strategy-A · 76% BUY · REJECTED: atr_pre_entry_filter: ATR 0.057% below 0.4%",
+          "row": {
+            "x": 81.09375,
+            "y": 467,
+            "width": 126.71875,
+            "height": 18,
+            "right": 207.8125,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 88.09375,
+            "y": 470,
+            "width": 42.671875,
+            "height": 12,
+            "right": 130.765625,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 136.765625,
+            "y": 464,
+            "width": 64.046875,
+            "height": 24,
+            "right": 200.8125,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 136.765625,
+              "y": 464,
+              "right": 163.578125,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 136.765625,
+              "y": 476,
+              "right": 179.65625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-G",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+          "row": {
+            "x": 211.8125,
+            "y": 467,
+            "width": 117.484375,
+            "height": 18,
+            "right": 329.296875,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 218.8125,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 261.453125,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 267.453125,
+            "y": 464,
+            "width": 54.84375,
+            "height": 24,
+            "right": 322.296875,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 267.453125,
+              "y": 464,
+              "right": 278.1875,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 267.453125,
+              "y": 476,
+              "right": 315.703125,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-B",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 333.296875,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 450.796875,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 340.296875,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 382.9375,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 388.9375,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 443.796875,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 388.9375,
+              "y": 464,
+              "right": 399.671875,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 388.9375,
+              "y": 476,
+              "right": 437.1875,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-H",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 454.796875,
+            "y": 467,
+            "width": 117.484375,
+            "height": 18,
+            "right": 572.28125,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 461.796875,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 504.4375,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 510.4375,
+            "y": 464,
+            "width": 54.84375,
+            "height": 24,
+            "right": 565.28125,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 510.4375,
+              "y": 464,
+              "right": 521.171875,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 510.4375,
+              "y": 476,
+              "right": 558.6875,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-I",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 576.28125,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 693.78125,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 583.28125,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 625.921875,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 631.921875,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 686.78125,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 631.921875,
+              "y": 464,
+              "right": 642.65625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 631.921875,
+              "y": 476,
+              "right": 680.171875,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-J",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 697.78125,
+            "y": 467,
+            "width": 117.484375,
+            "height": 18,
+            "right": 815.265625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 704.78125,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 747.421875,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 753.421875,
+            "y": 464,
+            "width": 54.84375,
+            "height": 24,
+            "right": 808.265625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 753.421875,
+              "y": 464,
+              "right": 764.15625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 753.421875,
+              "y": 476,
+              "right": 801.671875,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-C",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 819.265625,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 936.765625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 826.265625,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 868.90625,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 874.90625,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 929.765625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 874.90625,
+              "y": 464,
+              "right": 885.640625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 874.90625,
+              "y": 476,
+              "right": 923.15625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-D",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 940.765625,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 1058.265625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 947.765625,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 990.40625,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 996.40625,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1051.265625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 996.40625,
+              "y": 464,
+              "right": 1007.140625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 996.40625,
+              "y": 476,
+              "right": 1044.65625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-E",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1062.265625,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 1179.765625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1069.265625,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1111.90625,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1117.90625,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1172.765625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1117.90625,
+              "y": 464,
+              "right": 1128.640625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1117.90625,
+              "y": 476,
+              "right": 1166.15625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-F",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1183.765625,
+            "y": 467,
+            "width": 117.5,
+            "height": 18,
+            "right": 1301.265625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1190.765625,
+            "y": 470,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1233.40625,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1239.40625,
+            "y": 464,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1294.265625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1239.40625,
+              "y": 464,
+              "right": 1250.140625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1239.40625,
+              "y": 476,
+              "right": 1287.65625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-11",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1305.265625,
+            "y": 467,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1427.0625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1312.265625,
+            "y": 470,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1359.1875,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1365.1875,
+            "y": 464,
+            "width": 54.875,
+            "height": 24,
+            "right": 1420.0625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1365.1875,
+              "y": 464,
+              "right": 1375.921875,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1365.1875,
+              "y": 476,
+              "right": 1413.4375,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-12",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1431.0625,
+            "y": 467,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1552.859375,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1438.0625,
+            "y": 470,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1484.984375,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1490.984375,
+            "y": 464,
+            "width": 54.875,
+            "height": 24,
+            "right": 1545.859375,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1490.984375,
+              "y": 464,
+              "right": 1501.71875,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1490.984375,
+              "y": 476,
+              "right": 1539.234375,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-13",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1556.859375,
+            "y": 467,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1678.65625,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1563.859375,
+            "y": 470,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1610.78125,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1616.78125,
+            "y": 464,
+            "width": 54.875,
+            "height": 24,
+            "right": 1671.65625,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1616.78125,
+              "y": 464,
+              "right": 1627.515625,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1616.78125,
+              "y": 476,
+              "right": 1665.03125,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-14",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1682.65625,
+            "y": 467,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1804.453125,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1689.65625,
+            "y": 470,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1736.578125,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1742.578125,
+            "y": 464,
+            "width": 54.875,
+            "height": 24,
+            "right": 1797.453125,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1742.578125,
+              "y": 464,
+              "right": 1753.3125,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1742.578125,
+              "y": 476,
+              "right": 1790.828125,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-15",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1808.453125,
+            "y": 467,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1930.25,
+            "bottom": 485
+          },
+          "nameRect": {
+            "x": 1815.453125,
+            "y": 470,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1862.375,
+            "bottom": 482
+          },
+          "scoreRect": {
+            "x": 1868.375,
+            "y": 464,
+            "width": 54.875,
+            "height": 24,
+            "right": 1923.25,
+            "bottom": 488
+          },
+          "glyphs": [
+            {
+              "x": 1868.375,
+              "y": 464,
+              "right": 1879.109375,
+              "bottom": 476,
+              "height": 12
+            },
+            {
+              "x": 1868.375,
+              "y": 476,
+              "right": 1916.625,
+              "bottom": 488,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        }
+      ],
+      "screenshotSha256": "82da4526ae01f1a1134f26aaf2215300ab25e32350b67176e8e73109ffcd7487"
+    },
+    {
+      "width": 1280,
+      "root": {
+        "x": 12,
+        "y": 517,
+        "width": 1256,
+        "height": 38,
+        "right": 1268,
+        "bottom": 555
+      },
+      "track": {
+        "x": 81.09375,
+        "y": 527,
+        "width": 1849.15625,
+        "height": 18,
+        "right": 1930.25,
+        "bottom": 545
+      },
+      "trackScrollWidth": 1849,
+      "trackClientWidth": 1849,
+      "horizontalOverflow": "visible",
+      "endScrollLeft": 0,
+      "lastReachable": true,
+      "rows": [
+        {
+          "name": "Strategy-A",
+          "score": "76% · REJECTED",
+          "title": "Strategy-A · 76% BUY · REJECTED: atr_pre_entry_filter: ATR 0.057% below 0.4%",
+          "row": {
+            "x": 81.09375,
+            "y": 527,
+            "width": 126.71875,
+            "height": 18,
+            "right": 207.8125,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 88.09375,
+            "y": 530,
+            "width": 42.671875,
+            "height": 12,
+            "right": 130.765625,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 136.765625,
+            "y": 524,
+            "width": 64.046875,
+            "height": 24,
+            "right": 200.8125,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 136.765625,
+              "y": 524,
+              "right": 163.578125,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 136.765625,
+              "y": 536,
+              "right": 179.65625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-G",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+          "row": {
+            "x": 211.8125,
+            "y": 527,
+            "width": 117.484375,
+            "height": 18,
+            "right": 329.296875,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 218.8125,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 261.453125,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 267.453125,
+            "y": 524,
+            "width": 54.84375,
+            "height": 24,
+            "right": 322.296875,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 267.453125,
+              "y": 524,
+              "right": 278.1875,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 267.453125,
+              "y": 536,
+              "right": 315.703125,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-B",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 333.296875,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 450.796875,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 340.296875,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 382.9375,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 388.9375,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 443.796875,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 388.9375,
+              "y": 524,
+              "right": 399.671875,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 388.9375,
+              "y": 536,
+              "right": 437.1875,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-H",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 454.796875,
+            "y": 527,
+            "width": 117.484375,
+            "height": 18,
+            "right": 572.28125,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 461.796875,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 504.4375,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 510.4375,
+            "y": 524,
+            "width": 54.84375,
+            "height": 24,
+            "right": 565.28125,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 510.4375,
+              "y": 524,
+              "right": 521.171875,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 510.4375,
+              "y": 536,
+              "right": 558.6875,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-I",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 576.28125,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 693.78125,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 583.28125,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 625.921875,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 631.921875,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 686.78125,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 631.921875,
+              "y": 524,
+              "right": 642.65625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 631.921875,
+              "y": 536,
+              "right": 680.171875,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-J",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 697.78125,
+            "y": 527,
+            "width": 117.484375,
+            "height": 18,
+            "right": 815.265625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 704.78125,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 747.421875,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 753.421875,
+            "y": 524,
+            "width": 54.84375,
+            "height": 24,
+            "right": 808.265625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 753.421875,
+              "y": 524,
+              "right": 764.15625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 753.421875,
+              "y": 536,
+              "right": 801.671875,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-C",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 819.265625,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 936.765625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 826.265625,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 868.90625,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 874.90625,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 929.765625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 874.90625,
+              "y": 524,
+              "right": 885.640625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 874.90625,
+              "y": 536,
+              "right": 923.15625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-D",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 940.765625,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 1058.265625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 947.765625,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 990.40625,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 996.40625,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1051.265625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 996.40625,
+              "y": 524,
+              "right": 1007.140625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 996.40625,
+              "y": 536,
+              "right": 1044.65625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-E",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1062.265625,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 1179.765625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1069.265625,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1111.90625,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1117.90625,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1172.765625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1117.90625,
+              "y": 524,
+              "right": 1128.640625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1117.90625,
+              "y": 536,
+              "right": 1166.15625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-F",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1183.765625,
+            "y": 527,
+            "width": 117.5,
+            "height": 18,
+            "right": 1301.265625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1190.765625,
+            "y": 530,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1233.40625,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1239.40625,
+            "y": 524,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1294.265625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1239.40625,
+              "y": 524,
+              "right": 1250.140625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1239.40625,
+              "y": 536,
+              "right": 1287.65625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-11",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1305.265625,
+            "y": 527,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1427.0625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1312.265625,
+            "y": 530,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1359.1875,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1365.1875,
+            "y": 524,
+            "width": 54.875,
+            "height": 24,
+            "right": 1420.0625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1365.1875,
+              "y": 524,
+              "right": 1375.921875,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1365.1875,
+              "y": 536,
+              "right": 1413.4375,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-12",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1431.0625,
+            "y": 527,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1552.859375,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1438.0625,
+            "y": 530,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1484.984375,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1490.984375,
+            "y": 524,
+            "width": 54.875,
+            "height": 24,
+            "right": 1545.859375,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1490.984375,
+              "y": 524,
+              "right": 1501.71875,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1490.984375,
+              "y": 536,
+              "right": 1539.234375,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-13",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1556.859375,
+            "y": 527,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1678.65625,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1563.859375,
+            "y": 530,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1610.78125,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1616.78125,
+            "y": 524,
+            "width": 54.875,
+            "height": 24,
+            "right": 1671.65625,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1616.78125,
+              "y": 524,
+              "right": 1627.515625,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1616.78125,
+              "y": 536,
+              "right": 1665.03125,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-14",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1682.65625,
+            "y": 527,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1804.453125,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1689.65625,
+            "y": 530,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1736.578125,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1742.578125,
+            "y": 524,
+            "width": 54.875,
+            "height": 24,
+            "right": 1797.453125,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1742.578125,
+              "y": 524,
+              "right": 1753.3125,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1742.578125,
+              "y": 536,
+              "right": 1790.828125,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-15",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1808.453125,
+            "y": 527,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1930.25,
+            "bottom": 545
+          },
+          "nameRect": {
+            "x": 1815.453125,
+            "y": 530,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1862.375,
+            "bottom": 542
+          },
+          "scoreRect": {
+            "x": 1868.375,
+            "y": 524,
+            "width": 54.875,
+            "height": 24,
+            "right": 1923.25,
+            "bottom": 548
+          },
+          "glyphs": [
+            {
+              "x": 1868.375,
+              "y": 524,
+              "right": 1879.109375,
+              "bottom": 536,
+              "height": 12
+            },
+            {
+              "x": 1868.375,
+              "y": 536,
+              "right": 1916.625,
+              "bottom": 548,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        }
+      ],
+      "screenshotSha256": "9f237667d8999be2192a465a635b2f2b2e46b4a3b1fca9554bbb4d4d73a76357"
+    },
+    {
+      "width": 390,
+      "root": {
+        "x": 6,
+        "y": 624,
+        "width": 378,
+        "height": 34,
+        "right": 384,
+        "bottom": 658
+      },
+      "track": {
+        "x": 75.09375,
+        "y": 632,
+        "width": 1849.15625,
+        "height": 18,
+        "right": 1924.25,
+        "bottom": 650
+      },
+      "trackScrollWidth": 1849,
+      "trackClientWidth": 1849,
+      "horizontalOverflow": "visible",
+      "endScrollLeft": 0,
+      "lastReachable": true,
+      "rows": [
+        {
+          "name": "Strategy-A",
+          "score": "76% · REJECTED",
+          "title": "Strategy-A · 76% BUY · REJECTED: atr_pre_entry_filter: ATR 0.057% below 0.4%",
+          "row": {
+            "x": 75.09375,
+            "y": 632,
+            "width": 126.71875,
+            "height": 18,
+            "right": 201.8125,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 82.09375,
+            "y": 635,
+            "width": 42.671875,
+            "height": 12,
+            "right": 124.765625,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 130.765625,
+            "y": 629,
+            "width": 64.046875,
+            "height": 24,
+            "right": 194.8125,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 130.765625,
+              "y": 629,
+              "right": 157.578125,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 130.765625,
+              "y": 641,
+              "right": 173.65625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-G",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-G · NO CANDIDATE: trend_slope_flat",
+          "row": {
+            "x": 205.8125,
+            "y": 632,
+            "width": 117.484375,
+            "height": 18,
+            "right": 323.296875,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 212.8125,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 255.453125,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 261.453125,
+            "y": 629,
+            "width": 54.84375,
+            "height": 24,
+            "right": 316.296875,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 261.453125,
+              "y": 629,
+              "right": 272.1875,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 261.453125,
+              "y": 641,
+              "right": 309.703125,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-B",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 327.296875,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 444.796875,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 334.296875,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 376.9375,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 382.9375,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 437.796875,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 382.9375,
+              "y": 629,
+              "right": 393.671875,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 382.9375,
+              "y": 641,
+              "right": 431.1875,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-H",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 448.796875,
+            "y": 632,
+            "width": 117.484375,
+            "height": 18,
+            "right": 566.28125,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 455.796875,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 498.4375,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 504.4375,
+            "y": 629,
+            "width": 54.84375,
+            "height": 24,
+            "right": 559.28125,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 504.4375,
+              "y": 629,
+              "right": 515.171875,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 504.4375,
+              "y": 641,
+              "right": 552.6875,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-I",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 570.28125,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 687.78125,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 577.28125,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 619.921875,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 625.921875,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 680.78125,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 625.921875,
+              "y": 629,
+              "right": 636.65625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 625.921875,
+              "y": 641,
+              "right": 674.171875,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-J",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 691.78125,
+            "y": 632,
+            "width": 117.484375,
+            "height": 18,
+            "right": 809.265625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 698.78125,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 741.421875,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 747.421875,
+            "y": 629,
+            "width": 54.84375,
+            "height": 24,
+            "right": 802.265625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 747.421875,
+              "y": 629,
+              "right": 758.15625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 747.421875,
+              "y": 641,
+              "right": 795.671875,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-C",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 813.265625,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 930.765625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 820.265625,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 862.90625,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 868.90625,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 923.765625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 868.90625,
+              "y": 629,
+              "right": 879.640625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 868.90625,
+              "y": 641,
+              "right": 917.15625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-D",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 934.765625,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 1052.265625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 941.765625,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 984.40625,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 990.40625,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1045.265625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 990.40625,
+              "y": 629,
+              "right": 1001.140625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 990.40625,
+              "y": 641,
+              "right": 1038.65625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-E",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1056.265625,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 1173.765625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1063.265625,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1105.90625,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1111.90625,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1166.765625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1111.90625,
+              "y": 629,
+              "right": 1122.640625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1111.90625,
+              "y": 641,
+              "right": 1160.15625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-F",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1177.765625,
+            "y": 632,
+            "width": 117.5,
+            "height": 18,
+            "right": 1295.265625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1184.765625,
+            "y": 635,
+            "width": 42.640625,
+            "height": 12,
+            "right": 1227.40625,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1233.40625,
+            "y": 629,
+            "width": 54.859375,
+            "height": 24,
+            "right": 1288.265625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1233.40625,
+              "y": 629,
+              "right": 1244.140625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1233.40625,
+              "y": 641,
+              "right": 1281.65625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-11",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1299.265625,
+            "y": 632,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1421.0625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1306.265625,
+            "y": 635,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1353.1875,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1359.1875,
+            "y": 629,
+            "width": 54.875,
+            "height": 24,
+            "right": 1414.0625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1359.1875,
+              "y": 629,
+              "right": 1369.921875,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1359.1875,
+              "y": 641,
+              "right": 1407.4375,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-12",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1425.0625,
+            "y": 632,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1546.859375,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1432.0625,
+            "y": 635,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1478.984375,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1484.984375,
+            "y": 629,
+            "width": 54.875,
+            "height": 24,
+            "right": 1539.859375,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1484.984375,
+              "y": 629,
+              "right": 1495.71875,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1484.984375,
+              "y": 641,
+              "right": 1533.234375,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-13",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1550.859375,
+            "y": 632,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1672.65625,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1557.859375,
+            "y": 635,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1604.78125,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1610.78125,
+            "y": 629,
+            "width": 54.875,
+            "height": 24,
+            "right": 1665.65625,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1610.78125,
+              "y": 629,
+              "right": 1621.515625,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1610.78125,
+              "y": 641,
+              "right": 1659.03125,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-14",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1676.65625,
+            "y": 632,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1798.453125,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1683.65625,
+            "y": 635,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1730.578125,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1736.578125,
+            "y": 629,
+            "width": 54.875,
+            "height": 24,
+            "right": 1791.453125,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1736.578125,
+              "y": 629,
+              "right": 1747.3125,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1736.578125,
+              "y": 641,
+              "right": 1784.828125,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        },
+        {
+          "name": "Strategy-15",
+          "score": "NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Strategy did not supply a reason",
+          "row": {
+            "x": 1802.453125,
+            "y": 632,
+            "width": 121.796875,
+            "height": 18,
+            "right": 1924.25,
+            "bottom": 650
+          },
+          "nameRect": {
+            "x": 1809.453125,
+            "y": 635,
+            "width": 46.921875,
+            "height": 12,
+            "right": 1856.375,
+            "bottom": 647
+          },
+          "scoreRect": {
+            "x": 1862.375,
+            "y": 629,
+            "width": 54.875,
+            "height": 24,
+            "right": 1917.25,
+            "bottom": 653
+          },
+          "glyphs": [
+            {
+              "x": 1862.375,
+              "y": 629,
+              "right": 1873.109375,
+              "bottom": 641,
+              "height": 12
+            },
+            {
+              "x": 1862.375,
+              "y": 641,
+              "right": 1910.625,
+              "bottom": 653,
+              "height": 12
+            }
+          ],
+          "scoreClipped": true,
+          "scoreWrapped": true
+        }
+      ],
+      "screenshotSha256": "5d9af09778a5405ecca902f6c66811a26b0242956efa9e02cd8285e8de799dfb"
+    }
+  ],
+  "servedSha256": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "completed": true,
+  "finishedAt": "2026-12-25T03:58:04.072Z"
+}

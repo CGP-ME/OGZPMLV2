@@ -1,0 +1,9 @@
+{
+  "baselineCommit": "7f203581d52f62b9eba7806c6c83a489eee5c01c",
+  "candidateTree": "266e7e06c605244a2f49f90aeca9324fce983bb9",
+  "sourcePath": "public/js/panels/confidence-heatbar.js",
+  "beforeServedSha256": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5",
+  "afterServedSha256": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+  "workingSha256": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+  "scope": "Only current heatbar CSS; no strategy/number/contract/controller change"
+}

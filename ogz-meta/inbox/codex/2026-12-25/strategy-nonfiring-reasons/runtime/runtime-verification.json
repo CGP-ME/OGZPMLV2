@@ -1,0 +1,69 @@
+{
+  "sourceCommit": "7f203581d52f62b9eba7806c6c83a489eee5c01c",
+  "remoteCommitAtActivation": "7f203581d52f62b9eba7806c6c83a489eee5c01c",
+  "observedAt": "2026-12-25T03:56:08.533199+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 2007358,
+      "status": "online",
+      "startedAtMs": 1798170933116,
+      "restartCount": 12,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "onlyPaperBotRestartedOnce": true,
+  "sourceFilesMatched": 679,
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Configured launch keys and named alternate-override absence checked in actual process environments; not equality of every environment variable",
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.006410149928406521,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2328,
+  "completedRecordCountAfter": 2328,
+  "naturalCustomerFrames": 3,
+  "matchedOwnerDisplayJoins": 14,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "limits": "Actual paper-bot activation and natural public strategy explanation rendering. No settings Save, forced threshold, source/frame override, native broker fill or complete per-strategy acceptance. Isolated execution separately proves six threshold siblings and unchanged compared decisions/custody."
+}
