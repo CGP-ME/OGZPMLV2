@@ -1,0 +1,1586 @@
+{
+  "scope": "Original Stop 3 item 7 MADynamicSR trend-control effects; no production repair or intended-policy decision.",
+  "assertions": "passed",
+  "evaluations": 49,
+  "caseCount": 7,
+  "sourceHead": "7a2476ac15c12293a32b07de2d3ee6130b2d8bf0",
+  "sourceState": "Working source, including parent-owned uncommitted explanation changes; exact loaded hashes recorded.",
+  "sourceManifest": [
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+      "lines": 4941
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "lines": 1171
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "b17010defd2684a14780ee0cda4d1ba2fff362338ab05a93e0e8ab7d5ec1bbe4",
+      "lines": 3110
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "lines": 520
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "4f880c41e4add66d9f2cbe22b9f22f5ec8f20e37bf39e485626b5864e24b53f6",
+      "lines": 1191
+    },
+    {
+      "path": "core/TimeframeEngine.js",
+      "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+      "lines": 421
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "lines": 104
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+      "lines": 4219
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+      "lines": 2935
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    }
+  ],
+  "fixtureSha256": "318fe0cb5bd4b9659eef9598c60bc5f97eb0cf253cd9c0fcbcda4570d3bd9bdf",
+  "initialValues": {
+    "strategies.MADynamicSR.minSlopePct": 0.03,
+    "strategies.MADynamicSR.slopeLookback": 5,
+    "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": true,
+    "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0.95,
+    "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0.08
+  },
+  "legacySave": {
+    "path": "strategies.MADynamicSR.conditionFlags.trendGate",
+    "value": false,
+    "before": {
+      "fingerprint": "8dd901292307a62c0db23211c3427f9b3fe57451d64c7c35ed77ae2766415a2e",
+      "role": "bot",
+      "settings": 31,
+      "internals": 18,
+      "settingsHash": "e956c09d240cdcb0ad37ef1c145ac21cb7584571aa01918d8623bbed9bdde84b",
+      "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    },
+    "after": {
+      "fingerprint": "8dd901292307a62c0db23211c3427f9b3fe57451d64c7c35ed77ae2766415a2e",
+      "role": "bot",
+      "settings": 31,
+      "internals": 18,
+      "settingsHash": "e956c09d240cdcb0ad37ef1c145ac21cb7584571aa01918d8623bbed9bdde84b",
+      "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    },
+    "result": {
+      "success": false,
+      "saved": false,
+      "applied": false,
+      "reason": "setting_not_hot_editable"
+    }
+  },
+  "saves": [
+    {
+      "path": "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign",
+      "value": false,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "boolean",
+          "unit": "boolean",
+          "label": "MA dynamic S/R require hourly trend alignment",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": false,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 31,
+      "afterRevision": 32
+    },
+    {
+      "path": "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign",
+      "value": true,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "boolean",
+          "unit": "boolean",
+          "label": "MA dynamic S/R require hourly trend alignment",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": true,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 32,
+      "afterRevision": 33
+    },
+    {
+      "path": "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier",
+      "value": 0,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "multiplier",
+          "min": 0,
+          "max": 9007199254740991,
+          "label": "MA dynamic S/R hourly trend-conflict ranking multiplier",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": 0,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 33,
+      "afterRevision": 34
+    },
+    {
+      "path": "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier",
+      "value": 0.95,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "multiplier",
+          "min": 0,
+          "max": 9007199254740991,
+          "label": "MA dynamic S/R hourly trend-conflict ranking multiplier",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": 0.95,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 34,
+      "afterRevision": 35
+    },
+    {
+      "path": "strategies.MADynamicSR.minSlopePct",
+      "value": 1,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "percent",
+          "min": 0,
+          "exclusiveMin": true,
+          "max": 1.7976931348623157e+308,
+          "label": "MA dynamic S/R minimum EMA slope",
+          "effect": "next_MADynamicSR_signal_evaluation",
+          "value": 1,
+          "source": "config:settings.json:strategies",
+          "editable": true
+        }
+      },
+      "beforeRevision": 35,
+      "afterRevision": 36
+    },
+    {
+      "path": "strategies.MADynamicSR.minSlopePct",
+      "value": 0.03,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "percent",
+          "min": 0,
+          "exclusiveMin": true,
+          "max": 1.7976931348623157e+308,
+          "label": "MA dynamic S/R minimum EMA slope",
+          "effect": "next_MADynamicSR_signal_evaluation",
+          "value": 0.03,
+          "source": "config:settings.json:strategies",
+          "editable": true
+        }
+      },
+      "beforeRevision": 36,
+      "afterRevision": 37
+    },
+    {
+      "path": "strategies.MADynamicSR.slopeLookback",
+      "value": 2,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "candles",
+          "min": 2,
+          "max": 9007199254740991,
+          "integer": true,
+          "label": "MA dynamic S/R EMA slope lookback",
+          "effect": "next_MADynamicSR_signal_evaluation",
+          "value": 2,
+          "source": "config:settings.json:strategies",
+          "editable": true
+        }
+      },
+      "beforeRevision": 37,
+      "afterRevision": 38
+    },
+    {
+      "path": "strategies.MADynamicSR.slopeLookback",
+      "value": 5,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "candles",
+          "min": 2,
+          "max": 9007199254740991,
+          "integer": true,
+          "label": "MA dynamic S/R EMA slope lookback",
+          "effect": "next_MADynamicSR_signal_evaluation",
+          "value": 5,
+          "source": "config:settings.json:strategies",
+          "editable": true
+        }
+      },
+      "beforeRevision": 38,
+      "afterRevision": 39
+    },
+    {
+      "path": "orchestrator.maDynamicSRMtf.fourHourAlignBoost",
+      "value": 0,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "ranking_points",
+          "min": 0,
+          "max": 1.7976931348623157e+308,
+          "label": "MA dynamic S/R four-hour alignment ranking boost",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": 0,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 39,
+      "afterRevision": 40
+    },
+    {
+      "path": "orchestrator.maDynamicSRMtf.fourHourAlignBoost",
+      "value": 0.08,
+      "result": {
+        "success": true,
+        "saved": true,
+        "applied": true,
+        "changed": true,
+        "descriptor": {
+          "type": "number",
+          "unit": "ranking_points",
+          "min": 0,
+          "max": 1.7976931348623157e+308,
+          "label": "MA dynamic S/R four-hour alignment ranking boost",
+          "effect": "next_strategy_ranking_evaluation",
+          "value": 0.08,
+          "source": "config:settings.json:orchestrator",
+          "editable": true
+        }
+      },
+      "beforeRevision": 40,
+      "afterRevision": 41
+    }
+  ],
+  "reloads": [
+    {
+      "label": "hourly-requirement-off-after-reload",
+      "before": {
+        "fingerprint": "5f5e8af2909d32dbc58f08842b844fcab09781ebf744c9ae5cb7dbb732d7ca2d",
+        "role": "bot",
+        "settings": 32,
+        "internals": 18,
+        "settingsHash": "caebec96e297ccf947101f13e6d9daff8cecf1bf409b69df00398bc5bb82b6ff",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "after": {
+        "fingerprint": "5f5e8af2909d32dbc58f08842b844fcab09781ebf744c9ae5cb7dbb732d7ca2d",
+        "role": "bot",
+        "settings": 32,
+        "internals": 18,
+        "settingsHash": "caebec96e297ccf947101f13e6d9daff8cecf1bf409b69df00398bc5bb82b6ff",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "values": {
+        "strategies.MADynamicSR.minSlopePct": 0.03,
+        "strategies.MADynamicSR.slopeLookback": 5,
+        "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": false,
+        "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0.95,
+        "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0.08
+      }
+    },
+    {
+      "label": "zero-multiplier-after-reload",
+      "before": {
+        "fingerprint": "c165ecaf196df4f1df7b8781ac8895c3b4ad247bf2a7676851e4ddf92b7d09b3",
+        "role": "bot",
+        "settings": 34,
+        "internals": 18,
+        "settingsHash": "ea60ef4f66dae42bd29b1835e86c82f996c11f90f7516211733c7d580e0f8c7e",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "after": {
+        "fingerprint": "c165ecaf196df4f1df7b8781ac8895c3b4ad247bf2a7676851e4ddf92b7d09b3",
+        "role": "bot",
+        "settings": 34,
+        "internals": 18,
+        "settingsHash": "ea60ef4f66dae42bd29b1835e86c82f996c11f90f7516211733c7d580e0f8c7e",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "values": {
+        "strategies.MADynamicSR.minSlopePct": 0.03,
+        "strategies.MADynamicSR.slopeLookback": 5,
+        "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": true,
+        "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0,
+        "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0.08
+      }
+    },
+    {
+      "label": "one-percent-slope-after-reload",
+      "before": {
+        "fingerprint": "ee1a6d72e035036b05afcfad84d06148109d92074ea13c941c0cf8f9c7aa6dfb",
+        "role": "bot",
+        "settings": 36,
+        "internals": 18,
+        "settingsHash": "abd33d6803be631905ae8fba083fc4503db7138162a108545211d52beb07b5b8",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "after": {
+        "fingerprint": "ee1a6d72e035036b05afcfad84d06148109d92074ea13c941c0cf8f9c7aa6dfb",
+        "role": "bot",
+        "settings": 36,
+        "internals": 18,
+        "settingsHash": "abd33d6803be631905ae8fba083fc4503db7138162a108545211d52beb07b5b8",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "values": {
+        "strategies.MADynamicSR.minSlopePct": 1,
+        "strategies.MADynamicSR.slopeLookback": 5,
+        "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": true,
+        "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0.95,
+        "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0.08
+      }
+    },
+    {
+      "label": "two-lookback-after-reload",
+      "before": {
+        "fingerprint": "4a18bb8edab4d0fb8350844556064b16e1d9623a5ff02cb2f6ed72e9e5d1c450",
+        "role": "bot",
+        "settings": 38,
+        "internals": 18,
+        "settingsHash": "53adeaa03feb2847d57ec635e027e41e596f9d17937bf2066872198886d9523c",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "after": {
+        "fingerprint": "4a18bb8edab4d0fb8350844556064b16e1d9623a5ff02cb2f6ed72e9e5d1c450",
+        "role": "bot",
+        "settings": 38,
+        "internals": 18,
+        "settingsHash": "53adeaa03feb2847d57ec635e027e41e596f9d17937bf2066872198886d9523c",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "values": {
+        "strategies.MADynamicSR.minSlopePct": 0.03,
+        "strategies.MADynamicSR.slopeLookback": 2,
+        "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": true,
+        "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0.95,
+        "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0.08
+      }
+    },
+    {
+      "label": "four-hour-boost-zero-after-reload",
+      "before": {
+        "fingerprint": "0a09e2ae94de3f8e6c7f4f8740e589b5d0cac517eac5d41aa814c3c9e257ee13",
+        "role": "bot",
+        "settings": 40,
+        "internals": 18,
+        "settingsHash": "3b30ef0b4ca7c4082bfca26425f6ce036f085a545640ff099a31a08aaba96d26",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "after": {
+        "fingerprint": "0a09e2ae94de3f8e6c7f4f8740e589b5d0cac517eac5d41aa814c3c9e257ee13",
+        "role": "bot",
+        "settings": 40,
+        "internals": 18,
+        "settingsHash": "3b30ef0b4ca7c4082bfca26425f6ce036f085a545640ff099a31a08aaba96d26",
+        "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+      },
+      "values": {
+        "strategies.MADynamicSR.minSlopePct": 0.03,
+        "strategies.MADynamicSR.slopeLookback": 5,
+        "orchestrator.maDynamicSRMtf.requireHourlyTrendAlign": true,
+        "orchestrator.maDynamicSRMtf.hourlyTrendConflictMultiplier": 0.95,
+        "orchestrator.maDynamicSRMtf.fourHourAlignBoost": 0
+      }
+    }
+  ],
+  "cases": [
+    {
+      "name": "ordinary-long-conflicting-hour",
+      "entryFrame": "5m",
+      "hourlyTrend": "bearish",
+      "fourHourlyTrend": null,
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 64.27265752722306,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.6765542897602427,
+          "selectionScore": 0.6427265752722305,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bearish",
+              "direction": "buy",
+              "previousSelectionScore": 0.6765542897602427,
+              "nextSelectionScore": 0.6427265752722305,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 38.56359451633383,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.3856359451633383,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bearish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.3856359451633383,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "hourly-requirement-off",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "hourly-requirement-off-after-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "hourly-conflict-multiplier-zero",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 35,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.35,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0,
+              "timeframe": "1h",
+              "mtfTrend": "bearish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.35,
+              "selectionMultiplier": 0.8622121567510199
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        },
+        {
+          "label": "zero-multiplier-after-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 35,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.35,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0,
+              "timeframe": "1h",
+              "mtfTrend": "bearish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.35,
+              "selectionMultiplier": 0.8622121567510199
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 6
+        },
+        {
+          "label": "minimum-slope-one-percent",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 7
+        },
+        {
+          "label": "one-percent-slope-after-reload",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 8
+        },
+        {
+          "label": "slope-lookback-two",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 9
+        },
+        {
+          "label": "two-lookback-after-reload",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 10
+        },
+        {
+          "label": "restored-after-owner-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 38.56359451633383,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.3856359451633383,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bearish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.3856359451633383,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 11
+        }
+      ]
+    },
+    {
+      "name": "ordinary-short-conflicting-hour",
+      "entryFrame": "5m",
+      "hourlyTrend": "bullish",
+      "fourHourlyTrend": null,
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "SELL",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 64.0784986168748,
+          "moduleDirection": "sell",
+          "moduleSlope": "falling",
+          "moduleReason": "MA Touch SHORT: falling 20 EMA ($97.60)",
+          "moduleConfidence": 0.6745105117565768,
+          "selectionScore": 0.640784986168748,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bullish",
+              "direction": "sell",
+              "previousSelectionScore": 0.6745105117565768,
+              "nextSelectionScore": 0.640784986168748,
+              "selectionMultiplier": 0.9500000000000001
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "SELL",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 38.44709917012488,
+          "moduleDirection": "sell",
+          "moduleSlope": "falling",
+          "moduleReason": "MA Touch SHORT: falling 20 EMA ($97.60)",
+          "moduleConfidence": 0.40470630705394617,
+          "selectionScore": 0.3844709917012488,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bullish",
+              "direction": "sell",
+              "previousSelectionScore": 0.40470630705394617,
+              "nextSelectionScore": 0.3844709917012488,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "hourly-requirement-off",
+          "action": "SELL",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.47063070539462,
+          "moduleDirection": "sell",
+          "moduleSlope": "falling",
+          "moduleReason": "MA Touch SHORT: falling 20 EMA ($97.60)",
+          "moduleConfidence": 0.40470630705394617,
+          "selectionScore": 0.40470630705394617,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "hourly-conflict-multiplier-zero",
+          "action": "SELL",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 35,
+          "moduleDirection": "sell",
+          "moduleSlope": "falling",
+          "moduleReason": "MA Touch SHORT: falling 20 EMA ($97.60)",
+          "moduleConfidence": 0.40470630705394617,
+          "selectionScore": 0.35,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0,
+              "timeframe": "1h",
+              "mtfTrend": "bullish",
+              "direction": "sell",
+              "previousSelectionScore": 0.40470630705394617,
+              "nextSelectionScore": 0.35,
+              "selectionMultiplier": 0.8648246738426688
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "minimum-slope-one-percent",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        },
+        {
+          "label": "slope-lookback-two",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 6
+        },
+        {
+          "label": "restored-after-owner-reload",
+          "action": "SELL",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 38.44709917012488,
+          "moduleDirection": "sell",
+          "moduleSlope": "falling",
+          "moduleReason": "MA Touch SHORT: falling 20 EMA ($97.60)",
+          "moduleConfidence": 0.40470630705394617,
+          "selectionScore": 0.3844709917012488,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_1h_trend_conflict_penalty",
+              "type": "mtf_confluence",
+              "passed": false,
+              "reason": "MADynamicSR 1h trend conflicts with entry direction",
+              "configuredMultiplier": 0.95,
+              "timeframe": "1h",
+              "mtfTrend": "bullish",
+              "direction": "sell",
+              "previousSelectionScore": 0.40470630705394617,
+              "nextSelectionScore": 0.3844709917012488,
+              "selectionMultiplier": 0.95
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 7
+        }
+      ]
+    },
+    {
+      "name": "aligned-hour",
+      "entryFrame": "5m",
+      "hourlyTrend": "bullish",
+      "fourHourlyTrend": "bullish",
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 67.65542897602427,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.6765542897602427,
+          "selectionScore": 0.6765542897602427,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "hourly-requirement-off",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "hourly-conflict-multiplier-zero",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "minimum-slope-one-percent",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        },
+        {
+          "label": "slope-lookback-two",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 6
+        },
+        {
+          "label": "restored-after-owner-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 7
+        },
+        {
+          "label": "four-hour-boost-zero-on-five-minute-entry",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 8
+        }
+      ]
+    },
+    {
+      "name": "missing-hour",
+      "entryFrame": "5m",
+      "hourlyTrend": null,
+      "fourHourlyTrend": null,
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 67.65542897602427,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.6765542897602427,
+          "selectionScore": 0.6765542897602427,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "hourly-requirement-off",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "hourly-conflict-multiplier-zero",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "minimum-slope-one-percent",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        },
+        {
+          "label": "slope-lookback-two",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 6
+        },
+        {
+          "label": "restored-after-owner-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 7
+        }
+      ]
+    },
+    {
+      "name": "flat-entry",
+      "entryFrame": "5m",
+      "hourlyTrend": "bullish",
+      "fourHourlyTrend": null,
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "hourly-requirement-off",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "hourly-conflict-multiplier-zero",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "minimum-slope-one-percent",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        },
+        {
+          "label": "slope-lookback-two",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 6
+        },
+        {
+          "label": "restored-after-owner-reload",
+          "action": "HOLD",
+          "winner": null,
+          "publicDecisionConfidencePercent": 0,
+          "moduleDirection": "neutral",
+          "moduleSlope": "flat",
+          "moduleReason": "trend_slope_flat",
+          "moduleConfidence": 0,
+          "selectionScore": null,
+          "selected": false,
+          "trendContributor": [],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 7
+        }
+      ]
+    },
+    {
+      "name": "one-hour-entry-aligned-four-hour",
+      "entryFrame": "1h",
+      "hourlyTrend": "bullish",
+      "fourHourlyTrend": "bullish",
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 75.65542897602427,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.6765542897602427,
+          "selectionScore": 0.7565542897602426,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_trend_boost",
+              "type": "additive",
+              "amount": 0.08,
+              "timeframe": "4h",
+              "mtfTrend": "bullish",
+              "direction": "buy",
+              "previousSelectionScore": 0.6765542897602427,
+              "nextSelectionScore": 0.7565542897602426,
+              "selectionMultiplier": 1.1182462386401397
+            },
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 48.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.48593257385614563,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_trend_boost",
+              "type": "additive",
+              "amount": 0.08,
+              "timeframe": "4h",
+              "mtfTrend": "bullish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.48593257385614563,
+              "selectionMultiplier": 1.197077064400233
+            },
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "four-hour-boost-zero",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "four-hour-boost-zero-after-reload",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        },
+        {
+          "label": "four-hour-boost-restored",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 48.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.48593257385614563,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_trend_boost",
+              "type": "additive",
+              "amount": 0.08,
+              "timeframe": "4h",
+              "mtfTrend": "bullish",
+              "direction": "buy",
+              "previousSelectionScore": 0.4059325738561456,
+              "nextSelectionScore": 0.48593257385614563,
+              "selectionMultiplier": 1.197077064400233
+            },
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0022525636202296723,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 5
+        }
+      ]
+    },
+    {
+      "name": "one-hour-entry-conflicting-four-hour",
+      "entryFrame": "1h",
+      "hourlyTrend": "bullish",
+      "fourHourlyTrend": "bearish",
+      "evaluations": [
+        {
+          "label": "warm-state",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 67.65542897602427,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.6765542897602427,
+          "selectionScore": 0.6765542897602427,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0023631089789807633,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 1
+        },
+        {
+          "label": "baseline",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0023631089789807633,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 2
+        },
+        {
+          "label": "four-hour-boost-zero",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0023631089789807633,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 3
+        },
+        {
+          "label": "four-hour-boost-restored",
+          "action": "BUY",
+          "winner": "MADynamicSR",
+          "publicDecisionConfidencePercent": 40.593257385614564,
+          "moduleDirection": "buy",
+          "moduleSlope": "rising",
+          "moduleReason": "MA Touch LONG: rising 20 EMA ($102.39)",
+          "moduleConfidence": 0.4059325738561456,
+          "selectionScore": 0.4059325738561456,
+          "selected": true,
+          "trendContributor": [
+            {
+              "name": "masr_mtf_4h_compression_annotation",
+              "type": "annotation",
+              "timeframe": "4h",
+              "bandwidth": 0.0023631089789807633,
+              "threshold": 0.01
+            }
+          ],
+          "retainedInstance": true,
+          "providerMatchesOwner": true,
+          "moduleBarCount": 4
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Only the mandatory disposable sandbox is written. No runtime settings or providers are used.",
+    "Synthetic born-frame candles enter actual MTF ingestion/capture and actual retained MADynamicSR/StrategyOrchestrator methods.",
+    "Repeated identical completed decision inputs deliberately hold market data constant; warm-state is separate from steady-state contrasts.",
+    "A transparent update wrapper captures the exact original return, including early returns; it changes no arguments, result or module state.",
+    "This is signal/selection and Save/reload proof, not a fill, P&L, browser, live feed or customer-runtime proof."
+  ]
+}

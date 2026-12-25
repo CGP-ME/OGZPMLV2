@@ -1,0 +1,7 @@
+The completed bounded MADynamicSR control investigation is in [REPORT.md](REPORT.md), with [compact results](RESULTS.json), [exact source identities](SOURCES.json), and the [verified raw-evidence manifest](MANIFEST.md).
+
+The exposed hourly alignment switch changes ranking; it does not require an aligned hourly frame for selection. The report preserves that executed distinction and the smallest intended-behavior decision still needed. No production repair, removal, new trading policy, independent review, or runtime/customer closeout is implied.
+
+Parent delivery review: the full report was read and all 25 archive members were independently compared byte for byte with the retained originals. The orchestrator snapshot differs from delivered `7f203581` only in seven diagnostic confidence-unit expressions corrected by the separate explanation repair; its tested ranking/control consumers are unchanged. This is source freshness comparison, not a second execution or review of the later explanation change. The module, settings owner and canonical values retain their recorded identities. The original executed source/hash and synthetic limits remain in the report.
+
+The coordinator has asked Trey whether to preserve the existing ranking behavior and correct its label, or separately specify an actual eligibility requirement. No answer is recorded here; no label, setting or trading behavior is changed by this evidence delivery.
