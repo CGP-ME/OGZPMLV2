@@ -1,0 +1,885 @@
+{
+  "baseline": "7a2476ac15c12293a32b07de2d3ee6130b2d8bf0",
+  "finalCandidate": "3befeec41cdb6831bcea317112d29f33732f8f4b",
+  "executedHashes": {
+    "core/StrategyOrchestrator.js": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "public/js/panels/confidence-heatbar.js": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5",
+    "public/js/panels/bot-intelligence.js": "486860e8ea413d3a6ec5ccadf384e9771eac3386ca175813d787cfd6b3c63972",
+    "public/js/core.js": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90"
+  },
+  "caseCountPerVariant": 9,
+  "assertionFailures": [],
+  "allNineDecisionProjectionsEqual": true,
+  "projectionExclusions": [
+    "nonCandidateResults",
+    "reasons",
+    "signalBreakdown.nonCandidateResults"
+  ],
+  "all48LoadedSourceHashesMatchPin": true,
+  "cases": [
+    {
+      "label": "no-candidate branches",
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null,
+      "confidence": 0,
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "No level touch in supplied candle",
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "LiquiditySweep",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "Waiting for sweep",
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "BreakRetest",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "Waiting for retest",
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "SmartMoneySweep",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        }
+      ],
+      "signalView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "NO CANDIDATE",
+            "title": "EMASMACrossover \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "MADynamicSR",
+            "badge": "NO CANDIDATE",
+            "title": "MADynamicSR \u00b7 NO CANDIDATE: No level touch in supplied candle",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "LiquiditySweep",
+            "badge": "NO CANDIDATE",
+            "title": "LiquiditySweep \u00b7 NO CANDIDATE: Waiting for sweep",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "BreakRetest",
+            "badge": "NO CANDIDATE",
+            "title": "BreakRetest \u00b7 NO CANDIDATE: Waiting for retest",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "CandlePattern",
+            "badge": "NO CANDIDATE",
+            "title": "CandlePattern \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "SmartMoneySweep",
+            "badge": "NO CANDIDATE",
+            "title": "SmartMoneySweep \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-A \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-G \u00b7 NO CANDIDATE: No level touch in supplied candle",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-B",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-B \u00b7 NO CANDIDATE: Waiting for sweep",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-H",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-H \u00b7 NO CANDIDATE: Waiting for retest",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-I \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-C",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-C \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": "Strategy-A",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Strategy did not supply a reason"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "No level touch in supplied candle"
+          },
+          {
+            "name": "Strategy-B",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Waiting for sweep"
+          },
+          {
+            "name": "Strategy-H",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Waiting for retest"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Strategy did not supply a reason"
+          },
+          {
+            "name": "Strategy-C",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Strategy did not supply a reason"
+          }
+        ]
+      }
+    },
+    {
+      "label": "early threshold branches",
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null,
+      "confidence": 0,
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        },
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        },
+        {
+          "strategyName": "LiquiditySweep",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        },
+        {
+          "strategyName": "BreakRetest",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "sell",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        },
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "sell",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        },
+        {
+          "strategyName": "SmartMoneySweep",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "signalView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "EMASMACrossover \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "MADynamicSR",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "MADynamicSR \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "LiquiditySweep",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "LiquiditySweep \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "BreakRetest",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "BreakRetest \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          },
+          {
+            "name": "CandlePattern",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "CandlePattern \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          },
+          {
+            "name": "SmartMoneySweep",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "SmartMoneySweep \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-A \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-G \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-B",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-B \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-H",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-H \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-I \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          },
+          {
+            "name": "Strategy-C",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-C \u00b7 20% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": "Strategy-A",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          },
+          {
+            "name": "Strategy-B",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          },
+          {
+            "name": "Strategy-H",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          },
+          {
+            "name": "Strategy-C",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          }
+        ]
+      }
+    },
+    {
+      "label": "ordinary buy and noncandidate",
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "EMASMACrossover",
+      "confidence": 80,
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "No level touch",
+          "rejectedBy": null
+        }
+      ],
+      "signalView": {
+        "winner": "EMASMACrossover",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "80%",
+            "title": "EMASMACrossover \u00b7 80% BUY",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "CandlePattern",
+            "badge": "70% \u00b7 REJECTED",
+            "title": "CandlePattern \u00b7 70% BUY \u00b7 REJECTED: Lower ranking score 0.7 than EMASMACrossover (0.8)",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "MADynamicSR",
+            "badge": "NO CANDIDATE",
+            "title": "MADynamicSR \u00b7 NO CANDIDATE: No level touch",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "Strategy-A",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "80%",
+            "title": "Strategy-A \u00b7 80% BUY",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "70% \u00b7 REJECTED",
+            "title": "Strategy-I \u00b7 70% BUY \u00b7 REJECTED: Lower ranking score 0.7 than EMASMACrossover (0.8)",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-G \u00b7 NO CANDIDATE: No level touch",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "1%",
+        "rows": [
+          {
+            "name": ">> Strategy-A",
+            "badge": "80%",
+            "width": "80%",
+            "title": "EMA/SMA Alignment buy (no fresh crosses)"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "70% \u00b7 REJECTED",
+            "width": "70%",
+            "title": "Lower ranking score 0.7 than EMASMACrossover (0.8)"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "No level touch"
+          }
+        ]
+      }
+    },
+    {
+      "label": "ordinary sell and noncandidate",
+      "action": "SELL",
+      "direction": "sell",
+      "winner": "EMASMACrossover",
+      "confidence": 80,
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "No level touch",
+          "rejectedBy": null
+        }
+      ],
+      "signalView": {
+        "winner": "EMASMACrossover",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "80%",
+            "title": "EMASMACrossover \u00b7 80% SELL",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "CandlePattern",
+            "badge": "70% \u00b7 REJECTED",
+            "title": "CandlePattern \u00b7 70% SELL \u00b7 REJECTED: Lower ranking score 0.7 than EMASMACrossover (0.8)",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "MADynamicSR",
+            "badge": "NO CANDIDATE",
+            "title": "MADynamicSR \u00b7 NO CANDIDATE: No level touch",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "Strategy-A",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "80%",
+            "title": "Strategy-A \u00b7 80% SELL",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "70% \u00b7 REJECTED",
+            "title": "Strategy-I \u00b7 70% SELL \u00b7 REJECTED: Lower ranking score 0.7 than EMASMACrossover (0.8)",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-G \u00b7 NO CANDIDATE: No level touch",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "1%",
+        "rows": [
+          {
+            "name": ">> Strategy-A",
+            "badge": "80%",
+            "width": "80%",
+            "title": "EMA/SMA Alignment sell (no fresh crosses)"
+          },
+          {
+            "name": "Strategy-I",
+            "badge": "70% \u00b7 REJECTED",
+            "width": "70%",
+            "title": "Lower ranking score 0.7 than EMASMACrossover (0.8)"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "No level touch"
+          }
+        ]
+      }
+    },
+    {
+      "label": "zero score and unavailable contrast",
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null,
+      "confidence": 0,
+      "nonCandidateResults": [
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        },
+        {
+          "strategyName": "ZeroScoreReview",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0,
+          "rejectedBy": "nonpositive_strategy_confidence",
+          "reason": "Strategy confidence 0% is not positive"
+        }
+      ],
+      "signalView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "CandlePattern",
+            "badge": "NO CANDIDATE",
+            "title": "CandlePattern \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "ZeroScoreReview",
+            "badge": "0% \u00b7 REJECTED",
+            "title": "ZeroScoreReview \u00b7 0% BUY \u00b7 REJECTED: nonpositive_strategy_confidence: Strategy confidence 0% is not positive",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "UnavailableReview",
+            "badge": "UNAVAILABLE",
+            "title": "UnavailableReview \u00b7 UNAVAILABLE: strategy_exception",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "Strategy-I",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-I \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-D",
+            "badge": "0% \u00b7 REJECTED",
+            "title": "Strategy-D \u00b7 0% BUY \u00b7 REJECTED: nonpositive_strategy_confidence: Strategy confidence 0% is not positive",
+            "classes": "hb-segment"
+          },
+          {
+            "name": "Strategy-J",
+            "badge": "UNAVAILABLE",
+            "title": "Strategy-J \u00b7 UNAVAILABLE: strategy_exception",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": "Strategy-I",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Strategy did not supply a reason"
+          },
+          {
+            "name": "Strategy-D",
+            "badge": "0% \u00b7 REJECTED",
+            "width": "0%",
+            "title": "Strategy confidence 0% is not positive"
+          },
+          {
+            "name": "Strategy-J",
+            "badge": "UNAVAILABLE",
+            "width": "0%",
+            "title": "strategy_exception"
+          }
+        ]
+      }
+    },
+    {
+      "label": "real constant-price EMA producer",
+      "action": "SELL",
+      "direction": "sell",
+      "winner": "EMASMACrossover",
+      "confidence": 49.8360655737705,
+      "nonCandidateResults": [],
+      "signalView": {
+        "winner": "EMASMACrossover",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "50%",
+            "title": "EMASMACrossover \u00b7 50% SELL",
+            "classes": "hb-segment hb-winner"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "Strategy-A",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "50%",
+            "title": "Strategy-A \u00b7 50% SELL",
+            "classes": "hb-segment hb-winner"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": ">> Strategy-A",
+            "badge": "50%",
+            "width": "49.8360655737705%",
+            "title": "EMA/SMA Alignment sell (no fresh crosses)"
+          }
+        ]
+      }
+    },
+    {
+      "label": "real EMA warmup absence",
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null,
+      "confidence": 0,
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "1m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        }
+      ],
+      "signalView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "NO CANDIDATE",
+            "title": "EMASMACrossover \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "NO CANDIDATE",
+            "title": "Strategy-A \u00b7 NO CANDIDATE: Strategy did not supply a reason",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": "Strategy-A",
+            "badge": "NO CANDIDATE",
+            "width": "0%",
+            "title": "Strategy did not supply a reason"
+          }
+        ]
+      }
+    },
+    {
+      "label": "mixed score ordering",
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "EMASMACrossover",
+      "confidence": 80,
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "sell",
+          "confidence": 0.2,
+          "reason": "Base confidence 20.0% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "signalView": {
+        "winner": "EMASMACrossover",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "80%",
+            "title": "EMASMACrossover \u00b7 80% BUY",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "MADynamicSR",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "MADynamicSR \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "Strategy-A",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "80%",
+            "title": "Strategy-A \u00b7 80% BUY",
+            "classes": "hb-segment hb-winner"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "20% \u00b7 REJECTED",
+            "title": "Strategy-G \u00b7 20% SELL \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 20.0% below configured strategy minimum 35.0%",
+            "classes": "hb-segment hb-opposing"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "1%",
+        "rows": [
+          {
+            "name": ">> Strategy-A",
+            "badge": "80%",
+            "width": "80%",
+            "title": "EMA/SMA Alignment buy (no fresh crosses)"
+          },
+          {
+            "name": "Strategy-G",
+            "badge": "20% \u00b7 REJECTED",
+            "width": "20%",
+            "title": "Base confidence 20.0% below configured strategy minimum 35.0%"
+          }
+        ]
+      }
+    },
+    {
+      "label": "real configured small EMA confidence",
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null,
+      "confidence": 0,
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "1m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 0.005,
+          "reason": "Base confidence 0.5% below configured strategy minimum 35.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "signalView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "EMASMACrossover",
+            "badge": "1% \u00b7 REJECTED",
+            "title": "EMASMACrossover \u00b7 1% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 0.5% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "thinkingView": {
+        "winner": "",
+        "segments": [
+          {
+            "name": "Strategy-A",
+            "badge": "1% \u00b7 REJECTED",
+            "title": "Strategy-A \u00b7 1% BUY \u00b7 REJECTED: strategy_confidence_threshold: Base confidence 0.5% below configured strategy minimum 35.0%",
+            "classes": "hb-segment"
+          }
+        ]
+      },
+      "legacyView": {
+        "coreHandlerSha256": "b26002a8dcd6c8920414c15a3b21636e8083350f06ea8cfe43ffa5344b2addd2",
+        "decisionConfidence": "0%",
+        "rows": [
+          {
+            "name": "Strategy-A",
+            "badge": "1% \u00b7 REJECTED",
+            "width": "0.5%",
+            "title": "Base confidence 0.5% below configured strategy minimum 35.0%"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -269,14 +269,17 @@
             const seg = document.createElement('div');
             const isWinner = winnerName && s.id === winnerName;
             const isOpposing = leaderDir && s.direction && s.direction !== leaderDir;
-            const status = s.rejected ? 'REJECTED' : s.status === 'unavailable' ? 'UNAVAILABLE' : null;
+            const status = s.rejected ? 'REJECTED' : s.status === 'unavailable' ? 'UNAVAILABLE'
+                : s.status === 'no_signal' ? 'NO CANDIDATE' : null;
+            const withoutScore = !s.rejected && (s.status === 'unavailable' || s.status === 'no_signal');
             seg.className = 'hb-segment'
                 + (isWinner ? ' hb-winner' : '')
                 + (isOpposing ? ' hb-opposing' : '');
             seg.style.flexGrow = String(0.6 + s.confidence * 2.2);
-            seg.title = (s.status === 'unavailable' && !s.rejected ? s.name
+            seg.title = (withoutScore ? s.name
                 : `${s.name} · ${(s.confidence * 100).toFixed(0)}%${s.direction ? ' ' + s.direction.toUpperCase() : ''}`)
-                + (status ? ` · ${status}: ${s.rejectedBy ? s.rejectedBy + ': ' : ''}${s.rejectReason || s.reason || ''}` : '');
+                + (status ? ` · ${status}: ${s.rejectedBy ? s.rejectedBy + ': ' : ''}${s.rejectReason || s.reason
+                    || (s.status === 'no_signal' ? 'Strategy did not supply a reason' : '')}` : '');
 
             const fill = document.createElement('div');
             fill.className = 'hb-fill';
@@ -290,7 +293,7 @@
 
             const conf = document.createElement('span');
             conf.className = 'hb-conf';
-            conf.textContent = s.status === 'unavailable' && !s.rejected ? status
+            conf.textContent = withoutScore ? status
                 : `${(s.confidence * 100).toFixed(0)}%${status ? ' · ' + status : ''}`;
             seg.appendChild(conf);
 
@@ -345,6 +348,8 @@
                         if (!d) return;
                         if (!d.signal) return;
                         const signals = [...(d.signal.signals || []), ...(d.signal.filteredResults || []),
+                            ...(d.signal.nonCandidateResults || []).map(item => ({ ...item,
+                                rejected: item.status === 'rejected', rejectReason: item.status === 'rejected' ? item.reason : null })),
                             ...(d.signal.unavailableStrategies || []).filter(item =>
                                 !(d.signal.filteredResults || []).some(result => result.name === item.strategyName))];
                         const stack = normalizeStack(signals);

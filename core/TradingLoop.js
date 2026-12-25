@@ -604,6 +604,7 @@ class TradingLoop {
           filteredStrategies: this._autopsyFilteredStrategies(orchResult),
         },
         strategySignals: this._autopsyStrategySignals(orchResult, indicators),
+        nonCandidateResults: structuredClone(orchResult?.nonCandidateResults || []),
         confluence: orchResult?.confluence || null,
         mtfConfluenceSnapshot: orchResult?.mtfConfluenceSnapshot || null,
         exitContract: orchResult?.exitContract || null,
@@ -1886,6 +1887,7 @@ class TradingLoop {
               : `${winnerName} selected at ${orchResult.confidence.toFixed(1)}%`,
             competingStrategies: allResults.map((result, index) => this._ledgerCompetingStrategy(result, index, winnerIndex)),
             filteredStrategies: filteredResults.map((result, index) => this._ledgerFilteredStrategy(result, index)),
+            nonCandidateStrategies: structuredClone(orchResult.nonCandidateResults || []),
           },
           confluence: {
             count: orchResult.confluence.count,
@@ -2261,6 +2263,7 @@ class TradingLoop {
     const signals = (orchResult.allResults || []).map(projectSignal);
     const filteredResults = (orchResult.filteredResults || []).map(projectSignal);
     const unavailableStrategies = orchResult.unavailableStrategies || [];
+    const nonCandidateResults = orchResult.nonCandidateResults || [];
     this._sendDashboardFrame({
       type: 'signal_analysis',
       timestamp: Date.now(),
@@ -2274,6 +2277,7 @@ class TradingLoop {
         signals,
         filteredResults,
         unavailableStrategies,
+        nonCandidateResults,
       },
       modules: {
         orchestrator: orchResult ? {
@@ -2314,9 +2318,8 @@ class TradingLoop {
         indicators: dashboardIndicators
       },
       // Strategy Winner HUD: full battleground for confidence bar chart.
-      // Show ALL configured strategies (zero-confidence placeholders for
-      // non-firing) so the heatbar reflects the complete roster, not
-      // only what produced a signal this cycle. Public `name` is
+      // Preserve the current evaluation's measured rejection or named absence.
+      // Use null when no measured score was reported. Public `name` is
       // anonymized via TradeNarrator.labelFor() (Strategy-A/B/C);
       // `realName` is kept on the wire for internal tooling.
       strategy_stack: (() => {
@@ -2329,25 +2332,28 @@ class TradingLoop {
         const firing = new Map([...(orchResult.allResults || []), ...(orchResult.filteredResults || [])]
           .map(r => [r.strategyName, r]));
         const unavailable = new Map(unavailableStrategies.map(item => [item.strategyName, item]));
+        const nonCandidates = new Map(nonCandidateResults.map(item => [item.strategyName, item]));
         return orch.strategies
           .map(s => {
             const fired = firing.get(s.name);
             const absence = unavailable.get(s.name);
-            const directionState = this._dashboardStrategyDirection(fired);
+            const nonCandidate = nonCandidates.get(s.name);
+            const directionState = this._dashboardStrategyDirection(fired
+              || (nonCandidate?.direction ? nonCandidate : null));
             return {
               id: s.name,
               realName: s.name,
               name: labelOf(s.name),
-              confidence: fired ? fired.confidence : 0,
+              confidence: fired ? fired.confidence : nonCandidate?.confidence ?? null,
               direction: directionState.direction,
               directionIntegrityRefusal: directionState.directionIntegrityRefusal,
               refusalCode: directionState.refusalCode,
-              rejected: fired?.rejected === true || Boolean(fired?.rejectedBy),
-              rejectedBy: fired?.rejectedBy || null,
-              rejectReason: fired?.rejectReason || null,
+              rejected: fired?.rejected === true || Boolean(fired?.rejectedBy) || nonCandidate?.status === 'rejected',
+              rejectedBy: fired?.rejectedBy || nonCandidate?.rejectedBy || null,
+              rejectReason: fired?.rejectReason || (nonCandidate?.status === 'rejected' ? nonCandidate.reason : null),
               entryConfirmation: fired?.entryConfirmation || null,
-              status: absence?.status || null,
-              reason: absence?.reason || fired?.reason || null,
+              status: absence?.status || nonCandidate?.status || null,
+              reason: absence?.reason || fired?.reason || nonCandidate?.reason || null,
               signalBasis: fired?.signalData?.signalBasis || null,
               crossoverCount: fired?.signalData?.crossoverCount ?? null
             };

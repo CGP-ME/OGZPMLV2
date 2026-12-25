@@ -1,0 +1,484 @@
+{
+  "source": "19 pairs of actual production-method executions under test-isolated.py; synthetic market/time/paper routing, no live accounts",
+  "date": "2026-12-25",
+  "whyKept": "Reproduce lost non-candidate explanations and compare unchanged decisions, orders, saved positions and journals",
+  "archive": "execution-evidence.tar.xz",
+  "archiveSha256": "49fa1e846313426bcdeeb83c4835a10a3ebbe96161d54698c5ab1d74744ae1a8",
+  "compressedBytes": 1052620,
+  "originalBytes": 9175089,
+  "members": {
+    "baseline-BreakRetest-battle-baseline.command.json": {
+      "bytes": 500,
+      "sha256": "242d6ab423cf50295c941f6ff6b9d7cfe563646e460fcfce2c18ed10066b4a8e"
+    },
+    "baseline-BreakRetest-battle-baseline.json": {
+      "bytes": 411259,
+      "sha256": "534dd7cb9bc647495421dfdc3e264a29f77af0cb2d2c17d6c47030ee79cbaf2c"
+    },
+    "baseline-BreakRetest-battle-baseline.log": {
+      "bytes": 69744,
+      "sha256": "2740c17905bf7828c12df37c9508be8b8c52990049f76e81a5959b069f2c9ebd"
+    },
+    "baseline-BreakRetest-battle-threshold-high.command.json": {
+      "bytes": 506,
+      "sha256": "fdbf919298635eef7e049c55de35427e05c1c8e98a2fc2a64c865f0c8667f8a1"
+    },
+    "baseline-BreakRetest-battle-threshold-high.json": {
+      "bytes": 68022,
+      "sha256": "5ff9bb4badf81a6ac72510f9c8633f3cc9d484fcd8e00bff5f496812c1865ebd"
+    },
+    "baseline-BreakRetest-battle-threshold-high.log": {
+      "bytes": 18856,
+      "sha256": "fd629e9238fa2bbefa82cc7c9c51f8c8873188ccde2e39d13f880c8fb01d4977"
+    },
+    "baseline-CandlePattern-engulf-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "54c5a7db4128b10ad82c7e1fae644f278f03b1d0bc7119acf21bab67828b8771"
+    },
+    "baseline-CandlePattern-engulf-baseline.json": {
+      "bytes": 365671,
+      "sha256": "34e9f29e2f277450ad95eba46c806a57619a1460232b1643d9faf05a8cb42432"
+    },
+    "baseline-CandlePattern-engulf-baseline.log": {
+      "bytes": 60112,
+      "sha256": "4df68e6df76c3104097e30955679404184c561661906f1bd23df5bda69b0cadd"
+    },
+    "baseline-CandlePattern-engulf-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "7fd209ce354d6a4748e98c6e486c215994c6fe6ff915d822c69610c7e5038ad3"
+    },
+    "baseline-CandlePattern-engulf-threshold-high.json": {
+      "bytes": 33096,
+      "sha256": "d685fac21fba3c811a2346b303eb841ad539db25022886875b3f1bf5dddcce2d"
+    },
+    "baseline-CandlePattern-engulf-threshold-high.log": {
+      "bytes": 13766,
+      "sha256": "99c08a3bc782c89e5b7787b88a6ddafc8a8f8c00eef9fa774310dd45b16528ff"
+    },
+    "baseline-CandlePattern-flat-baseline.command.json": {
+      "bytes": 628,
+      "sha256": "951541e573a0b67c181bba26dc4582467603b5e5c246c5873889de8dc06120ce"
+    },
+    "baseline-CandlePattern-flat-baseline.json": {
+      "bytes": 31061,
+      "sha256": "a00f8c31706c343095131e6699783435d85580a73a15ee1669b051fac68ba8af"
+    },
+    "baseline-CandlePattern-flat-baseline.log": {
+      "bytes": 13192,
+      "sha256": "f22dfa4ca125d303f9270aaca9c545d457c9d3c5635ce6dc0c71d8af592364da"
+    },
+    "baseline-EMASMACrossover,CandlePattern-engulf-mixed-threshold.command.json": {
+      "bytes": 653,
+      "sha256": "b9a89ff29d6ef1a358ac15f6ec91b888b336200cf987856bc740db8572a7c871"
+    },
+    "baseline-EMASMACrossover,CandlePattern-engulf-mixed-threshold.json": {
+      "bytes": 423044,
+      "sha256": "6f0bdbcfd399f95deb67c9143dd44387fea2abeb320a4e1d384853a62c806b76"
+    },
+    "baseline-EMASMACrossover,CandlePattern-engulf-mixed-threshold.log": {
+      "bytes": 70257,
+      "sha256": "362ab9f559bd25557dfc8b69407ba76cd970776e84bdf08e5e15c762fa64cb22"
+    },
+    "baseline-EMASMACrossover-rise-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "e21cb14774686b595bed49bbf6aa5eb0c393be4dd96a3865d50700545377252c"
+    },
+    "baseline-EMASMACrossover-rise-baseline.json": {
+      "bytes": 416348,
+      "sha256": "57ced7ef1cc2650a16d75a77d4b9924d5eaaf47db75af141aae17abf6b12a0b4"
+    },
+    "baseline-EMASMACrossover-rise-baseline.log": {
+      "bytes": 69114,
+      "sha256": "cfde8162896b13fc672bbb323259972d1855d9347f2444c02d1959b44a5ead8b"
+    },
+    "baseline-EMASMACrossover-rise-mirror-threshold-high.command.json": {
+      "bytes": 643,
+      "sha256": "4eadece4ccd6d47a52026be722614bfc233c6685fcd0963574f3360569257e3e"
+    },
+    "baseline-EMASMACrossover-rise-mirror-threshold-high.json": {
+      "bytes": 33661,
+      "sha256": "4c3a4773a358be17a755ed4c472069312675307855b29cc4b27026b568039c22"
+    },
+    "baseline-EMASMACrossover-rise-mirror-threshold-high.log": {
+      "bytes": 14525,
+      "sha256": "ccc21e1ea6590558a7e4724f80563ce61ad9a4fe1fd96856c572159d046ef3b0"
+    },
+    "baseline-EMASMACrossover-rise-mirror.command.json": {
+      "bytes": 628,
+      "sha256": "a675922bbf56a00bbe2559e863f580abb4ecf9640de929c2951361950a6e80c5"
+    },
+    "baseline-EMASMACrossover-rise-mirror.json": {
+      "bytes": 419411,
+      "sha256": "0beb49198b795b2a908c7d669e7562d820fae8ea64583dcc563dcee3c7c43a66"
+    },
+    "baseline-EMASMACrossover-rise-mirror.log": {
+      "bytes": 69405,
+      "sha256": "b8aff334167bbed383efad4fde704a155276d0e1aae28cf53cfa8908ad8fa7c2"
+    },
+    "baseline-EMASMACrossover-rise-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "493acfcaf95bee0765648eb4eab4e5986eca89452a47548d0eac784f692d67f7"
+    },
+    "baseline-EMASMACrossover-rise-threshold-high.json": {
+      "bytes": 33581,
+      "sha256": "a2ceee03b19f76048bd4f6c73ca14996b47b5cc08d77edddd31a75f66d6606b5"
+    },
+    "baseline-EMASMACrossover-rise-threshold-high.log": {
+      "bytes": 14509,
+      "sha256": "3ddf2272e7cf4aafa461412348c969eb4122a888269ee8c94f66451d90ed5431"
+    },
+    "baseline-LiquiditySweep-sweep-limit-baseline.command.json": {
+      "bytes": 508,
+      "sha256": "ff43126fdc492bc0cb8f3f940a190fb6c642762defb8152239dd6455b11cd72e"
+    },
+    "baseline-LiquiditySweep-sweep-limit-baseline.json": {
+      "bytes": 412158,
+      "sha256": "d36e84ba752d932ac5e0a664b9859b2615f6c218fa2b7835aa0f0bfbb5348ed8"
+    },
+    "baseline-LiquiditySweep-sweep-limit-baseline.log": {
+      "bytes": 70571,
+      "sha256": "c724e03328d3d9a5e98c4f9da3b5780b56530e3154e2c82b337f535493d3c2ab"
+    },
+    "baseline-LiquiditySweep-sweep-limit-threshold-high.command.json": {
+      "bytes": 514,
+      "sha256": "01a2cdaffa8d60a604b549707e0cb42c60c53fb5b0238caeed7c4043bb3051b1"
+    },
+    "baseline-LiquiditySweep-sweep-limit-threshold-high.json": {
+      "bytes": 52272,
+      "sha256": "a8a546f4948cbef10fb367a3ceeec8624b0b825782f43dc142b13d70713ba6af"
+    },
+    "baseline-LiquiditySweep-sweep-limit-threshold-high.log": {
+      "bytes": 17118,
+      "sha256": "5d31806ea2518dd5faa7b50d4cc5856ab2c44dda35decb10cc8aa1d80a005aea"
+    },
+    "baseline-MADynamicSR-flat-baseline.command.json": {
+      "bytes": 498,
+      "sha256": "3ef95e541ca7a744a8466f7714f917bea99d4a95c306f02a8a6123b1498704d2"
+    },
+    "baseline-MADynamicSR-flat-baseline.json": {
+      "bytes": 33471,
+      "sha256": "bdc7ae1248f4bfee3e7386390d82420a6477034690ed81024d8c2e1b3db0f2ec"
+    },
+    "baseline-MADynamicSR-flat-baseline.log": {
+      "bytes": 13739,
+      "sha256": "c70d945f08e3e30fb148b385e5a614505d4b84d632bdb2854d48a6f290f491cc"
+    },
+    "baseline-MADynamicSR-ma-touch-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "f14e4c9530e699ae1a0ce014b84c2fcf96952e1e9a44c4c11b51f225e2cbf074"
+    },
+    "baseline-MADynamicSR-ma-touch-baseline.json": {
+      "bytes": 409625,
+      "sha256": "cdd122a462105ecab283a04a0eb4e95a533d26cda5ad788887a437c511460831"
+    },
+    "baseline-MADynamicSR-ma-touch-baseline.log": {
+      "bytes": 67370,
+      "sha256": "d0d3658fec341d842e6b646e67db68bf15d3eaa24dbc438ff061dd3ed46076cf"
+    },
+    "baseline-MADynamicSR-ma-touch-mirror-threshold-high.command.json": {
+      "bytes": 643,
+      "sha256": "8064164baae9e950ee1c6f60b1e3ec959c8510f3c9c7d5bf1959997cab22fa37"
+    },
+    "baseline-MADynamicSR-ma-touch-mirror-threshold-high.json": {
+      "bytes": 36045,
+      "sha256": "b421ad67dfc61df0bfbb9d1456781e96261d136acd5a3ec682f24db3fdad1c2f"
+    },
+    "baseline-MADynamicSR-ma-touch-mirror-threshold-high.log": {
+      "bytes": 14757,
+      "sha256": "af01dac6c213f68f404e83af53091eba92d630bd006092d51aa1a7a9b41b07dc"
+    },
+    "baseline-MADynamicSR-ma-touch-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "8b99acb9ac368e782f1a8fa710b74d7e919429ca598717a173b013d83ad3e46b"
+    },
+    "baseline-MADynamicSR-ma-touch-threshold-high.json": {
+      "bytes": 35955,
+      "sha256": "73f7308ced514c66d5dea8bdeea072cc89d5a8c2b381c90265248faf1a6c8fef"
+    },
+    "baseline-MADynamicSR-ma-touch-threshold-high.log": {
+      "bytes": 14729,
+      "sha256": "9d7ce3f31e79c6643da7baf9339462ad76b9a28a18b75640fd6e1b4a622d8f36"
+    },
+    "baseline-SmartMoneySweep-sms-baseline.command.json": {
+      "bytes": 501,
+      "sha256": "74fb49ac4b15961a15236410a183511b847309b67cbed10971a24288ed8896db"
+    },
+    "baseline-SmartMoneySweep-sms-baseline.json": {
+      "bytes": 406049,
+      "sha256": "751a9dfe8335167e272669a27c14a4d192670824cb2dff7ac4c0b90174994ef4"
+    },
+    "baseline-SmartMoneySweep-sms-baseline.log": {
+      "bytes": 66763,
+      "sha256": "6bd069711bb1bad08081dc4817b83be25e559704a22ccc55d1096a4478513966"
+    },
+    "baseline-SmartMoneySweep-sms-threshold-high.command.json": {
+      "bytes": 507,
+      "sha256": "cb8891105d873a61c2c1b3122b74d8c1fbf347db4d1a79ef5008ac3892ea7761"
+    },
+    "baseline-SmartMoneySweep-sms-threshold-high.json": {
+      "bytes": 35005,
+      "sha256": "10a8353925a55b2aef9cf50b826f3b1321c6eec3f9f65732099abd28daaefb28"
+    },
+    "baseline-SmartMoneySweep-sms-threshold-high.log": {
+      "bytes": 14446,
+      "sha256": "5ce3763646bdb4fd326c4aafaca29bd6a25d404e5d616ea0965e50b8f69819ac"
+    },
+    "baseline-TimeSeriesMomentum-rise-confirm-required.command.json": {
+      "bytes": 641,
+      "sha256": "5e895a2179aa50fcbf22bc4683cbdf4a5da0785d5938e0586fcbadc83fb0a256"
+    },
+    "baseline-TimeSeriesMomentum-rise-confirm-required.json": {
+      "bytes": 50342,
+      "sha256": "dee257c952bbc23c245f815959f6ef091b2c9e5a11aa3b8143c50b14f9bf92a2"
+    },
+    "baseline-TimeSeriesMomentum-rise-confirm-required.log": {
+      "bytes": 16221,
+      "sha256": "74d76d28971f56e17287c943be8013252fa8234c74f63f026e2b0d2fddc69d1a"
+    },
+    "baseline-source-identity.json": {
+      "bytes": 390,
+      "sha256": "e927d3c441cbced2a8e98b1a339d07c81b6aa958a1f091f141a74d92c0ceca33"
+    },
+    "candidate-BreakRetest-battle-baseline.command.json": {
+      "bytes": 500,
+      "sha256": "2444222c2a03492e015d98d5465fca4dc4210e2e5b69fa4eecc2d720f9d83e90"
+    },
+    "candidate-BreakRetest-battle-baseline.json": {
+      "bytes": 413556,
+      "sha256": "0e18b817d215c139c2aa07de006fc4dac60bf052d03f995e9b118b4c2f23182c"
+    },
+    "candidate-BreakRetest-battle-baseline.log": {
+      "bytes": 70040,
+      "sha256": "09911fbd12e43cf3ad57038f6ca8b2ab3a56b65968905c3bd7f7fb5021b7ce0f"
+    },
+    "candidate-BreakRetest-battle-threshold-high.command.json": {
+      "bytes": 506,
+      "sha256": "ef9c2b8a5a4262f8854e23c06f8684e2dbc194964082a66b4c513a544eb45dfb"
+    },
+    "candidate-BreakRetest-battle-threshold-high.json": {
+      "bytes": 71320,
+      "sha256": "f8cec1437dd586235ada023dfc65ee52e546c3a6048a00049d4e41a8fb1d517f"
+    },
+    "candidate-BreakRetest-battle-threshold-high.log": {
+      "bytes": 19284,
+      "sha256": "ff14216afbc320006282a2a87e06e5416067eead04f391a45cd05860ae3bd190"
+    },
+    "candidate-CandlePattern-engulf-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "2466a79fe2435b454d287401a735db6f9e2b086dd37d1fa630bf98ede4b77f9d"
+    },
+    "candidate-CandlePattern-engulf-baseline.json": {
+      "bytes": 366204,
+      "sha256": "ae66524988c160aac426a5cecaf074c472659bd7cffce2dc153782aa4f9ca0ab"
+    },
+    "candidate-CandlePattern-engulf-baseline.log": {
+      "bytes": 60560,
+      "sha256": "8ec1bb538d9c18385531d83f9fff2d7930ce67431a6e660b4315a2587a20e91c"
+    },
+    "candidate-CandlePattern-engulf-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "58478ccf8d06d22e1e3a9af84111286687656b0d97ad62773dbefa1f9201fcd6"
+    },
+    "candidate-CandlePattern-engulf-threshold-high.json": {
+      "bytes": 34642,
+      "sha256": "137cf7e36530e704f47e65af818fae1c44440ec835ab0f8c54855a5fa8c27d64"
+    },
+    "candidate-CandlePattern-engulf-threshold-high.log": {
+      "bytes": 14026,
+      "sha256": "7afc8dd23b3acb8e5d4e1b8f36e28d8bfd91391fb2c3e8dc28c687a0c6a8d5c3"
+    },
+    "candidate-CandlePattern-flat-baseline.command.json": {
+      "bytes": 631,
+      "sha256": "11fddc628fdee35e0ce04fb7903bc4cccf0ce011486919c0906cd71887e0c3e1"
+    },
+    "candidate-CandlePattern-flat-baseline.json": {
+      "bytes": 31656,
+      "sha256": "a905ef2a1ae2b7c4ad195e0132e38ffed2ea88e132e3cb7eddbd0c6edc077262"
+    },
+    "candidate-CandlePattern-flat-baseline.log": {
+      "bytes": 13312,
+      "sha256": "7cee46052bee930ef20ea24a06b475caebd4c015b86bf5122de680d27662619d"
+    },
+    "candidate-EMASMACrossover,CandlePattern-engulf-mixed-threshold.command.json": {
+      "bytes": 656,
+      "sha256": "5b2f090cf88877f5ebf2dcc31fc41334e5cbda040dc268cc687200b9a1de31dd"
+    },
+    "candidate-EMASMACrossover,CandlePattern-engulf-mixed-threshold.json": {
+      "bytes": 429255,
+      "sha256": "d7d0b70aaad9c89f7199d8747d29990bb6050f2602e83aee7d74b585918eb0f6"
+    },
+    "candidate-EMASMACrossover,CandlePattern-engulf-mixed-threshold.log": {
+      "bytes": 71613,
+      "sha256": "4f2e5e4e42914e60783e0790962636270fa8b232598976d5e7a48dfcfff1228f"
+    },
+    "candidate-EMASMACrossover-rise-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "4a373e5cb64bb001f5dd1a64a63a802f14885e6272712c99f270cf1b52eb8268"
+    },
+    "candidate-EMASMACrossover-rise-baseline.json": {
+      "bytes": 416881,
+      "sha256": "8b0506a77ffa295fd7ecb24033455f317344d681e2ab061940b09e1eb501066a"
+    },
+    "candidate-EMASMACrossover-rise-baseline.log": {
+      "bytes": 69282,
+      "sha256": "6c2f6be60b7b26ce5f54814ed21555ef6120e77d85a3779ccd09e5503a0cc9f1"
+    },
+    "candidate-EMASMACrossover-rise-mirror-threshold-high.command.json": {
+      "bytes": 646,
+      "sha256": "2442ab5458071b7368bd8715ad4c3416583a56744ecdb77eb9f017d46e6c8c6f"
+    },
+    "candidate-EMASMACrossover-rise-mirror-threshold-high.json": {
+      "bytes": 35225,
+      "sha256": "b0950618945cb440d6a0826183557f1ae1ebe073977dc963c7bab1c6b7d39f54"
+    },
+    "candidate-EMASMACrossover-rise-mirror-threshold-high.log": {
+      "bytes": 14793,
+      "sha256": "31151afcb624f931afa4674777e8ade3fce52377495b6e7b50f5625515db258f"
+    },
+    "candidate-EMASMACrossover-rise-mirror.command.json": {
+      "bytes": 631,
+      "sha256": "9ff186f75f3dafd3ab4733e096dfbca20bc5093b19765e1b3b738835b9589da2"
+    },
+    "candidate-EMASMACrossover-rise-mirror.json": {
+      "bytes": 419947,
+      "sha256": "8216804dbf6d562c1b24c9f2113ae5146b457dd1ff0dd4495995e2d8cf2d3f7c"
+    },
+    "candidate-EMASMACrossover-rise-mirror.log": {
+      "bytes": 69513,
+      "sha256": "b04b88da96cb1574063f4cf249cdafec66d3e892100409b12b4915118dfa85e6"
+    },
+    "candidate-EMASMACrossover-rise-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "3ef65d40e957864e1e6c7b5ebabbe3295a11f25a691c5c1be4d22717e6533c85"
+    },
+    "candidate-EMASMACrossover-rise-threshold-high.json": {
+      "bytes": 35139,
+      "sha256": "71cf29b9b32bdfe4eaff7eb65956d8a85f1f72298af3ebb2f881de27c70b7d6c"
+    },
+    "candidate-EMASMACrossover-rise-threshold-high.log": {
+      "bytes": 14773,
+      "sha256": "050caefc67a9944df7a5a63623c760284eb61418d25226cd6b41955641f5cff9"
+    },
+    "candidate-LiquiditySweep-sweep-limit-baseline.command.json": {
+      "bytes": 508,
+      "sha256": "fff8ffac3f4c7389ceca7575ab38d76b284cbf444bb2ec3d9fb808770de5bdc8"
+    },
+    "candidate-LiquiditySweep-sweep-limit-baseline.json": {
+      "bytes": 413879,
+      "sha256": "39241b9bccac0891ab5317191c3669485ab9e5370403b5af3fa28587df9427da"
+    },
+    "candidate-LiquiditySweep-sweep-limit-baseline.log": {
+      "bytes": 70831,
+      "sha256": "d2982d81b078c02c4f8363fb760643756c3cd290e36feafd6a3d985a3a93d639"
+    },
+    "candidate-LiquiditySweep-sweep-limit-threshold-high.command.json": {
+      "bytes": 514,
+      "sha256": "228310d7982c9261f6c64dd601da09a1cda00b62c62b530bb192f152cbf68bdf"
+    },
+    "candidate-LiquiditySweep-sweep-limit-threshold-high.json": {
+      "bytes": 55012,
+      "sha256": "03ce086ad44618034c3f046d26656b22fe731ece7ad113585d89f2374cd58122"
+    },
+    "candidate-LiquiditySweep-sweep-limit-threshold-high.log": {
+      "bytes": 17546,
+      "sha256": "9fe43a9cc66439d6f661ba428600ee127aeda9722fc2333dcce88cf4a293bd23"
+    },
+    "candidate-MADynamicSR-flat-baseline.command.json": {
+      "bytes": 498,
+      "sha256": "4986fbdfac06f9a4459cb083ca70e7f933b9ecf6058776140b99fb977d5bc062"
+    },
+    "candidate-MADynamicSR-flat-baseline.json": {
+      "bytes": 34319,
+      "sha256": "b54b91455480b10eb82a046157ced981e43efddb3854ce1160376b2b49ad30d6"
+    },
+    "candidate-MADynamicSR-flat-baseline.log": {
+      "bytes": 13903,
+      "sha256": "3fcc887cfafe4da154ffd8d0fc8497102304e95c779cf70ff9da87828e918f5b"
+    },
+    "candidate-MADynamicSR-ma-touch-baseline.command.json": {
+      "bytes": 502,
+      "sha256": "3208a318fdd064e29a5e94be2e81e20a6924e6dc9da3c87924916721ea559e89"
+    },
+    "candidate-MADynamicSR-ma-touch-baseline.json": {
+      "bytes": 410158,
+      "sha256": "b8878a0cbd11711f32291b3ce1f801d918492d7e9ec1387d09e66608a3eab895"
+    },
+    "candidate-MADynamicSR-ma-touch-baseline.log": {
+      "bytes": 67494,
+      "sha256": "a7400f869399dee2382cfe9d7d2ac5346060cefc0ed6e93d813ab16122fc7d5d"
+    },
+    "candidate-MADynamicSR-ma-touch-mirror-threshold-high.command.json": {
+      "bytes": 646,
+      "sha256": "f92522ce883b702f95e8ccb8f49eef00ae22c75970b74e63523604a1f53228b2"
+    },
+    "candidate-MADynamicSR-ma-touch-mirror-threshold-high.json": {
+      "bytes": 37627,
+      "sha256": "9b247967755ae23935ec5469f9d9feff987067bc0930da5528a87b1fe2a527a0"
+    },
+    "candidate-MADynamicSR-ma-touch-mirror-threshold-high.log": {
+      "bytes": 15033,
+      "sha256": "a49a3b311eb1a74247b7244543908320b532aa0794829f1b4815db1df74162bc"
+    },
+    "candidate-MADynamicSR-ma-touch-threshold-high.command.json": {
+      "bytes": 508,
+      "sha256": "ec132c077565a2680d45c28a5537966f9c9c5e3fc8ee0836d2df825063c18960"
+    },
+    "candidate-MADynamicSR-ma-touch-threshold-high.json": {
+      "bytes": 37534,
+      "sha256": "27e0553a7f8ad1be2077de78b76fec380e23bdca6f330e0d687702cd1e4678be"
+    },
+    "candidate-MADynamicSR-ma-touch-threshold-high.log": {
+      "bytes": 14997,
+      "sha256": "a6fbb5aeb18cbc2154ee7e85d5d788424ff1f8a43fb9480778760ab55aeaaabc"
+    },
+    "candidate-SmartMoneySweep-sms-baseline.command.json": {
+      "bytes": 501,
+      "sha256": "0c3db89b078875206732455064a91cae6f98c29be7f588136173509533013921"
+    },
+    "candidate-SmartMoneySweep-sms-baseline.json": {
+      "bytes": 406582,
+      "sha256": "b2b9f3d55b649d8ff4585fe4fb26c0cb4abac67b8a5effe061818858f82c2f85"
+    },
+    "candidate-SmartMoneySweep-sms-baseline.log": {
+      "bytes": 66895,
+      "sha256": "896fc9c3256d4de7b63b78e009d63af7dc1b99e4a26df25e5eec4eb2b9ac51d6"
+    },
+    "candidate-SmartMoneySweep-sms-threshold-high.command.json": {
+      "bytes": 507,
+      "sha256": "03b3da115439c84312666bff9de797fb704787827e044f293fca8725e6d7677d"
+    },
+    "candidate-SmartMoneySweep-sms-threshold-high.json": {
+      "bytes": 36569,
+      "sha256": "6e255e3646b20e26d44a600fb13f7a79fc5a63c0c05090d8991cc03c62d5a479"
+    },
+    "candidate-SmartMoneySweep-sms-threshold-high.log": {
+      "bytes": 14714,
+      "sha256": "6a9615cab949b41f4613153ec4ed445d5fba83ada191d84d268dd30ac60c257b"
+    },
+    "candidate-TimeSeriesMomentum-rise-confirm-required.command.json": {
+      "bytes": 644,
+      "sha256": "e35abc14958a79c3cb51dfc0d72aa8c690dc1741b253357212de55f4e125e999"
+    },
+    "candidate-TimeSeriesMomentum-rise-confirm-required.json": {
+      "bytes": 50413,
+      "sha256": "08d1eaac01a711584be540e9a216f4a716b9e2dce69f9d80fbede533cc11c74b"
+    },
+    "candidate-TimeSeriesMomentum-rise-confirm-required.log": {
+      "bytes": 16237,
+      "sha256": "9787ff1815a88655b46c24d77b459579760274ce82d67c99b586c1f38ff672c0"
+    },
+    "fixtures/baseline-sources.json": {
+      "bytes": 270227,
+      "sha256": "e651ca46b7f8e3f4cddd721b7e4b03bd7f8bd42021a2cb59bea84761ccb2c111"
+    },
+    "fixtures/compare-receipts.py": {
+      "bytes": 1947,
+      "sha256": "3eeb3def824d2b7050231be258e54d5aa541ae5e1d0dd2c8064e8b9b0953c5ef"
+    },
+    "fixtures/loop-probe.cjs": {
+      "bytes": 15673,
+      "sha256": "0b998928cdb54a5ae7bc81056df9260e0cfa41442019ac32f1283357af8eefaf"
+    }
+  },
+  "readBackVerified": true
+}

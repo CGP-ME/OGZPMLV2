@@ -1,0 +1,339 @@
+diff --git a/core/StrategyOrchestrator.js b/core/StrategyOrchestrator.js
+index 173acf2c..8cc68273 100644
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -1529,7 +1529,9 @@ class StrategyOrchestrator {
+         if (this.strategyDiagnostics && sig && sig.direction !== 'neutral') {
+           console.log(`[DIAG] EMACrossover computed: dir=${sig.direction} conf=${(sig.confidence||0).toFixed(2)}`);
+         }
+-        if (!sig || sig.direction === 'neutral' || !sig.direction) return null;
++        if (!sig || sig.direction === 'neutral' || !sig.direction) return { evaluation: {
++          status: 'no_signal', reason: sig?.reason || null,
++        } };
+         const crossoverCount = Array.isArray(sig.crossovers) ? sig.crossovers.length : 0;
+         const signalBasis = crossoverCount > 0 ? 'fresh_crossover' : 'ma_alignment';
+         const basisLabel = signalBasis === 'fresh_crossover' ? 'Crossover' : 'Alignment';
+@@ -1538,7 +1540,11 @@ class StrategyOrchestrator {
+           : 'no fresh crosses';
+         diagEMA.nonNeutral++;
+         let conf = Number.isFinite(Number(sig.confidence)) ? Number(sig.confidence) : 0;
+-        if (conf < this.minStrategyConfidence) return null;
++        if (conf < this.minStrategyConfidence) return { evaluation: {
++          status: 'rejected', direction: sig.direction, confidence: conf * 100,
++          rejectedBy: 'strategy_confidence_threshold',
++          reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++        } };
+         diagEMA.passedConf++;
+ 
+         // Fib level boost: if price is bouncing at a fib level, this is a stronger setup
+@@ -1594,10 +1600,16 @@ class StrategyOrchestrator {
+         if (this.strategyDiagnostics && sig && sig.direction !== 'neutral') {
+           console.log(`[DIAG] MADynamicSR computed: dir=${sig.direction} conf=${(sig.confidence||0).toFixed(2)}`);
+         }
+-        if (!sig || sig.direction === 'neutral' || !sig.direction) return null;
++        if (!sig || sig.direction === 'neutral' || !sig.direction) return { evaluation: {
++          status: 'no_signal', reason: sig?.reason || null,
++        } };
+         diagMASR.nonNeutral++;
+         let conf = sig.confidence || 0;
+-        if (conf < this.minStrategyConfidence) return null;
++        if (conf < this.minStrategyConfidence) return { evaluation: {
++          status: 'rejected', direction: sig.direction, confidence: conf * 100,
++          rejectedBy: 'strategy_confidence_threshold',
++          reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++        } };
+         diagMASR.passedConf++;
+ 
+         // MADynamicSR handles extension detection internally (slope detection, first-touch skip)
+@@ -1656,13 +1668,19 @@ class StrategyOrchestrator {
+         if (this.strategyDiagnostics) {
+           console.log(`[DIAG] LiquiditySweep: called, sig=${sig ? JSON.stringify({hasSignal: sig.hasSignal, direction: sig.direction, confidence: sig.confidence}) : 'null'}`);
+         }
+-        if (!sig || !sig.hasSignal) return null;
++        if (!sig || !sig.hasSignal) return { evaluation: {
++          status: 'no_signal', reason: sig?.reason || null,
++        } };
+         if (typeof scopedLiquiditySweep.consumeSignal === 'function') {
+           scopedLiquiditySweep.consumeSignal();
+         }
+         if (!sig.direction || sig.direction === 'neutral') return null;
+         let conf = sig.confidence || 0;
+-        if (conf < this.minStrategyConfidence) return null;
++        if (conf < this.minStrategyConfidence) return { evaluation: {
++          status: 'rejected', direction: sig.direction, confidence: conf * 100,
++          rejectedBy: 'strategy_confidence_threshold',
++          reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++        } };
+ 
+         // Fib level boost: sweep reversal at a fib level = institutional level
+         const fib = ctx.extras?.nearestFibLevel;
+@@ -1710,9 +1728,15 @@ class StrategyOrchestrator {
+             return null;
+           }
+           const sig = scopedBreakAndRetest.update(latestCandle, candles);
+-          if (!sig || !sig.direction || sig.direction === 'neutral') return null;
++          if (!sig || !sig.direction || sig.direction === 'neutral') return { evaluation: {
++            status: 'no_signal', reason: sig?.reason || null,
++          } };
+           let conf = sig.confidence || 0;
+-          if (conf < this.minStrategyConfidence) return null;
++          if (conf < this.minStrategyConfidence) return { evaluation: {
++            status: 'rejected', direction: sig.direction, confidence: conf * 100,
++            rejectedBy: 'strategy_confidence_threshold',
++            reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++          } };
+           const fib = ctx.extras?.nearestFibLevel;
+           let fibBoost = '';
+           const breakAndRetestConfig = this.breakAndRetestConfigProvider();
+@@ -1756,7 +1780,12 @@ class StrategyOrchestrator {
+           (b.confidence || 0) > (a.confidence || 0) ? b : a, patterns[0]);
+ 
+         const conf = best.confidence || 0;
+-        if (conf < this.minStrategyConfidence) return null;
++        if (conf < this.minStrategyConfidence) return { evaluation: {
++          status: 'rejected',
++          direction: best.direction === 'bullish' ? 'buy' : best.direction === 'bearish' ? 'sell' : best.direction,
++          confidence: conf * 100, rejectedBy: 'strategy_confidence_threshold',
++          reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++        } };
+ 
+         return {
+           direction: best.direction === 'bullish' ? 'buy' : best.direction === 'bearish' ? 'sell' : best.direction,
+@@ -1961,11 +1990,17 @@ class StrategyOrchestrator {
+         if (this.strategyDiagnostics && sig) {
+           console.log(`[DIAG] SmartMoneySweep: dir=${sig.direction} conf=${(sig.confidence||0).toFixed(2)} conds=${sig.conditionsMet}`);
+         }
+-        if (!sig || !sig.direction) return null;
++        if (!sig || !sig.direction) return { evaluation: {
++          status: 'no_signal', reason: sig?.reason || null,
++        } };
+         diagSMS.nonNeutral++;
+ 
+         let conf = sig.confidence || 0;
+-        if (conf < this.minStrategyConfidence) return null;
++        if (conf < this.minStrategyConfidence) return { evaluation: {
++          status: 'rejected', direction: sig.direction, confidence: conf * 100,
++          rejectedBy: 'strategy_confidence_threshold',
++          reason: `Base confidence ${(conf * 100).toFixed(1)}% below configured strategy minimum ${(this.minStrategyConfidence * 100).toFixed(1)}%`,
++        } };
+         diagSMS.passedConf++;
+ 
+         // Fib level boost (same pattern as other strategies)
+@@ -2230,6 +2265,7 @@ class StrategyOrchestrator {
+     // ─── Step 1: Run ALL strategies independently ───
+     const results = [];
+     const filteredResults = [];
++    const nonCandidateResults = [];
+     const noSignalStrategies = [];
+     const thrownStrategies = [];
+     const contractConfidenceDropped = [];
+@@ -2258,12 +2294,24 @@ class StrategyOrchestrator {
+         }
+         if (!result || !result.direction) {
+           noSignalStrategies.push(strategy.name);
++          nonCandidateResults.push({
++            strategyName: strategy.name, timeframe: extras.timeframe,
++            status: 'no_signal', direction: null, confidence: null,
++            reason: null, rejectedBy: null,
++            ...result?.evaluation,
++          });
+           continue;
+         }
+         if (result && result.direction) {
+           const confidence = assertBaseConfidence01(result.confidence, `${strategy.name}.confidence`);
+           if (confidence <= 0) {
+             noSignalStrategies.push(`${strategy.name}:conf<=0`);
++            nonCandidateResults.push({
++              strategyName: strategy.name, timeframe: extras.timeframe,
++              status: 'rejected', direction: result.direction, confidence: confidence * 100,
++              rejectedBy: 'nonpositive_strategy_confidence',
++              reason: `Strategy confidence ${confidence * 100}% is not positive`,
++            });
+             continue;
+           }
+           const signalTimeframe = resolveSignalTimeframe(result, ctx, strategy.name);
+@@ -2765,20 +2813,23 @@ class StrategyOrchestrator {
+     });
+     const unavailableReasons = publicUnavailableStrategies.map(item =>
+       `Strategy unavailable: ${item.strategyName}: ${item.reason}`);
++    const nonCandidateReasons = nonCandidateResults.filter(item => item.reason).map(item =>
++      `${item.status === 'rejected' ? 'Rejected before candidate selection' : 'No candidate'}: ${item.strategyName} ${item.timeframe}: ${item.reason}`);
+ 
+     if (qualified.length === 0) {
+       const reasons = results.length > 0
+         ? [`No strategy above ${(this.minStrategyConfidence * 100).toFixed(0)}% ranking threshold (best: ${results[0]?.strategyName} confidence ${(boundedConfidenceFromRankingScore(results[0]?.rankingScore, `${results[0]?.strategyName}.bestRankingScore`) * 100).toFixed(0)}%)`]
+-        : publicFilteredResults.length > 0
++        : publicFilteredResults.length > 0 || nonCandidateResults.some(item => item.status === 'rejected')
+           ? ['No candidates eligible for selection after entry filters']
+           : publicUnavailableStrategies.length > 0
+             ? ['No executable strategy signals']
+             : ['No signals detected'];
+-      reasons.push(...filteredReasons, ...unavailableReasons);
++      reasons.push(...filteredReasons, ...unavailableReasons, ...nonCandidateReasons);
+       this.lastEvaluation = {
+         action: 'HOLD',
+         results: publicResults,
+         filteredResults: publicFilteredResults,
++        nonCandidateResults,
+         qualified: [],
+         historyReadiness,
+         unavailableStrategies: publicUnavailableStrategies,
+@@ -2795,6 +2846,7 @@ class StrategyOrchestrator {
+         mtfConfluenceSnapshot,
+         allResults: publicResults,
+         filteredResults: publicFilteredResults,
++        nonCandidateResults,
+         historyReadiness,
+         unavailableStrategies: publicUnavailableStrategies,
+         reasons
+@@ -2920,6 +2972,7 @@ class StrategyOrchestrator {
+       `Sizing: ${sizingMultiplier}x base position`,
+       ...filteredReasons,
+       ...unavailableReasons,
++      ...nonCandidateReasons,
+     ];
+ 
+     // Add supporting strategies
+@@ -2961,6 +3014,7 @@ class StrategyOrchestrator {
+       entryTriggerClass: winner.entryTriggerClass || winner.signalData?.triggerClass || null,
+       allResults: results.map(publicResult),
+       filteredResults: publicFilteredResults,
++      nonCandidateResults,
+       historyReadiness,
+       unavailableStrategies: publicUnavailableStrategies,
+       reasons,
+@@ -2973,6 +3027,7 @@ class StrategyOrchestrator {
+         sizingMultiplier,
+         sizingContributors,
+         unavailableStrategies: publicUnavailableStrategies,
++        nonCandidateResults,
+         signals: publicResults.map(r => ({
+           name: r.strategyName,
+           direction: r.direction,
+diff --git a/core/TradingLoop.js b/core/TradingLoop.js
+index 3fdcdc29..a6361893 100644
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -604,6 +604,7 @@ class TradingLoop {
+           filteredStrategies: this._autopsyFilteredStrategies(orchResult),
+         },
+         strategySignals: this._autopsyStrategySignals(orchResult, indicators),
++        nonCandidateResults: structuredClone(orchResult?.nonCandidateResults || []),
+         confluence: orchResult?.confluence || null,
+         mtfConfluenceSnapshot: orchResult?.mtfConfluenceSnapshot || null,
+         exitContract: orchResult?.exitContract || null,
+@@ -1886,6 +1887,7 @@ class TradingLoop {
+               : `${winnerName} selected at ${orchResult.confidence.toFixed(1)}%`,
+             competingStrategies: allResults.map((result, index) => this._ledgerCompetingStrategy(result, index, winnerIndex)),
+             filteredStrategies: filteredResults.map((result, index) => this._ledgerFilteredStrategy(result, index)),
++            nonCandidateStrategies: structuredClone(orchResult.nonCandidateResults || []),
+           },
+           confluence: {
+             count: orchResult.confluence.count,
+@@ -2261,6 +2263,7 @@ class TradingLoop {
+     const signals = (orchResult.allResults || []).map(projectSignal);
+     const filteredResults = (orchResult.filteredResults || []).map(projectSignal);
+     const unavailableStrategies = orchResult.unavailableStrategies || [];
++    const nonCandidateResults = orchResult.nonCandidateResults || [];
+     this._sendDashboardFrame({
+       type: 'signal_analysis',
+       timestamp: Date.now(),
+@@ -2274,6 +2277,7 @@ class TradingLoop {
+         signals,
+         filteredResults,
+         unavailableStrategies,
++        nonCandidateResults,
+       },
+       modules: {
+         orchestrator: orchResult ? {
+@@ -2314,9 +2318,8 @@ class TradingLoop {
+         indicators: dashboardIndicators
+       },
+       // Strategy Winner HUD: full battleground for confidence bar chart.
+-      // Show ALL configured strategies (zero-confidence placeholders for
+-      // non-firing) so the heatbar reflects the complete roster, not
+-      // only what produced a signal this cycle. Public `name` is
++      // Preserve the current evaluation's measured rejection or named absence.
++      // Use null when no measured score was reported. Public `name` is
+       // anonymized via TradeNarrator.labelFor() (Strategy-A/B/C);
+       // `realName` is kept on the wire for internal tooling.
+       strategy_stack: (() => {
+@@ -2329,25 +2332,28 @@ class TradingLoop {
+         const firing = new Map([...(orchResult.allResults || []), ...(orchResult.filteredResults || [])]
+           .map(r => [r.strategyName, r]));
+         const unavailable = new Map(unavailableStrategies.map(item => [item.strategyName, item]));
++        const nonCandidates = new Map(nonCandidateResults.map(item => [item.strategyName, item]));
+         return orch.strategies
+           .map(s => {
+             const fired = firing.get(s.name);
+             const absence = unavailable.get(s.name);
+-            const directionState = this._dashboardStrategyDirection(fired);
++            const nonCandidate = nonCandidates.get(s.name);
++            const directionState = this._dashboardStrategyDirection(fired
++              || (nonCandidate?.direction ? nonCandidate : null));
+             return {
+               id: s.name,
+               realName: s.name,
+               name: labelOf(s.name),
+-              confidence: fired ? fired.confidence : 0,
++              confidence: fired ? fired.confidence : nonCandidate?.confidence ?? null,
+               direction: directionState.direction,
+               directionIntegrityRefusal: directionState.directionIntegrityRefusal,
+               refusalCode: directionState.refusalCode,
+-              rejected: fired?.rejected === true || Boolean(fired?.rejectedBy),
+-              rejectedBy: fired?.rejectedBy || null,
+-              rejectReason: fired?.rejectReason || null,
++              rejected: fired?.rejected === true || Boolean(fired?.rejectedBy) || nonCandidate?.status === 'rejected',
++              rejectedBy: fired?.rejectedBy || nonCandidate?.rejectedBy || null,
++              rejectReason: fired?.rejectReason || (nonCandidate?.status === 'rejected' ? nonCandidate.reason : null),
+               entryConfirmation: fired?.entryConfirmation || null,
+-              status: absence?.status || null,
+-              reason: absence?.reason || fired?.reason || null,
++              status: absence?.status || nonCandidate?.status || null,
++              reason: absence?.reason || fired?.reason || nonCandidate?.reason || null,
+               signalBasis: fired?.signalData?.signalBasis || null,
+               crossoverCount: fired?.signalData?.crossoverCount ?? null
+             };
+diff --git a/public/js/panels/confidence-heatbar.js b/public/js/panels/confidence-heatbar.js
+index e343b8f5..726fb3db 100644
+--- a/public/js/panels/confidence-heatbar.js
++++ b/public/js/panels/confidence-heatbar.js
+@@ -269,14 +269,17 @@
+             const seg = document.createElement('div');
+             const isWinner = winnerName && s.id === winnerName;
+             const isOpposing = leaderDir && s.direction && s.direction !== leaderDir;
+-            const status = s.rejected ? 'REJECTED' : s.status === 'unavailable' ? 'UNAVAILABLE' : null;
++            const status = s.rejected ? 'REJECTED' : s.status === 'unavailable' ? 'UNAVAILABLE'
++                : s.status === 'no_signal' ? 'NO CANDIDATE' : null;
++            const withoutScore = !s.rejected && (s.status === 'unavailable' || s.status === 'no_signal');
+             seg.className = 'hb-segment'
+                 + (isWinner ? ' hb-winner' : '')
+                 + (isOpposing ? ' hb-opposing' : '');
+             seg.style.flexGrow = String(0.6 + s.confidence * 2.2);
+-            seg.title = (s.status === 'unavailable' && !s.rejected ? s.name
++            seg.title = (withoutScore ? s.name
+                 : `${s.name} · ${(s.confidence * 100).toFixed(0)}%${s.direction ? ' ' + s.direction.toUpperCase() : ''}`)
+-                + (status ? ` · ${status}: ${s.rejectedBy ? s.rejectedBy + ': ' : ''}${s.rejectReason || s.reason || ''}` : '');
++                + (status ? ` · ${status}: ${s.rejectedBy ? s.rejectedBy + ': ' : ''}${s.rejectReason || s.reason
++                    || (s.status === 'no_signal' ? 'Strategy did not supply a reason' : '')}` : '');
+ 
+             const fill = document.createElement('div');
+             fill.className = 'hb-fill';
+@@ -290,7 +293,7 @@
+ 
+             const conf = document.createElement('span');
+             conf.className = 'hb-conf';
+-            conf.textContent = s.status === 'unavailable' && !s.rejected ? status
++            conf.textContent = withoutScore ? status
+                 : `${(s.confidence * 100).toFixed(0)}%${status ? ' · ' + status : ''}`;
+             seg.appendChild(conf);
+ 
+@@ -345,6 +348,8 @@
+                         if (!d) return;
+                         if (!d.signal) return;
+                         const signals = [...(d.signal.signals || []), ...(d.signal.filteredResults || []),
++                            ...(d.signal.nonCandidateResults || []).map(item => ({ ...item,
++                                rejected: item.status === 'rejected', rejectReason: item.status === 'rejected' ? item.reason : null })),
+                             ...(d.signal.unavailableStrategies || []).filter(item =>
+                                 !(d.signal.filteredResults || []).some(result => result.name === item.strategyName))];
+                         const stack = normalizeStack(signals);

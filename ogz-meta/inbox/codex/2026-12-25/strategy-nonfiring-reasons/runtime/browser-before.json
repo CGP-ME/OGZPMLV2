@@ -1,0 +1,569 @@
+{
+  "phase": "before",
+  "startedAt": "2026-12-25T03:39:46.895Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5"
+  },
+  "browserVersion": "156.0.8078.4",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "observations": [
+    {
+      "observedAt": "2026-12-25T03:40:04.128Z",
+      "type": "signal_analysis",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [],
+      "strategyStack": [],
+      "signalReasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.061% below 0.4%"
+      ],
+      "message": null,
+      "displayed": [
+        {
+          "text": "EMASMACrossover88% · REJECTED",
+          "title": "EMASMACrossover · 88% SELL · REJECTED: atr_pre_entry_filter: ATR 0.061% below 0.4%"
+        }
+      ]
+    },
+    {
+      "observedAt": "2026-12-25T03:40:04.134Z",
+      "type": "bot_thinking",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [],
+      "strategyStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 0.8844262295081968,
+          "direction": "sell",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "atr_pre_entry_filter",
+          "rejectReason": "ATR 0.061% below 0.4%",
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "1m",
+            "direction": "sell",
+            "decisionCandleEndTime": 1798170000000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "not_confirmed",
+                "values": {
+                  "smaFast": 49009.34999999999,
+                  "smaSlow": 47762.15
+                },
+                "candleEndTime": 1798167600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "not_confirmed",
+                "values": {
+                  "smaFast": 47785.51,
+                  "smaSlow": 46208.59400000001
+                },
+                "candleEndTime": 1798156800000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 46128.85,
+                  "smaSlow": 57129.37200000002
+                },
+                "candleEndTime": 1798156800000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 1,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 61.8% (GOLDEN ZONE)",
+          "signalBasis": "fresh_crossover",
+          "crossoverCount": 1
+        },
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "LiquiditySweep",
+          "realName": "LiquiditySweep",
+          "name": "Strategy-B",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "BreakRetest",
+          "realName": "BreakRetest",
+          "name": "Strategy-H",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "RSI",
+          "realName": "RSI",
+          "name": "Strategy-I",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-J",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "OGZTPO",
+          "realName": "OGZTPO",
+          "name": "Strategy-C",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "OpeningRangeBreakout",
+          "realName": "OpeningRangeBreakout",
+          "name": "Strategy-D",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "SmartMoneySweep",
+          "realName": "SmartMoneySweep",
+          "name": "Strategy-E",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "NoWickImbalance",
+          "realName": "NoWickImbalance",
+          "name": "Strategy-F",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "DonchianBreakout",
+          "realName": "DonchianBreakout",
+          "name": "Strategy-11",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "PropSafeEMAPullback",
+          "realName": "PropSafeEMAPullback",
+          "name": "Strategy-12",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "EMATrendRetest",
+          "realName": "EMATrendRetest",
+          "name": "Strategy-13",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "RSI2MeanReversion",
+          "realName": "RSI2MeanReversion",
+          "name": "Strategy-14",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "TimeSeriesMomentum",
+          "realName": "TimeSeriesMomentum",
+          "name": "Strategy-15",
+          "confidence": 0,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": null,
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "signalReasons": null,
+      "message": "Waiting: No candidates eligible for selection after entry filters; Rejected before selection: EMASMACrossover 1m sell by atr_pre_entry_filter: ATR 0.061% below 0.4%",
+      "displayed": [
+        {
+          "text": "Strategy-A88% · REJECTED",
+          "title": "Strategy-A · 88% SELL · REJECTED: atr_pre_entry_filter: ATR 0.061% below 0.4%"
+        },
+        {
+          "text": "Strategy-G0%",
+          "title": "Strategy-G · 0%"
+        },
+        {
+          "text": "Strategy-B0%",
+          "title": "Strategy-B · 0%"
+        },
+        {
+          "text": "Strategy-H0%",
+          "title": "Strategy-H · 0%"
+        },
+        {
+          "text": "Strategy-I0%",
+          "title": "Strategy-I · 0%"
+        },
+        {
+          "text": "Strategy-J0%",
+          "title": "Strategy-J · 0%"
+        },
+        {
+          "text": "Strategy-C0%",
+          "title": "Strategy-C · 0%"
+        },
+        {
+          "text": "Strategy-D0%",
+          "title": "Strategy-D · 0%"
+        },
+        {
+          "text": "Strategy-E0%",
+          "title": "Strategy-E · 0%"
+        },
+        {
+          "text": "Strategy-F0%",
+          "title": "Strategy-F · 0%"
+        },
+        {
+          "text": "Strategy-110%",
+          "title": "Strategy-11 · 0%"
+        },
+        {
+          "text": "Strategy-120%",
+          "title": "Strategy-12 · 0%"
+        },
+        {
+          "text": "Strategy-130%",
+          "title": "Strategy-13 · 0%"
+        },
+        {
+          "text": "Strategy-140%",
+          "title": "Strategy-14 · 0%"
+        },
+        {
+          "text": "Strategy-150%",
+          "title": "Strategy-15 · 0%"
+        }
+      ]
+    },
+    {
+      "observedAt": "2026-12-25T03:40:04.149Z",
+      "type": "bot_thinking",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "connected": true,
+      "nonCandidateResults": [],
+      "strategyStack": [],
+      "signalReasons": null,
+      "message": "Holding: 0.0% confidence (base 0.0%, TRAI observed 25.8%), 100.0% risk. Waiting for clearer setup. Market: RSI 58.2, down trend, 29.871 volatility.",
+      "displayed": [
+        {
+          "text": "Strategy-A88% · REJECTED",
+          "title": "Strategy-A · 88% SELL · REJECTED: atr_pre_entry_filter: ATR 0.061% below 0.4%"
+        },
+        {
+          "text": "Strategy-G0%",
+          "title": "Strategy-G · 0%"
+        },
+        {
+          "text": "Strategy-B0%",
+          "title": "Strategy-B · 0%"
+        },
+        {
+          "text": "Strategy-H0%",
+          "title": "Strategy-H · 0%"
+        },
+        {
+          "text": "Strategy-I0%",
+          "title": "Strategy-I · 0%"
+        },
+        {
+          "text": "Strategy-J0%",
+          "title": "Strategy-J · 0%"
+        },
+        {
+          "text": "Strategy-C0%",
+          "title": "Strategy-C · 0%"
+        },
+        {
+          "text": "Strategy-D0%",
+          "title": "Strategy-D · 0%"
+        },
+        {
+          "text": "Strategy-E0%",
+          "title": "Strategy-E · 0%"
+        },
+        {
+          "text": "Strategy-F0%",
+          "title": "Strategy-F · 0%"
+        },
+        {
+          "text": "Strategy-110%",
+          "title": "Strategy-11 · 0%"
+        },
+        {
+          "text": "Strategy-120%",
+          "title": "Strategy-12 · 0%"
+        },
+        {
+          "text": "Strategy-130%",
+          "title": "Strategy-13 · 0%"
+        },
+        {
+          "text": "Strategy-140%",
+          "title": "Strategy-14 · 0%"
+        },
+        {
+          "text": "Strategy-150%",
+          "title": "Strategy-15 · 0%"
+        }
+      ]
+    }
+  ],
+  "observationTimedOut": false,
+  "heatbarVisible": true,
+  "screenshotSha256": "b3f45c3b254b803ef9e8421a41707d98ff65c4773019d410757f8f769f2e635f",
+  "finalDisplayed": [
+    {
+      "text": "Strategy-A83% · REJECTED",
+      "title": "Strategy-A · 83% BUY · REJECTED: atr_pre_entry_filter: ATR 0.209% below 0.4%"
+    },
+    {
+      "text": "Strategy-J71% · REJECTED",
+      "title": "Strategy-J · 71% BUY · REJECTED: atr_pre_entry_filter: ATR 0.209% below 0.4%"
+    },
+    {
+      "text": "Strategy-1558% · REJECTED",
+      "title": "Strategy-15 · 58% BUY · REJECTED: exit_contract_confidence_gate: confidence 57.5% below exit contract min 60.0%"
+    },
+    {
+      "text": "Strategy-G47% · REJECTED",
+      "title": "Strategy-G · 47% SELL · REJECTED: atr_pre_entry_filter: ATR 0.209% below 0.4%"
+    },
+    {
+      "text": "Strategy-B0%",
+      "title": "Strategy-B · 0%"
+    },
+    {
+      "text": "Strategy-H0%",
+      "title": "Strategy-H · 0%"
+    },
+    {
+      "text": "Strategy-I0%",
+      "title": "Strategy-I · 0%"
+    },
+    {
+      "text": "Strategy-C0%",
+      "title": "Strategy-C · 0%"
+    },
+    {
+      "text": "Strategy-D0%",
+      "title": "Strategy-D · 0%"
+    },
+    {
+      "text": "Strategy-E0%",
+      "title": "Strategy-E · 0%"
+    },
+    {
+      "text": "Strategy-F0%",
+      "title": "Strategy-F · 0%"
+    },
+    {
+      "text": "Strategy-110%",
+      "title": "Strategy-11 · 0%"
+    },
+    {
+      "text": "Strategy-120%",
+      "title": "Strategy-12 · 0%"
+    },
+    {
+      "text": "Strategy-130%",
+      "title": "Strategy-13 · 0%"
+    },
+    {
+      "text": "Strategy-140%",
+      "title": "Strategy-14 · 0%"
+    }
+  ],
+  "configurationAndCredentialsPreserved": true,
+  "completed": true,
+  "finishedAt": "2026-12-25T03:40:05.441Z",
+  "limits": "Natural paper frames on the actual served customer page. No forced threshold, synthetic frame, Save, native broker fill or complete strategy acceptance."
+}

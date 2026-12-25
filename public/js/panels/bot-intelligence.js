@@ -22,6 +22,11 @@
                 data.strategy_stack.forEach(strat => {
                     const isWinner = strat.id === data.winner_id;
                     const barColor = isWinner ? 'var(--ml-color)' : '#333';
+                    const hasScore = Number.isFinite(strat.confidence);
+                    const status = strat.rejected ? 'REJECTED' : strat.status === 'unavailable' ? 'UNAVAILABLE'
+                        : strat.status === 'no_signal' ? 'NO CANDIDATE' : null;
+                    const scoreLabel = hasScore ? `${(strat.confidence * 100).toFixed(0)}%${status ? ' · ' + status : ''}`
+                        : status || 'SCORE UNAVAILABLE';
 
                     strategyStackHTML += `
                         <div class="strat-row" style="margin-bottom: 6px;">
@@ -29,10 +34,10 @@
                                 <span style="color: ${isWinner ? 'var(--ml-color)' : '#999'}; font-weight: ${isWinner ? '800' : '400'};">
                                     ${isWinner ? '>> ' : ''}${strat.name}
                                 </span>
-                                <span style="font-family: Orbitron;">${(strat.confidence * 100).toFixed(0)}%</span>
+                                <span style="font-family: Orbitron;">${scoreLabel}</span>
                             </div>
                             <div style="height: 2px; background: rgba(255,255,255,0.05); width: 100%; margin-top: 2px;">
-                                <div style="height: 100%; width: ${strat.confidence * 100}%; background: ${barColor}; transition: width 0.4s ease-out;"></div>
+                                <div style="height: 100%; width: ${hasScore ? strat.confidence * 100 : 0}%; background: ${barColor}; transition: width 0.4s ease-out;"></div>
                             </div>
                         </div>`;
                 });
@@ -58,6 +63,12 @@
                     </div>
                     ${strategyStackHTML}
                 </div>`;
+            const rows = display.querySelectorAll('.strat-row');
+            (data.strategy_stack || []).forEach((strat, index) => {
+                const reason = strat.rejectReason || strat.reason
+                    || (strat.status === 'no_signal' ? 'Strategy did not supply a reason' : null);
+                if (reason && rows[index]) rows[index].title = reason;
+            });
         }
     };
 

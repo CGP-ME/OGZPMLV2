@@ -1,0 +1,9 @@
+{
+  "baselineCommit": "7a2476ac15c12293a32b07de2d3ee6130b2d8bf0",
+  "candidateTree": "0e474f68c12873fd1435f06d9be90e8af1f00199",
+  "candidateFiles": {
+    "core/StrategyOrchestrator.js": "b17010defd2684a14780ee0cda4d1ba2fff362338ab05a93e0e8ab7d5ec1bbe4",
+    "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+    "public/js/panels/confidence-heatbar.js": "a2416d2b2381ec7d573d8c54a72488e7b72aab6978d67074930abe5c9de407f5"
+  }
+}

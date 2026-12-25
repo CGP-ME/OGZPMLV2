@@ -1,0 +1,1300 @@
+{
+  "baselineCommit": "7a2476ac15c12293a32b07de2d3ee6130b2d8bf0",
+  "candidateTree": "0e474f68c12873fd1435f06d9be90e8af1f00199",
+  "cases": 19,
+  "allowedComparisonDifferences": [
+    "brokerOrderId",
+    "decisionId",
+    "id",
+    "nonCandidateResults",
+    "nonCandidateStrategies",
+    "orderId",
+    "reasoning",
+    "reasons",
+    "tradeId",
+    "clientOrderId",
+    "fillId"
+  ],
+  "comparisonSections": [
+    "evaluations",
+    "reloaded",
+    "journals",
+    "pendingBefore",
+    "pendingReload",
+    "orders"
+  ],
+  "rows": [
+    {
+      "case": "BreakRetest-battle-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 4,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "BreakRetest",
+          "realName": "BreakRetest",
+          "name": "Strategy-G",
+          "confidence": 0.78,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "BreakRetest",
+            "configurationPath": "strategies.BreakRetest.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "BREAK_RETEST LONG: Broke 111, retested 3 bars, 3 defending wicks, engulfing, S/R tested 5x",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "BreakRetest-battle-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 4,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "BreakRetest",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 78,
+          "reason": "Base confidence 78.0% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "BreakRetest",
+          "realName": "BreakRetest",
+          "name": "Strategy-G",
+          "confidence": 78,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 78.0% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 78.0% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "CandlePattern-engulf-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-H",
+          "confidence": 0.75,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "CandlePattern",
+            "configurationPath": "strategies.CandlePattern.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "Pattern: bullish_engulfing (75%)",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "CandlePattern-engulf-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 75,
+          "reason": "Base confidence 75.0% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-H",
+          "confidence": 75,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 75.0% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 75.0% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "CandlePattern-flat-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "15m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": null,
+          "rejectedBy": null
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-H",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": null,
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "EMASMACrossover,CandlePattern-engulf-mixed-threshold",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "CandlePattern",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 75,
+          "reason": "Base confidence 75.0% below configured strategy minimum 79.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "CandlePattern",
+          "realName": "CandlePattern",
+          "name": "Strategy-H",
+          "confidence": 75,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 75.0% below configured strategy minimum 79.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 75.0% below configured strategy minimum 79.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        },
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 1,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "EMA/SMA Alignment buy (no fresh crosses)",
+          "signalBasis": "ma_alignment",
+          "crossoverCount": 0
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "EMASMACrossover-rise-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 1,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "EMA/SMA Alignment buy (no fresh crosses)",
+          "signalBasis": "ma_alignment",
+          "crossoverCount": 0
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "EMASMACrossover-rise-mirror-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "sell",
+          "confidence": 80,
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 80,
+          "direction": "sell",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "EMASMACrossover-rise-mirror",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "SELL",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 1,
+          "direction": "sell",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "EMASMACrossover",
+            "configurationPath": "strategies.EMASMACrossover.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "sell",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 111.86000000000001,
+                  "smaSlow": 114.26000000000002
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 111.86000000000001,
+                  "smaSlow": 114.26000000000002
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 111.86000000000001,
+                  "smaSlow": 114.26000000000002
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "EMA/SMA Alignment sell (no fresh crosses)",
+          "signalBasis": "ma_alignment",
+          "crossoverCount": 0
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "EMASMACrossover-rise-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "EMASMACrossover",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 80,
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "EMASMACrossover",
+          "realName": "EMASMACrossover",
+          "name": "Strategy-A",
+          "confidence": 80,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "LiquiditySweep-sweep-limit-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 3,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "LiquiditySweep",
+          "realName": "LiquiditySweep",
+          "name": "Strategy-B",
+          "confidence": 0.8800000000000001,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "LiquiditySweep",
+            "configurationPath": "strategies.LiquiditySweep.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797606900000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.02,
+                  "smaSlow": 125.62
+                },
+                "candleEndTime": 1797606000000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.02,
+                  "smaSlow": 125.62
+                },
+                "candleEndTime": 1797595200000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.02,
+                  "smaSlow": 125.62
+                },
+                "candleEndTime": 1797523200000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "Liquidity Sweep buy (institutional)",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": [
+        {
+          "path": "reloaded/0/brokerExecution/clientOrderId",
+          "before": "38530ccf-0210-4797-98b6-72db5c23e3b4",
+          "after": "a42cb520-b79d-4df6-a119-cdc410d2cf41"
+        },
+        {
+          "path": "reloaded/0/brokerExecution/fillId",
+          "before": "SIM_38530ccf-0210-4797-98b6-72db5c23e3b4:15:1914",
+          "after": "SIM_a42cb520-b79d-4df6-a119-cdc410d2cf41:15:1914"
+        },
+        {
+          "path": "journals/0/rows/0/brokerExecution/clientOrderId",
+          "before": "38530ccf-0210-4797-98b6-72db5c23e3b4",
+          "after": "a42cb520-b79d-4df6-a119-cdc410d2cf41"
+        },
+        {
+          "path": "journals/0/rows/0/brokerExecution/fillId",
+          "before": "SIM_38530ccf-0210-4797-98b6-72db5c23e3b4:15:1914",
+          "after": "SIM_a42cb520-b79d-4df6-a119-cdc410d2cf41:15:1914"
+        }
+      ]
+    },
+    {
+      "case": "LiquiditySweep-sweep-limit-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 3,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "LiquiditySweep",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 80,
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "LiquiditySweep",
+          "realName": "LiquiditySweep",
+          "name": "Strategy-B",
+          "confidence": 80,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 80.0% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "MADynamicSR-flat-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "15m",
+          "status": "no_signal",
+          "direction": null,
+          "confidence": null,
+          "reason": "trend_slope_flat",
+          "rejectedBy": null
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": null,
+          "direction": "hold",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": null,
+          "status": "no_signal",
+          "reason": "trend_slope_flat",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "MADynamicSR-ma-touch-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": 0.6459676062204314,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "MADynamicSR",
+            "configurationPath": "strategies.MADynamicSR.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "MA Touch LONG: rising 20 EMA ($127.44)",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "MADynamicSR-ma-touch-mirror-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "sell",
+          "confidence": 65.3256286011623,
+          "reason": "Base confidence 65.3% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": 65.3256286011623,
+          "direction": "sell",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 65.3% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 65.3% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "MADynamicSR-ma-touch-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "MADynamicSR",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 66.08364258009529,
+          "reason": "Base confidence 66.1% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "MADynamicSR",
+          "realName": "MADynamicSR",
+          "name": "Strategy-G",
+          "confidence": 66.08364258009529,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 66.1% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 66.1% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "SmartMoneySweep-sms-baseline",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "BUY",
+      "savedPositions": 1,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "SmartMoneySweep",
+          "realName": "SmartMoneySweep",
+          "name": "Strategy-C",
+          "confidence": 1,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": false,
+          "rejectedBy": null,
+          "rejectReason": null,
+          "entryConfirmation": {
+            "owner": "SmartMoneySweep",
+            "configurationPath": "strategies.SmartMoneySweep.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 0,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "confirmed",
+                "values": {
+                  "smaFast": 128.14,
+                  "smaSlow": 125.74
+                },
+                "candleEndTime": 1797609600000,
+                "reason": null
+              }
+            ],
+            "confirmedCount": 3,
+            "unavailableCount": 0,
+            "eligible": true,
+            "reason": "no_additional_confirmation_required",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "SMS BUY: 5/7 conditions, 0% progress | IVB\u2191, P-shape, Absorb\u2713, Init\u2713, PriorVA\u2713",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "SmartMoneySweep-sms-threshold-high",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [
+        {
+          "strategyName": "SmartMoneySweep",
+          "timeframe": "15m",
+          "status": "rejected",
+          "direction": "buy",
+          "confidence": 97.5,
+          "reason": "Base confidence 97.5% below configured strategy minimum 99.0%",
+          "rejectedBy": "strategy_confidence_threshold"
+        }
+      ],
+      "customerStack": [
+        {
+          "id": "SmartMoneySweep",
+          "realName": "SmartMoneySweep",
+          "name": "Strategy-C",
+          "confidence": 97.5,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_confidence_threshold",
+          "rejectReason": "Base confidence 97.5% below configured strategy minimum 99.0%",
+          "entryConfirmation": null,
+          "status": "rejected",
+          "reason": "Base confidence 97.5% below configured strategy minimum 99.0%",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    },
+    {
+      "case": "TimeSeriesMomentum-rise-confirm-required",
+      "beforeError": null,
+      "afterError": null,
+      "evaluationCount": 1,
+      "finalAction": "HOLD",
+      "savedPositions": 0,
+      "unexpectedDifferences": [],
+      "nonCandidateResults": [],
+      "customerStack": [
+        {
+          "id": "TimeSeriesMomentum",
+          "realName": "TimeSeriesMomentum",
+          "name": "Strategy-G",
+          "confidence": 0.85,
+          "direction": "buy",
+          "directionIntegrityRefusal": false,
+          "refusalCode": null,
+          "rejected": true,
+          "rejectedBy": "strategy_entry_confirmation",
+          "rejectReason": "required_confirmations_not_met",
+          "entryConfirmation": {
+            "owner": "TimeSeriesMomentum",
+            "configurationPath": "strategies.TimeSeriesMomentum.entryConfirmation",
+            "policy": {
+              "calibration": "provisional",
+              "timeframes": [
+                "1h",
+                "4h",
+                "1d"
+              ],
+              "check": "trend_alignment",
+              "minimumConfirmations": 3,
+              "scoreBonusPerConfirmation": 0,
+              "baseSizeMultiplier": 1,
+              "sizeBonusPerConfirmation": 0,
+              "rsiBuyMax": 40,
+              "rsiSellMin": 60
+            },
+            "entryTimeframe": "15m",
+            "direction": "buy",
+            "decisionCandleEndTime": 1797609600000,
+            "checks": [
+              {
+                "timeframe": "1h",
+                "check": "trend_alignment",
+                "status": "unavailable",
+                "values": null,
+                "candleEndTime": null,
+                "reason": "higher_frame_indicators_unavailable"
+              },
+              {
+                "timeframe": "4h",
+                "check": "trend_alignment",
+                "status": "unavailable",
+                "values": null,
+                "candleEndTime": null,
+                "reason": "higher_frame_indicators_unavailable"
+              },
+              {
+                "timeframe": "1d",
+                "check": "trend_alignment",
+                "status": "unavailable",
+                "values": null,
+                "candleEndTime": null,
+                "reason": "higher_frame_indicators_unavailable"
+              }
+            ],
+            "confirmedCount": 0,
+            "unavailableCount": 3,
+            "eligible": false,
+            "reason": "required_confirmations_not_met",
+            "scoreBonus": 0,
+            "sizingMultiplier": 1
+          },
+          "status": null,
+          "reason": "return(100)=10.28% momentum buy versus SMA200",
+          "signalBasis": null,
+          "crossoverCount": null
+        }
+      ],
+      "generatedExecutionIdsDiffer": []
+    }
+  ],
+  "limits": [
+    "Synthetic inputs and paper simulation under isolation; not live broker fills or actual public browser",
+    "Only evaluated paths established; null reason is explicit absence, not complete internal no-signal diagnosis"
+  ],
+  "allComparedTradingStateJournalFieldsPreserved": true
+}
