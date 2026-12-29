@@ -1,0 +1,30 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2026-12-29T23:12:02.730537+00:00",
+  "completedAt": "2026-12-29T23:12:04.878821+00:00",
+  "sourceCommit": "96dd90012d85e8cf98b0fa7afda23fb69e9c26b1",
+  "remoteCommit": "96dd90012d85e8cf98b0fa7afda23fb69e9c26b1",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "core/VolumeProfile.js": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b",
+    "foundation/ohlc-normalize.js": "3da607ed787f352343fc32e9ebe0906fb917b824787fbc2560055e58081439bd",
+    "core/CandleHelper.js": "5bbb77f621c8f8f97233aed6992cdde0d3707575f78c45fa8e731d2d82fd17af",
+    "run-empire-v2.js": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+    "brokers/AlpacaAdapter.js": "2e05e0ab66e4dc537c6254cc72aec5c4f81f4c1032433a80d73de78cdb7592b8",
+    "brokers/KrakenIBrokerAdapter.js": "9a07e70b1bfafeb8725e5b2d6bb4775e153aede08ff7d2b19128bd24f299ec43",
+    "kraken_adapter_simple.js": "d206683ac46eba47ff1ef6c62e0548271f15fe38103aa9c6d0f1a8d2b28a8c8c",
+    "core/CandleProcessor.js": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c"
+  },
+  "stateBeforeSha256": "999feb7fa644a3a299d702590509fad2955b7c18d1e2294b259cf01d9decc852",
+  "sourceManifestSha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+  "stdoutAndStderrSha256": "fe854aa9b022d2e21883ce73c9aaf083a5f8018d83666ccf959dbbd6d8047eb5",
+  "purpose": "Load reviewed measured-volume contract in the paper bot; verify natural candle volume at the actual customer chart with unchanged canonical settings",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

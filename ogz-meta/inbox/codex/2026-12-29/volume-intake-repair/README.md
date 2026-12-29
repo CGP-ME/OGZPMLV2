@@ -4,7 +4,7 @@ Trey's December 29 continuation authorizes the previously proposed existing affe
 
 Baseline: `011e544042d7d5538ab36351da41be6e0b6c23f5`, branch `codex/archive-legacy-env`. [SOURCE.json](SOURCE.json) identifies the eight production files and revised review tree `88295bd5bb43d03de50576c99db420b71c643390`. The December 26 profile-only candidate, rejected review, correction and accepted bounded review remain frozen in their original packets.
 
-Source status: the complete eight-file correction has passed the [independent follow-up](../volume-intake-review/follow-up/REPORT.md) on the exact reviewed tree and is delivered with this evidence. Actual paper activation and customer-after observation remain the next separate step. No unchanged requirement is waived by this packet.
+Delivered status: the complete eight-file correction passed the [independent follow-up](../volume-intake-review/follow-up/REPORT.md), was committed and pushed as `96dd90012d85e8cf98b0fa7afda23fb69e9c26b1`, and was loaded by the authorized paper-bot restart on December 29 at 23:12 UTC. [Actual runtime/customer receipts](runtime/README.md) preserve saved custody, source/configuration identity and natural candle-to-chart joins. Exact invalid/zero/profile-boost consequences remain isolated evidence; no natural boost occurred in the browser window. Startup separately exposed a TRAI provider HTTP 401, recorded without changing credentials or expanding this repair. No unchanged requirement is waived by this packet.
 
 ## What changed at the owners
 

@@ -1,0 +1,185 @@
+{
+  "scope": "Identity only. Raw account/state/log/browser evidence remains private on the VPS and is excluded from Git.",
+  "files": [
+    {
+      "name": "activation.log",
+      "bytes": 2865,
+      "sha256": "fe854aa9b022d2e21883ce73c9aaf083a5f8018d83666ccf959dbbd6d8047eb5"
+    },
+    {
+      "name": "after-closed-hashes.json",
+      "bytes": 185625,
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea"
+    },
+    {
+      "name": "after-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "86aeb2f7e34df3bce62edcfd3b4d2c73d46289a6ebf4a32c123b727bc2612a2f"
+    },
+    {
+      "name": "after-positions.json",
+      "bytes": 179129,
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27"
+    },
+    {
+      "name": "after-source.json",
+      "bytes": 73202,
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7"
+    },
+    {
+      "name": "before-closed-hashes.json",
+      "bytes": 185625,
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea"
+    },
+    {
+      "name": "before-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "65a7cac3961da620b90158ca92c2b45858cca920393728ea0f368e440ecdfa6a"
+    },
+    {
+      "name": "before-positions.json",
+      "bytes": 179087,
+      "sha256": "ff112aca6e3e0fa5a0dd63e34915248bb09c2ae413db2fb38ac7593e24fa7c7d"
+    },
+    {
+      "name": "before-source.json",
+      "bytes": 73202,
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7"
+    },
+    {
+      "name": "browser-after-raw.json",
+      "bytes": 1699,
+      "sha256": "e29e38be76f84ad172cd5b7df708892120ac415f265ba62f44d704486aa633d7"
+    },
+    {
+      "name": "browser-before-raw.json",
+      "bytes": 1705,
+      "sha256": "f30e56a99312232d41af63604055eeff563e709fedfe6cb9c13224e1b2646ef3"
+    },
+    {
+      "name": "browser-decision-raw.json",
+      "bytes": 49073,
+      "sha256": "95a3525c670973f08cbe329af661183297a2af0dc84f11bc18ae2911fe006aad"
+    },
+    {
+      "name": "chart-after.png",
+      "bytes": 53818,
+      "sha256": "6383bb4995b9b9650001aece4eac1042ef4eab03da82a59f87809feddfe2b6e2"
+    },
+    {
+      "name": "chart-before.png",
+      "bytes": 38874,
+      "sha256": "5d5b962794e4a42f6a7a4d342018d8f1063ac4d0fedcfa1ffc75022fdcd68508"
+    },
+    {
+      "name": "chart-decision.png",
+      "bytes": 30192,
+      "sha256": "00f78c20a1f1865ad0806735a6da1476e9a0187b8f3ea1ed99145da1e872b3ca"
+    },
+    {
+      "name": "final-closed-hashes.json",
+      "bytes": 185625,
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea"
+    },
+    {
+      "name": "final-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "d72badd91b23ae3ac05379d94f5b45ead2bba66b4d790de833ac02b571f72472"
+    },
+    {
+      "name": "final-positions.json",
+      "bytes": 179129,
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27"
+    },
+    {
+      "name": "final-source.json",
+      "bytes": 73202,
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7"
+    },
+    {
+      "name": "observed-closed-hashes.json",
+      "bytes": 185625,
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea"
+    },
+    {
+      "name": "observed-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "e5093d445d39f224201a8bbe7cd72cfb515977733d4cf6e01418f4dd3e2715f6"
+    },
+    {
+      "name": "observed-positions.json",
+      "bytes": 179129,
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27"
+    },
+    {
+      "name": "observed-source.json",
+      "bytes": 73202,
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7"
+    },
+    {
+      "name": "ogz-prime-v2-pm_err_log_path-window.log",
+      "bytes": 1554,
+      "sha256": "089212c581c34827f33cd2cf7bc19eb893631d88f44fd0d6db09d84e3de7ab21"
+    },
+    {
+      "name": "ogz-prime-v2-pm_out_log_path-window.log",
+      "bytes": 114247,
+      "sha256": "f99059e4f0777bd605d76db3b0da6d7ea3f93e6c79136f6579097281889e0119"
+    },
+    {
+      "name": "ogz-stripe-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ogz-stripe-pm_out_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ogz-supervisor-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ogz-supervisor-pm_out_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ogz-websocket-pm_err_log_path-window.log",
+      "bytes": 166,
+      "sha256": "414db32f0d31f9869c8a4564b04d8d17496f03f36c16cd74b7a32916a114293e"
+    },
+    {
+      "name": "ogz-websocket-pm_out_log_path-window.log",
+      "bytes": 10799,
+      "sha256": "e06e4e67f53f47466458465651e39b2a570f078b502768413afa1a82fa4a5c11"
+    },
+    {
+      "name": "preflight-closed-hashes.json",
+      "bytes": 185625,
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea"
+    },
+    {
+      "name": "preflight-log-offsets.json",
+      "bytes": 1231,
+      "sha256": "5cac87758f9f3aaecde7ae80cb5a8ec3d21b6efaba90f750e8cb3a59074b2627"
+    },
+    {
+      "name": "preflight-positions.json",
+      "bytes": 179087,
+      "sha256": "ff112aca6e3e0fa5a0dd63e34915248bb09c2ae413db2fb38ac7593e24fa7c7d"
+    },
+    {
+      "name": "preflight-source.json",
+      "bytes": 73202,
+      "sha256": "d70544f3c4223041c218a11b5ff95302bad3f16bb193b480e80ea8d7f99e655f"
+    },
+    {
+      "name": "runtime-config-proof.json",
+      "bytes": 116068,
+      "sha256": "8fdbb47f48a5d10ff68c267afd4d383c1298ddc302d13e1d8fc3eff3e3fb23ce"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "command": "python3 ogz-meta/inbox/codex/2026-12-29/volume-intake-review/runtime-follow-up/verify-retained.py",
+  "exitCode": 1,
+  "methodSha256": "1d68ba73fe141f7dffae6d7d9516046331ed7e0a5ebd7c95a86e9e92574d993b",
+  "exception": "FileNotFoundError: /opt/ogzprime/OGZPMLV2/ogz-meta/CHANGELOG.md",
+  "location": "verify-retained.py:172 -> body():20",
+  "classification": "Reviewer static comparison helper located the nested ogz-meta AGENTS instead of the repository root. No production/runtime operation; no result file written. Corrected root locator to require the existing runner path."
+}

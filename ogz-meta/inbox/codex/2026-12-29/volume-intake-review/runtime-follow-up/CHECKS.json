@@ -1,0 +1,537 @@
+{
+  "reviewedAt": "2026-12-29T23:20:40.594648+00:00",
+  "operation": "Static retained-artifact comparison only; scripts were read, never invoked.",
+  "checks": {
+    "source": {
+      "commit": "96dd90012d85e8cf98b0fa7afda23fb69e9c26b1",
+      "remoteCommitAtActivationMatches": true,
+      "allCaptureCommitsMatch": true,
+      "reviewedCandidateTree": "88295bd5bb43d03de50576c99db420b71c643390",
+      "eightActivationHashesMatchReviewedSource": true,
+      "capturedManifestCount": 679,
+      "allCapturedManifestsEqual": true,
+      "eightReviewedHashesMatchEveryManifest": true,
+      "manifestFilesMatchRecordedHashes": true,
+      "publicManifestEqualsBefore": true,
+      "scope": "Retained on-disk inventories; not a claim that all 679 files were loaded into process memory."
+    },
+    "activation": {
+      "commandExitCode": 0,
+      "activationLogHashMatches": true,
+      "startedAt": "2026-12-29T23:12:02.730537+00:00",
+      "completedAt": "2026-12-29T23:12:04.878821+00:00",
+      "capturesAt": {
+        "before": "2026-12-29T23:11:52.268036+00:00",
+        "after": "2026-12-29T23:12:17.141397+00:00",
+        "observed": "2026-12-29T23:12:59.511358+00:00",
+        "final": "2026-12-29T23:15:22.683554+00:00"
+      },
+      "sameFourNamedProcesses": true,
+      "onlyBotPidChanged": true,
+      "onlyBotRestartIncrementedOnce": true,
+      "afterThroughFinalProcessIdentityStable": true,
+      "allCapturedOnline": true,
+      "configuredEnvironmentAssertionsPresent": true,
+      "configFileHashesEqual": true,
+      "credentialFileHashesEqual": true,
+      "wholeStateHashChangedAtRestart": true,
+      "wholeTransitionHashChangedAtRestart": true,
+      "stateAndTransitionHashesStableAfterThroughFinal": true,
+      "scope": "Configured keys and named override absence are capture-method assertions. Full process environments are not retained."
+    },
+    "custody": {
+      "positionCounts": {
+        "before": 1,
+        "after": 1,
+        "observed": 1,
+        "final": 1
+      },
+      "identicalPositionKeys": true,
+      "checkedEntryFields": [
+        "symbol",
+        "direction",
+        "executionMode",
+        "brokerId",
+        "accountId",
+        "assetClass",
+        "timeframe",
+        "entryPrice",
+        "entryTime",
+        "entryOrderQuantity",
+        "entryOrderQuantityUnit",
+        "entryStrategy",
+        "entryInstructions",
+        "exitContract",
+        "frozenExitPolicy",
+        "scopeKey"
+      ],
+      "comparisons": [
+        {
+          "label": "after",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        },
+        {
+          "label": "observed",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        },
+        {
+          "label": "final",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        }
+      ],
+      "closedMapCounts": {
+        "before": 2394,
+        "after": 2394,
+        "observed": 2394,
+        "final": 2394
+      },
+      "closedCountsMatchCapture": true,
+      "closedMapsIdentical": true,
+      "scope": "Private position objects compared directly. Prior closed-record identity/hash maps compared directly; raw complete closed-trade objects were not retained here."
+    },
+    "runtimeConfigProjection": {
+      "rawHashMatches": true,
+      "eventTimestampFingerprintMatch": true,
+      "modeProjectionMatches": true,
+      "paperMode": true,
+      "emittedBetweenActivationAndAfterCapture": true
+    },
+    "browser": {
+      "before": {
+        "completed": true,
+        "startedAt": "2026-12-29T22:55:30.914Z",
+        "finishedAt": "2026-12-29T22:55:46.413Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 3,
+        "distinctCandleTimestampCount": 1,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 0,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      },
+      "after": {
+        "completed": true,
+        "startedAt": "2026-12-29T23:12:22.661Z",
+        "finishedAt": "2026-12-29T23:12:28.757Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 3,
+        "distinctCandleTimestampCount": 1,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 0,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      },
+      "decision": {
+        "completed": true,
+        "startedAt": "2026-12-29T23:13:31.785Z",
+        "finishedAt": "2026-12-29T23:14:05.903Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 30,
+        "distinctCandleTimestampCount": 2,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 2,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      }
+    },
+    "naturalDecision": {
+      "rawArtifactHashMatches": true,
+      "projectedFrames": [
+        {
+          "rawObservationIndex": 0,
+          "typeOwnerTimeMatch": true,
+          "directionConfidenceReasonsAndSignalCountMatch": true,
+          "direction": "hold",
+          "signalCount": 0
+        }
+      ],
+      "volumeProfileBoostMarkerAbsentInRetainedDecisionFrames": true,
+      "scope": "Natural HOLD/explanation evidence; no natural volume-profile boost or isolated-to-live malformed-volume recovery proof."
+    },
+    "retainedLogs": [
+      {
+        "process": "ogz-supervisor",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-supervisor",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-websocket",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-websocket",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 2,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": true,
+        "invalidApiKeyCodePresent": true,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-stripe",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-stripe",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-prime-v2",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 1,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": true,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": true
+      },
+      {
+        "process": "ogz-prime-v2",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 13,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": true,
+        "invalidApiKeyCodePresent": true,
+        "volumeTextPresent": false
+      }
+    ]
+  },
+  "inputManifest": {
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-before.json": {
+      "sha256": "fb42e4039f3c69d3fe122dbdee50ebda8b34ade440d12711dc68c9c7c95df6cb",
+      "bytes": 2034
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-after.json": {
+      "sha256": "622eb260929c55b3ab22cdfdc1f7e3969d4dbf5c0bbe251d37c2f413b0724e40",
+      "bytes": 2034
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-observed.json": {
+      "sha256": "116708522ed3379ce3272c3d221dfbab858a22913e0702650e62e3d08559b904",
+      "bytes": 2034
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-final.json": {
+      "sha256": "9f4f163920af2e057c705227a3b77dfc5501752e01c757fc619d08a46c3308a0",
+      "bytes": 2034
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/before-source.json": {
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+      "bytes": 73202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/after-source.json": {
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+      "bytes": 73202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/observed-source.json": {
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+      "bytes": 73202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/final-source.json": {
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+      "bytes": 73202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/before-positions.json": {
+      "sha256": "ff112aca6e3e0fa5a0dd63e34915248bb09c2ae413db2fb38ac7593e24fa7c7d",
+      "bytes": 179087
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/after-positions.json": {
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27",
+      "bytes": 179129
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/observed-positions.json": {
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27",
+      "bytes": 179129
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/final-positions.json": {
+      "sha256": "fea8381ea179ae67636d35c58d7cde782f5acae3452cf07214028a764178cb27",
+      "bytes": 179129
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/before-closed-hashes.json": {
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea",
+      "bytes": 185625
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/after-closed-hashes.json": {
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea",
+      "bytes": 185625
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/observed-closed-hashes.json": {
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea",
+      "bytes": 185625
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/final-closed-hashes.json": {
+      "sha256": "ed071d41aa63c55512e013a2910f9e4490576af217b15eff697aeed3b9a922ea",
+      "bytes": 185625
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/activation.json": {
+      "sha256": "cc059036678ad92c6edf1a593af86d2de48fb3429c6cca96c9e2cae1852fd758",
+      "bytes": 1738
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-verification.json": {
+      "sha256": "374b4699abf53c0a200617fe945e3887139833bfd951ced72f993ebb66849b67",
+      "bytes": 2391
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/follow-up/source-identity.json": {
+      "sha256": "65b2a61645c4df2243f979776f76daab420296a17ba1cde6f5e1ffa41beb9dee",
+      "bytes": 2227
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/source-manifest.json": {
+      "sha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7",
+      "bytes": 73202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/activation.log": {
+      "sha256": "fe854aa9b022d2e21883ce73c9aaf083a5f8018d83666ccf959dbbd6d8047eb5",
+      "bytes": 2865
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/runtime-config-proof.json": {
+      "sha256": "8fdbb47f48a5d10ff68c267afd4d383c1298ddc302d13e1d8fc3eff3e3fb23ce",
+      "bytes": 116068
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/config-proof-projection.json": {
+      "sha256": "74c270b0ab3ffb154fcc3d1846291b5a6291f541ada783dfac8f16b07f7e57d6",
+      "bytes": 814
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/browser-before.json": {
+      "sha256": "a2df5fcb456e27d6705b6120844259aaae13960cfb3dd830964189fde024cbb9",
+      "bytes": 2891
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/browser-before-raw.json": {
+      "sha256": "f30e56a99312232d41af63604055eeff563e709fedfe6cb9c13224e1b2646ef3",
+      "bytes": 1705
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/chart-before.png": {
+      "sha256": "5d5b962794e4a42f6a7a4d342018d8f1063ac4d0fedcfa1ffc75022fdcd68508",
+      "bytes": 38874
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/browser-after.json": {
+      "sha256": "83c564a113e6b7862248d770dbcac441fa10520940e5fa554d85e719891f4e35",
+      "bytes": 2884
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/browser-after-raw.json": {
+      "sha256": "e29e38be76f84ad172cd5b7df708892120ac415f265ba62f44d704486aa633d7",
+      "bytes": 1699
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/chart-after.png": {
+      "sha256": "6383bb4995b9b9650001aece4eac1042ef4eab03da82a59f87809feddfe2b6e2",
+      "bytes": 53818
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/browser-decision.json": {
+      "sha256": "4bb82bd19c84458bb7a601b0e21ebef47d00620abef070340e0f14f4579c871c",
+      "bytes": 18202
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/browser-decision-raw.json": {
+      "sha256": "95a3525c670973f08cbe329af661183297a2af0dc84f11bc18ae2911fe006aad",
+      "bytes": 49073
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/chart-decision.png": {
+      "sha256": "00f78c20a1f1865ad0806735a6da1476e9a0187b8f3ea1ed99145da1e872b3ca",
+      "bytes": 30192
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/natural-decision-projection.json": {
+      "sha256": "109f931849b085d169b4d4f8819672c4a3f0de0aca16190c7b2aac0fc4b46616",
+      "bytes": 1051
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/log-window.json": {
+      "sha256": "632b3a945229fbe3a68a083610dabf16fa2265680210438f2bf1c5359876105d",
+      "bytes": 6426
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-supervisor-pm_out_log_path-window.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-supervisor-pm_err_log_path-window.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-websocket-pm_out_log_path-window.log": {
+      "sha256": "e06e4e67f53f47466458465651e39b2a570f078b502768413afa1a82fa4a5c11",
+      "bytes": 10799
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-websocket-pm_err_log_path-window.log": {
+      "sha256": "414db32f0d31f9869c8a4564b04d8d17496f03f36c16cd74b7a32916a114293e",
+      "bytes": 166
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-stripe-pm_out_log_path-window.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-stripe-pm_err_log_path-window.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-prime-v2-pm_out_log_path-window.log": {
+      "sha256": "f99059e4f0777bd605d76db3b0da6d7ea3f93e6c79136f6579097281889e0119",
+      "bytes": 114247
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/private/ogz-prime-v2-pm_err_log_path-window.log": {
+      "sha256": "089212c581c34827f33cd2cf7bc19eb893631d88f44fd0d6db09d84e3de7ab21",
+      "bytes": 1554
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/activate.py": {
+      "sha256": "1b417e57ec957c3d460afacaf2f43f3c32e62139e1172dec878215d4bcafb441",
+      "bytes": 4010
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/browser-decision-volume.cjs": {
+      "sha256": "1d86a966a86307e2567389d4d8c13134ead71272188ffe6fc1ed46682e539baa",
+      "bytes": 6299
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/browser-volume-attempt-1.cjs": {
+      "sha256": "458468a2f1aee3694771d7b78b958621c8081e6aa719f4867de471dc85007ff0",
+      "bytes": 5770
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/browser-volume.cjs": {
+      "sha256": "83125badf9d793b9e386bd28ad753bbbaf76e7db3fa8d8745cc4742d7015b42a",
+      "bytes": 6176
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/capture-log-window.py": {
+      "sha256": "609d52b16fbe7a9678768f407d9825ca10c31741e14accf5ec484b2656344c3d",
+      "bytes": 4105
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/capture-runtime.py": {
+      "sha256": "5b1133feabd6415daa5f1bc7409fb957ba940835780395dbea1de6c172f1a137",
+      "bytes": 5421
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/verify-followup.py": {
+      "sha256": "c7be127d52162de918a9d5dd3bdaf2e62942f2f27708fb99cdcc655427b5b270",
+      "bytes": 5500
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/verify-runtime.py": {
+      "sha256": "fdf15b4e4e45f68e182c998853bc43bcbfdbb9885f90abc7dba4d9d113306cab",
+      "bytes": 5087
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/browser-setup-attempts.json": {
+      "sha256": "9805d0e86ad333fb0b549e85c5cdb8090c2fed0ca234ba58b5267b3488f2f4be",
+      "bytes": 644
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/browser-before-attempt-1.json": {
+      "sha256": "faf1f0681fa2a5b21a206c1fdd488cbfb2e5887c0929ef4fdcc4cffea0173dab",
+      "bytes": 822
+    },
+    "CHANGELOG.md": {
+      "sha256": "f9b2bd2567e2fff4bb4f1dfae42473aab30f2a99090d15a6909f2fec41e4e7e2",
+      "bytes": 2771674
+    },
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md": {
+      "sha256": "2585ffc1afbe1b350bb91029a8397b10a99010556f58020e21dbb4ff5d365cbc",
+      "bytes": 31775
+    },
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/README.md": {
+      "sha256": "5e41c969a6e9e2d5306c9180908ad7072629e8772a2e543eb03785a7ba40de3b",
+      "bytes": 8222
+    }
+  },
+  "limits": "No new runtime, browser, provider, Git or trading-module operation; no private contents copied. Hashes establish retained-byte agreement, not independent acquisition of the original observations."
+}

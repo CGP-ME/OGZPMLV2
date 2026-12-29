@@ -1,0 +1,23 @@
+{
+  "rawArtifactSha256": "95a3525c670973f08cbe329af661183297a2af0dc84f11bc18ae2911fe006aad",
+  "frames": [
+    {
+      "type": "signal_analysis",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798586045180,
+      "direction": "hold",
+      "confidence": 0,
+      "reasons": [
+        "No candidates eligible for selection after entry filters",
+        "Rejected before selection: TimeSeriesMomentum 1m buy by exit_contract_confidence_gate: confidence 51.3% below exit contract min 60.0%",
+        "Rejected before selection: EMASMACrossover 1m buy by atr_pre_entry_filter: ATR 0.055% below 0.4%",
+        "No candidate: MADynamicSR 1m: trend_slope_flat"
+      ],
+      "signalCount": 0,
+      "rawObservationIndex": 0
+    }
+  ],
+  "volumeProfileBoostObserved": false,
+  "limits": "Natural current decision/explanation activity after activation; this market window did not supply a volume_profile_boost contributor. Isolated actual-consumer comparisons prove the corrected zero/invalid/positive and bin behavior separately."
+}

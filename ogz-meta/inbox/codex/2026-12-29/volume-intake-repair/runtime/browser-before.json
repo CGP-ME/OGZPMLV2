@@ -1,0 +1,96 @@
+{
+  "phase": "before",
+  "startedAt": "2026-12-29T22:55:30.914Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+    "public/js/panels/chart-panel.js": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6"
+  },
+  "browserVersion": "156.0.8078.4",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "view": {
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "method": "ordinary customer selectors"
+  },
+  "prices": [
+    {
+      "observedAt": "2026-12-29T22:55:38.620Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798584900000,
+      "measuredVolume": 0.12281421,
+      "storedVolume": 0.12281421,
+      "renderedVolume": 0.12281421,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48047.9,
+        "high": 48048.3,
+        "low": 48039.9,
+        "close": 48040.2,
+        "volume": 0.12281421,
+        "timestamp": 1798584900000,
+        "etime": 1798584960000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T22:55:41.764Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798584900000,
+      "measuredVolume": 0.12333921,
+      "storedVolume": 0.12333921,
+      "renderedVolume": 0.12333921,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48047.9,
+        "high": 48048.3,
+        "low": 48039.9,
+        "close": 48041.5,
+        "volume": 0.12333921,
+        "timestamp": 1798584900000,
+        "etime": 1798584960000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T22:55:45.560Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798584900000,
+      "measuredVolume": 0.12466863,
+      "storedVolume": 0.12466863,
+      "renderedVolume": 0.12466863,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48047.9,
+        "high": 48049.6,
+        "low": 48039.9,
+        "close": 48049.6,
+        "volume": 0.12466863,
+        "timestamp": 1798584900000,
+        "etime": 1798584960000
+      },
+      "matches": true
+    }
+  ],
+  "naturalDecisionFrames": 0,
+  "decisionFrameHashes": [],
+  "rawSha256": "f30e56a99312232d41af63604055eeff563e709fedfe6cb9c13224e1b2646ef3",
+  "oscillatorPanes": [
+    "volume"
+  ],
+  "screenshotSha256": "5d5b962794e4a42f6a7a4d342018d8f1063ac4d0fedcfa1ffc75022fdcd68508",
+  "configurationAndCredentialsPreserved": true,
+  "completed": true,
+  "finishedAt": "2026-12-29T22:55:46.413Z",
+  "limits": "Natural paper candle volume joined to the actual chart store and histogram series. No synthetic missing/zero fault, forced strategy, live broker fill or dedicated volume-profile panel."
+}

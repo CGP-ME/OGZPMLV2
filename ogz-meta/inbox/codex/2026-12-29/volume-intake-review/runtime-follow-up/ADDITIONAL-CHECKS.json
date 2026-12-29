@@ -1,0 +1,32 @@
+{
+  "operation": "Stored-artifact comparison only; no private contents copied",
+  "privateManifestMemberCount": 36,
+  "allPrivateManifestMembersMatch": true,
+  "startupLogHashesMatch": true,
+  "providerAndModelPresentInRetainedBotOutput": true,
+  "http401InvalidKeyPresentInRetainedBotError": true,
+  "http401PresentInRetainedRelayError": true,
+  "finalSummaryCountsAndCommitMatchIndependentComparisons": true,
+  "inputs": {
+    "README.md": {
+      "sha256": "0fec59d419baa119c149b5fe1b42e0ff49a6eb11909d911a905f7151b53fd462",
+      "bytes": 7261
+    },
+    "startup-observations.json": {
+      "sha256": "fcef920531a292558d5e7445cef8101834624558b630ba60192bac131512f314",
+      "bytes": 1247
+    },
+    "runtime-final-verification.json": {
+      "sha256": "71f027ce08c122b24995cd728255ceb6c7bc155e5ccf23557b4912008d7ed4ba",
+      "bytes": 708
+    },
+    "private-evidence-manifest.json": {
+      "sha256": "0047bba3797ca96e06c3dcb46cbe9ffde6575075b6f67ef07e596f11a0ac7cb6",
+      "bytes": 5941
+    },
+    "fixtures/verify-followup.py": {
+      "sha256": "84a3631ded555dc5256dd3eb7260522476e90219310e095b05e14fc409cf7195",
+      "bytes": 5566
+    }
+  }
+}

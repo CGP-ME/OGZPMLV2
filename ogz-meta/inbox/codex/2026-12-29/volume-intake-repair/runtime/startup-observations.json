@@ -1,0 +1,14 @@
+{
+  "provider": "Mercury (Inception Labs)",
+  "model": "mercury-3",
+  "observedFailure": "TRAI LLM initialization received HTTP 401 invalid_api_key; relay TRAI source refresh also received HTTP 401.",
+  "rawLogHashes": {
+    "ogz-prime-v2-pm_out_log_path-window.log": "f99059e4f0777bd605d76db3b0da6d7ea3f93e6c79136f6579097281889e0119",
+    "ogz-prime-v2-pm_err_log_path-window.log": "089212c581c34827f33cd2cf7bc19eb893631d88f44fd0d6db09d84e3de7ab21",
+    "ogz-websocket-pm_err_log_path-window.log": "414db32f0d31f9869c8a4564b04d8d17496f03f36c16cd74b7a32916a114293e"
+  },
+  "credentialFilePreserved": true,
+  "separateDisposition": "Unresolved provider authentication issue surfaced during authorized startup; no credential or TRAI change included in the volume repair.",
+  "otherObservation": "A StateManager dashboard WebSocket closed notice appears in the captured activation interval. Later public-browser candle/decision reception is observed; the undated line does not establish its exact trigger or recovery of that particular StateManager connection.",
+  "limits": "Bounded startup capture only; repeated initialization messages are not counted as independent provider requests. No claim of an error-free startup or whole-system health."
+}

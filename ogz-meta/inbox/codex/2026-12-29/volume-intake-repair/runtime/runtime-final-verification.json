@@ -1,0 +1,16 @@
+{
+  "sourceCommit": "96dd90012d85e8cf98b0fa7afda23fb69e9c26b1",
+  "finalObservedAt": "2026-12-29T23:15:22.683554+00:00",
+  "sameProcessesAndRestartCountsSinceActivation": true,
+  "canonicalConfigAndCredentialFilesPreserved": true,
+  "sourceFilesMatched": 679,
+  "savedPositionsPreserved": 1,
+  "comparedEntryFieldsPerPosition": 16,
+  "entrySizingAndRemainingQuantityPreserved": true,
+  "priorCompletedRecordsPreserved": 2394,
+  "completedRecordsAtFinalCapture": 2394,
+  "additionalNaturalChartUpdateJoins": 30,
+  "naturalDecisionFrames": 2,
+  "naturalVolumeProfileBoostObserved": false,
+  "scope": "Stored-capture reconciliation, not another restart, browser session, trade or whole-state identity claim."
+}

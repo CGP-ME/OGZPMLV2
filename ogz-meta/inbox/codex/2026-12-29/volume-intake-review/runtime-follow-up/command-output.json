@@ -1,0 +1,313 @@
+{
+  "checks": {
+    "source": {
+      "commit": "96dd90012d85e8cf98b0fa7afda23fb69e9c26b1",
+      "remoteCommitAtActivationMatches": true,
+      "allCaptureCommitsMatch": true,
+      "reviewedCandidateTree": "88295bd5bb43d03de50576c99db420b71c643390",
+      "eightActivationHashesMatchReviewedSource": true,
+      "capturedManifestCount": 679,
+      "allCapturedManifestsEqual": true,
+      "eightReviewedHashesMatchEveryManifest": true,
+      "manifestFilesMatchRecordedHashes": true,
+      "publicManifestEqualsBefore": true,
+      "scope": "Retained on-disk inventories; not a claim that all 679 files were loaded into process memory."
+    },
+    "activation": {
+      "commandExitCode": 0,
+      "activationLogHashMatches": true,
+      "startedAt": "2026-12-29T23:12:02.730537+00:00",
+      "completedAt": "2026-12-29T23:12:04.878821+00:00",
+      "capturesAt": {
+        "before": "2026-12-29T23:11:52.268036+00:00",
+        "after": "2026-12-29T23:12:17.141397+00:00",
+        "observed": "2026-12-29T23:12:59.511358+00:00",
+        "final": "2026-12-29T23:15:22.683554+00:00"
+      },
+      "sameFourNamedProcesses": true,
+      "onlyBotPidChanged": true,
+      "onlyBotRestartIncrementedOnce": true,
+      "afterThroughFinalProcessIdentityStable": true,
+      "allCapturedOnline": true,
+      "configuredEnvironmentAssertionsPresent": true,
+      "configFileHashesEqual": true,
+      "credentialFileHashesEqual": true,
+      "wholeStateHashChangedAtRestart": true,
+      "wholeTransitionHashChangedAtRestart": true,
+      "stateAndTransitionHashesStableAfterThroughFinal": true,
+      "scope": "Configured keys and named override absence are capture-method assertions. Full process environments are not retained."
+    },
+    "custody": {
+      "positionCounts": {
+        "before": 1,
+        "after": 1,
+        "observed": 1,
+        "final": 1
+      },
+      "identicalPositionKeys": true,
+      "checkedEntryFields": [
+        "symbol",
+        "direction",
+        "executionMode",
+        "brokerId",
+        "accountId",
+        "assetClass",
+        "timeframe",
+        "entryPrice",
+        "entryTime",
+        "entryOrderQuantity",
+        "entryOrderQuantityUnit",
+        "entryStrategy",
+        "entryInstructions",
+        "exitContract",
+        "frozenExitPolicy",
+        "scopeKey"
+      ],
+      "comparisons": [
+        {
+          "label": "after",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        },
+        {
+          "label": "observed",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        },
+        {
+          "label": "final",
+          "sixteenEntryFieldsPresentAndEqual": true,
+          "remainingQuantityEqual": true,
+          "entrySizingEqual": true,
+          "changedTopLevelFieldNames": [
+            "lowestPrice",
+            "maxAdverseExcursionPercent",
+            "maxFavorableExcursionPercent",
+            "maxProfitPercent"
+          ]
+        }
+      ],
+      "closedMapCounts": {
+        "before": 2394,
+        "after": 2394,
+        "observed": 2394,
+        "final": 2394
+      },
+      "closedCountsMatchCapture": true,
+      "closedMapsIdentical": true,
+      "scope": "Private position objects compared directly. Prior closed-record identity/hash maps compared directly; raw complete closed-trade objects were not retained here."
+    },
+    "runtimeConfigProjection": {
+      "rawHashMatches": true,
+      "eventTimestampFingerprintMatch": true,
+      "modeProjectionMatches": true,
+      "paperMode": true,
+      "emittedBetweenActivationAndAfterCapture": true
+    },
+    "browser": {
+      "before": {
+        "completed": true,
+        "startedAt": "2026-12-29T22:55:30.914Z",
+        "finishedAt": "2026-12-29T22:55:46.413Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 3,
+        "distinctCandleTimestampCount": 1,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 0,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      },
+      "after": {
+        "completed": true,
+        "startedAt": "2026-12-29T23:12:22.661Z",
+        "finishedAt": "2026-12-29T23:12:28.757Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 3,
+        "distinctCandleTimestampCount": 1,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 0,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      },
+      "decision": {
+        "completed": true,
+        "startedAt": "2026-12-29T23:13:31.785Z",
+        "finishedAt": "2026-12-29T23:14:05.903Z",
+        "pageErrors": [],
+        "http200NoStore": true,
+        "rawArtifactHashMatches": true,
+        "rawPricesEqualPublic": true,
+        "naturalFrameCount": 30,
+        "distinctCandleTimestampCount": 2,
+        "allVolumeJoinsEqual": true,
+        "allObservedVolumesStrictlyPositive": true,
+        "selectedSymbolTimeframeMatch": true,
+        "twoServedSourcesMatchCapturedInventory": true,
+        "screenshotHashMatches": true,
+        "naturalDecisionCount": 2,
+        "naturalDecisionCountMatches": true,
+        "noOverrideOrSaveAsserted": true,
+        "configCredentialPreservationAssertion": true
+      }
+    },
+    "naturalDecision": {
+      "rawArtifactHashMatches": true,
+      "projectedFrames": [
+        {
+          "rawObservationIndex": 0,
+          "typeOwnerTimeMatch": true,
+          "directionConfidenceReasonsAndSignalCountMatch": true,
+          "direction": "hold",
+          "signalCount": 0
+        }
+      ],
+      "volumeProfileBoostMarkerAbsentInRetainedDecisionFrames": true,
+      "scope": "Natural HOLD/explanation evidence; no natural volume-profile boost or isolated-to-live malformed-volume recovery proof."
+    },
+    "retainedLogs": [
+      {
+        "process": "ogz-supervisor",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-supervisor",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-websocket",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-websocket",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 2,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": true,
+        "invalidApiKeyCodePresent": true,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-stripe",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-stripe",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 0,
+        "http401Present": false,
+        "traiOrLlmPresent": false,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": false
+      },
+      {
+        "process": "ogz-prime-v2",
+        "stream": "pm_out_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 1,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": true,
+        "authenticationErrorTypePresent": false,
+        "invalidApiKeyCodePresent": false,
+        "volumeTextPresent": true
+      },
+      {
+        "process": "ogz-prime-v2",
+        "stream": "pm_err_log_path",
+        "retainedBytesAndHashMatch": true,
+        "markerCountsMatch": true,
+        "originalOffsetContinuousAsserted": true,
+        "errorMarkerCount": 13,
+        "http401Present": true,
+        "traiOrLlmPresent": true,
+        "inceptionMentioned": false,
+        "authenticationErrorTypePresent": true,
+        "invalidApiKeyCodePresent": true,
+        "volumeTextPresent": false
+      }
+    ]
+  },
+  "inputCount": 55
+}

@@ -1,0 +1,13 @@
+{
+  "attempts": [
+    {
+      "command": "node fixtures/browser-volume.cjs before",
+      "result": "Chromium launch failed: libatk-1.0.so.0 unavailable in default library path; no page opened"
+    },
+    {
+      "command": "LD_LIBRARY_PATH=/home/linuxuser/.cache/ogz-browser-libs/usr/lib/x86_64-linux-gnu node fixtures/browser-volume.cjs before",
+      "result": "Same launch failure: cached library path omitted extracted directory"
+    }
+  ],
+  "correction": "Use the existing documented /home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu directory for this process only. No package or service environment change."
+}

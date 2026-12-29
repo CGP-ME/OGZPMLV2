@@ -1,0 +1,42 @@
+{
+  "scope": "Final documentation identity after all five reported wording corrections; no new behavior checks",
+  "result": "No further correction required for scoped activation, selected custody, chart joins, remaining limits and unresolved authentication claims",
+  "files": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/README.md",
+      "sha256": "20f5f3a9377e0293ec803b2053c3457b78d2c4d3f4ed03bb636f2192fceb3732",
+      "bytes": 7393,
+      "readCoverage": "full, 45 lines"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/startup-observations.json",
+      "sha256": "fcef920531a292558d5e7445cef8101834624558b630ba60192bac131512f314",
+      "bytes": 1247,
+      "readCoverage": "full, 14 lines"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/runtime-final-verification.json",
+      "sha256": "71f027ce08c122b24995cd728255ceb6c7bc155e5ccf23557b4912008d7ed4ba",
+      "bytes": 708,
+      "readCoverage": "full, 16 lines"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/runtime/fixtures/verify-followup.py",
+      "sha256": "84a3631ded555dc5256dd3eb7260522476e90219310e095b05e14fc409cf7195",
+      "bytes": 5566,
+      "readCoverage": "full, 83 lines"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e3da5ae38acac93283bd87c970b09a81d8ba3a16aaa36089da3448b23692527e",
+      "bytes": 2771847,
+      "readCoverage": "new activation entry lines 1-8; preceding source entry read before update"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md",
+      "sha256": "2585ffc1afbe1b350bb91029a8397b10a99010556f58020e21dbb4ff5d365cbc",
+      "bytes": 31775,
+      "readCoverage": "current continuation and closeout lines 78-100"
+    }
+  ]
+}

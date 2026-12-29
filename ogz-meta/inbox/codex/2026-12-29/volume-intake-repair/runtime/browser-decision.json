@@ -1,0 +1,673 @@
+{
+  "phase": "decision",
+  "waitsForNaturalDecision": true,
+  "startedAt": "2026-12-29T23:13:31.785Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+    "public/js/panels/chart-panel.js": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6"
+  },
+  "browserVersion": "156.0.8078.4",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "view": {
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "method": "ordinary customer selectors"
+  },
+  "prices": [
+    {
+      "observedAt": "2026-12-29T23:13:37.004Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 0.88271935,
+      "storedVolume": 0.88271935,
+      "renderedVolume": 0.88271935,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48108,
+        "low": 48093.7,
+        "close": 48108,
+        "volume": 0.88271935,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:42.476Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.11183094,
+      "storedVolume": 1.11183094,
+      "renderedVolume": 1.11183094,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48108,
+        "low": 48093.7,
+        "close": 48108,
+        "volume": 1.11183094,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:42.601Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.11235594,
+      "storedVolume": 1.11235594,
+      "renderedVolume": 1.11235594,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48108,
+        "low": 48093.7,
+        "close": 48108,
+        "volume": 1.11235594,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:43.986Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.12189953,
+      "storedVolume": 1.12189953,
+      "renderedVolume": 1.12189953,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.12189953,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.086Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.13144312,
+      "storedVolume": 1.13144312,
+      "renderedVolume": 1.13144312,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.13144312,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.211Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.76393458,
+      "storedVolume": 1.76393458,
+      "renderedVolume": 1.76393458,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.76393458,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.336Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.80693396,
+      "storedVolume": 1.80693396,
+      "renderedVolume": 1.80693396,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.80693396,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.451Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.81647755,
+      "storedVolume": 1.81647755,
+      "renderedVolume": 1.81647755,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.81647755,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.535Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.86785023,
+      "storedVolume": 1.86785023,
+      "renderedVolume": 1.86785023,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.1,
+        "low": 48093.7,
+        "close": 48109.1,
+        "volume": 1.86785023,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.652Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.86791023,
+      "storedVolume": 1.86791023,
+      "renderedVolume": 1.86791023,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48109.7,
+        "low": 48093.7,
+        "close": 48109.7,
+        "volume": 1.86791023,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.771Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.86797023,
+      "storedVolume": 1.86797023,
+      "renderedVolume": 1.86797023,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48112.1,
+        "low": 48093.7,
+        "close": 48112.1,
+        "volume": 1.86797023,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:44.910Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 1.90618635,
+      "storedVolume": 1.90618635,
+      "renderedVolume": 1.90618635,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48118.7,
+        "low": 48093.7,
+        "close": 48118.7,
+        "volume": 1.90618635,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.028Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.02832641,
+      "storedVolume": 2.02832641,
+      "renderedVolume": 2.02832641,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48122.7,
+        "low": 48093.7,
+        "close": 48122.7,
+        "volume": 2.02832641,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.134Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.06764164,
+      "storedVolume": 2.06764164,
+      "renderedVolume": 2.06764164,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48122.7,
+        "low": 48093.7,
+        "close": 48122.7,
+        "volume": 2.06764164,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.269Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.21869044,
+      "storedVolume": 2.21869044,
+      "renderedVolume": 2.21869044,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.21869044,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.367Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.43186112,
+      "storedVolume": 2.43186112,
+      "renderedVolume": 2.43186112,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.43186112,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.492Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.46775724,
+      "storedVolume": 2.46775724,
+      "renderedVolume": 2.46775724,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.46775724,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.661Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.58716621,
+      "storedVolume": 2.58716621,
+      "renderedVolume": 2.58716621,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.58716621,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:45.831Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.7240695,
+      "storedVolume": 2.7240695,
+      "renderedVolume": 2.7240695,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.7240695,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.023Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.81591321,
+      "storedVolume": 2.81591321,
+      "renderedVolume": 2.81591321,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.81591321,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.164Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 2.87830537,
+      "storedVolume": 2.87830537,
+      "renderedVolume": 2.87830537,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 2.87830537,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.316Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08416144,
+      "storedVolume": 3.08416144,
+      "renderedVolume": 3.08416144,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48123.4,
+        "low": 48093.7,
+        "close": 48123.4,
+        "volume": 3.08416144,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.483Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08422144,
+      "storedVolume": 3.08422144,
+      "renderedVolume": 3.08422144,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48124.1,
+        "low": 48093.7,
+        "close": 48124.1,
+        "volume": 3.08422144,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.626Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08474644,
+      "storedVolume": 3.08474644,
+      "renderedVolume": 3.08474644,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.1,
+        "low": 48093.7,
+        "close": 48129.1,
+        "volume": 3.08474644,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.800Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08527144,
+      "storedVolume": 3.08527144,
+      "renderedVolume": 3.08527144,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.1,
+        "low": 48093.7,
+        "close": 48127.5,
+        "volume": 3.08527144,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:46.959Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08579644,
+      "storedVolume": 3.08579644,
+      "renderedVolume": 3.08579644,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.1,
+        "low": 48093.7,
+        "close": 48122.6,
+        "volume": 3.08579644,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:51.363Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08606378,
+      "storedVolume": 3.08606378,
+      "renderedVolume": 3.08606378,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.1,
+        "low": 48093.7,
+        "close": 48124,
+        "volume": 3.08606378,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:58.620Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08876378,
+      "storedVolume": 3.08876378,
+      "renderedVolume": 3.08876378,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.1,
+        "low": 48093.7,
+        "close": 48124,
+        "volume": 3.08876378,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:13:59.007Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798585980000,
+      "measuredVolume": 3.08996438,
+      "storedVolume": 3.08996438,
+      "renderedVolume": 3.08996438,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48104.3,
+        "high": 48129.8,
+        "low": 48093.7,
+        "close": 48129.8,
+        "volume": 3.08996438,
+        "timestamp": 1798585980000,
+        "etime": 1798586040000
+      },
+      "matches": true
+    },
+    {
+      "observedAt": "2026-12-29T23:14:04.993Z",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798586040000,
+      "measuredVolume": 0.000685,
+      "storedVolume": 0.000685,
+      "renderedVolume": 0.000685,
+      "candle": {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "open": 48131.2,
+        "high": 48131.3,
+        "low": 48131.2,
+        "close": 48131.3,
+        "volume": 0.000685,
+        "timestamp": 1798586040000,
+        "etime": 1798586100000
+      },
+      "matches": true
+    }
+  ],
+  "naturalDecisionFrames": 2,
+  "decisionFrameHashes": [
+    {
+      "type": "signal_analysis",
+      "sha256": "2cde1908e6450b541349e56a36f57a8af259c092fc1000aa6037da5f5017316a"
+    },
+    {
+      "type": "bot_thinking",
+      "sha256": "1689b007e1f7d46f88529986eee823ebfd675edd426c7fc6847890847e32b433"
+    }
+  ],
+  "rawSha256": "95a3525c670973f08cbe329af661183297a2af0dc84f11bc18ae2911fe006aad",
+  "oscillatorPanes": [
+    "volume"
+  ],
+  "screenshotSha256": "00f78c20a1f1865ad0806735a6da1476e9a0187b8f3ea1ed99145da1e872b3ca",
+  "configurationAndCredentialsPreserved": true,
+  "completed": true,
+  "finishedAt": "2026-12-29T23:14:05.903Z",
+  "limits": "Natural paper candle volume joined to the actual chart store and histogram series. Natural decision frames are retained privately with hashes; no synthetic missing/zero fault, forced strategy, live broker fill or dedicated volume-profile panel."
+}

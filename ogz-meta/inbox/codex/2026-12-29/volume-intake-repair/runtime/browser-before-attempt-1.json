@@ -1,0 +1,18 @@
+{
+  "phase": "before",
+  "startedAt": "2026-12-29T22:52:55.050Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+    "public/js/panels/chart-panel.js": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6"
+  },
+  "browserVersion": "156.0.8078.4",
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "failure": "page.waitForFunction: Timeout 110000ms exceeded.",
+  "finishedAt": "2026-12-29T22:54:48.154Z",
+  "limits": "Natural paper candle volume joined to the actual chart store and histogram series. No synthetic missing/zero fault, forced strategy, live broker fill or dedicated volume-profile panel."
+}

@@ -1,0 +1,25 @@
+{
+  "event": "RUNTIME_CONFIG_PROOF",
+  "timestamp": "2026-12-29T23:12:06.329Z",
+  "configFingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+  "mode": {
+    "execution": {
+      "value": "paper",
+      "source": "config:settings.json:launchProfiles.paper.mode"
+    },
+    "liveTrading": {
+      "value": false,
+      "source": "derived:mode.liveTrading"
+    },
+    "paperTrading": {
+      "value": true,
+      "source": "derived:mode.paperTrading"
+    },
+    "backtest": {
+      "value": false,
+      "source": "derived:mode.backtest"
+    }
+  },
+  "sourceSha256": "8fdbb47f48a5d10ff68c267afd4d383c1298ddc302d13e1d8fc3eff3e3fb23ce",
+  "scope": "Existing runtime proof emitted after this paper bot restart; mode projection only. Canonical file/process hash comparisons are separate."
+}
