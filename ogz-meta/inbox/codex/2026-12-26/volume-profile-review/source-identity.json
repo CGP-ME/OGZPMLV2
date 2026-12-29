@@ -1,0 +1,74 @@
+{
+  "baseline": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "candidateTree": "028ec90e17e1de2423d6466ecca8257b9bf65354",
+  "baselineVolumeProfileSHA256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+  "sources": [
+    {
+      "path": "core/VolumeProfile.js",
+      "sha256": "46a6cc56c72e10789035bf1647c29ce6dfb0f527bceedbbee2537e9ad70986b4",
+      "lines": 454
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "lines": 104
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "a7093c48b332bba379ea9eee14b01af705729e31806fed93346778da4658c8c3",
+      "lines": 1381
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "lines": 138
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+      "lines": 2386
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "ac144e4d59d1f13fc05ef3b3fb5fcabde2690ba1f3de1bf6dcc22aecf0b56ee7",
+      "lines": 3110
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "lines": 112
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+      "lines": 4941
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+      "lines": 4219
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de",
+      "lines": 2935
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5db3b5ac36a93039bd96c763e25791c7c91e25bc632dd88789ff97887acf5f05",
+      "lines": 4069
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    },
+    {
+      "path": "test/fixtures/canonical-config-snapshot.js",
+      "sha256": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+      "lines": 9
+    }
+  ],
+  "priorInfrastructure": "source-capture.cjs copied byte-for-byte from my prior verifier-A packet; baseline source from Git; all new behavioral inputs independently selected",
+  "unrelatedTrackedChange": "Parent CHANGELOG work is not read or included as candidate production source"
+}

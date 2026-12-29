@@ -1,0 +1,58 @@
+{
+  "baseline": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "candidateTree": "88295bd5bb43d03de50576c99db420b71c643390",
+  "changedSources": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "2e05e0ab66e4dc537c6254cc72aec5c4f81f4c1032433a80d73de78cdb7592b8",
+      "lines": 1388
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "9a07e70b1bfafeb8725e5b2d6bb4775e153aede08ff7d2b19128bd24f299ec43",
+      "lines": 611
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "5bbb77f621c8f8f97233aed6992cdde0d3707575f78c45fa8e731d2d82fd17af",
+      "lines": 106
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c",
+      "lines": 1391
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "sha256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b",
+      "lines": 455
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "3da607ed787f352343fc32e9ebe0906fb917b824787fbc2560055e58081439bd",
+      "lines": 123
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "sha256": "d206683ac46eba47ff1ef6c62e0548271f15fe38103aa9c6d0f1a8d2b28a8c8c",
+      "lines": 1484
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+      "lines": 4075
+    }
+  ],
+  "fixtureProvenance": {
+    "source-capture.cjs": "cb518de80dc3c485008d5a4f5f2f41ebbbc1e548ecf478540dd90c4e6a7ca3f1",
+    "intake.cjs": "f2da604e81ce1fbc3a0893d2e235d384e2d1bfc4f16bb54c53f65804350f3905",
+    "adapters.cjs": "fdadc7e27635a1cd5de3eedfebd6e538789d2b5f8e003fc23d94fbfda49e3a89"
+  },
+  "alignment": "Accepted unchanged December 29 full alignment refresh; prior named historical gaps/exposure retained",
+  "firstPacketUnchanged": {
+    "REPORT.md": "5b0ec3bd2d96a363aec475042fd96d86a123077c3e003189c4ea39a293c0f0f6",
+    "first-candidate.tar.gz": "881802129cc34f90184ceb75b140fc140475a5dc8d29808be88507913afa854a",
+    "MANIFEST.md": "21e3da1ac5a869a8f4b7a5742f76b96baced05e77249a5ecd9a050d19668312d",
+    "member-manifest.json": "eb4043db4d51ed909d447f3707211d7cb81bb1aeab79db3cd637a4762cab1a12"
+  }
+}

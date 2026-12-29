@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-26",
+  "candidateTree": "27dde6fcc036ff1edddd6da4055a745e6ea8b97f",
+  "baseline": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "archive": "follow-up-evidence.tar.gz",
+  "archiveSHA256": "321684582052321ade3105f8964ffe5b45948a3400b91b0e982370fd22b6967e",
+  "archiveBytes": 43612,
+  "memberCount": 11,
+  "originalBytes": 617973,
+  "byteVerifiedAgainstLocalOriginals": true,
+  "fixtureDependencyArchive": "../first-review-evidence.tar.gz",
+  "fixtureDependencyArchiveSHA256": "1d810f8cf177e085967bd27db24026921c3013147db556af53e5db89a3b890c9",
+  "members": [
+    {
+      "path": "REPORT.md",
+      "bytes": 6130,
+      "sha256": "25fe13f655d61666ca6b83a4bb1ac7d004c572fb4e098c1013904d32e7d2e54f"
+    },
+    {
+      "path": "fixtures/boundary.cjs",
+      "bytes": 2326,
+      "sha256": "d2409ff86c14ef73a5be0aedf508d0372f3b309d6d1418df0c5f985e4ac5dda7"
+    },
+    {
+      "path": "fixtures/run.py",
+      "bytes": 3769,
+      "sha256": "e07e2f390f88aa3fc8dfc7832342221b61029af76254f5dcd86fa1d9b8c99009"
+    },
+    {
+      "path": "results/corrected-boundaries.json",
+      "bytes": 3331,
+      "sha256": "56f6f4920fff0b1d91bf00683afda22de347aee649e92200837586f8b0e93179"
+    },
+    {
+      "path": "results/corrected-boundaries.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "results/corrected-boundaries.stdout",
+      "bytes": 13563,
+      "sha256": "e231911538db17121111f381c2b4fb4d4a5c69a58fd8373d6cac7bd3b5d27281"
+    },
+    {
+      "path": "results/corrected-established.json",
+      "bytes": 19061,
+      "sha256": "7199883146a76154d49b25da972d3e84357ef7e1da01950bc6fe21bba8eec332"
+    },
+    {
+      "path": "results/corrected-established.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "results/corrected-established.stdout",
+      "bytes": 552392,
+      "sha256": "8ea32b93bdf7edc1844c960366568fba7ca2552283a90e1433f50c4680821aa7"
+    },
+    {
+      "path": "source-identity.json",
+      "bytes": 589,
+      "sha256": "2e3a4c2f41d474fa517aadf8b24589b6854c60e425a5db43c3f5af361121e45a"
+    },
+    {
+      "path": "sources/corrected-volume-profile.js",
+      "bytes": 16624,
+      "sha256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b"
+    }
+  ]
+}

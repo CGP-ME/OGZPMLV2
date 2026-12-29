@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/volume-producers.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/volume-producers.cjs"
+  ],
+  "startedAt": "2026-12-26T04:06:27.361889+00:00",
+  "finishedAt": "2026-12-26T04:06:29.160495+00:00",
+  "exitCode": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixtureSha256": "07da4e64e71040a659011148be74b4edb20c1e2f2b8f71e363ca180e4373d744",
+  "outputs": {
+    "stdout.log": {
+      "bytes": 91188,
+      "sha256": "1813d83c0b12a9f202d2a0a4475dd7fdf0fdf95edbd20fb4abff51115eec5880"
+    },
+    "stderr.log": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  }
+}

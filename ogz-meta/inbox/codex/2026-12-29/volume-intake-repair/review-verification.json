@@ -1,0 +1,59 @@
+{
+  "reviewTree": "88295bd5bb43d03de50576c99db420b71c643390",
+  "reportSha256": "15fc002340718286e041acdeb26807e80f63178507b499c379df6aa36a8facf4",
+  "parentReadCompleteReport": true,
+  "commands": [
+    {
+      "name": "adapters",
+      "loadedSourceChecks": 25,
+      "allMatch": true
+    },
+    {
+      "name": "delayed-admission-v2",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "delayed-admission",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "gap-missing",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "gap-positive",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "gap-recovery",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "gap-zero",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "retire-after-halt",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    },
+    {
+      "name": "retire-before-response",
+      "loadedSourceChecks": 156,
+      "allMatch": true
+    }
+  ],
+  "delayedAdmission": {
+    "beforeResponse": 1,
+    "afterInvalidResponse": 0,
+    "healthyAfterInvalidResponse": 1
+  },
+  "archiveMembersByteCompared": 39,
+  "scope": "Stored independent receipts, exact output/source hashes and selected actual findings checked; not a new independent execution or runtime proof"
+}

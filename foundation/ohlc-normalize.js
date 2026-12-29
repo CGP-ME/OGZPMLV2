@@ -16,7 +16,7 @@
  * broker-specific quirks.
  *
  * Supported input shapes:
- *   - Already-canonical array (passthrough)
+ *   - Already-canonical array (volume normalized without mutating the input)
  *   - Alpaca-style short-name object: { o, h, l, c, v, t, symbol }
  *   - Long-name object: { open, high, low, close, volume, time }
  *   - Mixed timestamp formats: ISO string, numeric string, ms number, seconds number
@@ -67,6 +67,14 @@ function _num(v) {
     return isFinite(n) ? n : null;
 }
 
+// Zero is a measurement. Missing, malformed and negative volume are unavailable,
+// never a substitute zero. All live and REST candle producers share this rule.
+function normalizeVolume(raw) {
+    if (typeof raw !== 'number' && (typeof raw !== 'string' || !raw.trim())) return null;
+    const value = Number(raw);
+    return Number.isFinite(value) && value >= 0 ? value : null;
+}
+
 /**
  * Normalize any recognized broker OHLC emit into the canonical
  * Kraken-style array. Returns null if unnormalizable.
@@ -76,8 +84,11 @@ function _num(v) {
  *                        or null on malformed input
  */
 function normalizeOhlc(input) {
-    // Passthrough for canonical arrays (Kraken already emits this shape)
-    if (Array.isArray(input)) return input;
+    if (Array.isArray(input)) {
+        const normalized = [...input];
+        normalized[7] = normalizeVolume(input[7]);
+        return normalized;
+    }
 
     if (!input || typeof input !== 'object') return null;
 
@@ -92,7 +103,7 @@ function normalizeOhlc(input) {
     const c = _num(input.c ?? input.close);
     if (o == null || h == null || l == null || c == null) return null;
 
-    const v = _num(input.v ?? input.volume) ?? 0;
+    const v = normalizeVolume(input.v ?? input.volume);
 
     // etime: bar-close timestamp. If not supplied, reuse bar-open;
     // downstream code using etime to detect bar-close may need the
@@ -109,4 +120,4 @@ function normalizeOhlc(input) {
     return [tMs, etime, o, h, l, c, vwap, v, count];
 }
 
-module.exports = { normalizeOhlc, toTimestampMs };
+module.exports = { normalizeOhlc, normalizeVolume, toTimestampMs };

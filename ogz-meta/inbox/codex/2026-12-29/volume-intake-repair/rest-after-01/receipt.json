@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/fixtures/rest-volume.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/fixtures/state-support.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/fixtures/rest-volume.cjs"
+  ],
+  "startedAt": "2026-12-29T22:49:30.683106+00:00",
+  "finishedAt": "2026-12-29T22:49:31.803897+00:00",
+  "exitCode": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/fixtures/rest-volume.cjs": "b99595ffde97de53963325339b95cbced789b689f58f27cff69211d856021f42",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-repair/fixtures/state-support.cjs": "5966cd4cb4c32660aef530d1c5e7062415e36febe10051b894b9ac34769c23ef"
+  },
+  "outputs": {
+    "stdout.log": "2a22ab47fb4be6951b64b40202d842debdbf311006161903e5b42ff072c36f50",
+    "stderr.log": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+  }
+}

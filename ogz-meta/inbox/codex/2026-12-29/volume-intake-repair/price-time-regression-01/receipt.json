@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/native-time.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/price-time.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/native-time.cjs"
+  ],
+  "startedAt": "2026-12-29T22:48:28.558320+00:00",
+  "finishedAt": "2026-12-29T22:48:29.880965+00:00",
+  "exitCode": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/native-time.cjs": "4c63b48cc62fda90808a597a36c0767e726c5fe9c9859a93b879f2347cfa2aa4",
+    "ogz-meta/inbox/codex/2026-12-22/price-time-contract/fixtures/price-time.cjs": "8fadfc582bdf25d545156e535fc75837304f41a92f435b44603d512ca2265469"
+  },
+  "outputs": {
+    "stdout.log": "b95849bf3e01461d18e821ffd4a885cf469efb647ea4f804195de49e90d609e5",
+    "stderr.log": "8dcf63b796133ba025bc7133555ccbf31657287c8e3163de4778bf86f79639e1"
+  }
+}

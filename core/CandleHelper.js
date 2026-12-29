@@ -20,6 +20,8 @@
  * ============================================================================
  */
 
+const { normalizeVolume } = require('../foundation/ohlc-normalize');
+
 module.exports = {
   /**
    * Get close price from candle (handles both formats)
@@ -50,11 +52,11 @@ module.exports = {
   l: (candle) => candle?.low ?? candle?.l,
 
   /**
-   * Get volume from candle (handles both formats, defaults to 0)
+   * Get measured volume from either candle format.
    * @param {Object} candle - Candle object with .v or .volume
-   * @returns {number} Volume (0 if not present)
+   * @returns {number|null} Nonnegative volume, or null when unavailable
    */
-  v: (candle) => candle?.volume ?? candle?.v ?? 0,
+  v: (candle) => normalizeVolume(candle?.volume ?? candle?.v),
 
   /**
    * Get timestamp from candle (handles both formats)
@@ -73,7 +75,7 @@ module.exports = {
     high: candle?.high ?? candle?.h,
     low: candle?.low ?? candle?.l,
     close: candle?.close ?? candle?.c,
-    volume: candle?.volume ?? candle?.v ?? 0,
+    volume: normalizeVolume(candle?.volume ?? candle?.v),
     timestamp: candle?.timestamp ?? candle?.time ?? candle?.t
   }),
 
@@ -82,7 +84,7 @@ module.exports = {
   _o: (candle) => candle?.open ?? candle?.o,
   _h: (candle) => candle?.high ?? candle?.h,
   _l: (candle) => candle?.low ?? candle?.l,
-  _v: (candle) => candle?.volume ?? candle?.v ?? 0,
+  _v: (candle) => normalizeVolume(candle?.volume ?? candle?.v),
   _t: (candle) => candle?.timestamp ?? candle?.time ?? candle?.t
 };
 

@@ -1,0 +1,7 @@
+{
+  "profile.cjs": {
+    "source": "ogz-meta/inbox/codex/2026-12-26/volume-profile-review/fixtures/review.cjs",
+    "sha256": "a9b44ad34152de58dcaaea296309a3b6caa62e2e18e1c54d7b4e0e228cb1ab7e",
+    "provenance": "Own prior independent corrected-profile fixture, byte identical; current candidate invocation, not new independently authored input selection"
+  }
+}

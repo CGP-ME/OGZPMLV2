@@ -1,0 +1,12 @@
+{
+  "baseline": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "candidateTree": "27dde6fcc036ff1edddd6da4055a745e6ea8b97f",
+  "originalRejectedTree": "028ec90e17e1de2423d6466ecca8257b9bf65354",
+  "volumeProfileSHA256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b",
+  "volumeProfileLines": 455,
+  "productionPathsChanged": [
+    "core/VolumeProfile.js"
+  ],
+  "reusedFixtureSHA256": "a9b44ad34152de58dcaaea296309a3b6caa62e2e18e1c54d7b4e0e228cb1ab7e",
+  "scope": "Same independent question and established synthetic inputs; original report and evidence remain frozen"
+}

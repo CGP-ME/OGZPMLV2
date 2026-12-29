@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-25/stop3-independent-closeout/verifier-b/fixtures/provenance-copies/ogz-meta/inbox/codex/2026-12-24/measurement-closeout/volume-repair/fixtures/recovery-volume-admission.cjs"
+  ],
+  "started_at": "2026-12-26T03:57:02.452029+00:00",
+  "finished_at": "2026-12-26T03:57:03.724663+00:00",
+  "exit_code": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixture_sha256": "44f67c897eaf8f22fda2a1a8e4166a60ae62aad57ae0c746ddfdbf6f6c08d643",
+  "outputs": {
+    "stdout.log": {
+      "bytes": 4232,
+      "sha256": "3609029e90c69efc67a63c06ace830373d3e5b8ed06c8d3c3dfdd03436318e28"
+    },
+    "stderr.log": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/profile-bin-boundary.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/profile-bin-boundary.cjs"
+  ],
+  "startedAt": "2026-12-26T04:07:28.356991+00:00",
+  "finishedAt": "2026-12-26T04:07:29.338963+00:00",
+  "exitCode": 0,
+  "fixtureSha256": "0ba9e0065985ce3cf9579ffacdcad5eaab0cef29d7e7fd658d04dde032b0a8ab",
+  "outputs": {
+    "stdout.log": {
+      "bytes": 12422,
+      "sha256": "97c7c1858cd732c80034bb95eab5a9fb6bc28239a66f3355f1a9c5e13e118478"
+    },
+    "stderr.log": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  }
+}

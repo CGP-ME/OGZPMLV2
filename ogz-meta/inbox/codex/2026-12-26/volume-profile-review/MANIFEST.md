@@ -1,0 +1,11 @@
+**Frozen first review — retained evidence manifest, December 26, 2026.**
+
+Source is the independent reviewer packet for original candidate tree `028ec90e17e1de2423d6466ecca8257b9bf65354`, baseline `011e544042d7d5538ab36351da41be6e0b6c23f5`. Keep it because it preserves the rejected candidate, the causal upper-bin reproduction, baseline contrasts, successful cases and the failed fixture attempt. Later correction review belongs in a separate subdirectory and does not rewrite these files.
+
+[REPORT.md](REPORT.md) is the complete original verdict. [first-review-members.json](first-review-members.json) enumerates exact bytes and SHA256 for every member of [first-review-evidence.tar.gz](first-review-evidence.tar.gz). All members were reopened and byte-compared with their originals; no extraction into the source tree was needed. The archive contains the report, inspected source manifest, exact original candidate source, five fixture/infrastructure files and all four command receipts with full stdout/stderr. Existing local originals remain available for inspection.
+
+`results/candidate-second.json` and `results/baseline-first.json` contain the successful exact launcher commands and the loaded-source checks. `results/candidate-first.json` used the earlier bytes now preserved as `fixtures/review-attempt-1.cjs`; its original recorded review.cjs SHA matches that preserved version. Its nonzero exit is a fixture configuration omission. `results/capability.*` retain the isolation capability observation. The final fixture is `fixtures/review.cjs`; the baseline bytes are `fixtures/baseline-volume-profile.js`; the reused loader is `fixtures/source-capture.cjs`.
+
+`fixtures/run.py` is a host-only output wrapper, not an application probe. It deliberately pins the original source and refuses a changed working candidate. A follow-up must use its own pinned wrapper/output names or the recorded launcher command after verifying its new source; do not overwrite the frozen original wrapper or outputs. Application execution must continue through `scripts/test-isolated.py`.
+
+Archive: `1d810f8cf177e085967bd27db24026921c3013147db556af53e5db89a3b890c9`; 20 members; 1377488 original bytes; 87024 compressed bytes.

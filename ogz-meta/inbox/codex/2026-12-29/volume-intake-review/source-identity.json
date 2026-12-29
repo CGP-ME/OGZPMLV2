@@ -1,0 +1,43 @@
+{
+  "baseline": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "candidateTree": "f09b08d81a1815cd7135fb1426d347f391b15591",
+  "changedSources": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "97127ad7329c870311f7d61daee12f2636869005a86ed18be3e5ba613fe089d2",
+      "lines": 1385
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "9a07e70b1bfafeb8725e5b2d6bb4775e153aede08ff7d2b19128bd24f299ec43",
+      "lines": 611
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "5bbb77f621c8f8f97233aed6992cdde0d3707575f78c45fa8e731d2d82fd17af",
+      "lines": 106
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "sha256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b",
+      "lines": 455
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "3da607ed787f352343fc32e9ebe0906fb917b824787fbc2560055e58081439bd",
+      "lines": 123
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "sha256": "d730b6b6108af886a8769781da07a090602709e5d27596127e63c86d7ffe8f10",
+      "lines": 1481
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+      "lines": 4075
+    }
+  ],
+  "historicalExposure": "Prior rejected and accepted profile reviews, earlier Stop 3 evidence and required scope records; no December 29 author fixture/result access before first verdict",
+  "alignment": "Parent accepted December 29 refresh; unchanged complete prior inventory retained; legacy missing-document gaps disclosed"
+}

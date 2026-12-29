@@ -1,0 +1,29 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/intake.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/source-capture.cjs",
+    "--",
+    "node",
+    "-r",
+    "./ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/source-capture.cjs",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/intake.cjs",
+    "gap",
+    "missing"
+  ],
+  "startedAt": "2026-12-29T23:01:35.931845+00:00",
+  "finishedAt": "2026-12-29T23:01:38.160371+00:00",
+  "exitCode": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/intake.cjs": "f2da604e81ce1fbc3a0893d2e235d384e2d1bfc4f16bb54c53f65804350f3905",
+    "ogz-meta/inbox/codex/2026-12-29/volume-intake-review/fixtures/source-capture.cjs": "cb518de80dc3c485008d5a4f5f2f41ebbbc1e548ecf478540dd90c4e6a7ca3f1"
+  },
+  "outputs": {
+    "stdout.log": "f52ef85c0bd467956ef92bfa01071dab8dcf74c2e7078e6513fa677982e12349",
+    "stderr.log": "0bfce5d68bb2d5273f25a4016aff9da6898c018cf7b3fc0c20adc1cbc0b4df54"
+  }
+}

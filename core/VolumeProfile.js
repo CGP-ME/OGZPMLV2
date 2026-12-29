@@ -44,6 +44,7 @@ class VolumeProfile {
 
     // ─── INTERNAL STATE ───
     this.profile = null;          // Current computed profile
+    this.unavailableReason = 'insufficient_history';
     this.previousProfile = null;  // Previous session profile (for targets)
     this.barCount = 0;
     this.lastProfileBar = -999;
@@ -60,9 +61,43 @@ class VolumeProfile {
    * @param {Array}  priceHistory  — candles array, newest LAST
    */
   update(candle, priceHistory) {
-    if (!priceHistory || priceHistory.length < ConfigLoader.getInternalsFileValue('volumeProfile.minimumCandles')) return;
-
     const config = this.configProvider();
+    const candles = Array.isArray(priceHistory) ? priceHistory.slice(-config.sessionLookback) : [];
+    let unavailableReason = candles.length < ConfigLoader.getInternalsFileValue('volumeProfile.minimumCandles')
+      ? 'insufficient_history' : null;
+    let minPrice = Infinity;
+    let maxPrice = -Infinity;
+    let measuredVolume = 0;
+    if (!unavailableReason) {
+      for (const cd of candles) {
+        const volume = v(cd);
+        if (!Number.isFinite(volume) || volume < 0) {
+          unavailableReason = 'volume_unavailable';
+          break;
+        }
+        const cdHigh = h(cd);
+        const cdLow = l(cd);
+        if (![o(cd), cdHigh, cdLow, c(cd)].every(Number.isFinite)
+            || cdHigh < cdLow) {
+          unavailableReason = 'price_range_unavailable';
+          break;
+        }
+        measuredVolume += volume;
+        minPrice = Math.min(minPrice, cdLow);
+        maxPrice = Math.max(maxPrice, cdHigh);
+      }
+      if (!unavailableReason && measuredVolume === 0) unavailableReason = 'zero_volume';
+      if (!unavailableReason && maxPrice <= minPrice) unavailableReason = 'zero_price_range';
+    }
+    // Invalidation is immediate, even between scheduled rebuilds. A historical
+    // profile must not remain authoritative for an unavailable current window.
+    if (unavailableReason) {
+      if (this.profile) this.previousProfile = { ...this.profile };
+      this.profile = null;
+      this.unavailableReason = unavailableReason;
+      return;
+    }
+
     const latestTime = priceHistory.at(-1).t;
     const isNewBar = this.lastCandleTime === null || latestTime > this.lastCandleTime;
     if (isNewBar) {
@@ -71,17 +106,17 @@ class VolumeProfile {
     }
 
     // Recalculate profile periodically
-    if (this.barCount - this.lastProfileBar >= config.recalcInterval) {
+    if (!this.profile || this.barCount - this.lastProfileBar >= config.recalcInterval) {
       // Save current as previous before rebuilding
       if (this.profile) {
         this.previousProfile = { ...this.profile };
       }
-      this._buildProfile(priceHistory, config);
+      this._buildProfile(candles, config, minPrice, maxPrice);
       this.lastProfileBar = this.barCount;
     } else if (!isNewBar && this.lastProfileBar === this.barCount) {
       // Replace the forming bar's profile with its updated OHLCV without
       // advancing the configured bar cadence or its previous-profile anchor.
-      this._buildProfile(priceHistory, config);
+      this._buildProfile(candles, config, minPrice, maxPrice);
     }
   }
 
@@ -92,6 +127,8 @@ class VolumeProfile {
   getProfile() {
     if (!this.profile) {
       return {
+        available: false,
+        reason: this.unavailableReason,
         poc: null,
         vah: null,
         val: null,
@@ -99,9 +136,10 @@ class VolumeProfile {
         hvns: [],
         marketState: 'unknown',
         bins: [],
-        previousPoc: null,
-        previousVah: null,
-        previousVal: null,
+        totalVolume: this.unavailableReason === 'zero_volume' ? 0 : null,
+        previousPoc: this.previousProfile?.poc ?? null,
+        previousVah: this.previousProfile?.vah ?? null,
+        previousVal: this.previousProfile?.val ?? null,
       };
     }
     return this.profile;
@@ -113,7 +151,7 @@ class VolumeProfile {
    * @returns {Object} { state: 'balanced'|'imbalanced_high'|'imbalanced_low', nearestLvn, nearestHvn }
    */
   getMarketState(price) {
-    if (!this.profile) return { state: 'unknown' };
+    if (!this.profile) return { state: 'unknown', reason: this.unavailableReason };
 
     const { vah, val, poc, lvns, hvns } = this.profile;
     const { outOfBalancePct } = this.configProvider();
@@ -206,22 +244,7 @@ class VolumeProfile {
   //  PROFILE BUILDER
   // ═══════════════════════════════════════════════════════════════
 
-  _buildProfile(priceHistory, config) {
-    const candles = priceHistory.slice(-config.sessionLookback);
-    if (candles.length < ConfigLoader.getInternalsFileValue('volumeProfile.minimumCandles')) return;
-
-    // Find price range
-    let minPrice = Infinity;
-    let maxPrice = -Infinity;
-    for (const cd of candles) {
-      const cdHigh = h(cd);
-      const cdLow = l(cd);
-      if (cdHigh > maxPrice) maxPrice = cdHigh;
-      if (cdLow < minPrice) minPrice = cdLow;
-    }
-
-    if (maxPrice <= minPrice) return;
-
+  _buildProfile(candles, config, minPrice, maxPrice) {
     const range = maxPrice - minPrice;
     const binSize = range / config.numBins;
 
@@ -237,19 +260,20 @@ class VolumeProfile {
     for (const cd of candles) {
       const cdHigh = h(cd);
       const cdLow = l(cd);
-      const cdVol = v(cd) || 1; // Fallback to 1 if no volume
+      const cdVol = v(cd);
       const cdClose = c(cd);
       const cdOpen = o(cd);
 
-      // Which bins does this candle touch?
-      const lowBin = Math.floor((cdLow - minPrice) / binSize);
-      const highBin = Math.floor((cdHigh - minPrice) / binSize);
+      // The window maximum belongs to the final bin, whose upper edge is
+      // inclusive. Use those actual bins for both allocation and its divisor.
+      const lowBin = Math.min(config.numBins - 1, Math.floor((cdLow - minPrice) / binSize));
+      const highBin = Math.min(config.numBins - 1, Math.floor((cdHigh - minPrice) / binSize));
 
       const touchedBins = Math.max(1, highBin - lowBin + 1);
       const volPerBin = cdVol / touchedBins;
 
       // Distribute volume with emphasis on close (more volume where candle closed)
-      for (let b = Math.max(0, lowBin); b <= Math.min(config.numBins - 1, highBin); b++) {
+      for (let b = lowBin; b <= highBin; b++) {
         // Weight: more volume near the close price
         const overlapLow = Math.max(cdLow, minPrice + b * binSize);
         const overlapHigh = Math.min(cdHigh, minPrice + (b + 1) * binSize);
@@ -339,7 +363,10 @@ class VolumeProfile {
     }
 
     // ─── Store profile ───
+    this.unavailableReason = null;
     this.profile = {
+      available: true,
+      reason: null,
       poc,
       vah,
       val,
@@ -372,7 +399,7 @@ class VolumeProfile {
    * Get a human-readable summary for logging
    */
   getSummary() {
-    if (!this.profile) return 'No profile computed yet';
+    if (!this.profile) return `Volume profile unavailable: ${this.unavailableReason}`;
 
     const p = this.profile;
     return `VP: POC=${p.poc?.toFixed(0)} | VAH=${p.vah?.toFixed(0)} | VAL=${p.val?.toFixed(0)} | ` +
@@ -388,7 +415,7 @@ class VolumeProfile {
    * @returns {Object} { allowed, reason }
    */
   filterStrategy(strategyType, price) {
-    if (!this.profile) return { allowed: true, reason: 'No profile yet' };
+    if (!this.profile) return { allowed: true, reason: `Volume profile unavailable: ${this.unavailableReason}` };
 
     const state = this.getMarketState(price);
 

@@ -857,6 +857,9 @@ class CandleProcessor {
       // the canonical 9-element array before filtering / sorting / replay.
       const normalized = rawCandles.map(c => normalizeOhlc(c));
 
+      if (normalized.some(c => c && c[7] === null)) {
+        return unavailable('provider_volume_unavailable');
+      }
       if (normalized.some(c => !c || !isIntegerEpochMs(c[0]) || !isIntegerEpochMs(c[1])
         || c[1] !== c[0] + intervalMs || ![c[2], c[3], c[4], c[5], c[7]].every(Number.isFinite))) {
         return unavailable('provider_candle_invalid');
@@ -925,6 +928,13 @@ class CandleProcessor {
       });
       this._finishBackfill(job, 'completed', { coverage, recoveredCandles: candles.length });
       return;
+    }
+    if (coverage.reason === 'provider_volume_unavailable') {
+      await this.ctx._quarantineCandleDataSymbol(job.traceContext.symbol, job.traceContext.timeframe,
+        coverage.reason, job.traceContext, 'invalid_volume', {
+          scopeIsCurrent: () => this.backfillJobs.get(job.key) === job,
+        });
+      if (this.backfillJobs.get(job.key) !== job) return;
     }
     console.error(`[GAP-RECOVERY] Backfill unavailable for ${job.traceContext.symbol} ${job.traceContext.timeframe}: ${coverage.reason}${coverage.error ? ` (${coverage.error})` : ''}; retry in ${this.backfillRetryDelayMs}ms`);
     emitTrace(this.ctx, 'GAP_BACKFILL_RETRY_SCHEDULED', {

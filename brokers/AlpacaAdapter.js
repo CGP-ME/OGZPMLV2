@@ -21,6 +21,7 @@ const WebSocket = require('ws');
 const ResilientWebSocket = require('../foundation/ResilientWebSocket');
 const authFailureGuard = require('../core/AuthFailureGuard');
 const { createTraceId, emitTrace } = require('../core/TraceSpine');
+const { normalizeVolume } = require('../foundation/ohlc-normalize');
 
 const ALPACA_WS_AUTH_ERROR_CODES = new Set([401, 402, 403, 404, 406, 409]);
 const ALPACA_AUTH_MESSAGE_RE = /(invalid api( |-)?key|unauthorized|authentication failed|api key not authorized|forbidden|invalid credentials|not authorized)/i;
@@ -752,10 +753,13 @@ class AlpacaAdapter extends IBrokerAdapter {
                 h: parseFloat(bar.h),
                 l: parseFloat(bar.l),
                 c: parseFloat(bar.c),
-                v: parseFloat(bar.v)
+                v: normalizeVolume(bar.v)
             })).sort((a, b) => a.t - b.t);
             if (!range) return candles;
 
+            if (candles.some(c => c.v === null)) {
+                return { candles: [], coverage: { ...range, complete: false, reason: 'provider_volume_unavailable' } };
+            }
             if (candles.some(c => !Number.isSafeInteger(c.t) || !Number.isSafeInteger(c.etime)
                 || ![c.o, c.h, c.l, c.c, c.v].every(Number.isFinite))) {
                 return { candles: [], coverage: { ...range, complete: false, reason: 'provider_candle_invalid' } };

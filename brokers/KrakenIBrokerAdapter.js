@@ -18,6 +18,7 @@ const IBrokerAdapter = require('./IBrokerAdapter');
 const KrakenAdapterSimple = require('../kraken_adapter_simple');
 const WebSocket = require('ws');
 const { ASSET_REGISTRY, normalizeAssetSymbol } = require('../core/AssetRegistry');
+const { normalizeVolume } = require('../foundation/ohlc-normalize');
 
 class KrakenIBrokerAdapter extends IBrokerAdapter {
   constructor(options = {}) {
@@ -416,7 +417,7 @@ class KrakenIBrokerAdapter extends IBrokerAdapter {
               h: parseFloat(high),
               l: parseFloat(low),
               c: parseFloat(close),
-              v: parseFloat(volume),
+              v: normalizeVolume(volume),
               t: parseInt(time) * 1000, // Convert to milliseconds
               etime: parseInt(etime) * 1000,
               count: parseInt(count)

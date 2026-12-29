@@ -40,6 +40,7 @@ const WebSocket = require('ws');
 const KrakenDepth = require('./server/kraken-depth-adapter');
 const { ASSET_REGISTRY, normalizeAssetSymbol } = require('./core/AssetRegistry');
 const authFailureGuard = require('./core/AuthFailureGuard');
+const { normalizeVolume } = require('./foundation/ohlc-normalize');
 
 // Public OHLC limits belong to the IP/pair, across frames and adapter instances.
 const ohlcNextRequestAt = new Map();
@@ -380,10 +381,13 @@ class KrakenAdapterSimple {
         h: parseFloat(c[2]),
         l: parseFloat(c[3]),
         c: parseFloat(c[4]),
-        v: parseFloat(c[6])
+        v: normalizeVolume(c[6])
       }));
       if (!range) return mapped;
 
+      if (mapped.some(c => c.v === null)) {
+        return { candles: [], coverage: { ...range, complete: false, reason: 'provider_volume_unavailable' } };
+      }
       if (mapped.some(c => !Number.isSafeInteger(c.t) || !Number.isSafeInteger(c.etime)
         || ![c.o, c.h, c.l, c.c, c.v].every(Number.isFinite))) {
         return { candles: [], coverage: { ...range, complete: false, reason: 'provider_candle_invalid' } };

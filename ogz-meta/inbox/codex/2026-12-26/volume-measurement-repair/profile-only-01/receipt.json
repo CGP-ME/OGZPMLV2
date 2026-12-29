@@ -1,0 +1,27 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/profile-behavior.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-26/volume-measurement-repair/fixtures/profile-behavior.cjs"
+  ],
+  "started_at": "2026-12-26T04:00:00.421949+00:00",
+  "finished_at": "2026-12-26T04:00:03.546378+00:00",
+  "exit_code": 0,
+  "head": "011e544042d7d5538ab36351da41be6e0b6c23f5",
+  "fixture_sha256": "2b423402817903f54ce1db8f9234d5568e0b5326c9daef79f76f52aa3cbcaf56",
+  "volume_profile_sha256": "46a6cc56c72e10789035bf1647c29ce6dfb0f527bceedbbee2537e9ad70986b4",
+  "outputs": {
+    "stdout.log": {
+      "bytes": 110696,
+      "sha256": "426d1e3b473d5a155b03396a6fb4d800101e79703519cdeea02a31472d47ebba"
+    },
+    "stderr.log": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  }
+}

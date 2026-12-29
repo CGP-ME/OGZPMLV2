@@ -539,7 +539,7 @@ const TRAIDecisionModule = loader.get('core', 'TRAIDecisionModule');
 // Infrastructure
 // EMPIRE V2 ARCHITECTURE: Using BrokerFactory for proper abstraction
 const { createBrokerAdapter } = require('./brokers/BrokerFactory');
-const { normalizeOhlc, toTimestampMs } = require('./foundation/ohlc-normalize');
+const { normalizeOhlc, normalizeVolume, toTimestampMs } = require('./foundation/ohlc-normalize');
 const TierFeatureFlags = require('./TierFeatureFlags'); // Keep direct - in root not core
 const OgzTpoIntegration = loader.get('core', 'OgzTpoIntegration');
 
@@ -953,26 +953,32 @@ class OGZPrimeV14Bot {
             ? (markUpdated ? 'mark_updated' : 'mark_rejected')
             : 'mark_unavailable',
         });
-        if (!Number.isFinite(markEventTimeMs) || markEventTimeMs <= 0 || markEventTimeMs > markObservedAtMs) {
+        const invalidPriceTime = !Number.isFinite(markEventTimeMs) || markEventTimeMs <= 0 || markEventTimeMs > markObservedAtMs;
+        const invalidVolume = ohlcData[7] === null;
+        if (invalidPriceTime || invalidVolume) {
           // This frame's earlier health cannot prove recovery from a later fault.
           // Only valid native ingress may establish the watermark again.
           const invalidNativeContext = this.getSymbolTimeframeContext(sym, tf);
           if (invalidNativeContext) invalidNativeContext.lastNativeData = null;
           // A bad external observation cannot enter candle analysis. Reuse the
           // existing symbol flatten/reconciliation owner, including its recovery.
-          const operation = `native_price_time:${sym}`;
+          const operation = `${invalidPriceTime ? 'native_price_time' : 'native_volume'}:${sym}`;
           if (![...this._runtimeOperations.values()].includes(operation)) {
             const epoch = eventData.sessionRouterEpoch;
             const scopeIsCurrent = () => this.sessionRouter.activeCallbackEpoch === epoch
               && !this.sessionRouter.transitionInProgress && !this._shutdownRequested;
             this._trackRuntimeOperation(operation, () => {
               if (!scopeIsCurrent()) {
-                emitTrace(this, 'NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED', { ...scopeEnvelope, traceId, symbol: sym });
+                emitTrace(this, invalidPriceTime ? 'NATIVE_PRICE_TIME_RECOVERY_SUPERSEDED' : 'NATIVE_VOLUME_RECOVERY_SUPERSEDED',
+                  { ...scopeEnvelope, traceId, symbol: sym });
                 return;
               }
               return this._quarantineCandleDataSymbol(sym, tf,
-                `invalid price observation time: eventTimeMs=${markEventTimeMs} observedAtMs=${markObservedAtMs}`,
-                scopeEnvelope, 'invalid_timestamp', { code: 'native_feed_unavailable', scopeIsCurrent });
+                invalidPriceTime
+                  ? `invalid price observation time: eventTimeMs=${markEventTimeMs} observedAtMs=${markObservedAtMs}`
+                  : 'broker candle volume unavailable: expected a finite nonnegative measurement',
+                scopeEnvelope, invalidPriceTime ? 'invalid_timestamp' : 'invalid_volume',
+                { code: 'native_feed_unavailable', scopeIsCurrent });
             }, { reportFailure: true });
           }
           return;
@@ -1635,7 +1641,7 @@ class OGZPrimeV14Bot {
       h: Number(raw?.h ?? raw?.high),
       l: Number(raw?.l ?? raw?.low),
       c: Number(raw?.c ?? raw?.close),
-      v: Number(raw?.v ?? raw?.volume)
+      v: normalizeVolume(raw?.v ?? raw?.volume)
     };
     if (!Number.isInteger(t) || !Number.isInteger(etime) || etime !== t + timeframeMs
         || ![candle.o, candle.h, candle.l, candle.c].every(value => Number.isFinite(value) && value > 0)
