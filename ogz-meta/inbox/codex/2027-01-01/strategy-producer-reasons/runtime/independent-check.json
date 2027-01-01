@@ -1,0 +1,272 @@
+{
+  "checkedAt": "2027-01-01T11:12:58.552911+00:00",
+  "reviewer": "stateless_reasons",
+  "result": "captured_receipt_checks_satisfied_with_stated_limits",
+  "reviewType": "Independent recomputation from retained activation/browser/process/source/custody receipts; no additional live browser run or runtime operation.",
+  "sourceCommit": "37d56d41ed04f75071d525a95ef8e418fab68143",
+  "remoteCommitRecordedAtActivation": "37d56d41ed04f75071d525a95ef8e418fab68143",
+  "activationCompletedAt": "2027-01-01T11:09:39.298757+00:00",
+  "sourceInventoryCount": 679,
+  "reviewedProductionHashesMatched": 15,
+  "retainedTestHashesMatched": 5,
+  "sourceInventoryEqualAcrossThreeCaptures": true,
+  "deltaFromDecember29ExactlyReviewedTwentyFiles": true,
+  "processAccounting": {
+    "expectedRoles": [
+      "ogz-prime-v2",
+      "ogz-stripe",
+      "ogz-supervisor",
+      "ogz-websocket"
+    ],
+    "botPidBefore": 3201819,
+    "botPidAfter": 3794034,
+    "botRestartsBefore": 13,
+    "botRestartsAfter": 14,
+    "otherThreeRolesUnchanged": true,
+    "afterAndObservedProcessesEqual": true,
+    "capturedConfiguredLaunchKeysMatched": true,
+    "namedAlternateOverridesAbsent": true
+  },
+  "configAndCredentialFileHashesEqual": true,
+  "custody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "selectedFieldsEqual": 16,
+      "remainingQuantity": 0.004397545155697858,
+      "positionSizingEqual": true
+    }
+  ],
+  "selectedCustodyFieldNames": [
+    "symbol",
+    "direction",
+    "executionMode",
+    "brokerId",
+    "accountId",
+    "assetClass",
+    "timeframe",
+    "entryPrice",
+    "entryTime",
+    "entryOrderQuantity",
+    "entryOrderQuantityUnit",
+    "entryStrategy",
+    "entryInstructions",
+    "exitContract",
+    "frozenExitPolicy",
+    "scopeKey"
+  ],
+  "completedRecordHashesEqual": 2491,
+  "browser": {
+    "beforeFrames": 2,
+    "afterFrames": 2,
+    "beforeMissingRows": 20,
+    "afterMissingRows": 0,
+    "beforeDisplayJoins": 22,
+    "afterDisplayJoins": 26,
+    "matchedPreviouslyMissingOwners": 10,
+    "postActivationFrameTimes": [
+      {
+        "type": "signal_analysis",
+        "timestamp": 1798801801347,
+        "observedAt": "2027-01-01T11:10:01.366Z"
+      },
+      {
+        "type": "bot_thinking",
+        "timestamp": 1798801801348,
+        "observedAt": "2027-01-01T11:10:01.371Z"
+      }
+    ],
+    "sameOwnerScopeRepairJoins": [
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "BreakRetest",
+        "reason": "No qualifying break of a key level"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "EMATrendRetest",
+        "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798801740000"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "LiquiditySweep",
+        "reason": "Waiting for configured session open 14:30 UTC"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "NoWickImbalance",
+        "reason": "Current bullish NoWick formation does not align with none trend"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "OGZTPO",
+        "reason": "TPO warming up (1/30 candles)"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "OpeningRangeBreakout",
+        "reason": "Opening range is not closed; waiting until 1798814700000"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "PropSafeEMAPullback",
+        "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798801740000"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "RSI",
+        "reason": "RSI(5) 54.25 is not below the configured buy threshold 35"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "RSI2MeanReversion",
+        "reason": "RSI(2) 65.43266989604982 is not below long entry threshold 10; close 49545.3 is above SMA200 49418.931"
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "brokerId": "kraken",
+        "assetClass": "crypto",
+        "executionMode": "paper",
+        "owner": "SmartMoneySweep",
+        "reason": "Current candle is outside the configured cash session"
+      }
+    ],
+    "servedHeatbarHash": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750",
+    "httpStatus": 200,
+    "cacheControlContainsNoStore": true,
+    "pageErrors": []
+  },
+  "capturedStatus": {
+    "pauseReason": null,
+    "symbolHaltCount": 0,
+    "transition": {
+      "state": "TARGET_ACTIVATED",
+      "freezeNewEntries": false,
+      "activeSession": "crypto"
+    }
+  },
+  "logWindowChecks": [
+    {
+      "process": "ogz-supervisor",
+      "stream": "pm_out_log_path",
+      "continuous": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "process": "ogz-supervisor",
+      "stream": "pm_err_log_path",
+      "continuous": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "process": "ogz-websocket",
+      "stream": "pm_out_log_path",
+      "continuous": false,
+      "limit": "Sampled shrink/rotation prevents continuous new-byte identity; historical lines are excluded."
+    },
+    {
+      "process": "ogz-websocket",
+      "stream": "pm_err_log_path",
+      "continuous": true,
+      "bytes": 166,
+      "sha256": "414db32f0d31f9869c8a4564b04d8d17496f03f36c16cd74b7a32916a114293e"
+    },
+    {
+      "process": "ogz-stripe",
+      "stream": "pm_out_log_path",
+      "continuous": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "process": "ogz-stripe",
+      "stream": "pm_err_log_path",
+      "continuous": true,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_out_log_path",
+      "continuous": true,
+      "bytes": 107594,
+      "sha256": "9946d3925b71f37ac3b031077946e02c47b80323a989cd5d334e910250454847"
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_err_log_path",
+      "continuous": true,
+      "bytes": 1840,
+      "sha256": "b81d9ceb06a7bc51479ef0b11e8cfd4c793c260fe68c1c95844294e223cecd1c"
+    }
+  ],
+  "limits": [
+    "Retained receipt validation only; no second live browser run, broker snapshot, live fill, all-condition proof, or whole-Stop-3 acceptance.",
+    "Environment equality covers captured configured launch keys and named alternate-override absence, not every environment variable.",
+    "Custody covers selected sixteen fields, remaining quantity, entry sizing and prior closed-record hashes; no new mutable-exit, pending-order or broad SessionRouter reconciliation. State/transition byte hashes differ across restart; no byte-for-byte full-state preservation claim.",
+    "TRAI HTTP 401 invalid_api_key remains in bot and websocket captured error windows.",
+    "StateManager dashboard WebSocket close/stopped-broadcast message is retained; later captured bot output records connection. This is not broader state_update delivery proof.",
+    "Websocket stdout continuity is unavailable because the sampled same-inode file shrank; that stream is excluded from continuous new-byte claims."
+  ],
+  "inputSha256": {
+    "activation.json": "5f349070fbbdc6057c39a49a8fc708c4df7cbe3ca852c141542859ffb0208d80",
+    "runtime-before.json": "c27662528a56b54d5a502581dbfc867c41c0c9a508851f3a12522e3c762af1f5",
+    "runtime-after.json": "d9dbca905bfa9ebbd58c44a603a56041e2c7f9ff6c61e605f21a52f559bf1e4b",
+    "runtime-observed.json": "998c9908ab10c0a3e3da8fc8b562849d3b7937662c82f7f7421e10ea5d0c7732",
+    "browser-before.json": "37ac5f5d6291110014f644bd55d76a1895d3861d39cd09337f85e871cee745af",
+    "browser-after.json": "fa4660cb57b8586299a910d0a1143c7c05eb7f0c650c2b6dcd4d86dfedcb19ef",
+    "runtime-verification.json": "526f80a42dfceafd06a27781dcfa9ecda5fd588be43cae21452bc44ea12cfaf6",
+    "log-window.json": "a3899f62665b88f3a40352e1454c6f5aea53a8e1d0ead80410128f67398ca64a",
+    "private/before-source.json": "09e5cac46d79e398cf83c5777875fd9b499f0a9463d214ab9c4df1efe300aff6",
+    "private/after-source.json": "09e5cac46d79e398cf83c5777875fd9b499f0a9463d214ab9c4df1efe300aff6",
+    "private/observed-source.json": "09e5cac46d79e398cf83c5777875fd9b499f0a9463d214ab9c4df1efe300aff6",
+    "private/before-positions.json": "b64d63a55cbb557da01d4c41329353a266d61cbd828e02df6a7eca1a62c0763a",
+    "private/after-positions.json": "634e215d1d6d04923ffdd8b6a81598ee87320cd367c33525cae3d21b6a3c5a63",
+    "private/observed-positions.json": "634e215d1d6d04923ffdd8b6a81598ee87320cd367c33525cae3d21b6a3c5a63",
+    "private/before-closed-hashes.json": "584208d889646765fdd6805333461f5991c513907065e9d8f4a32ba7818755fe",
+    "private/after-closed-hashes.json": "584208d889646765fdd6805333461f5991c513907065e9d8f4a32ba7818755fe",
+    "private/observed-closed-hashes.json": "584208d889646765fdd6805333461f5991c513907065e9d8f4a32ba7818755fe"
+  },
+  "sourceIdentitySha256": "dede4efe0faff1e31c31b61f76e35103065bad4aefe21b651b695bdcde3a76a5",
+  "previousRuntimeManifestSha256": "cb27e1c5ebab8de52d58556aa17c6b6a94562f1455c52a1076ba4c40dfdd70d7"
+}

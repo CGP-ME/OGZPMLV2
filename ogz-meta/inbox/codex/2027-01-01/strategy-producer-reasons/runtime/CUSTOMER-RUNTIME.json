@@ -1,0 +1,193 @@
+{
+  "sourceCommit": "37d56d41ed04f75071d525a95ef8e418fab68143",
+  "remoteCommitAtActivation": "37d56d41ed04f75071d525a95ef8e418fab68143",
+  "observedAt": "2027-01-01T11:10:17.998990+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3794034,
+      "status": "online",
+      "startedAtMs": 1798801779260,
+      "restartCount": 14,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "onlyPaperBotRestartedOnce": true,
+  "sourceFilesMatched": 679,
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Configured launch keys and named alternate-override absence checked in actual process environments; not equality of every environment variable",
+  "priorCompletedRecordsPreserved": 2491,
+  "completedRecordCountAfter": 2491,
+  "naturalCustomerFrames": 2,
+  "matchedReasonDisplayJoins": 26,
+  "missingReasonsAfter": 0,
+  "sameScopeRepairedOwners": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "BreakRetest",
+      "reason": "No qualifying break of a key level"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "EMATrendRetest",
+      "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798801740000"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "LiquiditySweep",
+      "reason": "Waiting for configured session open 14:30 UTC"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "NoWickImbalance",
+      "reason": "Current bullish NoWick formation does not align with none trend"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "OGZTPO",
+      "reason": "TPO warming up (1/30 candles)"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "OpeningRangeBreakout",
+      "reason": "Opening range is not closed; waiting until 1798814700000"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "PropSafeEMAPullback",
+      "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798801740000"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "RSI",
+      "reason": "RSI(5) 54.25 is not below the configured buy threshold 35"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "RSI2MeanReversion",
+      "reason": "RSI(2) 65.43266989604982 is not below long entry threshold 10; close 49545.3 is above SMA200 49418.931"
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "owner": "SmartMoneySweep",
+      "reason": "Current candle is outside the configured cash session"
+    }
+  ],
+  "postActivationFrameTimesVerified": true,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "limits": "Actual paper-bot activation and natural strategy-reason joins from public decision frames into the served customer heatbar. No settings Save, forced strategy, source/frame override, live broker fill, all-condition coverage or whole-stop acceptance. Isolated execution separately checks unchanged decisions, entries, pending orders, state and journals across the sixteen registration owners.",
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "entrySizingUnchanged": true,
+      "remainingQuantityPreserved": true
+    }
+  ],
+  "browser": {
+    "finishedAt": "2027-01-01T11:10:02.151Z",
+    "httpStatus": 200,
+    "cacheControl": "no-store\nno-store",
+    "servedSource": {
+      "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750"
+    },
+    "pageErrors": [],
+    "sourceOverride": false,
+    "fabricatedFrames": false,
+    "settingsChanged": false,
+    "configurationAndCredentialsPreserved": true
+  },
+  "activation": {
+    "argv": [
+      "pm2",
+      "restart",
+      "ecosystem.config.js",
+      "--only",
+      "ogz-prime-v2",
+      "--update-env"
+    ],
+    "startedAt": "2027-01-01T11:09:37.728237+00:00",
+    "completedAt": "2027-01-01T11:09:39.298757+00:00",
+    "sourceCommit": "37d56d41ed04f75071d525a95ef8e418fab68143",
+    "remoteCommit": "37d56d41ed04f75071d525a95ef8e418fab68143",
+    "exitCode": 0,
+    "authorization": "Trey standing necessary paper restart and observed-verification approval"
+  },
+  "custodyLimit": "Selected entry/owner/exit-contract fields, sizing, remaining quantity and prior completed-record identities/hashes only. Mutable exit/trailing fields, pending-order inventory, halt identity and transition-state equality are not certified."
+}
