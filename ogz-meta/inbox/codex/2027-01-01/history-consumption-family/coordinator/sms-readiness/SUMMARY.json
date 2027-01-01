@@ -1,0 +1,35 @@
+{
+  "reviewTree": "9d43256abedc0ec96f42db455d797c80d646dfc1",
+  "runs": {
+    "before-readiness": {
+      "checks": 9,
+      "failed": [
+        "normal_processor_restored_ivb_matches_reference",
+        "normal_processor_restored_output_matches_reference",
+        "mirror_processor_restored_ivb_matches_reference",
+        "mirror_processor_restored_output_matches_reference"
+      ],
+      "receiptSha256": "ee364113c2f2afe9bc1adebcd1a8aea54a0c035abe5f29d6ff71f7dc0b55ddfb",
+      "loadedSources": 155
+    },
+    "after-readiness": {
+      "checks": 9,
+      "failed": [],
+      "receiptSha256": "4dae191bdf9323bdeb59ecf39905e72b8b4da674bd9584d16b89992c33b78452",
+      "loadedSources": 155
+    },
+    "after-lifecycle": {
+      "checks": 21,
+      "failed": [],
+      "receiptSha256": "9d074785d06e98fe45287858bb53efd432a4679cec9ac756efe805085be7e7f1",
+      "loadedSources": 155
+    },
+    "after-owner": {
+      "checks": 47,
+      "failed": [],
+      "receiptSha256": "d042cfa205dc3003057e16b7910c758ba16cdcd205686d476a5f9380d9804698",
+      "loadedSources": 155
+    }
+  },
+  "limits": "Coordinator exact-source isolated before/after execution; independent follow-up and runtime proof remain separate."
+}

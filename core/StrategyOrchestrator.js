@@ -2000,8 +2000,8 @@ class StrategyOrchestrator {
         );
         const history = ctx.extras.strategyHistory;
         const sig = ctx.entriesEnabled === false
-          ? scopedSmartMoneySweep.observe(latestCandle, candles, history, ctx.extras.mtf)
-          : scopedSmartMoneySweep.update(latestCandle, candles, history, ctx.extras.mtf);
+          ? scopedSmartMoneySweep.observe(latestCandle, candles, history, ctx.extras.mtf, ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep'))
+          : scopedSmartMoneySweep.update(latestCandle, candles, history, ctx.extras.mtf, ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep'));
         const readiness = scopedSmartMoneySweep.historyStatus;
         ctx.historyReadiness.push({ ...readiness });
         if (readiness.status !== 'ready') return this._recordStrategyUnavailable({

@@ -1,0 +1,32 @@
+{
+  "archive": "evidence.tar.gz",
+  "sha256": "6560aa79b025c5724b8ac70b128ac98891e96ac686631356ef2c0f3111db2cb0",
+  "members": {
+    "after-owner.stdout": "42a5a01fbdfd59fa8ca564f6d201a628bd709f34fe55fbb19bcf4e2790691deb",
+    "after-lifecycle.json": "9d074785d06e98fe45287858bb53efd432a4679cec9ac756efe805085be7e7f1",
+    "after-owner.json": "d042cfa205dc3003057e16b7910c758ba16cdcd205686d476a5f9380d9804698",
+    "after-owner.stderr": "e4a5cb98da526396efc33a9dbce61c1168022417ce447883edfc46c2ea5c1fb5",
+    "before-readiness.stderr": "218efb6e208b5a97bb9f4f7d2308a51432817130a7ed5d012303cc52998555c3",
+    "after-lifecycle.command.json": "f92c781a5fe817eadcb12340f531b995bd13bf97d17f1f2086f6176035b1033f",
+    "after-readiness.json": "4dae191bdf9323bdeb59ecf39905e72b8b4da674bd9584d16b89992c33b78452",
+    "after-readiness.stderr": "218efb6e208b5a97bb9f4f7d2308a51432817130a7ed5d012303cc52998555c3",
+    "after-lifecycle.stdout": "ee995938ab8b738b8bb946636c093784ab85858d5dcdb07d2c75f3d88349cfbb",
+    "after-readiness.stdout": "ba5024be50b1413a872e99930b46f65e5a4806aed9b7263ade7d10afa036494e",
+    "after-readiness.command.json": "138cfa249d64cfb0cfb7b2ecfae244005053dc9fce14a7f7de5a0449e3a40f76",
+    "after-owner.command.json": "f5b0aef774a326abdb0a56d3608418e15d1c458bd3129f73b39cafd7e351105e",
+    "before-readiness.command.json": "dcf23c69bf9d4353c73c79da04e01aea0e2e1b61eb534c90810f6653e5306369",
+    "after-lifecycle.stderr": "36ef5bb0b172692914b113b69932c129eaf837cf40573905029ef9b2689f5b83",
+    "before-readiness.stdout": "f9898cff86d535cf5f9481e4dbc3d876eab89567f9fa285295028b7242eae2f3",
+    "run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "before-readiness.json": "ee364113c2f2afe9bc1adebcd1a8aea54a0c035abe5f29d6ff71f7dc0b55ddfb",
+    "fixtures/owner-review.cjs": "75e8ceda0b12f0b8ba7f96e1d1037a6ee1942203b37df7f05d69a88c959962c1",
+    "fixtures/source-pin-corrected.json": "d7fe98dda327df98ed2840e7528a9307c8f8b6d7270e32b237aa3000970a7421",
+    "fixtures/review-library.cjs": "bdb708f97580af89221ffa2f7e5c801800473bd0ebb9cafdd7ca70c7cb4d5e54",
+    "fixtures/lifecycle-review.cjs": "0ebb841a997847c1691f3e2446661dff340f57c469ca5c0ca879bbacee54ba0b",
+    "fixtures/readiness-processor-review.cjs": "bcdf910ce8f873eef9167c19eba8bb6e50abd3e41bec952df475a394f754bd23",
+    "fixtures/source-pin-ready.json": "6a13efb61adf8f466effb1d21ad8f0c463fcb3e5d7b3e152889e882191bab85d"
+  },
+  "source": "Coordinator implementation verification against independent readiness-restoration reproducer, January 1 2027.",
+  "whyKept": "Preserve exact before failure and corrected producer/consumer/lifecycle output with source identities; does not replace independent review.",
+  "restore": "Extract in this directory; command receipts record isolated reproduction."
+}

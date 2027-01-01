@@ -1,0 +1,87 @@
+{
+  "reviewer": "/root/stop3_tally_check",
+  "question": "How does SmartMoneySweep consumption of available native history at startup/recovery fail or cost money in production?",
+  "candidateTree": "9d43256abedc0ec96f42db455d797c80d646dfc1",
+  "base": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "frozenAt": "2027-01-01T13:46:07.423889+00:00",
+  "conclusion": "No remaining defect reproduced in the bounded reviewed history-consumption behavior. Both preserved late-session and profile-readiness restoration failures are resolved on this exact tree. Source/isolated verdict only; delivery and runtime remain separate.",
+  "counts": {
+    "candidateChecks": 77,
+    "passed": 77,
+    "failed": 0,
+    "priorOrdinaryRecordComparisons": 23,
+    "priorOrdinaryRecordComparisonsPassed": 23
+  },
+  "runs": {
+    "readiness-owner-1": {
+      "checks": 47,
+      "passed": 47,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "readiness-owner-1.command.json",
+      "results": "readiness-owner-1.json"
+    },
+    "readiness-lifecycle-1": {
+      "checks": 21,
+      "passed": 21,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "readiness-lifecycle-1.command.json",
+      "results": "readiness-lifecycle-1.json"
+    },
+    "readiness-processor-1": {
+      "checks": 9,
+      "passed": 9,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "readiness-processor-1.command.json",
+      "results": "readiness-processor-1.json"
+    }
+  },
+  "resolvedEvidence": {
+    "originalLateSessionFailure": "Retained initial REVIEW.json/treeaf0ef0c:missing first IVB break after later bar observation changed long/short confidence0.975->0.775. Original47 checks now all pass, including actual processor/native capture contrast.",
+    "readinessFailure": "Retained CORRECTED-REVIEW.json/tree5429813:129 qualified profile bars initially unavailable, then older prefix restored and row162 admitted,163 qualified bars ready. New candidate now reconstructs earlier first IVB break and both actual processor outputs equal chronological reference: BUY0.775 stop109.7697 TP111.15535714285713; SELL0.775 stop130.2897 TP128.84464285714284.",
+    "scope": "This corrects consumption of supplied valid history; no thresholds, scores, sizes, configuration or strategy policy changed in reviewed diff."
+  },
+  "preserved": [
+    "Long/short ordinary startup and forward-gap behavior; prior passing47-check record set matches exactly except the intentionally corrected lastObservedCandleTime bookkeeping while unavailable.",
+    "Actual consumed sweep identities survive current-session restoration; eligibility-window expiry, disabled observation and native cutoff behavior pass.",
+    "Session observation map is bounded to current UTC observation day in executed examples; next-day map reset passes.",
+    "Genuine129/130 profile shortage still reports unavailable before restoration; readiness threshold remains130 for this default15m RTH configuration."
+  ],
+  "sourceEvidence": [
+    "modules/SmartMoneySweep.js:203-235 suppresses recursive history replay during a historical observation while preserving each native cutoff",
+    "modules/SmartMoneySweep.js:242-256 profile readiness/usable profile precedes actual-observation cursor advancement",
+    "modules/SmartMoneySweep.js:207-223 same-session missing observation rebuild retains consumption and starting CVD",
+    "core/StrategyOrchestrator.js:1989-2004 supplies existing minimumHistory50 to enabled/disabled owner; its only diff against base is the fifth argument"
+  ],
+  "limits": [
+    "All236 source/config files pinned before imports; each run155 loaded source files matches tree9d43256 exactly. The basecb2ecffe includes already delivered ORB history code; no unrelated working sibling was loaded.",
+    "Actual CandleProcessor historical/backfill/current ingestion, CandleStore, native MTF capture, TradingLoop decision input and registered SMS closure executed with synthetic valid native bars.",
+    "Common full native admission/fence/warmup/async-backfill proof reused with allten source files identical. Full native callback, provider/network and actual reconnect transition were not repeated.",
+    "No actual selected winner/order/fill/sizing/journal, PM2 activation, customer browser or profitability calibration; no live incident or dollar gain/loss claimed.",
+    "No source/settings/Git mutation by reviewer. Earlier neutral-reason authorship is disclosed; current history corrections independently reviewed without author results."
+  ],
+  "filesSha256": {
+    "READINESS-SOURCE.json": "1b12fc86cf7438b10085b0bdb7ed66ea56e86cc58620b4924c34691e43b7dec8",
+    "READINESS-REUSED-ADMISSION-SOURCE.json": "72f2e19e80428fe6184b96cb8d719799d8c48590a4ba36bba793d9cac43550b5",
+    "READINESS-PRESERVATION.json": "3cfde308b6de9aa8bbc73991ee50b51040dbb6f210d321ca34d9d2c133d85d65",
+    "fixtures/source-pin-readiness.json": "ee471d292902dd64e1c0abe49c43db47a278cb69948afbc275c2e2d724193857",
+    "fixtures/review-library.cjs": "bdb708f97580af89221ffa2f7e5c801800473bd0ebb9cafdd7ca70c7cb4d5e54",
+    "fixtures/owner-review.cjs": "75e8ceda0b12f0b8ba7f96e1d1037a6ee1942203b37df7f05d69a88c959962c1",
+    "fixtures/lifecycle-review.cjs": "0ebb841a997847c1691f3e2446661dff340f57c469ca5c0ca879bbacee54ba0b",
+    "fixtures/readiness-processor-review.cjs": "bcdf910ce8f873eef9167c19eba8bb6e50abd3e41bec952df475a394f754bd23",
+    "readiness-owner-1.json": "d042cfa205dc3003057e16b7910c758ba16cdcd205686d476a5f9380d9804698",
+    "readiness-owner-1.command.json": "dcf35684dd723015236b9d168b0cc32cb1115a059925888f68fa1368dae40340",
+    "readiness-owner-1.stdout": "4ac575245c0adc4120d19f2da0abdda7df799be2f0032e895e69ce66b3520b5d",
+    "readiness-owner-1.stderr": "e4a5cb98da526396efc33a9dbce61c1168022417ce447883edfc46c2ea5c1fb5",
+    "readiness-lifecycle-1.json": "9d074785d06e98fe45287858bb53efd432a4679cec9ac756efe805085be7e7f1",
+    "readiness-lifecycle-1.command.json": "f6a1dbd4e8d71edd5ac55ca38ea6805d0efc7272dbd47932dc26d11daaaec8ca",
+    "readiness-lifecycle-1.stdout": "28074b64f75ccda4755e8fc167fcb16e49ed7a0d39cddb9ce86463a414e6a4a0",
+    "readiness-lifecycle-1.stderr": "36ef5bb0b172692914b113b69932c129eaf837cf40573905029ef9b2689f5b83",
+    "readiness-processor-1.json": "4dae191bdf9323bdeb59ecf39905e72b8b4da674bd9584d16b89992c33b78452",
+    "readiness-processor-1.command.json": "a9e627c28c59720f675ebfa2df151974186c44d845afcefde10c2c550eff5c19",
+    "readiness-processor-1.stdout": "b8997cc681b6bd17e819054366223a974f57aed3a739c69734b1a49b2a6bdad6",
+    "readiness-processor-1.stderr": "218efb6e208b5a97bb9f4f7d2308a51432817130a7ed5d012303cc52998555c3"
+  }
+}

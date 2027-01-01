@@ -65,6 +65,10 @@ class SmartMoneySweep {
     this.consumedLongSweeps = new Set();
     this.consumedShortSweeps = new Set();
     this.candleTimes = new WeakMap();
+    this.lastObservedCandleTime = null;
+    this.observationDay = '';
+    this.sessionCandles = new Map();
+    this.sessionCvdAtStart = 0;
 
   }
 
@@ -188,16 +192,54 @@ class SmartMoneySweep {
     };
   }
 
-  update(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, true, history, nativeSnapshot); }
+  update(candle, priceHistory, history, nativeSnapshot, minimumHistory = 1) { return this._update(candle, priceHistory, true, history, nativeSnapshot, minimumHistory); }
 
-  observe(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, false, history, nativeSnapshot); }
+  observe(candle, priceHistory, history, nativeSnapshot, minimumHistory = 1) { return this._update(candle, priceHistory, false, history, nativeSnapshot, minimumHistory); }
 
   _noEntry(reason, emitEntries) {
     return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
   }
 
-  _update(candle, priceHistory, emitEntries, history, nativeSnapshot) {
+  _update(candle, priceHistory, emitEntries, history, nativeSnapshot, minimumHistory = 1, observeHistory = true) {
     this._applyConfig(this.configProvider());
+    const currentDay = this._getCandleTime(candle)?.date.toISOString().slice(0, 10);
+    let observationHistory = priceHistory;
+    const restoredSessionBar = observeHistory && currentDay === this.observationDay
+      && priceHistory?.slice(minimumHistory - 1).some(prior => t(prior) < t(candle)
+        && t(prior) <= this.lastObservedCandleTime
+        && this._getCandleTime(prior)?.date.toISOString().slice(0, 10) === currentDay
+        && !this.sessionCandles.has(t(prior)));
+    if (restoredSessionBar) {
+      const available = new Map(this.sessionCandles);
+      for (const prior of priceHistory) available.set(t(prior), prior);
+      observationHistory = [...available.values()].sort((left, right) => t(left) - t(right));
+      const firstSessionIndex = observationHistory.findIndex((prior, index) => index >= minimumHistory - 1
+        && this._getCandleTime(prior)?.date.toISOString().slice(0, 10) === currentDay);
+      this.lastObservedCandleTime = firstSessionIndex > 0 ? t(observationHistory[firstSessionIndex - 1]) : null;
+      this.sessionCandles.clear();
+      this.cvd = this.sessionCvdAtStart;
+      // Rebuild observation state only. Actual consumed sweep identities stay
+      // authoritative while historical observe calls cannot consume entries.
+      this.resetDaily();
+    }
+    // Reconstruct eligible earlier observations, including the first IVB break,
+    // using only native evidence available by each historical candle's end.
+    for (let index = minimumHistory - 1; observeHistory && observationHistory && index < observationHistory.length - 1; index++) {
+      const prior = observationHistory[index];
+      const priorTime = t(prior);
+      if (priorTime >= t(candle) || (this.lastObservedCandleTime != null && priorTime <= this.lastObservedCandleTime)) continue;
+      const priorHistory = history?.candles ? {
+        ...history, cutoff: prior.etime, candles: history.candles.filter(row => row.etime <= prior.etime),
+      } : history;
+      const priorSnapshot = nativeSnapshot ? { ...nativeSnapshot, candleEndTime: prior.etime } : nativeSnapshot;
+      this._update(prior, observationHistory.slice(0, index + 1), false, priorHistory, priorSnapshot, minimumHistory, false);
+    }
+    if (this.observationDay !== currentDay) {
+      this.observationDay = currentDay;
+      this.sessionCandles.clear();
+      this.sessionCvdAtStart = this.cvd;
+    }
+    this.sessionCandles.set(t(candle), candle);
     this.historyStatus = this.describeHistory(candle, history);
     if (this.historyStatus.status !== 'ready') return this._noEntry(this.historyStatus.reason, emitEntries);
     if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return this._noEntry(`Sweep history requires ${this.minimumHistoryBars} candles; received ${priceHistory?.length || 0}`, emitEntries);
@@ -209,6 +251,9 @@ class SmartMoneySweep {
     const vpSlice = this._buildVpSlice(history.candles, this.historyStatus.required);
     const vp = this._computeVolumeProfile(vpSlice);
     if (!vp) return this._noEntry('Native history did not produce a usable volume profile', emitEntries);
+    // Unavailable history has not been observed by the strategy. Let restored
+    // native history supply those observations before the next current decision.
+    this.lastObservedCandleTime = t(candle);
 
     // ─── Step 2: IVB ───
     this._updateIVB(candle, nativeSnapshot);

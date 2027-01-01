@@ -1,0 +1,10 @@
+{
+  "base": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "tree": "9d43256abedc0ec96f42db455d797c80d646dfc1",
+  "owner": "SmartMoneySweep",
+  "files": {
+    "modules/SmartMoneySweep.js": "a5889a9763e241c87bd4a8e3bd3b874e8d2a5a14b427ef565c1660508f21e1ee",
+    "core/StrategyOrchestrator.js": "3556c325160028a7327adb10a3f979513bacc4a5501ceeb45697f8c78fd7b6c0"
+  },
+  "qualification": "Second correction: only actual ready profile observations advance the cursor; historical calls do not recursively replay history. No readiness or strategy policy changed."
+}

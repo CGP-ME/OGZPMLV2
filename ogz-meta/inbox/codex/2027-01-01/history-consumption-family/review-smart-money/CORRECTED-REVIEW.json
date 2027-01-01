@@ -1,0 +1,103 @@
+{
+  "reviewer": "/root/stop3_tally_check",
+  "question": "How does SmartMoneySweep consumption of available native history at startup/recovery fail or cost money in production?",
+  "candidateTree": "54298135779f9e06dfe8641536a2f2bfec1e166e",
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "frozenAt": "2027-01-01T13:39:15.049578+00:00",
+  "conclusion": "Remaining reproduced readiness-restoration defect; original same-session late-gap failures are corrected. Candidate not clear for complete history-consumption delivery.",
+  "counts": {
+    "checks": 77,
+    "passed": 69,
+    "failed": 8,
+    "distinctRemainingCauses": 1
+  },
+  "runs": {
+    "corrected-owner-1": {
+      "checks": 47,
+      "passed": 47,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-owner-1.command.json",
+      "results": "corrected-owner-1.json"
+    },
+    "corrected-lifecycle-1": {
+      "checks": 21,
+      "passed": 17,
+      "failed": [
+        "normal_readiness_restoration_direction_matches_chronological",
+        "normal_readiness_restoration_output_matches_chronological",
+        "mirror_readiness_restoration_direction_matches_chronological",
+        "mirror_readiness_restoration_output_matches_chronological"
+      ],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-lifecycle-1.command.json",
+      "results": "corrected-lifecycle-1.json"
+    },
+    "corrected-readiness-processor-1": {
+      "checks": 9,
+      "passed": 5,
+      "failed": [
+        "normal_processor_restored_ivb_matches_reference",
+        "normal_processor_restored_output_matches_reference",
+        "mirror_processor_restored_ivb_matches_reference",
+        "mirror_processor_restored_output_matches_reference"
+      ],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-readiness-processor-1.command.json",
+      "results": "corrected-readiness-processor-1.json"
+    }
+  },
+  "finding": {
+    "id": "SMS-READINESS-RESTORE",
+    "trigger": "Registered owner receives rows33..161 of the retained synthetic RTH fixture:129 valid native15m candles, below the unchanged130 qualified profile requirement. All current-session rows156..161 are present. Older rows0..32 then arrive through actual CandleProcessor.handleBackfillSuccess; row162 is admitted and real TradingLoop.captureDecisionInput supplies163 qualified candles.",
+    "actual": "The earlier unavailable calls marked all current-session rows observed without running IVB. Restoring only prior-day profile history does not trigger the same-day missing-bar rebuild; old observations are skipped. Current IVB direction remains0 rather than chronological+1/-1.",
+    "productionConsumer": "Actual SmartMoneySweep registered closure returns BUY/SELL confidence0.625 and two conditions rather than0.775 and three. Long takeProfit110.80357142857142 vs111.15535714285713; short129.19642857142856 vs128.84464285714284. Stop and action direction remain the same in this fixture. These are consumer-visible trading instructions; no executed trade or realized P&L is asserted.",
+    "sourceEvidence": [
+      "modules/SmartMoneySweep.js:207-211 rebuild detection requires a missing current-day timestamp",
+      "modules/SmartMoneySweep.js:227-245 skips already observed timestamps and writes session/cursor before profile readiness return",
+      "modules/SmartMoneySweep.js:257 IVB update happens only after readiness",
+      "modules/SmartMoneySweep.js:647-651 first breakout establishes direction",
+      "modules/SmartMoneySweep.js:839-845 direction changes condition scoring; mirrored short branch uses same condition",
+      "modules/SmartMoneySweep.js:405-414 confidence tiers;1042 and1071 condition-based take-profit selection",
+      "core/StrategyOrchestrator.js:1989-2009 outer50-bar gate allows129-bar invocation, forwards history and calls actual owner before reporting profile readiness",
+      "core/StrategyOrchestrator.js:2023-2045 forwards confidence and levels"
+    ],
+    "receipt": "corrected-readiness-processor-1.json",
+    "classification": "Same authorized missing-history-consumption family; no readiness threshold or trading policy change requested."
+  },
+  "working": [
+    "All47 original checks pass, including long/short original late same-day restoration and the actual processor/capture contrast.",
+    "Current-session history restoration preserves actual consumed sweep identity separately for each direction; it does not replay that consumed direction.",
+    "Consumed identities expire after they leave configured sweep offsets. Disabled observation does not add consumed identities.",
+    "Native cutoff does not observe the future first break; forward history records that break.",
+    "Observation map contains only current UTC observation day and resets on next day in direct owner execution. This is bookkeeping proof, not actual session transition runtime."
+  ],
+  "preservedEvidence": "Initial REVIEW.json and all earlier attempts remain unchanged. CORRECTED-REUSED-ADMISSION-SOURCE.json also corrects the earlier SMS admission record prose typo saying ORB; source equality and prior receipt are unchanged.",
+  "limits": [
+    "Independent review applies exactly to immutable tree54298135779f9e06dfe8641536a2f2bfec1e166e, not subsequent author or host changes. All236 source/config pin entries applied before imports; each controlling run loaded155 exact pinned source files.",
+    "Real native ingestion, store, MTF cutoff, decision-input capture and registered producer/consumer executed with synthetic native data. Entry-enabled calls used; prior complete native admission/fence/warmup proof is reused only after ten-file byte comparison. Full runner callback, actual reconnect transition and native provider transport were not rerun here.",
+    "No broker/network calls, PM2 activation, live orders, sizing/fills/journals, customer browser or profitability calibration. Source delivery and runtime remain parent-owned.",
+    "No source/settings/Git mutations. Earlier authorship of neutral reason metadata is disclosed; no authorship of this history correction and no author reports used."
+  ],
+  "filesSha256": {
+    "CORRECTED-SOURCE.json": "69bab713ccd2340985c6d1ec1d3089b2f09ef37c7c171a5e2f531ceea127315b",
+    "CORRECTED-REUSED-ADMISSION-SOURCE.json": "ec00215277b6f04f3adb339d0ea86007f15765aacffb1e2a1b00f185e7904e3d",
+    "fixtures/source-pin-corrected.json": "d7fe98dda327df98ed2840e7528a9307c8f8b6d7270e32b237aa3000970a7421",
+    "fixtures/review-library.cjs": "bdb708f97580af89221ffa2f7e5c801800473bd0ebb9cafdd7ca70c7cb4d5e54",
+    "fixtures/owner-review.cjs": "75e8ceda0b12f0b8ba7f96e1d1037a6ee1942203b37df7f05d69a88c959962c1",
+    "fixtures/lifecycle-review.cjs": "0ebb841a997847c1691f3e2446661dff340f57c469ca5c0ca879bbacee54ba0b",
+    "fixtures/readiness-processor-review.cjs": "bcdf910ce8f873eef9167c19eba8bb6e50abd3e41bec952df475a394f754bd23",
+    "corrected-owner-1.json": "faf8dfbd66e3a0399a7631df12066470ba9c7181009a3884fe0292bf9fb0f145",
+    "corrected-owner-1.command.json": "61cf19dcaf02a8ed9d2e760bc73966e0ff3160c0d16b43c1dd6170e36039b209",
+    "corrected-owner-1.stdout": "3a170c9f8c6f6895b58cb086c42a1cd3e3090575c4d0a7b39bf9965e348701fc",
+    "corrected-owner-1.stderr": "e4a5cb98da526396efc33a9dbce61c1168022417ce447883edfc46c2ea5c1fb5",
+    "corrected-lifecycle-1.json": "b089dc8a5a23c00cafdced9256e581d69c67f4640b29a6153527aed091584896",
+    "corrected-lifecycle-1.command.json": "2e7584eab96a55e66f229ce2550035ed497be02efd6e13b18f30f149e42d4158",
+    "corrected-lifecycle-1.stdout": "705b79fed04f8704cef4eefc5ab70c799580d70d5d7e875d417a477c647622e3",
+    "corrected-lifecycle-1.stderr": "36ef5bb0b172692914b113b69932c129eaf837cf40573905029ef9b2689f5b83",
+    "corrected-readiness-processor-1.json": "ee364113c2f2afe9bc1adebcd1a8aea54a0c035abe5f29d6ff71f7dc0b55ddfb",
+    "corrected-readiness-processor-1.command.json": "7746809c5dbe2f4947e39b4011a76faf68afbee9f12cb899fa752b3230af4d92",
+    "corrected-readiness-processor-1.stdout": "2372727375b1466218b4cfa2b50364e4e5366c42680f56e1f13adffa549db52d",
+    "corrected-readiness-processor-1.stderr": "218efb6e208b5a97bb9f4f7d2308a51432817130a7ed5d012303cc52998555c3"
+  }
+}

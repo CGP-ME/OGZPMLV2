@@ -9,9 +9,9 @@ The [sixteen-registration census](strategies/REPORT.md) maps each real consumer.
 | OGZTPO | 250 supplied bars become one observation and remain unready | Corrected startup and delayed REST recovery; clean independent executable review of tree `124e41d9`. Delivered/pushed `6d183004`; actual paper/browser activation pending. [Owner evidence](tpo/README.md), [review](review-tpo/REVIEW.json). |
 | LiquiditySweep | Opening/reversal setup omitted; current eligible sell missed | Startup and delayed REST restoration corrected. Clean independent review tree `6b2b0bff`; separate source delivery recorded in changelog. Activation pending. |
 | OpeningRangeBreakout | Native opening range exists but FVG scan has one of three observations | Startup and delayed restoration corrected; independent tree `6eddb26e` clears current LIMIT/lifecycle contrasts. Separate delivery in changelog; activation pending. [Review](review-opening-range/CORRECTED-REVIEW.json). |
-| SmartMoneySweep | Prior first-break direction omitted; current selected direction differs | Authorized owner correction in progress. |
+| SmartMoneySweep | Prior first-break direction omitted; current selected direction differs | Startup, late-session and readiness restoration corrected. Independent 77/77 execution checks on tree `9d43256a`; separate delivery in changelog; activation pending. [Review](review-smart-money/READINESS-REVIEW.json). |
 | BreakRetest | Prior break/battle setup omitted; current long/short confirmation missed | Authorized owner correction in progress. |
-| NoWickImbalance | Prior formation omitted; current long/short rejection missed | Authorized owner correction in progress. |
+| NoWickImbalance | Prior formation omitted; current long/short rejection missed | Corrected with consumed/retired formation preservation. Independent review tree `338cda28`; delivered/pushed `4fa0aa05`; activation pending. [Review](review-no-wick/REVIEW.json). |
 | MADynamicSR | Prior swings/SR omitted; current confidence differs | Authorized owner correction in progress. |
 | EMASMACrossover | Prior crossover state omitted; supported event-only entry missed | Authorized owner correction in progress. |
 

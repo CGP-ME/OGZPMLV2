@@ -1,0 +1,255 @@
+{
+  "completedAt": "2027-01-01T13:30:36.242932+00:00",
+  "question": "How does SmartMoneySweep native history consumption at startup/recovery fail or cost money in production?",
+  "candidateTree": "af0ef0c02705c694f2e35a419f5e64e41a61460e",
+  "base": "6d18300475676e24437895f27a91eb1d916ea5b4",
+  "verdict": "Reachable late-history first-IVB-break recovery omission remains; initial startup and forward-history correction credited.",
+  "scope": "Two-file immutable candidate only: modules/SmartMoneySweep.js and core/StrategyOrchestrator.js. No source, settings, Git, runtime or provider mutations by reviewer.",
+  "priorExposure": [
+    "Family intake census and prior independent TPO/BreakRetest/ORB native-history reviews",
+    "Earlier no-entry reason-metadata authorship for SMS; no authorship of this history repair; no history author results read."
+  ],
+  "finding": {
+    "id": "SMS-HISTORY-RECOVERY-1",
+    "classification": "Reproduced actual owner/registered caller and enabled-entry CandleProcessor/capture path, with source-qualified common native admission proof reused.",
+    "trigger": "History through157 contains complete current-session IVB window; missing158 contains first upward IVB break, later161 establishes downward break before REST158-160 is supplied. Current163 arrives after recovery with164 qualified native RTH candles. Mirrored input reverses directions.",
+    "source": [
+      "modules/SmartMoneySweep.js:204-214 replays only candles newer than lastObservedCandleTime, so recovered earlier first-break bars remain excluded.",
+      "modules/SmartMoneySweep.js:619-623 sets only the first observed IVB breakout while ivbDirection is zero.",
+      "modules/SmartMoneySweep.js:811-817 and894-900 add one scoring condition for IVB direction alignment.",
+      "modules/SmartMoneySweep.js:383-385 maps5 conditions to0.975 and4 to0.775 using unchanged configured tiers.",
+      "core/StrategyOrchestrator.js:2000-2004 passes full history/cutoff/native capture to owner;2023-2045 forwards owner confidence into candidate.",
+      "core/TradingLoop.js:1031-1043 captures completed native retained history; CandleProcessor:973-1032 restores earlier rows."
+    ],
+    "execution": {
+      "supplied": 164,
+      "qualifiedProfile": 164,
+      "requiredProfile": 130,
+      "ivbWindowComplete": true,
+      "actualLongIvbDirection": -1,
+      "referenceLongIvbDirection": 1,
+      "actualShortIvbDirection": 1,
+      "referenceShortIvbDirection": -1,
+      "actualConditions": 4,
+      "referenceConditions": 5,
+      "actualConfidence": 0.775,
+      "referenceConfidence": 0.975,
+      "entryDirectionPreservedInTheseInputs": true,
+      "exitGeometryEqualInTheseInputs": true,
+      "reproducedBothDisabledPriorObservationAndEnabledPriorCalls": true,
+      "realIngestionCaseEntriesEnabledThroughout": true
+    },
+    "consequence": "Incorrect retained first-break direction removes the valid IVB condition and lowers the current candidate confidence by0.20 on the configured0..1 scale. The registered consumer exposes that lower score to strategy filtering/ranking; no actual trade selection, position-size loss, fill or dollar loss was measured.",
+    "receipts": [
+      "owner-candidate-3.json late_middle and late_middle_enabled, normal and mirror",
+      "owner-candidate-3.json real_processor_recovery: historical ingestion\u2192newer native\u2192handleBackfillSuccess\u2192current close\u2192TradingLoop capture\u2192real registered SMS closure"
+    ],
+    "admission": "REUSED-ADMISSION-SOURCE.json shows10 shared native admission/ingestion files exactly equal the accepted corrected-TPO native path, including its executed fence/entry-gate/async recovery sequence. This packet independently executes SMS consumers but does not rerun the full callback."
+  },
+  "verification": {
+    "candidateChecks": 47,
+    "candidatePassed": 37,
+    "differences": [
+      "normal_late_middle_ivb",
+      "normal_late_middle_decision",
+      "normal_late_middle_enabled_ivb",
+      "normal_late_middle_enabled_decision",
+      "mirror_late_middle_ivb",
+      "mirror_late_middle_decision",
+      "mirror_late_middle_enabled_ivb",
+      "mirror_late_middle_enabled_decision",
+      "real_processor_current_ivb",
+      "real_processor_current_output"
+    ],
+    "basePassed": 27,
+    "working": [
+      "Insufficient outer history49 and profile history129 remain unavailable without fabricated native data",
+      "Cold130/158/162/164-bar state/current output equals sequential observation in both mirrors",
+      "Historical native profile and IVB snapshots obey each historical candle cutoff",
+      "Forward catch-up before a later observation preserves first breakout direction/current score",
+      "Disabled observation does not emit a top-level candidate or consume sweep identity; re-enabling emits current candidate",
+      "Previously consumed directional candle identity is not emitted again on repeated current or restored older history",
+      "Opposite direction remains separately eligible under existing long/short consumed-set semantics"
+    ],
+    "consumptionActionScoreExitAndIdentityPreservedVsBase": true,
+    "consumptionComparison": [
+      {
+        "label": "normal",
+        "on": {
+          "direction": "buy",
+          "confidence": 0.975,
+          "overrideLevels": {
+            "stopLoss": 110.2682,
+            "takeProfit": 111.66071428571428
+          }
+        },
+        "again": {
+          "direction": "sell",
+          "confidence": 0.625,
+          "overrideLevels": {
+            "stopLoss": 110.9318,
+            "takeProfit": 109.9835
+          }
+        },
+        "beforeLong": [],
+        "beforeShort": [],
+        "afterLong": [
+          1799078400000
+        ],
+        "afterShort": [],
+        "finalLong": [
+          1799078400000
+        ],
+        "finalShort": [
+          1799078400000
+        ]
+      },
+      {
+        "label": "normal",
+        "first": {
+          "direction": "buy",
+          "confidence": 0.975,
+          "overrideLevels": {
+            "stopLoss": 110.2682,
+            "takeProfit": 111.66071428571428
+          }
+        },
+        "restore": {
+          "direction": "sell",
+          "confidence": 0.625,
+          "overrideLevels": {
+            "stopLoss": 110.9318,
+            "takeProfit": 109.9835
+          }
+        },
+        "beforeLong": [
+          1799078400000
+        ],
+        "beforeShort": [],
+        "afterLong": [
+          1799078400000
+        ],
+        "afterShort": [
+          1799078400000
+        ]
+      },
+      {
+        "label": "mirror",
+        "on": {
+          "direction": "sell",
+          "confidence": 0.975,
+          "overrideLevels": {
+            "stopLoss": 129.78820000000002,
+            "takeProfit": 128.3392857142857
+          }
+        },
+        "again": {
+          "direction": "buy",
+          "confidence": 0.625,
+          "overrideLevels": {
+            "stopLoss": 129.0118,
+            "takeProfit": 130.0165
+          }
+        },
+        "beforeLong": [],
+        "beforeShort": [],
+        "afterLong": [],
+        "afterShort": [
+          1799078400000
+        ],
+        "finalLong": [
+          1799078400000
+        ],
+        "finalShort": [
+          1799078400000
+        ]
+      },
+      {
+        "label": "mirror",
+        "first": {
+          "direction": "sell",
+          "confidence": 0.975,
+          "overrideLevels": {
+            "stopLoss": 129.78820000000002,
+            "takeProfit": 128.3392857142857
+          }
+        },
+        "restore": {
+          "direction": "buy",
+          "confidence": 0.625,
+          "overrideLevels": {
+            "stopLoss": 129.0118,
+            "takeProfit": 130.0165
+          }
+        },
+        "beforeLong": [],
+        "beforeShort": [
+          1799078400000
+        ],
+        "afterLong": [
+          1799078400000
+        ],
+        "afterShort": [
+          1799078400000
+        ]
+      }
+    ],
+    "comparisonExclusions": "Within-candidate state checks exclude only the returned output, checked separately; include IVB coverage/direction, CVD, readiness, last timestamp, consumed identities. Cross-version consumption comparison is deliberately limited to current action/confidence/exits and consumed identities; old baseline lacks historical state initialization, so full state equality is not asserted.",
+    "nonFinding": "CVD accumulated state changes with observation history; divergence calculation reconstructs from supplied priceHistory. No separate CVD financial defect was claimed."
+  },
+  "sourceChecks": {
+    "owner-candidate-3": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "bab0caead9e0b1bf33ef6708552299acc159a814d8378372cd1d3b290c5e8e98"
+    },
+    "owner-base-3": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "1e912407464a5aa6c10a50b317d9e24992bc15379fecfb0ef836547dce14fcfe"
+    }
+  },
+  "failedAttempt": "owner-review-attempt-1.cjs asserted disabled result must be literal null and all later directions must be absent. Actual consumer returns directionless evaluation and maintains separate long/short consumed identities. Preserved attempts show this; corrected assertions verify original directional identity and do not impose a new exclusivity policy.",
+  "limits": [
+    "Synthetic valid OHLC/RTH/native data and isolated execution; no network/provider, PM2, actual broker order/fill or customer proof.",
+    "Full native callback/fence admission reused through exact source qualification; owner, registered closure, native cutoff and recovery ingestion independently executed.",
+    "No full reconnect/session-start lifecycle or runtime activation.",
+    "Financial consequence demonstrated at authoritative current confidence/candidate boundary; downstream winner and realized P&L not executed.",
+    "No proposed trading policy or calibration change."
+  ],
+  "artifactHashes": {
+    "owner-candidate-1.stderr": "f55e67b72e721fb005cc1e600649878da6c4af027d923624f6b96564640c5d29",
+    "owner-candidate-1.stdout": "100520ad91094e172987004173a72e8196f87fbafdaa7e8a02f5ae23077d3adf",
+    "REUSED-ADMISSION-SOURCE.json": "719e9f6fbf3a997d01373ebe2d5ad8d01382305511f0e172d9b8169d9bdc084a",
+    "owner-base-2.command.json": "87cb66195ab2b1dd5661a6b5fbbb9bf27d340d48be50cfaf06f1095942d05246",
+    "owner-base-3.json": "1e912407464a5aa6c10a50b317d9e24992bc15379fecfb0ef836547dce14fcfe",
+    "owner-base-2.json": "ea13fdcc428af68e3e42e4a7a92611ccb55d990d88684352118013faa450d163",
+    "owner-base-3.command.json": "78afbe6af1ba0fdd1ef8d0d18f41e99582eb3cae46561f5011390c39ab7fee97",
+    "owner-candidate-3.json": "bab0caead9e0b1bf33ef6708552299acc159a814d8378372cd1d3b290c5e8e98",
+    "owner-base-2.stderr": "f55e67b72e721fb005cc1e600649878da6c4af027d923624f6b96564640c5d29",
+    "owner-candidate-1.command.json": "cead31ba87fe61cc9f72c46973e5a246baa3be5b9d63d6e7c92f26e891614e6d",
+    "SOURCE.json": "c88e3213ef8ce798eeecfd85d47d61b89a19ae3f67f87f54fa0f307a3c886654",
+    "owner-base-2.stdout": "db404c27be26add617a3bfe7224d67d02e5f2e4e4ad3650a687f3ef18529ffcf",
+    "owner-candidate-2.command.json": "c8b067e11a5900a36bc5e5b11049cc9322e6b12b72d992d1e4fa106a09c2f951",
+    "LOADED-SOURCE-CHECK.json": "7a0acdeb209b65829aec9d112e9eac980bdb1e7566aa799eb2b1577be543061f",
+    "owner-candidate-2.stderr": "f55e67b72e721fb005cc1e600649878da6c4af027d923624f6b96564640c5d29",
+    "owner-base-3.stdout": "bad79f76d3b463531ac0c4add3cfa92526afabc921d30cd25ae869c3ce3ded48",
+    "owner-base-1.command.json": "34b4706cf61a93c19297c258edee90709c0d7535a2a94981ad0d3348cf06c780",
+    "owner-candidate-1.json": "ce81bd05fe541d4c91bb06c1ea4ae22b5f1590c71f2a34e115e0a9fda93f3894",
+    "owner-candidate-3.command.json": "a0388349f1ee2759d1692d4adb3749de4c94cb4953d83ec3b80b433311e74b58",
+    "owner-base-1.json": "59a314131707540793b0deba6463aab7cd36e033209dddc0abc576c11a3ab602",
+    "run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "owner-candidate-3.stdout": "b3013ec05ae4085a2b0116ff71966b2a4cb999c1491ddd71b52ffaa61007b465",
+    "owner-candidate-3.stderr": "e4a5cb98da526396efc33a9dbce61c1168022417ce447883edfc46c2ea5c1fb5",
+    "owner-candidate-2.stdout": "cf0d3258adfb9aee6324a07e43ad1ed2e65f0cdad7ef5ab55742450d4125a1ef",
+    "owner-candidate-2.json": "81e194d7c746d272e3113d850cdf11dd55868aa7d655d76f8ce5b42fd9f3025b",
+    "owner-base-1.stdout": "9bd22b480763800af03a78003cdcd5a3b7ad41ce76f40323655c67e1cd7e6d5a",
+    "owner-base-1.stderr": "f55e67b72e721fb005cc1e600649878da6c4af027d923624f6b96564640c5d29",
+    "owner-base-3.stderr": "e4a5cb98da526396efc33a9dbce61c1168022417ce447883edfc46c2ea5c1fb5",
+    "fixtures/owner-review.cjs": "75e8ceda0b12f0b8ba7f96e1d1037a6ee1942203b37df7f05d69a88c959962c1",
+    "fixtures/source-pin.json": "0357e814c5625131571364e7ec1d2c1de6b25163a6d94bfe944d8a51bc4a6b0c",
+    "fixtures/review-library.cjs": "bdb708f97580af89221ffa2f7e5c801800473bd0ebb9cafdd7ca70c7cb4d5e54",
+    "fixtures/owner-review-attempt-2.cjs": "7ff9876c63ca050e9c8e691eddc40554dd7c8f3112b9b417f4cb657206fcf2d7",
+    "fixtures/owner-review-attempt-1.cjs": "7cb1802a0b3e5bf524861b8dc5ce9ea68f76cfde6e79dab6b8d6bd5f1edd8914"
+  }
+}

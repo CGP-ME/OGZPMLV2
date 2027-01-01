@@ -1,0 +1,30 @@
+{
+  "sourceSha256": "ed5f2e67c5f51d1090449cffadf7597a9f185b1f945c425a4ec4365d22772dac",
+  "loadedOrchestratorSha256": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+  "baselineSourceSha256": "000ab4ccc3a41af6691837ead4cd7cd5e95425fdd8434d9085bf1f79e2d9c43a",
+  "fixtureSha256": "ee469a620cde6a380652ac112a45fc88efcc464c2065362b984b3b0ae55a6535",
+  "checks": {
+    "coldExactSequential": true,
+    "gapExactSequential": true,
+    "currentDisabledExactSequential": true,
+    "repeatedExactSequential": true,
+    "nextExactSequential": true,
+    "nextSessionExactSequential": true,
+    "mirroredExactSequential": true,
+    "nativeUnreadyExactSequential": true,
+    "noHistoricalCandidates": true,
+    "noHistoricalSweepConsumption": true,
+    "registeredWarmupBoundary": true,
+    "nativeProfileCutoff": true,
+    "nativeIVBCutoff": true,
+    "directApiChronologicalMatches": true,
+    "scopeSeparation": true
+  },
+  "baselineSequentialEquality": {
+    "sequential": true,
+    "currentDisabledSequential": true,
+    "nextSessionSequential": true,
+    "mirrorSequential": true,
+    "unreadySequential": true
+  }
+}
