@@ -1,0 +1,285 @@
+{
+  "owner": "modules/NoWickImbalance.js",
+  "sha256": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+  "status": "frozen for independent review; not self-certified",
+  "sourceHead": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "comparisons": [
+    {
+      "receipt": "interior-nowick-final.json",
+      "id": "ordinary_flat",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": {
+        "restoredCurrent": {
+          "historyTimes": 252,
+          "observationCounts": 233,
+          "retired": 0,
+          "provided": 252,
+          "maxCandleAge": 9
+        },
+        "repeat": {
+          "historyTimes": 252,
+          "observationCounts": 233,
+          "retired": 0,
+          "provided": 252,
+          "maxCandleAge": 9
+        },
+        "revisedCurrent": {
+          "historyTimes": 252,
+          "observationCounts": 233,
+          "retired": 0,
+          "provided": 252,
+          "maxCandleAge": 9
+        },
+        "incremental": {
+          "historyTimes": 253,
+          "observationCounts": 234,
+          "retired": 0,
+          "provided": 253,
+          "maxCandleAge": 9
+        }
+      }
+    },
+    {
+      "receipt": "interior-nowick-final.json",
+      "id": "historical_formation_current_rejection",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": {
+        "restoredCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "repeat": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "revisedCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "incremental": {
+          "historyTimes": 42,
+          "observationCounts": 23,
+          "retired": 1,
+          "provided": 42,
+          "maxCandleAge": 9
+        }
+      }
+    },
+    {
+      "receipt": "interior-nowick-final.json",
+      "id": "mirrored_historical_formation_current_rejection",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": {
+        "restoredCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "repeat": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "revisedCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "incremental": {
+          "historyTimes": 42,
+          "observationCounts": 23,
+          "retired": 1,
+          "provided": 42,
+          "maxCandleAge": 9
+        }
+      }
+    },
+    {
+      "receipt": "interior-nowick-final.json",
+      "id": "historical_formation_current_rejection",
+      "kind": "consumed",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": {
+        "restoredCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "repeat": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "revisedCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "incremental": {
+          "historyTimes": 42,
+          "observationCounts": 23,
+          "retired": 1,
+          "provided": 42,
+          "maxCandleAge": 9
+        }
+      }
+    },
+    {
+      "receipt": "interior-nowick-final.json",
+      "id": "mirrored_historical_formation_current_rejection",
+      "kind": "consumed",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": {
+        "restoredCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "repeat": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "revisedCurrent": {
+          "historyTimes": 41,
+          "observationCounts": 22,
+          "retired": 1,
+          "provided": 41,
+          "maxCandleAge": 9
+        },
+        "incremental": {
+          "historyTimes": 42,
+          "observationCounts": 23,
+          "retired": 1,
+          "provided": 42,
+          "maxCandleAge": 9
+        }
+      }
+    },
+    {
+      "receipt": "nowick-final-paper.json",
+      "id": "ordinary_flat",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": null
+    },
+    {
+      "receipt": "nowick-final-paper.json",
+      "id": "historical_formation_current_rejection",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": null
+    },
+    {
+      "receipt": "nowick-final-paper.json",
+      "id": "mirrored_historical_formation_current_rejection",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "custody": null
+    }
+  ],
+  "exactStageComparisons": 32,
+  "memoryBounds": {
+    "historyTimes": "at most supplied native history length per existing symbol/timeframe scope",
+    "historyObservationCounts": "one number per supplied native timestamp, no candle copies or per-call events",
+    "retiredLevels": "formation identities pruned by existing maxCandleAge observation count and native suffix; at most maxCandleAge+1 recent formations",
+    "reconstruction": "only existing maxCandleAge+1 native suffix, repeated observations capped to maxCandleAge+1 per timestamp; no owner snapshots or event ledger",
+    "settings": "unchanged; current maxCandleAge=9, swingLookback=20"
+  },
+  "limits": [
+    "Isolated synthetic registered-method execution; independent review, atomic delivery and runtime activation still separate.",
+    "Restoration uses supplied native closed history. Existing ordinary direct repeat/revised-current evaluation remains enabled and is compared; no new timestamp rejection was introduced.",
+    "Private history identity/custody fields and per-formation observationId excluded from old-reference semantic-state comparison; their cardinalities are asserted separately."
+  ],
+  "evidenceHashes": {
+    "interior-nowick-final.json": "d385703cc01f6d51c112deb5d0e40c96a6531b521b8c64558740b6c3d27a7a99",
+    "nowick-final-paper.json": "db2dfaf3f5673e9668bbad6970c25967f4026d1b31eefacb5eb43b54c40e52d7",
+    "fixtures/interior-probe.cjs": "31fb0d20b861c243ef5cb7c420a1ac3a6195e7148cfc7fa6f384eaa274b742af",
+    "fixtures/repair-probe.cjs": "37456b7c1b6541262bd34187344a0455357306b5e7331d5f14b302abb04d376e",
+    "NoWickImbalance-final.diff": "7f6a65e9bcb01eed0ff73da9a31c08c123ac4f01eac49044e7f3ad524355e0e2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "tree": "338cda289fcdb7f8287c748636c70f06488a3c6c",
+  "owner": "NoWickImbalance",
+  "files": {
+    "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0"
+  },
+  "qualification": "Frozen owner-only correction. No unrelated source included; working tree preserved."
+}

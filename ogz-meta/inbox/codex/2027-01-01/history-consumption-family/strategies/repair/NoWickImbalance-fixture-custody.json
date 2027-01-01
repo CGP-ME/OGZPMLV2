@@ -1,0 +1,202 @@
+{
+  "date": "2027-01-01T13:42:46.835317+00:00",
+  "purpose": "Fresh execution repairs fixture custody; old executions and receipts remain unchanged.",
+  "owner": "modules/NoWickImbalance.js",
+  "ownerSha256": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+  "currentHead": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "previousReceipt": "NoWickImbalance-final-frozen.json",
+  "previousReceiptSha256": "19b07930631a97fc68b522239b52039211cf04d9cae26fe371597a5b9215cd37",
+  "previousInteriorFixtureExpectedSha256": "31fb0d20b861c243ef5cb7c420a1ac3a6195e7148cfc7fa6f384eaa274b742af",
+  "sharedInteriorFixtureCurrentSha256": "f6cc9890f371438eb8e06b4cd26771931b3bf973526bcd957f7cbafa9af7d743",
+  "fixtureDrift": "Later MA-only consumed-case and custody assertions changed the shared fixture. Exact former interior fixture bytes were not retained. Unique copies now assert frozen NoWick source before production imports and run only its existing cases.",
+  "runs": [
+    {
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/nowick-interior-final-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/interior-before-sources.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/nowick-interior-final-probe.cjs current paper NoWickImbalance > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/nowick-custody-interior.log 2>&1",
+      "fixture": "fixtures/nowick-interior-final-probe.cjs",
+      "fixtureSha256": "f479ebca9069aff171fc9fc7e3e7d2d62b22095cc7040fc9c3333c63ac209e89",
+      "rawLog": "nowick-custody-interior.log",
+      "rawLogSha256": "43d8e455bfcbc77ac9c5ab91f70b0cfb663b0e011e58a5a1ad517b52b0a1c7fb",
+      "result": "nowick-custody-interior.json",
+      "resultSha256": "e221c2f3decbd0e96d52e7c975bb9e50f541a25b09e3eae5dde77af5ce3b5f8a",
+      "sourceHashes": {
+        "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+        "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+        "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+        "modules/EMASMACrossoverSignal.js": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+      },
+      "configurationFingerprint": "c71863080f6a372b238cfd493fde6f4898be9754b8fe54e6ae551b4714d4722c",
+      "reference": "interior-reference-paper.json",
+      "referenceSha256": "9061e051e186ad1ddc7583349e56deda837dce3ccd75850daf679244c6475c9f"
+    },
+    {
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/nowick-ordinary-final-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/interior-before-sources.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/nowick-ordinary-final-probe.cjs current paper NoWickImbalance > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/nowick-custody-ordinary.log 2>&1",
+      "fixture": "fixtures/nowick-ordinary-final-probe.cjs",
+      "fixtureSha256": "e46729df17509467abc1fb41df8dd538f3f87c432d6153514b1957763eff47b1",
+      "rawLog": "nowick-custody-ordinary.log",
+      "rawLogSha256": "7583ad66d4e02d07def224d780f57bfa124fae67c68252f30186218c1837bd21",
+      "result": "nowick-custody-ordinary.json",
+      "resultSha256": "b98a17ba229dd4ea223049a248bf725f6dcabd4d8bc8629832ca373288cb7024",
+      "sourceHashes": {
+        "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+        "modules/BreakAndRetest.js": "170422775c742b39d5880134cf9ab8d6657a7d2f345944b020f0091c81e22b77",
+        "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+        "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+        "modules/EMASMACrossoverSignal.js": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+      },
+      "configurationFingerprint": "c71863080f6a372b238cfd493fde6f4898be9754b8fe54e6ae551b4714d4722c",
+      "reference": "reference-paper.json",
+      "referenceSha256": "b076f4a2cb29efd5a891b593644350273f9a7d3b2cbe7961721967b160fa3fef"
+    }
+  ],
+  "comparisons": [
+    {
+      "kind": "restored",
+      "id": "ordinary_flat",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    },
+    {
+      "kind": "restored",
+      "id": "historical_formation_current_rejection",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    },
+    {
+      "kind": "restored",
+      "id": "mirrored_historical_formation_current_rejection",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    },
+    {
+      "kind": "consumed",
+      "id": "historical_formation_current_rejection",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bullish imbalance rejection @ 100.10 after 1 candles | trend=uptrend | 1:1 RR",
+        "signalData": {
+          "type": "bullish",
+          "level": 100.1,
+          "age": 1,
+          "trend": "uptrend",
+          "entryMode": "rejection",
+          "structuralLevel": 96.55,
+          "stopBuffer": 0.1182142857142859,
+          "risk": 4.2682142857142935,
+          "entryPrice": 100.7
+        },
+        "overrideLevels": {
+          "stopLoss": 96.43178571428571,
+          "takeProfit": 104.9682142857143
+        }
+      }
+    },
+    {
+      "kind": "consumed",
+      "id": "mirrored_historical_formation_current_rejection",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bearish imbalance rejection @ 99.90 after 1 candles | trend=downtrend | 1:1 RR",
+        "signalData": {
+          "type": "bearish",
+          "level": 99.9,
+          "age": 1,
+          "trend": "downtrend",
+          "entryMode": "rejection",
+          "structuralLevel": 103.45,
+          "stopBuffer": 0.1182142857142859,
+          "risk": 4.2682142857142935,
+          "entryPrice": 99.3
+        },
+        "overrideLevels": {
+          "stopLoss": 103.56821428571429,
+          "takeProfit": 95.0317857142857
+        }
+      }
+    },
+    {
+      "kind": "ordinary",
+      "id": "ordinary_flat",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    },
+    {
+      "kind": "ordinary",
+      "id": "historical_formation_current_rejection",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    },
+    {
+      "kind": "ordinary",
+      "id": "mirrored_historical_formation_current_rejection",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "actualConsumedBeforeRestoration": null
+    }
+  ],
+  "exactStageComparisons": 32,
+  "limits": [
+    "New execution uses the current disposable source snapshot; it does not relabel the earlier source closure or result hashes. Each run records source hashes.",
+    "Isolated registered-method behavior only; independent review, delivery and runtime activation remain separate."
+  ]
+}

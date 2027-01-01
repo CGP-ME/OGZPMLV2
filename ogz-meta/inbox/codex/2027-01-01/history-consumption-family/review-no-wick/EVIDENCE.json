@@ -1,0 +1,61 @@
+{
+  "archive": "evidence.tar.gz",
+  "bytes": 1542638,
+  "sha256": "696c2629928277c58c7e656dc4f58f1be53e10e2a629b17f7101e9cf762fcec9",
+  "memberCount": 34,
+  "memberSha256": {
+    "review-no-wick/owner-candidate-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/lifecycle-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/owner-candidate-1.stdout": "10e297c9057f17b882063cc06d69d73c5698a3ea65d6b07369725bc4f228dfb4",
+    "review-no-wick/REUSED-ADMISSION-SOURCE.json": "51bbeb5e187729c8afd1e94ea58f089229e514a40d49ddaedc165334d80abe59",
+    "review-no-wick/owner-base-2.command.json": "56510e9aa76dfa416b692308ee788c5314ded2535fa124c99546ad8c3756b7a9",
+    "review-no-wick/owner-base-2.json": "30d80e110fbd0762cf187b06827df3796486e44704e2224aa31db71b6851f849",
+    "review-no-wick/lifecycle-base-1.json": "cb466f10b26fed6d30f283bd2450e293360195cf39c7ad28c842a69747eceb19",
+    "review-no-wick/owner-base-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/owner-candidate-1.command.json": "2565d2ee2dc59b1d6ff817bd62f1e95722181de22bc1f2834e366bf96863b1b0",
+    "review-no-wick/SOURCE.json": "c98c6f32e6ac4ca4b325bed9deba855619d54cdcec2ed6f2d5ad9630a6cf5389",
+    "review-no-wick/owner-base-2.stdout": "448651d39cf2d87daca346be5c9139f16badc15b290e12e7d81d034e4fbf7344",
+    "review-no-wick/owner-candidate-2.command.json": "9e1042cf108e9283d753320ce8ef6c723685670d8a9fadc9531cf6e798df4302",
+    "review-no-wick/lifecycle-base-1.stdout": "37c2bcbcd207f81a924325e0dfabec8bffa6901e2e8b5d2d09e875d903c1e5fe",
+    "review-no-wick/owner-candidate-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/lifecycle-candidate-1.command.json": "056dfe0014ce00a75c77a84335b5bd54230b22e4f8df10fff89ab59dc9de1fce",
+    "review-no-wick/owner-base-1.command.json": "a5f25f3fa07789e759790d059195718c475eb98cbe4d0aed06dca48563b30ae3",
+    "review-no-wick/REVIEW.json": "952e805d8c219f63dcd8fd9be1fe5f360bc1884603fe7b6837824b43ef52ab93",
+    "review-no-wick/owner-candidate-1.json": "edfde314feb50de6aef34026036d6eadd2959a6639bac7ab2943196774f692b6",
+    "review-no-wick/lifecycle-candidate-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/owner-base-1.json": "556a1b71a9fc5ae00ceefc3acacdd4b8e552e652f1db167c4c210ac11cfa5dad",
+    "review-no-wick/run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "review-no-wick/lifecycle-base-1.command.json": "833f2add196293c5575d59dd4eaf2e81a15cb7adb65f6757c1135ee432265bbf",
+    "review-no-wick/BASE-PRESERVATION.json": "2f9f8f7d244052e53f166351b61997659e8582ccbf5628afe8ab96610a6a400e",
+    "review-no-wick/owner-candidate-2.stdout": "f9719a6ae6b9d036b85541d607a7d739402ae649e0e54ada41efc26e94e07645",
+    "review-no-wick/lifecycle-candidate-1.stdout": "b8983ce4b1e065010063dbbe43729c41baa81276df2ad7118da7a811bfde3088",
+    "review-no-wick/owner-candidate-2.json": "feeee854ff4bfd7245cdce914feff8319eeb9284285c3339c404a476d04d095b",
+    "review-no-wick/owner-base-1.stdout": "025eed11974d52eaca7531fd58ac7a10e728db27a992fc4088529e3e2817a391",
+    "review-no-wick/owner-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-no-wick/lifecycle-candidate-1.json": "61328bbbde43aec4acd2e193c17a818cd46af528061ad8655a67ef44d5e7dda0",
+    "review-no-wick/fixtures/owner-review.cjs": "848305eb09425f21223c1984807819d8ff51a53e4001d0c679a93cb0072decc6",
+    "review-no-wick/fixtures/review-library-before-indicator-shape.cjs": "c3daeb173f10696bd9aad0572983ebaf2120d6c2762bec935d9d02ddd94b01d2",
+    "review-no-wick/fixtures/source-pin.json": "74830ffc904857f8d7b174b682ec3bdf4236ade8c8da291184af8a8a3f48fe92",
+    "review-no-wick/fixtures/review-library.cjs": "418c5435b7edf0613e4a85da1682f26b840998d770efdd5df3e6e60b3a7a91e2",
+    "review-no-wick/fixtures/lifecycle-review.cjs": "b26c95cd324d70cf21740eb611a2574fa9109d40e3dddf645168324fbb292c49"
+  },
+  "parentVerifiedLoadedSources": [
+    [
+      "owner-candidate-2",
+      155
+    ],
+    [
+      "lifecycle-candidate-1",
+      155
+    ],
+    [
+      "owner-base-2",
+      155
+    ],
+    [
+      "lifecycle-base-1",
+      155
+    ]
+  ],
+  "qualification": "Synthetic isolated evidence; no private runtime data; extract from packet root."
+}

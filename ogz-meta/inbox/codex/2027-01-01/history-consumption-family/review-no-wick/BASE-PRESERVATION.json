@@ -1,0 +1,1379 @@
+{
+  "candidateTree": "338cda289fcdb7f8287c748636c70f06488a3c6c",
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "checks": [
+    {
+      "name": "current_repeat_revision_long",
+      "pass": true,
+      "candidate": {
+        "first": {
+          "direction": "buy",
+          "confidence": 0.7,
+          "entryTriggerClass": "nowick_retrace",
+          "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+          "signalData": {
+            "type": "bullish",
+            "level": 105.9,
+            "age": 1,
+            "trend": "uptrend",
+            "entryMode": "rejection",
+            "structuralLevel": 104.3,
+            "stopBuffer": 0.11283019983797626,
+            "risk": 2.3128301998379754,
+            "entryPrice": 106.5
+          },
+          "overrideLevels": {
+            "stopLoss": 104.18716980016202,
+            "takeProfit": 108.81283019983798
+          }
+        },
+        "repeat": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "revision": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "state": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 47,
+              "pendingLevels": [],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      },
+      "base": {
+        "first": {
+          "direction": "buy",
+          "confidence": 0.7,
+          "entryTriggerClass": "nowick_retrace",
+          "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+          "signalData": {
+            "type": "bullish",
+            "level": 105.9,
+            "age": 1,
+            "trend": "uptrend",
+            "entryMode": "rejection",
+            "structuralLevel": 104.3,
+            "stopBuffer": 0.11283019983797626,
+            "risk": 2.3128301998379754,
+            "entryPrice": 106.5
+          },
+          "overrideLevels": {
+            "stopLoss": 104.18716980016202,
+            "takeProfit": 108.81283019983798
+          }
+        },
+        "repeat": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "revision": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "state": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 47,
+              "pendingLevels": [],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "current_repeat_revision_short",
+      "pass": true,
+      "candidate": {
+        "first": {
+          "direction": "sell",
+          "confidence": 0.7,
+          "entryTriggerClass": "nowick_retrace",
+          "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+          "signalData": {
+            "type": "bearish",
+            "level": 134.1,
+            "age": 1,
+            "trend": "downtrend",
+            "entryMode": "rejection",
+            "structuralLevel": 135.7,
+            "stopBuffer": 0.1128301998379761,
+            "risk": 2.3128301998379754,
+            "entryPrice": 133.5
+          },
+          "overrideLevels": {
+            "stopLoss": 135.81283019983798,
+            "takeProfit": 131.18716980016202
+          }
+        },
+        "repeat": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "revision": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "state": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 47,
+              "pendingLevels": [],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      },
+      "base": {
+        "first": {
+          "direction": "sell",
+          "confidence": 0.7,
+          "entryTriggerClass": "nowick_retrace",
+          "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+          "signalData": {
+            "type": "bearish",
+            "level": 134.1,
+            "age": 1,
+            "trend": "downtrend",
+            "entryMode": "rejection",
+            "structuralLevel": 135.7,
+            "stopBuffer": 0.1128301998379761,
+            "risk": 2.3128301998379754,
+            "entryPrice": 133.5
+          },
+          "overrideLevels": {
+            "stopLoss": 135.81283019983798,
+            "takeProfit": 131.18716980016202
+          }
+        },
+        "repeat": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "revision": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        },
+        "state": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 47,
+              "pendingLevels": [],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "repeated_current_formation_long",
+      "pass": true,
+      "candidate": {
+        "outputs": [
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          }
+        ],
+        "before": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 56,
+              "pendingLevels": [
+                {
+                  "type": "bullish",
+                  "level": 105.9,
+                  "candleHigh": 106.7,
+                  "candleLow": 105.9,
+                  "entrySideWickPct": 0,
+                  "body": 0.6999999999999886,
+                  "formationCount": 56,
+                  "trend": "uptrend",
+                  "timestamp": 1798990200000
+                }
+              ],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      },
+      "base": {
+        "outputs": [
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          },
+          {
+            "direction": "buy",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bullish imbalance rejection @ 105.90 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 105.9,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 104.3,
+              "stopBuffer": 0.11381713828705137,
+              "risk": 2.413817138287044,
+              "entryPrice": 106.6
+            },
+            "overrideLevels": {
+              "stopLoss": 104.18618286171295,
+              "takeProfit": 109.01381713828704
+            }
+          }
+        ],
+        "before": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 56,
+              "pendingLevels": [
+                {
+                  "type": "bullish",
+                  "level": 105.9,
+                  "candleHigh": 106.7,
+                  "candleLow": 105.9,
+                  "entrySideWickPct": 0,
+                  "body": 0.6999999999999886,
+                  "formationCount": 56,
+                  "trend": "uptrend",
+                  "timestamp": 1798990200000
+                }
+              ],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "injected_atr_invalid_entry_retirement_long",
+      "pass": true,
+      "candidate": {
+        "invalid": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle; bullish level 105.9 has invalid exit prices"
+          }
+        },
+        "restored": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        }
+      },
+      "base": {
+        "invalid": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle; bullish level 105.9 has invalid exit prices"
+          }
+        },
+        "restored": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        }
+      }
+    },
+    {
+      "name": "repeated_current_formation_short",
+      "pass": true,
+      "candidate": {
+        "outputs": [
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          }
+        ],
+        "before": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 56,
+              "pendingLevels": [
+                {
+                  "type": "bearish",
+                  "level": 134.1,
+                  "candleHigh": 134.1,
+                  "candleLow": 133.3,
+                  "entrySideWickPct": 0,
+                  "body": 0.6999999999999886,
+                  "formationCount": 56,
+                  "trend": "downtrend",
+                  "timestamp": 1798990200000
+                }
+              ],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      },
+      "base": {
+        "outputs": [
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          },
+          {
+            "direction": "sell",
+            "confidence": 0.7,
+            "entryTriggerClass": "nowick_retrace",
+            "reason": "NoWick bearish imbalance rejection @ 134.10 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 134.1,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 135.7,
+              "stopBuffer": 0.11381713828705119,
+              "risk": 2.413817138287044,
+              "entryPrice": 133.4
+            },
+            "overrideLevels": {
+              "stopLoss": 135.81381713828705,
+              "takeProfit": 130.98618286171296
+            }
+          }
+        ],
+        "before": [
+          [
+            "TSLA:15M",
+            {
+              "candleCount": 56,
+              "pendingLevels": [
+                {
+                  "type": "bearish",
+                  "level": 134.1,
+                  "candleHigh": 134.1,
+                  "candleLow": 133.3,
+                  "entrySideWickPct": 0,
+                  "body": 0.6999999999999886,
+                  "formationCount": 56,
+                  "trend": "downtrend",
+                  "timestamp": 1798990200000
+                }
+              ],
+              "invalidatedLevels": []
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "injected_atr_invalid_entry_retirement_short",
+      "pass": true,
+      "candidate": {
+        "invalid": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle; bearish level 134.1 has invalid exit prices"
+          }
+        },
+        "restored": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        }
+      },
+      "base": {
+        "invalid": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle; bearish level 134.1 has invalid exit prices"
+          }
+        },
+        "restored": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "No qualifying NoWick formation on the current candle"
+          }
+        }
+      }
+    }
+  ],
+  "normalization": "Exact existing output DTO and scope candleCount/pendingLevels/invalidatedLevels. Excludes new historyObservedThrough/historyTimes/historyObservationCounts/retiredLevels fields and new pending observationId only. Candidate history reconstruction is intentionally tested separately against chronological reference."
+}

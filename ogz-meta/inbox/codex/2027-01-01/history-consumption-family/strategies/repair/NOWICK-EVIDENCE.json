@@ -1,0 +1,26 @@
+{
+  "archive": "nowick-evidence.tar.gz",
+  "sha256": "323e3cb857c3b8a5feaf1c81f71f0ecd8856ca915dcb1d30558e028c61fa1d48",
+  "bytes": 234234,
+  "memberSha256": {
+    "strategies/fixtures/baseline-sources.json": "c08f32ecadf16c58767b5eb66ca0c41eba4daaf9515d4ae276d87065a795359b",
+    "strategies/repair/NoWickImbalance-final-HANDOFF.md": "1036dabed458fc91d15e1ee2fe41ca53a19c21449143f22e1187a55ca56944e7",
+    "strategies/repair/NoWickImbalance-final-frozen.json": "19b07930631a97fc68b522239b52039211cf04d9cae26fe371597a5b9215cd37",
+    "strategies/repair/NoWickImbalance-final.diff": "7f6a65e9bcb01eed0ff73da9a31c08c123ac4f01eac49044e7f3ad524355e0e2",
+    "strategies/repair/NoWickImbalance-fixture-custody.json": "cbe33bc061e1cea148fcafbb4438a3725bcd2ecdcb8b13e07903f12d01bea9c6",
+    "strategies/repair/NoWickImbalance-fixture-custody.md": "30e4c3432af2f32fd0eb7c4decf79ac1a37b600d6cc1fa083e7fc7cd279bbffa",
+    "strategies/repair/NoWickImbalance-frozen.json": "71ae9374db43c264f8a93e460f60c075f77d53d023304bace61ced69f56c752a",
+    "strategies/repair/NoWickImbalance.diff": "9efcc671fd282df90969ca270827611b29ccea3c9aad257bd8935e407d9bbd92",
+    "strategies/repair/fixtures/cases.json": "8af21b6db6a9e2e5fa7abcb6f67a714f3e1e824b58adfb028974f2a8e1d39e79",
+    "strategies/repair/fixtures/interior-before-sources.json": "6c63cfd071b1fa4bd77f4749316de266be8f9b771a2b0aee0f3bb2de80e27890",
+    "strategies/repair/fixtures/nowick-interior-final-probe.cjs": "f479ebca9069aff171fc9fc7e3e7d2d62b22095cc7040fc9c3333c63ac209e89",
+    "strategies/repair/fixtures/nowick-ordinary-final-probe.cjs": "e46729df17509467abc1fb41df8dd538f3f87c432d6153514b1957763eff47b1",
+    "strategies/repair/interior-reference-paper.json": "9061e051e186ad1ddc7583349e56deda837dce3ccd75850daf679244c6475c9f",
+    "strategies/repair/nowick-custody-interior.json": "e221c2f3decbd0e96d52e7c975bb9e50f541a25b09e3eae5dde77af5ce3b5f8a",
+    "strategies/repair/nowick-custody-interior.log": "43d8e455bfcbc77ac9c5ab91f70b0cfb663b0e011e58a5a1ad517b52b0a1c7fb",
+    "strategies/repair/nowick-custody-ordinary.json": "b98a17ba229dd4ea223049a248bf725f6dcabd4d8bc8629832ca373288cb7024",
+    "strategies/repair/nowick-custody-ordinary.log": "7583ad66d4e02d07def224d780f57bfa124fae67c68252f30186218c1837bd21",
+    "strategies/repair/reference-paper.json": "b076f4a2cb29efd5a891b593644350273f9a7d3b2cbe7961721967b160fa3fef"
+  },
+  "qualification": "Exact unique final fixture custody; former shared interior fixture loss disclosed in retained custody report; no private runtime data."
+}

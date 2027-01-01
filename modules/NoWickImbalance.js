@@ -23,6 +23,7 @@
  * @module modules/NoWickImbalance
  */
 
+const { t } = require('../core/CandleHelper');
 const ENTRY_MODES = new Set(['tap', 'rejection']);
 
 const REQUIRED_NUMERIC_KEYS = [
@@ -238,7 +239,7 @@ class NoWickImbalance {
     return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
   }
 
-  _evaluate(ctx, emitEntries) {
+  _evaluate(ctx, emitEntries, observeHistory = true) {
     const candles = ctx.priceHistory;
     const indicators = ctx.indicators;
     const detectionConfig = this.detectionConfigProvider();
@@ -251,6 +252,69 @@ class NoWickImbalance {
     const atr = indicators?.atr;
     if (!Number.isFinite(currentPrice) || currentPrice <= 0) return this._noEntry('NoWick candle close is not a finite positive price', emitEntries);
 
+    const candleTime = t(currentCandle);
+    if (observeHistory) {
+      const restored = candles.some(prior => t(prior) < state.historyObservedThrough
+        && !state.historyTimes.has(t(prior)));
+      if (restored) {
+        // Only formations within their existing lifetime can still be pending.
+        // Re-observe that suffix, retaining actual consumption by formation id.
+        const first = Math.max(detectionConfig.swingLookback - 1,
+          candles.length - 1 - detectionConfig.maxCandleAge);
+        const counts = new Map(state.historyObservationCounts);
+        const addedTimes = [];
+        for (let index = detectionConfig.swingLookback - 1; index < candles.length - 1; index++) {
+          const priorTime = t(candles[index]);
+          if (!counts.has(priorTime)) {
+            counts.set(priorTime, 1);
+            state.historyObservationCounts.set(priorTime, 1);
+            addedTimes.push(priorTime);
+          }
+        }
+        let replayCount = 0;
+        for (let index = first; index < candles.length; index++) {
+          replayCount += Math.min(counts.get(t(candles[index])) || 0, detectionConfig.maxCandleAge + 1);
+        }
+        state.candleCount += addedTimes.length - replayCount;
+        const firstReplayTime = t(candles[first]);
+        // A short supplied window may not contain an older formation's trend
+        // prefix. Keep that already observed formation and advance its age.
+        state.pendingLevels = state.pendingLevels.filter(level => level.timestamp < firstReplayTime);
+        for (const level of state.pendingLevels) {
+          level.formationCount += addedTimes.filter(time => time <= level.timestamp).length;
+        }
+        state.invalidatedLevels = state.invalidatedLevels.filter(level => level.timestamp < firstReplayTime);
+        for (let index = first; index < candles.length; index++) {
+          const priorTime = t(candles[index]);
+          const observed = counts.get(priorTime) || 0;
+          const replay = Math.min(observed, detectionConfig.maxCandleAge + 1);
+          state.historyObservationCounts.set(priorTime, observed - replay);
+          for (let count = 0; count < replay; count++) {
+            this._evaluate({ ...ctx, priceHistory: candles.slice(0, index + 1) }, false, false);
+          }
+        }
+      } else {
+        // Prior bars observe setup state; only the requested current bar enters.
+        for (let index = detectionConfig.swingLookback - 1; index < candles.length - 1; index++) {
+          const priorTime = t(candles[index]);
+          if (priorTime < candleTime && (state.historyObservedThrough === null || priorTime > state.historyObservedThrough)) {
+            this._evaluate({ ...ctx, priceHistory: candles.slice(0, index + 1) }, false, false);
+          }
+        }
+      }
+      state.historyTimes = new Set(candles.map(t));
+      for (const time of state.historyObservationCounts.keys()) {
+        if (time < t(candles[0])) state.historyObservationCounts.delete(time);
+      }
+      const oldestFormationTime = t(candles[Math.max(0, candles.length - 1 - detectionConfig.maxCandleAge)]);
+      for (const [id, formation] of state.retiredLevels) {
+        if (formation.timestamp < oldestFormationTime
+          || state.candleCount - formation.formationCount > detectionConfig.maxCandleAge) state.retiredLevels.delete(id);
+      }
+    }
+    if (state.historyObservedThrough === null || candleTime > state.historyObservedThrough) state.historyObservedThrough = candleTime;
+    const observationNumber = (state.historyObservationCounts.get(candleTime) || 0) + 1;
+    state.historyObservationCounts.set(candleTime, observationNumber);
     state.candleCount++;
     const noEntryReasons = [];
     this._expireState(state);
@@ -269,6 +333,7 @@ class NoWickImbalance {
 
       if (aligned && !this._isSwingExtremeFormation(nowick, candles)) {
         const pendingLevel = {
+          observationId: `${candleTime}:${observationNumber}:${nowick.type}`,
           type: nowick.type,
           level: nowick.level,
           candleHigh: nowick.candleHigh,
@@ -279,7 +344,9 @@ class NoWickImbalance {
           trend: trend,
           timestamp: nowick.timestamp
         };
-        state.pendingLevels.push(pendingLevel);
+        const retired = state.retiredLevels.get(pendingLevel.observationId);
+        if (retired) retired.formationCount = pendingLevel.formationCount;
+        else state.pendingLevels.push(pendingLevel);
 
         if (this.DEBUG) {
           console.log(`[NoWick] NEW ${nowick.type} imbalance @ ${nowick.level.toFixed(2)} | trend=${trend} | age=0`);
@@ -343,6 +410,7 @@ class NoWickImbalance {
 
       const exit = this._computeStructuralExit(level.type, currentPrice, candles, atr);
       if (!exit) {
+        state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
         state.pendingLevels.splice(i, 1);
         noEntryReasons.push(`${level.type} level ${level.level} has no valid structural exit`);
         if (this.DEBUG) console.log(`[NoWick] INVALIDATED ${level.type} @ ${level.level.toFixed(2)} — structural exit geometry invalid`);
@@ -352,27 +420,32 @@ class NoWickImbalance {
 
       // Sanity: SL must be a reasonable distance
       if (!Number.isFinite(takeProfit) || stopLoss <= 0 || takeProfit <= 0) {
+        state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
         state.pendingLevels.splice(i, 1);
         noEntryReasons.push(`${level.type} level ${level.level} has invalid exit prices`);
         continue;
       }
       if (direction === 'buy' && !(stopLoss < currentPrice && takeProfit > currentPrice)) {
+        state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
         state.pendingLevels.splice(i, 1);
         noEntryReasons.push(`Buy exit prices do not bracket entry ${currentPrice}`);
         continue;
       }
       if (direction === 'sell' && !(stopLoss > currentPrice && takeProfit < currentPrice)) {
+        state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
         state.pendingLevels.splice(i, 1);
         noEntryReasons.push(`Sell exit prices do not bracket entry ${currentPrice}`);
         continue;
       }
       if (Math.abs(currentPrice - stopLoss) <= 0) {
+        state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
         state.pendingLevels.splice(i, 1);
         noEntryReasons.push(`NoWick entry ${currentPrice} equals its stop price`);
         continue;
       }
 
       // Consume only the selected level; other setups remain pending.
+      state.retiredLevels.set(level.observationId, { timestamp: level.timestamp, formationCount: level.formationCount });
       state.pendingLevels.splice(i, 1);
       const confidence = this.confidenceProvider();
 
@@ -530,7 +603,11 @@ class NoWickImbalance {
 
   _getScopeState(scopeKey) {
     if (!this.scopedState.has(scopeKey)) {
-      this.scopedState.set(scopeKey, { pendingLevels: [], invalidatedLevels: [], candleCount: 0 });
+      this.scopedState.set(scopeKey, {
+        pendingLevels: [], invalidatedLevels: [], candleCount: 0,
+        historyObservedThrough: null, historyTimes: new Set(),
+        historyObservationCounts: new Map(), retiredLevels: new Map(),
+      });
     }
     return this.scopedState.get(scopeKey);
   }

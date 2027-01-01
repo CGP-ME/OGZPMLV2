@@ -1,0 +1,152 @@
+{
+  "reviewer": "/root/stop3_tally_check",
+  "question": "How can NoWickImbalance consumption of available native history at startup/recovery fail or cost money in production?",
+  "candidateTree": "338cda289fcdb7f8287c748636c70f06488a3c6c",
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "frozenAt": "2027-01-01T13:44:21.325562+00:00",
+  "conclusion": "No remaining defect reproduced in the bounded changed behavior. Candidate source passes the executed cold/restored history, current/repeat/revision, lifetime, retirement and scope-memory checks. This is not runtime or profitability acceptance.",
+  "counts": {
+    "candidateExecutionChecks": 80,
+    "candidateExecutionPassed": 80,
+    "basePreservationComparisons": 6,
+    "basePreservationPassed": 6
+  },
+  "runs": {
+    "owner-candidate-2": {
+      "checks": 54,
+      "passed": 54,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "owner-candidate-2.command.json",
+      "results": "owner-candidate-2.json"
+    },
+    "lifecycle-candidate-1": {
+      "checks": 26,
+      "passed": 26,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "lifecycle-candidate-1.command.json",
+      "results": "lifecycle-candidate-1.json"
+    },
+    "owner-base-2": {
+      "checks": 54,
+      "passed": 22,
+      "failed": [
+        "long_startup_state_59",
+        "long_startup_state_63",
+        "long_startup_state_64",
+        "long_startup_output_64",
+        "long_startup_state_68",
+        "long_startup_output_68",
+        "long_startup_state_73",
+        "long_forward_gap_state",
+        "long_forward_gap_output",
+        "long_late_middle_state",
+        "long_late_middle_output",
+        "long_late_middle_enabled_state",
+        "long_late_middle_enabled_output",
+        "long_earlier_prefix_state",
+        "long_earlier_prefix_output",
+        "long_consumed_formation_not_replayed_on_restore",
+        "short_startup_state_59",
+        "short_startup_state_63",
+        "short_startup_state_64",
+        "short_startup_output_64",
+        "short_startup_state_68",
+        "short_startup_output_68",
+        "short_startup_state_73",
+        "short_forward_gap_state",
+        "short_forward_gap_output",
+        "short_late_middle_state",
+        "short_late_middle_output",
+        "short_late_middle_enabled_state",
+        "short_late_middle_enabled_output",
+        "short_earlier_prefix_state",
+        "short_earlier_prefix_output",
+        "short_consumed_formation_not_replayed_on_restore"
+      ],
+      "loadedSources": 155,
+      "commandReceipt": "owner-base-2.command.json",
+      "results": "owner-base-2.json"
+    },
+    "lifecycle-base-1": {
+      "checks": 26,
+      "passed": 14,
+      "failed": [
+        "long_lifetime_1_matches_chronological",
+        "long_lifetime_1_valid_or_expired",
+        "long_lifetime_9_matches_chronological",
+        "long_lifetime_9_valid_or_expired",
+        "long_lifetime_10_matches_chronological",
+        "short_lifetime_1_matches_chronological",
+        "short_lifetime_1_valid_or_expired",
+        "short_lifetime_9_matches_chronological",
+        "short_lifetime_9_valid_or_expired",
+        "short_lifetime_10_matches_chronological",
+        "rolling_observation_memory_bounded_to_supplied_window",
+        "old_consumption_retired_after_lifetime"
+      ],
+      "loadedSources": 155,
+      "commandReceipt": "lifecycle-base-1.command.json",
+      "results": "lifecycle-base-1.json"
+    }
+  },
+  "coverage": [
+    "Long/short cold history lengths19,20,59,63,64,68,73 compared to actual chronological owner calls: existing scope candleCount, pending/invalidated levels and full output DTO match. Short history correctly remains unready.",
+    "Forward gap, later bar before missing interior restoration, entries-enabled earlier observation and older-prefix restoration match chronological observation for both directions.",
+    "Real CandleProcessor.processHistoricalCandles/processNewCandle/handleBackfillSuccess -> CandleStore/native MTF -> TradingLoop.captureDecisionInput -> unchanged registered NoWick closure restores missing formation and returns the same BUY instructions as ordinary ingestion.",
+    "Ordinary current signal, exact repeat and same-time price revision preserve base outputs and behavior. Twelve repeated observations of a formation preserve existing observation-count semantics; restored pending formation count is bounded by configured age.",
+    "Formation lifetime1 and9 remains eligible;10 expires under unchanged maxCandleAge9. Candidate matches chronological state/output at each boundary.",
+    "Actual consumed formation is not replayed after missing history is restored. Explicit ATR100000 invalid-exit injection retires the attempted formation and restoration does not resurrect it, both directions; this injection is not classified as ordinary data or a runtime incident.",
+    "Symbol/timeframe scopes remain independent; targeted reset removes only target and full reset clears all scopes. Rolling30-candle windows through180 bars keep timestamp/history counts at most30; expired consumption records clear."
+  ],
+  "consequenceContrast": {
+    "base": "When first called with64 supplied native bars, base registered owner misses a retained formation and returns no candidate; sequential calls provide the long/short candidate. Base restored-history comparisons also differ. These historical results do not describe candidate behavior.",
+    "candidate": "Both cold and restored native history reconstruct pending formation, return current BUY/SELL confidence0.7 and preserve chronological ages/levels. Actual processor recovery emits BUY age2, stop104.18737195729331, target109.01262804270668, equal to the ordinary processor path.",
+    "proofLimit": "No actual selected winner, order/fill, realized dollars or customer effect executed. The evidence proves current registered strategy instructions and state."
+  },
+  "sourceEvidence": [
+    "modules/NoWickImbalance.js:242-250 existing minimum history and scope admission",
+    "modules/NoWickImbalance.js:255-314 missing-history observation, bounded suffix restoration and timestamp retention",
+    "modules/NoWickImbalance.js:315-348 preserves current observation counts and retired formation identity",
+    "modules/NoWickImbalance.js:365-448 existing tap/rejection/trend/exit/consume path with retirement record",
+    "modules/NoWickImbalance.js:481-500 formation age expiry",
+    "modules/NoWickImbalance.js:594-613 targeted/full reset and scoped observation state",
+    "core/StrategyOrchestrator.js:2050-2072 unchanged disabled-observe and enabled-evaluate registered consumer"
+  ],
+  "comparisonExclusions": "BASE-PRESERVATION compares exact output DTO plus existing scope candleCount/pendingLevels/invalidatedLevels. Only newly added historyObservedThrough, historyTimes, historyObservationCounts, retiredLevels and pending observationId are excluded from legacy-state equality. All are exercised separately by candidate lifecycle checks. No score/geometry exclusions.",
+  "fixtureCorrections": "Initial owner-candidate-1 and owner-base-1 used IndicatorEngine.getSnapshot() DTO at the wrong indicator nesting, yielding absent direct ATR. They are retained, with helper bytes in fixtures/review-library-before-indicator-shape.cjs, but are not controlling ordinary-ATR evidence. Final owner-2 runs read .indicators correctly. Actual CandleProcessor branch used correct input.indicators throughout.",
+  "limits": [
+    "Immutable owner-only tree338cda289fcdb7f8287c748636c70f06488a3c6c, not evolving worktree;236 source/config files pinned before imports,155 exact source imports in each controlling execution.",
+    "Synthetic valid OHLC and production methods; no network/provider calls, PM2, settings/state/Git mutation, paid review or customer browser.",
+    "Native runner/fence/warmup/backfill admission proof reused only after ten-file hash equality. Complete native callback/session reconnect and final order path not rerun for this owner.",
+    "Repeated current evaluation remains existing behavior; no new candle deduplication or strategy policy requested. Memory proof is bounded to supplied rolling windows/reset examples, not a whole-process performance audit.",
+    "Earlier neutral-reason authorship is disclosed; current history correction independently reviewed without author results."
+  ],
+  "filesSha256": {
+    "SOURCE.json": "c98c6f32e6ac4ca4b325bed9deba855619d54cdcec2ed6f2d5ad9630a6cf5389",
+    "REUSED-ADMISSION-SOURCE.json": "51bbeb5e187729c8afd1e94ea58f089229e514a40d49ddaedc165334d80abe59",
+    "BASE-PRESERVATION.json": "2f9f8f7d244052e53f166351b61997659e8582ccbf5628afe8ab96610a6a400e",
+    "fixtures/source-pin.json": "74830ffc904857f8d7b174b682ec3bdf4236ade8c8da291184af8a8a3f48fe92",
+    "fixtures/review-library.cjs": "418c5435b7edf0613e4a85da1682f26b840998d770efdd5df3e6e60b3a7a91e2",
+    "fixtures/review-library-before-indicator-shape.cjs": "c3daeb173f10696bd9aad0572983ebaf2120d6c2762bec935d9d02ddd94b01d2",
+    "fixtures/owner-review.cjs": "848305eb09425f21223c1984807819d8ff51a53e4001d0c679a93cb0072decc6",
+    "fixtures/lifecycle-review.cjs": "b26c95cd324d70cf21740eb611a2574fa9109d40e3dddf645168324fbb292c49",
+    "owner-candidate-2.json": "feeee854ff4bfd7245cdce914feff8319eeb9284285c3339c404a476d04d095b",
+    "owner-candidate-2.command.json": "9e1042cf108e9283d753320ce8ef6c723685670d8a9fadc9531cf6e798df4302",
+    "owner-candidate-2.stdout": "f9719a6ae6b9d036b85541d607a7d739402ae649e0e54ada41efc26e94e07645",
+    "owner-candidate-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "lifecycle-candidate-1.json": "61328bbbde43aec4acd2e193c17a818cd46af528061ad8655a67ef44d5e7dda0",
+    "lifecycle-candidate-1.command.json": "056dfe0014ce00a75c77a84335b5bd54230b22e4f8df10fff89ab59dc9de1fce",
+    "lifecycle-candidate-1.stdout": "b8983ce4b1e065010063dbbe43729c41baa81276df2ad7118da7a811bfde3088",
+    "lifecycle-candidate-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-base-2.json": "30d80e110fbd0762cf187b06827df3796486e44704e2224aa31db71b6851f849",
+    "owner-base-2.command.json": "56510e9aa76dfa416b692308ee788c5314ded2535fa124c99546ad8c3756b7a9",
+    "owner-base-2.stdout": "448651d39cf2d87daca346be5c9139f16badc15b290e12e7d81d034e4fbf7344",
+    "owner-base-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "lifecycle-base-1.json": "cb466f10b26fed6d30f283bd2450e293360195cf39c7ad28c842a69747eceb19",
+    "lifecycle-base-1.command.json": "833f2add196293c5575d59dd4eaf2e81a15cb7adb65f6757c1135ee432265bbf",
+    "lifecycle-base-1.stdout": "37c2bcbcd207f81a924325e0dfabec8bffa6901e2e8b5d2d09e875d903c1e5fe",
+    "lifecycle-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+  }
+}
