@@ -1,0 +1,135 @@
+{
+  "sourceCommit": "112f2dbd3ad4ec04a12b57e1e9fe985d9e1b41ef",
+  "remoteCommitAtActivation": "112f2dbd3ad4ec04a12b57e1e9fe985d9e1b41ef",
+  "observedAt": "2027-01-01T16:20:06.518083+00:00",
+  "onlyPaperBotRestartedOnce": true,
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "processStartTicks": 760853266,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "processStartTicks": 760853248,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "processStartTicks": 760853262,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3898892,
+      "status": "online",
+      "startedAtMs": 1798820113199,
+      "restartCount": 16,
+      "processStartTicks": 832922620,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceFilesMatched": 679,
+  "reviewedReportingFiles": {
+    "core/BacktestRunner.js": "00db8483ef5e740cefd7cacbb6cec4cd7570308c1bbc840c064d6db65ed52e7b",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "public/js/panels/pattern-card.js": "e2102238a37ea2fe558211b180a4195dcaec40cb5c348677d0b59962342a07b7",
+    "public/unified-dashboard-v2.html": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+    "public/unified-dashboard.html": "4f1d05294d6fa6709cd435846939999a55ca777eb07191caced239bde748bfd8",
+    "run-empire-v2.js": "5754de4dc25ad2944200146fdb0f39db78d6663c9e9d509176e6e35ea4b81fa2"
+  },
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Actual configured launch keys and named alternate override absence; not every inherited environment variable",
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.0030550647890511336,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2493,
+  "completedRecordCountAfter": 2493,
+  "naturalCustomerFrames": 4,
+  "countDisplayJoins": 12,
+  "selectedPatternMeaningJoins": 4,
+  "historicalScoreMeaningJoins": 4,
+  "pageRefreshNewConnectionObserved": true,
+  "oldSocketClosureObserved": false,
+  "originalBrowserFailure": "Page refresh did not observe closure of the old actual connection",
+  "retainedBrowserReconciliationSha256": "56ead50a26d328f85ca24561ea94c787466001c912df73beeaecd4a8fb1af5c0",
+  "processAttribution": {
+    "method": "stable process/source snapshots, reverse bot/relay TCP tuple, one observed settings/state owner and matching account scope",
+    "ownerId": "client_1798820116067_05hx1brdw",
+    "runtimeIdentity": {
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper"
+    },
+    "relaySocketPair": {
+      "bot": {
+        "pid": 3898892,
+        "fd": 23,
+        "inode": 243265360,
+        "local": {
+          "address": "127.0.0.1",
+          "port": 60108
+        },
+        "peer": {
+          "address": "127.0.0.1",
+          "port": 3010
+        }
+      },
+      "relay": {
+        "pid": 1781712,
+        "fd": 24,
+        "inode": 243267017,
+        "local": {
+          "address": "127.0.0.1",
+          "port": 3010
+        },
+        "peer": {
+          "address": "127.0.0.1",
+          "port": 60108
+        }
+      }
+    },
+    "perFramePidField": false
+  },
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto",
+    "runtimeScope": {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  },
+  "limits": "Actual natural paper reporting and served DOM, not calibrated scores, bank durability/health, full-learning acceptance, forced null/disconnect cases or real-money execution. Page refresh establishes a distinct new actual connection; old-socket closure was not observed. The original failed browser receipt remains unchanged and is joined to separate retained-evidence verification. This is not an injected bot/network failure. Process attribution is correlation; frames do not carry PID/ownerId. No settings Save, source/frame override or forced trades."
+}

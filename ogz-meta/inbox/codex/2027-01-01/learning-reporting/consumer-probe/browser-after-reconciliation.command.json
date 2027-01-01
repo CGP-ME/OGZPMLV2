@@ -1,0 +1,10 @@
+{
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/fixtures/verify-browser-after.cjs"
+  ],
+  "executedAt": "2027-01-01T16:24:03.601553+00:00",
+  "verifierSha256": "355c7ac9f9e7fdf6fee584c8bae3ee1535310dc2c9f8088221105b90c854e2b7",
+  "exitCode": 0,
+  "executionClass": "Read-only retained JSON/source-byte analysis; no production imports, native trading probe, browser or runtime action."
+}

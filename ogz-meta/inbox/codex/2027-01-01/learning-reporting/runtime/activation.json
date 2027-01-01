@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2027-01-01T16:15:11.125712+00:00",
+  "completedAt": "2027-01-01T16:15:13.286718+00:00",
+  "sourceCommit": "112f2dbd3ad4ec04a12b57e1e9fe985d9e1b41ef",
+  "remoteCommit": "112f2dbd3ad4ec04a12b57e1e9fe985d9e1b41ef",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "core/BacktestRunner.js": "00db8483ef5e740cefd7cacbb6cec4cd7570308c1bbc840c064d6db65ed52e7b",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "public/js/panels/pattern-card.js": "e2102238a37ea2fe558211b180a4195dcaec40cb5c348677d0b59962342a07b7",
+    "public/unified-dashboard-v2.html": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+    "public/unified-dashboard.html": "4f1d05294d6fa6709cd435846939999a55ca777eb07191caced239bde748bfd8",
+    "run-empire-v2.js": "5754de4dc25ad2944200146fdb0f39db78d6663c9e9d509176e6e35ea4b81fa2"
+  },
+  "stateBeforeSha256": "a26e25e20e135d5cf19cac984fe8cd2c49a50dfa3046622abb94ade8add5c25a",
+  "sourceManifestSha256": "537c54d0f60b9d3f7fba8dc94777766677a4db899b3cb62defc9e72a102fdbcf",
+  "stdoutAndStderrSha256": "02ab207fd445fd93995166aa295fe08373a424f18469f95947321f0086d13364",
+  "purpose": "Load reviewed pattern reporting repair in the paper bot; observe natural pattern statistics and historical-score meanings at the actual customer card, with unchanged canonical settings",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

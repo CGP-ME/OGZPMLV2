@@ -1,0 +1,13 @@
+{
+  "capturedAt": "2027-01-01T16:24:32.922248+00:00",
+  "argv": [
+    "df",
+    "-B1",
+    "/opt/ogzprime/OGZPMLV2"
+  ],
+  "filesystem": "/dev/vda2",
+  "totalBytes": 351748014080,
+  "usedBytes": 196792639488,
+  "availableBytes": 139871330304,
+  "usedPercentage": "59%"
+}

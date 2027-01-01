@@ -1,0 +1,18 @@
+{
+  "images": [
+    {
+      "file": "consumer-probe/private/browser-after-initial.png",
+      "bytes": 41855,
+      "sha256": "1c6026226bab936bf8d6dacb164e073087ccabf9b9d0c479214f919f725be649",
+      "coordinatorViewedActualImage": true
+    },
+    {
+      "file": "consumer-probe/private/browser-after-page-refresh.png",
+      "bytes": 60441,
+      "sha256": "dc52aec968a8e404e303b53cb8a98b4594bdb903045fabc0c65a40ceb2ea38e2",
+      "coordinatorViewedActualImage": true
+    }
+  ],
+  "visibleEvidence": "BTC-USD history, historical outcome score label, not-calibrated-probability and no-buy/sell-authority text, 10000 stored patterns, 97280 initial and 97282 refreshed observations, 770 outcomes; full labels/counts/snapshot visible within card capture.",
+  "boundary": "Exact actual card screenshots viewed; not image synthesis, full-dashboard usability certification or a claim all customer surfaces match. Screenshots remain private locally; hashes retained."
+}

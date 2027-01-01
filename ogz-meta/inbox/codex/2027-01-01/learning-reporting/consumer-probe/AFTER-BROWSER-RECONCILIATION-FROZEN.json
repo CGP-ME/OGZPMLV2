@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2027-01-01T16:27:04.761196+00:00",
+  "scope": "Retained actual-browser evidence reconciliation only; no new observation or runtime action.",
+  "sourceReceiptSha256": "29af307496dff4308a6643aa714eea310bad243f18ae7b2208520f5ff283e3ae",
+  "originalFailure": "Page refresh did not observe closure of the old actual connection",
+  "originalReceiptAndHelperUnchanged": true,
+  "verificationCompleted": true,
+  "requiredContractAccepted": true,
+  "coordinatorAcceptance": "pending separate coordinator decision",
+  "summary": {
+    "frames": 4,
+    "countJoins": 12,
+    "selectedPatternJoins": 4,
+    "historicalSelectedJoins": 4,
+    "detectorSelectedJoins": 0,
+    "selectedEmptyJoins": 0,
+    "pageRefreshNewConnectionObserved": true,
+    "oldSocketClosureObserved": false
+  },
+  "files": {
+    "fixtures/verify-browser-after.cjs": {
+      "sha256": "355c7ac9f9e7fdf6fee584c8bae3ee1535310dc2c9f8088221105b90c854e2b7",
+      "bytes": 18655
+    },
+    "browser-after-reconciliation.json": {
+      "sha256": "56ead50a26d328f85ca24561ea94c787466001c912df73beeaecd4a8fb1af5c0",
+      "bytes": 11773
+    },
+    "browser-after-reconciliation.command.json": {
+      "sha256": "85eb095e67911554e906a4b85e80dc4cb682d334efd5329b6f9b22e8b278912c",
+      "bytes": 436
+    },
+    "browser-after-reconciliation.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "AFTER-BROWSER-RECONCILIATION.md": {
+      "sha256": "b5efa1e9b9e838cf6e502ae8a2dd9a4912b6754afd5843bb1ec57815fccff93d",
+      "bytes": 5014
+    }
+  },
+  "unchangedInputs": {
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/browser-after.json": "29af307496dff4308a6643aa714eea310bad243f18ae7b2208520f5ff283e3ae",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/fixtures/browser-reporting-after.cjs": "1a7ca48ead4b0b9b299c51b77cb56c3bf148a18ec6d423367bd724cd00521b0f",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/candidate-delivery.json": "f922c4af1da0caa8964f03d05368a600ea70b1a202b5c7962657c07a1a941851",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/runtime-after.json": "43df0eae1a7b8050e8c362767aa13d06f31dd640f4c7a1c601d78dcbf6409e9d",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/activation.json": "ceb5d0ba3341b0cedce91dcab0f89574b9a4aeaecbd7a5cca6fe8c195b5e41b9"
+  },
+  "limits": [
+    "Old socket close callback and actual old connection termination were not observed. This does not diagnose why the callback was absent or establish absence/presence of a connection leak.",
+    "This recomputes already-captured natural frame/DOM joins; it is not a second live browser run, replayed browser session or new trading probe.",
+    "The original helper failed before its terminal summary/current-source/credential-preservation assertions. Current source/config hashes are checked here separately; credentials are not read or revalidated by this verifier.",
+    "The retained runtime/activation files are joined by exact hashes and recorded identities. Full 679-source inventory, TCP attribution, state/positions/closed records and environment custody remain the coordinator runtime verifier scope.",
+    "Observed settings replies identify one connected owner, not a complete-owner census. Pattern frames do not themselves carry a PID or relay ownerId.",
+    "Four naturally observed historical-score frames prove current reporting and page refresh. Detector/empty/disconnect contrasts remain earlier isolated evidence, not additional live cases.",
+    "Counts are active-bank retained records and cumulative accepted calls across scopes, not unique trades, calibrated probability, disk durability or profitability."
+  ]
+}

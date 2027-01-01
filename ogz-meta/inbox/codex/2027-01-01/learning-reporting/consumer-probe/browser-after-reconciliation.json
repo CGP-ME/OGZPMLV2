@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "verificationClass": "retained_actual_browser_evidence",
+  "verifiedAt": "2027-01-01T16:24:03.578Z",
+  "sourceReceipt": "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/browser-after.json",
+  "sourceReceiptSha256": "29af307496dff4308a6643aa714eea310bad243f18ae7b2208520f5ff283e3ae",
+  "originalHelperSha256": "1a7ca48ead4b0b9b299c51b77cb56c3bf148a18ec6d423367bd724cd00521b0f",
+  "verifierSha256": "355c7ac9f9e7fdf6fee584c8bae3ee1535310dc2c9f8088221105b90c854e2b7",
+  "originalFailure": "Page refresh did not observe closure of the old actual connection",
+  "originalCompletedFieldPresent": false,
+  "originalReceiptAndHelperUnchanged": true,
+  "verificationCompleted": true,
+  "requiredContractAccepted": true,
+  "acceptance": {
+    "contract": "Fresh actual page and distinct new connection after reload, with pinned source/configuration/activation references and fresh selected natural counts/meaning matching DOM in both windows",
+    "evidenceSufficient": true,
+    "coordinatorDecision": "pending separate coordinator acceptance",
+    "originalFailureClassification": "helper close-callback observation gap; not evidence of a current-reporting failure",
+    "oldConnectionClosed": "unverified; no close event recorded and no closure claim made"
+  },
+  "pageRefreshNewConnectionObserved": true,
+  "oldSocketClosureObserved": false,
+  "summary": {
+    "frames": 4,
+    "countJoins": 12,
+    "selectedPatternJoins": 4,
+    "historicalSelectedJoins": 4,
+    "detectorSelectedJoins": 0,
+    "selectedEmptyJoins": 0,
+    "pageRefreshNewConnectionObserved": true,
+    "oldSocketClosureObserved": false
+  },
+  "currentSourceAndConfigurationMatch": true,
+  "sourceChecks": {
+    "core/BacktestRunner.js": "00db8483ef5e740cefd7cacbb6cec4cd7570308c1bbc840c064d6db65ed52e7b",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "public/js/panels/pattern-card.js": "e2102238a37ea2fe558211b180a4195dcaec40cb5c348677d0b59962342a07b7",
+    "public/unified-dashboard-v2.html": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+    "public/unified-dashboard.html": "4f1d05294d6fa6709cd435846939999a55ca777eb07191caced239bde748bfd8",
+    "run-empire-v2.js": "5754de4dc25ad2944200146fdb0f39db78d6663c9e9d509176e6e35ea4b81fa2",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "public/js/run-frontend-empire-v2.js": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+  },
+  "configChecks": {
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+  },
+  "inputHashes": {
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/browser-after.json": "29af307496dff4308a6643aa714eea310bad243f18ae7b2208520f5ff283e3ae",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/fixtures/browser-reporting-after.cjs": "1a7ca48ead4b0b9b299c51b77cb56c3bf148a18ec6d423367bd724cd00521b0f",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/candidate-delivery.json": "f922c4af1da0caa8964f03d05368a600ea70b1a202b5c7962657c07a1a941851",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/runtime-after.json": "43df0eae1a7b8050e8c362767aa13d06f31dd640f4c7a1c601d78dcbf6409e9d",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/activation.json": "ceb5d0ba3341b0cedce91dcab0f89574b9a4aeaecbd7a5cca6fe8c195b5e41b9"
+  },
+  "retainedRuntimeJoin": {
+    "sourceCommit": "112f2dbd3ad4ec04a12b57e1e9fe985d9e1b41ef",
+    "completedActivationAt": "2027-01-01T16:15:13.286718+00:00",
+    "runtimeCapturedAt": "2027-01-01T16:15:27.940373+00:00",
+    "botPid": 3898892,
+    "observedRoleCount": 4,
+    "inventoryCountRecorded": 679,
+    "inventorySha256Recorded": "537c54d0f60b9d3f7fba8dc94777766677a4db899b3cb62defc9e72a102fdbcf",
+    "fullInventoryRevalidatedHere": false
+  },
+  "pageChecks": [
+    {
+      "window": "initial",
+      "startedAt": "2027-01-01T16:15:38.000Z",
+      "finishedAt": "2027-01-01T16:17:21.822Z",
+      "htmlSha256": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+      "servedScriptCount": 5,
+      "ownerId": "client_1798820116067_05hx1brdw",
+      "settingsReplies": 2,
+      "sameOwnerScopeStates": 4,
+      "frames": 2,
+      "selection": {
+        "window": "initial",
+        "observedAt": "2027-01-01T16:15:39.367Z",
+        "watchlistSymbol": "BTC",
+        "cardSymbol": "BTC-USD",
+        "chartSymbol": "BTC-USD",
+        "empireSymbol": "BTC-USD"
+      }
+    },
+    {
+      "window": "page-refresh",
+      "startedAt": "2027-01-01T16:17:22.436Z",
+      "finishedAt": "2027-01-01T16:19:19.722Z",
+      "htmlSha256": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+      "servedScriptCount": 5,
+      "ownerId": "client_1798820116067_05hx1brdw",
+      "settingsReplies": 2,
+      "sameOwnerScopeStates": 4,
+      "frames": 2,
+      "selection": {
+        "window": "page-refresh",
+        "observedAt": "2027-01-01T16:17:24.109Z",
+        "watchlistSymbol": "BTC",
+        "cardSymbol": "BTC-USD",
+        "chartSymbol": "BTC-USD",
+        "empireSymbol": "BTC-USD"
+      }
+    }
+  ],
+  "socketCreationEvidence": [
+    {
+      "id": 2,
+      "event": "created",
+      "window": "initial",
+      "at": "2027-01-01T16:15:38.551Z",
+      "origin": "wss://ogzprime.com",
+      "pathname": "/ws"
+    },
+    {
+      "id": 3,
+      "event": "created",
+      "window": "page-refresh",
+      "at": "2027-01-01T16:17:22.811Z",
+      "origin": "wss://ogzprime.com",
+      "pathname": "/ws"
+    }
+  ],
+  "displayJoins": [
+    {
+      "timestamp": 1798820163064,
+      "observedAt": "2027-01-01T16:16:03.082Z",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "selected": true,
+      "historical": true,
+      "patternPresent": true,
+      "counts": [
+        {
+          "key": "total",
+          "value": 10000,
+          "displayed": "10,000",
+          "matches": true
+        },
+        {
+          "key": "totalObservations",
+          "value": 97279,
+          "displayed": "97,279",
+          "matches": true
+        },
+        {
+          "key": "totalOutcomes",
+          "value": 770,
+          "displayed": "770",
+          "matches": true
+        }
+      ],
+      "meaningMatches": true
+    },
+    {
+      "timestamp": 1798820226343,
+      "observedAt": "2027-01-01T16:17:06.501Z",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "selected": true,
+      "historical": true,
+      "patternPresent": true,
+      "counts": [
+        {
+          "key": "total",
+          "value": 10000,
+          "displayed": "10,000",
+          "matches": true
+        },
+        {
+          "key": "totalObservations",
+          "value": 97280,
+          "displayed": "97,280",
+          "matches": true
+        },
+        {
+          "key": "totalOutcomes",
+          "value": 770,
+          "displayed": "770",
+          "matches": true
+        }
+      ],
+      "meaningMatches": true
+    },
+    {
+      "timestamp": 1798820281830,
+      "observedAt": "2027-01-01T16:18:02.178Z",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "selected": true,
+      "historical": true,
+      "patternPresent": true,
+      "counts": [
+        {
+          "key": "total",
+          "value": 10000,
+          "displayed": "10,000",
+          "matches": true
+        },
+        {
+          "key": "totalObservations",
+          "value": 97281,
+          "displayed": "97,281",
+          "matches": true
+        },
+        {
+          "key": "totalOutcomes",
+          "value": 770,
+          "displayed": "770",
+          "matches": true
+        }
+      ],
+      "meaningMatches": true
+    },
+    {
+      "timestamp": 1798820340659,
+      "observedAt": "2027-01-01T16:19:04.370Z",
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "selected": true,
+      "historical": true,
+      "patternPresent": true,
+      "counts": [
+        {
+          "key": "total",
+          "value": 10000,
+          "displayed": "10,000",
+          "matches": true
+        },
+        {
+          "key": "totalObservations",
+          "value": 97282,
+          "displayed": "97,282",
+          "matches": true
+        },
+        {
+          "key": "totalOutcomes",
+          "value": 770,
+          "displayed": "770",
+          "matches": true
+        }
+      ],
+      "meaningMatches": true
+    }
+  ],
+  "observedFigures": [
+    {
+      "timestamp": 1798820163064,
+      "total": 10000,
+      "totalObservations": 97279,
+      "totalOutcomes": 770,
+      "historicalScore": 0,
+      "confidenceMeaning": "historical_outcome_score",
+      "directionAuthority": "none"
+    },
+    {
+      "timestamp": 1798820226343,
+      "total": 10000,
+      "totalObservations": 97280,
+      "totalOutcomes": 770,
+      "historicalScore": 0,
+      "confidenceMeaning": "historical_outcome_score",
+      "directionAuthority": "none"
+    },
+    {
+      "timestamp": 1798820281830,
+      "total": 10000,
+      "totalObservations": 97281,
+      "totalOutcomes": 770,
+      "historicalScore": 0,
+      "confidenceMeaning": "historical_outcome_score",
+      "directionAuthority": "none"
+    },
+    {
+      "timestamp": 1798820340659,
+      "total": 10000,
+      "totalObservations": 97282,
+      "totalOutcomes": 770,
+      "historicalScore": 0,
+      "confidenceMeaning": "historical_outcome_score",
+      "directionAuthority": "none"
+    }
+  ],
+  "newBrowserRun": false,
+  "productionRuntimeOrStateMutation": false,
+  "limits": [
+    "Old socket close callback and actual old connection termination were not observed. This does not diagnose why the callback was absent or establish absence/presence of a connection leak.",
+    "This recomputes already-captured natural frame/DOM joins; it is not a second live browser run, replayed browser session or new trading probe.",
+    "The original helper failed before its terminal summary/current-source/credential-preservation assertions. Current source/config hashes are checked here separately; credentials are not read or revalidated by this verifier.",
+    "The retained runtime/activation files are joined by exact hashes and recorded identities. Full 679-source inventory, TCP attribution, state/positions/closed records and environment custody remain the coordinator runtime verifier scope.",
+    "Observed settings replies identify one connected owner, not a complete-owner census. Pattern frames do not themselves carry a PID or relay ownerId.",
+    "Four naturally observed historical-score frames prove current reporting and page refresh. Detector/empty/disconnect contrasts remain earlier isolated evidence, not additional live cases.",
+    "Counts are active-bank retained records and cumulative accepted calls across scopes, not unique trades, calibrated probability, disk durability or profitability."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "recordedAt": "2027-01-01T16:16:08.182798+00:00",
+  "capture": [
+    "python3",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/fixtures/capture-runtime.py",
+    "<before|after|observed>"
+  ],
+  "activation": [
+    "python3",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/fixtures/activate.py"
+  ],
+  "browser": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/consumer-probe/fixtures/browser-reporting-after.cjs",
+    "after",
+    "--source",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/candidate-delivery.json",
+    "--runtime",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/runtime-after.json",
+    "--activation",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/runtime/activation.json",
+    "--watchlist-symbol",
+    "BTC",
+    "--symbol",
+    "BTC-USD"
+  ],
+  "browserProcessEnvironment": {
+    "LD_LIBRARY_PATH": "/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu"
+  },
+  "logCapture": [
+    "python3",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/fixtures/capture-log-window.py"
+  ],
+  "helperHashes": {
+    "fixtures/activate.py": "783cfb379cea3e5cf8b58e08193de62cb32c9b9cddb16a7b81302deaec3a50eb",
+    "fixtures/capture-log-window.py": "ba79d1a9dd99289281d1a62c79779f189a57f1821307063c431c7ab92740f57b",
+    "fixtures/capture-runtime.py": "95fe0545f9b2718613ab4b2b7bb7cdcb9d666836c5e8cc1be443afd24f843228",
+    "fixtures/verify-runtime.py": "f99e13587f008972b196c08465ffc335f08c6d526b60281c1cde672a4b1f00b1",
+    "consumer-probe/fixtures/browser-reporting-after.cjs": "1a7ca48ead4b0b9b299c51b77cb56c3bf148a18ec6d423367bd724cd00521b0f",
+    "fixtures/verify-runtime-observed.py": "0038ff46016d307ef89b897ce7ad895af38b3e923153fe3616e909f45b4e5c7e"
+  },
+  "boundary": "Read-only actual browser and runtime capture; one separately authorized paper bot restart. No artificial frames, forced trades, settings Save, provider calls or log truncation.",
+  "preparedVerificationNotExecuted": [
+    "python3",
+    "ogz-meta/inbox/codex/2027-01-01/learning-reporting/fixtures/verify-runtime.py"
+  ],
+  "executedRuntimeVerification": {
+    "argv": [
+      "python3",
+      "ogz-meta/inbox/codex/2027-01-01/learning-reporting/fixtures/verify-runtime-observed.py"
+    ],
+    "exitCode": 0,
+    "verifierSha256": "0038ff46016d307ef89b897ce7ad895af38b3e923153fe3616e909f45b4e5c7e",
+    "result": "runtime/runtime-verification.json",
+    "resultSha256": "11aa3f233e554ee1453b2761f0528ccbfbe49f0299127fd47e8d29093c6fc046",
+    "recordedAt": "2027-01-01T16:26:52.555797+00:00"
+  }
+}
