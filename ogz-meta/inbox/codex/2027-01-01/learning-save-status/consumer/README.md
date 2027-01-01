@@ -1,0 +1,26 @@
+# L-03 save-status consumer evidence
+
+2027-01-01. Author evidence for the existing save-status repair; independent review, source delivery and runtime activation belong to the coordinator. No live browser run is claimed here.
+
+The old producer/consumer chain displayed the same counts before a save, after a successful save and after an actual failed save. The candidate carries the authoritative `getStats().persistence` receipt through EPR and the existing runner DTO into PatternCard. The card distinguishes current in-memory counts from the last completed snapshot counts/time, reports failure by code without a filesystem path, and scopes attempt history to this bank/process. It does not infer save success or pending-data counts from observation/outcome totals.
+
+Only `public/js/panels/pattern-card.js:966` and its v2 HTML cache reference at `public/unified-dashboard-v2.html:1138` were edited in this lane. The legacy dashboard does not load/mount this card. The final scoped diff is [consumer.diff](consumer.diff); exact source and receipt identities are in [FROZEN.json](FROZEN.json). The parent owns UPM and OrderExecutor changes.
+
+| Consumer path | Evidence and result |
+| --- | --- |
+| UPM → `EnhancedPatternRecognition.getMemoryStats` (`core/EnhancedPatternRecognition.js:468`) | Real owner and EPR execute; every owner statistics field, including persistence, matches. |
+| EPR → `broadcastPatternAnalysis` (`run-empire-v2.js:3485`, DTO at `:3522`) → PatternCard (`public/js/panels/pattern-card.js:1086`) | Real runner method and complete card source execute. Socket delivery and minimal DOM are fixture adapters. |
+| `PipelineSnapshot._getPatternStats` (`core/PipelineSnapshot.js:301`) | Actual method returns the same statistics for all ten owner states. |
+| BacktestRunner (`core/BacktestRunner.js:636`, `:717`) | Source trace: text summary uses counts; structured report passes through statistics. No backtest execution claimed. |
+| TRAI reporting (`core/trai_core.js:804`, `core/TRAIDecisionModule.js:1135`) | Source trace: pass-through statistics. No model call or TRAI runtime claim. |
+| OrderExecutor health consumer (`core/OrderExecutor.js:2476`) | Assigned to parent; not independently certified by this consumer lane. |
+
+Completed executions are [baseline-v2.json](baseline-v2.json) and [candidate-v5.json](candidate-v5.json), with exact command arrays in their `*-command.json` files. Both ran through `python3 scripts/test-isolated.py`; v5 awaited the full stdout callback and cleanup before exiting 0. Each records 154 loaded source hashes. The final source check found zero mismatches, using the preserved baseline source strings for baseline overrides and current bytes otherwise. Baseline uses the original `7158f16552e3ed212882389ef4c9105e8e781caf` sources in [fixtures/baseline-sources.json](fixtures/baseline-sources.json); the candidate uses [fixtures/candidate-pin.json](fixtures/candidate-pin.json).
+
+Ten actual owner-to-consumer states cover empty/new bank, accepted data before save, successful local write, newer accepted data after that snapshot, actual sandbox `EISDIR` write failure, recovery by successful write, fresh reports after both disconnect events, actual bank switch and fresh report after teardown. The candidate demonstrates `not_attempted → saved → failed → saved`; the older successful snapshot remains visible during failure, while a bank switch clears process-local attempt history. Current accepted observations increase from 1 to 2 while the earlier snapshot remains at 1 until the next successful write.
+
+Eight final consumer controls cover both disconnect clearings, same-bank symbol selection, clear-history behavior, missing persistence DTO, disabled DTO, disabled DTO retaining prior failed-attempt/success receipts, and teardown/init. Missing/disabled DTOs are explicit consumer-contract inputs, not proof of actual owner disable behavior. Same-bank selection retains bank-wide statistics. Disconnect/teardown removes stale status until a fresh event. Disabled persistence keeps any historical receipts supplied by the owner and omits the scheduled-save note.
+
+All attempted receipts are retained. The first baseline fixture assumed the configured initial bank was crypto; it was stocks, so its later stock-switch assertion failed. v2 explicitly invokes the existing scope switch before observations. The first candidate output used one synchronous pipe write and was incomplete despite exit 0. v4's partial-write loop encountered output `EAGAIN`; that is a fixture output error, not a production assertion failure. v5 fixes only result output and provides the complete parsed receipt. These earlier attempts are not counted as completed evidence.
+
+No new settings, save cadence, learning policy, numerical calibration, orders, bank contents, runtime process or Git state were changed by this lane. Successful snapshot means the owner's completed local write and rename; it is not an fsync/crash guarantee or a claim that all current changes are saved. Accepted-call counters are not unique trades, durable-growth measurements or pending-data totals. Full served-browser proof remains a separate coordinated observation using the prepared helper; it must use natural frames and the unchanged scheduled save, with no forced save/fault/trade or settings update.

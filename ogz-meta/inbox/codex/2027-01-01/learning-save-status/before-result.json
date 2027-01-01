@@ -1,0 +1,395 @@
+{
+  "phase": "before",
+  "seams": [
+    "Synthetic canonical configuration; disposable filesystem",
+    "Capture existing scheduled callback to execute without a five-minute wait",
+    "Real filesystem error: a directory at the temporary snapshot file path"
+  ],
+  "cases": [
+    {
+      "name": "empty-before-any-write",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 0,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [],
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 0,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": false,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 0,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [],
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": [
+          "No patterns stored",
+          "No outcomes recorded \u2014 learning disabled?"
+        ]
+      }
+    },
+    {
+      "name": "accepted-in-memory",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "successful-explicit-write",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      },
+      "returned": {
+        "success": true,
+        "result": "data/unified-patterns.paper.stocks.json"
+      }
+    },
+    {
+      "name": "failed-explicit-write",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      },
+      "returned": {
+        "success": false,
+        "code": "PATTERN_MEMORY_SAVE_FAILED",
+        "reason": "EISDIR: illegal operation on a directory, open 'data/unified-patterns.paper.stocks.json.tmp'"
+      }
+    },
+    {
+      "name": "failed-scheduled-write",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "successful-scheduled-recovery",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      }
+    },
+    {
+      "name": "failed-shutdown-write",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      },
+      "returned": {
+        "success": false,
+        "code": "PATTERN_MEMORY_SAVE_FAILED",
+        "reason": "EISDIR: illegal operation on a directory, open 'data/unified-patterns.paper.stocks.json.tmp'"
+      }
+    },
+    {
+      "name": "successful-explicit-recovery",
+      "stats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 0,
+        "highConfidenceSignals": 0,
+        "tradeResults": 1,
+        "signalRatio": 0
+      },
+      "health": {
+        "healthy": true,
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "unclassifiedFeatures": 0,
+        "featureSchemas": [
+          "save-status-fixture-v1"
+        ],
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 1,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "issues": []
+      }
+    }
+  ],
+  "reload": {
+    "decisionReadsEnabled": true,
+    "policy": "learned_decisions",
+    "total": 1,
+    "unclassifiedFeatures": 0,
+    "featureSchemas": [
+      "save-status-fixture-v1"
+    ],
+    "learning": 1,
+    "neutral": 0,
+    "promoted": 0,
+    "quarantined": 0,
+    "totalObservations": 0,
+    "totalOutcomes": 1,
+    "exactMatches": 0,
+    "dtwMatches": 0
+  },
+  "sources": {
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/save-status.cjs": "a057f1c54f5a874e8b5f3540c41fd4026a7aaff2362841d257b3a54496d897a5",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "test/fixtures/canonical-config-snapshot.js": "d55aa541b3551fb26da80df7a1310166f901c24c69efe33eb94dac6224fb0e32",
+    "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "core/UnifiedPatternMemory.js": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/TraceSpine.js": "fda4f1452bdebb38bcdcab29162576923233615de678c52f66ba2d51fcb9646f"
+  }
+}

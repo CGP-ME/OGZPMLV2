@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/UPM.baseline.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/save-status.cjs",
+    "--",
+    "node",
+    "-e",
+    "require('./test/helpers/require-isolation.cjs')();require('fs').copyFileSync(process.argv[1],'core/UnifiedPatternMemory.js');process.argv=[process.execPath,process.argv[2],'before'];require('./'+process.argv[1]);",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/UPM.baseline.cjs",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/save-status.cjs"
+  ],
+  "utc": "2027-01-01T18:07:09.101300+00:00",
+  "exit": 0,
+  "baselineCommit": "7158f165",
+  "baselineOwnerSha256": "6e67b3971fe8e7ca68a5bbf265ed62b9be389aa13c357bed2a6ae606bfe420ac",
+  "fixtureSha256": "3cafb42d4353eca936aa4e1c6e4cf403f8d267e5368c2322ccbde35bc0b2182a",
+  "note": "The original fixture used synthetic crypto scope in the canonical stock bank. This rerun uses the configured owner scope; no host source is replaced."
+}

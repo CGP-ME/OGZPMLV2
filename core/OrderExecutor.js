@@ -2487,7 +2487,7 @@ class OrderExecutor {
       const issueText = issues.length > 0
         ? ` issues=${issues.join('; ')}`
         : '';
-      console.error(`PATTERN SYSTEM UNHEALTHY - outcomes not recording correctly!${issueText}`);
+      console.error(`[PATTERN][HEALTH] Pattern memory reports an issue${issueText}`);
     }
     return combinedHealth;
   }

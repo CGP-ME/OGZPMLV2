@@ -1,0 +1,95 @@
+{
+  "createdAt": "2027-01-01T18:20:16.363201+00:00",
+  "purpose": "Frozen L-03 consumer author evidence and prepared, unexecuted actual-browser helper",
+  "completedRuns": [
+    "baseline-v2",
+    "candidate-v5"
+  ],
+  "incompleteAttempts": [
+    "baseline",
+    "candidate",
+    "candidate-v4"
+  ],
+  "members": {
+    "BROWSER-PREP.md": {
+      "sha256": "2ddd970e382de7197b370a92a4acb45660b02fa8d4298faa01cc021ee130a470",
+      "bytes": 3797
+    },
+    "FROZEN.json": {
+      "sha256": "e6481167ef14e609f221ac83aa5e689b0ed088910132c611dacbfa40bec2b300",
+      "bytes": 2493
+    },
+    "README.md": {
+      "sha256": "fab3f1745616dddce6310aaae9f55485b13cacbeadebf4280e6ae0602f9ed2c0",
+      "bytes": 5339
+    },
+    "baseline-command.json": {
+      "sha256": "0ab040856cb7d405a36d4e1ea6656ba795152e20d032931f24503e99c5668fba",
+      "bytes": 679
+    },
+    "baseline-v2-command.json": {
+      "sha256": "9f4059c82817a07007d6393a9ecd98c73a382c6d119b7611f0c98f607ac4b82b",
+      "bytes": 685
+    },
+    "baseline-v2.json": {
+      "sha256": "4ce3858e120fd787c53ee39ac50b521ddfbe2373e714a4109ab255d619df9467",
+      "bytes": 67691
+    },
+    "browser-helper-syntax.json": {
+      "sha256": "168e2f19a7d779a2a86ece5b1777c058dce82b58f84906ca37667241792d72e0",
+      "bytes": 648
+    },
+    "candidate-command.json": {
+      "sha256": "e19289ba87202622c323b1cdc65b3ff883ba292075ae18b87505296f0774188c",
+      "bytes": 883
+    },
+    "candidate-v4-command.json": {
+      "sha256": "92ef36c952c19ac12dd7d95e5713689adc2ab1bc3a02626f50f0a2a5cb4c95f2",
+      "bytes": 883
+    },
+    "candidate-v5-command.json": {
+      "sha256": "bbe00c7cb5fb17ccd3f397e46b5e8a2ba9230094e926877f44ba1ef4b23db78f",
+      "bytes": 883
+    },
+    "candidate-v5.json": {
+      "sha256": "3c0dd976157ba703eea25363279ac53a79090bfa294516f8d1d66bdfdbea5c8d",
+      "bytes": 87577
+    },
+    "consumer.diff": {
+      "sha256": "b9bdf5f7c9f6c79b4dd7c17e72924ca023230712c6040ed7d1c6858085a2a408",
+      "bytes": 4775
+    },
+    "fixtures/browser-save-status.cjs": {
+      "sha256": "4fb7938356d011aecc5b4ffe0183cdad6de22192448ff540df51b7d9cb737061",
+      "bytes": 30955
+    },
+    "fixtures/candidate-pin.json": {
+      "sha256": "51d77dc64a09e306512383a879815bcb6cd283713fc8be656051e47357937f87",
+      "bytes": 1081
+    },
+    "fixtures/consumer-contract-v2.cjs": {
+      "sha256": "7f578242afdeae79b401ad84a3beb63d1731d36b4bcf56d15ef50e958881beed",
+      "bytes": 12707
+    },
+    "fixtures/consumer-contract-v3.cjs": {
+      "sha256": "6827f0f15db7abc7ac5737bed46bc10af2cd740346d751f0cd1c5581149303ca",
+      "bytes": 13602
+    },
+    "fixtures/consumer-contract-v4.cjs": {
+      "sha256": "d16a886002c8853174dfcbad6ccdd0ce3f6795dd2a572d35940eb3682e5325a0",
+      "bytes": 13728
+    },
+    "fixtures/consumer-contract-v5.cjs": {
+      "sha256": "fe9777e8f6b6ceeb29ac2d163b2b19603cada3d0db302d513a3c6b38b6479fb3",
+      "bytes": 13729
+    },
+    "fixtures/consumer-contract.cjs": {
+      "sha256": "45b9f8f52dd29f69e413545af7ff25f32c320c67c01631c80e1a960a448bb8b0",
+      "bytes": 12342
+    }
+  },
+  "excludes": [
+    "This manifest itself",
+    "Future authorized browser/runtime receipts"
+  ]
+}

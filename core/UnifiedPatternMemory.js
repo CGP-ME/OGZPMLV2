@@ -228,6 +228,9 @@ class UnifiedPatternMemory {
 
     // Stats
     this.stats = buildDefaultStats();
+    // Write receipts describe this active bank in this process. Loading a bank
+    // does not establish that a later in-memory observation has been saved.
+    this._persistence = { lastAttempt: null, lastSuccessfulWrite: null };
 
     // Load from disk
     this._load();
@@ -735,14 +738,30 @@ class UnifiedPatternMemory {
   }
 
   _writeSnapshotDataOrThrow(storagePath, data) {
-    const dir = path.dirname(storagePath);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
-    }
+    const attempt = { at: new Date().toISOString(), success: false, errorCode: null };
+    this._persistence.lastAttempt = attempt;
+    try {
+      const dir = path.dirname(storagePath);
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
+      }
 
-    const tmpPath = storagePath + '.tmp';
-    fs.writeFileSync(tmpPath, JSON.stringify(data));
-    fs.renameSync(tmpPath, storagePath);
+      const tmpPath = storagePath + '.tmp';
+      fs.writeFileSync(tmpPath, JSON.stringify(data));
+      fs.renameSync(tmpPath, storagePath);
+    } catch (error) {
+      attempt.errorCode = error.code ?? error.name;
+      // Preserve the existing filesystem exception and caller handling. The
+      // receipt prevents a failed write being hidden by populated memory.
+      throw error;
+    }
+    attempt.success = true;
+    this._persistence.lastSuccessfulWrite = {
+      at: new Date().toISOString(),
+      totalPatterns: data.patternCount,
+      totalObservations: data.stats.observations,
+      totalOutcomes: data.stats.outcomes,
+    };
     return storagePath;
   }
 
@@ -855,6 +874,7 @@ class UnifiedPatternMemory {
     const previousBucket = this.assetBucket;
     const previousPatterns = this.patterns;
     const previousStats = { ...this.stats };
+    const previousPersistence = this._persistence;
 
     if (target.storagePath === previousPath) {
       return {
@@ -874,6 +894,7 @@ class UnifiedPatternMemory {
       this.assetBucket = target.assetBucket;
       this.#patterns = {};
       this.stats = buildDefaultStats();
+      this._persistence = { lastAttempt: null, lastSuccessfulWrite: null };
       const loadResult = this._loadWithRollbackOrThrow(target.storagePath);
       return {
         switched: true,
@@ -892,6 +913,7 @@ class UnifiedPatternMemory {
       this.assetBucket = previousBucket;
       this.#patterns = previousPatterns;
       this.stats = previousStats;
+      this._persistence = previousPersistence;
       throw err;
     }
   }
@@ -1058,7 +1080,17 @@ class UnifiedPatternMemory {
 
   getStats() {
     const patterns = Object.values(this.#patterns);
+    const { lastAttempt, lastSuccessfulWrite } = this._persistence;
+    const persistenceEnabled = this.config.persistToDisk;
     return {
+      persistence: {
+        enabled: persistenceEnabled,
+        status: !persistenceEnabled ? 'disabled'
+          : lastAttempt === null ? 'not_attempted'
+            : lastAttempt.success ? 'saved' : 'failed',
+        lastAttempt: lastAttempt === null ? null : { ...lastAttempt },
+        lastSuccessfulWrite: lastSuccessfulWrite === null ? null : { ...lastSuccessfulWrite },
+      },
       decisionReadsEnabled: this.decisionReadsEnabled,
       policy: this.decisionReadsEnabled ? 'learned_decisions' : 'backtest_harvest_only',
       total: patterns.length,
@@ -1077,11 +1109,13 @@ class UnifiedPatternMemory {
 
   healthCheck() {
     const stats = this.getStats();
-    const healthy = stats.total > 0 && stats.totalOutcomes > 0;
+    const saveFailed = stats.persistence.lastAttempt?.success === false;
+    const healthy = stats.total > 0 && stats.totalOutcomes > 0 && !saveFailed;
     return {
       healthy,
       ...stats,
       issues: [
+        ...(saveFailed ? [`Last pattern snapshot write failed (${stats.persistence.lastAttempt.errorCode}); accepted records remain in memory`] : []),
         ...(stats.total === 0 ? ['No patterns stored'] : []),
         ...(stats.totalOutcomes === 0 ? ['No outcomes recorded — learning disabled?'] : []),
         ...(stats.promoted === 0 && stats.totalOutcomes > 100 ? ['No patterns promoted after 100+ outcomes'] : []),

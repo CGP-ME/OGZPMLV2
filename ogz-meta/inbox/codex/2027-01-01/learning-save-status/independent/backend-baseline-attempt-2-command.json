@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/independent/fixtures/save-status-review.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/independent/fixtures/backend-source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/independent/fixtures/baseline-owner.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/independent/fixtures/save-status-review.cjs",
+    "baseline"
+  ],
+  "exitCode": 0,
+  "fixtureSha256": "8ca9c5db685761ba6bb5447ed080a4874e831fd80cf29ffe4a7d9f4e50da9f52"
+}

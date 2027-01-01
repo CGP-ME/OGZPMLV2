@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/consumer-contract.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/baseline-sources.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/consumer-contract.cjs",
+    "baseline"
+  ],
+  "at": "2027-01-01T18:08:58.684416+00:00",
+  "exitCode": 1,
+  "fixtureSha256": "45b9f8f52dd29f69e413545af7ff25f32c320c67c01631c80e1a960a448bb8b0",
+  "sourceFixtureSha256": "1c70df622f78243db9d89377afcfb7a66050bbc370d8f035acc1596d351bee66"
+}

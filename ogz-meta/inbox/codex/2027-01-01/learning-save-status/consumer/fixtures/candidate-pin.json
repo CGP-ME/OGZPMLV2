@@ -1,0 +1,15 @@
+{
+  "head": "7158f16552e3ed212882389ef4c9105e8e781caf",
+  "purpose": "Current mixed working candidate for consumer proof; parent owns backend review",
+  "files": {
+    "core/UnifiedPatternMemory.js": "520ce3edf2a8858ae4fe629801c732995f7366bfa34ede9c25c3e1174ac76d00",
+    "core/OrderExecutor.js": "1366f49ade5bc66d72938d66476842114e3a6e414bbddfefe10262b0322e1d70",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "run-empire-v2.js": "5754de4dc25ad2944200146fdb0f39db78d6663c9e9d509176e6e35ea4b81fa2",
+    "core/PipelineSnapshot.js": "2be36c616c6f8df33bd0e52559e1c5592401e0065e66ccfa23579eadc0a290a7",
+    "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+    "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "df39e216b5d82e96b0cd6911bc41b7ac31bc69998573bb54b83cffb8d4a139de"
+  }
+}

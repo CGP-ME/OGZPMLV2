@@ -1,0 +1,67 @@
+{
+  "verifiedAt": "2027-01-01T18:17:05.706152+00:00",
+  "head": "7158f16552e3ed212882389ef4c9105e8e781caf",
+  "branch": "codex/archive-legacy-env",
+  "sourceChecks": {
+    "baseline-v2": {
+      "loadedSourceCount": 154,
+      "mismatches": [],
+      "rowIds": [
+        "empty-new-owner",
+        "accepted-memory-before-save",
+        "successful-local-write",
+        "new-accepted-memory-after-snapshot",
+        "actual-write-failure-populated-bank",
+        "successful-write-after-failure",
+        "fresh-after-bot_disconnected",
+        "fresh-after-socket_disconnected",
+        "actual-bank-switch-resets-save-history",
+        "fresh-after-teardown"
+      ],
+      "controlIds": [
+        "bot_disconnected",
+        "socket_disconnected",
+        "same-bank-selection-keeps-bank-statistics",
+        "clear-history-does-not-invent-bank-reset",
+        "missing-persistence-contract-consumer-control",
+        "disabled-contract-consumer-control",
+        "teardown-and-init-await-fresh-report"
+      ]
+    },
+    "candidate-v5": {
+      "loadedSourceCount": 154,
+      "mismatches": [],
+      "rowIds": [
+        "empty-new-owner",
+        "accepted-memory-before-save",
+        "successful-local-write",
+        "new-accepted-memory-after-snapshot",
+        "actual-write-failure-populated-bank",
+        "successful-write-after-failure",
+        "fresh-after-bot_disconnected",
+        "fresh-after-socket_disconnected",
+        "actual-bank-switch-resets-save-history",
+        "fresh-after-teardown"
+      ],
+      "controlIds": [
+        "bot_disconnected",
+        "socket_disconnected",
+        "same-bank-selection-keeps-bank-statistics",
+        "clear-history-does-not-invent-bank-reset",
+        "missing-persistence-contract-consumer-control",
+        "disabled-contract-consumer-control",
+        "disabled-retains-prior-failure-and-success-receipts",
+        "teardown-and-init-await-fresh-report"
+      ]
+    }
+  },
+  "candidatePinSha256": "51d77dc64a09e306512383a879815bcb6cd283713fc8be656051e47357937f87",
+  "productionFiles": {
+    "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+    "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544"
+  },
+  "completedConsumerReceipt": "candidate-v5.json",
+  "completedConsumerReceiptSha256": "3c0dd976157ba703eea25363279ac53a79090bfa294516f8d1d66bdfdbea5c8d",
+  "authorEvidenceOnly": true,
+  "runtimeObserved": false
+}

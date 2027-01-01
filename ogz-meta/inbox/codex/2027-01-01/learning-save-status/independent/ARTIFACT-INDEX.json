@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-01T18:17:48.980616+00:00",
+  "purpose": "Frozen independent isolated save-status review; preserve original failed fixture and corrected final evidence. Index excludes itself.",
+  "artifacts": [
+    {
+      "file": "REVIEW.md",
+      "bytes": 12391,
+      "sha256": "1a3ea769fa2fe68e40c6f7f4b782f6668c2a9b8456ac44c136751baab2effeae"
+    },
+    {
+      "file": "SOURCE-CHECK.json",
+      "bytes": 72767,
+      "sha256": "86f5e00c859ccfc191094fd9110708b54244e1d07c1bd6b49f0e6218a59fa61d"
+    },
+    {
+      "file": "backend-baseline-attempt-2-command.json",
+      "bytes": 673,
+      "sha256": "7adc559a8f07f3dc804c28e87fde73c063e163d9daf0e8664233eaa26d7735ec"
+    },
+    {
+      "file": "backend-baseline-attempt-2.json",
+      "bytes": 182453,
+      "sha256": "0fec43e852e544723494d0027845cf7ca9093ab35b533af6a710e4d5270128e0"
+    },
+    {
+      "file": "backend-baseline-attempt-2.stderr",
+      "bytes": 70478,
+      "sha256": "2df2a80ab8795f65c4350344dd6c847f9378c7562799ef9adbdf5f1e93c82f63"
+    },
+    {
+      "file": "backend-baseline-attempt-2.stdout",
+      "bytes": 182056,
+      "sha256": "6f31ab70751636f49dd335fee0a6d2fe4b7ac74845780883f514cda09618f6eb"
+    },
+    {
+      "file": "backend-candidate-attempt-1-command.json",
+      "bytes": 657,
+      "sha256": "d8d57888ab75eff159d9db04de4362d373369b7829191a4f7c6abca0d450ee7d"
+    },
+    {
+      "file": "backend-candidate-attempt-1.json",
+      "bytes": 221064,
+      "sha256": "498f369664136fc06606ae3e7dabfaad0303fb9af11599d4e967d7901122c1dc"
+    },
+    {
+      "file": "backend-candidate-attempt-1.stderr",
+      "bytes": 72227,
+      "sha256": "54c85257d92a8dbd2e3b5baacecf8907f709abeab92cae189ddef4f116d72fc7"
+    },
+    {
+      "file": "backend-candidate-attempt-1.stdout",
+      "bytes": 220661,
+      "sha256": "ec89ed383566f8e282fefc8f93067f29d20a9891da6c718928b2f3081d635187"
+    },
+    {
+      "file": "backend-candidate-attempt-2-command.json",
+      "bytes": 657,
+      "sha256": "29f139f4382320c2ebb633e74fe38e3b88896384118e8969745c7dc0f2155070"
+    },
+    {
+      "file": "backend-candidate-attempt-2.json",
+      "bytes": 221555,
+      "sha256": "fb465962c52e6145afc0a94f81bc7ac95a7452c9a1bb7c062ada5d089aaa34de"
+    },
+    {
+      "file": "backend-candidate-attempt-2.stderr",
+      "bytes": 72019,
+      "sha256": "cac54f4be19aa542cc2a535d78e5dfdd294e0144a2e397ecc8da060164784e01"
+    },
+    {
+      "file": "backend-candidate-attempt-2.stdout",
+      "bytes": 221158,
+      "sha256": "5e98aadc3f01da3c851c7d72b5e0412d83ec9e97d86b2674f493fd90ec00d7a9"
+    },
+    {
+      "file": "final-consumer-attempt-1-command.json",
+      "bytes": 671,
+      "sha256": "5db041b4ec978b1214d88b90b66adab4a72297f389daa4856bd236d72a748d02"
+    },
+    {
+      "file": "final-consumer-attempt-1.json",
+      "bytes": 256096,
+      "sha256": "22cec028cdf89656b419d7d5ebdff8268d8a320a0dce3fcb3f449a98a2b49054"
+    },
+    {
+      "file": "final-consumer-attempt-1.stderr",
+      "bytes": 72019,
+      "sha256": "74858455509f3f5b45c6521b6af00623df975b3250bf96a201a285be91398a06"
+    },
+    {
+      "file": "final-consumer-attempt-1.stdout",
+      "bytes": 255499,
+      "sha256": "0b15037c7b1a5f4f6672deb1b10170bc6a52b5e1c0fb9a8ce0c91d99a99725b9"
+    },
+    {
+      "file": "fixtures/backend-source-pin.json",
+      "bytes": 23860,
+      "sha256": "c306138d018403e0ea604eecb01a192ddb0e9f10fd2114b1f81be670f3fc970d"
+    },
+    {
+      "file": "fixtures/baseline-owner.json",
+      "bytes": 62035,
+      "sha256": "054d14ac916f49aa19bbd3f6c86e9f04b0bb88d573da3e9c3362423c6dba7b63"
+    },
+    {
+      "file": "fixtures/final-source-pin.json",
+      "bytes": 24793,
+      "sha256": "f01de5f6193a6d86adf2165f8a6ea4c2e66f0ffe397877ae3b6689095a61330a"
+    },
+    {
+      "file": "fixtures/public-consumer.cjs",
+      "bytes": 5555,
+      "sha256": "8295e8e15e402edb9a3128a07740700a61467a1fb2d4983383f52fa4cdec066d"
+    },
+    {
+      "file": "fixtures/save-status-review-attempt-1.cjs",
+      "bytes": 16082,
+      "sha256": "8401b30b5a9f5854e048f43ec7a913166f5c92dee49b97f56f319403f6d67b7f"
+    },
+    {
+      "file": "fixtures/save-status-review-attempt-2.cjs",
+      "bytes": 16157,
+      "sha256": "8ca9c5db685761ba6bb5447ed080a4874e831fd80cf29ffe4a7d9f4e50da9f52"
+    },
+    {
+      "file": "fixtures/save-status-review.cjs",
+      "bytes": 19623,
+      "sha256": "755e1cb4a3784985a1af41ea8d68037679df268d9dc8dd0dae3ec8f42d4b7a87"
+    }
+  ]
+}

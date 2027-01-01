@@ -967,14 +967,35 @@
         const snapshot = state.memorySnapshot;
         if (!snapshot) return '<div class="pc-memory-summary">Pattern memory: awaiting a fresh report.</div>';
         const stats = snapshot.stats;
-        const value = key => Number.isFinite(stats?.[key]) && stats[key] >= 0
-            ? stats[key].toLocaleString() : 'Unavailable';
+        const value = (key, record = stats) => Number.isFinite(record?.[key]) && record[key] >= 0
+            ? record[key].toLocaleString() : 'Unavailable';
+        const text = value => String(value).replace(/[&<>"']/g,
+            character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+        const persistence = stats.persistence;
+        const labels = {
+            disabled: 'Disabled',
+            not_attempted: 'Not yet attempted',
+            saved: 'Last write completed',
+            failed: 'Last attempt failed',
+            unavailable: 'Unavailable'
+        };
+        const status = Object.hasOwn(labels, persistence?.status) ? persistence.status : 'unavailable';
+        const attempt = persistence?.lastAttempt;
+        const saved = persistence?.lastSuccessfulWrite;
         return `<div class="pc-memory-summary" style="margin-top:10px;font-size:11px;line-height:1.6;">
             <div>Active bank · all symbols and timeframes</div>
-            <div>Stored patterns: <span data-pattern-stat="total">${value('total')}</span></div>
-            <div>Accepted observations: <span data-pattern-stat="totalObservations">${value('totalObservations')}</span></div>
-            <div>Recorded outcomes: <span data-pattern-stat="totalOutcomes">${value('totalOutcomes')}</span></div>
-            <div style="color:var(--text-muted,#a1a1aa);">Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Snapshot: ${new Date(snapshot.timestamp).toISOString()}.</div>
+            <div>In-memory retained patterns: <span data-pattern-stat="total">${value('total')}</span></div>
+            <div>In-memory accepted observations: <span data-pattern-stat="totalObservations">${value('totalObservations')}</span></div>
+            <div>In-memory recorded outcomes: <span data-pattern-stat="totalOutcomes">${value('totalOutcomes')}</span></div>
+            <div class="pc-memory-persistence" data-save-status="${status}">
+                <div>Local snapshot (this bank/process): <span data-pattern-persistence="status">${labels[status]}</span></div>
+                ${attempt ? `<div>Last attempt: <span data-pattern-persistence="lastAttemptAt">${text(attempt.at)}</span>${attempt.errorCode ? ` · Error: <span data-pattern-persistence="errorCode">${text(attempt.errorCode)}</span>` : ''}</div>` : ''}
+                ${saved ? `<div>Last completed snapshot: <span data-pattern-persistence="lastSuccessfulWriteAt">${text(saved.at)}</span></div>
+                    <div>Snapshot patterns: <span data-pattern-snapshot-stat="totalPatterns">${value('totalPatterns', saved)}</span> · observations: <span data-pattern-snapshot-stat="totalObservations">${value('totalObservations', saved)}</span> · outcomes: <span data-pattern-snapshot-stat="totalOutcomes">${value('totalOutcomes', saved)}</span></div>`
+                    : '<div>No successful local snapshot reported for this bank in this process.</div>'}
+                ${persistence?.enabled === true ? '<div>Newer in-memory changes wait for the scheduled save.</div>' : ''}
+            </div>
+            <div style="color:var(--text-muted,#a1a1aa);">Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: ${new Date(snapshot.timestamp).toISOString()}.</div>
         </div>`;
     }
 

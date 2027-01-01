@@ -1,0 +1,19 @@
+{
+  "at": "2027-01-01T18:19:14.720933+00:00",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/browser-save-status.cjs",
+    "--",
+    "node",
+    "--check",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/browser-save-status.cjs"
+  ],
+  "exitCode": 0,
+  "helperSha256": "4fb7938356d011aecc5b4ffe0183cdad6de22192448ff540df51b7d9cb737061",
+  "stdout": "",
+  "stderr": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+  "syntaxOnly": true,
+  "browserExecuted": false
+}

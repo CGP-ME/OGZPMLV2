@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/save-status.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/save-status.cjs",
+    "after"
+  ],
+  "utc": "2027-01-01T18:05:28.019608+00:00",
+  "exit": 0,
+  "fixtureSha256": "3cafb42d4353eca936aa4e1c6e4cf403f8d267e5368c2322ccbde35bc0b2182a"
+}
