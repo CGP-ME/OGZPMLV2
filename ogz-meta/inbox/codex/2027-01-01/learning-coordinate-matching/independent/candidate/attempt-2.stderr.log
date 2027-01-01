@@ -1,0 +1,22 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+node:fs:2430
+    return binding.writeFileUtf8(
+                   ^
+
+Error: EAGAIN: resource temporarily unavailable, write
+    at Object.writeFileSync (node:fs:2430:20)
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/independent/candidate/fixtures/candidate-review.cjs:169:6)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  errno: -11,
+  code: 'EAGAIN',
+  syscall: 'write'
+}
+
+Node.js v22.22.1

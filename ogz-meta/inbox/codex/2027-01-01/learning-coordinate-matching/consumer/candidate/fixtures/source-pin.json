@@ -1,0 +1,47 @@
+{
+  "base": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "createdAt": "2027-01-01T19:09:01.072546+00:00",
+  "candidateSource": {
+    "base": "2c4daab661ef74ac53be27507b1cb92898059354",
+    "at": "2027-01-01T19:06:27.405803+00:00",
+    "scope": "Approved coordinate-preserving comparison with existing scale and thresholds; no calibration or sizing enablement.",
+    "files": {
+      "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+      "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+      "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+      "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+      "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+      "core/DynamicPositionSizer.js": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+      "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+      "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+      "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+    }
+  },
+  "parentPinSha256": "eeadca24d3ea4c8e34ab5340ed1a18b78e9718951517da2356f518ce9949d28c",
+  "baselineFrozenSha256": "35dec8d48a86f6991a0776e15e0846de5686297806102c55f74cb1c435b04f9f",
+  "files": {
+    "core/indicators/IndicatorEngine.js": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+    "core/dto/IndicatorSnapshotDTO.js": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+    "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+    "core/RegimeDetector.js": "f423ec44cf9b3bb748b8d63e1dd01e62eeee32a18f997627110716328fd189d9",
+    "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+    "modules/EMASMACrossoverSignal.js": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "core/DynamicPositionSizer.js": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "core/TRAIPatternIntegration.js": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+  },
+  "fixtureSettingChanges": [
+    "positionSizing.learningSizing.enabled",
+    "patternMemory.dtwThreshold=0.99 in threshold contrast only"
+  ],
+  "scope": "Pinned candidate rerun of existing consumer cases plus source-tag, threshold and eight-coordinate sibling checks"
+}

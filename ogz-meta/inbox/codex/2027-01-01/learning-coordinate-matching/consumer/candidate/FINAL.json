@@ -1,0 +1,12 @@
+{
+  "frozenReceipt": {
+    "path": "FROZEN.json",
+    "sha256": "1b90cef7c46688ed0148ceb9eeca6616746ee9c732d55b566539b23fbc691d96"
+  },
+  "wordingClarification": {
+    "path": "READING-CLARIFICATION.md",
+    "sha256": "8e9ed26757790a02b5cc028e54950c07767b42c6bd15a9e37d09488bab5aa2fc"
+  },
+  "allOriginalFrozenMembersMatch": true,
+  "nativeResultUnchanged": true
+}

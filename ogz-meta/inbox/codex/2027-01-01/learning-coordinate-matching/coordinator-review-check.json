@@ -1,0 +1,22 @@
+{
+  "fullReportsRead": true,
+  "indexes": [
+    {
+      "index": "consumer/candidate/DELIVERY.json",
+      "checkedMembers": 16,
+      "sha256": "cfd675f536fe15c14fd942fc4afc9c1e94b3ce0fbcebe45eadfde87c253f4447"
+    },
+    {
+      "index": "independent/candidate/ARTIFACT-INDEX.json",
+      "checkedMembers": 18,
+      "sha256": "cb4fcb661b1016b29e9ac7bfc7591b16d8a7de76748f32c6b2c23b069da68e09"
+    }
+  ],
+  "candidatePinsMatched": 10,
+  "independentChecks": {
+    "checks": 25,
+    "failed": 0,
+    "completed": true
+  },
+  "runtimeNotYetClaimed": true
+}

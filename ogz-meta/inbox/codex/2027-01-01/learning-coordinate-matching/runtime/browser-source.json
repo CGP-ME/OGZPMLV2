@@ -1,0 +1,24 @@
+{
+  "base": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "at": "2027-01-01T19:06:27.405803+00:00",
+  "scope": "Approved coordinate-preserving comparison with existing scale and thresholds; no calibration or sizing enablement.",
+  "files": {
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+    "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+    "core/DynamicPositionSizer.js": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16",
+    "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544",
+    "public/control-panel.html": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+    "public/js/panels/configuration-settings.js": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+    "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/run-frontend-empire-v2.js": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+  }
+}

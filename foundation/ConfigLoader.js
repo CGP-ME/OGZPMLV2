@@ -2886,7 +2886,7 @@ const EDITABLE_SETTINGS = deepFreeze({
   'patternMemory.recentResultCount': { type: 'number', unit: 'completed outcomes', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Pattern memory retained outcome window', effect: 'next_pattern_memory_operation' },
   'patternMemory.unweightedResultWeight': { type: 'number', unit: 'fraction', min: 0, max: 1, label: 'Unweighted outcome smoothing contribution', effect: 'next_pattern_memory_operation' },
   'patternMemory.maxPatterns': { type: 'number', unit: 'patterns', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Pattern memory maximum patterns', effect: 'next_pattern_memory_operation' },
-  'patternMemory.dtwThreshold': { type: 'number', unit: 'fraction', min: 0, max: 1, label: 'Pattern memory DTW similarity threshold', effect: 'next_pattern_memory_operation' },
+  'patternMemory.dtwThreshold': { type: 'number', unit: 'fraction', min: 0, max: 1, label: 'Pattern memory feature similarity threshold', effect: 'next_pattern_memory_operation' },
   'performanceAnalysis.minTradesForAnalysis': { type: 'number', unit: 'trade count', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Minimum trades before performance insights', effect: 'next_performance_analysis' },
   'performanceAnalysis.edgeDecayLookback': { type: 'number', unit: 'trade count', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Performance edge-decay lookback', effect: 'next_performance_analysis' },
   'performanceAnalysis.edgeDecayThreshold': { type: 'number', unit: 'fraction', min: 0, max: 1, label: 'Edge-decay detection threshold', effect: 'next_performance_analysis' },

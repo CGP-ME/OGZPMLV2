@@ -1,0 +1,75 @@
+{
+  "frozenAt": "2027-01-01T19:14:19.047714+00:00",
+  "primaryReport": "DELIVERY.md",
+  "members": {
+    "DELIVERY.md": {
+      "sha256": "f2d8d21fb172d35791848e1ea4219d90a6dd4e27b48418fe05c228f712934bbc",
+      "bytes": 3641
+    },
+    "FINAL.json": {
+      "sha256": "1027b1def844689da114ca69d3bddd93bd6c997aae280e1e7247131bc4fcd180",
+      "bytes": 365
+    },
+    "FROZEN.json": {
+      "sha256": "1b90cef7c46688ed0148ceb9eeca6616746ee9c732d55b566539b23fbc691d96",
+      "bytes": 2021
+    },
+    "MANIFEST.md": {
+      "sha256": "8a31fce9389cf9de138c39dd096ddee32b2e089af00ecbea6b064d244542a220",
+      "bytes": 663
+    },
+    "READING-CLARIFICATION.md": {
+      "sha256": "8e9ed26757790a02b5cc028e54950c07767b42c6bd15a9e37d09488bab5aa2fc",
+      "bytes": 704
+    },
+    "README.md": {
+      "sha256": "e32e7d965aefd2027814414eb162a1737cc779754bede23db80065d31337ea1c",
+      "bytes": 6223
+    },
+    "SUMMARY.json": {
+      "sha256": "19bb188fa9bbb23776e534de8627fe670772864beff3e0721e1a630fbe9f817b",
+      "bytes": 18538
+    },
+    "candidate-attempt1.command.json": {
+      "sha256": "68c03578246ce18d1f15460ba44b6d989681d83fc45f9e2768310742f1bec205",
+      "bytes": 766
+    },
+    "candidate-attempt1.json": {
+      "sha256": "b89d023e426e46257c4b18c3b0b4b2a529268938280120b2d0ac523d41373913",
+      "bytes": 222833
+    },
+    "candidate-attempt1.stderr": {
+      "sha256": "7996f0ef9a0c974795bfcb2905585f5d324710036602fa9a0c798d8423735486",
+      "bytes": 4006
+    },
+    "candidate-attempt1.stdout": {
+      "sha256": "54c44d29043ddca4133c7ad34a674cfed95a9e856c1342bf3eba55d0a549b6fb",
+      "bytes": 187106
+    },
+    "fixtures/candidate-comparison.cjs": {
+      "sha256": "98450c5f64b84907830d184fa2c2a4e3183eac87d36e2090ee7682c66a5b496d",
+      "bytes": 17613
+    },
+    "fixtures/source-pin.json": {
+      "sha256": "a7d2f383fea9bb9e4a93a046b333b6b99994e4ea01c9d7b2a2246f670dbbc36e",
+      "bytes": 3634
+    },
+    "fixtures/summarize-candidate.py": {
+      "sha256": "b284838c009cbf3fb2ad971beb26f1c79d9062190a7e140e002396da9ad2e5e3",
+      "bytes": 7536
+    },
+    "setup-receipt.json": {
+      "sha256": "72b094807f591e410c3d787a7b425233ad95e3da501cb66dde24c842787b35c7",
+      "bytes": 372
+    },
+    "summary-attempt1.json": {
+      "sha256": "cad4b907378f626c934369c8e967a1f17e32ec6d053ea2230977f2aa09af7c34",
+      "bytes": 760
+    }
+  },
+  "nativeRuns": 1,
+  "parentCandidatePinSha256": "eeadca24d3ea4c8e34ab5340ed1a18b78e9718951517da2356f518ce9949d28c",
+  "customerSettingsMutationApiExecuted": false,
+  "thresholdPath": "Direct isolated config JSON write -> actual ConfigLoader force reload -> actual UPM and registered SO",
+  "customerBrowserRuntimeProof": "Not performed by this lane; coordinator-owned gap"
+}

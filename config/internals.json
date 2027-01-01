@@ -1236,7 +1236,6 @@
   "patternMemory": {
     "saveInBacktest": false,
     "matching": {
-      "dtwWindow": 20,
       "dtwMinimumTrades": 3,
       "distanceScale": 1.8,
       "compatQualitySamples": 10,

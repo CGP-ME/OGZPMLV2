@@ -13,7 +13,7 @@
  *   algorithms, and different formats. Patterns never reached TRAI.
  * 
  * NOW:
- *   One store. Pipeline writes to it. TRAI reads from it. DTW matching
+ *   One store. Pipeline writes to it. TRAI reads from it. Feature similarity
  *   and exact signature matching both available. Promotion, quarantine,
  *   and decay all in one place.
  * 
@@ -34,7 +34,7 @@
  *   └─────────────────┘     │  │  Quarantined      │  │  (proven losers)
  *                            │  └──────────────────┘  │
  *   ┌─────────────────┐     │  ┌──────────────────┐  │
- *   │  DTW Matcher      │◀──▶│  │  Similarity Index │  │  (fuzzy matching)
+ *   │  Feature Matcher  │◀──▶│  │  Similarity Index │  │  (fuzzy matching)
  *   └─────────────────┘     │  └──────────────────┘  │
  *                            └──────────────────────┘
  * 
@@ -65,30 +65,18 @@ const { normalizePatternScope } = require('./PatternScope');
 const ConfigLoader = require('../foundation/ConfigLoader');
 
 // ═══════════════════════════════════════════════════════════════
-// DTW (Dynamic Time Warping) — fuzzy pattern matching
+// Named feature coordinates — similarity matching
 // ═══════════════════════════════════════════════════════════════
 
-function normalize(series) {
-  const min = Math.min(...series);
-  const max = Math.max(...series);
-  if (max === min) return series.map(() => 0.5);
-  return series.map(v => (v - min) / (max - min));
-}
-
-function dynamicTimeWarping(seriesA, seriesB) {
-  const n = seriesA.length;
-  const m = seriesB.length;
-  const dtw = Array.from({ length: n + 1 }, () => new Float64Array(m + 1).fill(Infinity));
-  dtw[0][0] = 0;
-  for (let i = 1; i <= n; i++) {
-    const windowStart = Math.max(1, i - ConfigLoader.get('internals.patternMemory.matching.dtwWindow'));
-    const windowEnd = Math.min(m, i + ConfigLoader.get('internals.patternMemory.matching.dtwWindow'));
-    for (let j = windowStart; j <= windowEnd; j++) {
-      const cost = Math.abs(seriesA[i - 1] - seriesB[j - 1]);
-      dtw[i][j] = cost + Math.min(dtw[i - 1][j], dtw[i][j - 1], dtw[i - 1][j - 1]);
-    }
+function featureSimilarity(features, storedFeatures) {
+  // The extractor already normalizes each named coordinate. Equal schemas and
+  // lengths are checked by the lookup owners; an index is not a point in time.
+  let distance = 0;
+  for (let i = 0; i < features.length; i++) {
+    distance += Math.abs(features[i] - storedFeatures[i]);
   }
-  return dtw[n][m];
+  return Math.max(0, 1 - distance / (features.length
+    * ConfigLoader.get('internals.patternMemory.matching.distanceScale')));
 }
 
 // ═══════════════════════════════════════════════════════════════
@@ -111,7 +99,7 @@ function buildDefaultStats() {
     outcomes: 0,
     promoted: 0,
     quarantined: 0,
-    dtwMatches: 0,
+    dtwMatches: 0, // Persisted legacy key: cumulative non-exact feature matches.
     exactMatches: 0,
     lastPruneTime: 0,
   };
@@ -411,7 +399,7 @@ class UnifiedPatternMemory {
    * 
    * Uses two matching strategies:
    *   1. Exact signature match (fast, precise)
-   *   2. DTW fuzzy match (slower, catches time-stretched patterns)
+   *   2. Similarity match between the same named feature coordinates
    * 
    * @param {number[]} features - 9-element feature vector
    * @returns {Object|null} { confidence, source, status, stats } or null
@@ -454,33 +442,33 @@ class UnifiedPatternMemory {
       };
     }
 
-    // Try DTW fuzzy match (slower, for time-stretched patterns)
-    const dtwMatch = this._findDTWMatch(features, scope);
-    if (dtwMatch) {
+    // Compare the same named measurements when there is no exact record.
+    const similarMatch = this._findSimilarMatch(features, scope);
+    if (similarMatch) {
       this.stats.dtwMatches++;
-      const totalTrades = dtwMatch.pattern.wins + dtwMatch.pattern.losses;
+      const totalTrades = similarMatch.pattern.wins + similarMatch.pattern.losses;
 
       if (totalTrades < this.config.minSamples) {
         return {
           confidence: 0.5,
-          source: 'dtw_insufficient',
+          source: 'similarity_insufficient',
           status: 'learning',
-          similarity: dtwMatch.similarity,
-          stats: this._getPatternStats(dtwMatch.pattern, completedSelection),
+          similarity: similarMatch.similarity,
+          stats: this._getPatternStats(similarMatch.pattern, completedSelection),
         };
       }
 
-      const decayedWR = this._applyDecay(dtwMatch.pattern);
+      const decayedWR = this._applyDecay(similarMatch.pattern);
       // Scale confidence by similarity (80% similar = 80% of the learned confidence)
-      const scaledConfidence = 0.5 + (decayedWR - 0.5) * dtwMatch.similarity;
+      const scaledConfidence = 0.5 + (decayedWR - 0.5) * similarMatch.similarity;
 
       return {
         confidence: scaledConfidence,
-        source: decayedWR >= this.config.successThreshold ? 'dtw_success' :
-                decayedWR < this.config.failureThreshold ? 'dtw_failure' : 'dtw_neutral',
-        status: dtwMatch.pattern.status,
-        similarity: dtwMatch.similarity,
-        stats: this._getPatternStats(dtwMatch.pattern, completedSelection),
+        source: decayedWR >= this.config.successThreshold ? 'similarity_success' :
+                decayedWR < this.config.failureThreshold ? 'similarity_failure' : 'similarity_neutral',
+        status: similarMatch.pattern.status,
+        similarity: similarMatch.similarity,
+        stats: this._getPatternStats(similarMatch.pattern, completedSelection),
       };
     }
 
@@ -497,7 +485,7 @@ class UnifiedPatternMemory {
   shouldAvoid(features, scopeInput = {}) {
     const result = this.getConfidence(features, scopeInput);
     if (!result) return false;
-    return result.source === 'learned_failure' || result.source === 'dtw_failure';
+    return result.source === 'learned_failure' || result.source === 'similarity_failure';
   }
 
   /**
@@ -509,7 +497,7 @@ class UnifiedPatternMemory {
   isPromoted(features, scopeInput = {}) {
     const result = this.getConfidence(features, scopeInput);
     if (!result) return false;
-    return result.source === 'learned_success' || result.source === 'dtw_success';
+    return result.source === 'learned_success' || result.source === 'similarity_success';
   }
 
   // ═══════════════════════════════════════════════════════════════
@@ -578,11 +566,10 @@ class UnifiedPatternMemory {
   }
 
   // ═══════════════════════════════════════════════════════════════
-  // DTW FUZZY MATCHING
+  // FEATURE SIMILARITY MATCHING
   // ═══════════════════════════════════════════════════════════════
 
-  _findDTWMatch(features, scope) {
-    const normFeatures = normalize(features);
+  _findSimilarMatch(features, scope) {
     let bestMatch = null;
     let bestSimilarity = 0;
 
@@ -594,9 +581,7 @@ class UnifiedPatternMemory {
       if (totalTrades < ConfigLoader.get('internals.patternMemory.matching.dtwMinimumTrades')) continue; // Skip very sparse patterns
       if (!pattern.features || pattern.features.length !== features.length) continue;
 
-      const normStored = normalize(pattern.features);
-      const distance = dynamicTimeWarping(normFeatures, normStored);
-      const similarity = Math.max(0, 1 - (distance / (features.length * ConfigLoader.get('internals.patternMemory.matching.distanceScale'))));
+      const similarity = featureSimilarity(features, pattern.features);
 
       if (similarity > this.config.dtwThreshold && similarity > bestSimilarity) {
         bestSimilarity = similarity;
@@ -1246,7 +1231,7 @@ class UnifiedPatternMemory {
       confidenceMeaning: 'historical_outcome_score',
       reason: result.source,
       quality: result.stats ? result.stats.totalTrades / ConfigLoader.get('internals.patternMemory.matching.compatQualitySamples') : 0,
-      bestMatch: result.stats ? { pattern: 'DTW_MATCH', ...result.stats } : null,
+      bestMatch: result.stats ? { pattern: 'LEARNED_PATTERN', ...result.stats } : null,
       timesSeen: result.stats?.timesSeen || 0,
       winRate: result.stats?.winRate || 0,
       avgPnL: result.stats?.avgPnL || 0,
@@ -1272,16 +1257,13 @@ class UnifiedPatternMemory {
     if (!scope || !scope.featureSchema) return [];
 
     const matches = [];
-    const normFeatures = normalize(features);
 
     for (const [sig, pattern] of Object.entries(this.#patterns)) {
       if (pattern.scopeKey !== scope.scopeKey) continue;
       if (pattern.featureSchema !== scope.featureSchema) continue;
       if (!pattern.features || pattern.features.length !== features.length) continue;
 
-      const normStored = normalize(pattern.features);
-      const distance = dynamicTimeWarping(normFeatures, normStored);
-      const similarity = Math.max(0, 1 - (distance / (features.length * ConfigLoader.get('internals.patternMemory.matching.distanceScale'))));
+      const similarity = featureSimilarity(features, pattern.features);
 
       if (similarity >= threshold) {
         matches.push({

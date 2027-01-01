@@ -1,0 +1,8 @@
+{
+  "phase": "fixture_stdout_write",
+  "error": "EAGAIN from fs.writeFileSync on nonblocking stdout pipe",
+  "parseError": "JSONDecodeError: Expecting comma delimiter at character 65516",
+  "classification": "fixture receipt output failure; no complete review verdict",
+  "rawStdout": "attempt-2.stdout.log",
+  "rawStderr": "attempt-2.stderr.log"
+}

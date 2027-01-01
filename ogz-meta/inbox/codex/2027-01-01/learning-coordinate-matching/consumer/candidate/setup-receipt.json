@@ -1,0 +1,7 @@
+{
+  "parentPinMatched": true,
+  "parentPinSha256": "eeadca24d3ea4c8e34ab5340ed1a18b78e9718951517da2356f518ce9949d28c",
+  "preExecutionPinnedFiles": 17,
+  "metadataToolAttempt": "Initial parallel read orchestration failed with JavaScript missing-parenthesis syntax error before any shell or native module execution; corrected and completed.",
+  "baselinePreserved": true
+}

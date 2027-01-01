@@ -1,0 +1,602 @@
+{
+  "completedAt": "2027-01-01T19:11:48.311229+00:00",
+  "baselineHead": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "parentCandidatePinSha256": "eeadca24d3ea4c8e34ab5340ed1a18b78e9718951517da2356f518ce9949d28c",
+  "baselineResultSha256": "9f0dec8b37075cea1a705221b7a5d7d44ac482fe648058eaef32febafe4cecb9",
+  "candidateResultSha256": "b89d023e426e46257c4b18c3b0b4b2a529268938280120b2d0ac523d41373913",
+  "fixtureSha256": "98450c5f64b84907830d184fa2c2a4e3183eac87d36e2090ee7682c66a5b496d",
+  "exitCode": 0,
+  "sourceChecks": [
+    {
+      "kind": "explicitPins",
+      "count": 17,
+      "mismatches": []
+    },
+    {
+      "kind": "loadedSources",
+      "count": 58,
+      "mismatches": []
+    }
+  ],
+  "baselineFrozenMembersUnchanged": 10,
+  "featureRecordsEqualToBaseline": true,
+  "lookupComparison": [
+    {
+      "case": "exact",
+      "baseline": {
+        "source": "learned_success",
+        "confidence": 1,
+        "similarity": 1,
+        "selectedCompletedSamples": 10
+      },
+      "candidate": {
+        "source": "learned_success",
+        "confidence": 1,
+        "similarity": 1,
+        "selectedCompletedSamples": 10
+      }
+    },
+    {
+      "case": "near",
+      "baseline": {
+        "source": "dtw_success",
+        "confidence": 0.9985409117447367,
+        "similarity": 0.9970818234894734,
+        "selectedCompletedSamples": 10
+      },
+      "candidate": {
+        "source": "similarity_success",
+        "confidence": 0.9985412443953074,
+        "similarity": 0.9970824887906148,
+        "selectedCompletedSamples": 10
+      }
+    },
+    {
+      "case": "different",
+      "baseline": {
+        "source": "dtw_success",
+        "confidence": 0.9854587265988961,
+        "similarity": 0.9709174531977922,
+        "selectedCompletedSamples": 10
+      },
+      "candidate": {
+        "source": "similarity_success",
+        "confidence": 0.9854620417944497,
+        "similarity": 0.9709240835888995,
+        "selectedCompletedSamples": 10
+      }
+    },
+    {
+      "case": "otherAccount",
+      "baseline": null,
+      "candidate": null
+    },
+    {
+      "case": "otherTimeframe",
+      "baseline": null,
+      "candidate": null
+    },
+    {
+      "case": "otherSchema",
+      "baseline": null,
+      "candidate": null
+    }
+  ],
+  "controlledLookupComparison": {
+    "baseline": {
+      "source": "dtw_success",
+      "confidence": 0.9999999999999958,
+      "similarity": 0.9999999999999916,
+      "selectedCompletedSamples": 10
+    },
+    "candidate": {
+      "source": "similarity_success",
+      "confidence": 0.970679012345679,
+      "similarity": 0.941358024691358,
+      "selectedCompletedSamples": 10
+    }
+  },
+  "sameCoordinateFormulaChecks": [
+    {
+      "case": "ordinary_near",
+      "coordinateCount": 9,
+      "absoluteDifferenceSum": 0.04726368159203975,
+      "retainedDistanceScale": 1.8,
+      "expectedSimilarity": 0.9970824887906148,
+      "actualSimilarity": 0.9970824887906148
+    },
+    {
+      "case": "ordinary_different",
+      "coordinateCount": 9,
+      "absoluteDifferenceSum": 0.4710298458598286,
+      "retainedDistanceScale": 1.8,
+      "expectedSimilarity": 0.9709240835888995,
+      "actualSimilarity": 0.9709240835888995
+    },
+    {
+      "case": "controlled_dto",
+      "coordinateCount": 9,
+      "absoluteDifferenceSum": 0.95,
+      "retainedDistanceScale": 1.8,
+      "expectedSimilarity": 0.941358024691358,
+      "actualSimilarity": 0.941358024691358
+    },
+    {
+      "case": "eight_coordinate",
+      "coordinateCount": 8,
+      "absoluteDifferenceSum": 0.4476439790575916,
+      "retainedDistanceScale": 1.8,
+      "expectedSimilarity": 0.9689136125654451,
+      "actualSimilarity": 0.9689136125654451
+    }
+  ],
+  "selectionComparisons": [
+    {
+      "case": "exact",
+      "direct": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "learned_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "learned_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "learned_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "learned_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          }
+        }
+      },
+      "naturalGatherOrder": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "learned_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "learned_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "learned_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "learned_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          }
+        }
+      }
+    },
+    {
+      "case": "different",
+      "direct": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "dtw_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "similarity_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "dtw_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "similarity_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          }
+        }
+      },
+      "naturalGatherOrder": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 0
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 0
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "insufficient_completed_outcomes",
+            "completedSamples": 0
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "insufficient_completed_outcomes",
+            "completedSamples": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "controlled",
+      "direct": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "dtw_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "similarity_success",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 10
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "dtw_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 4,
+            "source": "similarity_success",
+            "learningMultiplier": 2,
+            "reason": "qualified_completed_history",
+            "completedSamples": 10
+          }
+        }
+      },
+      "naturalGatherOrder": {
+        "disabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 0
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "disabled_by_customer_setting",
+            "completedSamples": 0
+          }
+        },
+        "enabled": {
+          "baseline": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "insufficient_completed_outcomes",
+            "completedSamples": 0
+          },
+          "candidate": {
+            "winnerStrategy": "EMASMACrossover",
+            "direction": "buy",
+            "confidence": 92,
+            "sizingMultiplier": 2,
+            "source": "insufficient_data",
+            "learningMultiplier": 1,
+            "reason": "insufficient_completed_outcomes",
+            "completedSamples": 0
+          }
+        }
+      }
+    }
+  ],
+  "sourceTagConsumers": [
+    {
+      "outcome": "success",
+      "kind": "exact",
+      "shouldAvoid": false,
+      "isPromoted": true,
+      "traiConfidence": 1,
+      "lookup": {
+        "source": "learned_success",
+        "confidence": 1,
+        "similarity": 1
+      }
+    },
+    {
+      "outcome": "success",
+      "kind": "similar",
+      "shouldAvoid": false,
+      "isPromoted": true,
+      "traiConfidence": 0.9854620417944497,
+      "lookup": {
+        "source": "similarity_success",
+        "confidence": 0.9854620417944497,
+        "similarity": 0.9709240835888995
+      }
+    },
+    {
+      "outcome": "failure",
+      "kind": "exact",
+      "shouldAvoid": true,
+      "isPromoted": false,
+      "traiConfidence": 0,
+      "lookup": {
+        "source": "learned_failure",
+        "confidence": 0,
+        "similarity": 1
+      }
+    },
+    {
+      "outcome": "failure",
+      "kind": "similar",
+      "shouldAvoid": true,
+      "isPromoted": false,
+      "traiConfidence": 0,
+      "lookup": {
+        "source": "similarity_failure",
+        "confidence": 0.014537958205550261,
+        "similarity": 0.9709240835888995
+      }
+    }
+  ],
+  "traiProviderInitialized": false,
+  "thresholdContrast": {
+    "before": {
+      "value": 0.62,
+      "lookup": {
+        "source": "similarity_success",
+        "confidence": 0.9854620417944497,
+        "similarity": 0.9709240835888995,
+        "selectedCompletedSamples": 10
+      },
+      "selected": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 4,
+        "source": "similarity_success",
+        "learningMultiplier": 2,
+        "reason": "qualified_completed_history",
+        "completedSamples": 10
+      }
+    },
+    "after": {
+      "value": 0.99,
+      "different": null,
+      "near": {
+        "source": "similarity_success",
+        "confidence": 0.9985412443953074,
+        "similarity": 0.9970824887906148,
+        "selectedCompletedSamples": 10
+      },
+      "exact": {
+        "source": "learned_success",
+        "confidence": 1,
+        "similarity": 1,
+        "selectedCompletedSamples": 10
+      },
+      "selected": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 2,
+        "source": "unknown",
+        "learningMultiplier": 1,
+        "reason": "no_completed_outcome_evidence",
+        "completedSamples": null
+      }
+    },
+    "restored": 0.62
+  },
+  "eightCoordinate": {
+    "featureSchema": "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763",
+    "labels": [
+      "rsiNormalized",
+      "trendStrength",
+      "volatilityLevel",
+      "bbPosition",
+      "volumeProfile",
+      "structureType",
+      "momentumScore",
+      "directionBias"
+    ],
+    "exact": {
+      "source": "learned_success",
+      "confidence": 1,
+      "similarity": 1,
+      "selectedCompletedSamples": 10
+    },
+    "similar": {
+      "source": "similarity_success",
+      "confidence": 0.9844568062827226,
+      "similarity": 0.9689136125654451,
+      "selectedCompletedSamples": 10
+    },
+    "crossSchema": null,
+    "direct": {
+      "disabled": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 2,
+        "source": "similarity_success",
+        "learningMultiplier": 1,
+        "reason": "disabled_by_customer_setting",
+        "completedSamples": 10
+      },
+      "enabled": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 4,
+        "source": "similarity_success",
+        "learningMultiplier": 2,
+        "reason": "qualified_completed_history",
+        "completedSamples": 10
+      }
+    },
+    "natural": {
+      "disabled": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 2,
+        "source": "insufficient_data",
+        "learningMultiplier": 1,
+        "reason": "disabled_by_customer_setting",
+        "completedSamples": 0
+      },
+      "enabled": {
+        "winnerStrategy": "EMASMACrossover",
+        "direction": "buy",
+        "confidence": 92,
+        "sizingMultiplier": 2,
+        "source": "insufficient_data",
+        "learningMultiplier": 1,
+        "reason": "insufficient_completed_outcomes",
+        "completedSamples": 0
+      }
+    }
+  },
+  "currentLearningEnabled": false,
+  "sourceSettingsRestored": true,
+  "limits": [
+    "Synthetic candles/outcomes in disposable isolation; no real bank prevalence or runtime claim.",
+    "All originally configured strategy registrations run; no solo filter or strategy replacement. Existing match threshold is changed only in the explicitly isolated threshold contrast and restored.",
+    "Controlled DTO contrast is separate from ordinary producer-derived inputs. High ordinary similarity alone is not a defect verdict.",
+    "Actual _gatherData and registered selection boundary execute in source order; no complete runner admission, broker execution, orders or fills are claimed.",
+    "No replacement metric, calibration, learning-policy or customer-enable change.",
+    "Controlled changed-coordinate score remains above unchanged eligibility thresholds; no calibrated rejection guarantee.",
+    "Local TRAI confidence uses actual UPM singleton; no initialize/processDecision/provider call. Optional pattern pack is absent in isolation.",
+    "SmartMoneySweep separate native profile history is absent; its registration runs and reports unavailable.",
+    "Consumer evidence is not independent adversarial review or runtime/customer proof."
+  ]
+}

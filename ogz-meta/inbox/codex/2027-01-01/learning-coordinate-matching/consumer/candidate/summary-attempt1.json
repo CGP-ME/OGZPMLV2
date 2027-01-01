@@ -1,0 +1,10 @@
+{
+  "kind": "derived_receipt_helper_failure",
+  "nativeExecutionRepeated": false,
+  "productionFailure": false,
+  "resultWritten": false,
+  "error": "KeyError: completedEvidence",
+  "cause": "The summary helper assumed getConfidence calls without completedSelection include stats.completedEvidence. Local source-tag consumers intentionally use the ordinary unfiltered lookup contract; their actual native assertions passed.",
+  "secondaryReporterError": "apport attempted to stat /opt/ogzprime/OGZPMLV2/- while reporting the stdin Python exception and raised FileNotFoundError.",
+  "resolution": "The retained-evidence summarizer includes completed samples only when the actual captured DTO contains completedEvidence. No native rerun or production change."
+}

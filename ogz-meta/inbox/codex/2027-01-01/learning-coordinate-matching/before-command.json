@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/current-owner.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/current-owner.cjs"
+  ],
+  "startedAt": "2027-01-01T18:49:58.507070+00:00",
+  "finishedAt": "2027-01-01T18:49:59.473866+00:00",
+  "exitCode": 0,
+  "head": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "fixtureSha256": "41bcc7ec4f5d20920526ec0d3a975c8c846b6dccc5483201b1b89aac650835f8",
+  "outputs": {
+    "before.stdout": {
+      "bytes": 11743,
+      "sha256": "54b918f8447757fe25ca8d153d4ae1ed0ea28408f68b5a1198d2efee93da9597"
+    },
+    "before.stderr": {
+      "bytes": 225,
+      "sha256": "2b5fcb70d146d4184b9ca76d05a030849e375152c995f3490b688347aaa3e9ec"
+    }
+  }
+}

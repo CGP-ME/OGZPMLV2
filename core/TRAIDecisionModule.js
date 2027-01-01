@@ -500,12 +500,12 @@ class TRAIDecisionModule extends EventEmitter {
         console.log(`[TRAI-CALC-5] learnedPattern result: ${learnedPattern ? JSON.stringify(learnedPattern) : 'null'}`);
 
         if (learnedPattern) {
-          if (learnedPattern.source === 'learned_success' || learnedPattern.source === 'dtw_success') {
+          if (learnedPattern.source === 'learned_success' || learnedPattern.source === 'similarity_success') {
             // Pattern memory confirms this pattern works.
             console.log(`[TRAI-CALC-6] LEARNED SUCCESS - confidence: ${learnedPattern.confidence}`);
             console.log(`[Pattern Memory] Using learned pattern confidence: ${(learnedPattern.confidence * 100).toFixed(1)}%`);
             return learnedPattern.confidence;
-          } else if (learnedPattern.source === 'learned_failure' || learnedPattern.source === 'dtw_failure') {
+          } else if (learnedPattern.source === 'learned_failure' || learnedPattern.source === 'similarity_failure') {
             // Pattern memory says avoid this pattern.
             console.log('[TRAI-CALC-6] LEARNED FAILURE - returning 0');
             console.log('[Pattern Memory] Avoiding failed pattern');

@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/consumer/candidate/fixtures/candidate-comparison.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/consumer/candidate/fixtures/source-pin.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/consumer/candidate/fixtures/candidate-comparison.cjs"
+  ],
+  "startedAt": "2027-01-01T19:09:16.778193+00:00",
+  "finishedAt": "2027-01-01T19:09:23.158149+00:00",
+  "exitCode": 0,
+  "fixtureSha256": "98450c5f64b84907830d184fa2c2a4e3183eac87d36e2090ee7682c66a5b496d",
+  "pinSha256": "a7d2f383fea9bb9e4a93a046b333b6b99994e4ea01c9d7b2a2246f670dbbc36e"
+}

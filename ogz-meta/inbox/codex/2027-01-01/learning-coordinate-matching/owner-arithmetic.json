@@ -1,0 +1,116 @@
+{
+  "sourceReceipt": "before.json",
+  "sourceReceiptSha256": "acdb0772ba000b36105aec23763f48797990580d823d38b095b76799637cc6da",
+  "kind": "arithmetic explanation of executed owner output; not another production run",
+  "actualSimilarity": 0.9999999999999662,
+  "recalculatedExistingSimilarity": 0.9999999999999662,
+  "minimumCostAlignment": [
+    {
+      "storedIndex": 0,
+      "storedLabel": "rsiNormalized",
+      "queryIndex": 0,
+      "queryLabel": "rsiNormalized",
+      "normalizedAbsoluteDifference": 4.270088556250602e-17
+    },
+    {
+      "storedIndex": 1,
+      "storedLabel": "trendStrength",
+      "queryIndex": 1,
+      "queryLabel": "trendStrength",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 1,
+      "storedLabel": "trendStrength",
+      "queryIndex": 2,
+      "queryLabel": "volatilityLevel",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 2,
+      "storedLabel": "volatilityLevel",
+      "queryIndex": 3,
+      "queryLabel": "bbPosition",
+      "normalizedAbsoluteDifference": 4.270088556250602e-17
+    },
+    {
+      "storedIndex": 3,
+      "storedLabel": "bbPosition",
+      "queryIndex": 4,
+      "queryLabel": "volumeProfile",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 4,
+      "storedLabel": "volumeProfile",
+      "queryIndex": 5,
+      "queryLabel": "priceAction",
+      "normalizedAbsoluteDifference": 5.466183061741958e-13
+    },
+    {
+      "storedIndex": 5,
+      "storedLabel": "priceAction",
+      "queryIndex": 5,
+      "queryLabel": "priceAction",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 6,
+      "storedLabel": "structureType",
+      "queryIndex": 6,
+      "queryLabel": "structureType",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 7,
+      "storedLabel": "momentumScore",
+      "queryIndex": 7,
+      "queryLabel": "momentumScore",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 8,
+      "storedLabel": "directionBias",
+      "queryIndex": 8,
+      "queryLabel": "directionBias",
+      "normalizedAbsoluteDifference": 0.0
+    }
+  ],
+  "crossLabelPairs": [
+    {
+      "storedIndex": 1,
+      "storedLabel": "trendStrength",
+      "queryIndex": 2,
+      "queryLabel": "volatilityLevel",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 2,
+      "storedLabel": "volatilityLevel",
+      "queryIndex": 3,
+      "queryLabel": "bbPosition",
+      "normalizedAbsoluteDifference": 4.270088556250602e-17
+    },
+    {
+      "storedIndex": 3,
+      "storedLabel": "bbPosition",
+      "queryIndex": 4,
+      "queryLabel": "volumeProfile",
+      "normalizedAbsoluteDifference": 0.0
+    },
+    {
+      "storedIndex": 4,
+      "storedLabel": "volumeProfile",
+      "queryIndex": 5,
+      "queryLabel": "priceAction",
+      "normalizedAbsoluteDifference": 5.466183061741958e-13
+    }
+  ],
+  "proposedSameCoordinateComparison": {
+    "status": "proposal awaiting user decision; no source change",
+    "rawAbsoluteDifferenceSum": 0.95,
+    "existingDistanceScale": 1.8,
+    "similarityWithUnchangedDivisor": 0.941358024691358
+  },
+  "limit": "A different score does not prove a different sizing tier at the unchanged configured threshold; no probability or profitability claim."
+}

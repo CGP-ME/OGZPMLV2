@@ -1,0 +1,70 @@
+{
+  "sourceHead": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "files": [
+    {
+      "path": "REVIEW.md",
+      "bytes": 11676,
+      "sha256": "754d90deef39cf17331b39e6a41076c3c0d51b8fa995b09354197b5aa187263c"
+    },
+    {
+      "path": "SOURCE-CHECK.json",
+      "bytes": 46209,
+      "sha256": "fac62b212effb7c54e9934a5e73a0e50ff423661f5842e03b32c1688095d4475"
+    },
+    {
+      "path": "attempt-1-command.json",
+      "bytes": 588,
+      "sha256": "c3166cd93c918c6cad77295200082b698857ac0b0b6f458f8090f9fadd4a311a"
+    },
+    {
+      "path": "attempt-1.json",
+      "bytes": 35876,
+      "sha256": "125049f69edb1bc871fef7d571dbfc8d3b0ecdfb67eeb9c7861dd64b80e9319d"
+    },
+    {
+      "path": "attempt-1.stderr.log",
+      "bytes": 833,
+      "sha256": "2f2882f29ca1ea5fc68c3c8f24f93fbd708e70a0699e0956465d13599531c815"
+    },
+    {
+      "path": "attempt-1.stdout.log",
+      "bytes": 33935,
+      "sha256": "b2534d3a780560bf29a7ba05f002f4df35faa0457480dad203fe8915b4074cd5"
+    },
+    {
+      "path": "attempt-2-command.json",
+      "bytes": 588,
+      "sha256": "68336c61208ac1000ac92107359a196b23fe136bcb6eb419878450c41c692a01"
+    },
+    {
+      "path": "attempt-2.json",
+      "bytes": 69112,
+      "sha256": "82c21d0a312b53af3c51baa450a56f3d619336988a5ced38ff5154b523895a72"
+    },
+    {
+      "path": "attempt-2.stderr.log",
+      "bytes": 618,
+      "sha256": "885cf904cfaec47cd6e0328c09537f0390e905328515b13e4948d7f0eb7098a0"
+    },
+    {
+      "path": "attempt-2.stdout.log",
+      "bytes": 59544,
+      "sha256": "1154c76fc509f63e3f417775cecec427b3fc9fc2c55e4724efe928af2ae70c08"
+    },
+    {
+      "path": "fixtures/matching-review-attempt-1.cjs",
+      "bytes": 11232,
+      "sha256": "4250f18075b5056e5373edbb22ac9931156ae56a22808b40c8a9614963b10c22"
+    },
+    {
+      "path": "fixtures/matching-review.cjs",
+      "bytes": 11327,
+      "sha256": "d1b5041e287dc96f6d3f360d3562da221c7cb27d43bdd50cf02841197850973e"
+    },
+    {
+      "path": "fixtures/source-pin.json",
+      "bytes": 1078,
+      "sha256": "50b7934cf7e4eebddb0f6be638770673f36dbdd6a5448bd635add343c6405c7e"
+    }
+  ]
+}

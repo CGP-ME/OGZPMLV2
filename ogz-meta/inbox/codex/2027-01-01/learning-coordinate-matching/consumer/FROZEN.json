@@ -1,0 +1,49 @@
+{
+  "frozenAt": "2027-01-01T19:01:49.740561+00:00",
+  "baselineHead": "2c4daab661ef74ac53be27507b1cb92898059354",
+  "baselineExecuted": true,
+  "candidateExecuted": false,
+  "members": {
+    "MANIFEST.md": {
+      "sha256": "edaad373bcbba1abb8ec58f0a41c0be052c591605a11cc4b0c9c73e9d6eb7afc",
+      "bytes": 1096
+    },
+    "README.md": {
+      "sha256": "a8e9640d4d3f09e982ee29307703de5d86169b15e4c077de526f5bd5f446b8f3",
+      "bytes": 8642
+    },
+    "SUMMARY.json": {
+      "sha256": "53970b3579a29e50d5bfacc76e3a23fd5ac8163237698c64c538071bc9b58557",
+      "bytes": 12920
+    },
+    "current-attempt1.command.json": {
+      "sha256": "c470bb1d8ffad2eb9f31b6752847d339870408c4960a1467d5349a82760786c0",
+      "bytes": 731
+    },
+    "current-attempt1.json": {
+      "sha256": "9f0dec8b37075cea1a705221b7a5d7d44ac482fe648058eaef32febafe4cecb9",
+      "bytes": 154343
+    },
+    "current-attempt1.stderr": {
+      "sha256": "d392b20a8a3c54fb4de1955ee822300521abc5a83d7f7654429366ff58b45986",
+      "bytes": 2738
+    },
+    "current-attempt1.stdout": {
+      "sha256": "ac041ca43288020f740eaa9cd44e060224d9e60e7e511b845d1cd1313f584b6f",
+      "bytes": 126426
+    },
+    "fixtures/current-comparison.cjs": {
+      "sha256": "2d8679f309e6425ea3480a72aad366a4e30e4fd6c358fca0c3df8d93697fd524",
+      "bytes": 12120
+    },
+    "fixtures/source-pin.json": {
+      "sha256": "46176d95ff308913182fb8f91bd164d6b9b5595f3cf191840599fa11040ebefb",
+      "bytes": 1762
+    },
+    "setup-attempt.json": {
+      "sha256": "f62fffcc8f6d440cb3b00447da8b897ff6e06eca71751fe1af587b5d0653eaaa",
+      "bytes": 337
+    }
+  },
+  "subsequentDecision": "Trey approved like-for-like matching: yes fourth shape; parent owns production correction; no candidate evidence in this packet"
+}
