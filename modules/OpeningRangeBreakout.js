@@ -145,6 +145,7 @@ class OpeningRangeBreakout {
     this.recentCandles = [];      // Rolling buffer for FVG scan
     this.fvgScanCandles = [];
     this.barsSinceBreakout = 0;
+    this.sessionCandles = new Map();
 
     // FVG detector instance
     this.fvgDetector = new FairValueGapDetector({
@@ -162,6 +163,9 @@ class OpeningRangeBreakout {
    * Reset for new session
    */
   reset() {
+    this.lastObservedCandleTime = null;
+    this.sessionCandles.clear();
+    this.entryConsumed = false;
     this.state = STATES.WAITING_FOR_OPEN;
     this.noEntryReason = 'Waiting for the configured opening range';
     this.openingRange = null;
@@ -182,19 +186,45 @@ class OpeningRangeBreakout {
    * @param {Object} nativeSnapshot - Same-scope completed native MTF decision capture
    * @returns {Object|null} Entry signal or directionless evaluation; observe-only calls retain null
    */
-  update(candle, nativeSnapshot) { return this._update(candle, true, nativeSnapshot); }
+  update(candle, nativeSnapshot, priceHistory = []) { return this._update(candle, true, nativeSnapshot, priceHistory); }
 
-  observe(candle, nativeSnapshot) { return this._update(candle, false, nativeSnapshot); }
+  observe(candle, nativeSnapshot, priceHistory = []) { return this._update(candle, false, nativeSnapshot, priceHistory); }
 
   _noEntry(reason, emitEntries) {
     return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
   }
 
-  _update(candle, emitEntries, nativeSnapshot) {
+  _update(candle, emitEntries, nativeSnapshot, priceHistory = []) {
     if (!candle || !_t(candle)) return this._noEntry('ORB candle timestamp is unavailable', emitEntries);
 
     const timestamp = _t(candle);
     const candleDate = new Date(timestamp);
+    const suppliedSessionDate = this._getSessionDate(candleDate);
+    const restoredSessionBar = suppliedSessionDate === this.currentSessionDate
+      && !this.pendingSignal && !this.entryConsumed
+      && priceHistory.some(prior => _t(prior) < timestamp
+        && _t(prior) <= this.lastObservedCandleTime
+        && this._getSessionDate(new Date(_t(prior))) === suppliedSessionDate
+        && !this.sessionCandles.has(_t(prior)));
+    if (restoredSessionBar) {
+      const sessionCandles = new Map(this.sessionCandles);
+      for (const prior of priceHistory) {
+        if (_t(prior) < timestamp && this._getSessionDate(new Date(_t(prior))) === suppliedSessionDate) {
+          sessionCandles.set(_t(prior), prior);
+        }
+      }
+      this.reset();
+      priceHistory = [...sessionCandles.values()].sort((left, right) => _t(left) - _t(right));
+    }
+    // Reconstruct missing session observations without generating historical
+    // entries. Native range coverage is evaluated at each earlier bar's cutoff.
+    for (const prior of priceHistory) {
+      const priorTime = _t(prior);
+      if (priorTime >= _t(candle) || (this.lastObservedCandleTime != null && priorTime <= this.lastObservedCandleTime)) continue;
+      const priorSnapshot = nativeSnapshot ? { ...nativeSnapshot, candleEndTime: prior.etime } : nativeSnapshot;
+      this._update(prior, false, priorSnapshot);
+    }
+
     const currentConfig = this.entryConfigProvider();
     const currentExitConfig = this.exitConfigProvider();
     const sessionDate = this._getSessionDate(candleDate);
@@ -205,6 +235,8 @@ class OpeningRangeBreakout {
       this._applySessionConfig(currentConfig);
       this.currentSessionDate = this._getSessionDate(candleDate);
     }
+    this.lastObservedCandleTime = timestamp;
+    this.sessionCandles.set(timestamp, candle);
     this._applyLiveConfig(currentConfig, currentExitConfig);
 
     // Track recent candles for FVG scanning
@@ -556,6 +588,7 @@ class OpeningRangeBreakout {
    * Consume the pending signal (called after trade execution).
    */
   consumeSignal() {
+    this.entryConsumed = true;
     this.pendingSignal = null;
     this.state = STATES.DONE;
     this.noEntryReason = 'Opening-range signal already consumed for this session';

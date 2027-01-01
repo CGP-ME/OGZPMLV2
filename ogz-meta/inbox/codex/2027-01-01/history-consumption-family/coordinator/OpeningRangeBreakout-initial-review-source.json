@@ -1,0 +1,10 @@
+{
+  "base": "6d18300475676e24437895f27a91eb1d916ea5b4",
+  "tree": "2fe705dbbdb3eeddd55c1fe277b008f52cfe29e7",
+  "owner": "OpeningRangeBreakout",
+  "files": {
+    "modules/OpeningRangeBreakout.js": "9883aed8fe777049c6bdddbf0390612f73f63d596ce4035408f4a2ce293dcea5",
+    "core/StrategyOrchestrator.js": "bc117051494628b3b45182ff7ffdf2994a062725193e381138682a34341719f0"
+  },
+  "qualification": "Immutable initial-history candidate; later restoration correction may supersede it. No working-tree mutation."
+}

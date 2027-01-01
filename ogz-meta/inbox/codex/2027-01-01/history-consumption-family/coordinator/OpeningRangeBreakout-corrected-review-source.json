@@ -1,0 +1,10 @@
+{
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "tree": "6eddb26e5abd1cdf88058c680f6ddaa8f59cab61",
+  "owner": "OpeningRangeBreakout",
+  "files": {
+    "modules/OpeningRangeBreakout.js": "b91ed19c1a5ec7b5bff43e310c1651d43c6fd1fdb7a1cde35e1526a80359b812",
+    "core/StrategyOrchestrator.js": "f2833053bd0ec45f258cfd158927fb052b37b0476f6c0199b3b836260e5daf0e"
+  },
+  "qualification": "Corrected startup and restoration candidate. Immutable two-file review tree; actual working tree preserved."
+}

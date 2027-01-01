@@ -1,0 +1,27 @@
+{
+  "baseHead": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "sourceSha256": "9883aed8fe777049c6bdddbf0390612f73f63d596ce4035408f4a2ce293dcea5",
+  "loadedOrchestratorSha256": "26296d09a88cd6616dc3c6260851793b8593eb7ce8f9058c7b4d7aa2cf2db13f",
+  "baselineSourceSha256": "59e4ba7a88d8bc13edfb2a9781495a0e17cffb48ef074509d127c0225db6470e",
+  "fixtureSha256": "7abd2124d5f067a1601cd236730a4a4d0fad339aad0165b7e728a0f00c670d93",
+  "checks": {
+    "coldEqualsSequential": true,
+    "gapEqualsSequential": true,
+    "currentDisabledThenEnabledEqualsSequential": true,
+    "repeatEqualsSequential": true,
+    "nextEqualsSequential": true,
+    "expiredWindowEqualsSequential": true,
+    "nextSessionEqualsSequential": true,
+    "noHistoricalCandidate": true,
+    "noHistoricalSignal": true,
+    "nativeCoverageCutoff": true,
+    "originalDirectApiStillSignals": true,
+    "scopedInstanceUnaffected": true
+  },
+  "baselineSequentialEquality": {
+    "sequential": true,
+    "observedCurrentSequential": true,
+    "expiredSequential": true,
+    "nextSessionSequential": true
+  }
+}

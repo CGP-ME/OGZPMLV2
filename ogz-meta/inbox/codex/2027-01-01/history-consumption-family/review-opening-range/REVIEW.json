@@ -1,0 +1,225 @@
+{
+  "completedAt": "2027-01-01T13:25:20.767571+00:00",
+  "question": "How does OpeningRangeBreakout consumption of available native history at startup/recovery fail or cost money in production?",
+  "candidateTree": "2fe705dbbdb3eeddd55c1fe277b008f52cfe29e7",
+  "base": "6d18300475676e24437895f27a91eb1d916ea5b4",
+  "verdict": "Reachable late-history recovery omission remains; initial startup and forward-history correction credited.",
+  "scope": "Pinned two-file change: modules/OpeningRangeBreakout.js and core/StrategyOrchestrator.js. No production/config/Git/provider/runtime mutations by reviewer.",
+  "priorExposure": [
+    "Family intake census and prior independent TPO/BreakRetest native-admission execution",
+    "Earlier no-entry reason-metadata authorship for ORB; no authorship of this history repair; no history author results read."
+  ],
+  "finding": {
+    "id": "ORB-HISTORY-RECOVERY-1",
+    "classification": "reproduced actual registered owner and CandleProcessor/MTF capture, with exact-source reuse of previously executed native admission",
+    "trigger": "After history through index59, a later native candle index63 reaches the owner while indices60-62 remain missing. REST restoration supplies those breakout/FVG candles; the next current index64 arrives with the full65-bar history.",
+    "source": [
+      "modules/OpeningRangeBreakout.js:199-203 excludes every priorTime <= lastObservedCandleTime, even newly restored missing bars.",
+      "modules/OpeningRangeBreakout.js:218,422-429,452-459 advances timestamp and constructs FVG scan only from observations reaching the state machine.",
+      "core/StrategyOrchestrator.js:1937-1953 passes current full history and native snapshot to the scoped owner.",
+      "modules/MultiTimeframeAdapter.js:270-288 captures same-scope completed native candles by cutoff.",
+      "core/CandleProcessor.js:1203-1209 allows native ingestion while REST is pending; 919-929 and973-1032 restore candles."
+    ],
+    "lateGapOutcomes": [
+      {
+        "direction": "buy",
+        "actual": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "FVG scan requires three candles; received 2"
+          }
+        },
+        "expected": {
+          "direction": "buy",
+          "confidence": 0.5,
+          "reason": "ORB bullish | OR 100-100 | FVG 101-101",
+          "signalData": {
+            "strategy": "OpeningRangeBreakout",
+            "direction": "buy",
+            "confidence": 0.5,
+            "entry": 101.35,
+            "stop": 100.64965000000001,
+            "target": 102.75069999999997,
+            "risk": 0.700349999999986,
+            "fvg": {
+              "gapHigh": 101.35,
+              "gapLow": 101.2,
+              "midpoint": 101.275,
+              "gapPercent": 0.1477832512315187
+            },
+            "openingRange": {
+              "high": 100.2,
+              "low": 99.8,
+              "timestamp": 1799073000000,
+              "windowStart": 1799073000000,
+              "windowEnd": 1799073900000,
+              "width": 0.4000000000000057
+            },
+            "orderType": "LIMIT",
+            "limitPrice": 101.35,
+            "exitContractHint": {
+              "strategyName": "OpeningRangeBreakout",
+              "stopLossPercent": -0.6910212136161678,
+              "takeProfitPercent": 1.3820424272323355,
+              "trailingStopPercent": 0.6,
+              "trailingActivation": 0.8,
+              "maxHoldTimeMinutes": 180,
+              "invalidationConditions": []
+            },
+            "timestamp": 1799078400000,
+            "reason": "ORB bullish | OR 100-100 | FVG 101-101"
+          },
+          "exitContractHint": {
+            "strategyName": "OpeningRangeBreakout",
+            "stopLossPercent": -0.6910212136161678,
+            "takeProfitPercent": 1.3820424272323355,
+            "trailingStopPercent": 0.6,
+            "trailingActivation": 0.8,
+            "maxHoldTimeMinutes": 180,
+            "invalidationConditions": []
+          },
+          "orderTypeHint": "LIMIT",
+          "limitPrice": 101.35
+        },
+        "actualFvgCandles": 2,
+        "expectedFvgCandles": 5
+      },
+      {
+        "direction": "sell",
+        "actual": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "FVG scan requires three candles; received 2"
+          }
+        },
+        "expected": {
+          "direction": "sell",
+          "confidence": 0.5,
+          "reason": "ORB bearish | OR 100-100 | FVG 99-99",
+          "signalData": {
+            "strategy": "OpeningRangeBreakout",
+            "direction": "sell",
+            "confidence": 0.5,
+            "entry": 98.65,
+            "stop": 99.34965,
+            "target": 97.25070000000002,
+            "risk": 0.6996499999999912,
+            "fvg": {
+              "gapHigh": 98.8,
+              "gapLow": 98.65,
+              "midpoint": 98.725,
+              "gapPercent": 0.15228426395938222
+            },
+            "openingRange": {
+              "high": 100.2,
+              "low": 99.8,
+              "timestamp": 1799073000000,
+              "windowStart": 1799073000000,
+              "windowEnd": 1799073900000,
+              "width": 0.4000000000000057
+            },
+            "orderType": "LIMIT",
+            "limitPrice": 98.65,
+            "exitContractHint": {
+              "strategyName": "OpeningRangeBreakout",
+              "stopLossPercent": -0.709224531170797,
+              "takeProfitPercent": 1.418449062341594,
+              "trailingStopPercent": 0.6,
+              "trailingActivation": 0.8,
+              "maxHoldTimeMinutes": 180,
+              "invalidationConditions": []
+            },
+            "timestamp": 1799078400000,
+            "reason": "ORB bearish | OR 100-100 | FVG 99-99"
+          },
+          "exitContractHint": {
+            "strategyName": "OpeningRangeBreakout",
+            "stopLossPercent": -0.709224531170797,
+            "takeProfitPercent": 1.418449062341594,
+            "trailingStopPercent": 0.6,
+            "trailingActivation": 0.8,
+            "maxHoldTimeMinutes": 180,
+            "invalidationConditions": []
+          },
+          "orderTypeHint": "LIMIT",
+          "limitPrice": 98.65
+        },
+        "actualFvgCandles": 2,
+        "expectedFvgCandles": 5
+      }
+    ],
+    "consequence": "The supplied history contains a qualifying current ORB LIMIT candidate, but skipped historical setup observations leave only two scan candles and produce no entry. A strategy contribution/order opportunity can be omitted; no actual order, fill, loss or profitability was measured.",
+    "actualProductionFixture": "owner-candidate-2.json case real_processor_late_recovery runs real CandleProcessor historical ingestion, newer-native ingestion, handleBackfillSuccess, TradingLoop captureDecisionInput, native MTF capture and exact registered ORB closure.",
+    "admissionProof": "REUSED-ADMISSION-SOURCE.json proves all10 selected admission/ingestion/capture source files are byte-identical to the accepted review-tpo/admission-native-corrected.json path. Prior exact native callback/fence/gates executed pending-gap admission. This packet does not rerun the full callback.",
+    "recoveredScope": "Actual final capture has65 completed entry candles and same-scope native15m opening-range coverage; this is missing consumer reconstruction, not absent native data."
+  },
+  "verification": {
+    "candidateChecks": 48,
+    "candidatePassed": 41,
+    "differences": [
+      "buy_late_middle_state",
+      "buy_late_middle_decision",
+      "buy_earlier_prefix_state",
+      "sell_late_middle_state",
+      "sell_late_middle_decision",
+      "sell_earlier_prefix_state",
+      "real_processor_recovery_current_candidate"
+    ],
+    "basePassed": 17,
+    "working": [
+      "Cold startup at58/59/60/61/63/65 bars equals chronological observation state/current output for long and short inputs",
+      "Forward catch-up before a later bar was observed",
+      "Disabled observation emits no pending entry; re-enabling generates current long/short candidate",
+      "Ordinary long/short setup emits once at index62; repeated current and next candles do not reemit",
+      "Restoring three older missing pre-session bars after consumption leaves DONE and no second entry"
+    ],
+    "baseCandidateOrdinaryPreservation": {
+      "consumed": true,
+      "restore_after_consumed": true
+    },
+    "comparisonExclusions": "Within-candidate state comparisons exclude only returned output, tested separately. Base-versus-candidate consumed comparisons exclude only the newly introduced lastObservedCandleTime metadata; all other recorded state, output, confidence and LIMIT/exit geometry compare exactly.",
+    "informational": "Earlier-prefix restoration state differs, but current direction matches in these inputs; not raised as a separate proven financial consequence."
+  },
+  "sourceChecks": {
+    "owner-candidate-2": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "sha256": "818cb691eac196c4b538cc296f46b3c16f4e3d2a0780bc7bea803a5f5cc67845"
+    },
+    "owner-base-1": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "sha256": "dbfd4c45d5c8e8fb36a9ff34d28530355537b5c55d4aee2f2c00a4d74751072e"
+    }
+  },
+  "failedAttempt": "owner-candidate-1 used two synthetic opens outside their candle ranges; that input and result are preserved but excluded from findings. Validated OHLC correction reran the same case in owner-candidate-2 and owner-base-1.",
+  "limits": [
+    "Synthetic data and isolated execution only; no runtime activation, live broker/customer observation or network.",
+    "Native transport/admission is reused from exact-source qualified prior review, not freshly executed end to end for ORB in this packet.",
+    "No full reconnect/session startup lifecycle, orders, fills or downstream financial quantification.",
+    "Existing settings and author policy retained; no new strategy policy proposed.",
+    "Earlier reason-metadata authorship and family/TPO/BreakRetest exposure disclosed; history author outputs not supplied/read."
+  ],
+  "artifactHashes": {
+    "owner-candidate-1.stderr": "9a8f6d5a8320f9e0567610bb3573e842089fca7356ff84de9141596e3d59bc5c",
+    "owner-candidate-1.stdout": "b209ab8563cfbbe688595cd522657422334161a1722f3cb67be1a3a838e62b36",
+    "REUSED-ADMISSION-SOURCE.json": "61673d69fdd1849c727f02d8bc3224f27b3b58b80ebea8e870ae8707208c5f20",
+    "owner-candidate-1.command.json": "0e514d58d4c89a8fa43018005ac874a50a71638348fa582c884eb09d5ca26d60",
+    "SOURCE.json": "4b6db03dd36b68b2b687d4f0c13b7181d44515a15bada7592e8a502c31af405b",
+    "owner-candidate-2.command.json": "648537eb199f15d553f9462d118c9abfd1855ecd5ce92fae93a6a72c0ebb620d",
+    "LOADED-SOURCE-CHECK.json": "4378dcab6033d749787245a5b7cbd79672dd12868a66e61f68fd47f15b2a27c5",
+    "owner-candidate-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-base-1.command.json": "d41b4af4c1496c3a2810504fd8b4891c04befcfd4e095af3ad617f1f92c9a05e",
+    "owner-candidate-1.json": "a67950076ed86243b23558183785b40c8fe41a5b5f768ce0376da3506a6ca3ea",
+    "owner-base-1.json": "dbfd4c45d5c8e8fb36a9ff34d28530355537b5c55d4aee2f2c00a4d74751072e",
+    "run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "owner-candidate-2.stdout": "6dc4e73357282b73cfd3f01740792aba636318ad5a72a3dafe734f93a3eb67b3",
+    "owner-candidate-2.json": "818cb691eac196c4b538cc296f46b3c16f4e3d2a0780bc7bea803a5f5cc67845",
+    "owner-base-1.stdout": "6f7ff4c477871347b97ce53b613fc28bdc447ed4ce891832de43bf5b402de6ef",
+    "owner-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "fixtures/owner-review.cjs": "c5119796273aebb3cbd44d10022ccdde7f8f275b5b957624596c35e19f507d86",
+    "fixtures/review-library-attempt-1.cjs": "46302d0c24dbf2a54a7170906c46900247497c9ab957c7ffb42f8945ca01cf8c",
+    "fixtures/source-pin.json": "35a9f145541e2e702b6f30d13a93fe9d815e4b55809bc882b38b76fd812a64e5",
+    "fixtures/review-library.cjs": "8d709fad6ed588679f9173d3ab9641bc5e3c4e1f21ed31a8b5e22ae9627e4bf6"
+  }
+}

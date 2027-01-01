@@ -1947,10 +1947,10 @@ class StrategyOrchestrator {
           )
         );
         if (ctx.entriesEnabled === false) {
-          scopedOrb.observe(latestCandle, ctx.extras?.mtf);
+          scopedOrb.observe(latestCandle, ctx.extras?.mtf, candles);
           return null;
         }
-        const signal = scopedOrb.update(latestCandle, ctx.extras?.mtf);
+        const signal = scopedOrb.update(latestCandle, ctx.extras?.mtf, candles);
 
         // DIAGNOSTIC: Log every call
         if (this.strategyDiagnostics) {

@@ -1,0 +1,104 @@
+{
+  "completedAt": "2027-01-01T13:33:12.283970+00:00",
+  "question": "How does OpeningRangeBreakout consumption of available native history at startup/recovery fail or cost money in production?",
+  "candidateTree": "6eddb26e5abd1cdf88058c680f6ddaa8f59cab61",
+  "base": "07d81643365b0c8f5455ea78dd129228e504eea1",
+  "verdict": "No remaining defect reproduced in the assigned bounded behavior. Prior ORB-HISTORY-RECOVERY-1 resolves on the corrected candidate; source review complete within the stated evidence limits.",
+  "supersedes": "Initial review verdict for tree2fe705db only; initial REVIEW.json, failed runs and receipts remain frozen.",
+  "source": [
+    "modules/OpeningRangeBreakout.js:201-225 recognizes restored same-session history and reconstructs only when no pending/consumed signal exists.",
+    "modules/OpeningRangeBreakout.js:164-180 resets per-session observation map and consumed flag;236-237 records current timestamp/candle.",
+    "modules/OpeningRangeBreakout.js:591-595 marks consumption; existing pending/done state machine remains authoritative.",
+    "core/StrategyOrchestrator.js:1949-1953 supplies full history to disabled/current owner calls."
+  ],
+  "verification": {
+    "preservedOriginalChecks": 48,
+    "preservedOriginalPassed": 48,
+    "lifecycleChecks": 17,
+    "lifecyclePassed": 17,
+    "failures": [],
+    "unchangedInitialPassingRecords": {
+      "startup": true,
+      "forward_gap": true,
+      "consumed": true,
+      "restore_after_consumed": true,
+      "disabled": true
+    },
+    "resolved": [
+      "Long/short late-interior recovery now equals chronological state/current LIMIT candidate",
+      "Earlier-prefix restored history state now equals chronological reference",
+      "Actual CandleProcessor/backfill\u2192MTF/TradingLoop capture\u2192registered owner current output matches reference"
+    ],
+    "preserved": [
+      "Original startup and forward catch-up behavior",
+      "Disabled observations and current re-enable outputs",
+      "Already consumed long/short session remains DONE after recovery; no second emission",
+      "An unconsumed pending signal retains identical identity, timestamp, levels and payload through history restoration",
+      "Expired setup remains expired after older bars restore",
+      "Next New York session resets consumed status and permits its own current signal"
+    ],
+    "boundedMemory": "Four successive15m input sessions retain only current New York session observations. At the fixture23:45UTC cutoff each map has76 current-session candles, none from previous session; recent candle buffer stays within configured fvgScanBars+5. The next-session current-signal case has45 New York-session candles at16:00UTC. This is finite behavioral memory evidence, not exhaustive performance benchmarking."
+  },
+  "sourceChecks": {
+    "corrected-owner-1": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "effcfe0226419d0b28213cecbbdad3b30c093ddffeb7372dbf5129f0f26863cd"
+    },
+    "corrected-lifecycle-2": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "fadc62038486676db98b796eb1ff5a19d5b0c62499ffbe080f2fafe837dbc9ee"
+    }
+  },
+  "reusedAdmission": "CORRECTED-REUSED-ADMISSION-SOURCE.json: all10 selected common native admission/capture/ingestion files remain exactly equal to accepted TPO corrected execution; no repeat full callback run.",
+  "fixtureCorrection": "Lifecycle attempt1 expected UTC-day96/65 counts while the configured owner uses America/New_York date boundaries. Retained failed expectations/output; attempt2 corrects those counts to76/45. No production change occurred.",
+  "comparisonScope": "Original fixture compares all state fields it records (state-machine state, native coverage/window, buffers, pending payload, last timestamp, reasons) and outputs separately. New metadata sessionCandles and entryConsumed are exercised explicitly in the lifecycle extension.",
+  "limits": [
+    "Source and isolated actual owner/consumer/ingestion execution, with exact-source reused native admission evidence; no broker/customer/runtime proof.",
+    "No runtime activation, order dispatch/fills or profitability calibration.",
+    "Full reconnect/startup process and arbitrary timeframe/performance stress are not executed.",
+    "Review exposure preserved from initial packet: earlier reason-metadata authorship, family census and independent prior owner reviews; no author history reports supplied/read."
+  ],
+  "artifactHashes": {
+    "owner-candidate-1.stderr": "9a8f6d5a8320f9e0567610bb3573e842089fca7356ff84de9141596e3d59bc5c",
+    "corrected-owner-1.stdout": "c39a8b3a6db8b6371bde6ad111c2386cf2550e2cda5e27b0a4943d68ca207d1d",
+    "owner-candidate-1.stdout": "b209ab8563cfbbe688595cd522657422334161a1722f3cb67be1a3a838e62b36",
+    "corrected-owner-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "REUSED-ADMISSION-SOURCE.json": "61673d69fdd1849c727f02d8bc3224f27b3b58b80ebea8e870ae8707208c5f20",
+    "corrected-lifecycle-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "CORRECTED-LOADED-SOURCE-CHECK.json": "8bf76d2025261eefd3f2c6fc8ea1b08759d32b3621ff5a23ab622af824398459",
+    "corrected-lifecycle-2.json": "fadc62038486676db98b796eb1ff5a19d5b0c62499ffbe080f2fafe837dbc9ee",
+    "corrected-lifecycle-2.command.json": "ae766eabe0480b717a632241b754abdbf3447834dbbd63b4d29622c36ad45435",
+    "corrected-lifecycle-1.command.json": "bf594f07eaf3287a7e0561107b9c10a360633efe52c75daf833a9ef7352b476e",
+    "owner-candidate-1.command.json": "0e514d58d4c89a8fa43018005ac874a50a71638348fa582c884eb09d5ca26d60",
+    "corrected-owner-1.command.json": "f88c556716dd9b12c9f13cb982923b55f5158b154080c63330634abde5733122",
+    "SOURCE.json": "4b6db03dd36b68b2b687d4f0c13b7181d44515a15bada7592e8a502c31af405b",
+    "owner-candidate-2.command.json": "648537eb199f15d553f9462d118c9abfd1855ecd5ce92fae93a6a72c0ebb620d",
+    "LOADED-SOURCE-CHECK.json": "4378dcab6033d749787245a5b7cbd79672dd12868a66e61f68fd47f15b2a27c5",
+    "CORRECTED-REUSED-ADMISSION-SOURCE.json": "754704aec4e244456a1ba2cbe166d0a662457f352b049dd5bef62d8127979b86",
+    "corrected-lifecycle-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "corrected-lifecycle-1.stdout": "aa36a1c642fd0ab2a53db74e20783b50e2b86a3ac266e732704776d4f4aadbec",
+    "owner-candidate-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-base-1.command.json": "d41b4af4c1496c3a2810504fd8b4891c04befcfd4e095af3ad617f1f92c9a05e",
+    "REVIEW.json": "6809bceca3e1b186f64d8547dc5fef465f21d5b4250d6d6a12edc1330a409cd1",
+    "owner-candidate-1.json": "a67950076ed86243b23558183785b40c8fe41a5b5f768ce0376da3506a6ca3ea",
+    "owner-base-1.json": "dbfd4c45d5c8e8fb36a9ff34d28530355537b5c55d4aee2f2c00a4d74751072e",
+    "run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "corrected-owner-1.json": "effcfe0226419d0b28213cecbbdad3b30c093ddffeb7372dbf5129f0f26863cd",
+    "corrected-lifecycle-1.json": "75426a8b1e076a2c0b118434ede61fd47c268948584ac5b862be4efc015e4b36",
+    "owner-candidate-2.stdout": "6dc4e73357282b73cfd3f01740792aba636318ad5a72a3dafe734f93a3eb67b3",
+    "owner-candidate-2.json": "818cb691eac196c4b538cc296f46b3c16f4e3d2a0780bc7bea803a5f5cc67845",
+    "owner-base-1.stdout": "6f7ff4c477871347b97ce53b613fc28bdc447ed4ce891832de43bf5b402de6ef",
+    "corrected-lifecycle-2.stdout": "ebe9961e14c32f35ee9afd9ef10e95e7d5466074b9fbebfbe9b6c5ad8f30ce6f",
+    "owner-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "CORRECTED-SOURCE.json": "0dc978a6a5026fdefd9e8cb1f7d091de2855d4df0662f458d8dc8868624abaf9",
+    "fixtures/owner-review.cjs": "c5119796273aebb3cbd44d10022ccdde7f8f275b5b957624596c35e19f507d86",
+    "fixtures/review-library-attempt-1.cjs": "46302d0c24dbf2a54a7170906c46900247497c9ab957c7ffb42f8945ca01cf8c",
+    "fixtures/source-pin-corrected.json": "7f8039ad17834587a3e612c136b0b46bbfc319e2082399b95eea5dd28a1990f5",
+    "fixtures/source-pin.json": "35a9f145541e2e702b6f30d13a93fe9d815e4b55809bc882b38b76fd812a64e5",
+    "fixtures/review-library.cjs": "8d709fad6ed588679f9173d3ab9641bc5e3c4e1f21ed31a8b5e22ae9627e4bf6",
+    "fixtures/lifecycle-review-attempt-1.cjs": "7b50e561cb59bb04aaaba41f0ddbc23be0f01bd622266a8240fe1282eb68f017",
+    "fixtures/lifecycle-review.cjs": "8d5a282dccc9c497099df5c8767da89af3fa7f50b36fb75d4b74c06215cf0731"
+  }
+}
