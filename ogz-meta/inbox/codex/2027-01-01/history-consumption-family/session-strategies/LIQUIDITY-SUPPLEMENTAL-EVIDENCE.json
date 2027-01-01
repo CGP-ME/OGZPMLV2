@@ -1,0 +1,16 @@
+{
+  "archive": "liquidity-supplemental.tar.gz",
+  "sha256": "5373e7fbd35bfbf51f3e83cce2d163f04219093b8a7c7ed138c21faf1096c36f",
+  "members": {
+    "LIQUIDITY-SUPPLEMENTAL.md": "dbad1f4089a43d38ca7cd01021fc1b887600f28ba3dbf071fad76941e5e3f902",
+    "LIQUIDITY-SUPPLEMENTAL-SOURCE.json": "dc1cdd2d732378434f14be210818f5b78323848d1047f12d8869307452be98d4",
+    "fixtures/liquidity-recovery.cjs": "527d59729c21fd5a3b864e8ad326820c95423210a889f9b42c7931e164c7e3a1",
+    "liquidity-recovery-candidate3.stdout": "9c53423412aeb6942c7a63b172491646009d78c01e207a30b8090fdda268730d",
+    "liquidity-recovery-candidate3.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "liquidity-recovery-candidate3.json": "f333f370e0e13a601b08a5cfe4673f629ba7bf2c842bfde43fbef478d6a88927",
+    "liquidity-recovery-previous2.json": "dc54431d81cfebed27cbb020d983b35d75de4d93943b1955c83ca8ac30236dd4",
+    "liquidity-recovery-previous2.stdout": "31367ecd2c9953806c44aecc76d16ee8acf86916fae08cbc9b39326338af38d7",
+    "liquidity-recovery-previous2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+  },
+  "qualification": "Post-delivery author fixture-compatibility rerun. No production source changes or replacement of original delivery/independent review. Retained as supplemental evidence only."
+}

@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "label": "paper-2",
+      "loadedFiles": 42,
+      "allLoadedHashesMatchCurrentSource": true,
+      "receiptSha256": "af73fd5cf087268871ad71f313dd9a27af8be55a4dfafa667bd70a914681a3f4"
+    },
+    {
+      "label": "event-only-2",
+      "loadedFiles": 42,
+      "allLoadedHashesMatchCurrentSource": true,
+      "receiptSha256": "70715e0738d846a657bf5bac10943e6b9015d847eb1094db2259de71adb7f698"
+    },
+    {
+      "label": "tpo",
+      "loadedFiles": 41,
+      "allLoadedHashesMatchCurrentSource": true,
+      "receiptSha256": "7b7122a545ab797b70e9623ce82bae1c2d97846259ee0f0ce6515eba5b603cd7"
+    }
+  ],
+  "paperScenarios": 17,
+  "eventOnlyScenarios": 2,
+  "tpoChecks": 24,
+  "historicalCandidateReturns": 0,
+  "qualification": "One combined final production source. Initial fixture attempts preserved: compared actual API-call counters and unfrozen receipt creation time; those checks were corrected without production edits. EMA call-count diagnostic excluded, frozen Date.now for receipt timestamp equality; no score/instruction exclusions. NoWick Map/Set metadata independently tested elsewhere."
+}

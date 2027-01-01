@@ -1,0 +1,33 @@
+{
+  "archive": "evidence.tar.gz",
+  "sha256": "17bbe15fd9e14fc7fbcd9b5d317efe6435a107e3bc3f80c07c69aad94a0ddb83",
+  "bytes": 203235,
+  "memberSha256": {
+    "integrated/event-only-2.json": "70715e0738d846a657bf5bac10943e6b9015d847eb1094db2259de71adb7f698",
+    "integrated/paper.command.json": "b367c1d6bc66478a2e322856a2bc78983daeb79a02a51e0d87f7121982ad80f5",
+    "integrated/paper.stderr": "3e442423088d152b620949b783313881b35e44db723a689a0383d061c9193367",
+    "integrated/paper-2.command.json": "5210fa660db878bc61f403a3eb340d69e470c3d02ffa44231ad105eb79100c86",
+    "integrated/fixture-attempt1.cjs": "96568461ea2dda1adaa6abf4f5e95fb969df57d7e707d15a31de0228ac517ab8",
+    "integrated/tpo.command.json": "e95c9f32f66a37033f41e3f06b4d48cd67ec2340a6975884ccb79cf22b78e808",
+    "integrated/tpo.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "integrated/tpo.json": "7b7122a545ab797b70e9623ce82bae1c2d97846259ee0f0ce6515eba5b603cd7",
+    "integrated/event-only-2.stdout": "4daf597c5159fcf32fd7eccb2ce8e0d9927417c2c7bca71586183be699594eb6",
+    "integrated/REVIEW.md": "d55f6d247cadccce4d57958de2007f6e4a0e1c19fcf4a52e0dd75a27e3ba0c2f",
+    "integrated/tpo.stdout": "3763882d822c2cb10cbdf328bfb57a23b8354aa8af867d440d2ce33a973dc30f",
+    "integrated/paper-2.json": "af73fd5cf087268871ad71f313dd9a27af8be55a4dfafa667bd70a914681a3f4",
+    "integrated/SUMMARY.json": "ee306e09b41d60393558171306141ba0fcdc57e07b1f8104dda0fe3dac56c741",
+    "integrated/event-only-2.command.json": "ce68358b7ed9d43ad76facd86b251febf8c3bc2cebc10ccf1a385a497aad840e",
+    "integrated/event-only.command.json": "22e6fdaa0d7f5dffbb51973f4c3f0e40f0917c1330a24237e87a01d192f1ca51",
+    "integrated/paper-2.stderr": "47864046d59f52825c6267a78b766a06b16c382b4c0301eb278e30eea5a9e61b",
+    "integrated/event-only.stderr": "f1497ae372519adbf92055bb6cbb3dff2f86b59d2855f3a865ff0a99a943e821",
+    "integrated/paper.stdout": "b65cf901561f516c1924a005e983956d4272385aadd81127a18a0d43d894f538",
+    "integrated/event-only.stdout": "0c4b95b2e06d0b82bb1aee110c758ca0ca232d7bd7e16cfc9125d2f5d74de702",
+    "integrated/event-only-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "integrated/paper-2.stdout": "083e73ca612045201c8c4e14e4e1c9d22bffbbf08e4a1e967e0c0bd3b91e4470",
+    "fixtures/integrated-history.cjs": "4419fd51a770dc425be97d49ad1628dd60a4913bf9196a9598c0e4e3220052cc",
+    "fixtures/run-integrated.py": "94261b27aed78cba85098b39d005b18e0e538157820e908e6005db45fab7128e",
+    "tpo/fixtures/history-consumption.cjs": "e1cbb7203f4036ccf5e5c3ce1b547c7af0a7bf3a764e52e20211748f0bc4a6d2",
+    "tpo/fixtures/source.json": "9ecea87ae3d7c851bea004a29a81631de3f162f5998b30b3967da4de8951d0c8"
+  },
+  "qualification": "Synthetic isolated final-source proof and failed fixture attempts; no private runtime data."
+}
