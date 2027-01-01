@@ -1,0 +1,78 @@
+{
+  "head": "8596d32ad922cbadd78f0629e6c15c1fe4f5a21c",
+  "activationSource": "37d56d41ed04f75071d525a95ef8e418fab68143",
+  "evidenceSource": "Existing January 1 actual startup/browser receipts; no new runtime operation",
+  "restHistory": [
+    {
+      "line": 290,
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "candles": 576
+    },
+    {
+      "line": 292,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "candles": 721
+    },
+    {
+      "line": 294,
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "candles": 721
+    },
+    {
+      "line": 296,
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "candles": 288
+    },
+    {
+      "line": 298,
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "candles": 250
+    },
+    {
+      "line": 300,
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "candles": 250
+    },
+    {
+      "line": 302,
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "candles": 250
+    }
+  ],
+  "observedTpoReasons": [
+    {
+      "type": "signal_analysis",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798801801347,
+      "owner": "OGZTPO",
+      "reason": "TPO warming up (1/30 candles)"
+    },
+    {
+      "type": "bot_thinking",
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "timestamp": 1798801801348,
+      "owner": "OGZTPO",
+      "reason": "TPO warming up (1/30 candles)"
+    }
+  ],
+  "privateSourceHashes": {
+    "ogz-meta/inbox/codex/2027-01-01/strategy-producer-reasons/runtime/private/ogz-prime-v2-pm_out_log_path-window.log": "9946d3925b71f37ac3b031077946e02c47b80323a989cd5d334e910250454847",
+    "ogz-meta/inbox/codex/2027-01-01/strategy-producer-reasons/runtime/browser-after.json": "fa4660cb57b8586299a910d0a1143c7c05eb7f0c650c2b6dcd4d86dfedcb19ef"
+  },
+  "sourceHashes": {
+    "run-empire-v2.js": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+    "core/CandleProcessor.js": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c",
+    "core/StrategyOrchestrator.js": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+    "core/OgzTpoIntegration.js": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a"
+  },
+  "limits": "Startup history counts and actual 1m TPO reason are observed; no whole-strategy hydration certification. Fifteen-minute caller behavior is a separate isolated execution."
+}
