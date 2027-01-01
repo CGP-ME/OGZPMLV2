@@ -1,0 +1,142 @@
+{
+  "date": "2027-01-01T13:54:02.267920+00:00",
+  "owner": "modules/EMASMACrossoverSignal.js",
+  "sha256": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844",
+  "status": "frozen for independent follow-up; author checks are not independent approval",
+  "sourceHead": "39057a7edba42268e2805df5bba646cf5b9be4ab",
+  "sourceQualification": {
+    "dependencyTree": "db23c4033c6ba91f83e15b92c04fd5d7f269dd8c",
+    "onlyOverlay": {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844",
+      "qualification": "Pinned independent review tree with only the author corrective EMA module overlaid; not a new Git tree."
+    },
+    "pinnedSourceFiles": 158,
+    "execution": "Every production source import is from preserved independent review tree plus only this corrected EMA owner inside mandatory isolation. All four completed correction runs validate 155 loaded hashes. This is not labeled as a new Git tree."
+  },
+  "independentFinding": {
+    "report": "../../review-ema/REVIEW.md",
+    "sha256": "372bfced1aca0392477c46d5c1cf834d79ceedb1d881c581c73dbe9a0429bac1",
+    "sourceReceiptSha256": "5472b8885048184972b29e78d12c31d365dc1a01a99e1a4de6c2fceee66f0287",
+    "finding": "Restored older native history is skipped by cursor, creating false fresh current crossovers and higher confidence or expired event-only entries. Reviewer proved this in candidate and base.",
+    "preserved": true
+  },
+  "before": {
+    "result": "ema-restoration-before.json",
+    "checks": 19,
+    "passed": 6,
+    "failed": [
+      "current_normal_240_output",
+      "current_normal_250_output",
+      "current_normal_260_output",
+      "current_mirror_240_output",
+      "current_mirror_250_output",
+      "current_mirror_260_output",
+      "events_normal_240_output",
+      "events_normal_250_output",
+      "events_normal_260_output",
+      "events_mirror_240_output",
+      "events_mirror_250_output",
+      "events_mirror_260_output",
+      "candle_processor_registered_output"
+    ],
+    "sourcePin": "fixtures/ema-restoration/before-source.json",
+    "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/before-source.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs candidate before-source.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-before.log 2>&1"
+  },
+  "after": [
+    {
+      "fixture": "fixtures/ema-restoration/owner-review.cjs",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/owner-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/owner-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-owner-corrected1.log 2>&1",
+      "result": "ema-restoration-owner-corrected1.json",
+      "resultSha256": "61fb1738afaa94662df3237293643ae874b414707f83baa8af6373ddf9c0310b",
+      "rawLog": "ema-restoration-owner-corrected1.log",
+      "rawLogSha256": "5ae649c4bd3fbf26a951b3e63c6bd3fe4795201dafb1f403d6da69942722cf35",
+      "checks": 37,
+      "passed": 37,
+      "failed": [],
+      "loadedProductionFiles": 155,
+      "loadedSourceMismatches": []
+    },
+    {
+      "fixture": "fixtures/ema-restoration/gap-review.cjs",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-gap-corrected1.log 2>&1",
+      "result": "ema-restoration-gap-corrected1.json",
+      "resultSha256": "c945ea0f6dde1db100ec85a79ef067d91f5bd56150beb0046756a38044bb490b",
+      "rawLog": "ema-restoration-gap-corrected1.log",
+      "rawLogSha256": "dbe5df293e1b7444aec6611379578e2c77b4bde7eb441b25dfa51f9f1b2f33f4",
+      "checks": 19,
+      "passed": 19,
+      "failed": [],
+      "loadedProductionFiles": 155,
+      "loadedSourceMismatches": []
+    },
+    {
+      "fixture": "fixtures/ema-restoration/lifecycle-review.cjs",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/lifecycle-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/lifecycle-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-lifecycle-corrected1.log 2>&1",
+      "result": "ema-restoration-lifecycle-corrected1.json",
+      "resultSha256": "7afd3d5b6ada9d31f9a94c66aaa1549b8147ebc433407332693c46cefb1de426",
+      "rawLog": "ema-restoration-lifecycle-corrected1.log",
+      "rawLogSha256": "bbb8721d2f417d60af48b18d2668388457a61770395b7132e96c188f99f1a657",
+      "checks": 7,
+      "passed": 7,
+      "failed": [],
+      "loadedProductionFiles": 155,
+      "loadedSourceMismatches": []
+    },
+    {
+      "fixture": "fixtures/ema-restoration/custody-probe.cjs",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/custody-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/custody-probe.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-custody-corrected1.log 2>&1",
+      "result": "ema-restoration-custody-corrected1.json",
+      "resultSha256": "d4df9499a4249b11a10833ddf33fdd5ed1750e0e515f9a676bb5f8845e4ec71e",
+      "rawLog": "ema-restoration-custody-corrected1.log",
+      "rawLogSha256": "88e5b0b384c341b21133c5c356320fa8859b918baff16104ca48600554e4e586",
+      "checks": 18,
+      "passed": 18,
+      "failed": [],
+      "loadedProductionFiles": 155,
+      "loadedSourceMismatches": []
+    }
+  ],
+  "checks": 81,
+  "passed": 81,
+  "behavior": {
+    "currentSettings": "At restored current row 250 both long and short now equal chronological confidence 0.8 and alignment/no fresh-cross explanation, replacing 0.95/fresh3.",
+    "supportedEventOnly": "With entryEventsOnly=true and confirmBars=0, restored row250 now equals chronological no_signal rather than the old buy/sell ~0.80884 vote.",
+    "historicalObservation": "Only existing emitEntries=false path rebuilds cross state. Actual signal log and emitted vote/filter counters are not reset, replayed or backfilled.",
+    "lifecycle": "Full normal event lifecycle records exactly match the independently frozen initial candidate after excluding update-call diagnostics: confirmation0/2 expiration, repeats and revised-current behavior. No current timestamp rejection added.",
+    "custody": "Four genuinely selected long/short, confirmation0/2 histories retain actual signal log records and votes after recovery; expired current signal stays neutral. One rolling-window run expires the checkpoint and seed, leaving exactly250 supplied native references."
+  },
+  "memoryBounds": {
+    "checkpointCount": "At most one checkpoint per native gap whose right-hand candle remains supplied plus one initial seed while its first observation remains supplied. No snapshot on every contiguous candle.",
+    "checkpointSize": "Five existing pair records, five previous spreads, five existing velocityWindowBars-bounded arrays, bar/cursor and two observation counters. Current velocityWindowBars=5. No growing signal-log copies.",
+    "nativeHistory": "Candle object references from the earliest retained checkpoint prefix; pruned when those checkpoints leave native window. For fixed-capacity advancing native windows, at most current plus one earlier window; exercised bounds <=2*supplied at each observation.",
+    "actualSignals": "Existing log remains capped at50 by original producer. Actual selection/filter counters retained.",
+    "settings": "No new or changed settings."
+  },
+  "sourceEvidence": {
+    "historyRestoreAndPruning": "modules/EMASMACrossoverSignal.js:263-324",
+    "stateSnapshot": "modules/EMASMACrossoverSignal.js:515-535",
+    "existingConfirmation": "modules/EMASMACrossoverSignal.js:387",
+    "observationReturn": "modules/EMASMACrossoverSignal.js:421",
+    "actualLog": "modules/EMASMACrossoverSignal.js:509-510"
+  },
+  "limits": [
+    "Synthetic isolated execution of actual owner, registered closure and CandleProcessor history/TradingLoop capture. It does not establish runtime activation, broker fill, served browser display or P/L.",
+    "Dependency source is deliberately pinned to independent review tree; parent owns combined current-source integration and source delivery.",
+    "Configured current/event-only and confirmation0/2 cases are covered; no new strategy setting or lifecycle policy was introduced.",
+    "Independent follow-up, atomic delivery and runtime/customer proof remain separate."
+  ],
+  "evidenceHashes": {
+    "ema-restoration-before.log": "44228c14b39cfe236b11ad4d801b569b78bf0079ea1a6dc57fffbe0c638dffc4",
+    "ema-restoration-before.json": "702437892a30854bf092850a8bd59c5a76c523a39e0d3d7a542adeea9b7be6b7",
+    "EMASMACrossover-restoration.diff": "dc8d68ee2b5ca769ebba2431dbc2f95d995bbe93b230f13bb96102427f7b076b",
+    "fixtures/ema-restoration/before-source.json": "ae636256dbed022947f821bf582a6234bcdda7bff7deb210a0ff85fca1c9d050",
+    "fixtures/ema-restoration/owner-review.cjs": "c33ed3418450cae102d78b27f54ebae1c00e0f2c8b4d6e1aaa1dfbcb846994c9",
+    "fixtures/ema-restoration/gap-review.cjs": "c53d80eb387898407ddb4545816f12e740c181bbbcf59c487b9d1f75803902ab",
+    "fixtures/ema-restoration/custody-probe.cjs": "e1976b5a93d494bc4f1703387bddc2b702bed4c3a5225fc49a1a879275f2c12c",
+    "fixtures/ema-restoration/review-library.cjs": "39670862100a101dbf0440df7a197058ec68025f2cbe3559e345d26841c174e3",
+    "fixtures/ema-restoration/corrected-source-1.json": "5d69210bcd0398d563befb699e5ef26a70a5c20be807b9370a5fbe5bb36c829b",
+    "fixtures/ema-restoration/lifecycle-review.cjs": "8da62d6e97a3e5cb37441f397c0a9220e3e3bb5400837ad16bb5ecb9cbf858f6"
+  },
+  "diffCheck": "git diff --check -- modules/EMASMACrossoverSignal.js returned0"
+}

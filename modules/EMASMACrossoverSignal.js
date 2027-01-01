@@ -23,7 +23,7 @@
 'use strict';
 
 // FIX 2026-02-16: Use centralized candle helper for format compatibility
-const { c } = require('../core/CandleHelper');
+const { c, t } = require('../core/CandleHelper');
 const ConfigLoader = require('../foundation/ConfigLoader');
 
 const EMA_REVERSAL_ALGORITHM = Object.freeze({
@@ -183,6 +183,10 @@ class EMASMACrossoverSignal {
     this.divergenceHistory = {};   // { pairId: [{ spread, velocity }] }  BOUNDED
     this.signalLog = [];           // recent signals — BOUNDED at 50
     this.barIndex = 0;
+    this.historyObservedThrough = null;
+    this.historyCandles = new Map();
+    this.historyGaps = new Map();
+    this.historySeed = null;
     this.diagCounters = {
       updates: 0,
       crossesDetected: 0,
@@ -242,7 +246,7 @@ class EMASMACrossoverSignal {
 
   observe(candle, priceHistory) { return this._update(candle, priceHistory, false); }
 
-  _update(candle, priceHistory, emitEntries) {
+  _update(candle, priceHistory, emitEntries, observeHistory = true) {
     // Production callers supply the validated settings owner. Explicitly
     // injected configurations stay fixed when no provider was supplied.
     if (this.configProvider) {
@@ -256,6 +260,68 @@ class EMASMACrossoverSignal {
       return this._emptySignal(`EMA history requires ${this.warmupBars} candles; received ${priceHistory?.length || 0}`);
     }
 
+    const candleTime = t(candle);
+    if (observeHistory) {
+      if (this.historyObservedThrough === null) {
+        this.historySeed = {
+          beforeTime: null, nextTime: t(priceHistory[this.warmupBars - 1]),
+          historyStart: t(priceHistory[0]), historyLength: priceHistory.length,
+          state: this._historyObservationState(),
+        };
+      }
+      const restored = priceHistory.find(prior => t(prior) < this.historyObservedThrough
+        && !this.historyCandles.has(t(prior)));
+      for (const prior of priceHistory) this.historyCandles.set(t(prior), prior);
+      let observationHistory = priceHistory;
+      let historyLimit = priceHistory.length;
+      if (restored) {
+        const checkpoint = [this.historySeed, ...this.historyGaps.values()]
+          .filter(point => point && (point.beforeTime === null || point.beforeTime < t(restored)))
+          .sort((left, right) => (right.beforeTime ?? -Infinity) - (left.beforeTime ?? -Infinity))[0];
+        if (checkpoint) {
+          // Restore observation-derived cross ages and spreads. Actual emitted
+          // signals and their bounded log remain owned by this same instance.
+          this._restoreHistoryObservationState(checkpoint.state);
+          historyLimit = Math.max(historyLimit, checkpoint.historyLength);
+          observationHistory = [...this.historyCandles.values()]
+            .filter(prior => t(prior) >= Math.min(checkpoint.historyStart, t(priceHistory[0])) && t(prior) <= candleTime)
+            .sort((left, right) => t(left) - t(right));
+          for (const [time] of this.historyGaps) {
+            if (checkpoint.beforeTime === null || time > checkpoint.beforeTime) this.historyGaps.delete(time);
+          }
+        }
+      }
+      // Cross ages and velocity use the existing observation path. Historical
+      // observations cannot vote, append entry logs or renew an expired event.
+      for (let index = this.warmupBars - 1; index < observationHistory.length - 1; index++) {
+        const prior = observationHistory[index];
+        const priorTime = t(prior);
+        if (priorTime < candleTime && (this.historyObservedThrough === null || priorTime > this.historyObservedThrough)) {
+          this._update(prior, observationHistory.slice(Math.max(0, index + 1 - historyLimit), index + 1), false, false);
+        }
+      }
+      const firstTime = t(priceHistory[0]);
+      if (this.historySeed && this.historySeed.nextTime < firstTime) this.historySeed = null;
+      for (const [time] of this.historyGaps) {
+        if (time < firstTime) this.historyGaps.delete(time);
+      }
+      const retainedStart = Math.min(firstTime,
+        ...[this.historySeed, ...this.historyGaps.values()].filter(Boolean).map(point => point.historyStart));
+      for (const time of this.historyCandles.keys()) {
+        if (time < retainedStart) this.historyCandles.delete(time);
+      }
+    }
+    const previous = priceHistory[priceHistory.length - 2];
+    if (previous && previous.etime < candleTime && !this.historyGaps.has(candleTime)) {
+      // Five bounded pair states are captured only at a native gap, never as a
+      // per-candle event ledger. The checkpoint expires with its native window.
+      this.historyGaps.set(candleTime, {
+        beforeTime: this.historyObservedThrough, nextTime: candleTime,
+        historyStart: t(priceHistory[0]), historyLength: priceHistory.length,
+        state: this._historyObservationState(),
+      });
+    }
+    if (this.historyObservedThrough === null || candleTime > this.historyObservedThrough) this.historyObservedThrough = candleTime;
     const closes = priceHistory.map(candle => c(candle));
     const price = c(candle);
 
@@ -444,6 +510,29 @@ class EMASMACrossoverSignal {
     if (this.signalLog.length > 50) this.signalLog.shift();
 
     return signal;
+  }
+
+  _historyObservationState() {
+    return {
+      barIndex: this.barIndex, historyObservedThrough: this.historyObservedThrough,
+      crossoverState: Object.fromEntries(Object.entries(this.crossoverState).map(([id, state]) => [id, { ...state }])),
+      prevSpreads: { ...this.prevSpreads },
+      divergenceHistory: Object.fromEntries(Object.entries(this.divergenceHistory)
+        .map(([id, history]) => [id, history.map(point => ({ ...point }))])),
+      crossesDetected: this.diagCounters.crossesDetected,
+      eventsFresh: this.diagCounters.eventsFresh,
+    };
+  }
+
+  _restoreHistoryObservationState(state) {
+    this.barIndex = state.barIndex;
+    this.historyObservedThrough = state.historyObservedThrough;
+    this.crossoverState = Object.fromEntries(Object.entries(state.crossoverState).map(([id, pair]) => [id, { ...pair }]));
+    this.prevSpreads = { ...state.prevSpreads };
+    this.divergenceHistory = Object.fromEntries(Object.entries(state.divergenceHistory)
+      .map(([id, history]) => [id, history.map(point => ({ ...point }))]));
+    this.diagCounters.crossesDetected = state.crossesDetected;
+    this.diagCounters.eventsFresh = state.eventsFresh;
   }
 
   // ─── MA CALCULATIONS (self-contained) ───────────────────────
@@ -691,6 +780,9 @@ class EMASMACrossoverSignal {
     this.crossoverState = {};
     this.prevSpreads = {};
     this.diagCounters = {};
+    this.historyCandles.clear();
+    this.historyGaps.clear();
+    this.historySeed = null;
   }
 }
 

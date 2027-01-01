@@ -1,0 +1,243 @@
+{
+  "schema": "ogzprime.ema-author-evidence.v1",
+  "createdAt": "2027-01-01T13:57:15.732154+00:00",
+  "scope": "EMA author evidence packaging only. Does not constitute independent owner review, combined integration review, source delivery or runtime proof.",
+  "archive": {
+    "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-evidence.tar.gz",
+    "sha256": "b2b9b2f40bc7c912feb8fb8d323e5e687fbf8edabe49a65d0670107ea37976f5",
+    "bytes": 2090107,
+    "members": 23,
+    "memberPaths": "Repository-relative; regular evidence files only. Archive was validated by reading members without extraction."
+  },
+  "owner": {
+    "path": "modules/EMASMACrossoverSignal.js",
+    "sha256": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844",
+    "sourceUnchangedDuringPackaging": true
+  },
+  "finalReceipt": {
+    "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-restoration-frozen.json",
+    "sha256": "1df2b76634c5fb95c956d374102a48d569f1ac3958656598bae0a76b0a11e3cb"
+  },
+  "commands": {
+    "before": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/before-source.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs candidate before-source.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-before.log 2>&1",
+    "after": [
+      "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/owner-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/owner-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-owner-corrected1.log 2>&1",
+      "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-gap-corrected1.log 2>&1",
+      "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/lifecycle-review.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/lifecycle-review.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-lifecycle-corrected1.log 2>&1",
+      "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/custody-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/custody-probe.cjs candidate corrected-source-1.json > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-custody-corrected1.log 2>&1"
+    ]
+  },
+  "startupCoverage": "The final pinned 37-check owner fixture covers startup, forward history, both directions, current/event-only controls, direct calls and scope. Earlier startup freeze/handoff/diff are retained as historical provenance only.",
+  "historicalLimits": [
+    "Earlier shared startup/interior executable fixture hashes no longer match the later shared files. Those newer shared fixtures are not relabeled or packaged as the old executions. Historical raw comparison references remain in the original packet; final pinned author evidence supplies reproducible current startup/recovery coverage.",
+    "Independent review-ema report/SOURCE referenced by final author receipt remain external independent evidence. They are not repackaged as author work.",
+    "MA and NoWick archives, owner receipts and fixtures are not duplicated. Pinned EMA dependency source necessarily includes the modules needed by its actual production import closure."
+  ],
+  "reproductionRequirements": [
+    "Commands are recorded exactly as executed and include historical output filenames; use separate output destinations for a new rerun to preserve retained receipts.",
+    "Run from the authorized repository with scripts/test-isolated.py and its existing read-only dependency installation. This archive contains evidence and pinned executable source fixtures, not an entire repository, runtime state or dependency installation."
+  ],
+  "validation": {
+    "allArchivedMemberBytesMatchCapturedSources": true,
+    "allCapturedSourceFilesUnchangedAfterArchiveReadback": true,
+    "noDuplicateMembers": true,
+    "regularFilesOnly": true,
+    "safeRepositoryRelativePaths": true,
+    "finalDeclaredEvidenceHashesMatch": true,
+    "sourcePins": {
+      "before-source.json": {
+        "entries": 158,
+        "allEmbeddedSourceHashesMatch": true,
+        "ownerSha256": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+      },
+      "corrected-source-1.json": {
+        "entries": 158,
+        "allEmbeddedSourceHashesMatch": true,
+        "ownerSha256": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844"
+      }
+    },
+    "runReceipts": [
+      {
+        "result": "ema-restoration-before.json",
+        "rawAndNormalizedAgree": true,
+        "loadedProductionHashes": 155,
+        "allLoadedHashesMatchPin": true,
+        "checks": 19,
+        "passing": 6
+      },
+      {
+        "result": "ema-restoration-owner-corrected1.json",
+        "rawAndNormalizedAgree": true,
+        "loadedProductionHashes": 155,
+        "allLoadedHashesMatchPin": true,
+        "checks": 37,
+        "passing": 37
+      },
+      {
+        "result": "ema-restoration-gap-corrected1.json",
+        "rawAndNormalizedAgree": true,
+        "loadedProductionHashes": 155,
+        "allLoadedHashesMatchPin": true,
+        "checks": 19,
+        "passing": 19
+      },
+      {
+        "result": "ema-restoration-lifecycle-corrected1.json",
+        "rawAndNormalizedAgree": true,
+        "loadedProductionHashes": 155,
+        "allLoadedHashesMatchPin": true,
+        "checks": 7,
+        "passing": 7
+      },
+      {
+        "result": "ema-restoration-custody-corrected1.json",
+        "rawAndNormalizedAgree": true,
+        "loadedProductionHashes": 155,
+        "allLoadedHashesMatchPin": true,
+        "checks": 18,
+        "passing": 18
+      }
+    ],
+    "productionImportsOrTestsDuringPackaging": false
+  },
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-final-HANDOFF.md",
+      "sha256": "c6b92e9bc2f308c5775577cca2494040883a780afa3d94ad95c7013938fd3f8a",
+      "bytes": 2410,
+      "role": "historical initial startup provenance"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-final-frozen.json",
+      "sha256": "18f0c02551204420ce97d5a7abaa4ea1b4973bbc905dfff6c4e4aee96dd0a62f",
+      "bytes": 5407,
+      "role": "historical initial startup provenance"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-final.diff",
+      "sha256": "b8094780f6ad38598df46a4469c02910157aaa2f877fc2932450b29bb57151af",
+      "bytes": 1826,
+      "role": "historical initial startup provenance"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-restoration-HANDOFF.md",
+      "sha256": "b32e58542bb488fa930ac462995ad57d73a2d77a9a7702031b5cdb06d9f61d0d",
+      "bytes": 3587,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-restoration-frozen.json",
+      "sha256": "1df2b76634c5fb95c956d374102a48d569f1ac3958656598bae0a76b0a11e3cb",
+      "bytes": 12031,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/EMASMACrossover-restoration.diff",
+      "sha256": "dc8d68ee2b5ca769ebba2431dbc2f95d995bbe93b230f13bb96102427f7b076b",
+      "bytes": 6985,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-before.json",
+      "sha256": "702437892a30854bf092850a8bd59c5a76c523a39e0d3d7a542adeea9b7be6b7",
+      "bytes": 677927,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-before.log",
+      "sha256": "44228c14b39cfe236b11ad4d801b569b78bf0079ea1a6dc57fffbe0c638dffc4",
+      "bytes": 477804,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-custody-corrected1.json",
+      "sha256": "d4df9499a4249b11a10833ddf33fdd5ed1750e0e515f9a676bb5f8845e4ec71e",
+      "bytes": 47304,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-custody-corrected1.log",
+      "sha256": "88e5b0b384c341b21133c5c356320fa8859b918baff16104ca48600554e4e586",
+      "bytes": 109267,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-gap-corrected1.json",
+      "sha256": "c945ea0f6dde1db100ec85a79ef067d91f5bd56150beb0046756a38044bb490b",
+      "bytes": 649412,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-gap-corrected1.log",
+      "sha256": "dbe5df293e1b7444aec6611379578e2c77b4bde7eb441b25dfa51f9f1b2f33f4",
+      "bytes": 463986,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-lifecycle-corrected1.json",
+      "sha256": "7afd3d5b6ada9d31f9a94c66aaa1549b8147ebc433407332693c46cefb1de426",
+      "bytes": 404969,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-lifecycle-corrected1.log",
+      "sha256": "bbb8721d2f417d60af48b18d2668388457a61770395b7132e96c188f99f1a657",
+      "bytes": 275680,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-owner-corrected1.json",
+      "sha256": "61fb1738afaa94662df3237293643ae874b414707f83baa8af6373ddf9c0310b",
+      "bytes": 347405,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ema-restoration-owner-corrected1.log",
+      "sha256": "5ae649c4bd3fbf26a951b3e63c6bd3fe4795201dafb1f403d6da69942722cf35",
+      "bytes": 295425,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/before-source.json",
+      "sha256": "ae636256dbed022947f821bf582a6234bcdda7bff7deb210a0ff85fca1c9d050",
+      "bytes": 4263511,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/corrected-source-1.json",
+      "sha256": "5d69210bcd0398d563befb699e5ef26a70a5c20be807b9370a5fbe5bb36c829b",
+      "bytes": 4268179,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/custody-probe.cjs",
+      "sha256": "e1976b5a93d494bc4f1703387bddc2b702bed4c3a5225fc49a1a879275f2c12c",
+      "bytes": 4334,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/gap-review.cjs",
+      "sha256": "c53d80eb387898407ddb4545816f12e740c181bbbcf59c487b9d1f75803902ab",
+      "bytes": 3177,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/lifecycle-review.cjs",
+      "sha256": "8da62d6e97a3e5cb37441f397c0a9220e3e3bb5400837ad16bb5ecb9cbf858f6",
+      "bytes": 2225,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/owner-review.cjs",
+      "sha256": "c33ed3418450cae102d78b27f54ebae1c00e0f2c8b4d6e1aaa1dfbcb846994c9",
+      "bytes": 3669,
+      "role": "primary reproducible final author evidence"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ema-restoration/review-library.cjs",
+      "sha256": "39670862100a101dbf0440df7a197058ec68025f2cbe3559e345d26841c174e3",
+      "bytes": 6462,
+      "role": "primary reproducible final author evidence"
+    }
+  ]
+}

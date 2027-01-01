@@ -1,0 +1,9 @@
+{
+  "base": "39057a7edba42268e2805df5bba646cf5b9be4ab",
+  "tree": "53ed2be2c67c43d4de98efce969085bc465020d8",
+  "owner": "EMASMACrossoverSignal",
+  "files": {
+    "modules/EMASMACrossoverSignal.js": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844"
+  },
+  "qualification": "Final startup and restored native observation correction, no caller/config edits."
+}
