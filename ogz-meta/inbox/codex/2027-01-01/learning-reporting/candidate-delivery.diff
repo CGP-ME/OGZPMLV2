@@ -1,0 +1,425 @@
+diff --git a/core/BacktestRunner.js b/core/BacktestRunner.js
+index 967e7c53..a1da0c01 100644
+--- a/core/BacktestRunner.js
++++ b/core/BacktestRunner.js
+@@ -631,20 +631,16 @@ class BacktestRunner {
+         console.error('Position result reconciliation incomplete:', JSON.stringify({ errors: positionResults.errors, pending: positionResults.pending }));
+       }
+ 
+-      // Pattern Learning Summary - Visual proof patterns are being recorded
++      // Report the same public memory statistics as the live dashboard.
++      // These bank counters are not the completed-trade W/L population above.
+       if (this.ctx.patternChecker?.getMemoryStats) {
+         const patternStats = this.ctx.patternChecker.getMemoryStats();
+-        const wins = patternStats.totalWins || 0;
+-        const losses = patternStats.totalLosses || 0;
+-        const totalTrades = wins + losses;
+-        const winRate = totalTrades > 0 ? ((wins / totalTrades) * 100).toFixed(1) : '0.0';
+-        console.log(`\n   🧠 PATTERN LEARNING SUMMARY:`);
+-        console.log(`      📊 Patterns Recorded: ${patternStats.tradeResults || 0}`);
+-        console.log(`      ✅ Wins: ${wins}`);
+-        console.log(`      ❌ Losses: ${losses}`);
+-        console.log(`      📈 Win Rate: ${winRate}%`);
+-        console.log(`      🎯 Promoted Patterns: ${patternStats.promoted || 0}`);
+-        console.log(`      🔬 Candidates: ${patternStats.candidates || 0}`);
++        console.log('\n   PATTERN MEMORY SUMMARY (active bank, all scopes):');
++        console.log(`      Stored Patterns: ${patternStats.total}`);
++        console.log(`      Cumulative Accepted Observations: ${patternStats.totalObservations}`);
++        console.log(`      Cumulative Recorded Outcomes: ${patternStats.totalOutcomes}`);
++        console.log(`      Promoted Patterns: ${patternStats.promoted}`);
++        console.log(`      Records Accepted By This Checker: ${patternStats.tradeResults}`);
+       }
+ 
+       // Generate backtest report
+diff --git a/public/js/core.js b/public/js/core.js
+index 5d0f3f48..bdc5c03b 100644
+--- a/public/js/core.js
++++ b/public/js/core.js
+@@ -267,11 +267,30 @@ window.OGZ = (window.OGZ && window.OGZ.__coreGuard === 'ogz-core-v2')
+                     const confEl = document.getElementById('confidence');
+ 
+                     if (nameEl) nameEl.textContent = d.pattern.name || 'No pattern';
+-                    if (descEl) descEl.innerHTML = `<p class="pattern-info">${d.pattern.description || 'Analyzing market structure...'}</p>`;
++                    if (descEl) {
++                        const description = document.createElement('p');
++                        description.className = 'pattern-info';
++                        description.textContent = d.pattern.description || 'Analyzing market structure...';
++                        descEl.replaceChildren(description);
++                        if (d.pattern.confidenceMeaning === 'historical_outcome_score') {
++                            const meaning = document.createElement('p');
++                            meaning.className = 'pattern-info';
++                            meaning.textContent = `Historical outcome score: ${(d.pattern.confidence * 100).toFixed(0)}%. This is not a calibrated win probability.`;
++                            descEl.appendChild(meaning);
++                        }
++                        if (d.pattern.directionAuthority === 'none') {
++                            const authority = document.createElement('p');
++                            authority.className = 'pattern-info';
++                            authority.textContent = 'This evidence does not choose buy or sell.';
++                            descEl.appendChild(authority);
++                        }
++                    }
+                     if (patternCore) patternCore.textContent = d.pattern.name || 'None';
+                     if (patternML) patternML.textContent = d.pattern.name || 'None';
+                     if (confEl && d.pattern.confidence != null) {
+                         confEl.textContent = (d.pattern.confidence * 100).toFixed(0) + '%';
++                        confEl.title = d.pattern.confidenceMeaning === 'historical_outcome_score'
++                            ? 'Historical outcome score; not a calibrated win probability' : 'Pattern confidence';
+                     }
+                 }
+ 
+diff --git a/public/js/panels/live-readouts.js b/public/js/panels/live-readouts.js
+index 906201b2..b967a3a9 100644
+--- a/public/js/panels/live-readouts.js
++++ b/public/js/panels/live-readouts.js
+@@ -651,7 +651,10 @@
+ 
+             // Extract pattern name from pattern_analysis event
+             // spec: data.pattern.name
+-            if (data.pattern && data.pattern.name) {
++            if (data.pattern === null) {
++                updateCell('pattern', '--');
++                state.pattern = '--';
++            } else if (data.pattern && data.pattern.name) {
+                 const patternName = String(data.pattern.name).toUpperCase();
+                 updateCell('pattern', patternName);
+                 state.pattern = patternName;
+diff --git a/public/js/panels/pattern-card.js b/public/js/panels/pattern-card.js
+index 6c3a448e..a285a764 100644
+--- a/public/js/panels/pattern-card.js
++++ b/public/js/panels/pattern-card.js
+@@ -19,8 +19,8 @@
+  *
+  * Self-registers as OGZ.PatternCard via OGZ.register().
+  * Mounts into <div id="patternCard"></div>.
+- * Subscribes to WS event `pattern_analysis` (backend emitter UNVERIFIED).
+- * Listens for `OGZ.bus.on('watchlist:select', ...)` to re-render for new ticker.
++ * Subscribes to the runner's scoped `pattern_analysis` event.
++ * Uses Empire's canonical explicit-selection event for the displayed ticker.
+  * Gracefully handles "no events ever arrive" — stays in scanning state indefinitely.
+  *
+  * NO demo mode. NO Math.random. Patterns render only when real `pattern_analysis`
+@@ -518,8 +518,10 @@
+         currentSymbol: 'TSLA',
+         currentPattern: null,              // PatternEvent or null
+         historyByTicker: new Map(),        // symbol → PatternEvent[]
++        currentByTicker: new Map(),        // Latest explicit report, separate from detection history
+         totalHistory: [],                  // All events (capped at MAX_HISTORY_TOTAL)
+         lastBotState: null,                // Latest validated bot_state frame (real frames only)
++        memorySnapshot: null,              // Active-bank statistics, not selected-ticker counts
+     };
+ 
+     // ─── Utilities ──────────────────────────────────────────────────────
+@@ -637,6 +639,8 @@
+             asset: String(event.asset || event.symbol).toUpperCase(),
+             pattern: patternKey,
+             confidence: Math.min(1, Math.max(0, confidence)),
++            confidenceMeaning: pattern.confidenceMeaning ?? null,
++            directionAuthority: pattern.directionAuthority ?? null,
+             bias: event.bias || null,
+             neckline: event.neckline,
+             geometry,
+@@ -645,6 +649,7 @@
+ 
+         // Add to total history (FIFO cap)
+         state.totalHistory.push(normalized);
++        state.currentByTicker.set(normalized.symbol, normalized);
+         if (state.totalHistory.length > MAX_HISTORY_TOTAL) {
+             state.totalHistory.shift();
+         }
+@@ -928,7 +933,7 @@
+ 
+         const lastPat = state.totalHistory.length > 0 ? state.totalHistory[state.totalHistory.length - 1] : null;
+         const lastAttr = lastPat
+-            ? `Last: ${PATTERN_DESCRIPTIONS[lastPat.pattern]?.title || lastPat.pattern} @ ${Math.round(lastPat.confidence * 100)}% (${lastPat.symbol}, ${formatRelativeTime(lastPat.ts)})`
++            ? `Last: ${PATTERN_DESCRIPTIONS[lastPat.pattern]?.title || lastPat.pattern} @ ${Math.round(lastPat.confidence * 100)}% ${lastPat.confidenceMeaning === 'historical_outcome_score' ? 'historical outcome score' : 'confidence'} (${lastPat.symbol}, ${formatRelativeTime(lastPat.ts)})`
+             : '--';
+ 
+         // Honest empty state: when the bot itself reports a non-active posture
+@@ -954,9 +959,25 @@
+                 <div class="pc-scan-label">${scanLabel}</div>
+                 <div class="pc-last-detected">${lastAttr}</div>
+             </div>
++            ${renderMemorySummary()}
+         `;
+     }
+ 
++    function renderMemorySummary() {
++        const snapshot = state.memorySnapshot;
++        if (!snapshot) return '<div class="pc-memory-summary">Pattern memory: awaiting a fresh report.</div>';
++        const stats = snapshot.stats;
++        const value = key => Number.isFinite(stats?.[key]) && stats[key] >= 0
++            ? stats[key].toLocaleString() : 'Unavailable';
++        return `<div class="pc-memory-summary" style="margin-top:10px;font-size:11px;line-height:1.6;">
++            <div>Active bank · all symbols and timeframes</div>
++            <div>Stored patterns: <span data-pattern-stat="total">${value('total')}</span></div>
++            <div>Accepted observations: <span data-pattern-stat="totalObservations">${value('totalObservations')}</span></div>
++            <div>Recorded outcomes: <span data-pattern-stat="totalOutcomes">${value('totalOutcomes')}</span></div>
++            <div style="color:var(--text-muted,#a1a1aa);">Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Snapshot: ${new Date(snapshot.timestamp).toISOString()}.</div>
++        </div>`;
++    }
++
+     function renderDetected() {
+         const root = document.getElementById(ROOT_ID);
+         if (!root || !state.currentPattern) return;
+@@ -964,6 +985,7 @@
+         const p = state.currentPattern;
+         const desc = PATTERN_DESCRIPTIONS[p.pattern] || { title: p.pattern, summary: 'Pattern detected.' };
+         const confPct = Math.round(p.confidence * 100);
++        const historical = p.confidenceMeaning === 'historical_outcome_score';
+         const history = getTickerHistory(state.currentSymbol);
+ 
+         let historyHTML = '';
+@@ -972,9 +994,10 @@
+                 <div class="pc-history-header">Recent on ${state.currentSymbol}</div>
+                 <div class="pc-history-list">
+                     ${history.map(h => {
+-                        const outcome = h.meta?.outcome || 'open';
++                        const outcome = h.meta?.outcome || 'observed';
+                         const pnl = h.meta?.pnl ? (h.meta.pnl >= 0 ? '+' : '') + h.meta.pnl.toFixed(2) : null;
+-                        const outcomeText = outcome === 'open' ? 'OPEN'
++                        const outcomeText = outcome === 'observed' ? 'OBSERVED'
++                            : outcome === 'open' ? 'OPEN'
+                             : outcome === 'win' ? 'W'
+                             : outcome === 'flat' ? 'F'
+                             : 'L';
+@@ -1003,13 +1026,16 @@
+                 <div class="pc-art-container">${svg}</div>
+                 <div class="pc-description">${desc.summary}</div>
+                 <div class="pc-confidence-row">
+-                    <span class="pc-conf-label">Confidence</span>
++                    <span class="pc-conf-label">${historical ? 'Historical outcome score' : 'Confidence'}</span>
+                     <div class="pc-conf-bar">
+                         <div class="pc-conf-fill" style="width: ${confPct}%;"></div>
+                     </div>
+                     <span class="pc-conf-val">${confPct}%</span>
+                 </div>
++                ${historical ? '<div class="pc-evidence-meaning">Historical evidence; not a calibrated win probability.</div>' : ''}
++                ${p.directionAuthority === 'none' ? '<div class="pc-direction-authority">This evidence does not choose buy or sell.</div>' : ''}
+                 ${historyHTML}
++                ${renderMemorySummary()}
+             </div>
+         `;
+     }
+@@ -1035,10 +1061,23 @@
+ 
+     // ─── WS Handler ─────────────────────────────────────────────────────
+     function onPatternAnalysis(data) {
+-        try {
+-            if (!data) return;
+-            recordDetection(data);
+-        } catch (_) { /* swallow */ }
++        if (!data) return;
++        state.memorySnapshot = data.patternMemory && Number.isFinite(data.timestamp)
++            ? { stats: data.patternMemory, timestamp: data.timestamp } : null;
++        if (data.pattern === null && data.symbol) {
++            const symbol = String(data.symbol).toUpperCase();
++            state.currentByTicker.set(symbol, null);
++            if (symbol === state.currentSymbol) state.currentPattern = null;
++        }
++        recordDetection(data);
++        render();
++    }
++
++    function onPatternDisconnect() {
++        state.memorySnapshot = null;
++        state.currentPattern = null;
++        state.currentByTicker.clear();
++        render();
+     }
+ 
+     // Bot posture changed → refresh the scanning state's honest label.
+@@ -1054,14 +1093,12 @@
+     }
+ 
+     // ─── Event Bus Handler ──────────────────────────────────────────────
+-    function onWatchlistSelect(data) {
+-        try {
+-            if (!data || !data.symbol) return;
+-            state.currentSymbol = String(data.symbol).toUpperCase();
+-            const history = getTickerHistory(state.currentSymbol);
+-            state.currentPattern = history.length > 0 ? history[0] : null;
+-            render();
+-        } catch (_) { /* swallow */ }
++    function onSelectedScopeChange(data) {
++        if (!data || data.field !== 'symbol' || !data.value) return;
++        // Empire resolves watchlist labels through the chart's actual options.
++        // A later server acknowledgement is not a new customer selection.
++        if (!['watchlist:select', 'chart-selector', 'chart-selector:init'].includes(data.reason)) return;
++        PatternCard.setSymbol(data.value);
+     }
+ 
+     // ─── Public API ─────────────────────────────────────────────────────
+@@ -1080,12 +1117,16 @@
+                 if (socket && socket.registerHandler) {
+                     socket.registerHandler('pattern_analysis', onPatternAnalysis);
+                     socket.registerHandler('bot_state', onBotState);
++                    socket.registerHandler('bot_disconnected', onPatternDisconnect);
++                    socket.registerHandler('socket_disconnected', onPatternDisconnect);
+                 }
+ 
+-                // Subscribe to watchlist selection event
++                // Subscribe before Empire seeds the chart selection at boot.
+                 if (OGZ && OGZ.bus) {
+-                    OGZ.bus.on('watchlist:select', onWatchlistSelect);
++                    OGZ.bus.on('empire:scope-change', onSelectedScopeChange);
+                 }
++                const selected = document.getElementById('cp-assetSelector')?.value;
++                if (selected) PatternCard.setSymbol(selected);
+             } catch (_) { /* swallow */ }
+         },
+ 
+@@ -1096,8 +1137,7 @@
+         setSymbol(symbol) {
+             try {
+                 state.currentSymbol = String(symbol).toUpperCase();
+-                const history = getTickerHistory(state.currentSymbol);
+-                state.currentPattern = history.length > 0 ? history[0] : null;
++                state.currentPattern = state.currentByTicker.get(state.currentSymbol) || null;
+                 render();
+             } catch (_) { /* swallow */ }
+         },
+@@ -1125,6 +1165,7 @@
+                 if (state.historyByTicker.has(sym)) {
+                     state.historyByTicker.delete(sym);
+                 }
++                state.currentByTicker.delete(sym);
+                 if (state.currentSymbol === sym) {
+                     state.currentPattern = null;
+                     render();
+@@ -1149,20 +1190,24 @@
+                 }
+ 
+                 if (OGZ && OGZ.bus) {
+-                    OGZ.bus.off('watchlist:select', onWatchlistSelect);
++                    OGZ.bus.off('empire:scope-change', onSelectedScopeChange);
+                 }
+ 
+                 const socket = OGZ.get && OGZ.get('Socket');
+                 if (socket && typeof socket.unregisterHandler === 'function') {
+                     socket.unregisterHandler('pattern_analysis', onPatternAnalysis);
+                     socket.unregisterHandler('bot_state', onBotState);
++                    socket.unregisterHandler('bot_disconnected', onPatternDisconnect);
++                    socket.unregisterHandler('socket_disconnected', onPatternDisconnect);
+                 }
+ 
+                 state.mounted = false;
+                 state.currentPattern = null;
+                 state.historyByTicker.clear();
++                state.currentByTicker.clear();
+                 state.totalHistory = [];
+                 state.lastBotState = null;
++                state.memorySnapshot = null;
+             } catch (_) { /* swallow */ }
+         },
+ 
+diff --git a/public/unified-dashboard-v2.html b/public/unified-dashboard-v2.html
+index 545cc9ee..82a051cf 100644
+--- a/public/unified-dashboard-v2.html
++++ b/public/unified-dashboard-v2.html
+@@ -1082,7 +1082,7 @@
+          ======================================================================== -->
+ 
+     <!-- Core Orchestrator: provides OGZ namespace + module registry -->
+-    <script src="/js/core.js?v=20261119-observed-analytics"></script>
++    <script src="/js/core.js?v=20270101-pattern-reporting"></script>
+ 
+     <!-- Data Layer -->
+     <script src="/js/indicators.js?v=20261119-native-samples"></script>
+@@ -1135,7 +1135,7 @@
+     <!-- NEW Modules (v2 shells) -->
+     <script src="/js/panels/watchlist-strip.js?v=1782876600000"></script>
+     <script src="/js/panels/news-ticker.js?v=1780041905373"></script>
+-    <script src="/js/panels/pattern-card.js?v=1782876600000"></script>
++    <script src="/js/panels/pattern-card.js?v=20270101-pattern-reporting-selection"></script>
+     <script src="/js/panels/header-strip.js?v=1782876600000"></script>
+     <script src="/js/panels/trai-brain.js?v=1782876600000"></script>
+     <script src="/js/panels/open-positions.js?v=1780008102308"></script>
+@@ -1144,7 +1144,7 @@
+     <script src="/js/panels/live-report.js?v=1782680000000"></script>
+     <script src="/js/panels/equity-curve.js?v=1782670000000"></script>
+     <script src="/js/panels/system-health.js?v=1778257698025"></script>
+-    <script src="/js/panels/live-readouts.js?v=1782876600000"></script>
++    <script src="/js/panels/live-readouts.js?v=20270101-pattern-reporting"></script>
+     <script src="/js/panels/celebration.js?v=1778309878156"></script>
+ 
+     <!-- Phase 1 celebration / emotional layer (load order matters: CustomAlerts
+diff --git a/public/unified-dashboard.html b/public/unified-dashboard.html
+index 5f8edacd..861a28f6 100644
+--- a/public/unified-dashboard.html
++++ b/public/unified-dashboard.html
+@@ -3353,7 +3353,7 @@
+ 
+     <!-- OGZPrime Modular Dashboard v2.0 -->
+     <!-- Orchestrator first: provides OGZ.register() for all modules -->
+-    <script src="/js/core.js?v=20261119-observed-analytics"></script>
++    <script src="/js/core.js?v=20270101-pattern-reporting"></script>
+ 
+     <!-- Data layer -->
+     <script src="/js/indicators.js?v=20261119-native-samples"></script>
+diff --git a/run-empire-v2.js b/run-empire-v2.js
+index b14befff..35345e9e 100644
+--- a/run-empire-v2.js
++++ b/run-empire-v2.js
+@@ -3479,23 +3479,20 @@ class OGZPrimeV14Bot {
+         // Phase 2 REWRITE: profileManager deleted - profiles now in ConfigLoader
+         const activeProfile = resolvedConfig.config.mode.launchProfile;
+ 
+-        // CHANGE 2.0.12: Include pattern memory stats in dashboard
+-        const rawPatternCount = this.patternChecker?.memory?.patternCount;
+-        const patternMemoryCount = Number.isFinite(Number(rawPatternCount)) ? Number(rawPatternCount) : null;
+-        const rawPatternMemory = this.patternChecker?.memory?.memory;
+-        const patternMemorySize = rawPatternMemory && typeof rawPatternMemory === 'object'
+-          ? Object.keys(rawPatternMemory).length
+-          : null;
+-        const patternGrowthRate = patternMemoryCount !== null && this.candleCount > 0
+-          ? `${(patternMemoryCount / this.candleCount).toFixed(2)} patterns/candle`
+-          : null;
++        // Read the public owner contract, not the retired memory layout.
++        // Bank counters span reloads and scopes; current-process candles cannot
++        // supply a denominator for a bank growth rate.
++        const memoryStats = this.patternChecker.getMemoryStats();
+         const rawIndicatorState = this.readPatternAnalysisIndicatorState(scope);
+         const indicatorSource = indicators && typeof indicators === 'object' ? indicators : null;
+ 
+         const patternItemForDashboard = (pattern) => {
+           const item = {
+             name: pattern.name,
+-            confidence: pattern.confidence
++            confidence: pattern.confidence,
++            confidenceMeaning: pattern.confidenceMeaning,
++            direction: pattern.direction,
++            directionAuthority: pattern.directionAuthority
+           };
+           if (pattern.maturity) {
+             item.maturity = pattern.maturity;
+@@ -3523,12 +3520,15 @@ class OGZPrimeV14Bot {
+           ...scope,
+           pattern: primaryPatternFrame,
+           patternMemory: {
+-            count: patternMemoryCount,
+-            uniquePatterns: patternMemorySize,
+-            growthRate: patternGrowthRate,
+-            status: patternMemoryCount === null
+-              ? 'unavailable'
+-              : (patternMemoryCount > ConfigLoader.get('internals.runner.dashboard.learningActiveCountThreshold') ? 'Learning Active' : 'Building Memory')
++            ...memoryStats,
++            population: 'active_bank_all_scopes',
++            counterMeaning: 'cumulative_accepted_calls',
++            // Preserve the existing wire aliases with their explicit population.
++            count: memoryStats.totalObservations,
++            uniquePatterns: memoryStats.total,
++            growthRate: null,
++            growthRateStatus: 'not_measured',
++            status: 'available'
+           },
+           indicators: {
+             rsi: indicatorSource?.rsi ?? null,
+@@ -3622,6 +3622,8 @@ class OGZPrimeV14Bot {
+       raw: pattern,
+       name: dashboardName,
+       confidence,
++      confidenceMeaning: pattern.confidenceMeaning ?? null,
++      directionAuthority: pattern.directionAuthority ?? null,
+       sampleCount: maturity.sampleCount,
+       maturity: maturity.maturity,
+       asset: pattern.asset || pattern.symbol || asset || null,

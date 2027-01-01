@@ -3479,23 +3479,20 @@ class OGZPrimeV14Bot {
         // Phase 2 REWRITE: profileManager deleted - profiles now in ConfigLoader
         const activeProfile = resolvedConfig.config.mode.launchProfile;
 
-        // CHANGE 2.0.12: Include pattern memory stats in dashboard
-        const rawPatternCount = this.patternChecker?.memory?.patternCount;
-        const patternMemoryCount = Number.isFinite(Number(rawPatternCount)) ? Number(rawPatternCount) : null;
-        const rawPatternMemory = this.patternChecker?.memory?.memory;
-        const patternMemorySize = rawPatternMemory && typeof rawPatternMemory === 'object'
-          ? Object.keys(rawPatternMemory).length
-          : null;
-        const patternGrowthRate = patternMemoryCount !== null && this.candleCount > 0
-          ? `${(patternMemoryCount / this.candleCount).toFixed(2)} patterns/candle`
-          : null;
+        // Read the public owner contract, not the retired memory layout.
+        // Bank counters span reloads and scopes; current-process candles cannot
+        // supply a denominator for a bank growth rate.
+        const memoryStats = this.patternChecker.getMemoryStats();
         const rawIndicatorState = this.readPatternAnalysisIndicatorState(scope);
         const indicatorSource = indicators && typeof indicators === 'object' ? indicators : null;
 
         const patternItemForDashboard = (pattern) => {
           const item = {
             name: pattern.name,
-            confidence: pattern.confidence
+            confidence: pattern.confidence,
+            confidenceMeaning: pattern.confidenceMeaning,
+            direction: pattern.direction,
+            directionAuthority: pattern.directionAuthority
           };
           if (pattern.maturity) {
             item.maturity = pattern.maturity;
@@ -3523,12 +3520,15 @@ class OGZPrimeV14Bot {
           ...scope,
           pattern: primaryPatternFrame,
           patternMemory: {
-            count: patternMemoryCount,
-            uniquePatterns: patternMemorySize,
-            growthRate: patternGrowthRate,
-            status: patternMemoryCount === null
-              ? 'unavailable'
-              : (patternMemoryCount > ConfigLoader.get('internals.runner.dashboard.learningActiveCountThreshold') ? 'Learning Active' : 'Building Memory')
+            ...memoryStats,
+            population: 'active_bank_all_scopes',
+            counterMeaning: 'cumulative_accepted_calls',
+            // Preserve the existing wire aliases with their explicit population.
+            count: memoryStats.totalObservations,
+            uniquePatterns: memoryStats.total,
+            growthRate: null,
+            growthRateStatus: 'not_measured',
+            status: 'available'
           },
           indicators: {
             rsi: indicatorSource?.rsi ?? null,
@@ -3622,6 +3622,8 @@ class OGZPrimeV14Bot {
       raw: pattern,
       name: dashboardName,
       confidence,
+      confidenceMeaning: pattern.confidenceMeaning ?? null,
+      directionAuthority: pattern.directionAuthority ?? null,
       sampleCount: maturity.sampleCount,
       maturity: maturity.maturity,
       asset: pattern.asset || pattern.symbol || asset || null,

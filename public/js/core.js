@@ -267,11 +267,30 @@ window.OGZ = (window.OGZ && window.OGZ.__coreGuard === 'ogz-core-v2')
                     const confEl = document.getElementById('confidence');
 
                     if (nameEl) nameEl.textContent = d.pattern.name || 'No pattern';
-                    if (descEl) descEl.innerHTML = `<p class="pattern-info">${d.pattern.description || 'Analyzing market structure...'}</p>`;
+                    if (descEl) {
+                        const description = document.createElement('p');
+                        description.className = 'pattern-info';
+                        description.textContent = d.pattern.description || 'Analyzing market structure...';
+                        descEl.replaceChildren(description);
+                        if (d.pattern.confidenceMeaning === 'historical_outcome_score') {
+                            const meaning = document.createElement('p');
+                            meaning.className = 'pattern-info';
+                            meaning.textContent = `Historical outcome score: ${(d.pattern.confidence * 100).toFixed(0)}%. This is not a calibrated win probability.`;
+                            descEl.appendChild(meaning);
+                        }
+                        if (d.pattern.directionAuthority === 'none') {
+                            const authority = document.createElement('p');
+                            authority.className = 'pattern-info';
+                            authority.textContent = 'This evidence does not choose buy or sell.';
+                            descEl.appendChild(authority);
+                        }
+                    }
                     if (patternCore) patternCore.textContent = d.pattern.name || 'None';
                     if (patternML) patternML.textContent = d.pattern.name || 'None';
                     if (confEl && d.pattern.confidence != null) {
                         confEl.textContent = (d.pattern.confidence * 100).toFixed(0) + '%';
+                        confEl.title = d.pattern.confidenceMeaning === 'historical_outcome_score'
+                            ? 'Historical outcome score; not a calibrated win probability' : 'Pattern confidence';
                     }
                 }
 

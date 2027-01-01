@@ -19,8 +19,8 @@
  *
  * Self-registers as OGZ.PatternCard via OGZ.register().
  * Mounts into <div id="patternCard"></div>.
- * Subscribes to WS event `pattern_analysis` (backend emitter UNVERIFIED).
- * Listens for `OGZ.bus.on('watchlist:select', ...)` to re-render for new ticker.
+ * Subscribes to the runner's scoped `pattern_analysis` event.
+ * Uses Empire's canonical explicit-selection event for the displayed ticker.
  * Gracefully handles "no events ever arrive" — stays in scanning state indefinitely.
  *
  * NO demo mode. NO Math.random. Patterns render only when real `pattern_analysis`
@@ -518,8 +518,10 @@
         currentSymbol: 'TSLA',
         currentPattern: null,              // PatternEvent or null
         historyByTicker: new Map(),        // symbol → PatternEvent[]
+        currentByTicker: new Map(),        // Latest explicit report, separate from detection history
         totalHistory: [],                  // All events (capped at MAX_HISTORY_TOTAL)
         lastBotState: null,                // Latest validated bot_state frame (real frames only)
+        memorySnapshot: null,              // Active-bank statistics, not selected-ticker counts
     };
 
     // ─── Utilities ──────────────────────────────────────────────────────
@@ -637,6 +639,8 @@
             asset: String(event.asset || event.symbol).toUpperCase(),
             pattern: patternKey,
             confidence: Math.min(1, Math.max(0, confidence)),
+            confidenceMeaning: pattern.confidenceMeaning ?? null,
+            directionAuthority: pattern.directionAuthority ?? null,
             bias: event.bias || null,
             neckline: event.neckline,
             geometry,
@@ -645,6 +649,7 @@
 
         // Add to total history (FIFO cap)
         state.totalHistory.push(normalized);
+        state.currentByTicker.set(normalized.symbol, normalized);
         if (state.totalHistory.length > MAX_HISTORY_TOTAL) {
             state.totalHistory.shift();
         }
@@ -928,7 +933,7 @@
 
         const lastPat = state.totalHistory.length > 0 ? state.totalHistory[state.totalHistory.length - 1] : null;
         const lastAttr = lastPat
-            ? `Last: ${PATTERN_DESCRIPTIONS[lastPat.pattern]?.title || lastPat.pattern} @ ${Math.round(lastPat.confidence * 100)}% (${lastPat.symbol}, ${formatRelativeTime(lastPat.ts)})`
+            ? `Last: ${PATTERN_DESCRIPTIONS[lastPat.pattern]?.title || lastPat.pattern} @ ${Math.round(lastPat.confidence * 100)}% ${lastPat.confidenceMeaning === 'historical_outcome_score' ? 'historical outcome score' : 'confidence'} (${lastPat.symbol}, ${formatRelativeTime(lastPat.ts)})`
             : '--';
 
         // Honest empty state: when the bot itself reports a non-active posture
@@ -954,7 +959,23 @@
                 <div class="pc-scan-label">${scanLabel}</div>
                 <div class="pc-last-detected">${lastAttr}</div>
             </div>
+            ${renderMemorySummary()}
         `;
+    }
+
+    function renderMemorySummary() {
+        const snapshot = state.memorySnapshot;
+        if (!snapshot) return '<div class="pc-memory-summary">Pattern memory: awaiting a fresh report.</div>';
+        const stats = snapshot.stats;
+        const value = key => Number.isFinite(stats?.[key]) && stats[key] >= 0
+            ? stats[key].toLocaleString() : 'Unavailable';
+        return `<div class="pc-memory-summary" style="margin-top:10px;font-size:11px;line-height:1.6;">
+            <div>Active bank · all symbols and timeframes</div>
+            <div>Stored patterns: <span data-pattern-stat="total">${value('total')}</span></div>
+            <div>Accepted observations: <span data-pattern-stat="totalObservations">${value('totalObservations')}</span></div>
+            <div>Recorded outcomes: <span data-pattern-stat="totalOutcomes">${value('totalOutcomes')}</span></div>
+            <div style="color:var(--text-muted,#a1a1aa);">Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Snapshot: ${new Date(snapshot.timestamp).toISOString()}.</div>
+        </div>`;
     }
 
     function renderDetected() {
@@ -964,6 +985,7 @@
         const p = state.currentPattern;
         const desc = PATTERN_DESCRIPTIONS[p.pattern] || { title: p.pattern, summary: 'Pattern detected.' };
         const confPct = Math.round(p.confidence * 100);
+        const historical = p.confidenceMeaning === 'historical_outcome_score';
         const history = getTickerHistory(state.currentSymbol);
 
         let historyHTML = '';
@@ -972,9 +994,10 @@
                 <div class="pc-history-header">Recent on ${state.currentSymbol}</div>
                 <div class="pc-history-list">
                     ${history.map(h => {
-                        const outcome = h.meta?.outcome || 'open';
+                        const outcome = h.meta?.outcome || 'observed';
                         const pnl = h.meta?.pnl ? (h.meta.pnl >= 0 ? '+' : '') + h.meta.pnl.toFixed(2) : null;
-                        const outcomeText = outcome === 'open' ? 'OPEN'
+                        const outcomeText = outcome === 'observed' ? 'OBSERVED'
+                            : outcome === 'open' ? 'OPEN'
                             : outcome === 'win' ? 'W'
                             : outcome === 'flat' ? 'F'
                             : 'L';
@@ -1003,13 +1026,16 @@
                 <div class="pc-art-container">${svg}</div>
                 <div class="pc-description">${desc.summary}</div>
                 <div class="pc-confidence-row">
-                    <span class="pc-conf-label">Confidence</span>
+                    <span class="pc-conf-label">${historical ? 'Historical outcome score' : 'Confidence'}</span>
                     <div class="pc-conf-bar">
                         <div class="pc-conf-fill" style="width: ${confPct}%;"></div>
                     </div>
                     <span class="pc-conf-val">${confPct}%</span>
                 </div>
+                ${historical ? '<div class="pc-evidence-meaning">Historical evidence; not a calibrated win probability.</div>' : ''}
+                ${p.directionAuthority === 'none' ? '<div class="pc-direction-authority">This evidence does not choose buy or sell.</div>' : ''}
                 ${historyHTML}
+                ${renderMemorySummary()}
             </div>
         `;
     }
@@ -1035,10 +1061,23 @@
 
     // ─── WS Handler ─────────────────────────────────────────────────────
     function onPatternAnalysis(data) {
-        try {
-            if (!data) return;
-            recordDetection(data);
-        } catch (_) { /* swallow */ }
+        if (!data) return;
+        state.memorySnapshot = data.patternMemory && Number.isFinite(data.timestamp)
+            ? { stats: data.patternMemory, timestamp: data.timestamp } : null;
+        if (data.pattern === null && data.symbol) {
+            const symbol = String(data.symbol).toUpperCase();
+            state.currentByTicker.set(symbol, null);
+            if (symbol === state.currentSymbol) state.currentPattern = null;
+        }
+        recordDetection(data);
+        render();
+    }
+
+    function onPatternDisconnect() {
+        state.memorySnapshot = null;
+        state.currentPattern = null;
+        state.currentByTicker.clear();
+        render();
     }
 
     // Bot posture changed → refresh the scanning state's honest label.
@@ -1054,14 +1093,12 @@
     }
 
     // ─── Event Bus Handler ──────────────────────────────────────────────
-    function onWatchlistSelect(data) {
-        try {
-            if (!data || !data.symbol) return;
-            state.currentSymbol = String(data.symbol).toUpperCase();
-            const history = getTickerHistory(state.currentSymbol);
-            state.currentPattern = history.length > 0 ? history[0] : null;
-            render();
-        } catch (_) { /* swallow */ }
+    function onSelectedScopeChange(data) {
+        if (!data || data.field !== 'symbol' || !data.value) return;
+        // Empire resolves watchlist labels through the chart's actual options.
+        // A later server acknowledgement is not a new customer selection.
+        if (!['watchlist:select', 'chart-selector', 'chart-selector:init'].includes(data.reason)) return;
+        PatternCard.setSymbol(data.value);
     }
 
     // ─── Public API ─────────────────────────────────────────────────────
@@ -1080,12 +1117,16 @@
                 if (socket && socket.registerHandler) {
                     socket.registerHandler('pattern_analysis', onPatternAnalysis);
                     socket.registerHandler('bot_state', onBotState);
+                    socket.registerHandler('bot_disconnected', onPatternDisconnect);
+                    socket.registerHandler('socket_disconnected', onPatternDisconnect);
                 }
 
-                // Subscribe to watchlist selection event
+                // Subscribe before Empire seeds the chart selection at boot.
                 if (OGZ && OGZ.bus) {
-                    OGZ.bus.on('watchlist:select', onWatchlistSelect);
+                    OGZ.bus.on('empire:scope-change', onSelectedScopeChange);
                 }
+                const selected = document.getElementById('cp-assetSelector')?.value;
+                if (selected) PatternCard.setSymbol(selected);
             } catch (_) { /* swallow */ }
         },
 
@@ -1096,8 +1137,7 @@
         setSymbol(symbol) {
             try {
                 state.currentSymbol = String(symbol).toUpperCase();
-                const history = getTickerHistory(state.currentSymbol);
-                state.currentPattern = history.length > 0 ? history[0] : null;
+                state.currentPattern = state.currentByTicker.get(state.currentSymbol) || null;
                 render();
             } catch (_) { /* swallow */ }
         },
@@ -1125,6 +1165,7 @@
                 if (state.historyByTicker.has(sym)) {
                     state.historyByTicker.delete(sym);
                 }
+                state.currentByTicker.delete(sym);
                 if (state.currentSymbol === sym) {
                     state.currentPattern = null;
                     render();
@@ -1149,20 +1190,24 @@
                 }
 
                 if (OGZ && OGZ.bus) {
-                    OGZ.bus.off('watchlist:select', onWatchlistSelect);
+                    OGZ.bus.off('empire:scope-change', onSelectedScopeChange);
                 }
 
                 const socket = OGZ.get && OGZ.get('Socket');
                 if (socket && typeof socket.unregisterHandler === 'function') {
                     socket.unregisterHandler('pattern_analysis', onPatternAnalysis);
                     socket.unregisterHandler('bot_state', onBotState);
+                    socket.unregisterHandler('bot_disconnected', onPatternDisconnect);
+                    socket.unregisterHandler('socket_disconnected', onPatternDisconnect);
                 }
 
                 state.mounted = false;
                 state.currentPattern = null;
                 state.historyByTicker.clear();
+                state.currentByTicker.clear();
                 state.totalHistory = [];
                 state.lastBotState = null;
+                state.memorySnapshot = null;
             } catch (_) { /* swallow */ }
         },
 

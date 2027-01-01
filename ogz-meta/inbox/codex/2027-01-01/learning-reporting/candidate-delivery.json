@@ -1,0 +1,12 @@
+{
+  "base": "9c1d08abf9271cea93e1f4c6dd83ef2a85b2cf5a",
+  "files": {
+    "core/BacktestRunner.js": "00db8483ef5e740cefd7cacbb6cec4cd7570308c1bbc840c064d6db65ed52e7b",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "public/js/panels/pattern-card.js": "e2102238a37ea2fe558211b180a4195dcaec40cb5c348677d0b59962342a07b7",
+    "public/unified-dashboard-v2.html": "1982df21c7399e4141cc319b9661bb4fee9a856f2d033b11659991000168d912",
+    "public/unified-dashboard.html": "4f1d05294d6fa6709cd435846939999a55ca777eb07191caced239bde748bfd8",
+    "run-empire-v2.js": "5754de4dc25ad2944200146fdb0f39db78d6663c9e9d509176e6e35ea4b81fa2"
+  }
+}

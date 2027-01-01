@@ -631,20 +631,16 @@ class BacktestRunner {
         console.error('Position result reconciliation incomplete:', JSON.stringify({ errors: positionResults.errors, pending: positionResults.pending }));
       }
 
-      // Pattern Learning Summary - Visual proof patterns are being recorded
+      // Report the same public memory statistics as the live dashboard.
+      // These bank counters are not the completed-trade W/L population above.
       if (this.ctx.patternChecker?.getMemoryStats) {
         const patternStats = this.ctx.patternChecker.getMemoryStats();
-        const wins = patternStats.totalWins || 0;
-        const losses = patternStats.totalLosses || 0;
-        const totalTrades = wins + losses;
-        const winRate = totalTrades > 0 ? ((wins / totalTrades) * 100).toFixed(1) : '0.0';
-        console.log(`\n   🧠 PATTERN LEARNING SUMMARY:`);
-        console.log(`      📊 Patterns Recorded: ${patternStats.tradeResults || 0}`);
-        console.log(`      ✅ Wins: ${wins}`);
-        console.log(`      ❌ Losses: ${losses}`);
-        console.log(`      📈 Win Rate: ${winRate}%`);
-        console.log(`      🎯 Promoted Patterns: ${patternStats.promoted || 0}`);
-        console.log(`      🔬 Candidates: ${patternStats.candidates || 0}`);
+        console.log('\n   PATTERN MEMORY SUMMARY (active bank, all scopes):');
+        console.log(`      Stored Patterns: ${patternStats.total}`);
+        console.log(`      Cumulative Accepted Observations: ${patternStats.totalObservations}`);
+        console.log(`      Cumulative Recorded Outcomes: ${patternStats.totalOutcomes}`);
+        console.log(`      Promoted Patterns: ${patternStats.promoted}`);
+        console.log(`      Records Accepted By This Checker: ${patternStats.tradeResults}`);
       }
 
       // Generate backtest report

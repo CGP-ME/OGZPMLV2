@@ -651,7 +651,10 @@
 
             // Extract pattern name from pattern_analysis event
             // spec: data.pattern.name
-            if (data.pattern && data.pattern.name) {
+            if (data.pattern === null) {
+                updateCell('pattern', '--');
+                state.pattern = '--';
+            } else if (data.pattern && data.pattern.name) {
                 const patternName = String(data.pattern.name).toUpperCase();
                 updateCell('pattern', patternName);
                 state.pattern = patternName;
