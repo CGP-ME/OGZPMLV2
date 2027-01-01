@@ -123,6 +123,10 @@ class LiquiditySweepDetector {
   }
 
   reset() {
+    this._lastObservedCandleTime = null;
+    this._sessionCandles = new Map();
+    this._sessionStatsAtStart = null;
+    this._entryConsumed = false;
     this.state = {
       phase: 'waiting_for_open',
       noEntryReason: `Waiting for configured session open ${this.config.sessionOpenHour}:${String(this.config.sessionOpenMinute).padStart(2, '0')} UTC`,
@@ -217,9 +221,13 @@ class LiquiditySweepDetector {
     this._computeDailyATR();
   }
 
-  feedCandle(candle) { return this._feedCandle(candle, true); }
+  feedCandle(candle, priceHistory = [], dailyCandles, minimumHistory = 1) {
+    return this._feedCandle(candle, true, priceHistory, dailyCandles, minimumHistory);
+  }
 
-  observe(candle) { this._feedCandle(candle, false); }
+  observe(candle, priceHistory = [], dailyCandles, minimumHistory = 1) {
+    this._feedCandle(candle, false, priceHistory, dailyCandles, minimumHistory);
+  }
 
   _refreshConfig() {
     if (!this.configProvider) return;
@@ -234,16 +242,48 @@ class LiquiditySweepDetector {
     }
   }
 
-  _feedCandle(candle, emitEntries) {
+  _feedCandle(candle, emitEntries, priceHistory = [], dailyCandles, minimumHistory = 1) {
     // Session and signal state use entry candles; ATR and prior levels use
     // only the completed native daily history supplied by the decision producer.
     this._refreshConfig();
     if (!candle || c(candle) == null) return this._emptySignal('Entry candle close is unavailable');
-    this._detectInterval(candle);
-
     const ts = t(candle);
     const date = new Date(ts);
     const dayStr = date.toISOString().split('T')[0];
+    let observationHistory = priceHistory.slice(minimumHistory - 1);
+    const restoredSessionBar = this._currentDay === dayStr
+      && !this.state.signal && !this._entryConsumed
+      && observationHistory.some(prior => t(prior) < ts
+        && t(prior) <= this._lastObservedCandleTime
+        && new Date(t(prior)).toISOString().split('T')[0] === dayStr
+        && !this._sessionCandles.has(t(prior)));
+    if (restoredSessionBar) {
+      // REST may fill an opening/session bar after later bars were observed.
+      // Rebuild observation state from this session only; executed entries
+      // and pending signals remain owned by their existing consume lifecycle.
+      const sessionCandles = new Map(this._sessionCandles);
+      for (const prior of observationHistory) {
+        if (t(prior) < ts && new Date(t(prior)).toISOString().split('T')[0] === dayStr) {
+          sessionCandles.set(t(prior), prior);
+        }
+      }
+      for (const key of ['totalSessionsAnalyzed', 'manipCandlesDetected', 'manipCandlesValidated', 'hammersDetected', 'engulfingsDetected']) {
+        this.stats[key] = this._sessionStatsAtStart[key];
+      }
+      this._newSession(this.state.sessionDate);
+      observationHistory = [...sessionCandles.values()].sort((left, right) => t(left) - t(right));
+    }
+    // Resume the same observation-only session path that eligible earlier
+    // decisions would have taken. Daily levels must be available at that bar.
+    for (const prior of observationHistory) {
+      const priorTime = t(prior);
+      if (priorTime >= t(candle) || (this._lastObservedCandleTime != null && priorTime <= this._lastObservedCandleTime)) continue;
+      if (dailyCandles) this.updateDailyHistory(dailyCandles.filter(row => row.etime <= prior.etime));
+      this._feedCandle(prior, false);
+    }
+    if (dailyCandles) this.updateDailyHistory(dailyCandles.filter(row => row.etime <= candle.etime));
+    this._detectInterval(candle);
+
     const utcHour = date.getUTCHours();
     const utcMinute = date.getUTCMinutes();
 
@@ -251,6 +291,9 @@ class LiquiditySweepDetector {
       this._newSession(dayStr);
     }
     this._currentDay = dayStr;
+    this._lastObservedCandleTime = ts;
+    this._sessionCandles.set(ts, candle);
+    if (!this._sessionStatsAtStart) this._sessionStatsAtStart = { ...this.stats };
 
     const isSessionOpen = (utcHour === this.config.sessionOpenHour && utcMinute === this.config.sessionOpenMinute);
     if (isSessionOpen && this.state.phase === 'waiting_for_open') {
@@ -300,6 +343,10 @@ class LiquiditySweepDetector {
   }
 
   _newSession(dayStr) {
+    this._lastObservedCandleTime = null;
+    this._sessionCandles.clear();
+    this._sessionStatsAtStart = { ...this.stats };
+    this._entryConsumed = false;
     this.state.phase = 'waiting_for_open';
     this.state.noEntryReason = `Waiting for configured session open ${this.config.sessionOpenHour}:${String(this.config.sessionOpenMinute).padStart(2, '0')} UTC`;
     this.state.sessionDate = dayStr;
@@ -550,6 +597,7 @@ class LiquiditySweepDetector {
   }
 
   consumeSignal() {
+    this._entryConsumed = true;
     this.state.signal = null;
     this.state.phase = 'done';
     this.state.noEntryReason = 'Liquidity sweep signal already consumed for this session';

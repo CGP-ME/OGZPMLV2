@@ -6,8 +6,8 @@ The [sixteen-registration census](strategies/REPORT.md) maps each real consumer.
 
 | Existing owner | Demonstrated consequence | Repair disposition |
 | --- | --- | --- |
-| OGZTPO | 250 supplied bars become one observation and remain unready | Corrected startup and delayed REST recovery; clean independent executable review of tree `124e41d9`. Atomic delivery being recorded; actual paper/browser activation pending. [Owner evidence](tpo/README.md), [review](review-tpo/REVIEW.json). |
-| LiquiditySweep | Opening/reversal setup omitted; current eligible sell missed | Authorized owner correction in progress. |
+| OGZTPO | 250 supplied bars become one observation and remain unready | Corrected startup and delayed REST recovery; clean independent executable review of tree `124e41d9`. Delivered/pushed `6d183004`; actual paper/browser activation pending. [Owner evidence](tpo/README.md), [review](review-tpo/REVIEW.json). |
+| LiquiditySweep | Opening/reversal setup omitted; current eligible sell missed | Startup and delayed REST restoration corrected. Clean independent review tree `6b2b0bff`; separate source delivery recorded in changelog. Activation pending. |
 | OpeningRangeBreakout | Native opening range exists but FVG scan has one of three observations | Authorized owner correction in progress. |
 | SmartMoneySweep | Prior first-break direction omitted; current selected direction differs | Authorized owner correction in progress. |
 | BreakRetest | Prior break/battle setup omitted; current long/short confirmation missed | Authorized owner correction in progress. |

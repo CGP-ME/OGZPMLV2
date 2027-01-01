@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-01T13:05:51.749938+00:00",
+  "question": "How does LiquiditySweep's consumption of supplied native history fail or cost money in production?",
+  "scope": [
+    "modules/LiquiditySweepDetector.js",
+    "core/StrategyOrchestrator.js:LiquiditySweep registration and daily input"
+  ],
+  "independence": "Reviewer previously performed same-family census; no author implementation reports/results consulted. Candidate and base source inspected independently.",
+  "sourcePolicy": "All launcher-eligible JavaScript/JSON/TypeScript sources pinned and checked before trading imports; only differing bytes overlaid inside disposable isolated snapshot. No host production writes.",
+  "refs": {
+    "candidate": {
+      "ref": "6c945f4689683f9e59a1a35832fc5803c01eb06e",
+      "inventoryCount": 679,
+      "inventoryDigest": "95d5ebd3cfae93dd9b55212b127357fe40d95d2b6bdf09a4c2a6c05de7ad52fb",
+      "overlayPaths": [
+        "core/OgzTpoIntegration.js",
+        "core/PipelineSnapshot.js",
+        "core/StrategyOrchestrator.js",
+        "core/TradingLoop.js",
+        "core/indicators/TwoPoleOscillator.js",
+        "modules/BreakAndRetest.js",
+        "modules/EMASMACrossoverSignal.js",
+        "modules/MADynamicSR.js",
+        "modules/NoWickImbalance.js",
+        "modules/OpeningRangeBreakout.js",
+        "run-empire-v2.js",
+        "test/trading-loop-trace-spine.test.js"
+      ],
+      "fixtureSha256": "fbe420a880394304700e60320fee707a8c4a74f830c29fab9ff3956ad63c0225",
+      "reviewedSources": {
+        "modules/LiquiditySweepDetector.js": "efb77d0e666cbb26af86264f06ea15f96142656863313540e9097cc160cd17d8",
+        "core/StrategyOrchestrator.js": "72606eef1bad2e4a01b49de7abbe451bccc5cf564efd7bfd695bd0ffddec88d9",
+        "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86"
+      }
+    },
+    "base": {
+      "ref": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+      "inventoryCount": 679,
+      "inventoryDigest": "37886ae0a75868f4dcc0eeb2671d8d7ec189610fc13d00d8e861f040aeff0dc6",
+      "overlayPaths": [
+        "core/OgzTpoIntegration.js",
+        "core/PipelineSnapshot.js",
+        "core/StrategyOrchestrator.js",
+        "core/TradingLoop.js",
+        "core/indicators/TwoPoleOscillator.js",
+        "modules/BreakAndRetest.js",
+        "modules/EMASMACrossoverSignal.js",
+        "modules/LiquiditySweepDetector.js",
+        "modules/MADynamicSR.js",
+        "modules/NoWickImbalance.js",
+        "modules/OpeningRangeBreakout.js",
+        "run-empire-v2.js",
+        "test/trading-loop-trace-spine.test.js"
+      ],
+      "fixtureSha256": "e73560c427f237bbd5e2934b72d88e078ad0db7ecab6c441f75ee276b63ebc02",
+      "reviewedSources": {
+        "modules/LiquiditySweepDetector.js": "ba2225b37a1c05140f6503d9a545528fb946535e5f60a278ef3f185a3d3f1d30",
+        "core/StrategyOrchestrator.js": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+        "modules/MultiTimeframeAdapter.js": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+        "foundation/ConfigLoader.js": "5cc02f58b4e4d7491302d4083a672efee4c79e208e6e466775fea8edfc8fe054",
+        "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86"
+      }
+    }
+  }
+}

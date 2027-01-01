@@ -1,0 +1,20 @@
+{
+  "baseHead": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "owner": "modules/LiquiditySweepDetector.js",
+  "sourceSha256": "efb77d0e666cbb26af86264f06ea15f96142656863313540e9097cc160cd17d8",
+  "loadedOrchestratorSha256": "ae2f58f9a5952787184794b3b716d07cc036f242ec2d25c9b27d2ecde3bcc032",
+  "baselineSourceSha256": "ba2225b37a1c05140f6503d9a545528fb946535e5f60a278ef3f185a3d3f1d30",
+  "fixtureSha256": "5fa9eb45d77a64d5c398b034448b868f3610425bab1eabf4d039848237b470ef",
+  "checks": {
+    "noHistoricalCandidate": true,
+    "noHistoricalGeneratedSignal": true,
+    "dailyCutoff": true,
+    "preservedDirectCallSignal": true,
+    "coldExactSequentialDto": true,
+    "gapExactSequentialDto": true,
+    "currentDisabledThenEnabledExactSequentialDto": true,
+    "registeredWarmupBoundary": true,
+    "sameBarAfterConsumptionDoesNotReplay": true,
+    "nextBarExactSequentialDto": true
+  }
+}

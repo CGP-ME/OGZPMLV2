@@ -1,0 +1,170 @@
+{
+  "date": "2027-01-01T13:12:48.925801+00:00",
+  "question": "How does LiquiditySweep's consumption of supplied native history fail or cost money in production?",
+  "candidateTree": "6c945f4689683f9e59a1a35832fc5803c01eb06e",
+  "base": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "verdict": "not_clean_remaining_reachable_history_consumption_defect",
+  "independence": "Separate review of another writer; prior family census exposure disclosed. No author reports/results used.",
+  "sourceInventoryVerified": 679,
+  "loadedProductionSources": 42,
+  "normal": {
+    "candidate-preloaded": {
+      "pairedCases": 5,
+      "currentStageComparisons": 20,
+      "exactOutputsAndState": true
+    },
+    "candidate-observed": {
+      "pairedCases": 5,
+      "currentStageComparisons": 20,
+      "exactOutputsAndState": true
+    }
+  },
+  "finding": {
+    "id": "LS-HISTORY-INTERIOR-01",
+    "classification": "Remaining same-family defect, not claimed as a new regression or measured PnL loss.",
+    "source": "modules/LiquiditySweepDetector.js:249-256",
+    "trigger": "REST inserts native opening-range/exit candles after a later decision advanced the observation cursor.",
+    "consequence": "Current still-valid configured reversal vote is omitted despite complete history now supplied; both buy and sell contrasts reproduce.",
+    "evidence": [
+      {
+        "case": "delayed_opening_short",
+        "inputHash": "8e3fac3780b115cb04791b43fdaefc91d3a21145a8eac024f40437cff9451048",
+        "dailyHash": "7b3fa2ea44f39124ab294f3450ceb4cc6a7b7e0004c726abb27e10b7d9fb35c1",
+        "currentCandleStart": 1798471800000,
+        "missingPriorTimes": [
+          1798468200000,
+          1798469100000
+        ],
+        "delayedCurrent": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "Waiting for configured session open 14:30 UTC"
+          }
+        },
+        "originalObservationCurrent": {
+          "direction": "sell",
+          "confidence": 0.75,
+          "reason": "Liquidity Sweep sell (institutional)",
+          "signalData": {
+            "module": "LiquiditySweep",
+            "hasSignal": true,
+            "direction": "sell",
+            "confidence": 0.75,
+            "pattern": "inverted_hammer",
+            "entry": null,
+            "entryType": "next_candle_open",
+            "entryTiming": {
+              "type": "next_candle_open",
+              "signalCandleStartMs": 1798471800000,
+              "notBeforeMs": 1798472700000,
+              "expiresAtMs": 1798473600000
+            },
+            "stopLoss": 109.05449999999999,
+            "takeProfit": 102,
+            "overrideLevels": null,
+            "box": {
+              "high": 106,
+              "low": 102,
+              "range": 4,
+              "atrPct": "40.0"
+            },
+            "validations": {
+              "passesATR": true,
+              "sweepsHighs": true,
+              "sweepsLows": false,
+              "closesInsideRange": true
+            },
+            "exitSide": "above",
+            "barsSinceOpen": 4,
+            "timestamp": 1798653600000,
+            "candleIntervalMin": 15
+          },
+          "entryTiming": {
+            "type": "next_candle_open",
+            "signalCandleStartMs": 1798471800000,
+            "notBeforeMs": 1798472700000,
+            "expiresAtMs": 1798473600000
+          },
+          "overrideLevels": null
+        },
+        "candidateFreshEqualsOriginalObservation": true,
+        "priorCandidates": 0,
+        "currentBarsAfterOpen": 4,
+        "configuredWindowBars": 6
+      },
+      {
+        "case": "delayed_opening_long",
+        "inputHash": "35617d847fee797346291a418def5b56b1a3aa1d2a106b8b50be80e608c56f0b",
+        "dailyHash": "c85db4d1707cf49fb640cd76e28161c5e3c1af2e6aa7af9ba132a57e1cc498d3",
+        "currentCandleStart": 1798471800000,
+        "missingPriorTimes": [
+          1798468200000,
+          1798469100000
+        ],
+        "delayedCurrent": {
+          "evaluation": {
+            "status": "no_signal",
+            "reason": "Waiting for configured session open 14:30 UTC"
+          }
+        },
+        "originalObservationCurrent": {
+          "direction": "buy",
+          "confidence": 0.75,
+          "reason": "Liquidity Sweep buy (institutional)",
+          "signalData": {
+            "module": "LiquiditySweep",
+            "hasSignal": true,
+            "direction": "buy",
+            "confidence": 0.75,
+            "pattern": "hammer",
+            "entry": null,
+            "entryType": "next_candle_open",
+            "entryTiming": {
+              "type": "next_candle_open",
+              "signalCandleStartMs": 1798471800000,
+              "notBeforeMs": 1798472700000,
+              "expiresAtMs": 1798473600000
+            },
+            "stopLoss": 90.95450000000001,
+            "takeProfit": 98,
+            "overrideLevels": null,
+            "box": {
+              "high": 98,
+              "low": 94,
+              "range": 4,
+              "atrPct": "40.0"
+            },
+            "validations": {
+              "passesATR": true,
+              "sweepsHighs": false,
+              "sweepsLows": true,
+              "closesInsideRange": true
+            },
+            "exitSide": "below",
+            "barsSinceOpen": 4,
+            "timestamp": 1798653600000,
+            "candleIntervalMin": 15
+          },
+          "entryTiming": {
+            "type": "next_candle_open",
+            "signalCandleStartMs": 1798471800000,
+            "notBeforeMs": 1798472700000,
+            "expiresAtMs": 1798473600000
+          },
+          "overrideLevels": null
+        },
+        "candidateFreshEqualsOriginalObservation": true,
+        "priorCandidates": 0,
+        "currentBarsAfterOpen": 4,
+        "configuredWindowBars": 6
+      }
+    ],
+    "admissionQualification": "admission-source-qualification.json",
+    "proofBoundary": "Native admission shape independently executed in linked TPO review; this review executes the exact pinned Liquidity registration and MTF input path on that shape. It does not claim another complete native callback run or live runtime."
+  },
+  "limits": [
+    "Synthetic isolated behavior only; no broker order/fill/customer-visible/PnL proof.",
+    "A correction must preserve historical observation-only semantics and consumed setup state; no production correction authored in this review.",
+    "One stale dependency attempt stopped before production imports and is retained as base-gap-stale-dependency.log; refreshed exact-base overlay recorded separately."
+  ]
+}

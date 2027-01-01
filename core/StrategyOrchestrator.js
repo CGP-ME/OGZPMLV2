@@ -1663,12 +1663,12 @@ class StrategyOrchestrator {
           liquiditySweepModule,
           () => new LiquiditySweepDetector(this.liquiditySweepConfigProvider(), this.liquiditySweepConfigProvider, TIMEFRAME_MS[ctx.extras?.timeframe])
         );
-        scopedLiquiditySweep.updateDailyHistory(ctx.extras.mtf.candles['1d']);
+        const dailyCandles = ctx.extras.mtf.candles['1d'];
         if (ctx.entriesEnabled === false) {
-          scopedLiquiditySweep.observe(latestCandle);
+          scopedLiquiditySweep.observe(latestCandle, candles, dailyCandles, ConfigLoader.get('orchestrator.minCandlesSweep'));
           return null;
         }
-        const sig = scopedLiquiditySweep.feedCandle(latestCandle);
+        const sig = scopedLiquiditySweep.feedCandle(latestCandle, candles, dailyCandles, ConfigLoader.get('orchestrator.minCandlesSweep'));
 
         // DIAGNOSTIC: Log every call to see why no signals
         if (this.strategyDiagnostics) {
