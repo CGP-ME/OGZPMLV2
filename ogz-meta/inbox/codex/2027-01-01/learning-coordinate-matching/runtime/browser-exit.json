@@ -1,0 +1,14 @@
+{
+  "startedAt": "2027-01-01T19:16:36.490187+00:00",
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe.cjs"
+  ],
+  "helperSha256": "04040ee8f39485874037f1aa45735dfe896d9a3fe903f8bade29abfb1e62c4bc",
+  "processLocalEnvironmentOverride": {
+    "LD_LIBRARY_PATH": "/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu"
+  },
+  "authorizedReadOnlyBrowser": true,
+  "finishedAt": "2027-01-01T19:17:13.656536+00:00",
+  "exitCode": 1
+}

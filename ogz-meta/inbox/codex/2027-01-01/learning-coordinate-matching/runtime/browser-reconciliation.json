@@ -1,0 +1,44 @@
+{
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "capturedBrowserReceiptSha256": "0e968eaa9d155f4b06057f1694d62a509be5901b3e7b0a1561c003ef53895aab",
+  "frameCount": 6,
+  "sameFrameRenderedIdentityAndMeaningComparisons": 6,
+  "servedResponses": 14,
+  "uniqueServedSourceFiles": 7,
+  "thresholdControl": {
+    "label": "Pattern memory feature similarity threshold",
+    "value": "0.62",
+    "disabled": false,
+    "path": "patternMemory.dtwThreshold",
+    "effect": "Lifecycle / scheduled"
+  },
+  "firstFrameUtc": "2027-01-01T19:19:03.301000+00:00",
+  "lastFrameUtc": "2027-01-01T19:23:00.896000+00:00",
+  "naturalExactCounterIncrease": 11,
+  "naturalNonExactMatchObserved": false,
+  "naturalNonExactCounterStartAndEnd": [
+    1076,
+    1076
+  ],
+  "visualInspection": [
+    {
+      "file": "private/threshold-control-v3.png",
+      "sha256": "7a95f0f96e892949570aefd26e86dd327f7c35c9f1fc646cda9bdb3fdf25092b"
+    },
+    {
+      "file": "private/pattern-v3-initial.png",
+      "sha256": "fa9ce9da01fae218fe726558d6bbc0c9ca5ed6af03c88794cbc416543562098d"
+    },
+    {
+      "file": "private/pattern-v3-refresh.png",
+      "sha256": "c1d4c490074ec468f79dc18711f6830c99b270385568bbd4ebc8ad40f6217aee"
+    }
+  ],
+  "visualResult": "Coordinator viewed all three images: editable 0.62 feature-similarity control; selected BTC historical score 0% and no buy/sell authority on both pages. Initial not-attempted and refreshed completed snapshot status remain distinct from current memory.",
+  "failedAttemptsRetained": [
+    "browser.json: incorrect search accessibility role",
+    "browser-v2.json: wrapper/input selector ambiguity",
+    "reconciliation-attempt1.json: incorrectly expected backend/config pins to be HTTP resources"
+  ],
+  "limits": "Observed label, ordinary exact-owner activity and customer refresh. No natural successful non-exact comparison, live per-coordinate arithmetic, changed-value Save, enabled learned boost, broker fill or profitability proof. The generic counter-change sentence in browser-v3.json is conditional and supplies no non-exact proof when the recorded delta is zero."
+}

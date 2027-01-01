@@ -1,0 +1,13 @@
+{
+  "startedAt": "2027-01-01T19:17:38.759084+00:00",
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe-v2.cjs"
+  ],
+  "helperSha256": "6716748c020bc01e78f61ab762762dec0f138c135dc674e4d2a06c04d06a1829",
+  "processLocalEnvironmentOverride": {
+    "LD_LIBRARY_PATH": "/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu"
+  },
+  "authorizedReadOnlyBrowser": true,
+  "changeFromAttempt1": "Select Search settings by its accessible label; preserve first failed timeout and pinned production source."
+}

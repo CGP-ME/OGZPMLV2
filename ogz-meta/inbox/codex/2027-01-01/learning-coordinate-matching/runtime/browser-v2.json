@@ -1,0 +1,42 @@
+{
+  "startedAt": "2027-01-01T19:17:39.622Z",
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "helperSha256": "6716748c020bc01e78f61ab762762dec0f138c135dc674e4d2a06c04d06a1829",
+  "servedSource": [
+    {
+      "file": "public/control-panel.html",
+      "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "status": 200,
+      "cacheControl": "no-store\nno-store"
+    },
+    {
+      "file": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "status": 200,
+      "cacheControl": "public, max-age=0, no-store"
+    },
+    {
+      "file": "public/js/core.js",
+      "sha256": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+      "status": 200,
+      "cacheControl": "public, max-age=0, no-store"
+    },
+    {
+      "file": "public/js/panels/configuration-settings.js",
+      "sha256": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+      "status": 200,
+      "cacheControl": "public, max-age=0, no-store"
+    }
+  ],
+  "windows": [],
+  "pageErrors": [],
+  "settingsChanged": false,
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "failure": "locator.waitFor: Error: strict mode violation: locator('[data-path=\"patternMemory.dtwThreshold\"]') resolved to 2 elements:\n    1) <div class=\"settings-field\" data-path=\"patternMemory.dtwThreshold\">…</div> aka getByText('Pattern memory feature similarity thresholdLifecycle / scheduledpatternMemory.')\n    2) <input type=\"text\" inputmode=\"decimal\" class=\"settings-number\" data-path=\"patternMemory.dtwThreshold\" id=\"setting-patternMemory-dtwThreshold\"/> aka getByRole('textbox', { name: 'Pattern memory feature' })\n\nCall log:\n\u001b[2m  - waiting for locator('[data-path=\"patternMemory.dtwThreshold\"]') to be visible\u001b[22m\n\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe-v2.cjs:52:17",
+  "finishedAt": "2027-01-01T19:17:42.120Z",
+  "limits": [
+    "Natural frames and cumulative fuzzy-counter change prove executed owner activity; the individual coordinate-distance calculation is verified in isolation, not reconstructed from private live bank contents.",
+    "Historical pattern labels have no direction authority. No forced historical match, learned sizing enablement, numeric settings Save, broker fill, profitability or whole Stop 3 claim."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-supervisor,ogz-websocket,ogz-stripe,ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2027-01-01T19:16:20.853850+00:00",
+  "completedAt": "2027-01-01T19:16:22.926350+00:00",
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "remoteCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+  },
+  "stateBeforeSha256": "88ad1d0d082cd6919fd362a8796c2eeed2958dc0cd50a79db38559083a9f18fc",
+  "sourceManifestSha256": "3c4237ef821edd8964085e58c69f701ac206aeb6f84ef11cb5d783358dabf320",
+  "stdoutAndStderrSha256": "dcd36df7c49cc54fa7c4c153d19bbc1bd72315efb225baaca92b0d6b9ade4f46",
+  "purpose": "Load reviewed coordinate matching in the paper bot and refresh all four canonical snapshots after removal of the obsolete DTW window; preserve every remaining setting and observe actual customer control and natural pattern frames",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

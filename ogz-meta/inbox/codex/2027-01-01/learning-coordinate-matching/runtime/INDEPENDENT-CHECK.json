@@ -1,0 +1,595 @@
+{
+  "method": "Offline reconciliation of retained files only; no capture helper, trading module, browser, PM2, provider or Git execution.",
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "allReconciliationChecksTrue": true,
+  "checks": {
+    "activation_and_delivery_identity": true,
+    "review_delivery_pins_equal": true,
+    "all_browser_source_pins_match_current_bytes": true,
+    "source_manifest_capture_hashes_match": true,
+    "all_captured_source_manifests_equal": true,
+    "manifest_pin_intersection_matches": true,
+    "configuration_credential_boot_identity_preserved": true,
+    "four_single_restarts_and_continuity": true,
+    "socket_pairs_attributed": true,
+    "post_activation_socket_pair_stable": true,
+    "position_identities_equal": true,
+    "entry_fields_quantity_and_sizing_preserved": true,
+    "all_completed_record_identity_hashes_equal": true,
+    "scope_pause_halts_preserved": true,
+    "browser_completed_without_page_errors": true,
+    "served_bytes_match_pins": true,
+    "initial_and_refresh_present": true,
+    "no_browser_config_or_source_override_reported": true,
+    "threshold_control_value_label": true,
+    "browser_helper_hash_command_exit_identity": true,
+    "initial_owner_config_and_disconnects": true,
+    "refresh_owner_config_and_disconnects": true,
+    "all_six_frame_card_joins": true,
+    "same_config_fingerprint_initial_refresh": true,
+    "browser_summary_counter_values_match": true,
+    "two_failed_selector_attempts_preserved": true,
+    "retained_continuous_log_bytes_and_counts_match": true,
+    "activation_stdout_receipt_hash": true,
+    "all_and_only_pinned_public_resources_served": true,
+    "coordinator_browser_receipt_and_screenshot_hashes_match": true,
+    "coordinator_frame_counts_agree": true
+  },
+  "processTransitions": [
+    {
+      "name": "ogz-supervisor",
+      "beforePid": 1781723,
+      "afterPid": 3946497,
+      "beforeRestarts": 3,
+      "afterRestarts": 4,
+      "restartedExactlyOnce": true,
+      "stableAfterThroughObserved": true,
+      "canonicalLaunchKeysAndNamedOverrideAbsence": true
+    },
+    {
+      "name": "ogz-websocket",
+      "beforePid": 1781712,
+      "afterPid": 3946487,
+      "beforeRestarts": 4,
+      "afterRestarts": 5,
+      "restartedExactlyOnce": true,
+      "stableAfterThroughObserved": true,
+      "canonicalLaunchKeysAndNamedOverrideAbsence": true
+    },
+    {
+      "name": "ogz-stripe",
+      "beforePid": 1781720,
+      "afterPid": 3946495,
+      "beforeRestarts": 3,
+      "afterRestarts": 4,
+      "restartedExactlyOnce": true,
+      "stableAfterThroughObserved": true,
+      "canonicalLaunchKeysAndNamedOverrideAbsence": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "beforePid": 3927640,
+      "afterPid": 3946555,
+      "beforeRestarts": 17,
+      "afterRestarts": 18,
+      "restartedExactlyOnce": true,
+      "stableAfterThroughObserved": true,
+      "canonicalLaunchKeysAndNamedOverrideAbsence": true
+    }
+  ],
+  "sourceFileCount": 679,
+  "reviewedChangedFiles": {
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+  },
+  "positionCustody": {
+    "positions": [
+      {
+        "symbol": "BTC-USD",
+        "direction": "short",
+        "executionMode": "paper",
+        "remainingQuantity": 0.006400318878871041
+      }
+    ],
+    "preservedEntryFieldCount": 16,
+    "entrySizingUnchanged": true,
+    "closedRecords": 2495,
+    "stateBytesChangedAcrossRestart": true,
+    "transitionBytesChangedAcrossRestart": true
+  },
+  "frameCardJoins": [
+    {
+      "phase": "initial",
+      "timestamp": 1798831143301,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181706,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    },
+    {
+      "phase": "initial",
+      "timestamp": 1798831200561,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181707,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    },
+    {
+      "phase": "initial",
+      "timestamp": 1798831200781,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181709,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    },
+    {
+      "phase": "refresh",
+      "timestamp": 1798831261381,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181711,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    },
+    {
+      "phase": "refresh",
+      "timestamp": 1798831320561,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181716,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    },
+    {
+      "phase": "refresh",
+      "timestamp": 1798831380896,
+      "freshAfterSubscriptionAndActivation": true,
+      "scopeMatchesRuntimeCapture": true,
+      "ownerScopeJoin": true,
+      "selectedSymbolMatches": true,
+      "currentRecordMatchesFrame": true,
+      "visibleMeaningMatches": true,
+      "exactMatches": 181717,
+      "fuzzyMatches": 1076,
+      "patternNames": [
+        "ml_detected"
+      ]
+    }
+  ],
+  "observedCounters": {
+    "frames": 6,
+    "learnedPatternFrames": 0,
+    "fuzzyCounterStart": 1076,
+    "fuzzyCounterEnd": 1076,
+    "exactCounterStart": 181706,
+    "exactCounterEnd": 181717
+  },
+  "failedBrowserAttempts": [
+    {
+      "receipt": "browser.json",
+      "exitCode": 1,
+      "completed": false,
+      "capturedWindows": 0,
+      "failure": "locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Search settings' })\u001b[22m\n\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe.cjs:50:66",
+      "helperHashMatches": true
+    },
+    {
+      "receipt": "browser-v2.json",
+      "exitCode": 1,
+      "completed": false,
+      "capturedWindows": 0,
+      "failure": "locator.waitFor: Error: strict mode violation: locator('[data-path=\"patternMemory.dtwThreshold\"]') resolved to 2 elements:\n    1) <div class=\"settings-field\" data-path=\"patternMemory.dtwThreshold\">\u2026</div> aka getByText('Pattern memory feature similarity thresholdLifecycle / scheduledpatternMemory.')\n    2) <input type=\"text\" inputmode=\"decimal\" class=\"settings-number\" data-path=\"patternMemory.dtwThreshold\" id=\"setting-patternMemory-dtwThreshold\"/> aka getByRole('textbox', { name: 'Pattern memory feature' })\n\nCall log:\n\u001b[2m  - waiting for locator('[data-path=\"patternMemory.dtwThreshold\"]') to be visible\u001b[22m\n\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe-v2.cjs:52:17",
+      "helperHashMatches": true
+    }
+  ],
+  "continuousLogChecks": [
+    {
+      "process": "ogz-supervisor",
+      "stream": "pm_out_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    },
+    {
+      "process": "ogz-supervisor",
+      "stream": "pm_err_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    },
+    {
+      "process": "ogz-websocket",
+      "stream": "pm_err_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    },
+    {
+      "process": "ogz-stripe",
+      "stream": "pm_out_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    },
+    {
+      "process": "ogz-stripe",
+      "stream": "pm_err_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_err_log_path",
+      "bytesAndHashMatch": true,
+      "markerCountsMatch": true
+    }
+  ],
+  "logGaps": [
+    {
+      "process": "ogz-websocket",
+      "stream": "pm_out_log_path",
+      "originalOffsetContinuous": false,
+      "observationAnchor": "unattributed_after_observed_same_inode_shrink",
+      "boundedTailOnly": false,
+      "bytes": 0,
+      "sampledInodes": [
+        4708956,
+        4708956,
+        4708956,
+        4708956
+      ],
+      "sampledRotation": false,
+      "sampledSizes": [
+        110301656,
+        110304552,
+        110287120,
+        110288811
+      ],
+      "priorObservedShrinkRetained": false,
+      "markerCounts": null,
+      "reason": "Sampled shrink/rotation prevents continuous new-byte identity; historical lines are excluded."
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_out_log_path",
+      "originalOffsetContinuous": false,
+      "observationAnchor": "unattributed_after_observed_same_inode_shrink",
+      "boundedTailOnly": false,
+      "bytes": 0,
+      "sampledInodes": [
+        4708918,
+        4708918,
+        4708918,
+        4708918
+      ],
+      "sampledRotation": false,
+      "sampledSizes": [
+        105927214,
+        106030823,
+        106014335,
+        106015300
+      ],
+      "priorObservedShrinkRetained": false,
+      "markerCounts": null,
+      "reason": "Sampled shrink/rotation prevents continuous new-byte identity; historical lines are excluded."
+    }
+  ],
+  "qualifications": [
+    "The fuzzy counter stayed 1076. There is no observed successful natural fuzzy match or LEARNED_PATTERN frame; neither the cumulative value nor exact-counter increase establishes coordinate arithmetic.",
+    "The browser limits sentence about fuzzy-counter change is conditional helper boilerplate, not a measured change. fuzzyLookupsDuringWindow is a counter delta, not a measurement of all attempted comparisons.",
+    "Six zero historical scores remain no-direction evidence; no settings Save, sizing enablement, trade or profitability observation.",
+    "Bot and relay stdout both shrank at the same inode. Their historical lines are excluded; no clean whole-log claim. Retained stderr contains TRAI HTTP 401 errors and an untimestamped StateManager disconnect line.",
+    "Canonical configured launch keys and listed override absence are checked; not every inherited environment variable. State bytes changed; preservation is limited to the explicitly compared custody fields."
+  ],
+  "inputIndex": [
+    {
+      "path": "source-delivery.json",
+      "bytes": 1452,
+      "sha256": "613b070531a6a6b5ae56875c7bd6b32c57f4a47e501a297dc5f6a104a7076e38"
+    },
+    {
+      "path": "activation.json",
+      "bytes": 1469,
+      "sha256": "f71c98a388b96081d99b897136eae5a1a4806de3e97a2e1a642bfd37d3a7353f"
+    },
+    {
+      "path": "browser-source.json",
+      "bytes": 1998,
+      "sha256": "ac602ad93d0eb73c24bb0dcaa0769a656eb4cafd56834a0a2196cf6700752b08"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 73202,
+      "sha256": "3c4237ef821edd8964085e58c69f701ac206aeb6f84ef11cb5d783358dabf320"
+    },
+    {
+      "path": "runtime-before.json",
+      "bytes": 3107,
+      "sha256": "98fd8d3370ec94b1246641c5385d2b47f5c4eab1579925022b0cf041e24912cd"
+    },
+    {
+      "path": "runtime-after.json",
+      "bytes": 3107,
+      "sha256": "be842c87f71eaff9684be2c0d2ed5f2e2f412a81130748eac20651997fa01b36"
+    },
+    {
+      "path": "runtime-observed.json",
+      "bytes": 3107,
+      "sha256": "766b030c91fd0f38292b509ae72775bba2481e8018ff72d1c57d67201efdd56c"
+    },
+    {
+      "path": "runtime-custody.json",
+      "bytes": 3432,
+      "sha256": "2c264e01febbf38656b3e352d916ae01420f5af43f981b106b0860d160c83c9a"
+    },
+    {
+      "path": "browser.json",
+      "bytes": 1935,
+      "sha256": "4e4b7f68b9327730287f62d863248ce4ab464f36c7055c801876191e02a12c26"
+    },
+    {
+      "path": "browser-v2.json",
+      "bytes": 2451,
+      "sha256": "175d783d5075a211814212f942eda8097ade4aeca5189f50aed2d83e4bc26162"
+    },
+    {
+      "path": "browser-v3.json",
+      "bytes": 67361,
+      "sha256": "0e968eaa9d155f4b06057f1694d62a509be5901b3e7b0a1561c003ef53895aab"
+    },
+    {
+      "path": "browser-command.json",
+      "bytes": 446,
+      "sha256": "18357e8f2069d1b16525369b8cafde8c3d9d200a558ef6b7d930b0227759336b"
+    },
+    {
+      "path": "browser-exit.json",
+      "bytes": 515,
+      "sha256": "4d35787604b480ec844854bb231b44f452f5a7927baad34c886af20f7fb27068"
+    },
+    {
+      "path": "browser-v2-command.json",
+      "bytes": 584,
+      "sha256": "c271cec7c13d3bc8af52c675c439831d7fb5706a2c1f82ccfb39769d877c7669"
+    },
+    {
+      "path": "browser-v2-exit.json",
+      "bytes": 653,
+      "sha256": "04bd046529da35ff2d1c57a3ae28d1692400b6211da111157369996495354722"
+    },
+    {
+      "path": "browser-v3-command.json",
+      "bytes": 592,
+      "sha256": "189fab709c00e16aa7303d42e2fbc7180c0b051024cde6e1db87717ff5952c36"
+    },
+    {
+      "path": "browser-v3-exit.json",
+      "bytes": 661,
+      "sha256": "58f54aa7af31e010770dd6609123dd7472537d743b3c20f8387d4cdf0f24395e"
+    },
+    {
+      "path": "log-window.json",
+      "bytes": 6067,
+      "sha256": "f424aa02cee794876604bf473fce582f2c294311bc84735b11bd78dd9f1d5b55"
+    },
+    {
+      "path": "private/before-source.json",
+      "bytes": 73202,
+      "sha256": "3c4237ef821edd8964085e58c69f701ac206aeb6f84ef11cb5d783358dabf320"
+    },
+    {
+      "path": "private/before-positions.json",
+      "bytes": 206780,
+      "sha256": "d105727ce329ce03c5e520e30244ea2d2c5584a61acb4b7e6d2f2a538b2cd41b"
+    },
+    {
+      "path": "private/before-closed-hashes.json",
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    {
+      "path": "private/before-log-offsets.json",
+      "bytes": 1233,
+      "sha256": "9c35813123d7379cf496d86addb2ef7a763fbbc3ec6fcf468693dd27761a229c"
+    },
+    {
+      "path": "private/after-source.json",
+      "bytes": 73202,
+      "sha256": "3c4237ef821edd8964085e58c69f701ac206aeb6f84ef11cb5d783358dabf320"
+    },
+    {
+      "path": "private/after-positions.json",
+      "bytes": 206821,
+      "sha256": "2f566feb54af1164099d1be2d7fbccce378d9baa8b8885d1e8f2e09012fae6a4"
+    },
+    {
+      "path": "private/after-closed-hashes.json",
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    {
+      "path": "private/after-log-offsets.json",
+      "bytes": 1233,
+      "sha256": "388a0046d979eaf491c52797521c19e29a6e4b211253bc49ea566448d080e5f1"
+    },
+    {
+      "path": "private/observed-source.json",
+      "bytes": 73202,
+      "sha256": "3c4237ef821edd8964085e58c69f701ac206aeb6f84ef11cb5d783358dabf320"
+    },
+    {
+      "path": "private/observed-positions.json",
+      "bytes": 206821,
+      "sha256": "2f566feb54af1164099d1be2d7fbccce378d9baa8b8885d1e8f2e09012fae6a4"
+    },
+    {
+      "path": "private/observed-closed-hashes.json",
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    {
+      "path": "private/observed-log-offsets.json",
+      "bytes": 1233,
+      "sha256": "1fb0b9340d6b41028f350665ebd243dd881a0294d2d2e8b21b87d7f1b440095d"
+    },
+    {
+      "path": "private/activation.log",
+      "bytes": 3230,
+      "sha256": "dcd36df7c49cc54fa7c4c153d19bbc1bd72315efb225baaca92b0d6b9ade4f46"
+    },
+    {
+      "path": "private/threshold-control-v3.png",
+      "bytes": 11869,
+      "sha256": "7a95f0f96e892949570aefd26e86dd327f7c35c9f1fc646cda9bdb3fdf25092b"
+    },
+    {
+      "path": "private/pattern-v3-initial.png",
+      "bytes": 63705,
+      "sha256": "fa9ce9da01fae218fe726558d6bbc0c9ca5ed6af03c88794cbc416543562098d"
+    },
+    {
+      "path": "private/pattern-v3-refresh.png",
+      "bytes": 90019,
+      "sha256": "c1d4c490074ec468f79dc18711f6830c99b270385568bbd4ebc8ad40f6217aee"
+    },
+    {
+      "path": "private/ogz-supervisor-pm_out_log_path-window.log",
+      "bytes": 575,
+      "sha256": "3e5c4d1ea3b8f852d35d4a27a3a8d93c6ed60d900bbfe22c16f94eb6efe06718"
+    },
+    {
+      "path": "private/ogz-supervisor-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-websocket-pm_err_log_path-window.log",
+      "bytes": 993,
+      "sha256": "68437c2e434618773a635eaab460d7b2780e6b30b42e68ac25ef849ca5be39f3"
+    },
+    {
+      "path": "private/ogz-stripe-pm_out_log_path-window.log",
+      "bytes": 44,
+      "sha256": "b20440c1b822db543780f32fc5f35d55d33ae140bfb2f64c7c7228e761d65931"
+    },
+    {
+      "path": "private/ogz-stripe-pm_err_log_path-window.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "private/ogz-prime-v2-pm_err_log_path-window.log",
+      "bytes": 2698,
+      "sha256": "85f1c59db61fc3b8ca64e071c8df18d33c3b37841807a335e2455a1eea4ac81f"
+    },
+    {
+      "path": "../fixtures/capture-runtime.py",
+      "bytes": 9168,
+      "sha256": "95fe0545f9b2718613ab4b2b7bb7cdcb9d666836c5e8cc1be443afd24f843228"
+    },
+    {
+      "path": "../fixtures/activate.py",
+      "bytes": 4759,
+      "sha256": "6e42c59a7dd6ee3b7d6ab450126758e8bd9ea6e357fd29d063fd5871db1b1cc7"
+    },
+    {
+      "path": "../fixtures/verify-runtime-custody.py",
+      "bytes": 5572,
+      "sha256": "73c00d77f9c9b53a350f86f84fbb817877f80210dbc602314a3ace495c88cf0c"
+    },
+    {
+      "path": "../fixtures/capture-log-window.py",
+      "bytes": 4117,
+      "sha256": "ba79d1a9dd99289281d1a62c79779f189a57f1821307063c431c7ab92740f57b"
+    },
+    {
+      "path": "../fixtures/browser-observe.cjs",
+      "bytes": 11615,
+      "sha256": "04040ee8f39485874037f1aa45735dfe896d9a3fe903f8bade29abfb1e62c4bc"
+    },
+    {
+      "path": "../fixtures/browser-observe-v2.cjs",
+      "bytes": 11621,
+      "sha256": "6716748c020bc01e78f61ab762762dec0f138c135dc674e4d2a06c04d06a1829"
+    },
+    {
+      "path": "../fixtures/browser-observe-v3.cjs",
+      "bytes": 11636,
+      "sha256": "7a484b6140c03e969516ac01b5820e6eb208d5523c2ca183ca1d7d6da8cb4597"
+    },
+    {
+      "path": "browser-reconciliation.json",
+      "bytes": 2118,
+      "sha256": "47c8d69e4636747efada031b80bd676649b19b9ef330b0638617d79ca7f0c9c1"
+    },
+    {
+      "path": "reconciliation-attempt1.json",
+      "bytes": 637,
+      "sha256": "82f3dadd78bab4bc5d992d7d880a219a7b830a6f5b4721187d7e89bef32e8589"
+    }
+  ],
+  "retainedEvidenceHelperFailure": {
+    "command": [
+      "python3",
+      "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/reconcile-browser.py"
+    ],
+    "helperSha256": "04ab9ef49ff41eff572d2601cf56255a61e786c2c92c4e2da8318dfed76aaba1",
+    "exitCode": 1,
+    "failedAssertion": "set(sources) == {item['file'] for item in browser['servedSource']}",
+    "actual": "Seven pinned public files were served; ten pinned backend/config files were intentionally not HTTP resources. All served files were pinned.",
+    "correction": "Compare served set to public/ pins, retain separate backend/config source custody. This does not rerun a browser or alter production."
+  },
+  "servedSourceCoverage": {
+    "responses": 14,
+    "uniquePublicFiles": 7,
+    "backendAndConfigPinsAreNotHttpResources": true
+  },
+  "visualInspection": {
+    "reviewerViewedAllThree": true,
+    "files": [
+      {
+        "file": "private/threshold-control-v3.png",
+        "sha256": "7a95f0f96e892949570aefd26e86dd327f7c35c9f1fc646cda9bdb3fdf25092b"
+      },
+      {
+        "file": "private/pattern-v3-initial.png",
+        "sha256": "fa9ce9da01fae218fe726558d6bbc0c9ca5ed6af03c88794cbc416543562098d"
+      },
+      {
+        "file": "private/pattern-v3-refresh.png",
+        "sha256": "c1d4c490074ec468f79dc18711f6830c99b270385568bbd4ebc8ad40f6217aee"
+      }
+    ]
+  }
+}

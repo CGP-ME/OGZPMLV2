@@ -1,0 +1,23 @@
+{
+  "commit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "remoteAtPush": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "committedTree": "67dd523568ccd8b0043fc52c0f9364d13a3e9c07",
+  "reviewedPinsEqualCommittedFiles": {
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/FeatureExtractor.js": "8a547b317527309e7c9fe3eda4428e41b54f9ba8b002bedccd6660f9fd6c2022",
+    "core/EnhancedPatternRecognition.js": "fdfa10975e8c30124064e9176e9f945e0b08b2f7f3ac367ff474c4f1bef60635",
+    "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+    "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+    "core/DynamicPositionSizer.js": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+  },
+  "configurationDifference": {
+    "removedPath": "internals.patternMemory.matching.dtwWindow",
+    "oldValue": 20,
+    "allOtherValuesIdentical": true
+  },
+  "base": "2c4daab661ef74ac53be27507b1cb92898059354"
+}

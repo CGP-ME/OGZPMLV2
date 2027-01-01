@@ -1,0 +1,15 @@
+{
+  "startedAt": "2027-01-01T19:18:43.477551+00:00",
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/browser-observe-v3.cjs"
+  ],
+  "helperSha256": "7a484b6140c03e969516ac01b5820e6eb208d5523c2ca183ca1d7d6da8cb4597",
+  "processLocalEnvironmentOverride": {
+    "LD_LIBRARY_PATH": "/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu"
+  },
+  "authorizedReadOnlyBrowser": true,
+  "changeFromAttempt2": "Select the settings-field wrapper, not both wrapper and input; preserve both failed receipts, unchanged production.",
+  "finishedAt": "2027-01-01T19:23:02.023552+00:00",
+  "exitCode": 0
+}

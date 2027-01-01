@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python3",
+    "ogz-meta/inbox/codex/2027-01-01/learning-coordinate-matching/fixtures/reconcile-browser.py"
+  ],
+  "helperSha256": "04ab9ef49ff41eff572d2601cf56255a61e786c2c92c4e2da8318dfed76aaba1",
+  "exitCode": 1,
+  "failedAssertion": "set(sources) == {item['file'] for item in browser['servedSource']}",
+  "actual": "Seven pinned public files were served; ten pinned backend/config files were intentionally not HTTP resources. All served files were pinned.",
+  "correction": "Compare served set to public/ pins, retain separate backend/config source custody. This does not rerun a browser or alter production."
+}

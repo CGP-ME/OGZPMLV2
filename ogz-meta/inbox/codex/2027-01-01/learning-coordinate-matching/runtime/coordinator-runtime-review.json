@@ -1,0 +1,13 @@
+{
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "independentFiles": {
+    "INDEPENDENT-RECONCILIATION.md": "151cac9403c1d1a0813e71176118bcbda1f89cad4c1e255710339c53491cf27b",
+    "INDEPENDENT-CHECK.json": "8006edfcd0caf43c2e19f93f547c4755b2c6e712c796230c2f14e5391323b930"
+  },
+  "indexedInputsMatched": 49,
+  "reviewReportReadInFull": true,
+  "originalItems1Through7PreservedVerbatim": true,
+  "independentQualificationResolved": "Untimestamped socket-close line no longer attributed to shutdown or a specific process.",
+  "naturalSuccessfulNonExactMatchObserved": false,
+  "remainingNaturalEventKeptExplicit": true
+}

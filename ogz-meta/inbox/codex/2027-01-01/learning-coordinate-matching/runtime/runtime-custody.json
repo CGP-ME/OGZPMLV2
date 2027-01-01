@@ -1,0 +1,113 @@
+{
+  "sourceCommit": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "remoteCommitAtActivation": "204b29561f4328275dbe41a596ad4a236b00c506",
+  "observedAt": "2027-01-01T19:23:44.929392+00:00",
+  "allFourCanonicalProcessesRestartedOnce": true,
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3946497,
+      "status": "online",
+      "startedAtMs": 1798830981834,
+      "restartCount": 4,
+      "processStartTicks": 834009484,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3946487,
+      "status": "online",
+      "startedAtMs": 1798830981634,
+      "restartCount": 5,
+      "processStartTicks": 834009463,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3946495,
+      "status": "online",
+      "startedAtMs": 1798830981795,
+      "restartCount": 4,
+      "processStartTicks": 834009480,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3946555,
+      "status": "online",
+      "startedAtMs": 1798830982878,
+      "restartCount": 18,
+      "processStartTicks": 834009588,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceFilesMatched": 679,
+  "reviewedCoordinateMatchingFiles": {
+    "core/UnifiedPatternMemory.js": "bee64680936209edd301b2a8e30f06686d59d5176a04e9e8a5eca178beb2764a",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+  },
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Actual configured launch keys and named alternate override absence; not every inherited environment variable",
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.006400318878871041,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2495,
+  "completedRecordCountAfter": 2495,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto",
+    "runtimeScope": {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  },
+  "relaySocketPair": {
+    "bot": {
+      "pid": 3946555,
+      "fd": 23,
+      "inode": 243545950,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 41320
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 3010
+      }
+    },
+    "relay": {
+      "pid": 3946487,
+      "fd": 22,
+      "inode": 243548436,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 3010
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 41320
+      }
+    }
+  },
+  "limits": "Custody only. Actual customer coordinate-matching observation is joined separately. No live fault injection or durability guarantee."
+}
