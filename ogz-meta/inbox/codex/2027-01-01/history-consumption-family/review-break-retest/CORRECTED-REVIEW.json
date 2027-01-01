@@ -1,0 +1,142 @@
+{
+  "reviewer": "/root/stop3_tally_check",
+  "question": "How does BreakAndRetest consumption of supplied native history at startup and restoration fail or cost money in production?",
+  "candidateTree": "4a3e8909ee71df6ccc866da4c62f29b9c08c8fce",
+  "base": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "frozenAt": "2027-01-01T13:52:29.244147+00:00",
+  "conclusion": "No remaining defect reproduced in the bounded corrected history-consumption behavior. The prior native restoration omission is resolved; existing completed lifecycle boundaries and later re-arming are preserved in executed cases. Source and isolated behavior verdict only.",
+  "counts": {
+    "candidateOwnerAndLifecycleAssertions": 88,
+    "candidateOwnerAndLifecyclePassed": 88,
+    "nativeRuns": 3,
+    "nativeComparisons": 18,
+    "nativeComparisonsPassed": 18,
+    "basePreservationComparisons": 4,
+    "basePreservationPassed": 4
+  },
+  "runs": {
+    "corrected-owner-1": {
+      "assertions": 58,
+      "passed": 58,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-owner-1.command.json",
+      "results": "corrected-owner-1.json"
+    },
+    "corrected-lifecycle-1": {
+      "assertions": 30,
+      "passed": 30,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-lifecycle-1.command.json",
+      "results": "corrected-lifecycle-1.json"
+    },
+    "corrected-lifecycle-base-1": {
+      "assertions": 30,
+      "passed": 29,
+      "failed": [
+        "recent_history_and_prefix_are_bounded"
+      ],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-lifecycle-base-1.command.json",
+      "results": "corrected-lifecycle-base-1.json"
+    },
+    "corrected-native-gap-1": {
+      "assertions": 0,
+      "passed": 0,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-native-gap-1.command.json",
+      "results": "corrected-native-gap-1.json"
+    },
+    "corrected-native-gap-short-1": {
+      "assertions": 0,
+      "passed": 0,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-native-gap-short-1.command.json",
+      "results": "corrected-native-gap-short-1.json"
+    },
+    "corrected-native-ordinary-1": {
+      "assertions": 0,
+      "passed": 0,
+      "failed": [],
+      "loadedSources": 155,
+      "commandReceipt": "corrected-native-ordinary-1.command.json",
+      "results": "corrected-native-ordinary-1.json"
+    }
+  },
+  "priorFindingDisposition": {
+    "id": "BR-HISTORY-RECOVERY-1",
+    "originalReport": "REVIEW.json",
+    "originalTree": "4273b39d7fd3abf3b32ec76698969e2b8e2f5a42",
+    "originalResult": "Async REST remained pending while later native bars reached real owner.102 supplied bars but44 observations versus73 expected; neutral instead of current long/short candidate.",
+    "correctedResult": "Same independently developed native callback/REST/gate fixtures now consume73 observations and return exact chronological producer payload for long/short, confidence0.7100000000000001. Long stop110.81112426261852 target114.53331360607221; short stop129.1888757373815 target125.46668639392777. Ordinary native run also matches.",
+    "actualAdmission": "All evaluations had pipeline.enableBreakRetest=true, strategy registered/active, entryBlock.blocked=false, sufficient warmup. Histories70,71,72,102 in delayed-recovery runs. Actual revision-only event did not evaluate.",
+    "consequenceLimit": "Restores the current strategy candidate and exact consumer instructions. No actual winner selection claim attributable only to this producer, no dispatched order/fill or dollar result."
+  },
+  "coverage": [
+    "Original58 checks all pass: short/initial readiness, long/short startup, repeated current, forward/late-middle/earlier-prefix restoration, consumed setup, disabled observation, scopes and real REST startup hydration.",
+    "New30 checks pass: current/revised same-timestamp calls leave full state unchanged; next current candle confirms original setup; both directions exercise actual retest timeout, battle expiry, invalidation and successful consumption before older history restores.",
+    "Each of the eight long/short completed-lifecycle examples remains closed after restoration and accepts a fresh later setup at index281. No new trading policy or thresholds.",
+    "Rolling160-bar supplied windows through380 bars keep recentCandles at most146, initial prefix at most29 then clear, and signalLog at most30.",
+    "Three complete isolated native admission runs execute exact runner callback/helper bodies, real SessionRouter fence and entry gates, actual CandleProcessor async REST recovery, TradingLoop and full StrategyOrchestrator evaluation."
+  ],
+  "sourceEvidence": [
+    "modules/BreakAndRetest.js:87-110 existing minimum-history and nonadvancing-current gates plus historical observation reconstruction",
+    "modules/BreakAndRetest.js:198-236 merges supplied and retained native observations, reconstructs affected setup after recorded lifecycle boundary, and rebuilds preceding key-level refresh",
+    "modules/BreakAndRetest.js:151-185 existing timeout/battle expiry/invalidation and entry observation behavior",
+    "modules/BreakAndRetest.js:379 and394 record active break native identity;685-692 record completed lifecycle boundary on reset",
+    "modules/BreakAndRetest.js:118-123 bounds retained candles and discards initial prefix after full buffer",
+    "core/StrategyOrchestrator.js:1727-1741 unchanged registered symbol/timeframe owner receives available history",
+    "run-empire-v2.js:995-1037 closed-native-bar admission;core/CandleProcessor.js:919-929 and973-1032 actual async REST recovery;core/TradingLoop.js:1087-1096,1363-1375,1403-1417 actual entry gates and orchestrator"
+  ],
+  "comparisonExclusions": "Computational history equality excludes signalLog and returned output; outputs are checked separately and native raw payloads compared exactly to reference. New initialHistoryPrefix/activeBreakTime/lastSetupResetTime are not part of the legacy state helper; lifecycle fixture explicitly records/tests their preservation/bounds. Repeat/revised full candidate state includes these fields. Four base-preservation comparisons compare existing outputs/state/logs without score/geometry exclusions.",
+  "baselineQualification": "Current base lifecycle run has29/30 assertions true; its one failing assertion requests new initial-prefix metadata absent from base, not a current defect. Two repeat/revision preservation cases execute current basecb2ecffe. Two sequential consumed cases reuse retained base0a100f905 records whose BreakAndRetest owner SHA equals current base; outputs/state/logs compare exactly.",
+  "exposure": [
+    "Earlier family intake census and independent TPO/BreakRetest native admission review; own earlier failed candidate report and fixtures reused.",
+    "Earlier BreakAndRetest neutral-reason metadata authorship disclosed. No authorship of this history correction and no author verdict/results read."
+  ],
+  "limits": [
+    "All236 source/config files pinned from immutable candidate before production imports; all155 loaded files match in every controlling run. Active sibling edits excluded.",
+    "Valid synthetic native candles and fake delayed broker transport; exact callback extracted by AST with four exact helper bodies and explicit lexical dependencies. Ready static router state is constructed, not actual process startup/reconnect/session transition.",
+    "Unique sentinel stops immediately after real orchestrator returns, before sizing/order dispatch/fills. Bookkeeping, empty pattern memory and empty-order reconciliation are fixture boundaries.",
+    "No broker/network calls, providers, paid review, PM2 activation, settings/state/source/Git mutations, customer browser or profitability calibration. Delivery/runtime remain parent-owned.",
+    "Earlier failing candidates and fixture attempts remain unchanged; logs retain minimal-fixture profile/scope diagnostics without presenting them as new defects."
+  ],
+  "filesSha256": {
+    "CORRECTED-SOURCE.json": "68b0147ff74df04fc9a8ebfd9144547e3a0a1acbc838b2146e5b7f10e6855d0c",
+    "CORRECTED-REUSED-ADMISSION-SOURCE.json": "899ecc6c8c3ca5705010c148ce5130de05e181eb89352a151380647c52282d5a",
+    "CORRECTED-NATIVE-COMPARISON.json": "27ad1b1432ff8c850fd01721838c0fc6c9cc3cdf23cf5891e3e809f59b005d44",
+    "CORRECTED-BASE-PRESERVATION.json": "f66b3c63cdd5c423900c512eecce37d3d64e7e9996e8d7e07dadcfb367b1f52d",
+    "fixtures/source-pin-corrected.json": "6e447202ca486f48b885a6c2cd842a50be3aa58305a14f4074d51e9a4d071ff4",
+    "fixtures/review-library.cjs": "fbd0924ee47b1623b2757038f564ef8711e96135d65efb56e46f8a4ff9deaa75",
+    "fixtures/owner-review.cjs": "9e23827ef8e8dedcae4eeb92ff6ab43f0a2b7b3743b8fa11d5df37ca99a5bb9d",
+    "fixtures/lifecycle-review.cjs": "fbbba1b70c09888d522909d904af0b179c88f37074403acaf0570a5dbe5eef62",
+    "fixtures/native-admission.cjs": "49f316fbd13fd7456965e9405748f776229d6cc746dc1a22c57f80e2622e8546",
+    "corrected-owner-1.json": "a7c1beed25f7339e684e69b7585ae4069dde3a4578b9e60611addc291f13acdd",
+    "corrected-owner-1.command.json": "dd8a9baeae7952d71bc547cd80beef65ef0e670e7d75629b88b493409416bf92",
+    "corrected-owner-1.stdout": "fb7b68b198bfd0ff162e24998751efed788c00523f38e3c39ac8e0abc85ab1b5",
+    "corrected-owner-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "corrected-lifecycle-1.json": "90b214c018d0367f30b91cd0c128d2c58d5b8ec7d57ef65632522fd4aeab36aa",
+    "corrected-lifecycle-1.command.json": "89012887751ead7e09ca0cd5e5c12f20eb5d4727f12a8199ea44a67f88c7f5d0",
+    "corrected-lifecycle-1.stdout": "af8660a17c8ec75c630b992abbc25213f748b430f326aaa8f381c6d481074430",
+    "corrected-lifecycle-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "corrected-lifecycle-base-1.json": "f010a651b470a63ed70044836e49a2af586fb6f1ae98961c702159de652c66c7",
+    "corrected-lifecycle-base-1.command.json": "4e149f4db4a58e0e6a8eaf28601539315cc359e5fa7c7aaadbe934eb54162685",
+    "corrected-lifecycle-base-1.stdout": "68f241a4b065100ee6ce561e2b9152120dd13acadfab25622864c91316ffa6f9",
+    "corrected-lifecycle-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "corrected-native-gap-1.json": "d0093faea314e7abb2cd6ff81c52885f6be61cef4bc83d068762b104bfb5bd4a",
+    "corrected-native-gap-1.command.json": "8231aac46e8ad33f610691bf6b0c017328efaa3191c1c0a3e21cef08ba6688a7",
+    "corrected-native-gap-1.stdout": "a515c278aa632f88fae527fbd253630b6d7ddf54e979549b598d9b2754af54e6",
+    "corrected-native-gap-1.stderr": "bfbff1140982b6023830c5c2638440a58f4f5bde14b2e5accbbd43a3f35f4dcd",
+    "corrected-native-gap-short-1.json": "60419677da5dcb980217ab9e4d829c6f7ae0bc6818552b1ab3f196ba81c8f12e",
+    "corrected-native-gap-short-1.command.json": "3fb4b97bac211331596a7765674477aa6f36015ce753b4911bba97eac82c43b5",
+    "corrected-native-gap-short-1.stdout": "02c929bcb12fd0ecf78afee2b9dd31a44da6284beffe61fb0b6d47729765aabc",
+    "corrected-native-gap-short-1.stderr": "bfbff1140982b6023830c5c2638440a58f4f5bde14b2e5accbbd43a3f35f4dcd",
+    "corrected-native-ordinary-1.json": "477bfe7c6afded0df1a80eaaf1bc042d934f9b202dec6d4fdf818677dbcb9374",
+    "corrected-native-ordinary-1.command.json": "a22b794aa433ef7ce12bb1e83d6b34386855bc28669e4c7b772e8aebf0299b30",
+    "corrected-native-ordinary-1.stdout": "b96daa88c4cc0708d51dd5a6feea3dcf95c2e4de32c59f5cceeea3793d3db946",
+    "corrected-native-ordinary-1.stderr": "5a0a890dc1a5af247f3f26d2370faf0d8ef979617c4f31370d37ae3fb4e26838"
+  }
+}

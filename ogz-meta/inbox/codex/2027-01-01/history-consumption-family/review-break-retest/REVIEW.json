@@ -1,0 +1,180 @@
+{
+  "completedAt": "2027-01-01T13:20:59.284164+00:00",
+  "question": "How does BreakAndRetest consumption of available broker-native entry history at startup/recovery fail or cost money in production?",
+  "candidateTree": "4273b39d7fd3abf3b32ec76698969e2b8e2f5a42",
+  "base": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "verdict": "Remaining reachable recovery omission reproduced; startup and forward catch-up repair credited. Candidate is not complete for the assigned startup/recovery behavior.",
+  "scope": [
+    "Only modules/BreakAndRetest.js differs in pinned candidate.",
+    "No production, settings, runtime, provider or Git mutations. Artifacts only in this review packet."
+  ],
+  "exposure": [
+    "Earlier family intake census and independent TPO native-admission execution; native fixture infrastructure reused.",
+    "Earlier BreakAndRetest reason-metadata authorship; no authorship of this history replay change and no history author reports supplied/read."
+  ],
+  "finding": {
+    "id": "BR-HISTORY-RECOVERY-1",
+    "classification": "reproduced in isolated real production admission and consumers",
+    "trigger": "Broker REST gap fill remains pending while two later native forming boundaries arrive; the second lets the closed right-boundary candle reach the registered BreakRetest owner. REST subsequently fills earlier missing break/retest candles; next native close supplies complete history.",
+    "source": [
+      "modules/BreakAndRetest.js:92-101 rejects nonadvancing current timestamps and replays only priorTime > lastCandleTime, leaving recovered interior bars permanently unobserved.",
+      "modules/BreakAndRetest.js:134-177 creates break/retest/battle state only from observed candles.",
+      "core/StrategyOrchestrator.js:1727-1741 passes full available history to the real symbol/timeframe owner and reports its neutral outcome.",
+      "core/CandleProcessor.js:1203-1209 schedules async backfill without awaiting it before native ingestion; 919-929 awaits REST; 973-1032 inserts restored candles.",
+      "run-empire-v2.js:995-1037 admits confirmed closed native bars and executes the real runner cycle.",
+      "core/TradingLoop.js:1087-1096,1363-1375,1403-1417 executes session entry gate, history warmup and the real orchestrator."
+    ],
+    "execution": {
+      "nativeLong": "native-gap-2.json",
+      "nativeShort": "native-gap-short-1.json",
+      "ordinaryNativeControl": "native-ordinary-1.json",
+      "suppliedHistories": [
+        70,
+        71,
+        72,
+        102
+      ],
+      "availableFinalCandles": 102,
+      "actualProcessedObservations": 44,
+      "chronologicalProcessedObservations": 73,
+      "missingObservations": 29,
+      "actualOwnerDecision": "neutral",
+      "chronologicalOwnerDecision": "buy / sell respectively, confidence 0.7100000000000001",
+      "entryAdmission": "pipeline.enableBreakRetest true; strategy active; entryBlock.blocked false; warmup requirement 15; actual SO.evaluate executed. Revision-only event did not evaluate."
+    },
+    "consequence": "A valid current BreakRetest candidate is omitted despite the necessary native history now being available. Full orchestrator records BreakRetest no_signal. This can remove its strategy selection/confluence contribution; no actual fill or dollar loss was measured.",
+    "downstreamObservation": {
+      "gapLongConfluence": 3,
+      "ordinaryLongConfluence": 4,
+      "gapLongSizingMultiplier": 2,
+      "ordinaryLongSizingMultiplier": 2.5,
+      "winnerBoth": "EMASMACrossover",
+      "qualification": "The complete native ordinary/gap runs also produce different observations in other stateful owners; these totals are recorded context, not an isolated proof that every downstream difference is attributable solely to BreakRetest."
+    }
+  },
+  "verification": {
+    "candidateChecks": 58,
+    "candidatePassed": 52,
+    "candidateDifferences": [
+      "buy_late_middle_state",
+      "buy_late_middle_decision",
+      "buy_earlier_prefix_state",
+      "sell_late_middle_state",
+      "sell_late_middle_decision",
+      "sell_earlier_prefix_state"
+    ],
+    "baseChecks": 58,
+    "basePassed": 33,
+    "baseCandidateChronologicalPreservation": {
+      "consumed_setup": true,
+      "restore_after_consumed_setup": true,
+      "chronological_reference_behavior": true
+    },
+    "working": [
+      "29-bar insufficient input and 30-bar initial boundary",
+      "Cold 70/101/102-bar history state and current output equal chronological observation, in both long and short fixtures",
+      "Forward gap before the later candle is observed consumes setup history",
+      "Disabled observation emits no historical entry and enables the next current long candidate",
+      "Repeated/older current events do not mutate setup state",
+      "One long/short setup emits once; repeat/old history and later restoration of five older missing bars do not resurrect consumed setup",
+      "Real REST hydration -> CandleProcessor -> TradingLoop capture -> registered owner produces current candidate",
+      "Symbol and timeframe owner scopes remain separate"
+    ],
+    "comparisonExclusions": "State-equivalence helper excludes signalLog and returned output; full computational state includes bar count, last timestamp, ATR, recent timestamps, key levels, NTZ, active break and complete battle zone. Outputs are checked separately. Sequential base/candidate consumed records, including logs and outputs, are compared without exclusions.",
+    "informationalDifference": "Earlier-prefix restoration has state/count differences in both directions, but the current decision matches in these inputs; not raised as a separate actionable finding."
+  },
+  "sourceChecks": {
+    "owner-candidate-3": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "95de4b79b68675c49b3678704329848c67c3a2d74b44164a24be38e53e303422"
+    },
+    "owner-base-3": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "7302d9dead66f0b2aaef28ae9113b7561a5c25e8bffbad1fe185ccb1078c564c"
+    },
+    "native-gap-2": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "1c27a6bdb602607f1f6400152b92cdde364c2f7a1533cb7101cdf81985acb069"
+    },
+    "native-gap-short-1": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "2904f61ce804c97296e29a354b0eb50e44024ecf5a25c71e6db96e4736cd8a0e"
+    },
+    "native-ordinary-1": {
+      "loadedFiles": 155,
+      "mismatches": {},
+      "resultSha256": "9a85d0cba4f38cd378170c316d78611460f346f665189308e083a1f195b014b1"
+    }
+  },
+  "failedAttempts": [
+    "native-gap-1.stdout/.stderr: fixture output hit EAGAIN while serializing after execution; incomplete JSON is not final evidence.",
+    "owner-base-2.stdout/.stderr: same fixture serialization limitation. Both preserved; corrected fixture awaits stdout completion.",
+    "Owner fixture attempt 1 had an unused fallback provider path typo; ordinary registered factory created the real owner. Corrected to the exact SO providers, retained prior fixture and reran final base/candidate."
+  ],
+  "limits": [
+    "Synthetic valid candles and fake delayed REST transport; isolated source execution, not live/paper broker or customer evidence.",
+    "Native callback is an exact AST-extracted body with its four exact helper bodies and explicitly supplied lexical dependencies; production SessionRouter fence/getEntryBlockStatus, CandleProcessor, runner, TradingLoop and full SO methods execute.",
+    "Ready static router state is constructed; full process startup, reconnect/session transition lifecycle and actual broker transport are not executed.",
+    "Unique fixture sentinel stops immediately after real SO.evaluate returns, before sizing/order dispatch/fills; bookkeeping, empty pattern memory and empty-order reconciliation are fixture boundaries.",
+    "Full logs retain profile-history-unavailable and scope diagnostics from the minimal fixture. They were not concealed or classified as new defects.",
+    "No calibration or profitability claim; no architecture recommendation, admission-policy change or broader strategy audit."
+  ],
+  "artifactHashes": {
+    "owner-candidate-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "native-gap-1.stderr": "1133c6b364c0d512df19bc03d3f432740c753b789a9a30e5692b690c7d9d5f72",
+    "owner-candidate-1.stdout": "28c5e82901de2fd9491ffb1b0675de42be2a92365059fcdf2a86677cdc6a49f1",
+    "native-gap-2.stderr": "bfbff1140982b6023830c5c2638440a58f4f5bde14b2e5accbbd43a3f35f4dcd",
+    "owner-base-2.command.json": "a80341fe2c2f072a22ec688fedb24a41b76be13e8ad9a83f6a42dec1633fcb8b",
+    "native-ordinary-1.command.json": "a92ae4d2ebe0f86382ff96c0a57be6895a86e8178bea787081942e82499e6bf2",
+    "native-gap-2.json": "1c27a6bdb602607f1f6400152b92cdde364c2f7a1533cb7101cdf81985acb069",
+    "owner-base-3.json": "7302d9dead66f0b2aaef28ae9113b7561a5c25e8bffbad1fe185ccb1078c564c",
+    "native-gap-1.command.json": "924ad27564a2d6167b4dba081bbab5f23f630b9d799d775f036ee06dd029d535",
+    "native-gap-short-1.command.json": "11148a74e63be9c4311b4609989a6868744493d7d63d3e2b4b652a0a1f8aa81f",
+    "native-ordinary-1.stdout": "294153d28e8b494a725d8cf7438ddb6fec60ae5f083c59bf0ee1b6628a6b674a",
+    "owner-base-3.command.json": "ab9715934b848993472f85c4f96a5f933cab994ef96f18075ad5063838bcab8b",
+    "native-gap-short-1.stderr": "bfbff1140982b6023830c5c2638440a58f4f5bde14b2e5accbbd43a3f35f4dcd",
+    "owner-candidate-3.json": "95de4b79b68675c49b3678704329848c67c3a2d74b44164a24be38e53e303422",
+    "owner-base-2.stderr": "150a69324a766c0834112bb91d93ac672e03200e2145612fb0d3dfae24713298",
+    "owner-candidate-1.command.json": "ee721ce06c000f9c4429f5454f42d915f6c09102fd926f10ae33c6ae45007396",
+    "native-gap-short-1.json": "2904f61ce804c97296e29a354b0eb50e44024ecf5a25c71e6db96e4736cd8a0e",
+    "run-attempt-1.py": "19623b17910240abeafed83e30fa05a1bf9bedf61ab41a205f343ffac1bc40dc",
+    "SOURCE.json": "5d82b713d98c7f52a2867e73e34074753b657f3978be1f93d72ab10476e300e9",
+    "owner-base-2.stdout": "a9470d15f38ad0dee34f1001f279da9fc19688f4171da25370aaa3d8370935d9",
+    "owner-candidate-2.command.json": "bb838f63e7d992afd9ab6db94436bb56772ff0dda58883465a8960c8ba395f68",
+    "LOADED-SOURCE-CHECK.json": "bbe0fa46eece88016d1351c4e730e3e95af8f197cd2f5f259590f6569c04fe7f",
+    "native-gap-1.stdout": "0b05805474bd948cceb926519f32a9185971b2ac164dcd2be5cbd6d0c1bf30b9",
+    "owner-candidate-2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-base-3.stdout": "2fe818148cfaaaffc162ba3f727f11a731e3038150a506a38c8bfdc580459a22",
+    "owner-base-1.command.json": "a1cfdaa2944c505c5cfe1662a7949194aee8ebbb6b8967b0a20d391d89ccf3df",
+    "owner-candidate-1.json": "3b94f5db567efaa49bfe36fbb03175b87b41c0c407f8927ee61ec53de5eb7a2f",
+    "owner-candidate-3.command.json": "ce943d2265a2f7f49cfcbf33b161a0d144a8a9ad004be44305dcc8dce2cee0af",
+    "native-gap-short-1.stdout": "e2427e0cc26c743738d798aba940e3e4343492081f42cd8401c729bcfaa414a6",
+    "native-gap-2.stdout": "50ad53ce1987008c8f42fae45d9cd007312ac5e7ed9a7c4d1ea2e6c9442ba14b",
+    "owner-base-1.json": "d5132c93af70772735151dd3c7573a41cf74d36b981612fd1f71aff6ac9e4a10",
+    "run.py": "daa1c8f4b9cff8888c162a739dd0e40a0f8cf4133fd05369b424a1d701b7590b",
+    "owner-candidate-3.stdout": "b4e5aa8af4fa001a937196920ca86c6ef6b51b7906af411f29768ab2722deeb5",
+    "native-ordinary-1.json": "9a85d0cba4f38cd378170c316d78611460f346f665189308e083a1f195b014b1",
+    "owner-candidate-3.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-candidate-2.stdout": "83482509b7657d597da109f8e17c0d46eb47eb46acdf96316e9282a40353dfab",
+    "owner-candidate-2.json": "95de4b79b68675c49b3678704329848c67c3a2d74b44164a24be38e53e303422",
+    "native-ordinary-1.stderr": "5a0a890dc1a5af247f3f26d2370faf0d8ef979617c4f31370d37ae3fb4e26838",
+    "owner-base-1.stdout": "1c902182e5c6f5f2f1288515426560b5ce335ca373d0d38b8c3a742c77f29e9f",
+    "native-gap-2.command.json": "c4c9228a766c1a91a905095fc712df8f5d85c0b46bd51fd8df39c49ce22fcea1",
+    "owner-base-1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "owner-base-3.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "fixtures/owner-review.cjs": "9e23827ef8e8dedcae4eeb92ff6ab43f0a2b7b3743b8fa11d5df37ca99a5bb9d",
+    "fixtures/review-library-attempt-1.cjs": "9681a52af15b7aa3f935bc5e181c07b1d931cf175c376b3a54356a2ce074e3ca",
+    "fixtures/native-admission.cjs": "49f316fbd13fd7456965e9405748f776229d6cc746dc1a22c57f80e2622e8546",
+    "fixtures/native-admission-attempt-1.cjs": "9bbbb53cd23c6f1de24cec9969bfa45e710f624948f88e41bf9fc130817be17b",
+    "fixtures/owner-review-attempt-3.cjs": "1d638c2a52411686d70ced8e3c6b11f1eb9ec8c766cb983fdd3ae3a84a1fa3cd",
+    "fixtures/review-library-attempt-2.cjs": "dfe199db7d225a735b1ec82aa2d7ccb88c280d7ae355980460a2e4345fb708a3",
+    "fixtures/source-pin.json": "82c41e7e8db0e1cc19c912ac0072093ba6e890815e29dbc88003085a2bedf28a",
+    "fixtures/review-library.cjs": "fbd0924ee47b1623b2757038f564ef8711e96135d65efb56e46f8a4ff9deaa75",
+    "fixtures/owner-review-attempt-2.cjs": "020a5bd4e7c0a86f006fe917a769fb40afde701c5263486b4f976102d73f0c5f",
+    "fixtures/owner-review-attempt-1.cjs": "4612fad0f8a3c051c85f8ad3c1cf65b4a36447bb9f60f25a858e73b3c2b7046c"
+  }
+}

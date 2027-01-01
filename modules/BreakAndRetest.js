@@ -62,6 +62,9 @@ class BreakAndRetest {
     this.lastCandleTime = null;
     this.atr = 0;
     this.recentCandles = [];     // Bounded at sessionLookback + 50
+    this.initialHistoryPrefix = [];
+    this.activeBreakTime = null;
+    this.lastSetupResetTime = null;
 
     // Signal log for debugging
     this.signalLog = [];         // Bounded at 30
@@ -92,6 +95,17 @@ class BreakAndRetest {
     if (this.lastCandleTime !== null && candleTime <= this.lastCandleTime) {
       return this._emptySignal(`Candle ${candleTime} does not advance the last evaluated candle ${this.lastCandleTime}`);
     }
+    if (this.barCount === 0) this.initialHistoryPrefix = priceHistory.slice(0, config.minimumHistoryBars - 1);
+    const observationHistory = this._restoreMissingObservations(priceHistory, config);
+    // Reconstruct only unseen prior setup observations. Each observation sees
+    // its own history prefix and cannot emit an entry for a historical candle.
+    for (let index = config.minimumHistoryBars - 1; index < observationHistory.length - 1; index++) {
+      const prior = observationHistory[index];
+      const priorTime = t(prior);
+      if (priorTime < candleTime && (this.lastCandleTime === null || priorTime > this.lastCandleTime)) {
+        this._update(prior, observationHistory.slice(0, index + 1), false);
+      }
+    }
     this.lastCandleTime = candleTime;
     this.barCount++;
     const price = c(candle);
@@ -105,6 +119,7 @@ class BreakAndRetest {
     this.recentCandles.push(candle);
     if (this.recentCandles.length > config.sessionLookback + config.recentBufferExtraBars) {
       this.recentCandles = this.recentCandles.slice(-config.sessionLookback - config.recentBufferExtraBars);
+      this.initialHistoryPrefix = [];
     }
 
     // Calculate ATR
@@ -178,6 +193,47 @@ class BreakAndRetest {
     return signal.direction === 'neutral'
       ? this._emptySignal(emitEntries ? signal.reason : 'Break/retest entries disabled; setup state observed')
       : signal;
+  }
+
+  _restoreMissingObservations(priceHistory, config) {
+    if (!this.recentCandles.length) return priceHistory;
+    const observed = new Set(this.recentCandles.map(t));
+    const available = new Map([...this.initialHistoryPrefix, ...this.recentCandles].map(row => [t(row), row]));
+    for (const row of priceHistory) available.set(t(row), row);
+    const history = [...available.values()].sort((left, right) => t(left) - t(right));
+    const completeObservedPrefix = this.barCount === this.recentCandles.length;
+    const firstIndex = completeObservedPrefix ? config.minimumHistoryBars - 1
+      : history.findIndex(row => t(row) === t(this.recentCandles[0]));
+    const firstBar = completeObservedPrefix ? 1 : this.barCount - this.recentCandles.length + 1;
+    const missingIndex = history.findIndex((row, index) => index >= firstIndex
+      && t(row) <= this.lastCandleTime && !observed.has(t(row)));
+    if (missingIndex === -1) return priceHistory;
+
+    // Revisit only the affected setup. A real entry, expiry or invalidation
+    // remains a completed lifecycle boundary, even when older bars arrive late.
+    const affectedTime = this.activeBreakTime === null ? t(history[missingIndex])
+      : Math.min(t(history[missingIndex]), this.activeBreakTime);
+    const replayIndex = history.findIndex((row, index) => index >= firstIndex
+      && t(row) >= affectedTime
+      && (this.lastSetupResetTime === null || t(row) > this.lastSetupResetTime));
+    this.barCount = firstBar + replayIndex - firstIndex - 1;
+    this.lastCandleTime = replayIndex > 0 ? t(history[replayIndex - 1]) : null;
+    this.recentCandles = history.slice(firstIndex, replayIndex)
+      .slice(-config.sessionLookback - config.recentBufferExtraBars);
+    this.activeBreak = null;
+    this.activeBreakTime = null;
+    this.battleZone = null;
+
+    // Key levels refresh on the configured observation count. Restore the
+    // preceding refresh from its own prefix, not from the newest candle.
+    this.keyLevels = [];
+    const refreshBar = this.barCount < config.keyLevelRefreshBars ? 1
+      : this.barCount - this.barCount % config.keyLevelRefreshBars;
+    const refreshIndex = firstIndex + refreshBar - firstBar;
+    if (this.barCount > 0 && refreshIndex >= 0) {
+      this._updateKeyLevels(history.slice(0, refreshIndex + 1));
+    }
+    return history;
   }
 
   // ═══════════════════════════════════════════════════════════════
@@ -323,6 +379,7 @@ class BreakAndRetest {
           levelTests: level.tests,
           source: level.source || 'sr_zone',
         };
+        this.activeBreakTime = t(candle);
         this._logSignal('BREAK_BULLISH', `Broke above ${level.price.toFixed(2)} (${level.tests}x tested)`);
         return;
       }
@@ -337,6 +394,7 @@ class BreakAndRetest {
           levelTests: level.tests,
           source: level.source || 'sr_zone',
         };
+        this.activeBreakTime = t(candle);
         this._logSignal('BREAK_BEARISH', `Broke below ${level.price.toFixed(2)} (${level.tests}x tested)`);
         return;
       }
@@ -625,7 +683,11 @@ class BreakAndRetest {
   }
 
   _resetState() {
+    if (this.lastSetupResetTime === null || this.lastCandleTime > this.lastSetupResetTime) {
+      this.lastSetupResetTime = this.lastCandleTime;
+    }
     this.activeBreak = null;
+    this.activeBreakTime = null;
     this.battleZone = null;
   }
 

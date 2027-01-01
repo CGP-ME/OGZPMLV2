@@ -1,0 +1,234 @@
+{
+  "candidateTree": "4a3e8909ee71df6ccc866da4c62f29b9c08c8fce",
+  "checks": [
+    {
+      "name": "corrected-native-gap-1_observations",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-1_exact_signal",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-1_computational_state",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-1_admission",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-1_revision_not_evaluated",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-1_loaded_sources",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_observations",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_exact_signal",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_computational_state",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_admission",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_revision_not_evaluated",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-gap-short-1_loaded_sources",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_observations",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_exact_signal",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_computational_state",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_admission",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_revision_not_evaluated",
+      "pass": true
+    },
+    {
+      "name": "corrected-native-ordinary-1_loaded_sources",
+      "pass": true
+    }
+  ],
+  "runs": [
+    {
+      "label": "corrected-native-gap-1",
+      "summary": {
+        "mode": "gap",
+        "mirror": false,
+        "suppliedAfterRecovery": 102,
+        "actualBars": 73,
+        "expectedBars": 73,
+        "actualDecision": "buy",
+        "expectedDecision": "buy",
+        "pendingJobs": 1
+      },
+      "confidence": 0.7100000000000001,
+      "levels": {
+        "stopLoss": 110.81112426261852,
+        "takeProfit": 114.53331360607221,
+        "pt2": 112
+      },
+      "suppliedEvaluations": [
+        70,
+        71,
+        72,
+        102
+      ],
+      "entriesBlocked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "loadedSourceCount": 155
+    },
+    {
+      "label": "corrected-native-gap-short-1",
+      "summary": {
+        "mode": "gap",
+        "mirror": true,
+        "suppliedAfterRecovery": 102,
+        "actualBars": 73,
+        "expectedBars": 73,
+        "actualDecision": "sell",
+        "expectedDecision": "sell",
+        "pendingJobs": 1
+      },
+      "confidence": 0.7100000000000001,
+      "levels": {
+        "stopLoss": 129.1888757373815,
+        "takeProfit": 125.46668639392777,
+        "pt2": 128
+      },
+      "suppliedEvaluations": [
+        70,
+        71,
+        72,
+        102
+      ],
+      "entriesBlocked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "loadedSourceCount": 155
+    },
+    {
+      "label": "corrected-native-ordinary-1",
+      "summary": {
+        "mode": "ordinary",
+        "mirror": false,
+        "suppliedAfterRecovery": 102,
+        "actualBars": 73,
+        "expectedBars": 73,
+        "actualDecision": "buy",
+        "expectedDecision": "buy",
+        "pendingJobs": 0
+      },
+      "confidence": 0.7100000000000001,
+      "levels": {
+        "stopLoss": 110.81112426261852,
+        "takeProfit": 114.53331360607221,
+        "pt2": 112
+      },
+      "suppliedEvaluations": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "entriesBlocked": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "loadedSourceCount": 155
+    }
+  ],
+  "exclusions": "Computational state omits output and signalLog. Raw producer output separately compared exactly to registered reference signalData; entry admission and revision guard explicitly checked."
+}

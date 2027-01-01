@@ -1,0 +1,27 @@
+{
+  "candidateTree": "4a3e8909ee71df6ccc866da4c62f29b9c08c8fce",
+  "checks": [
+    {
+      "case": "repeat_and_revision",
+      "label": "long",
+      "pass": true
+    },
+    {
+      "case": "repeat_and_revision",
+      "label": "short",
+      "pass": true
+    },
+    {
+      "case": "consumed_setup",
+      "direction": "buy",
+      "pass": true
+    },
+    {
+      "case": "consumed_setup",
+      "direction": "sell",
+      "pass": true
+    }
+  ],
+  "limits": "Repeat/revision/current comparison executes exact current basecb2ecffe. Original sequential consumed records retained base0a100f905; BreakAndRetest base source identity must match, validated below. Other missing-history behavior intentionally changes.",
+  "historicalBaseOwnerMatchesCurrentBase": true
+}

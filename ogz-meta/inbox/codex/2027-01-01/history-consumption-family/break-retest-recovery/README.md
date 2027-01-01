@@ -1,0 +1,37 @@
+# BreakRetest restored-history owner correction
+
+The candidate consumes restored native bars inside its retained observation history before evaluating the current candle. The reproduced late-interior gap now produces the same current long/short DTO and computational state as chronological observation; historical reconstruction cannot execute the entry-reading branch. This is author verification, awaiting independent review and parent delivery/runtime verification.
+
+Only `modules/BreakAndRetest.js` was edited in this assignment. Its frozen SHA256 is `170422775c742b39d5880134cf9ab8d6657a7d2f345944b020f0091c81e22b77`. The takeover owner SHA256 was `035958954b8ab723c690d7a03c087847c3a4b0e885e6b7355e260c61303b1116`; its bytes are retained in `fixtures/source-pin.json`. Takeover HEAD was `07d81643365b0c8f5455ea78dd129228e504eea1`. Parent concurrently delivered other work; HEAD at this receipt is `cb2ecffe1091479c5150a609bec41c9939731785`. Exact loaded hashes for all 155 production modules in each completed run are in `SOURCE.json` and each result.
+
+The source change extends the existing owner observation loop (`modules/BreakAndRetest.js:98`) and existing recent-candle buffer (`:118`). `_restoreMissingObservations` (`:198`) merges currently supplied valid history with owned observations, identifies restored timestamps, and replays the affected setup from chronological prefixes. The active break timestamp (`:382`, `:397`) identifies its beginning; the last real entry/expiry/invalidation reset timestamp (`:685`) prevents replay from reopening a completed setup. The configured key-level refresh is reconstructed from its own preceding prefix. Current evaluation, entry logic, settings, and the repeated/older-event guard remain in place.
+
+The retained candle buffer keeps its existing `sessionLookback + recentBufferExtraBars` bound (146 with the current configuration). A minimum-history prefix (29 with current configuration) is retained only before that buffer first trims, then discarded. There is no lifetime candle duplicate, per-bar state snapshot ledger, generic wrapper, new throw, config edit, or historical order dispatch. The repair does not classify arbitrary missing history older than retained owner chronology after rollover; that remains an explicit retention boundary.
+
+Actual execution: the exact independent owner fixture was copied into this author packet and run against the takeover source and current source through the isolated launcher. Before edit, 52/58 checks passed: restored late-middle history left 44 observations versus 73 and missed current BUY/SELL candidates; earlier-prefix restoration also disagreed on state. The candidate passes 58/58 and matches the full current candidate DTO, including price/stop/target/confidence. These checks cover cold startup, forward gaps, earlier prefix, late interior recovery, disabled observation, repeated/older events, consumed entries, scope separation and actual CandleProcessor hydration/decision capture.
+
+Additional real-owner lifecycle contrasts pass 27/27 on the candidate: restored active battle age, recovery after buffer rollover with a 250-row supplied window, retest-wait expiry, battle expiry, completed-entry preservation, and later re-arming. Both directions retain actual entry events at bars 101 and 224; the second full DTO matches chronological reference. Instrumented actual entry logs all came from calls with entries enabled. The takeover source has 20 behavior failures in these added contrasts, plus two expected candidate-metadata checks that do not describe old-source memory defects. Five checks pass.
+
+Failed attempts are retained. `fixture-setup-attempt-1.*` records a missing fixture after a fixture-construction script failed before source execution. `lifecycle-previous1.*` records a fixture TypeError from reading candidate-only `initialHistoryPrefix` on the previous owner; the exact first fixture is `fixtures/lifecycle-contrasts-attempt1.cjs`. The final fixture explicitly tests that field only as a metadata condition and both versions complete in attempt 2. `lifecycle-candidate1.*` remains as the earlier successful 27-check run. These fixture failures are not production defects.
+
+Commands (stdout/stderr are preserved under the labels in `SOURCE.json`):
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/owner-recovery.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/source-pin.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/owner-recovery.cjs previous source-pin.json
+```
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/owner-recovery.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/source-pin.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/owner-recovery.cjs candidate source-pin.json
+```
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/lifecycle-contrasts.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/source-pin.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/lifecycle-contrasts.cjs previous source-pin.json
+```
+
+```sh
+python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/lifecycle-contrasts.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/review-library.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/source-pin.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/break-retest-recovery/fixtures/lifecycle-contrasts.cjs candidate source-pin.json
+```
+
+Source custody: `candidate-vs-takeover.diff` isolates this correction from the already-present startup observation edit. `candidate-vs-HEAD.diff` includes that earlier startup edit because it was still uncommitted at takeover. `git diff --check -- modules/BreakAndRetest.js` exited 0. The report was read in full after writing.
+
+Limits: fixtures use valid synthetic native candles, actual production registered closures/owner methods, and actual hydration/capture methods. This author packet does not rerun the separate asynchronous native callback/admission fixture; the independent review packet preserves that earlier reachable-path evidence. There were no broker/network calls, orders, PM2 changes, activation, customer-visible observations or profitability calibration. No source files outside this owner were edited, and no Git mutation occurred. Unrelated dirty work and frozen TPO/LS/ORB/SMS packets were preserved. Parent owns independent review, atomic delivery, catalog/CHANGELOG updates and actual runtime proof.
