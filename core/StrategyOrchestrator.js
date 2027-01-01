@@ -1890,7 +1890,7 @@ class StrategyOrchestrator {
         const tpo = scopedTpoIntegration.update({
           ...latestCandle,
           t: tpoBarTimestamp,
-        }, ctx.entriesEnabled);
+        }, ctx.entriesEnabled, candles);
 
         if (tpo?.evaluation) return { evaluation: tpo.evaluation };
         if (!tpo || !tpo.signal) return null;
@@ -2239,7 +2239,7 @@ class StrategyOrchestrator {
    * @param {Array} patterns - From EnhancedPatternRecognition.analyzePatterns()
    * @param {Object} regime - TradingLoop projection of RegimeDetector.detect()
    * @param {Array} priceHistory - Candle history
-   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, mtf, tpoResult, price }
+   * @param {Object} extras - { emaCrossoverSignal, maDynamicSRSignal, mtf, price }
    * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }
    */
   evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {

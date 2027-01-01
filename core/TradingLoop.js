@@ -20,7 +20,7 @@
 
 'use strict';
 
-const { c: _c, o: _o, h: _h, l: _l, v: _v, t: _t } = require('./CandleHelper');
+const { c: _c } = require('./CandleHelper');
 const { getInstance: getStateManager } = require('./StateManager');
 const { RegimeDetector } = require('./RegimeDetector');
 const FeatureExtractor = require('./FeatureExtractor');
@@ -1396,7 +1396,7 @@ class TradingLoop {
     }
 
     // ─── GATHER DATA ───
-    const { indicators, patterns, featureRecord, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure } = this._gatherData(price, symCtx, symbol, marketData, analysisTimeframe, decisionInput);
+    const { indicators, patterns, featureRecord, regime, fibLevels, nearestFibLevel, nearestStructure } = this._gatherData(price, symCtx, symbol, marketData, analysisTimeframe, decisionInput);
     const patternScope = this._patternScope(symbol, analysisTimeframe);
 
     // ─── RUN ORCHESTRATOR ───
@@ -1406,7 +1406,6 @@ class TradingLoop {
         emaCrossoverSignal: decisionInput.emaCrossoverSignal,
         maDynamicSRSignal: decisionInput.maDynamicSRSignal,
         // 2026-05-04: breakRetestSignal removed — orchestrator now owns BreakAndRetest instance directly.
-        tpoResult,
         price,
         fibLevels,
         nearestFibLevel,
@@ -2143,20 +2142,7 @@ class TradingLoop {
 
     const nearestStructure = this._nearestStructure(price, nearestFibLevel, decisionInput.structure);
 
-    // TPO
-    let tpoResult = null;
-    if (this.ctx.ogzTpo && priceHistory.length > 0) {
-      const latestCandle = priceHistory[priceHistory.length - 1];
-      tpoResult = this.ctx.ogzTpo.update({
-        o: _o(latestCandle), h: _h(latestCandle), l: _l(latestCandle), c: _c(latestCandle),
-        t: latestCandle.etime ?? latestCandle.timestamp ?? latestCandle.time ?? latestCandle.t ?? Date.now()
-      }, ConfigLoader.get('pipeline.enableOGZTPO'));
-      if (tpoResult?.signal) {
-        console.log(`\n🎯 OGZ TPO Signal: ${tpoResult.signal.action} (${tpoResult.signal.zone}) | Strength: ${(tpoResult.signal.strength * 100).toFixed(2)}%`);
-      }
-    }
-
-    return { indicators, patterns, featureRecord, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure };
+    return { indicators, patterns, featureRecord, regime, fibLevels, nearestFibLevel, nearestStructure };
   }
 
   _nearestStructure(price, nearestFibLevel = null, sr = null) {

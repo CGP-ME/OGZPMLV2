@@ -2143,7 +2143,7 @@ describe('TradingLoop trace spine', () => {
     }
   });
 
-  test('passes the canonical OGZ TPO pipeline switch to the runner-injected TPO instance', () => {
+  test('leaves TPO observation with the registered strategy owner', () => {
     const ogzTpo = { update: jest.fn(() => ({ enabled: false })) };
     const originalGet = ConfigLoader.get.bind(ConfigLoader);
     const getSpy = jest.spyOn(ConfigLoader, 'get').mockImplementation((key, defaultValue) => {
@@ -2169,14 +2169,16 @@ describe('TradingLoop trace spine', () => {
         ogzTpo,
       }));
 
-      loop._gatherData(100, null, 'TSLA', { volume: 1000, timestamp: 1700000000009 });
+      const data = loop._gatherData(100, { fibonacciDetector: null }, 'TSLA',
+        { volume: 1000, timestamp: 1700000000009 }, '15m', {
+          priceHistory: candles(10),
+          indicators: { rsi: 55, superTrendDirection: 'sideways', atr: 1 },
+          regimeInputContext: { timeframe: '15m', atrPeriod: 14 },
+          structure: null,
+        });
 
-      expect(ogzTpo.update).toHaveBeenCalledWith(expect.objectContaining({
-        o: 100,
-        h: 101,
-        l: 99,
-        c: 100,
-      }), false);
+      expect(ogzTpo.update).not.toHaveBeenCalled();
+      expect(data).not.toHaveProperty('tpoResult');
     } finally {
       getSpy.mockRestore();
     }

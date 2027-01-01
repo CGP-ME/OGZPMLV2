@@ -164,6 +164,8 @@ class OgzTpoIntegration extends EventEmitter {
         };
         this.barCounter = 0;
         this.lastBarTimestamp = null;
+        this.warmupObservations = [];
+        this.existingBarTimestamps = [];
         
         // Last computed results
         this.lastResult = null;
@@ -220,9 +222,11 @@ class OgzTpoIntegration extends EventEmitter {
     /**
      * Update with new candle data
      * @param {Object} candle - OHLC candle {o, h, l, c, t}
+     * @param {boolean} entriesEnabled - Whether the current candle may produce an entry
+     * @param {Object[]} priceHistory - Native history for this instance's symbol/timeframe
      * @returns {Object} Update result with signal and oscillator state
      */
-    update(candle, entriesEnabled) {
+    update(candle, entriesEnabled, priceHistory = []) {
         this.config = normalizeConfig(this.configProvider());
         this.existingTpo.configure({
             normLength: this.config.normLength,
@@ -230,39 +234,65 @@ class OgzTpoIntegration extends EventEmitter {
             volLength: this.config.volLength,
             lagBars: this.config.lagBars,
         });
-        this.entriesEnabled = entriesEnabled;
-        const rawBarTimestamp = candleBarTimestamp(candle);
+        const rawBarTimestamp = priceHistory.length > 0
+            ? normalizeTimestampIdentity(candle.etime ?? t(candle))
+            : candleBarTimestamp(candle);
         const candleTimestamp = rawBarTimestamp ?? this.lastBarTimestamp ?? MISSING_TIMESTAMP_BAR;
-        const isSameBarUpdate = this.lastBarTimestamp !== null && this.lastBarTimestamp === candleTimestamp;
-        if (!isSameBarUpdate) {
-            this.barCounter += 1;
-            this.lastBarTimestamp = candleTimestamp;
+
+        // Hydration and gap recovery provide native bars that this scoped owner
+        // has not observed. Ingest those bars in order without evaluating entries
+        // or emitting historical signals. The current candle is evaluated once below.
+        const suppliedHistory = new Map();
+        for (const historicalCandle of priceHistory) {
+            const timestamp = normalizeTimestampIdentity(historicalCandle.etime ?? t(historicalCandle));
+            if (timestamp !== null && timestamp <= candleTimestamp) {
+                suppliedHistory.set(timestamp, historicalCandle);
+            }
         }
+        let chronologicalHistory = [...suppliedHistory].sort((a, b) => a[0] - b[0]);
+        const observedTimestamps = new Set([
+            ...this.warmupObservations.map(row => row.t),
+            ...this.existingBarTimestamps,
+            ...this.candleHistory.timestamps,
+        ]);
+        if (this.lastBarTimestamp !== null && chronologicalHistory.some(([timestamp]) =>
+            timestamp <= this.lastBarTimestamp && !observedTimestamps.has(timestamp))) {
+            // REST recovery can insert bars after a newer bar was observed. Reuse
+            // the comparison oscillator's owned OHLC arrays and the bounded initial
+            // warmup prefix, so reconstruction does not discard an older recurrence.
+            const observations = new Map(this.warmupObservations.map(row => [row.t, row]));
+            this.existingBarTimestamps.forEach((timestamp, index) => observations.set(timestamp, {
+                t: timestamp, c: this.existingTpo.closes[index],
+                h: this.existingTpo.highs[index], l: this.existingTpo.lows[index],
+            }));
+            this.candleHistory.timestamps.forEach((timestamp, index) => observations.set(timestamp, {
+                t: timestamp, c: this.candleHistory.closes[index],
+                h: this.candleHistory.highs[index], l: this.candleHistory.lows[index],
+            }));
+            for (const [timestamp, row] of chronologicalHistory) observations.set(timestamp, row);
+            chronologicalHistory = [...observations].sort((a, b) => a[0] - b[0]);
+            // Recovered observations neither emit entries nor age an existing live
+            // signal. The normal current-candle evaluation owns that policy below.
+            const earlierCount = chronologicalHistory.filter(([timestamp]) => timestamp <= this.lastBarTimestamp).length;
+            this.barCounter -= earlierCount;
+            this.stats.totalUpdates -= earlierCount;
+            if (candleTimestamp === this.lastBarTimestamp) this.stats.totalUpdates += 1;
+            this.candleHistory = { closes: [], highs: [], lows: [], timestamps: [] };
+            this.existingTpo.reset();
+            this.lastBarTimestamp = null;
+            this.warmupObservations = [];
+            this.existingBarTimestamps = [];
+        }
+        for (const [timestamp, historicalCandle] of chronologicalHistory) {
+            if (timestamp < candleTimestamp
+                && (this.lastBarTimestamp === null || timestamp > this.lastBarTimestamp)) {
+                this._observeCandle(historicalCandle, timestamp);
+            }
+        }
+
+        this.entriesEnabled = entriesEnabled;
+        this._observeCandle(candle, candleTimestamp);
         const currentBarIndex = this.barCounter;
-        
-        // Add to history, replacing same-timestamp updates so TTL tracks closed bars.
-        if (isSameBarUpdate && this.candleHistory.closes.length > 0) {
-            const lastIdx = this.candleHistory.closes.length - 1;
-            this.candleHistory.closes[lastIdx] = c(candle);
-            this.candleHistory.highs[lastIdx] = h(candle);
-            this.candleHistory.lows[lastIdx] = l(candle);
-            this.candleHistory.timestamps[lastIdx] = candleTimestamp;
-        } else {
-            this.candleHistory.closes.push(c(candle));
-            this.candleHistory.highs.push(h(candle));
-            this.candleHistory.lows.push(l(candle));
-            this.candleHistory.timestamps.push(candleTimestamp);
-        }
-        
-        // Trim to max history
-        while (this.candleHistory.closes.length > this.config.maxHistory) {
-            this.candleHistory.closes.shift();
-            this.candleHistory.highs.shift();
-            this.candleHistory.lows.shift();
-            this.candleHistory.timestamps.shift();
-        }
-        
-        this.stats.totalUpdates++;
         
         // Need minimum data for calculation
         if (this.candleHistory.closes.length < this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')) {
@@ -293,10 +323,7 @@ class OgzTpoIntegration extends EventEmitter {
         // Detect signals from new TPO
         const newSignal = detectTpoCrossover(tpoResult, lastIdx);
         
-        // Update existing TPO if available (for A/B)
-        let existingSignal = null;
-        this.existingTpo.update(candle);
-        existingSignal = this.existingTpo.getValues()?.signal || null;
+        const existingSignal = this.existingTpo.getValues()?.signal || null;
         
         // Disabling entries must not create a gap in either oscillator's candle history.
         if (!this.entriesEnabled) {
@@ -393,6 +420,50 @@ class OgzTpoIntegration extends EventEmitter {
             filters,
             stats: this.stats
         };
+    }
+
+    _observeCandle(candle, candleTimestamp) {
+        const isSameBarUpdate = this.lastBarTimestamp !== null && this.lastBarTimestamp === candleTimestamp;
+        if (!isSameBarUpdate) {
+            this.barCounter += 1;
+            this.lastBarTimestamp = candleTimestamp;
+        }
+        if (isSameBarUpdate && this.candleHistory.closes.length > 0) {
+            const lastIdx = this.candleHistory.closes.length - 1;
+            this.candleHistory.closes[lastIdx] = c(candle);
+            this.candleHistory.highs[lastIdx] = h(candle);
+            this.candleHistory.lows[lastIdx] = l(candle);
+            this.candleHistory.timestamps[lastIdx] = candleTimestamp;
+        } else {
+            this.candleHistory.closes.push(c(candle));
+            this.candleHistory.highs.push(h(candle));
+            this.candleHistory.lows.push(l(candle));
+            this.candleHistory.timestamps.push(candleTimestamp);
+        }
+        while (this.candleHistory.closes.length > this.config.maxHistory) {
+            this.candleHistory.closes.shift();
+            this.candleHistory.highs.shift();
+            this.candleHistory.lows.shift();
+            this.candleHistory.timestamps.shift();
+        }
+        this.stats.totalUpdates++;
+        if (this.candleHistory.closes.length >= this.config.normLength
+            + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')) {
+            this.existingTpo.update(candle, isSameBarUpdate);
+            if (isSameBarUpdate && this.existingBarTimestamps.length > 0) {
+                this.existingBarTimestamps[this.existingBarTimestamps.length - 1] = candleTimestamp;
+            } else {
+                this.existingBarTimestamps.push(candleTimestamp);
+            }
+        } else if (this.existingBarTimestamps.length === 0) {
+            const observation = { t: candleTimestamp, c: c(candle), h: h(candle), l: l(candle) };
+            if (isSameBarUpdate && this.warmupObservations.length > 0) {
+                this.warmupObservations[this.warmupObservations.length - 1] = observation;
+            } else {
+                this.warmupObservations.push(observation);
+            }
+            while (this.warmupObservations.length > this.config.maxHistory) this.warmupObservations.shift();
+        }
     }
 
     _evaluateSignalFilters(newSignal, confluenceMatch) {
@@ -501,6 +572,8 @@ class OgzTpoIntegration extends EventEmitter {
         this.candleHistory = { closes: [], highs: [], lows: [], timestamps: [] };
         this.barCounter = 0;
         this.lastBarTimestamp = null;
+        this.warmupObservations = [];
+        this.existingBarTimestamps = [];
         this.lastResult = null;
         this.lastSignal = null;
         this.lastSignalBarIndex = null;

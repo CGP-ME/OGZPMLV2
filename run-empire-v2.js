@@ -541,7 +541,6 @@ const TRAIDecisionModule = loader.get('core', 'TRAIDecisionModule');
 const { createBrokerAdapter } = require('./brokers/BrokerFactory');
 const { normalizeOhlc, normalizeVolume, toTimestampMs } = require('./foundation/ohlc-normalize');
 const TierFeatureFlags = require('./TierFeatureFlags'); // Keep direct - in root not core
-const OgzTpoIntegration = loader.get('core', 'OgzTpoIntegration');
 
 /**
  * CHANGE 2026-01-29: Get correct display labels based on market type
@@ -652,15 +651,6 @@ class OGZPrimeV14Bot {
     }
     this.patternChecker = new EnhancedPatternChecker();
     console.log('[CHECKPOINT-009] EnhancedPatternChecker created');
-
-    // Initialize OGZ Two-Pole Oscillator (pure function implementation from V2)
-    this.ogzTpo = this.tierFlagManager.isEnabled('ogzTpoEnabled')
-      ? OgzTpoIntegration.fromTierFlags(this.tierFlagManager)
-      : null;
-
-    if (this.ogzTpo) {
-      console.log('OGZ TPO initialized with mode:', this.ogzTpo.config.mode);
-    }
 
     // CHANGE 665: Initialize TradingProfileManager for manual profile switching
     // AUTO-SWITCHING DISABLED - profiles are user-controlled only
@@ -1448,7 +1438,6 @@ class OGZPrimeV14Bot {
       maDynamicSRSignal: this.maDynamicSRSignal,
       // 2026-05-04: breakRetestSignal removed — orchestrator owns the instance directly.
       volumeProfile: this.volumeProfile,
-      ogzTpo: this.ogzTpo,
       fibonacciDetector: this.fibonacciDetector,
       runner: this  // Self reference for makeTradeDecision
     });

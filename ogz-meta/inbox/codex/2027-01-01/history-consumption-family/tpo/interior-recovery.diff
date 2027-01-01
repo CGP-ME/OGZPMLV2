@@ -1,0 +1,86 @@
+--- previous/core/OgzTpoIntegration.js
++++ revised/core/OgzTpoIntegration.js
+@@ -165,6 +165,8 @@
+         this.barCounter = 0;
+         this.lastBarTimestamp = null;
+         this.firstBarTimestamp = null;
++        this.warmupObservations = [];
++        this.existingBarTimestamps = [];
+         
+         // Last computed results
+         this.lastResult = null;
+@@ -248,12 +250,30 @@
+                 suppliedHistory.set(timestamp, historicalCandle);
+             }
+         }
+-        const chronologicalHistory = [...suppliedHistory].sort((a, b) => a[0] - b[0]);
+-        if (this.firstBarTimestamp !== null && chronologicalHistory.length > 0
+-            && chronologicalHistory[0][0] < this.firstBarTimestamp) {
+-            // A later REST recovery can extend an initially short history. Rebuild
+-            // observations, keeping the live bar clock and any live signal's age.
+-            // Earlier recovered candles must not age TTL or emit historical entries.
++        let chronologicalHistory = [...suppliedHistory].sort((a, b) => a[0] - b[0]);
++        const observedTimestamps = new Set([
++            ...this.warmupObservations.map(row => row.t),
++            ...this.existingBarTimestamps,
++            ...this.candleHistory.timestamps,
++        ]);
++        if (this.lastBarTimestamp !== null && chronologicalHistory.some(([timestamp]) =>
++            timestamp <= this.lastBarTimestamp && !observedTimestamps.has(timestamp))) {
++            // REST recovery can insert bars after a newer bar was observed. Reuse
++            // the comparison oscillator's owned OHLC arrays and the bounded initial
++            // warmup prefix, so reconstruction does not discard an older recurrence.
++            const observations = new Map(this.warmupObservations.map(row => [row.t, row]));
++            this.existingBarTimestamps.forEach((timestamp, index) => observations.set(timestamp, {
++                t: timestamp, c: this.existingTpo.closes[index],
++                h: this.existingTpo.highs[index], l: this.existingTpo.lows[index],
++            }));
++            this.candleHistory.timestamps.forEach((timestamp, index) => observations.set(timestamp, {
++                t: timestamp, c: this.candleHistory.closes[index],
++                h: this.candleHistory.highs[index], l: this.candleHistory.lows[index],
++            }));
++            for (const [timestamp, row] of chronologicalHistory) observations.set(timestamp, row);
++            chronologicalHistory = [...observations].sort((a, b) => a[0] - b[0]);
++            // Recovered observations neither emit entries nor age an existing live
++            // signal. The normal current-candle evaluation owns that policy below.
+             const earlierCount = chronologicalHistory.filter(([timestamp]) => timestamp <= this.lastBarTimestamp).length;
+             this.barCounter -= earlierCount;
+             this.stats.totalUpdates -= earlierCount;
+@@ -262,6 +282,8 @@
+             this.existingTpo.reset();
+             this.lastBarTimestamp = null;
+             this.firstBarTimestamp = null;
++            this.warmupObservations = [];
++            this.existingBarTimestamps = [];
+         }
+         for (const [timestamp, historicalCandle] of chronologicalHistory) {
+             if (timestamp < candleTimestamp
+@@ -431,6 +453,19 @@
+         if (this.candleHistory.closes.length >= this.config.normLength
+             + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')) {
+             this.existingTpo.update(candle, isSameBarUpdate);
++            if (isSameBarUpdate && this.existingBarTimestamps.length > 0) {
++                this.existingBarTimestamps[this.existingBarTimestamps.length - 1] = candleTimestamp;
++            } else {
++                this.existingBarTimestamps.push(candleTimestamp);
++            }
++        } else if (this.existingBarTimestamps.length === 0) {
++            const observation = { t: candleTimestamp, c: c(candle), h: h(candle), l: l(candle) };
++            if (isSameBarUpdate && this.warmupObservations.length > 0) {
++                this.warmupObservations[this.warmupObservations.length - 1] = observation;
++            } else {
++                this.warmupObservations.push(observation);
++            }
++            while (this.warmupObservations.length > this.config.maxHistory) this.warmupObservations.shift();
+         }
+     }
+ 
+@@ -541,6 +576,8 @@
+         this.barCounter = 0;
+         this.lastBarTimestamp = null;
+         this.firstBarTimestamp = null;
++        this.warmupObservations = [];
++        this.existingBarTimestamps = [];
+         this.lastResult = null;
+         this.lastSignal = null;
+         this.lastSignalBarIndex = null;

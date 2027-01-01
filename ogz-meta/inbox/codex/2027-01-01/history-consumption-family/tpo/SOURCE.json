@@ -1,0 +1,9 @@
+{
+  "base": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "ownedSourceSha256": {
+    "core/OgzTpoIntegration.js": "2aa9a2bd3192cef4dab9705d32994511dc7a070f84aff89d283b12b40d0c1ae8",
+    "core/StrategyOrchestrator.js": "57b0077dc955263a43368fca9ab599eff899d5bf509fadb02e953d50d285db5f",
+    "core/indicators/TwoPoleOscillator.js": "5cfcf075cf4bc89780b67950ae9c5f7322da646b9b9e5d584290baffda039bcd"
+  },
+  "fixtureSha256": "e1cbb7203f4036ccf5e5c3ce1b547c7af0a7bf3a764e52e20211748f0bc4a6d2"
+}

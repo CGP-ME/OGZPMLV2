@@ -394,13 +394,14 @@ class PipelineSnapshot {
       'indicatorEngine', 'tradingBrain', 'regimeDetector', 'patternChecker',
       'emaCrossover', 'maDynamicSR', 'mtfAdapter',
       'trai', 'riskManager', 'maxProfitManager', 'executionLayer',
-      'fibDetector', 'srDetector', 'ogzTpo'
+      'fibDetector', 'srDetector'
     ];
 
     for (const name of modules) {
       health[name] = bot[name] != null ? 'loaded' : 'missing';
     }
     health.liquiditySweep = bot.strategyOrchestrator?.liquiditySweepModule != null ? 'loaded' : 'missing';
+    health.ogzTpo = bot.strategyOrchestrator?.tpoIntegration != null ? 'loaded' : 'missing';
 
     return health;
   }

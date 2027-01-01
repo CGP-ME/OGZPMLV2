@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/intake/fixtures/history-intake.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/intake/fixtures/pinned-dependencies.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/history-consumption-family/intake/fixtures/history-intake.cjs"
+  ],
+  "started": "2027-01-01T12:42:26.263287+00:00",
+  "finished": "2027-01-01T12:42:33.168847+00:00",
+  "exitCode": 0,
+  "fixtureSha256": "d526ffa40fee9166e90f92c7c0462415ee402c9d7288d1c76f0224b8c865e5de",
+  "stdoutSha256": "5e82d687a5d6dd909fe90f34b2ffeabbe3f636f25a4fa49f2e7539ed1e6e50d6"
+}

@@ -1,0 +1,231 @@
+{
+  "question": "How does the registered OGZTPO owner consumption of already available native candle history at startup/recovery fail or cost money in production?",
+  "baseCommit": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "firstCandidateTree": "88a9fe5003c34e7cd5052aef27b2ae5e80719dcb",
+  "correctedCandidateTree": "124e41d9371b523fe933b0e04e3636a9d35b523a",
+  "reviewResult": "Completed independent executable review; the original interior-recovery omission was reproduced through supported native admission and is corrected in the second candidate. No unresolved failure observed within executed scope.",
+  "findings": [
+    {
+      "id": "TPO-HISTORY-R1",
+      "status": "corrected_and_independently_reverified",
+      "firstTree": "88a9fe5003c34e7cd5052aef27b2ae5e80719dcb",
+      "correctedTree": "124e41d9371b523fe933b0e04e3636a9d35b523a",
+      "trigger": "Kraken forming-bar native callbacks continue through another candle boundary while a scoped REST gap request remains pending; the later completed response inserts missing interior bars into existing native history.",
+      "firstCandidateCause": "OgzTpoIntegration only rebuilt if supplied history began before firstBarTimestamp, and otherwise skipped supplied timestamps at/before lastBarTimestamp.",
+      "producerAndConsumerReferences": [
+        "brokers/KrakenIBrokerAdapter.js:400",
+        "core/SessionRouter.js:1289",
+        "run-empire-v2.js:985",
+        "run-empire-v2.js:1010",
+        "core/CandleProcessor.js:1203",
+        "core/CandleProcessor.js:919",
+        "core/CandleProcessor.js:973",
+        "core/TradingLoop.js:1363",
+        "core/TradingLoop.js:1403",
+        "core/StrategyOrchestrator.js:1868",
+        "core/OgzTpoIntegration.js:252"
+      ],
+      "nativeFirstCandidate": {
+        "supplied": 102,
+        "owned": 73,
+        "barCounter": 73
+      },
+      "nativeCorrected": {
+        "supplied": 102,
+        "owned": 102,
+        "barCounter": 73
+      },
+      "observedConsequence": "Incorrect oscillator inputs changed registered owner entry candidates: first candidate missed both a SELL and a BUY produced by chronological processing. Actual fills, profitability or financial loss were not claimed.",
+      "firstCandidateCandidateDifferences": [
+        {
+          "index": 107,
+          "actual": {
+            "evaluation": {
+              "status": "no_signal",
+              "reason": "No valid TPO crossover on this candle"
+            }
+          },
+          "expectedAction": "SELL",
+          "expectedStrength": 0.042650104616621554
+        },
+        {
+          "index": 129,
+          "actual": {
+            "evaluation": {
+              "status": "no_signal",
+              "reason": "No valid TPO crossover on this candle"
+            }
+          },
+          "expectedAction": "BUY",
+          "expectedStrength": 0.03632700944051326
+        }
+      ],
+      "correctedDecisionDifferences": 0
+    }
+  ],
+  "checks": {
+    "original": {
+      "total": 33,
+      "passed": 31,
+      "failed": [
+        {
+          "name": "late_middle_history_numeric_equivalence",
+          "pass": false,
+          "supplied": 101,
+          "retained": 72
+        },
+        {
+          "name": "production_late_gap_history_consumed",
+          "pass": false,
+          "supplied": 101,
+          "consumed": 72
+        }
+      ]
+    },
+    "corrected": {
+      "total": 33,
+      "passed": 33,
+      "failed": []
+    }
+  },
+  "coverage": [
+    "Startup registered history lengths 8,29,30,80,200,250; current configured maxHistory=200.",
+    "Sequential oscillator reference uses the same canonical end timestamp supplied by the actual registered caller.",
+    "Identical repeated-bar numeric stability; disabled entry history observation; re-enable; independent symbols and timeframes.",
+    "Forward gap, earlier-prefix recovery and interior gap recovery, with both BUY/SELL chronological signal contrasts.",
+    "Actual runner REST hydration before first owner evaluation; actual CandleProcessor gap ingestion and TradingLoop.captureDecisionInput.",
+    "Actual TradingLoop._gatherData does not invoke injected obsolete root TPO or update registered owner a second time; actual PipelineSnapshot health reads registered owner presence.",
+    "Native Kraken forming-candle callback, SessionRouter callback fence and entry block status, asynchronous scoped REST gap fetch/completion, actual runner/TradingLoop warmup gates and full StrategyOrchestrator.evaluate.",
+    "Candle revision callback contrast does not trigger a new entry evaluation."
+  ],
+  "rootOwnership": {
+    "duplicateUpdateCalls": 0,
+    "gatheredKeys": [
+      "indicators",
+      "patterns",
+      "featureRecord",
+      "regime",
+      "fibLevels",
+      "nearestFibLevel",
+      "nearestStructure"
+    ],
+    "loadedHealth": "loaded",
+    "absentHealth": "missing"
+  },
+  "nativeAdmission": {
+    "callback": {
+      "file": "run-empire-v2.js",
+      "firstLine": 850,
+      "lastLine": 1067,
+      "sha256": "442110fe2f456189795ab97d0d6e76a6c503adf4536441a156ef9737dfbc323d",
+      "mechanism": "Exact AST-extracted callback and four unchanged helper bodies; lexical production dependencies supplied explicitly."
+    },
+    "entryGateObservations": [
+      {
+        "supplied": 70,
+        "ownerCount": 70,
+        "entriesConfigured": true,
+        "ogzTpoActive": true,
+        "entryBlock": {
+          "blocked": false
+        },
+        "warmupRequired": 15
+      },
+      {
+        "supplied": 71,
+        "ownerCount": 71,
+        "entriesConfigured": true,
+        "ogzTpoActive": true,
+        "entryBlock": {
+          "blocked": false
+        },
+        "warmupRequired": 15
+      },
+      {
+        "supplied": 72,
+        "ownerCount": 72,
+        "entriesConfigured": true,
+        "ogzTpoActive": true,
+        "entryBlock": {
+          "blocked": false
+        },
+        "warmupRequired": 15
+      },
+      {
+        "supplied": 102,
+        "ownerCount": 102,
+        "entriesConfigured": true,
+        "ogzTpoActive": true,
+        "entryBlock": {
+          "blocked": false
+        },
+        "warmupRequired": 15
+      }
+    ],
+    "revisionDidNotEvaluate": true,
+    "pendingRestJobsBeforeCompletion": 1,
+    "fenceAcceptedCallbacks": 5
+  },
+  "stateComparisonLimits": "Numeric comparison includes owned OHLC/timestamps, current oscillator values and streaming comparison oscillator values. Reconstructed live bar counter is checked separately; current recovered-history insertion preserved 72->73 live-bar age while owned history became102. Signal-history statistics and historical signal emission counts are not asserted equal to a reference that evaluated every past candle.",
+  "sourceIdentity": {
+    "candidate-3": {
+      "tree": "88a9fe5003c34e7cd5052aef27b2ae5e80719dcb",
+      "loadedCount": 155,
+      "mismatches": []
+    },
+    "corrected-1": {
+      "tree": "124e41d9371b523fe933b0e04e3636a9d35b523a",
+      "loadedCount": 155,
+      "mismatches": []
+    },
+    "admission-native-original": {
+      "tree": "88a9fe5003c34e7cd5052aef27b2ae5e80719dcb",
+      "loadedCount": 155,
+      "mismatches": []
+    },
+    "admission-native-corrected": {
+      "tree": "124e41d9371b523fe933b0e04e3636a9d35b523a",
+      "loadedCount": 155,
+      "mismatches": []
+    }
+  },
+  "retainedAttempts": [
+    "candidate-1: incomplete fixture bot triggered unrelated lazy TRAI getter during whole-bot health query; fixed fixture projection; no source change.",
+    "candidate-2: raw reference compared start timestamps with registered end timestamps; same owner logic rerun with canonical end timestamps in candidate-3.",
+    "admission-1: fixture missing StateManager reference; retained error.",
+    "admission-2: isolation rejected absolute fixture arguments; launcher remained fail-closed.",
+    "admission-3: fixture REST omitted the required known left boundary; real producer rejected coverage, retained as incomplete recovery attempt.",
+    "admission-4: completed-bar payload exercised generic callback but not Kraken actual forming semantics; excluded from final native reachability proof.",
+    "admission-native-original and admission-native-corrected use actual Kraken forming semantics and complete REST range."
+  ],
+  "proofLimits": [
+    "Synthetic valid candles, synthetic broker transport delayed deliberately, synthetic ready router state, empty pattern-memory boundary; no real network/provider or production process.",
+    "Exact native callback and its four helper bodies extracted by AST from pinned production source and executed with production dependencies; full bot constructor/startup was not invoked.",
+    "Each native cycle ends at an explicit fixture sentinel immediately after real StrategyOrchestrator.evaluate returns; actual sizing, order placement/fills, full journal closure and customer browser were not executed. Runtime-operation bookkeeping is fixture instrumentation; no admission gate is substituted.",
+    "Native entry reconciliation boundary supplies no existing orders. No claim about live broker reconciliation or SessionRouter full transition.",
+    "Observed signal-direction agreement and unchanged source predicates do not establish calibrated profitability or exhaustive behavior for every history shape/configuration.",
+    "No source/configuration/index mutation, runtime activation, paid calls, external communication or subagents. Only review evidence was written."
+  ],
+  "receiptFiles": [
+    "candidate-3.command.json",
+    "candidate-3.json",
+    "corrected-1.command.json",
+    "corrected-1.json",
+    "admission-native-original.command.json",
+    "admission-native-original.json",
+    "admission-native-corrected.command.json",
+    "admission-native-corrected.json",
+    "LOADED-SOURCE-CHECK.json"
+  ],
+  "artifactHashes": {
+    "fixtures/review.cjs": "9da3d4eee72a2f672bb0dfa6f1523dd480e1b74b11a0ca857410568e63df30b3",
+    "fixtures/native-admission.cjs": "4b4a8f05ff60b6aa828d2c12164ba5ab48497459ea6662d066fec986feb5f828",
+    "fixtures/review-library.cjs": "c1f4ed028c7f7adf24a94fba958e6892085ff07cf84fe74707916ce660f02fb2",
+    "fixtures/source-pin-final.json": "2b61a646ee3608936adce2e71ae34d202deba7bb41b5f4a4e288a38ec2d7d8eb",
+    "fixtures/source-pin-corrected.json": "bbb856db52f1b291cc985a5720f80d944f69589a396b54e8e3f9f9178bf39c98",
+    "corrected-1.json": "86be9a953afe4e42cc227e58a9f9a2e21339a32e1f6e667bafb7e57b80df6b51",
+    "admission-native-original.json": "0b64455cf08dfa67bc7d1286bb77329d28fe9b956d6fdfd9a4060e7b06ede668",
+    "admission-native-corrected.json": "0f8fb4e02aaf92736a26f3e03f9b1e2c4384749a1a6f6580ade21c35e2d96e55",
+    "LOADED-SOURCE-CHECK.json": "783cfe38d76d1ddc263e9de41248cf213c065b81ed2b20607d8fb49c77daf8a4"
+  }
+}

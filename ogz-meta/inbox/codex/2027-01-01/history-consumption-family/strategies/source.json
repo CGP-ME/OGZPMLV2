@@ -1,0 +1,23 @@
+{
+  "head": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "branch": "codex/archive-legacy-env",
+  "capturedAt": "2027-01-01T12:41:44.524338+00:00",
+  "sources": {
+    "core/StrategyOrchestrator.js": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+    "core/OgzTpoIntegration.js": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a",
+    "modules/EMASMACrossoverSignal.js": "f8ed8c265a9cee70c7fdcfdaf5714a579c9561804eeab2aaa17485b865155a12",
+    "modules/MADynamicSR.js": "af7e6082e98f28af937bf698e57e37b47821cf2986975f11393941fdd720a23a",
+    "modules/LiquiditySweepDetector.js": "ba2225b37a1c05140f6503d9a545528fb946535e5f60a278ef3f185a3d3f1d30",
+    "modules/BreakAndRetest.js": "4497d620866885aed36f6c8293de373d0b0fa41ec918c8b5bcb5aa2f88013d19",
+    "modules/RSIStrategy.js": "3bbb3c439d4da44e906db9afc022ae46864474cff6abd5e2b6bd9e1047fea13c",
+    "modules/OpeningRangeBreakout.js": "59e4ba7a88d8bc13edfb2a9781495a0e17cffb48ef074509d127c0225db6470e",
+    "modules/SmartMoneySweep.js": "000ab4ccc3a41af6691837ead4cd7cd5e95425fdd8434d9085bf1f79e2d9c43a",
+    "modules/NoWickImbalance.js": "87a11c0767ecbeea6c212dcbb046b3907e088bcc3dc1f7be0c4d5a9b91b8bd1c",
+    "modules/DonchianBreakout.js": "a71583700b9ece4e25ed65dae0066062b6b9a7610c14af07582784adcb53daee",
+    "modules/PropSafeEMAPullback.js": "6175583a92a17129b7d433dca0a56a318ec5ed61f19f48300d15ea45fa2c201b",
+    "modules/EMATrendRetest.js": "50203f2e332f035451f51d8390fd3b09d62dbcb73f3c7f585b5df6b69adb9df1",
+    "modules/RSI2MeanReversion.js": "26ddb09bf1485428bbd773ab57d26b18283cc3d242847368cea44155120829a7",
+    "modules/TimeSeriesMomentum.js": "97777fc1e6815104dbbe938405a60d3ce8722d7d137c355aacf6b0a078dd1e57"
+  },
+  "scope": "Current pre-repair source capture for registered strategy history-consumption family. No production edits; TPO execution and repair assigned to separate writer."
+}

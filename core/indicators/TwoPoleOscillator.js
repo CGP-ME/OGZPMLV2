@@ -129,15 +129,22 @@ class TwoPoleOscillator {
      * Call this on candle close only
      *
      * @param {Object} candle - Candle data with { h, l, c } properties
+     * @param {boolean} replaceCurrent - Replace an observation of the same bar
      */
-    update(candle) {
+    update(candle, replaceCurrent = false) {
         const closeVal = _c(candle);
         if (!candle || typeof closeVal !== 'number') return;
 
-        // Add new data
-        this.closes.push(closeVal);
-        this.highs.push(_h(candle) || closeVal);
-        this.lows.push(_l(candle) || closeVal);
+        if (replaceCurrent && this.closes.length > 0) {
+            const lastIndex = this.closes.length - 1;
+            this.closes[lastIndex] = closeVal;
+            this.highs[lastIndex] = _h(candle) || closeVal;
+            this.lows[lastIndex] = _l(candle) || closeVal;
+        } else {
+            this.closes.push(closeVal);
+            this.highs.push(_h(candle) || closeVal);
+            this.lows.push(_l(candle) || closeVal);
+        }
 
         const len = this.closes.length;
         const index = len - 1;
@@ -170,8 +177,8 @@ class TwoPoleOscillator {
 
         if (index === 0) {
             // Initialize
-            this.tpo.push(normValue);
-            this.tpoLag.push(normValue);
+            this.tpo[0] = normValue;
+            this.tpoLag[0] = normValue;
         } else {
             // Calculate s1 and s2 for two-pole filter
             const prevIndex = index - 1;

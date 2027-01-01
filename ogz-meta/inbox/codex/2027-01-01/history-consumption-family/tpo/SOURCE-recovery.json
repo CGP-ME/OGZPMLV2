@@ -1,0 +1,63 @@
+{
+  "previousCandidateTree": "88a9fe5003c34e7cd5052aef27b2ae5e80719dcb",
+  "loadedSourceHashes": {
+    "core/OgzTpoIntegration.js": "3c4a6e4668752b17571e37bb887e3de382d0431e296a28bd5057a553f4bc7349",
+    "core/indicators/TwoPoleOscillator.js": "5cfcf075cf4bc89780b67950ae9c5f7322da646b9b9e5d584290baffda039bcd",
+    "core/StrategyOrchestrator.js": "ae2f58f9a5952787184794b3b716d07cc036f242ec2d25c9b27d2ecde3bcc032"
+  },
+  "fixtureSha256": "d95f98baf2c49f5d1d62a00962323391d70c5b6bdef68b0fa2ea6a1f3e589953",
+  "checks": [
+    {
+      "name": "restored_100_candles_consumed_on_same_current_bar",
+      "pass": true,
+      "supplied": 100,
+      "consumed": 100
+    },
+    {
+      "name": "restored_101_candles_consumed_on_next_bar",
+      "pass": true,
+      "supplied": 101,
+      "consumed": 101
+    },
+    {
+      "name": "both_oscillators_equal_chronological_reference",
+      "pass": true
+    },
+    {
+      "name": "next_59_current_entry_directions_match",
+      "pass": true,
+      "differences": []
+    },
+    {
+      "name": "rolling_recovery_keeps_older_recurrence_false",
+      "pass": true,
+      "suppliedWindow": 250,
+      "retainedComparison": 251,
+      "warmupPrefix": 29
+    },
+    {
+      "name": "rolling_recovery_preserves_live_clock_and_no_historical_events_false",
+      "pass": true,
+      "before": 231,
+      "after": 231,
+      "events": []
+    },
+    {
+      "name": "rolling_recovery_keeps_older_recurrence_true",
+      "pass": true,
+      "suppliedWindow": 250,
+      "retainedComparison": 251,
+      "warmupPrefix": 29
+    },
+    {
+      "name": "rolling_recovery_preserves_live_clock_and_no_historical_events_true",
+      "pass": true,
+      "before": 231,
+      "after": 231,
+      "events": []
+    }
+  ],
+  "previousReceipt": "interior2-previous.json",
+  "candidateReceipt": "interior2-candidate.json",
+  "priorContrastsReceipt": "candidate-repair3.json"
+}

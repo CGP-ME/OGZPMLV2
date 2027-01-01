@@ -1,0 +1,282 @@
+{
+  "before": {
+    "phase": "before",
+    "hashes": {
+      "core/TradingLoop.js": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+      "core/PipelineSnapshot.js": "144b4b8e8aa432f8c972f47f025f5fdeac7abeb79bb24217003533725e999041",
+      "run-empire-v2.js": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+      "core/OgzTpoIntegration.js": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a",
+      "core/StrategyOrchestrator.js": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b"
+    },
+    "rootCalls": 1,
+    "rootSamples": 1,
+    "actualOwnerHealth": "missing",
+    "otherOutput": {
+      "indicators": {
+        "price": 103.6319076820421,
+        "rsi": 55.196495361822926,
+        "macd": {
+          "macd": 0.4465353056008894,
+          "signal": 0.6052517578155862,
+          "histogram": -0.15871645221469677
+        },
+        "ema9": 103.97273734560991,
+        "ema21": 103.67699835896198,
+        "ema50": 102.90865318516249,
+        "ema200": 101.65884733591925,
+        "sma20": 104.00208716015209,
+        "sma50": 102.19701708660736,
+        "atr": 0.8000000000000114,
+        "atrPercent": 0.7719630159222087,
+        "bb": {
+          "upper": 104.74394166808776,
+          "middle": 104.00208716015209,
+          "lower": 103.26023265221642,
+          "bandwidth": 1.426614653979576,
+          "percentB": 0.25050399091051345
+        },
+        "volatility": 0.8000000000000114,
+        "vwap": 101.37825961574593,
+        "trend": null,
+        "sma200": 101.63548023162241,
+        "ema20": 103.71255145647844
+      },
+      "patterns": [
+        {
+          "name": "ascending_triangle",
+          "confidence": 0.7212494232989317,
+          "direction": "buy",
+          "description": "Ascending triangle \u2014 flat resistance, higher lows building pressure",
+          "features": null
+        }
+      ],
+      "featureRecord": {
+        "available": false,
+        "status": "unavailable",
+        "code": "feature_vector_unavailable",
+        "reason": "feature_input_unavailable",
+        "features": null,
+        "labels": [
+          "rsiNormalized",
+          "trendStrength",
+          "volatilityLevel",
+          "bbPosition",
+          "volumeProfile",
+          "priceAction",
+          "structureType",
+          "momentumScore",
+          "directionBias"
+        ],
+        "raw": {
+          "rsi": 55.196495361822926,
+          "atr": 0.8000000000000114,
+          "atrPercent": 0.7719630159222087,
+          "bb": {
+            "upper": 104.74394166808776,
+            "middle": 104.00208716015209,
+            "lower": 103.26023265221642,
+            "bandwidth": 1.426614653979576,
+            "percentB": 0.25050399091051345
+          },
+          "macd": {
+            "macd": 0.4465353056008894,
+            "signal": 0.6052517578155862,
+            "histogram": -0.15871645221469677
+          }
+        },
+        "unavailableFields": [
+          "trendStrength"
+        ]
+      },
+      "regime": {
+        "currentRegime": "trending_up",
+        "confidence": 0.35174089068825914,
+        "parameters": {
+          "directionalDominance": 0.23076923076923078,
+          "trendStrength": 0.005403772603027972,
+          "trendDirection": 1,
+          "trendConsistency": 0.5789473684210527,
+          "volatility": 0.007719630159222088,
+          "reason": "slope_0.54pct_dom_23pct"
+        },
+        "input": {
+          "available": true,
+          "reason": null,
+          "definition": {
+            "source": "RegimeDetector.detect",
+            "version": 1,
+            "configuration": {
+              "minimumCandles": 10,
+              "trendThreshold": 0.005,
+              "strongTrendThreshold": 0.015,
+              "volatilityThreshold": 0.012,
+              "trendLookback": 20,
+              "volatilityLookback": 14,
+              "directionalLookback": 14,
+              "minTrendConsistency": 0.5,
+              "strongTrendConsistency": 0.6,
+              "consistencyConfidenceWeight": 0.6,
+              "dominanceConfidenceWeight": 0.4,
+              "moderateTrendConfidenceMultiplier": 0.8,
+              "volatileConfidenceThresholdMultiplier": 2
+            },
+            "directionalMinimumCandles": 3,
+            "volatility": {
+              "source": "IndicatorEngine.atrPercent",
+              "atrPeriod": 14
+            }
+          },
+          "timeframe": "15m",
+          "observedAtMs": 1798381800000,
+          "historyLength": 250,
+          "regime": "trending_up",
+          "confidence": 0.35174089068825914
+        }
+      },
+      "fibLevels": null,
+      "nearestFibLevel": null,
+      "nearestStructure": null
+    }
+  },
+  "after": {
+    "phase": "after",
+    "hashes": {
+      "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+      "core/PipelineSnapshot.js": "2be36c616c6f8df33bd0e52559e1c5592401e0065e66ccfa23579eadc0a290a7",
+      "run-empire-v2.js": "091bd9c6e3d6c06243955af9a09f1baedaf0a507d92b1aca7acd6672aab03fa5",
+      "core/OgzTpoIntegration.js": "2aa9a2bd3192cef4dab9705d32994511dc7a070f84aff89d283b12b40d0c1ae8",
+      "core/StrategyOrchestrator.js": "ae2f58f9a5952787184794b3b716d07cc036f242ec2d25c9b27d2ecde3bcc032"
+    },
+    "rootCalls": 0,
+    "rootSamples": 0,
+    "actualOwnerHealth": "loaded",
+    "otherOutput": {
+      "indicators": {
+        "price": 103.6319076820421,
+        "rsi": 55.196495361822926,
+        "macd": {
+          "macd": 0.4465353056008894,
+          "signal": 0.6052517578155862,
+          "histogram": -0.15871645221469677
+        },
+        "ema9": 103.97273734560991,
+        "ema21": 103.67699835896198,
+        "ema50": 102.90865318516249,
+        "ema200": 101.65884733591925,
+        "sma20": 104.00208716015209,
+        "sma50": 102.19701708660736,
+        "atr": 0.8000000000000114,
+        "atrPercent": 0.7719630159222087,
+        "bb": {
+          "upper": 104.74394166808776,
+          "middle": 104.00208716015209,
+          "lower": 103.26023265221642,
+          "bandwidth": 1.426614653979576,
+          "percentB": 0.25050399091051345
+        },
+        "volatility": 0.8000000000000114,
+        "vwap": 101.37825961574593,
+        "trend": null,
+        "sma200": 101.63548023162241,
+        "ema20": 103.71255145647844
+      },
+      "patterns": [
+        {
+          "name": "ascending_triangle",
+          "confidence": 0.7212494232989317,
+          "direction": "buy",
+          "description": "Ascending triangle \u2014 flat resistance, higher lows building pressure",
+          "features": null
+        }
+      ],
+      "featureRecord": {
+        "available": false,
+        "status": "unavailable",
+        "code": "feature_vector_unavailable",
+        "reason": "feature_input_unavailable",
+        "features": null,
+        "labels": [
+          "rsiNormalized",
+          "trendStrength",
+          "volatilityLevel",
+          "bbPosition",
+          "volumeProfile",
+          "priceAction",
+          "structureType",
+          "momentumScore",
+          "directionBias"
+        ],
+        "raw": {
+          "rsi": 55.196495361822926,
+          "atr": 0.8000000000000114,
+          "atrPercent": 0.7719630159222087,
+          "bb": {
+            "upper": 104.74394166808776,
+            "middle": 104.00208716015209,
+            "lower": 103.26023265221642,
+            "bandwidth": 1.426614653979576,
+            "percentB": 0.25050399091051345
+          },
+          "macd": {
+            "macd": 0.4465353056008894,
+            "signal": 0.6052517578155862,
+            "histogram": -0.15871645221469677
+          }
+        },
+        "unavailableFields": [
+          "trendStrength"
+        ]
+      },
+      "regime": {
+        "currentRegime": "trending_up",
+        "confidence": 0.35174089068825914,
+        "parameters": {
+          "directionalDominance": 0.23076923076923078,
+          "trendStrength": 0.005403772603027972,
+          "trendDirection": 1,
+          "trendConsistency": 0.5789473684210527,
+          "volatility": 0.007719630159222088,
+          "reason": "slope_0.54pct_dom_23pct"
+        },
+        "input": {
+          "available": true,
+          "reason": null,
+          "definition": {
+            "source": "RegimeDetector.detect",
+            "version": 1,
+            "configuration": {
+              "minimumCandles": 10,
+              "trendThreshold": 0.005,
+              "strongTrendThreshold": 0.015,
+              "volatilityThreshold": 0.012,
+              "trendLookback": 20,
+              "volatilityLookback": 14,
+              "directionalLookback": 14,
+              "minTrendConsistency": 0.5,
+              "strongTrendConsistency": 0.6,
+              "consistencyConfidenceWeight": 0.6,
+              "dominanceConfidenceWeight": 0.4,
+              "moderateTrendConfidenceMultiplier": 0.8,
+              "volatileConfidenceThresholdMultiplier": 2
+            },
+            "directionalMinimumCandles": 3,
+            "volatility": {
+              "source": "IndicatorEngine.atrPercent",
+              "atrPeriod": 14
+            }
+          },
+          "timeframe": "15m",
+          "observedAtMs": 1798381800000,
+          "historyLength": 250,
+          "regime": "trending_up",
+          "confidence": 0.35174089068825914
+        }
+      },
+      "fibLevels": null,
+      "nearestFibLevel": null,
+      "nearestStructure": null
+    }
+  },
+  "otherGatherOutputEqual": true,
+  "limits": "Actual production gatherData and module-health methods with synthetic price/scope/pattern boundary; no full runner startup or broker operation."
+}

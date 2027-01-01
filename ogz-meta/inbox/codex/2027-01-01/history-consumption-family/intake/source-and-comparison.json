@@ -1,0 +1,222 @@
+{
+  "base": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "fixtureSha256": "d526ffa40fee9166e90f92c7c0462415ee402c9d7288d1c76f0224b8c865e5de",
+  "source": {
+    "run-empire-v2.js": {
+      "baseSha256": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02",
+      "matchesBase": true,
+      "loadedSha256": "5e450ba8d0b399510e39c7a4e0bbd4013d1b37fb3212c8f1cf5b589c02085d02"
+    },
+    "core/CandleProcessor.js": {
+      "baseSha256": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c",
+      "matchesBase": true,
+      "loadedSha256": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c"
+    },
+    "core/CandleStore.js": {
+      "baseSha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3",
+      "matchesBase": true,
+      "loadedSha256": "367168dfeedfa82ced5580d858e96d4e88dca7d007d3b4c10798df7b9a2cbde3"
+    },
+    "core/SymbolTradingContext.js": {
+      "baseSha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "matchesBase": true,
+      "loadedSha256": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2"
+    },
+    "core/indicators/IndicatorEngine.js": {
+      "baseSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca",
+      "matchesBase": true,
+      "loadedSha256": "5d795aff23a042dc86ccfbb0a269535d2f111a4a1d9cb6246c79739d422d96ca"
+    },
+    "modules/MultiTimeframeAdapter.js": {
+      "baseSha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4",
+      "matchesBase": true,
+      "loadedSha256": "8682e4724afbacc043c3c3017453857a91cc3cefdd93ea34298b34e6ea5099d4"
+    },
+    "core/VolumeProfile.js": {
+      "baseSha256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b",
+      "matchesBase": true,
+      "loadedSha256": "b5efc409b670b136e6e5c4ed40240f9aa930e14ac4af4b3f283e0739ba23f12b"
+    },
+    "core/FibonacciDetector.js": {
+      "baseSha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "matchesBase": true,
+      "loadedSha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330"
+    },
+    "core/TradingLoop.js": {
+      "baseSha256": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8",
+      "matchesBase": true,
+      "loadedSha256": "2f3a30e2ec64ce213e8be6a12fddac0318de9d05c8bccee811788be32f5aecb8"
+    },
+    "core/BacktestRunner.js": {
+      "baseSha256": "9a9fa736d9204f2e088bdd17ac29f502d9548f7e9066ec59e487c17cc6018df1",
+      "matchesBase": true,
+      "loadedSha256": "9a9fa736d9204f2e088bdd17ac29f502d9548f7e9066ec59e487c17cc6018df1"
+    },
+    "core/SessionRouter.js": {
+      "baseSha256": "eba1a1268bc02052753da7163bebf5b13a8eaa92b09b43e496d569eaef557cb3",
+      "matchesBase": true,
+      "loadedSha256": "eba1a1268bc02052753da7163bebf5b13a8eaa92b09b43e496d569eaef557cb3"
+    },
+    "core/StrategyOrchestrator.js": {
+      "baseSha256": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+      "matchesBase": true,
+      "loadedSha256": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b"
+    },
+    "core/OgzTpoIntegration.js": {
+      "baseSha256": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a",
+      "matchesBase": true,
+      "loadedSha256": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a"
+    }
+  },
+  "rows": [
+    {
+      "route": "boot_rest_and_repeat",
+      "suppliedCountPerFrame": 8,
+      "comparison": {
+        "15m": {
+          "working": 8,
+          "retained": 8,
+          "engineCandles": 8,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": true,
+          "profileAvailable": false,
+          "profileReason": "insufficient_history",
+          "profileEqualSequential": true,
+          "mtfReadyFrames": [],
+          "indicatorRsi": null,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": false,
+          "repeatedIndicatorsUnchanged": true,
+          "repeatedProfileUnchanged": true
+        },
+        "1h": {
+          "working": 8,
+          "retained": 8,
+          "engineCandles": 8,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": true,
+          "profileAvailable": false,
+          "profileReason": "insufficient_history",
+          "profileEqualSequential": true,
+          "mtfReadyFrames": [],
+          "indicatorRsi": null,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": false,
+          "repeatedIndicatorsUnchanged": true,
+          "repeatedProfileUnchanged": true
+        }
+      }
+    },
+    {
+      "route": "boot_rest_and_repeat",
+      "suppliedCountPerFrame": 250,
+      "comparison": {
+        "15m": {
+          "working": 250,
+          "retained": 250,
+          "engineCandles": 250,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": true,
+          "profileAvailable": true,
+          "profileReason": null,
+          "profileEqualSequential": true,
+          "mtfReadyFrames": [
+            "15m",
+            "1h"
+          ],
+          "indicatorRsi": 24.512751615099816,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": true,
+          "repeatedIndicatorsUnchanged": true,
+          "repeatedProfileUnchanged": true
+        },
+        "1h": {
+          "working": 250,
+          "retained": 250,
+          "engineCandles": 250,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": true,
+          "profileAvailable": true,
+          "profileReason": null,
+          "profileEqualSequential": true,
+          "mtfReadyFrames": [
+            "15m",
+            "1h"
+          ],
+          "indicatorRsi": 24.512751615099816,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": true,
+          "repeatedIndicatorsUnchanged": true,
+          "repeatedProfileUnchanged": true
+        }
+      }
+    },
+    {
+      "route": "gap_backfill_after_latest",
+      "suppliedCountPerFrame": 250,
+      "comparison": {
+        "15m": {
+          "working": 250,
+          "retained": 250,
+          "engineCandles": 250,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": true,
+          "profileAvailable": true,
+          "profileReason": null,
+          "profileEqualSequential": false,
+          "mtfReadyFrames": [
+            "15m"
+          ],
+          "indicatorRsi": 24.512751615099816,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": true
+        }
+      }
+    },
+    {
+      "route": "liveness_rest",
+      "suppliedCountPerFrame": 250,
+      "comparison": {
+        "15m": {
+          "working": 250,
+          "retained": 250,
+          "engineCandles": 250,
+          "indicatorsEqualSequential": true,
+          "mtfEqualSequentialExcludingOriginTraceId": false,
+          "profileAvailable": true,
+          "profileReason": null,
+          "profileEqualSequential": true,
+          "mtfReadyFrames": [
+            "15m"
+          ],
+          "indicatorRsi": 24.512751615099816,
+          "orchestratorEvaluations": 0,
+          "lastDecisionCandle": null,
+          "lastNativeData": null,
+          "fibonacciReadyOnDemand": true
+        }
+      }
+    }
+  ],
+  "normalization": "Only MTF candle historyOrigin and traceId are removed from cross-route equality. Original whole-payload false values in initial.json are retained; source/provenance legitimately differs across REST and native fixtures.",
+  "sourceIdentityLimit": "Hashes identify module bytes loaded in isolation; they do not imply execution of every module method. SessionRouter transition and BacktestRunner replay lifecycle were not executed.",
+  "livenessMtfRemainingDifference": [
+    {
+      "path": ".candles.15m[].sessionRouterEpoch",
+      "observed": 1,
+      "reference": null,
+      "count": 250
+    }
+  ],
+  "livenessMtfRemainingDifferenceExplanation": "Actual liveness REST normalization attaches sessionRouterEpoch=1 to all 250 candles; chronological direct-processor reference omits it. This scope metadata is retained and whole-payload equality remains false; computed MTF indicators and readiness agree."
+}

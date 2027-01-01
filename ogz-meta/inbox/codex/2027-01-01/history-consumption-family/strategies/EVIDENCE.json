@@ -1,0 +1,21 @@
+{
+  "archive": "evidence.tar.gz",
+  "sha256": "46b7713bbc10eefb532c4edc8a92485f1922595279cac864cd0ee112aec9929a",
+  "bytes": 461201,
+  "members": {
+    "probe-03.json": "6380ba1b3870d1d501b2746889b3c1a6ef96f93de73f9f504bdfa113c2c1f2dc",
+    "probe-03.log": "e233ba5f14700bf6cb349f48651bf1bed84f7e8119ee971d78516695976fd06d",
+    "probe-final.log": "00f42756ad1c807ad824419fc03fd6f2e08f28840102a91428e209a3959ba4ca",
+    "initial-probe.log": "520979f9ce97c0e8890fead3eed08844d6474d44df6ebd65e6ecc5080b4559a2",
+    "probe-final.json": "593b78b4392768c524f41f0bede3a70dd4c8367f071e3d81dc34248fe7739ef7",
+    "probe-02.log": "cd911bf3ced99cd58d757c7a8b537f7d38028b804f3930754aeb8d2f122c8c41",
+    "probe-event-only.log": "0d4150749c921d11bd7fb1981a5adf81d243b49e636478d44f9a048f50317a58",
+    "probe-04.log": "3867ebc8bcf4e2343d8ea481bdd325bc66a752b38c205edc057cd8bc5bf1a54f",
+    "probe-02.json": "69e17579b2a05d5c7d62a1018a12fcd9a4dd5350564ce67a71269ad16341dd22",
+    "probe-event-only.json": "6ae60ad6f3999ee100fc3912ce5de275c0484685a15a26f82c0bcb0a730c7f0e",
+    "fixtures/history-probe.cjs": "59f390a419fcb388e7aebb5999da8dd781c4087ea82ecdb1f6adffea3d8bbec9",
+    "fixtures/baseline-sources.json": "c08f32ecadf16c58767b5eb66ca0c41eba4daaf9515d4ae276d87065a795359b"
+  },
+  "restore": "tar -xzf evidence.tar.gz (from this directory; reproductions use restored repo-relative fixture paths)",
+  "kind": "Synthetic isolated behavior and pinned repository source; not private runtime state"
+}

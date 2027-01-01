@@ -1,0 +1,18 @@
+{
+  "archive": "evidence.tar.gz",
+  "sha256": "b3921e9596b7319fcc2df163a065cb4aaa5e374426633ed15867481d54155459",
+  "members": {
+    "orphan-before.stderr": "f0a2fbb0f7eb3283621de0e0377fe42ebd80fbf098dd6519fe368345a4c90aca",
+    "orphan-after.stdout": "343a2e54ec20fe6c05d3f623bf528c97fd608fc5219a7b816ba95e85f455ec9f",
+    "orphan-final.stderr": "f0a2fbb0f7eb3283621de0e0377fe42ebd80fbf098dd6519fe368345a4c90aca",
+    "orphan-final.stdout": "88d50d7ed7017ea6a7d73f1ffcf6bfa01eb0b2b6667424bae7f88f40f33c771e",
+    "orphan-comparison.json": "b438957a0dd7de4e3833e4741194ad4f7e47b09c2425deeabbc0c6c1edf6431f",
+    "retained-owner-check-2.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retained-owner-check.stderr": "8e63d7f3f010d8a8b5f747e4411739afcc7f87054563c5c56bc3f65bfc0c4b92",
+    "retained-owner-check.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "orphan-after.stderr": "f0a2fbb0f7eb3283621de0e0377fe42ebd80fbf098dd6519fe368345a4c90aca",
+    "retained-owner-check-2.stderr": "d4f16e779758dc28f84426596910117da6ac4082444a7d72fe8d9f592dda981c",
+    "orphan-before.stdout": "307c0e28bfdc84e2c0cdce6a47975c1218eb67a738c3d1ae639d8b612d1d2d26",
+    "fixtures/orphan-owner.cjs": "57b2cf424def171d3b977112d436e769739dfd5dc5fdb676c381626fa159dd1b"
+  }
+}

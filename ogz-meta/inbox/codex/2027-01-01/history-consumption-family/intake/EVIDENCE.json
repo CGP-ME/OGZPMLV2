@@ -1,0 +1,14 @@
+{
+  "archive": "evidence.tar.gz",
+  "sha256": "6082f201a52faa299a9b3f537c66670041d9e0312e3876b19b6b35c752da62dc",
+  "bytes": 444092,
+  "members": {
+    "initial.json": "8daf16bc44440bdade228757dea9d592f2cb4266d5d107497fcb2d4b099140b7",
+    "initial.stdout": "5e82d687a5d6dd909fe90f34b2ffeabbe3f636f25a4fa49f2e7539ed1e6e50d6",
+    "initial.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "fixtures/history-intake.cjs": "d526ffa40fee9166e90f92c7c0462415ee402c9d7288d1c76f0224b8c865e5de",
+    "fixtures/pinned-dependencies.json": "c08f68d8aeb2202036abed19199c9618a161bda7aefc914acd33e86f07a03bf5"
+  },
+  "restore": "tar -xzf evidence.tar.gz (from this directory; reproductions use restored repo-relative fixture paths)",
+  "kind": "Synthetic isolated behavior and pinned repository source; not private runtime state"
+}

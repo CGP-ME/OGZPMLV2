@@ -1,0 +1,94 @@
+{
+  "base": "0a100f905cf6f73c60de3089d14c83243dbf9fe2",
+  "branch": "codex/archive-legacy-env",
+  "scope": "History intake and shared downstream consumers; registered strategy internals and TPO repair excluded.",
+  "productionEdits": [],
+  "newVerifiedDroppedHistoryDefects": [],
+  "commandReceipt": "initial.command.json",
+  "executionReceipt": "initial.json",
+  "comparisonReceipt": "source-and-comparison.json",
+  "fixtureSha256": "d526ffa40fee9166e90f92c7c0462415ee402c9d7288d1c76f0224b8c865e5de",
+  "routeResults": [
+    {
+      "route": "Boot REST hydration and identical repeat",
+      "classification": "isolated working for observed consumers",
+      "cases": "8 and 250 rows on each 15m and 1h; reversed REST input normalized by actual runner",
+      "evidence": "working/retained/engine counts match supplied; indicators match chronological processing; 250-row MTF ready/current profile available/Fibonacci ready on demand; 8-row genuine insufficient history; repeated indicators and profile unchanged",
+      "owners": [
+        "run-empire-v2.js:1816",
+        "core/CandleProcessor.js:450",
+        "core/indicators/IndicatorEngine.js:246",
+        "modules/MultiTimeframeAdapter.js:137"
+      ]
+    },
+    {
+      "route": "Latest candle then 249-row gap backfill",
+      "classification": "isolated working for indicator/MTF readiness and current profile values; bounded profile metadata/previous-anchor difference",
+      "evidence": "250 retained/working/engine rows; same indicator DTO and computed MTF; current volume profile values match chronological reference; previous anchors absent and profile cadence count differs",
+      "owners": [
+        "core/CandleProcessor.js:973",
+        "core/CandleProcessor.js:551",
+        "core/VolumeProfile.js:63"
+      ]
+    },
+    {
+      "route": "Liveness REST backfill",
+      "classification": "isolated working for observed consumers",
+      "evidence": "250 rows prime same indicator DTO/current volume profile and MTF computations/readiness; streamRecovered false; MTF scope metadata difference explicitly retained",
+      "owners": [
+        "run-empire-v2.js:3024"
+      ]
+    },
+    {
+      "route": "Fibonacci on-demand history consumer",
+      "classification": "isolated working on first explicit update from supplied history",
+      "evidence": "250 rows ready on first call, 8 rows unready; no requirement to incrementally warm before the on-demand call",
+      "owners": [
+        "core/FibonacciDetector.js:49",
+        "core/TradingLoop.js:1120",
+        "core/TradingLoop.js:2119"
+      ]
+    },
+    {
+      "route": "Session transition/startup and replay warmup",
+      "classification": "source-only; full lifecycle not executed",
+      "evidence": "SessionRouter calls shared REST hydration before callback attachment; replay feeds warmup rows through handleMarketData while suppressing decision dispatch; downstream shared intake executed independently",
+      "owners": [
+        "core/SessionRouter.js:442",
+        "core/SessionRouter.js:1779",
+        "core/SessionRouter.js:1908",
+        "core/BacktestRunner.js:459",
+        "core/BacktestRunner.js:504"
+      ]
+    }
+  ],
+  "historicalDispatchSeparation": "Observed historical routes leave lastDecisionCandle/lastNativeData null and orchestrator evaluation count zero. No registered-strategy evaluation, order or native callback dispatch was invoked.",
+  "boundedDifference": {
+    "route": "gap_backfill_after_latest",
+    "fields": [
+      "VolumeProfile.barCount",
+      "profile.calculatedAt",
+      "profile.previousPoc",
+      "profile.previousVah",
+      "profile.previousVal"
+    ],
+    "observed": "count/calculatedAt 1 instead of 231; previous anchors null instead of preceding chronological profile",
+    "disposition": "Observation only. Targeted current callsite inspection found no current consumer of previous anchors/getTargets; no behavior consequence or defect asserted. Investigation stopped as directed."
+  },
+  "proofLimits": [
+    "Synthetic valid completed native candles and synthetic broker transport; no actual exchange, PM2, customer or live-stream proof.",
+    "Only normal returned indicator DTOs compared; not an exhaustive verification of every private indicator series.",
+    "No populated persisted-cache restore, full reconnect/watchdog scheduler, actual external gap fetch/retry, complete SessionRouter transition or full BacktestRunner replay run. These are unexecuted coverage limits, not technical failures.",
+    "Current root/per-frame EMA/MASR plumbing receives candles, but registered-strategy internals belong to the other lane.",
+    "No production changes, provider calls, runtime operations, configuration changes, Git mutations or subagents."
+  ],
+  "artifactHashes": {
+    "fixtures/history-intake.cjs": "d526ffa40fee9166e90f92c7c0462415ee402c9d7288d1c76f0224b8c865e5de",
+    "fixtures/pinned-dependencies.json": "c08f68d8aeb2202036abed19199c9618a161bda7aefc914acd33e86f07a03bf5",
+    "initial.command.json": "40fbd10f536f2ada25e351aa219083857109f0535765ffc90ef120e77d41f2ec",
+    "initial.stdout": "5e82d687a5d6dd909fe90f34b2ffeabbe3f636f25a4fa49f2e7539ed1e6e50d6",
+    "initial.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "initial.json": "8daf16bc44440bdade228757dea9d592f2cb4266d5d107497fcb2d4b099140b7",
+    "source-and-comparison.json": "c814a9045b0e0c5b6a2718dc04f4c545533a583c1ddd84b465745604a2a80ea9"
+  }
+}
