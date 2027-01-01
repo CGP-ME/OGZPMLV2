@@ -1,0 +1,36 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2027-01-01T14:08:14.489245+00:00",
+  "completedAt": "2027-01-01T14:08:16.072144+00:00",
+  "sourceCommit": "8a043e72d8e089e8d5be70b8e0d6288d33c0ddae",
+  "remoteCommit": "8a043e72d8e089e8d5be70b8e0d6288d33c0ddae",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "core/OgzTpoIntegration.js": "44e24ffc5d92452a5e4a36059a83600d9eba67f254ca335dd345de468dd8ec39",
+    "core/PipelineSnapshot.js": "2be36c616c6f8df33bd0e52559e1c5592401e0065e66ccfa23579eadc0a290a7",
+    "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+    "core/TradingLoop.js": "7c51268e6a0a1ae6f0957b1b490fe4ef44061d90bf500b996ece1ca65cb63828",
+    "core/indicators/TwoPoleOscillator.js": "5cfcf075cf4bc89780b67950ae9c5f7322da646b9b9e5d584290baffda039bcd",
+    "modules/BreakAndRetest.js": "170422775c742b39d5880134cf9ab8d6657a7d2f345944b020f0091c81e22b77",
+    "modules/EMASMACrossoverSignal.js": "5d5f7d7c2e5bed580d6bbec9f308d29b17739a47f94b8807daab5fe1ef681844",
+    "modules/LiquiditySweepDetector.js": "442fa67fd6854f6f9016aa7fe1afe5ed870c7ce55c9395ca6931befc295f7381",
+    "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+    "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+    "modules/OpeningRangeBreakout.js": "b91ed19c1a5ec7b5bff43e310c1651d43c6fd1fdb7a1cde35e1526a80359b812",
+    "modules/SmartMoneySweep.js": "a5889a9763e241c87bd4a8e3bd3b874e8d2a5a14b427ef565c1660508f21e1ee",
+    "run-empire-v2.js": "091bd9c6e3d6c06243955af9a09f1baedaf0a507d92b1aca7acd6672aab03fa5",
+    "test/trading-loop-trace-spine.test.js": "8616a1539d1df0126780c9a6da6733c7d93dac7364be7e89ec7aeaf496c29f86"
+  },
+  "stateBeforeSha256": "f27662622152e00b635ba3e35a81638c5a54e6026cd5cc4de410d2d618984891",
+  "sourceManifestSha256": "7407a3f40cfe04a154af28a884ac1745459d46a1f8ac45c50956c43bddfcdc1f",
+  "stdoutAndStderrSha256": "5336025eec86e1b85705f7efc013cc85c17f1196ac83dbb20fe349956d3c208b",
+  "purpose": "Load reviewed native-history consumption repair in the paper bot; observe TPO readiness at the actual customer heatbar before new bars alone could warm it, with unchanged canonical settings",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

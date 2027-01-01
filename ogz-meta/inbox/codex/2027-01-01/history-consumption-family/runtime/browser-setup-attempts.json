@@ -1,0 +1,11 @@
+{
+  "attempts": [
+    {
+      "command": "node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/fixtures/browser-reasons.cjs after",
+      "exitCode": 1,
+      "stage": "Chromium launch, before navigation or authenticated browser observation",
+      "error": "libatk-1.0.so.0: cannot open shared object file: No such file or directory"
+    }
+  ],
+  "correction": "Use the already installed extracted libraries through process-local LD_LIBRARY_PATH=/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu. No package, production code, service environment, settings or credential change. The same frozen helper then completed successfully."
+}

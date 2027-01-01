@@ -1,0 +1,13 @@
+{
+  "capturedAt": "2027-01-01T14:13:07.989820+00:00",
+  "sameFourProcessIdentitiesAndRestartCounts": true,
+  "sameSourceConfigurationCredentials": true,
+  "samePaperPositionQuantityAndClosedCount": true,
+  "positionScope": "Final summary retains symbol/direction/mode/quantity; detailed 16-field and completed-record custody pertains to the independently checked before-to-observed window.",
+  "noPauseOrSymbolHalts": true,
+  "socketPairUnchanged": true,
+  "source": {
+    "runtime-observed.json": "4cf8ebc076597d5a35db96439a4059e3b24b2eee6581cc0bf1e7d475ee8aa32f",
+    "runtime-final.json": "c9da4401d99a3741ef8eb15bdc4c8e662c2dc8782753abd84d8f388abb835da4"
+  }
+}

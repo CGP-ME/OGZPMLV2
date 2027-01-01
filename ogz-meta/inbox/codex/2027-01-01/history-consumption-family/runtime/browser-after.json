@@ -1,0 +1,1028 @@
+{
+  "phase": "after",
+  "startedAt": "2027-01-01T14:08:51.873Z",
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "pageErrors": [],
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750"
+  },
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "frames": [
+    {
+      "type": "signal_analysis",
+      "observedAt": "2027-01-01T14:09:01.042Z",
+      "timestamp": 1798812541024,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "rows": [
+        {
+          "name": "LiquiditySweep",
+          "owner": "LiquiditySweep",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Waiting for configured session open 14:30 UTC",
+          "rejectedBy": null
+        },
+        {
+          "name": "BreakRetest",
+          "owner": "BreakRetest",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No qualifying break of a key level",
+          "rejectedBy": null
+        },
+        {
+          "name": "RSI",
+          "owner": "RSI",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+          "rejectedBy": null
+        },
+        {
+          "name": "CandlePattern",
+          "owner": "CandlePattern",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No bullish or bearish candle pattern detected",
+          "rejectedBy": null
+        },
+        {
+          "name": "OGZTPO",
+          "owner": "OGZTPO",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No valid TPO crossover on this candle",
+          "rejectedBy": null
+        },
+        {
+          "name": "OpeningRangeBreakout",
+          "owner": "OpeningRangeBreakout",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Opening range is not closed; waiting until 1798814700000",
+          "rejectedBy": null
+        },
+        {
+          "name": "SmartMoneySweep",
+          "owner": "SmartMoneySweep",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Current candle is outside the configured cash session",
+          "rejectedBy": null
+        },
+        {
+          "name": "NoWickImbalance",
+          "owner": "NoWickImbalance",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+          "rejectedBy": null
+        },
+        {
+          "name": "DonchianBreakout",
+          "owner": "DonchianBreakout",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+          "rejectedBy": null
+        },
+        {
+          "name": "PropSafeEMAPullback",
+          "owner": "PropSafeEMAPullback",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+          "rejectedBy": null
+        },
+        {
+          "name": "EMATrendRetest",
+          "owner": "EMATrendRetest",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+          "rejectedBy": null
+        },
+        {
+          "name": "RSI2MeanReversion",
+          "owner": "RSI2MeanReversion",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+          "rejectedBy": null
+        },
+        {
+          "name": "TimeSeriesMomentum",
+          "owner": "TimeSeriesMomentum",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+          "rejectedBy": null
+        }
+      ],
+      "rendered": [
+        {
+          "name": "MADynamicSR",
+          "text": "54% · REJECTED",
+          "title": "MADynamicSR · 54% SELL · REJECTED: atr_pre_entry_filter: ATR 0.038% below 0.4%"
+        },
+        {
+          "name": "EMASMACrossover",
+          "text": "82% · REJECTED",
+          "title": "EMASMACrossover · 82% BUY · REJECTED: atr_pre_entry_filter: ATR 0.038% below 0.4%"
+        },
+        {
+          "name": "LiquiditySweep",
+          "text": "NO CANDIDATE",
+          "title": "LiquiditySweep · NO CANDIDATE: Waiting for configured session open 14:30 UTC"
+        },
+        {
+          "name": "BreakRetest",
+          "text": "NO CANDIDATE",
+          "title": "BreakRetest · NO CANDIDATE: No qualifying break of a key level"
+        },
+        {
+          "name": "RSI",
+          "text": "NO CANDIDATE",
+          "title": "RSI · NO CANDIDATE: RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading"
+        },
+        {
+          "name": "CandlePattern",
+          "text": "NO CANDIDATE",
+          "title": "CandlePattern · NO CANDIDATE: No bullish or bearish candle pattern detected"
+        },
+        {
+          "name": "OGZTPO",
+          "text": "NO CANDIDATE",
+          "title": "OGZTPO · NO CANDIDATE: No valid TPO crossover on this candle"
+        },
+        {
+          "name": "OpeningRangeBreakout",
+          "text": "NO CANDIDATE",
+          "title": "OpeningRangeBreakout · NO CANDIDATE: Opening range is not closed; waiting until 1798814700000"
+        },
+        {
+          "name": "SmartMoneySweep",
+          "text": "NO CANDIDATE",
+          "title": "SmartMoneySweep · NO CANDIDATE: Current candle is outside the configured cash session"
+        },
+        {
+          "name": "NoWickImbalance",
+          "text": "NO CANDIDATE",
+          "title": "NoWickImbalance · NO CANDIDATE: No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal"
+        },
+        {
+          "name": "DonchianBreakout",
+          "text": "NO CANDIDATE",
+          "title": "DonchianBreakout · NO CANDIDATE: Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled"
+        },
+        {
+          "name": "PropSafeEMAPullback",
+          "text": "NO CANDIDATE",
+          "title": "PropSafeEMAPullback · NO CANDIDATE: EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+        },
+        {
+          "name": "EMATrendRetest",
+          "text": "NO CANDIDATE",
+          "title": "EMATrendRetest · NO CANDIDATE: EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+        },
+        {
+          "name": "RSI2MeanReversion",
+          "text": "NO CANDIDATE",
+          "title": "RSI2MeanReversion · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+        },
+        {
+          "name": "TimeSeriesMomentum",
+          "text": "NO CANDIDATE",
+          "title": "TimeSeriesMomentum · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+        }
+      ],
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    },
+    {
+      "type": "bot_thinking",
+      "observedAt": "2027-01-01T14:09:01.051Z",
+      "timestamp": 1798812541025,
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "rows": [
+        {
+          "name": "Strategy-A",
+          "owner": "EMASMACrossover",
+          "status": null,
+          "confidence": 0.8188524590163935,
+          "reason": "EMA/SMA Crossover buy (1 fresh cross) + Fib 61.8% (GOLDEN ZONE)",
+          "rejectReason": "ATR 0.038% below 0.4%",
+          "rejectedBy": "atr_pre_entry_filter"
+        },
+        {
+          "name": "Strategy-G",
+          "owner": "MADynamicSR",
+          "status": null,
+          "confidence": 0.5396426332544545,
+          "reason": "MA Touch SHORT: falling 20 EMA ($49462.91)",
+          "rejectReason": "ATR 0.038% below 0.4%",
+          "rejectedBy": "atr_pre_entry_filter"
+        },
+        {
+          "name": "Strategy-B",
+          "owner": "LiquiditySweep",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Waiting for configured session open 14:30 UTC",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-H",
+          "owner": "BreakRetest",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No qualifying break of a key level",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-I",
+          "owner": "RSI",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-J",
+          "owner": "CandlePattern",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No bullish or bearish candle pattern detected",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-C",
+          "owner": "OGZTPO",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No valid TPO crossover on this candle",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-D",
+          "owner": "OpeningRangeBreakout",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Opening range is not closed; waiting until 1798814700000",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-E",
+          "owner": "SmartMoneySweep",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Current candle is outside the configured cash session",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-F",
+          "owner": "NoWickImbalance",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-11",
+          "owner": "DonchianBreakout",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-12",
+          "owner": "PropSafeEMAPullback",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-13",
+          "owner": "EMATrendRetest",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-14",
+          "owner": "RSI2MeanReversion",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+          "rejectReason": null,
+          "rejectedBy": null
+        },
+        {
+          "name": "Strategy-15",
+          "owner": "TimeSeriesMomentum",
+          "status": "no_signal",
+          "confidence": null,
+          "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+          "rejectReason": null,
+          "rejectedBy": null
+        }
+      ],
+      "rendered": [
+        {
+          "name": "Strategy-A",
+          "text": "82% · REJECTED",
+          "title": "Strategy-A · 82% BUY · REJECTED: atr_pre_entry_filter: ATR 0.038% below 0.4%"
+        },
+        {
+          "name": "Strategy-G",
+          "text": "54% · REJECTED",
+          "title": "Strategy-G · 54% SELL · REJECTED: atr_pre_entry_filter: ATR 0.038% below 0.4%"
+        },
+        {
+          "name": "Strategy-B",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-B · NO CANDIDATE: Waiting for configured session open 14:30 UTC"
+        },
+        {
+          "name": "Strategy-H",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-H · NO CANDIDATE: No qualifying break of a key level"
+        },
+        {
+          "name": "Strategy-I",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-I · NO CANDIDATE: RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading"
+        },
+        {
+          "name": "Strategy-J",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-J · NO CANDIDATE: No bullish or bearish candle pattern detected"
+        },
+        {
+          "name": "Strategy-C",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-C · NO CANDIDATE: No valid TPO crossover on this candle"
+        },
+        {
+          "name": "Strategy-D",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-D · NO CANDIDATE: Opening range is not closed; waiting until 1798814700000"
+        },
+        {
+          "name": "Strategy-E",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-E · NO CANDIDATE: Current candle is outside the configured cash session"
+        },
+        {
+          "name": "Strategy-F",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-F · NO CANDIDATE: No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal"
+        },
+        {
+          "name": "Strategy-11",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-11 · NO CANDIDATE: Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled"
+        },
+        {
+          "name": "Strategy-12",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-12 · NO CANDIDATE: EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+        },
+        {
+          "name": "Strategy-13",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-13 · NO CANDIDATE: EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+        },
+        {
+          "name": "Strategy-14",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-14 · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+        },
+        {
+          "name": "Strategy-15",
+          "text": "NO CANDIDATE",
+          "title": "Strategy-15 · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+        }
+      ],
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  ],
+  "ownerObservation": {
+    "startedAt": "2027-01-01T14:08:54.748Z",
+    "settings": [
+      {
+        "observedAt": "2027-01-01T14:08:54.788Z",
+        "requestId": "c936ac6b-452c-4af3-a307-90e27f400c6f",
+        "ownerId": "client_1798812498267_wx78qzr1o",
+        "success": true,
+        "profile": "paper",
+        "configuration": {
+          "role": "bot",
+          "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+          "settings": 31,
+          "internals": 18,
+          "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+          "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+        }
+      },
+      {
+        "observedAt": "2027-01-01T14:09:19.069Z",
+        "requestId": "3bd70fd3-15aa-43f3-bf89-cef09b2be5c4",
+        "ownerId": "client_1798812498267_wx78qzr1o",
+        "success": true,
+        "profile": "paper",
+        "configuration": {
+          "role": "bot",
+          "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+          "settings": 31,
+          "internals": 18,
+          "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+          "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+        }
+      }
+    ],
+    "states": [
+      {
+        "observedAt": "2027-01-01T14:09:18.984Z",
+        "timestamp": 1798812558336,
+        "ownerId": "client_1798812498267_wx78qzr1o",
+        "scopeComplete": true,
+        "runtimeScopeStatus": "complete",
+        "scope": {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        }
+      }
+    ],
+    "disconnects": [],
+    "socketDisconnects": [],
+    "seenOwners": [
+      "client_1798812498267_wx78qzr1o"
+    ],
+    "requests": [
+      {
+        "requestId": "c936ac6b-452c-4af3-a307-90e27f400c6f",
+        "sentAt": "2027-01-01T14:08:54.751Z"
+      },
+      {
+        "requestId": "3bd70fd3-15aa-43f3-bf89-cef09b2be5c4",
+        "sentAt": "2027-01-01T14:09:19.027Z"
+      }
+    ],
+    "expectedConfiguration": {
+      "role": "bot",
+      "settings": 31,
+      "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+      "internals": 18,
+      "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    },
+    "collectionWindowMs": 15000,
+    "observedOwnerId": "client_1798812498267_wx78qzr1o",
+    "settingsAndStateScopeJoined": true
+  },
+  "tpoRows": [
+    {
+      "name": "OGZTPO",
+      "owner": "OGZTPO",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No valid TPO crossover on this candle",
+      "rejectedBy": null,
+      "observedAt": "2027-01-01T14:09:01.042Z",
+      "timestamp": 1798812541024,
+      "symbol": "BTC-USD",
+      "timeframe": "1m"
+    },
+    {
+      "name": "Strategy-C",
+      "owner": "OGZTPO",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No valid TPO crossover on this candle",
+      "rejectReason": null,
+      "rejectedBy": null,
+      "observedAt": "2027-01-01T14:09:01.051Z",
+      "timestamp": 1798812541025,
+      "symbol": "BTC-USD",
+      "timeframe": "1m"
+    }
+  ],
+  "noCandidateRows": [
+    {
+      "name": "LiquiditySweep",
+      "owner": "LiquiditySweep",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Waiting for configured session open 14:30 UTC",
+      "rejectedBy": null
+    },
+    {
+      "name": "BreakRetest",
+      "owner": "BreakRetest",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No qualifying break of a key level",
+      "rejectedBy": null
+    },
+    {
+      "name": "RSI",
+      "owner": "RSI",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+      "rejectedBy": null
+    },
+    {
+      "name": "CandlePattern",
+      "owner": "CandlePattern",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No bullish or bearish candle pattern detected",
+      "rejectedBy": null
+    },
+    {
+      "name": "OGZTPO",
+      "owner": "OGZTPO",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No valid TPO crossover on this candle",
+      "rejectedBy": null
+    },
+    {
+      "name": "OpeningRangeBreakout",
+      "owner": "OpeningRangeBreakout",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Opening range is not closed; waiting until 1798814700000",
+      "rejectedBy": null
+    },
+    {
+      "name": "SmartMoneySweep",
+      "owner": "SmartMoneySweep",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Current candle is outside the configured cash session",
+      "rejectedBy": null
+    },
+    {
+      "name": "NoWickImbalance",
+      "owner": "NoWickImbalance",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+      "rejectedBy": null
+    },
+    {
+      "name": "DonchianBreakout",
+      "owner": "DonchianBreakout",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+      "rejectedBy": null
+    },
+    {
+      "name": "PropSafeEMAPullback",
+      "owner": "PropSafeEMAPullback",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rejectedBy": null
+    },
+    {
+      "name": "EMATrendRetest",
+      "owner": "EMATrendRetest",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rejectedBy": null
+    },
+    {
+      "name": "RSI2MeanReversion",
+      "owner": "RSI2MeanReversion",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rejectedBy": null
+    },
+    {
+      "name": "TimeSeriesMomentum",
+      "owner": "TimeSeriesMomentum",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-B",
+      "owner": "LiquiditySweep",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Waiting for configured session open 14:30 UTC",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-H",
+      "owner": "BreakRetest",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No qualifying break of a key level",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-I",
+      "owner": "RSI",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-J",
+      "owner": "CandlePattern",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No bullish or bearish candle pattern detected",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-C",
+      "owner": "OGZTPO",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No valid TPO crossover on this candle",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-D",
+      "owner": "OpeningRangeBreakout",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Opening range is not closed; waiting until 1798814700000",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-E",
+      "owner": "SmartMoneySweep",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Current candle is outside the configured cash session",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-F",
+      "owner": "NoWickImbalance",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-11",
+      "owner": "DonchianBreakout",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-12",
+      "owner": "PropSafeEMAPullback",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-13",
+      "owner": "EMATrendRetest",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-14",
+      "owner": "RSI2MeanReversion",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rejectReason": null,
+      "rejectedBy": null
+    },
+    {
+      "name": "Strategy-15",
+      "owner": "TimeSeriesMomentum",
+      "status": "no_signal",
+      "confidence": null,
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rejectReason": null,
+      "rejectedBy": null
+    }
+  ],
+  "missingReasons": [],
+  "displayJoins": [
+    {
+      "name": "LiquiditySweep",
+      "reason": "Waiting for configured session open 14:30 UTC",
+      "rendered": {
+        "name": "LiquiditySweep",
+        "text": "NO CANDIDATE",
+        "title": "LiquiditySweep · NO CANDIDATE: Waiting for configured session open 14:30 UTC"
+      },
+      "matches": true
+    },
+    {
+      "name": "BreakRetest",
+      "reason": "No qualifying break of a key level",
+      "rendered": {
+        "name": "BreakRetest",
+        "text": "NO CANDIDATE",
+        "title": "BreakRetest · NO CANDIDATE: No qualifying break of a key level"
+      },
+      "matches": true
+    },
+    {
+      "name": "RSI",
+      "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+      "rendered": {
+        "name": "RSI",
+        "text": "NO CANDIDATE",
+        "title": "RSI · NO CANDIDATE: RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading"
+      },
+      "matches": true
+    },
+    {
+      "name": "CandlePattern",
+      "reason": "No bullish or bearish candle pattern detected",
+      "rendered": {
+        "name": "CandlePattern",
+        "text": "NO CANDIDATE",
+        "title": "CandlePattern · NO CANDIDATE: No bullish or bearish candle pattern detected"
+      },
+      "matches": true
+    },
+    {
+      "name": "OGZTPO",
+      "reason": "No valid TPO crossover on this candle",
+      "rendered": {
+        "name": "OGZTPO",
+        "text": "NO CANDIDATE",
+        "title": "OGZTPO · NO CANDIDATE: No valid TPO crossover on this candle"
+      },
+      "matches": true
+    },
+    {
+      "name": "OpeningRangeBreakout",
+      "reason": "Opening range is not closed; waiting until 1798814700000",
+      "rendered": {
+        "name": "OpeningRangeBreakout",
+        "text": "NO CANDIDATE",
+        "title": "OpeningRangeBreakout · NO CANDIDATE: Opening range is not closed; waiting until 1798814700000"
+      },
+      "matches": true
+    },
+    {
+      "name": "SmartMoneySweep",
+      "reason": "Current candle is outside the configured cash session",
+      "rendered": {
+        "name": "SmartMoneySweep",
+        "text": "NO CANDIDATE",
+        "title": "SmartMoneySweep · NO CANDIDATE: Current candle is outside the configured cash session"
+      },
+      "matches": true
+    },
+    {
+      "name": "NoWickImbalance",
+      "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+      "rendered": {
+        "name": "NoWickImbalance",
+        "text": "NO CANDIDATE",
+        "title": "NoWickImbalance · NO CANDIDATE: No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal"
+      },
+      "matches": true
+    },
+    {
+      "name": "DonchianBreakout",
+      "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+      "rendered": {
+        "name": "DonchianBreakout",
+        "text": "NO CANDIDATE",
+        "title": "DonchianBreakout · NO CANDIDATE: Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled"
+      },
+      "matches": true
+    },
+    {
+      "name": "PropSafeEMAPullback",
+      "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rendered": {
+        "name": "PropSafeEMAPullback",
+        "text": "NO CANDIDATE",
+        "title": "PropSafeEMAPullback · NO CANDIDATE: EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+      },
+      "matches": true
+    },
+    {
+      "name": "EMATrendRetest",
+      "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rendered": {
+        "name": "EMATrendRetest",
+        "text": "NO CANDIDATE",
+        "title": "EMATrendRetest · NO CANDIDATE: EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+      },
+      "matches": true
+    },
+    {
+      "name": "RSI2MeanReversion",
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rendered": {
+        "name": "RSI2MeanReversion",
+        "text": "NO CANDIDATE",
+        "title": "RSI2MeanReversion · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+      },
+      "matches": true
+    },
+    {
+      "name": "TimeSeriesMomentum",
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rendered": {
+        "name": "TimeSeriesMomentum",
+        "text": "NO CANDIDATE",
+        "title": "TimeSeriesMomentum · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-B",
+      "reason": "Waiting for configured session open 14:30 UTC",
+      "rendered": {
+        "name": "Strategy-B",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-B · NO CANDIDATE: Waiting for configured session open 14:30 UTC"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-H",
+      "reason": "No qualifying break of a key level",
+      "rendered": {
+        "name": "Strategy-H",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-H · NO CANDIDATE: No qualifying break of a key level"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-I",
+      "reason": "RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading",
+      "rendered": {
+        "name": "Strategy-I",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-I · NO CANDIDATE: RSI price 49436.3 is not above regime MA200 49446.41499999998 on trading"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-J",
+      "reason": "No bullish or bearish candle pattern detected",
+      "rendered": {
+        "name": "Strategy-J",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-J · NO CANDIDATE: No bullish or bearish candle pattern detected"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-C",
+      "reason": "No valid TPO crossover on this candle",
+      "rendered": {
+        "name": "Strategy-C",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-C · NO CANDIDATE: No valid TPO crossover on this candle"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-D",
+      "reason": "Opening range is not closed; waiting until 1798814700000",
+      "rendered": {
+        "name": "Strategy-D",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-D · NO CANDIDATE: Opening range is not closed; waiting until 1798814700000"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-E",
+      "reason": "Current candle is outside the configured cash session",
+      "rendered": {
+        "name": "Strategy-E",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-E · NO CANDIDATE: Current candle is outside the configured cash session"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-F",
+      "reason": "No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal",
+      "rendered": {
+        "name": "Strategy-F",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-F · NO CANDIDATE: No qualifying NoWick formation on the current candle; bearish level 49472.6 invalidated by an almost-touch reversal"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-11",
+      "reason": "Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled",
+      "rendered": {
+        "name": "Strategy-11",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-11 · NO CANDIDATE: Donchian close 49436.3 has not exceeded prior 20-bar high 49517.3; short entries disabled"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-12",
+      "reason": "EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rendered": {
+        "name": "Strategy-12",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-12 · NO CANDIDATE: EMA pullback requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-13",
+      "reason": "EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000",
+      "rendered": {
+        "name": "Strategy-13",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-13 · NO CANDIDATE: EMA retest requires candle time within 09:30-16:00 America/New_York; received 1798812480000"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-14",
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rendered": {
+        "name": "Strategy-14",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-14 · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+      },
+      "matches": true
+    },
+    {
+      "name": "Strategy-15",
+      "reason": "Close 49436.3 is below SMA200 49446.41499999998; short entries disabled",
+      "rendered": {
+        "name": "Strategy-15",
+        "text": "NO CANDIDATE",
+        "title": "Strategy-15 · NO CANDIDATE: Close 49436.3 is below SMA200 49446.41499999998; short entries disabled"
+      },
+      "matches": true
+    }
+  ],
+  "configurationAndCredentialsPreserved": true,
+  "completed": true,
+  "finishedAt": "2027-01-01T14:09:34.563Z",
+  "limits": "Natural current paper TPO condition at the served heatbar after process startup, not necessarily its first decision. Existing settings replies and state_update identify one observed relay owner; the read API has no complete-owner-list marker. Decision frames contain no PID or relay ownerId. Process attribution uses separately captured unique bot/relay TCP tuples and matching runtime scope, not a per-frame PID field. Readiness is inferred from the post-calculation producer reason with timing checked separately; no fabricated frame, forced strategy or broker-fill claim."
+}

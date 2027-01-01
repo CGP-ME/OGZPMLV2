@@ -1,0 +1,8 @@
+{
+  "file": "heatbar.png",
+  "sha256": "cbc0b07a7986b8f3775a62331762e09d6c2fa855569d8599c9908d9e8d05c44a",
+  "capturedBy": "Actual served public page via frozen browser helper; no source override or fabricated frame",
+  "coordinatorViewed": true,
+  "observation": "Heatbar shows rejected candidates and no-candidate owner rows. The screenshot is the existing horizontal visible region; exact TPO reason and all26reason joins are recorded in the received frames and rendered DOM/title projections, not inferred from pixels or a forced tooltip.",
+  "containsCredentials": false
+}

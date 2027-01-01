@@ -1,0 +1,78 @@
+{
+  "sourceCommitActivated": "8a043e72d8e089e8d5be70b8e0d6288d33c0ddae",
+  "scope": "Sanitized completed history-family activation, actual customer observation, independent captured-receipt review and original Stop3 handoff. Raw private state/logs and credentials excluded.",
+  "files": {
+    "COMMANDS.md": {
+      "sha256": "ada07b005d70837ddfcdf849ae6d77418f7532f62f25eb98a2396503df700fe7",
+      "bytes": 2121
+    },
+    "README.md": {
+      "sha256": "4228e967c9206658582ca44818af039638f0f32833a8b22e00fc2d56fa2bf1f9",
+      "bytes": 6729
+    },
+    "SCREENSHOT.json": {
+      "sha256": "72a7ad0cb42a88a1823b637b2c20eebca2a153ea530d7b1cb72933ed1da0567d",
+      "bytes": 578
+    },
+    "STOP3-HANDOFF.md": {
+      "sha256": "55c40822a084d259f011f3911324efe8a1b5c9a7632d88d6cac7d92f2ce8fbc4",
+      "bytes": 9522
+    },
+    "INDEPENDENT-CHECK.md": {
+      "sha256": "1dd5a054753a0584d2889e901dfcc7fa65c222c0c54af716c3fcc06a41802f9b",
+      "bytes": 8400
+    },
+    "activation.json": {
+      "sha256": "f7a8b46bd500c536042db64971a90fcda5463e81381c3f83d9dd5cb01e8d46a2",
+      "bytes": 2428
+    },
+    "browser-after.json": {
+      "sha256": "4641ad97259e3e5d09dd6938a2468d4dcfebfa75e65fb7a9c17c8b167f299aee",
+      "bytes": 35937
+    },
+    "browser-setup-attempts.json": {
+      "sha256": "8be23fb75685154bc1f5ab12315ed9f79e44df3bf7000300d75416bbe7841895",
+      "bytes": 670
+    },
+    "final-continuity.json": {
+      "sha256": "6ad4227f80c0f68fcf2a15da247c8e0be4b69ad18f8cab752fb42007fb8dcc1d",
+      "bytes": 665
+    },
+    "heatbar.png": {
+      "sha256": "cbc0b07a7986b8f3775a62331762e09d6c2fa855569d8599c9908d9e8d05c44a",
+      "bytes": 8579
+    },
+    "log-window.json": {
+      "sha256": "57b1b0c2452e2c542e50d90b0d5b832f17e489f880af7c4f6c2647747de92c7a",
+      "bytes": 6426
+    },
+    "runtime-before.json": {
+      "sha256": "9fec9721d78ee003e82f3fda967f931ae4427bb675c8b0d9b053853e228a0200",
+      "bytes": 3106
+    },
+    "runtime-after.json": {
+      "sha256": "ae0d50f8d2e0b8d4b818a46257ffbd9f48a3b4239cb380aefd9e52a5976f5ad1",
+      "bytes": 3106
+    },
+    "runtime-observed.json": {
+      "sha256": "4cf8ebc076597d5a35db96439a4059e3b24b2eee6581cc0bf1e7d475ee8aa32f",
+      "bytes": 3106
+    },
+    "runtime-final.json": {
+      "sha256": "c9da4401d99a3741ef8eb15bdc4c8e662c2dc8782753abd84d8f388abb835da4",
+      "bytes": 3106
+    },
+    "runtime-verification.json": {
+      "sha256": "fb40465a42039271e3ac5ab40ec03f7c1bb42bf106c9ebb3e2ea34eacb715ce9",
+      "bytes": 5559
+    },
+    "source-manifest.json": {
+      "sha256": "7407a3f40cfe04a154af28a884ac1745459d46a1f8ac45c50956c43bddfcdc1f",
+      "bytes": 73202
+    },
+    "startup-observation.json": {
+      "sha256": "c44af7863b9161b48cd4f48f191317d24145f33ee809a0fae8d8a5bea67ed380",
+      "bytes": 1991
+    }
+  }
+}

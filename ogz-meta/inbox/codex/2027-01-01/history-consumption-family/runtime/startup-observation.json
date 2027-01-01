@@ -1,0 +1,25 @@
+{
+  "sourceLogSha256": "d8a4a30f9d02ebb152975c46b59382c38fc902348b331a2f2e70527aadb44504",
+  "hydrationLines": [
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=15m candles=576 latest=2027-01-01T14:15:00.000Z close=49440.3",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=1m candles=721 latest=2027-01-01T14:09:00.000Z close=49440.3",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=5m candles=721 latest=2027-01-01T14:10:00.000Z close=49440.4",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=30m candles=288 latest=2027-01-01T14:30:00.000Z close=49440.4",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=1h candles=250 latest=2027-01-01T15:00:00.000Z close=49440.4",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=4h candles=250 latest=2027-01-01T16:00:00.000Z close=49440.4",
+    "[BOOT][REST-HYDRATE] symbol=BTC-USD timeframe=1d candles=250 latest=2027-01-02T00:00:00.000Z close=49443.7"
+  ],
+  "remainingRuntimeErrors": [
+    {
+      "surface": "bot initialization and relay TRAI source refresh",
+      "status": 401,
+      "code": "invalid_api_key",
+      "message": "Incorrect API key provided",
+      "disposition": "Pre-existing TRAI/Inception authentication issue retained; no key or provider change authorized in this repair."
+    }
+  ],
+  "shutdownLine": "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped",
+  "shutdownLineContext": "The websocket-close line occurs in the retained restart window and is consistent with shutdown. These log lines have no per-line PID/time attribution, so this record does not assign it directly to the old process. The subsequent browser receipt observes the replacement owner and fresh state broadcasts.",
+  "uncaughtOrUnhandledOrFatalMarkersInCapturedWindow": 0,
+  "limits": "Finite retained startup window; counts do not establish error-free operation indefinitely. Hydration may include a forming native bar. Current closed-candle admission and actual strategy readiness are separate evidence."
+}

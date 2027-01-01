@@ -1,0 +1,165 @@
+{
+  "sourceCommit": "8a043e72d8e089e8d5be70b8e0d6288d33c0ddae",
+  "remoteCommitAtActivation": "8a043e72d8e089e8d5be70b8e0d6288d33c0ddae",
+  "observedAt": "2027-01-01T14:09:42.758508+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "processStartTicks": 760853266,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "processStartTicks": 760853248,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "processStartTicks": 760853262,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3864365,
+      "status": "online",
+      "startedAtMs": 1798812496024,
+      "restartCount": 15,
+      "processStartTicks": 832160902,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "onlyPaperBotRestartedOnce": true,
+  "sourceFilesMatched": 679,
+  "processAttribution": {
+    "method": "unique bot/relay reverse TCP tuple, stable PID/start identities, one observed relay settings/state owner, matching broker/account/asset/mode",
+    "ownerId": "client_1798812498267_wx78qzr1o",
+    "runtimeIdentity": {
+      "brokerId": "kraken",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+      "assetClass": "crypto",
+      "executionMode": "paper"
+    },
+    "configuration": {
+      "role": "bot",
+      "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+      "settings": 31,
+      "internals": 18,
+      "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+      "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+    },
+    "relaySocketPair": {
+      "bot": {
+        "pid": 3864365,
+        "fd": 23,
+        "inode": 243059588,
+        "local": {
+          "address": "127.0.0.1",
+          "port": 47406
+        },
+        "peer": {
+          "address": "127.0.0.1",
+          "port": 3010
+        }
+      },
+      "relay": {
+        "pid": 1781712,
+        "fd": 24,
+        "inode": 243057663,
+        "local": {
+          "address": "127.0.0.1",
+          "port": 3010
+        },
+        "peer": {
+          "address": "127.0.0.1",
+          "port": 47406
+        }
+      }
+    },
+    "naturalFrameScopeJoins": [
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "accountIdentityMatched": true,
+        "sameSymbolTimeframeStateObserved": false
+      },
+      {
+        "symbol": "BTC-USD",
+        "timeframe": "1m",
+        "accountIdentityMatched": true,
+        "sameSymbolTimeframeStateObserved": false
+      }
+    ],
+    "perFramePidField": false,
+    "limits": "Correlation across recorded socket/process snapshots and natural browser messages; not a PID carried on each decision frame or a complete census of nonresponding owners. No disconnect was observed during the browser window."
+  },
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Configured launch keys and named alternate-override absence checked in actual process environments; not equality of every environment variable",
+  "positionCustody": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "preservedEntryFields": 16,
+      "remainingQuantity": 0.002259052519986047,
+      "entrySizingUnchanged": true
+    }
+  ],
+  "priorCompletedRecordsPreserved": 2492,
+  "completedRecordCountAfter": 2492,
+  "naturalCustomerFrames": 2,
+  "matchedReasonDisplayJoins": 26,
+  "missingReasonsAfter": 0,
+  "nativeHistoryReadiness": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "owner": "OGZTPO",
+      "reason": "No valid TPO crossover on this candle",
+      "requiredBars": 30,
+      "elapsedSinceProcessStartMs": 45018.0,
+      "newNativeBarsAloneInsufficient": true
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "owner": "OGZTPO",
+      "reason": "No valid TPO crossover on this candle",
+      "requiredBars": 30,
+      "elapsedSinceProcessStartMs": 45027.0,
+      "newNativeBarsAloneInsufficient": true
+    }
+  ],
+  "postActivationFrameTimesVerified": true,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto",
+    "runtimeScope": {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  },
+  "limits": "Observed paper-bot activation and naturally received TPO post-calculation conditions at the served customer heatbar before new bars alone could warm its buffer; not a literal first-decision capture. Attribution is the explicit socket/owner/account correlation above, not a per-frame PID field. Other owners retain separate isolated observation-versus-cold-history proof. No settings Save, forced strategy, source/frame override, live broker fill, profitability or whole-stop acceptance."
+}
