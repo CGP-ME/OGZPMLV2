@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "d32de431bf6b2f89e6d346a7cd931c4034853747",
+  "browserReceiptSha256": "c1609df0732f751c993ba47a53e8b802df287e3fd1121ef62c7697d28aecc8a5",
+  "bankMetadataSha256": "c48385196b9e4e97e98484f9485fa63ece98c7a1d1a0b50071236662b1570817",
+  "runtimeCustodySha256": "bd95a9233d54edea2b6195f02d6b29591821dd27477cf14150b5d45741eec4e7",
+  "observedFrames": 8,
+  "currentCountDisplayJoins": 24,
+  "snapshotCountDisplayJoins": 9,
+  "naturalNotAttemptedToSavedObserved": true,
+  "freshPageAndNewConnectionObserved": true,
+  "actualSnapshotMatchesLastSuccessfulWrite": true,
+  "lastSuccessfulWrite": {
+    "at": "2027-01-01T18:26:40.452Z",
+    "totalPatterns": 10000,
+    "totalObservations": 97494,
+    "totalOutcomes": 772
+  },
+  "bankSnapshotBuiltAt": "2027-01-01T18:26:40.142Z",
+  "bankFileSha256": "fea78187c7c599aa9c8fa1e8c8367b426c8bb72401529e5ac102f761588c7f03",
+  "bankMtimeNs": 1798828000436161981,
+  "observedOwnerId": "client_1798827700342_hyp94cnvz",
+  "scheduledIntervalMs": 300000,
+  "limits": "Natural local-write report and same-count disk snapshot; no forced fault/save, fsync guarantee, new durability policy or whole-learning acceptance. Save caller is inferred from unchanged schedule/source and no manual save; the DTO does not carry a caller label. Process identity is correlated through runtime/source/socket/state/settings receipts; frames lack per-frame PID."
+}

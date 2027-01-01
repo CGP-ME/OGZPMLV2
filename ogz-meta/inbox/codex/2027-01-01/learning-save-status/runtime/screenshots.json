@@ -1,0 +1,16 @@
+[
+  {
+    "file": "consumer/private/browser-after-initial.png",
+    "sha256": "50cdf90794418086d73a1c66f86f62acdbd7b1963a80d86fc5734b0bd498a7eb",
+    "bytes": 84553,
+    "coordinatorVisuallyInspected": true,
+    "publication": "Private local screenshot; raw image not staged"
+  },
+  {
+    "file": "consumer/private/browser-after-page-refresh.png",
+    "sha256": "8e57f235f34f330c1273cdf94ced31567f894af4cf08c4c6b8079cbf19a66b4d",
+    "bytes": 68932,
+    "coordinatorVisuallyInspected": true,
+    "publication": "Private local screenshot; raw image not staged"
+  }
+]

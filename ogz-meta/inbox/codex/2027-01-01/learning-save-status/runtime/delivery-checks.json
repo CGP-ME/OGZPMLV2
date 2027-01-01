@@ -1,0 +1,7 @@
+{
+  "sourcePinsUnchanged": true,
+  "originalRequirementRows1Through7Unchanged": true,
+  "privateDirectoriesStaged": false,
+  "secretScan": "Configured-value scan found only an unchanged historical literal placeholder; no credential introduced by this delivery. The matching old changelog line explicitly labels it a placeholder.",
+  "helperLimits": "Initial full-blob scan matched that placeholder. The first Node scan exceeded its default subprocess buffer on the historical changelog; corrected buffer completed. Neither event is a production defect or changed any runtime/configuration file."
+}

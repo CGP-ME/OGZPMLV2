@@ -1,0 +1,19 @@
+{
+  "reviewedAt": "2027-01-01T18:31:19.948814+00:00",
+  "sourceLogWindowSha256": "789f807f18aa18a98a78aa6bdade65132b9fb0bca7031f2cf0084ddf3f265ea3",
+  "continuousStderrReviewed": [
+    "ogz-prime-v2",
+    "ogz-websocket"
+  ],
+  "observedErrors": [
+    "Existing TRAI/Inception HTTP 401 invalid_api_key in bot initialization and repeated requests",
+    "Existing relay TRAI Events source refresh HTTP 401 invalid_api_key",
+    "StateManager dashboard WebSocket closed line during authorized restart"
+  ],
+  "observedNewSaveFailure": false,
+  "stdoutContinuityGaps": [
+    "ogz-websocket",
+    "ogz-prime-v2"
+  ],
+  "limits": "Both bot and relay stdout shrink during sampled offsets; no continuous or globally error-free stdout claim. Bounded private stderr was read; no PM2 log was changed, rotated or truncated by this task."
+}

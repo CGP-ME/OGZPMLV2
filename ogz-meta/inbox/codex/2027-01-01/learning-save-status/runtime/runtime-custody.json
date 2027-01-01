@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "d32de431bf6b2f89e6d346a7cd931c4034853747",
+  "remoteCommitAtActivation": "d32de431bf6b2f89e6d346a7cd931c4034853747",
+  "observedAt": "2027-01-01T18:29:31.289989+00:00",
+  "onlyPaperBotRestartedOnce": true,
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 1781723,
+      "status": "online",
+      "startedAtMs": 1798099419663,
+      "restartCount": 3,
+      "processStartTicks": 760853266,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 1781712,
+      "status": "online",
+      "startedAtMs": 1798099419466,
+      "restartCount": 4,
+      "processStartTicks": 760853248,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 1781720,
+      "status": "online",
+      "startedAtMs": 1798099419626,
+      "restartCount": 3,
+      "processStartTicks": 760853262,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3927640,
+      "status": "online",
+      "startedAtMs": 1798827698315,
+      "restartCount": 17,
+      "processStartTicks": 833681131,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "sourceFilesMatched": 679,
+  "reviewedSaveStatusFiles": {
+    "core/UnifiedPatternMemory.js": "520ce3edf2a8858ae4fe629801c732995f7366bfa34ede9c25c3e1174ac76d00",
+    "core/OrderExecutor.js": "1366f49ade5bc66d72938d66476842114e3a6e414bbddfefe10262b0322e1d70",
+    "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+    "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544"
+  },
+  "canonicalConfigFilesAndCredentialFilePreserved": true,
+  "environmentScope": "Actual configured launch keys and named alternate override absence; not every inherited environment variable",
+  "positionCustody": [],
+  "priorCompletedRecordsPreserved": 2495,
+  "completedRecordCountAfter": 2495,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto",
+    "runtimeScope": {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  },
+  "relaySocketPair": {
+    "bot": {
+      "pid": 3927640,
+      "fd": 23,
+      "inode": 243428481,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 58662
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 3010
+      }
+    },
+    "relay": {
+      "pid": 1781712,
+      "fd": 24,
+      "inode": 243423032,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 3010
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 58662
+      }
+    }
+  },
+  "limits": "Custody only. Actual customer save-status observation is joined separately. No live fault injection or durability guarantee."
+}

@@ -1,0 +1,14 @@
+{
+  "observedAt": "2027-01-01T18:27:22.824192+00:00",
+  "executionMode": "paper",
+  "assetClass": "crypto",
+  "path": "data/unified-patterns.paper.crypto.json",
+  "sha256": "fea78187c7c599aa9c8fa1e8c8367b426c8bb72401529e5ac102f761588c7f03",
+  "bytes": 14947390,
+  "mtimeNs": 1798828000436161981,
+  "snapshotBuiltAt": "2027-01-01T18:26:40.142Z",
+  "totalPatterns": 10000,
+  "totalObservations": 97494,
+  "totalOutcomes": 772,
+  "limits": "Read-only snapshot metadata; no records copied; no fsync or crash durability claim."
+}

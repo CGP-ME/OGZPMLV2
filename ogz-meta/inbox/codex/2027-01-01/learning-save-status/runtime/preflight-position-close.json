@@ -1,0 +1,18 @@
+{
+  "preflightCapturedAt": "2027-01-01T18:07:33.117906+00:00",
+  "beforeRestartCapturedAt": "2027-01-01T18:21:35.535976+00:00",
+  "positionsClosedBeforeRestart": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "closedAt": 1798827039368,
+      "exitReason": "take_profit",
+      "simulated": true,
+      "entryPriceMatches": true,
+      "recordSha256": "fc5af6817697a42ca35960851bdaa008f53374c8d7a1542aad209edd2048d2c5",
+      "presentBeforeRestart": true
+    }
+  ],
+  "coordinatorForcedTradeOrFlatten": false
+}

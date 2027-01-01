@@ -1,0 +1,565 @@
+{
+  "checkedAt": "2027-01-01T18:32:55.538763+00:00",
+  "method": "Independent read-only Python JSON/hash/chronology comparison of retained files; no capture helper or trading/runtime module executed.",
+  "sourceCommit": "d32de431bf6b2f89e6d346a7cd931c4034853747",
+  "checks": [
+    {
+      "name": "delivered_activation_and_runtime_source_identity",
+      "passed": true
+    },
+    {
+      "name": "reviewed_four_file_identity",
+      "passed": true,
+      "coverage": "Three changed JavaScript files match the retained 679-file runtime manifest. HTML is outside that manifest and is independently joined through delivered hash and both actual HTTP body hashes."
+    },
+    {
+      "name": "source_manifests_stable",
+      "passed": true,
+      "files": 679
+    },
+    {
+      "name": "receipt_reference_hashes",
+      "passed": true
+    },
+    {
+      "name": "same_captured_browser_helper",
+      "passed": true
+    },
+    {
+      "name": "activation_completed_before_observation",
+      "passed": true
+    },
+    {
+      "name": "configuration_credential_hash_and_os_custody",
+      "passed": true
+    },
+    {
+      "name": "four_expected_online_processes",
+      "passed": true
+    },
+    {
+      "name": "only_bot_restarted_once",
+      "passed": true
+    },
+    {
+      "name": "process_identity_continuous_after_activation",
+      "passed": true
+    },
+    {
+      "name": "correlated_bot_relay_socket_tuple",
+      "passed": true
+    },
+    {
+      "name": "activation_window_flat_and_closed_records_unchanged",
+      "passed": true
+    },
+    {
+      "name": "observed_scope_and_halt_state_stable",
+      "passed": true
+    },
+    {
+      "name": "preflight_close_identity_precedes_activation",
+      "passed": true,
+      "closedAt": "2027-01-01T18:10:39.368000+00:00",
+      "scope": "Close record hash and chronology checked; simulated take_profit/entry-price fields are coordinator receipt claims, not recomputed from a copied raw closed trade."
+    },
+    {
+      "name": "browser_completed_without_source_or_frame_override",
+      "passed": true
+    },
+    {
+      "name": "initial: served_html_and_cache",
+      "passed": true
+    },
+    {
+      "name": "initial: served_public_script_bytes",
+      "passed": true
+    },
+    {
+      "name": "initial: one_observed_owner_and_no_disconnect",
+      "passed": true
+    },
+    {
+      "name": "initial: read_only_settings_request_reply_identity",
+      "passed": true
+    },
+    {
+      "name": "initial: owner_runtime_scope_correspondence",
+      "passed": true
+    },
+    {
+      "name": "initial: all_selected_frames_retained",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: served_html_and_cache",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: served_public_script_bytes",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: one_observed_owner_and_no_disconnect",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: read_only_settings_request_reply_identity",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: owner_runtime_scope_correspondence",
+      "passed": true
+    },
+    {
+      "name": "page-refresh: all_selected_frames_retained",
+      "passed": true
+    },
+    {
+      "name": "all_frame_dom_receipt_joins",
+      "passed": true
+    },
+    {
+      "name": "same_owner_and_configuration_across_page_reload",
+      "passed": true
+    },
+    {
+      "name": "ordinary_customer_selection_identity",
+      "passed": true
+    },
+    {
+      "name": "fresh_page_observes_new_socket",
+      "passed": true
+    },
+    {
+      "name": "natural_not_attempted_to_saved_and_refresh",
+      "passed": true
+    },
+    {
+      "name": "bank_metadata_matches_completed_receipt",
+      "passed": true
+    },
+    {
+      "name": "later_memory_counts_not_mislabelled_as_last_snapshot",
+      "passed": true
+    },
+    {
+      "name": "current_readonly_configuration_matches_captured_hashes",
+      "passed": true
+    },
+    {
+      "name": "interval_metadata_matches_unchanged_setting",
+      "passed": true
+    },
+    {
+      "name": "reported_totals_recompute_from_raw_frames",
+      "passed": true
+    },
+    {
+      "name": "recorded_verification_command_custody",
+      "passed": true,
+      "commands": [
+        {
+          "helper": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-runtime.py",
+          "helperHashMatches": true,
+          "receipt": "runtime-observed.json",
+          "receiptHashMatches": true,
+          "reportedExitCode": 0
+        },
+        {
+          "helper": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/verify-runtime-custody.py",
+          "helperHashMatches": true,
+          "receipt": "runtime-custody.json",
+          "receiptHashMatches": true,
+          "reportedExitCode": 0
+        },
+        {
+          "helper": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/verify-observed-save.py",
+          "helperHashMatches": true,
+          "receipt": "observed-save-verification.json",
+          "receiptHashMatches": true,
+          "reportedExitCode": 0
+        },
+        {
+          "helper": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-bank-metadata.py",
+          "helperHashMatches": true,
+          "receipt": "bank-metadata.json",
+          "receiptHashMatches": true,
+          "reportedExitCode": 0
+        },
+        {
+          "helper": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-log-window.py",
+          "helperHashMatches": true,
+          "receipt": "log-window.json",
+          "receiptHashMatches": true,
+          "reportedExitCode": 0
+        }
+      ]
+    },
+    {
+      "name": "retained_screenshots_correspond_to_visible_save_status",
+      "passed": true,
+      "screenshots": [
+        {
+          "file": "consumer/private/browser-after-initial.png",
+          "sha256": "50cdf90794418086d73a1c66f86f62acdbd7b1963a80d86fc5734b0bd498a7eb",
+          "bytes": 84553,
+          "matchesReceipt": true,
+          "independentlyViewed": true,
+          "visible": "Last write completed, attempt/write timestamps, 10000 snapshot patterns, 97494 snapshot observations, 772 snapshot outcomes; current observations 97496 initially and 97499 after refresh. Bottom report timestamp is clipped in these card captures."
+        },
+        {
+          "file": "consumer/private/browser-after-page-refresh.png",
+          "sha256": "8e57f235f34f330c1273cdf94ced31567f894af4cf08c4c6b8079cbf19a66b4d",
+          "bytes": 68932,
+          "matchesReceipt": true,
+          "independentlyViewed": true,
+          "visible": "Last write completed, attempt/write timestamps, 10000 snapshot patterns, 97494 snapshot observations, 772 snapshot outcomes; current observations 97496 initially and 97499 after refresh. Bottom report timestamp is clipped in these card captures."
+        }
+      ]
+    }
+  ],
+  "failedChecks": [],
+  "frameJoins": [
+    {
+      "window": "initial",
+      "timestamp": 1798827781636,
+      "observedAt": "2027-01-01T18:23:01.798Z",
+      "status": "not_attempted",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 0,
+      "snapshotCountJoinsExpected": 0,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97490,
+      "lastSnapshotObservations": null,
+      "noSnapshotValuesWhenUnattempted": true
+    },
+    {
+      "window": "initial",
+      "timestamp": 1798827840578,
+      "observedAt": "2027-01-01T18:24:00.722Z",
+      "status": "not_attempted",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 0,
+      "snapshotCountJoinsExpected": 0,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97491,
+      "lastSnapshotObservations": null,
+      "noSnapshotValuesWhenUnattempted": true
+    },
+    {
+      "window": "initial",
+      "timestamp": 1798827900337,
+      "observedAt": "2027-01-01T18:25:00.483Z",
+      "status": "not_attempted",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 0,
+      "snapshotCountJoinsExpected": 0,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97492,
+      "lastSnapshotObservations": null,
+      "noSnapshotValuesWhenUnattempted": true
+    },
+    {
+      "window": "initial",
+      "timestamp": 1798827900514,
+      "observedAt": "2027-01-01T18:25:00.667Z",
+      "status": "not_attempted",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 0,
+      "snapshotCountJoinsExpected": 0,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97493,
+      "lastSnapshotObservations": null,
+      "noSnapshotValuesWhenUnattempted": true
+    },
+    {
+      "window": "initial",
+      "timestamp": 1798827963012,
+      "observedAt": "2027-01-01T18:26:03.166Z",
+      "status": "not_attempted",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 0,
+      "snapshotCountJoinsExpected": 0,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97494,
+      "lastSnapshotObservations": null,
+      "noSnapshotValuesWhenUnattempted": true
+    },
+    {
+      "window": "initial",
+      "timestamp": 1798828021024,
+      "observedAt": "2027-01-01T18:27:01.117Z",
+      "status": "saved",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 3,
+      "snapshotCountJoinsExpected": 3,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97496,
+      "lastSnapshotObservations": 97494,
+      "noSnapshotValuesWhenUnattempted": null
+    },
+    {
+      "window": "page-refresh",
+      "timestamp": 1798828081684,
+      "observedAt": "2027-01-01T18:28:02.066Z",
+      "status": "saved",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 3,
+      "snapshotCountJoinsExpected": 3,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97498,
+      "lastSnapshotObservations": 97494,
+      "noSnapshotValuesWhenUnattempted": null
+    },
+    {
+      "window": "page-refresh",
+      "timestamp": 1798828140363,
+      "observedAt": "2027-01-01T18:29:00.548Z",
+      "status": "saved",
+      "scopeAndSelectionMatch": true,
+      "fresh": true,
+      "currentCountJoins": 3,
+      "currentCountJoinsExpected": 3,
+      "snapshotCountJoins": 3,
+      "snapshotCountJoinsExpected": 3,
+      "receiptAndLabelMatch": true,
+      "meaningExplicit": true,
+      "currentObservations": 97499,
+      "lastSnapshotObservations": 97494,
+      "noSnapshotValuesWhenUnattempted": null
+    }
+  ],
+  "counts": {
+    "observedFrames": 8,
+    "currentCountDisplayJoins": 24,
+    "snapshotCountDisplayJoins": 9
+  },
+  "timing": {
+    "activationCompletedAt": "2027-01-01T18:21:38.362329+00:00",
+    "botStartedAt": "2027-01-01T18:21:38.315000+00:00",
+    "snapshotBuiltAt": "2027-01-01T18:26:40.142Z",
+    "lastAttemptAt": "2027-01-01T18:26:40.280Z",
+    "lastSuccessfulWriteAt": "2027-01-01T18:26:40.452Z",
+    "writeCompletedMillisecondsAfterBotStart": 302137.0,
+    "firstSavedFrameAt": "2027-01-01T18:27:01.024000+00:00",
+    "firstSavedFrameMillisecondsAfterWrite": 20572.0,
+    "browserFinishedAt": "2027-01-01T18:29:16.255Z",
+    "runtimeObservedAt": "2027-01-01T18:29:31.289989+00:00"
+  },
+  "bank": {
+    "observedAt": "2027-01-01T18:27:22.824192+00:00",
+    "executionMode": "paper",
+    "assetClass": "crypto",
+    "path": "data/unified-patterns.paper.crypto.json",
+    "sha256": "fea78187c7c599aa9c8fa1e8c8367b426c8bb72401529e5ac102f761588c7f03",
+    "bytes": 14947390,
+    "mtimeNs": 1798828000436161981,
+    "snapshotBuiltAt": "2027-01-01T18:26:40.142Z",
+    "totalPatterns": 10000,
+    "totalObservations": 97494,
+    "totalOutcomes": 772,
+    "limits": "Read-only snapshot metadata; no records copied; no fsync or crash durability claim."
+  },
+  "ownerId": "client_1798827700342_hyp94cnvz",
+  "observedClosedRecordCount": 2495,
+  "sourceFilesMatched": 679,
+  "stdoutContinuityLimit": [
+    {
+      "process": "ogz-websocket",
+      "stream": "pm_out_log_path",
+      "reason": "Sampled shrink/rotation prevents continuous new-byte identity; historical lines are excluded."
+    },
+    {
+      "process": "ogz-prime-v2",
+      "stream": "pm_out_log_path",
+      "reason": "Sampled shrink/rotation prevents continuous new-byte identity; historical lines are excluded."
+    }
+  ],
+  "inputs": {
+    "candidate-delivery.json": {
+      "bytes": 886,
+      "sha256": "286217fdf5574ef53b331493a6df10b769c9a5571a92e14312ae36b1f4f6bc0c"
+    },
+    "runtime/activation.json": {
+      "bytes": 1374,
+      "sha256": "41f3b7665cdc9298bd5b05549eede8f25fb0df84e61edf1437bbdf7e62a895b3"
+    },
+    "consumer/browser-after.json": {
+      "bytes": 70017,
+      "sha256": "c1609df0732f751c993ba47a53e8b802df287e3fd1121ef62c7697d28aecc8a5"
+    },
+    "runtime/bank-metadata.json": {
+      "bytes": 525,
+      "sha256": "c48385196b9e4e97e98484f9485fa63ece98c7a1d1a0b50071236662b1570817"
+    },
+    "runtime/observed-save-verification.json": {
+      "bytes": 1391,
+      "sha256": "113fa4af262c0979c72466355b75f981b30ab43aababadd49e167745b2449c45"
+    },
+    "runtime/runtime-custody.json": {
+      "bytes": 3195,
+      "sha256": "bd95a9233d54edea2b6195f02d6b29591821dd27477cf14150b5d45741eec4e7"
+    },
+    "consumer/browser-after-command.json": {
+      "bytes": 840,
+      "sha256": "4c6365e19491e0baf2b9cf1e0ade8339e7aef951d1914c973c28e21c139d263a"
+    },
+    "runtime/log-window.json": {
+      "bytes": 6063,
+      "sha256": "789f807f18aa18a98a78aa6bdade65132b9fb0bca7031f2cf0084ddf3f265ea3"
+    },
+    "runtime/runtime-preflight.json": {
+      "bytes": 3107,
+      "sha256": "f001c471d82803a694fd2165a8993d67c406cf1be0040ce597ebe4dca05e8df6"
+    },
+    "runtime/runtime-before.json": {
+      "bytes": 2957,
+      "sha256": "1c9993277f6975ec66b53bc8a26a6d217716d6fdf7226cfa6c444fc98a525364"
+    },
+    "runtime/runtime-after.json": {
+      "bytes": 2957,
+      "sha256": "6678eb84cb0c8382725dd9ac69eb0b9a90847c4315e05d27196ab6c976ec317f"
+    },
+    "runtime/runtime-observed.json": {
+      "bytes": 2957,
+      "sha256": "0ab4303838208edbfafe82faf14f9c1ce3e02c3a35d731efc19eb1332d67d2b6"
+    },
+    "runtime/private/preflight-source.json": {
+      "bytes": 73202,
+      "sha256": "b40ea147ee798cd1e541e223f264ae8b180c1fd753138f0e31e561146364631f"
+    },
+    "runtime/private/preflight-positions.json": {
+      "bytes": 182032,
+      "sha256": "40e07e1dd19ac484e11392a4828ff76d9d40a2d4fc5bf4fe4d362004e62a857b"
+    },
+    "runtime/private/preflight-closed-hashes.json": {
+      "bytes": 193425,
+      "sha256": "53270c5b4635abd8ec5136d71cc446c139949d09dfad0245bcc70dec90f298ba"
+    },
+    "runtime/private/before-source.json": {
+      "bytes": 73202,
+      "sha256": "d78f9b35492a18a269b2536e40a143ae2f5ac512910f6eefa9f975b849d8c7b5"
+    },
+    "runtime/private/before-positions.json": {
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "runtime/private/before-closed-hashes.json": {
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    "runtime/private/after-source.json": {
+      "bytes": 73202,
+      "sha256": "d78f9b35492a18a269b2536e40a143ae2f5ac512910f6eefa9f975b849d8c7b5"
+    },
+    "runtime/private/after-positions.json": {
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "runtime/private/after-closed-hashes.json": {
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    "runtime/private/observed-source.json": {
+      "bytes": 73202,
+      "sha256": "d78f9b35492a18a269b2536e40a143ae2f5ac512910f6eefa9f975b849d8c7b5"
+    },
+    "runtime/private/observed-positions.json": {
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "runtime/private/observed-closed-hashes.json": {
+      "bytes": 193503,
+      "sha256": "9ba8311d0005f26764b0c0bba96a594e44c9fdfeb1269e1f11bd8072f9b4d761"
+    },
+    "runtime/source-manifest.json": {
+      "bytes": 73202,
+      "sha256": "d78f9b35492a18a269b2536e40a143ae2f5ac512910f6eefa9f975b849d8c7b5"
+    },
+    "runtime/preflight-position-close.json": {
+      "bytes": 564,
+      "sha256": "76aed3604c36878f6e28f3fd8cdb7ac371bcf0a5e057f1a2ef4897249fa03459"
+    },
+    "fixtures/capture-runtime.py": {
+      "bytes": 9168,
+      "sha256": "95fe0545f9b2718613ab4b2b7bb7cdcb9d666836c5e8cc1be443afd24f843228"
+    },
+    "fixtures/capture-bank-metadata.py": {
+      "bytes": 1612,
+      "sha256": "fe2d26a2c841a551ff6ad73cfc03b86016094ee155731f7213468b5457269d25"
+    },
+    "fixtures/verify-runtime-custody.py": {
+      "bytes": 5804,
+      "sha256": "812af0d7ea8a76eb282b36026752a29b2818a5e3ff41b9aa5bb1c30e3719f2cd"
+    },
+    "fixtures/verify-observed-save.py": {
+      "bytes": 7227,
+      "sha256": "98b7f0c5ff9a2f035d3e03ae639c918fd3e6ef81e75ddf13206bf5175ee2345c"
+    },
+    "consumer/fixtures/browser-save-status.cjs": {
+      "bytes": 30955,
+      "sha256": "4fb7938356d011aecc5b4ffe0183cdad6de22192448ff540df51b7d9cb737061"
+    },
+    "runtime/verification-commands.json": {
+      "bytes": 2206,
+      "sha256": "884407f2f952f466439c1928111f37de6bdbd21b78d941f9457bef8492b6739e"
+    },
+    "runtime/screenshots.json": {
+      "bytes": 566,
+      "sha256": "040ce85c98b47e693dddeb3d2a7cafa78fd32a0d20f52c9f26ebc1a01adf9c13"
+    },
+    "runtime/log-review.json": {
+      "bytes": 828,
+      "sha256": "dbbdf07ce3dac4751e04d360f8a2d1c0e7fe6ee29d7bdf5be59f102081948e70"
+    },
+    "runtime/README.md": {
+      "bytes": 5511,
+      "sha256": "48ac6315a539f1c47c445747b5ca6c7fc7f6b70f619a581ebc124307f5c692d0"
+    }
+  },
+  "limits": [
+    "Scheduled-caller attribution is inferred from unchanged 300000ms setting/source, timing, and no forced-save action in the inspected helper. DTO carries no caller label.",
+    "Process association uses retained source/restart/socket/settings/state correlation; individual pattern frames carry no PID or owner ID, and observed owners are not a complete-owner-list guarantee.",
+    "Bank file metadata joins mode/asset/counts/build/write time; pattern frame has no bank-file digest. This is not fsync, crash durability, all-new-records-saved, or whole-learning proof.",
+    "No fresh runtime/browser/disk operation was executed by this reviewer. Failure/recovery, disabled, unknown, empty-bank and unexpected disconnect remain earlier isolated evidence.",
+    "Preflight close time/hash were reconciled against retained closed-record hashes; entry-price and take-profit semantics were not rederived from a copied raw closed trade."
+  ],
+  "calculationCorrection": {
+    "originalCheck": {
+      "name": "reviewed_four_file_identity",
+      "passed": false
+    },
+    "cause": "Initial independent comparison assumed the four-file delivery set was wholly inside the 679-file runtime manifest. The HTML entrypoint is absent from that manifest; its independent HTTP-body hash path was already present and passing.",
+    "resolution": "Corrected only this retained-evidence coverage check; no fixture/source/runtime mutation or new capture, no original receipt changed."
+  },
+  "completedAt": "2027-01-01T18:33:59.687491+00:00"
+}

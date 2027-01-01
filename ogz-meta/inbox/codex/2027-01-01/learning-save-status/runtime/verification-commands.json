@@ -1,0 +1,57 @@
+{
+  "recordedAt": "2027-01-01T18:31:39.706785+00:00",
+  "scope": "Actual completed coordinator commands; no trading-module imports or log mutation",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-runtime.py",
+        "observed"
+      ],
+      "observedExitCode": 0,
+      "helperSha256": "95fe0545f9b2718613ab4b2b7bb7cdcb9d666836c5e8cc1be443afd24f843228",
+      "receipt": "runtime-observed.json",
+      "receiptSha256": "0ab4303838208edbfafe82faf14f9c1ce3e02c3a35d731efc19eb1332d67d2b6"
+    },
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/verify-runtime-custody.py"
+      ],
+      "observedExitCode": 0,
+      "helperSha256": "812af0d7ea8a76eb282b36026752a29b2818a5e3ff41b9aa5bb1c30e3719f2cd",
+      "receipt": "runtime-custody.json",
+      "receiptSha256": "bd95a9233d54edea2b6195f02d6b29591821dd27477cf14150b5d45741eec4e7"
+    },
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/verify-observed-save.py"
+      ],
+      "observedExitCode": 0,
+      "helperSha256": "98b7f0c5ff9a2f035d3e03ae639c918fd3e6ef81e75ddf13206bf5175ee2345c",
+      "receipt": "observed-save-verification.json",
+      "receiptSha256": "113fa4af262c0979c72466355b75f981b30ab43aababadd49e167745b2449c45"
+    },
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-bank-metadata.py"
+      ],
+      "observedExitCode": 0,
+      "helperSha256": "fe2d26a2c841a551ff6ad73cfc03b86016094ee155731f7213468b5457269d25",
+      "receipt": "bank-metadata.json",
+      "receiptSha256": "c48385196b9e4e97e98484f9485fa63ece98c7a1d1a0b50071236662b1570817"
+    },
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2027-01-01/learning-save-status/fixtures/capture-log-window.py"
+      ],
+      "observedExitCode": 0,
+      "helperSha256": "ba79d1a9dd99289281d1a62c79779f189a57f1821307063c431c7ab92740f57b",
+      "receipt": "log-window.json",
+      "receiptSha256": "789f807f18aa18a98a78aa6bdade65132b9fb0bca7031f2cf0084ddf3f265ea3"
+    }
+  ]
+}

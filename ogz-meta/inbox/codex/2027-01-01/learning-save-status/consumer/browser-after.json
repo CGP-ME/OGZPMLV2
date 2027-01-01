@@ -1,0 +1,1864 @@
+{
+  "phase": "after",
+  "startedAt": "2027-01-01T18:22:19.777Z",
+  "helperSha256": "4fb7938356d011aecc5b4ffe0183cdad6de22192448ff540df51b7d9cb737061",
+  "stage": "Post-activation save-status observation from pinned served frontend and natural runner frames",
+  "sourceManifest": {
+    "path": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/candidate-delivery.json",
+    "sha256": "286217fdf5574ef53b331493a6df10b769c9a5571a92e14312ae36b1f4f6bc0c",
+    "base": "7158f16552e3ed212882389ef4c9105e8e781caf",
+    "files": {
+      "core/UnifiedPatternMemory.js": "520ce3edf2a8858ae4fe629801c732995f7366bfa34ede9c25c3e1174ac76d00",
+      "core/OrderExecutor.js": "1366f49ade5bc66d72938d66476842114e3a6e414bbddfefe10262b0322e1d70",
+      "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+      "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544"
+    }
+  },
+  "runtimeReference": {
+    "path": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/runtime/runtime-after.json",
+    "sha256": "6678eb84cb0c8382725dd9ac69eb0b9a90847c4315e05d27196ab6c976ec317f",
+    "capturedAt": "2027-01-01T18:21:53.260248+00:00",
+    "head": "d32de431bf6b2f89e6d346a7cd931c4034853747",
+    "processes": [
+      {
+        "name": "ogz-supervisor",
+        "pid": 1781723
+      },
+      {
+        "name": "ogz-websocket",
+        "pid": 1781712
+      },
+      {
+        "name": "ogz-stripe",
+        "pid": 1781720
+      },
+      {
+        "name": "ogz-prime-v2",
+        "pid": 3927640
+      }
+    ]
+  },
+  "activationReference": {
+    "path": "ogz-meta/inbox/codex/2027-01-01/learning-save-status/runtime/activation.json",
+    "sha256": "41f3b7665cdc9298bd5b05549eede8f25fb0df84e61edf1437bbdf7e62a895b3",
+    "completedAt": "2027-01-01T18:21:38.362329+00:00",
+    "sourceCommit": "d32de431bf6b2f89e6d346a7cd931c4034853747"
+  },
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "settingsChanged": false,
+  "frontendExpected": {
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/panels/pattern-card.js": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "public/js/run-frontend-empire-v2.js": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+  },
+  "selectedSymbol": "BTC-USD",
+  "clickedWatchlistSymbol": "BTC",
+  "pageErrors": [],
+  "servedSource": [
+    {
+      "file": "public/js/core.js",
+      "window": "authentication",
+      "sha256": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+      "status": 200,
+      "version": null
+    },
+    {
+      "file": "public/js/websocket.js",
+      "window": "authentication",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "status": 200,
+      "version": null
+    },
+    {
+      "file": "public/js/core.js",
+      "window": "initial",
+      "sha256": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+      "status": 200,
+      "version": "20270101-pattern-reporting"
+    },
+    {
+      "file": "public/js/websocket.js",
+      "window": "initial",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "status": 200,
+      "version": "20261118-native-mtf"
+    },
+    {
+      "file": "public/js/panels/pattern-card.js",
+      "window": "initial",
+      "sha256": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+      "status": 200,
+      "version": "20270101-pattern-save-status"
+    },
+    {
+      "file": "public/js/panels/live-readouts.js",
+      "window": "initial",
+      "sha256": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+      "status": 200,
+      "version": "20270101-pattern-reporting"
+    },
+    {
+      "file": "public/js/run-frontend-empire-v2.js",
+      "window": "initial",
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "status": 200,
+      "version": "1782680000000"
+    },
+    {
+      "file": "public/js/core.js",
+      "window": "page-refresh",
+      "sha256": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+      "status": 200,
+      "version": "20270101-pattern-reporting"
+    },
+    {
+      "file": "public/js/websocket.js",
+      "window": "page-refresh",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "status": 200,
+      "version": "20261118-native-mtf"
+    },
+    {
+      "file": "public/js/panels/pattern-card.js",
+      "window": "page-refresh",
+      "sha256": "0f2fcc96cf8a16f24bfb4a8b5c38a44a2dd2f52cddff1648aa94d43c8ef714e5",
+      "status": 200,
+      "version": "20270101-pattern-save-status"
+    },
+    {
+      "file": "public/js/panels/live-readouts.js",
+      "window": "page-refresh",
+      "sha256": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+      "status": 200,
+      "version": "20270101-pattern-reporting"
+    },
+    {
+      "file": "public/js/run-frontend-empire-v2.js",
+      "window": "page-refresh",
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "status": 200,
+      "version": "1782680000000"
+    }
+  ],
+  "websocketLifecycle": [
+    {
+      "id": 1,
+      "event": "created",
+      "window": "authentication",
+      "at": "2027-01-01T18:22:22.208Z",
+      "origin": "wss://ogzprime.com",
+      "pathname": "/ws"
+    },
+    {
+      "id": 2,
+      "event": "created",
+      "window": "initial",
+      "at": "2027-01-01T18:22:22.832Z",
+      "origin": "wss://ogzprime.com",
+      "pathname": "/ws"
+    },
+    {
+      "id": 3,
+      "event": "created",
+      "window": "page-refresh",
+      "at": "2027-01-01T18:27:17.090Z",
+      "origin": "wss://ogzprime.com",
+      "pathname": "/ws"
+    }
+  ],
+  "windows": [
+    {
+      "name": "initial",
+      "http": {
+        "status": 200,
+        "cacheControl": "no-store\nno-store",
+        "bodySha256": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544"
+      },
+      "startedAt": "2027-01-01T18:22:22.308Z",
+      "finishedAt": "2027-01-01T18:27:16.231Z",
+      "normalReadResponseWindowMs": 15000,
+      "selectedFramesReceived": 6,
+      "retainedFrameLimit": 64,
+      "frames": [
+        {
+          "observedAt": "2027-01-01T18:23:01.798Z",
+          "timestamp": 1798827781636,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "not_attempted",
+              "lastAttempt": null,
+              "lastSuccessfulWrite": null
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97490,
+            "totalOutcomes": 772,
+            "exactMatches": 181594,
+            "dtwMatches": 1076,
+            "evaluations": 2,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97490,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798827781636,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,490",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "not_attempted",
+            "persistenceText": "Not yet attempted",
+            "lastAttemptAt": null,
+            "errorCode": null,
+            "lastSuccessfulWriteAt": null,
+            "snapshotValues": {
+              "totalPatterns": null,
+              "totalObservations": null,
+              "totalOutcomes": null
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,490\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Not yet attempted\n                \n                No successful local snapshot reported for this bank in this process.\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:23:01.636Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:24:00.722Z",
+          "timestamp": 1798827840578,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "not_attempted",
+              "lastAttempt": null,
+              "lastSuccessfulWrite": null
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97491,
+            "totalOutcomes": 772,
+            "exactMatches": 181595,
+            "dtwMatches": 1076,
+            "evaluations": 3,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97491,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798827840578,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,491",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "not_attempted",
+            "persistenceText": "Not yet attempted",
+            "lastAttemptAt": null,
+            "errorCode": null,
+            "lastSuccessfulWriteAt": null,
+            "snapshotValues": {
+              "totalPatterns": null,
+              "totalObservations": null,
+              "totalOutcomes": null
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,491\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Not yet attempted\n                \n                No successful local snapshot reported for this bank in this process.\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:24:00.578Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:25:00.483Z",
+          "timestamp": 1798827900337,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "not_attempted",
+              "lastAttempt": null,
+              "lastSuccessfulWrite": null
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97492,
+            "totalOutcomes": 772,
+            "exactMatches": 181596,
+            "dtwMatches": 1076,
+            "evaluations": 4,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97492,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798827900337,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,492",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "not_attempted",
+            "persistenceText": "Not yet attempted",
+            "lastAttemptAt": null,
+            "errorCode": null,
+            "lastSuccessfulWriteAt": null,
+            "snapshotValues": {
+              "totalPatterns": null,
+              "totalObservations": null,
+              "totalOutcomes": null
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,492\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Not yet attempted\n                \n                No successful local snapshot reported for this bank in this process.\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:25:00.337Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:25:00.667Z",
+          "timestamp": 1798827900514,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "not_attempted",
+              "lastAttempt": null,
+              "lastSuccessfulWrite": null
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97493,
+            "totalOutcomes": 772,
+            "exactMatches": 181599,
+            "dtwMatches": 1076,
+            "evaluations": 5,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97493,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798827900514,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,493",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "not_attempted",
+            "persistenceText": "Not yet attempted",
+            "lastAttemptAt": null,
+            "errorCode": null,
+            "lastSuccessfulWriteAt": null,
+            "snapshotValues": {
+              "totalPatterns": null,
+              "totalObservations": null,
+              "totalOutcomes": null
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,493\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Not yet attempted\n                \n                No successful local snapshot reported for this bank in this process.\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:25:00.514Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:26:03.166Z",
+          "timestamp": 1798827963012,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "not_attempted",
+              "lastAttempt": null,
+              "lastSuccessfulWrite": null
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97494,
+            "totalOutcomes": 772,
+            "exactMatches": 181601,
+            "dtwMatches": 1076,
+            "evaluations": 6,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97494,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798827963012,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,494",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "not_attempted",
+            "persistenceText": "Not yet attempted",
+            "lastAttemptAt": null,
+            "errorCode": null,
+            "lastSuccessfulWriteAt": null,
+            "snapshotValues": {
+              "totalPatterns": null,
+              "totalObservations": null,
+              "totalOutcomes": null
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,494\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Not yet attempted\n                \n                No successful local snapshot reported for this bank in this process.\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:26:03.012Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:27:01.117Z",
+          "timestamp": 1798828021024,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "saved",
+              "lastAttempt": {
+                "at": "2027-01-01T18:26:40.280Z",
+                "success": true,
+                "errorCode": null
+              },
+              "lastSuccessfulWrite": {
+                "at": "2027-01-01T18:26:40.452Z",
+                "totalPatterns": 10000,
+                "totalObservations": 97494,
+                "totalOutcomes": 772
+              }
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97496,
+            "totalOutcomes": 772,
+            "exactMatches": 181602,
+            "dtwMatches": 1076,
+            "evaluations": 7,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97496,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0.7684210526315789,
+            "confidenceMeaning": null,
+            "direction": "buy",
+            "directionAuthority": null
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0.7684210526315789,
+              "confidenceMeaning": null,
+              "direction": "buy",
+              "directionAuthority": null
+            },
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798828021024,
+            "currentPattern": {
+              "confidence": 0.7684210526315789,
+              "confidenceMeaning": null,
+              "directionAuthority": null
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,496",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "saved",
+            "persistenceText": "Last write completed",
+            "lastAttemptAt": "2027-01-01T18:26:40.280Z",
+            "errorCode": null,
+            "lastSuccessfulWriteAt": "2027-01-01T18:26:40.452Z",
+            "snapshotValues": {
+              "totalPatterns": "10,000",
+              "totalObservations": "97,494",
+              "totalOutcomes": "772"
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,496\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Last write completed\n                Last attempt: 2027-01-01T18:26:40.280Z\n                Last completed snapshot: 2027-01-01T18:26:40.452Z\n                    Snapshot patterns: 10,000 · observations: 97,494 · outcomes: 772\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:27:01.024Z.",
+            "confidenceLabel": "Confidence",
+            "confidenceValue": "77%",
+            "evidenceMeaning": null,
+            "directionAuthority": null,
+            "classes": [
+              "pc-detected",
+              "pc-high-confidence"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        }
+      ],
+      "owners": {
+        "settings": [
+          {
+            "observedAt": "2027-01-01T18:22:24.132Z",
+            "requestId": "4df2985c-9b11-40da-b553-5e5b4ad7a8ca",
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "success": true,
+            "profile": "paper",
+            "configuration": {
+              "role": "bot",
+              "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+              "settings": 31,
+              "internals": 18,
+              "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+              "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:27:01.290Z",
+            "requestId": "b7f50767-0028-4221-aaa8-7f69e579d5cc",
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "success": true,
+            "profile": "paper",
+            "configuration": {
+              "role": "bot",
+              "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+              "settings": 31,
+              "internals": 18,
+              "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+              "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+            }
+          }
+        ],
+        "states": [
+          {
+            "observedAt": "2027-01-01T18:22:40.608Z",
+            "timestamp": 1798827760403,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:23:10.514Z",
+            "timestamp": 1798827790411,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:23:40.416Z",
+            "timestamp": 1798827820400,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:24:10.440Z",
+            "timestamp": 1798827850407,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:24:40.420Z",
+            "timestamp": 1798827880406,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:25:10.493Z",
+            "timestamp": 1798827910403,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:25:40.418Z",
+            "timestamp": 1798827940399,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:26:10.425Z",
+            "timestamp": 1798827970409,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:26:40.504Z",
+            "timestamp": 1798828000492,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:27:10.507Z",
+            "timestamp": 1798828030487,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          }
+        ],
+        "disconnects": [],
+        "socketDisconnects": [],
+        "seenOwners": [
+          "client_1798827700342_hyp94cnvz"
+        ],
+        "requests": [
+          {
+            "requestId": "4df2985c-9b11-40da-b553-5e5b4ad7a8ca",
+            "sentAt": "2027-01-01T18:22:24.099Z"
+          },
+          {
+            "requestId": "b7f50767-0028-4221-aaa8-7f69e579d5cc",
+            "sentAt": "2027-01-01T18:27:01.205Z"
+          }
+        ]
+      },
+      "displayJoins": [
+        {
+          "timestamp": 1798827781636,
+          "observedAt": "2027-01-01T18:23:01.798Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97490,
+              "displayed": "97,490",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "not_attempted",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798827840578,
+          "observedAt": "2027-01-01T18:24:00.722Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97491,
+              "displayed": "97,491",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "not_attempted",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798827900337,
+          "observedAt": "2027-01-01T18:25:00.483Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97492,
+              "displayed": "97,492",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "not_attempted",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798827900514,
+          "observedAt": "2027-01-01T18:25:00.667Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97493,
+              "displayed": "97,493",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "not_attempted",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798827963012,
+          "observedAt": "2027-01-01T18:26:03.166Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97494,
+              "displayed": "97,494",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "not_attempted",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": null,
+              "displayed": null,
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798828021024,
+          "observedAt": "2027-01-01T18:27:01.117Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": false,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97496,
+              "displayed": "97,496",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "saved",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97494,
+              "displayed": "97,494",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ]
+        }
+      ],
+      "observedOwnerId": "client_1798827700342_hyp94cnvz",
+      "settingsAndFrameAccountJoined": true
+    },
+    {
+      "name": "page-refresh",
+      "http": {
+        "status": 200,
+        "cacheControl": "no-store\nno-store",
+        "bodySha256": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544"
+      },
+      "startedAt": "2027-01-01T18:27:16.629Z",
+      "finishedAt": "2027-01-01T18:29:15.662Z",
+      "normalReadResponseWindowMs": 15000,
+      "selectedFramesReceived": 2,
+      "retainedFrameLimit": 64,
+      "frames": [
+        {
+          "observedAt": "2027-01-01T18:28:02.066Z",
+          "timestamp": 1798828081684,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "saved",
+              "lastAttempt": {
+                "at": "2027-01-01T18:26:40.280Z",
+                "success": true,
+                "errorCode": null
+              },
+              "lastSuccessfulWrite": {
+                "at": "2027-01-01T18:26:40.452Z",
+                "totalPatterns": 10000,
+                "totalObservations": 97494,
+                "totalOutcomes": 772
+              }
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97498,
+            "totalOutcomes": 772,
+            "exactMatches": 181604,
+            "dtwMatches": 1076,
+            "evaluations": 8,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97498,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0.8537414965986334,
+            "confidenceMeaning": null,
+            "direction": "buy",
+            "directionAuthority": null
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0.8537414965986334,
+              "confidenceMeaning": null,
+              "direction": "buy",
+              "directionAuthority": null
+            },
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798828081684,
+            "currentPattern": {
+              "confidence": 0.8537414965986334,
+              "confidenceMeaning": null,
+              "directionAuthority": null
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,498",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "saved",
+            "persistenceText": "Last write completed",
+            "lastAttemptAt": "2027-01-01T18:26:40.280Z",
+            "errorCode": null,
+            "lastSuccessfulWriteAt": "2027-01-01T18:26:40.452Z",
+            "snapshotValues": {
+              "totalPatterns": "10,000",
+              "totalObservations": "97,494",
+              "totalOutcomes": "772"
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,498\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Last write completed\n                Last attempt: 2027-01-01T18:26:40.280Z\n                Last completed snapshot: 2027-01-01T18:26:40.452Z\n                    Snapshot patterns: 10,000 · observations: 97,494 · outcomes: 772\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:28:01.684Z.",
+            "confidenceLabel": "Confidence",
+            "confidenceValue": "85%",
+            "evidenceMeaning": null,
+            "directionAuthority": null,
+            "classes": [
+              "pc-detected",
+              "pc-high-confidence"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        },
+        {
+          "observedAt": "2027-01-01T18:29:00.548Z",
+          "timestamp": 1798828140363,
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "patternMemory": {
+            "persistence": {
+              "enabled": true,
+              "status": "saved",
+              "lastAttempt": {
+                "at": "2027-01-01T18:26:40.280Z",
+                "success": true,
+                "errorCode": null
+              },
+              "lastSuccessfulWrite": {
+                "at": "2027-01-01T18:26:40.452Z",
+                "totalPatterns": 10000,
+                "totalObservations": 97494,
+                "totalOutcomes": 772
+              }
+            },
+            "decisionReadsEnabled": true,
+            "policy": "learned_decisions",
+            "total": 10000,
+            "unclassifiedFeatures": 0,
+            "featureSchemas": [
+              "b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f",
+              "c2034fc9bde9b7aa48c95d12495c657d6a1671a93ee42b93f87952600f665763"
+            ],
+            "learning": 10000,
+            "neutral": 0,
+            "promoted": 0,
+            "quarantined": 0,
+            "totalObservations": 97499,
+            "totalOutcomes": 772,
+            "exactMatches": 181606,
+            "dtwMatches": 1076,
+            "evaluations": 9,
+            "highConfidenceSignals": 0,
+            "tradeResults": 0,
+            "signalRatio": 0,
+            "population": "active_bank_all_scopes",
+            "counterMeaning": "cumulative_accepted_calls",
+            "count": 97499,
+            "uniquePatterns": 10000,
+            "growthRate": null,
+            "growthRateStatus": "not_measured",
+            "status": "available"
+          },
+          "pattern": {
+            "name": "ml_detected",
+            "confidence": 0,
+            "confidenceMeaning": "historical_outcome_score",
+            "direction": "neutral",
+            "directionAuthority": "none"
+          },
+          "allPatterns": [
+            {
+              "name": "ml_detected",
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "direction": "neutral",
+              "directionAuthority": "none"
+            }
+          ],
+          "rendered": {
+            "selectedSymbol": "BTC-USD",
+            "chartSymbol": "BTC-USD",
+            "empireSymbol": "BTC-USD",
+            "currentTimestamp": 1798828140363,
+            "currentPattern": {
+              "confidence": 0,
+              "confidenceMeaning": "historical_outcome_score",
+              "directionAuthority": "none"
+            },
+            "memoryValues": {
+              "total": "10,000",
+              "totalObservations": "97,499",
+              "totalOutcomes": "772"
+            },
+            "persistenceStatus": "saved",
+            "persistenceText": "Last write completed",
+            "lastAttemptAt": "2027-01-01T18:26:40.280Z",
+            "errorCode": null,
+            "lastSuccessfulWriteAt": "2027-01-01T18:26:40.452Z",
+            "snapshotValues": {
+              "totalPatterns": "10,000",
+              "totalObservations": "97,494",
+              "totalOutcomes": "772"
+            },
+            "memoryText": "Active bank · all symbols and timeframes\n            In-memory retained patterns: 10,000\n            In-memory accepted observations: 97,499\n            In-memory recorded outcomes: 772\n            \n                Local snapshot (this bank/process): Last write completed\n                Last attempt: 2027-01-01T18:26:40.280Z\n                Last completed snapshot: 2027-01-01T18:26:40.452Z\n                    Snapshot patterns: 10,000 · observations: 97,494 · outcomes: 772\n                Newer in-memory changes wait for the scheduled save.\n            \n            Observations and outcomes are cumulative accepted records, not unique trades or proof of disk persistence. Report: 2027-01-01T18:29:00.363Z.",
+            "confidenceLabel": "Historical outcome score",
+            "confidenceValue": "0%",
+            "evidenceMeaning": "Historical evidence; not a calibrated win probability.",
+            "directionAuthority": "This evidence does not choose buy or sell.",
+            "classes": [
+              "pc-detected"
+            ]
+          },
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+        }
+      ],
+      "owners": {
+        "settings": [
+          {
+            "observedAt": "2027-01-01T18:27:17.938Z",
+            "requestId": "8109b486-284d-4895-8fbf-7da9087aafc1",
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "success": true,
+            "profile": "paper",
+            "configuration": {
+              "role": "bot",
+              "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+              "settings": 31,
+              "internals": 18,
+              "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+              "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:29:00.701Z",
+            "requestId": "f0ba9aea-eac8-4c92-ae59-f3358d2d718d",
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "success": true,
+            "profile": "paper",
+            "configuration": {
+              "role": "bot",
+              "fingerprint": "2d863e59815e85ae36fe28956eae0965321ddbf4929bf3ba1167082c664d40c0",
+              "settings": 31,
+              "internals": 18,
+              "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+              "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+            }
+          }
+        ],
+        "states": [
+          {
+            "observedAt": "2027-01-01T18:27:40.494Z",
+            "timestamp": 1798828060483,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:28:10.496Z",
+            "timestamp": 1798828090481,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:28:40.516Z",
+            "timestamp": 1798828120492,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          },
+          {
+            "observedAt": "2027-01-01T18:29:10.592Z",
+            "timestamp": 1798828150484,
+            "ownerId": "client_1798827700342_hyp94cnvz",
+            "scopeComplete": true,
+            "runtimeScopeStatus": "complete",
+            "scope": {
+              "symbol": "BTC-USD",
+              "timeframe": "15m",
+              "brokerId": "kraken",
+              "assetClass": "crypto",
+              "executionMode": "paper",
+              "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+            }
+          }
+        ],
+        "disconnects": [],
+        "socketDisconnects": [],
+        "seenOwners": [
+          "client_1798827700342_hyp94cnvz"
+        ],
+        "requests": [
+          {
+            "requestId": "8109b486-284d-4895-8fbf-7da9087aafc1",
+            "sentAt": "2027-01-01T18:27:17.885Z"
+          },
+          {
+            "requestId": "f0ba9aea-eac8-4c92-ae59-f3358d2d718d",
+            "sentAt": "2027-01-01T18:29:00.640Z"
+          }
+        ]
+      },
+      "displayJoins": [
+        {
+          "timestamp": 1798828081684,
+          "observedAt": "2027-01-01T18:28:02.066Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": false,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97498,
+              "displayed": "97,498",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "saved",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97494,
+              "displayed": "97,494",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ]
+        },
+        {
+          "timestamp": 1798828140363,
+          "observedAt": "2027-01-01T18:29:00.548Z",
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "brokerId": "kraken",
+          "assetClass": "crypto",
+          "executionMode": "paper",
+          "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a",
+          "selected": true,
+          "historical": true,
+          "patternPresent": true,
+          "counts": [
+            {
+              "key": "total",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97499,
+              "displayed": "97,499",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ],
+          "meaningMatches": true,
+          "persistenceStatus": "saved",
+          "statusMatches": true,
+          "attemptMatches": true,
+          "snapshotTimeMatches": true,
+          "snapshotCounts": [
+            {
+              "key": "totalPatterns",
+              "value": 10000,
+              "displayed": "10,000",
+              "matches": true
+            },
+            {
+              "key": "totalObservations",
+              "value": 97494,
+              "displayed": "97,494",
+              "matches": true
+            },
+            {
+              "key": "totalOutcomes",
+              "value": 772,
+              "displayed": "772",
+              "matches": true
+            }
+          ]
+        }
+      ],
+      "observedOwnerId": "client_1798827700342_hyp94cnvz",
+      "settingsAndFrameAccountJoined": true
+    }
+  ],
+  "selectionWindows": [
+    {
+      "window": "initial",
+      "observedAt": "2027-01-01T18:22:24.055Z",
+      "watchlistSymbol": "BTC",
+      "cardSymbol": "BTC-USD",
+      "chartSymbol": "BTC-USD",
+      "empireSymbol": "BTC-USD"
+    },
+    {
+      "window": "page-refresh",
+      "observedAt": "2027-01-01T18:27:17.881Z",
+      "watchlistSymbol": "BTC",
+      "cardSymbol": "BTC-USD",
+      "chartSymbol": "BTC-USD",
+      "empireSymbol": "BTC-USD"
+    }
+  ],
+  "naturalTransition": {
+    "notAttemptedFrameAt": 1798827781636,
+    "savedFrameAt": 1798828021024,
+    "lastAttempt": {
+      "at": "2027-01-01T18:26:40.280Z",
+      "success": true,
+      "errorCode": null
+    },
+    "lastSuccessfulWrite": {
+      "at": "2027-01-01T18:26:40.452Z",
+      "totalPatterns": 10000,
+      "totalObservations": 97494,
+      "totalOutcomes": 772
+    },
+    "refreshedSavedFrameTimes": [
+      1798828081684,
+      1798828140363
+    ],
+    "unchangedScheduledIntervalMs": 300000
+  },
+  "summary": {
+    "frames": 8,
+    "countJoins": 24,
+    "selectedPatternJoins": 8,
+    "historicalSelectedJoins": 6,
+    "detectorSelectedJoins": 2,
+    "selectedEmptyJoins": 0,
+    "saveStatusJoins": 8,
+    "attemptReceiptJoins": 8,
+    "snapshotTimeJoins": 8,
+    "snapshotCountJoins": 9,
+    "naturalNotAttemptedToSavedObserved": true,
+    "pageRefreshFreshSavedReceiptObserved": true,
+    "pageRefreshNewConnectionObserved": true
+  },
+  "historicalMeaningProof": "observed",
+  "configurationCredentialsAndPinnedSourcePreserved": true,
+  "completed": true,
+  "finishedAt": "2027-01-01T18:29:16.255Z",
+  "expectedConfiguration": {
+    "role": "bot",
+    "settings": 31,
+    "settingsHash": "da9671e458f3ae115ec7ef6814af6b69f0bf6d80d9f7d6233d5e416d9ef0244f",
+    "internals": 18,
+    "internalsHash": "07f0c8d5e40690b45ab69f50cd18a7a4bd63dcfb1cd713ec8f231d602d8a43c6"
+  },
+  "limits": [
+    "Read-only natural scheduled-save observation. Failed, disabled, unknown, empty-bank and disconnect contrasts remain isolated evidence unless naturally observed here.",
+    "Page reload proves a fresh authenticated page, actual new socket and fresh save-status receipt. Observing closure of the old socket is not required or inferred; no automatic network-loss recovery claim.",
+    "Current counts are in-memory active-bank records and cumulative accepted calls across scopes, not unique trades or pending-data totals. Last snapshot counts are a separate completed local write receipt; no fsync/crash durability or all-current-data-saved claim.",
+    "The helper does not read bank contents. The coordinator separately joins lastSuccessfulWrite counts to minimal active-bank metadata. Natural timer attribution uses the unchanged source/config plus no forced-save action; the DTO itself does not label save-call origin.",
+    "One owner was observed through correlated settings and state replies; the API has no complete-owner-list marker. Pattern frames have no PID/ownerId. Separate runtime source/process/TCP captures supply process attribution.",
+    "Frame account scope joins owner state by broker/account/asset class/mode. Symbol/timeframe are retained per frame; no claim that bank totals are selected-symbol totals.",
+    "No position, closed-record, source activation or environment preservation claim is supplied by this browser helper alone."
+  ]
+}

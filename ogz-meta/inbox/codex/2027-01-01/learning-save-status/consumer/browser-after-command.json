@@ -1,0 +1,23 @@
+{
+  "startedAt": "2027-01-01T18:22:18.585019+00:00",
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/consumer/fixtures/browser-save-status.cjs",
+    "after",
+    "--source",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/candidate-delivery.json",
+    "--runtime",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/runtime/runtime-after.json",
+    "--activation",
+    "ogz-meta/inbox/codex/2027-01-01/learning-save-status/runtime/activation.json",
+    "--symbol",
+    "BTC-USD",
+    "--watchlist-symbol",
+    "BTC"
+  ],
+  "helperSha256": "4fb7938356d011aecc5b4ffe0183cdad6de22192448ff540df51b7d9cb737061",
+  "processLocalEnvironmentOverride": {
+    "LD_LIBRARY_PATH": "/home/linuxuser/.cache/ogz-browser-libs/extracted/usr/lib/x86_64-linux-gnu"
+  },
+  "authorizedReadOnlyBrowser": true
+}
