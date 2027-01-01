@@ -125,6 +125,7 @@ class LiquiditySweepDetector {
   reset() {
     this.state = {
       phase: 'waiting_for_open',
+      noEntryReason: `Waiting for configured session open ${this.config.sessionOpenHour}:${String(this.config.sessionOpenMinute).padStart(2, '0')} UTC`,
       sessionDate: null,
       dailyCandles: this.state?.dailyCandles || [],
       manipThreshold: this.state?.manipThreshold || null,
@@ -237,7 +238,7 @@ class LiquiditySweepDetector {
     // Session and signal state use entry candles; ATR and prior levels use
     // only the completed native daily history supplied by the decision producer.
     this._refreshConfig();
-    if (!candle || c(candle) == null) return this._emptySignal();
+    if (!candle || c(candle) == null) return this._emptySignal('Entry candle close is unavailable');
     this._detectInterval(candle);
 
     const ts = t(candle);
@@ -261,6 +262,7 @@ class LiquiditySweepDetector {
     if (this.state.phase === 'building_box' && !this._openingCandleFed) {
       this._openingBuffer.push(candle);
       const barsNeeded = this._openingRangeBars || 1;
+      this.state.noEntryReason = `Opening range collecting ${this._openingBuffer.length}/${barsNeeded} candles`;
       if (this._openingBuffer.length >= barsNeeded) {
         const openingCandle = this._aggregateCandles(this._openingBuffer);
         this._processOpeningCandle(openingCandle);
@@ -299,6 +301,7 @@ class LiquiditySweepDetector {
 
   _newSession(dayStr) {
     this.state.phase = 'waiting_for_open';
+    this.state.noEntryReason = `Waiting for configured session open ${this.config.sessionOpenHour}:${String(this.config.sessionOpenMinute).padStart(2, '0')} UTC`;
     this.state.sessionDate = dayStr;
     this.state.box = null;
     this.state.exitSide = null;
@@ -311,7 +314,7 @@ class LiquiditySweepDetector {
   }
 
   _processOpeningCandle(openingCandle) {
-    if (!openingCandle) { this.state.phase = 'done'; return; }
+    if (!openingCandle) { this.state.phase = 'done'; this.state.noEntryReason = 'Opening range candle is unavailable; session complete'; return; }
     const candleHigh = h(openingCandle);
     const candleLow = l(openingCandle);
     const candleOpen = o(openingCandle);
@@ -325,6 +328,7 @@ class LiquiditySweepDetector {
     const dailyATR = this.#dailyATR;
     if (!Number.isFinite(dailyATR) || dailyATR <= 0) {
       this.state.phase = 'done';
+      this.state.noEntryReason = 'Native daily ATR is unavailable; session complete';
       return;
     }
     const threshold = this.config.atrMultiplier * dailyATR;
@@ -339,6 +343,7 @@ class LiquiditySweepDetector {
     };
     if (!isManipCandle) {
       this.state.phase = 'done';
+      this.state.noEntryReason = `Opening range ${range} is below the manipulation threshold ${threshold}; session complete`;
       return;
     }
     this.stats.manipCandlesDetected++;
@@ -361,11 +366,15 @@ class LiquiditySweepDetector {
     this.state.box.validationScore = validationsPassed;
     if (!hasSweep || !hasRejectClose) {
       this.state.phase = 'done';
+      this.state.noEntryReason = !hasSweep
+        ? 'Opening candle did not sweep a prior daily level; session complete'
+        : 'Opening candle did not close back inside the swept daily level; session complete';
       return;
     }
     this.stats.manipCandlesValidated++;
     console.log(`[LiquiditySweep] MANIPULATION CANDLE CONFIRMED (${validationsPassed}/2) - ${this.state.box.atrPct}% of daily ATR`);
     this.state.phase = 'watching_for_exit';
+    this.state.noEntryReason = 'Waiting for a close outside the validated opening range';
     this.state.barsAfterOpen = 0;
   }
 
@@ -375,7 +384,10 @@ class LiquiditySweepDetector {
     const box = this.state.box;
     const maxBars = this._entryWindowBars;
     if (this.state.barsAfterOpen > maxBars) {
-      if (this.state.phase !== 'signal_active') this.state.phase = 'done';
+      if (this.state.phase !== 'signal_active') {
+        this.state.phase = 'done';
+        this.state.noEntryReason = `Entry window expired after ${maxBars} bars`;
+      }
       return;
     }
     if (this.state.phase === 'watching_for_exit') {
@@ -383,10 +395,12 @@ class LiquiditySweepDetector {
         this.state.exitSide = 'above';
         this.state.exitBar = { o: o(bar), h: h(bar), l: l(bar), c: c(bar), v: v(bar), t: t(bar) };
         this.state.phase = 'watching_for_pattern';
+        this.state.noEntryReason = 'Waiting for a bearish reversal pattern above the opening range';
       } else if (c(bar) < box.low) {
         this.state.exitSide = 'below';
         this.state.exitBar = { o: o(bar), h: h(bar), l: l(bar), c: c(bar), v: v(bar), t: t(bar) };
         this.state.phase = 'watching_for_pattern';
+        this.state.noEntryReason = 'Waiting for a bullish reversal pattern below the opening range';
       }
       this.state.prevBar = { o: o(bar), h: h(bar), l: l(bar), c: c(bar), v: v(bar), t: t(bar) };
       return;
@@ -395,11 +409,16 @@ class LiquiditySweepDetector {
       const isOutsideBox = (this.state.exitSide === 'above' && c(bar) > box.high) || (this.state.exitSide === 'below' && c(bar) < box.low);
       if (!isOutsideBox) {
         this.state.phase = 'watching_for_exit';
+        this.state.noEntryReason = 'Price returned inside the opening range; waiting for another outside close';
         this.state.prevBar = { o: o(bar), h: h(bar), l: l(bar), c: c(bar), v: v(bar), t: t(bar) };
         return;
       }
       const pattern = this._detectReversalPattern(bar, this.state.prevBar, this.state.exitSide);
       if (pattern && emitEntries) this._generateSignal(pattern, bar, this.state.prevBar);
+      if (pattern && !emitEntries) this.state.noEntryReason = 'Liquidity sweep entries disabled; reversal observed';
+      if (!pattern) this.state.noEntryReason = this.state.exitSide === 'above'
+        ? 'Waiting for a bearish reversal pattern above the opening range'
+        : 'Waiting for a bullish reversal pattern below the opening range';
       this.state.prevBar = { o: o(bar), h: h(bar), l: l(bar), c: c(bar), v: v(bar), t: t(bar) };
     }
   }
@@ -455,6 +474,7 @@ class LiquiditySweepDetector {
     if (entry != null && !overrideLevels) {
       this.state.signal = null;
       this.state.phase = 'done';
+      this.state.noEntryReason = 'Reversal entry and exit geometry is invalid; session complete';
       console.warn(`[LiquiditySweep] Ignoring ${pattern.type} with invalid exit geometry: entry=${entry}, stop=${stopLoss}, target=${takeProfit}`);
       return;
     }
@@ -514,6 +534,7 @@ class LiquiditySweepDetector {
     if (!this.state.signal) {
       return {
         module: 'LiquiditySweep', hasSignal: false, direction: 'neutral', confidence: 0,
+        reason: this.state.noEntryReason,
         phase: this.state.phase,
         box: this.state.box ? {
           high: this.state.box.high, low: this.state.box.low,
@@ -531,9 +552,10 @@ class LiquiditySweepDetector {
   consumeSignal() {
     this.state.signal = null;
     this.state.phase = 'done';
+    this.state.noEntryReason = 'Liquidity sweep signal already consumed for this session';
   }
 
-  _emptySignal() { return { module: 'LiquiditySweep', hasSignal: false, direction: 'neutral', confidence: 0, phase: 'waiting' }; }
+  _emptySignal(reason) { return { module: 'LiquiditySweep', hasSignal: false, direction: 'neutral', confidence: 0, reason, phase: 'waiting' }; }
 
   getStatus() {
     const maxBars = this._entryWindowBars;

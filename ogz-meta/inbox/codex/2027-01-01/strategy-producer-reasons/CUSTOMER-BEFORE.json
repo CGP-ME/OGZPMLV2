@@ -1,0 +1,47 @@
+{
+  "observedAt": "2027-01-01T10:57:01.321Z",
+  "completed": true,
+  "httpStatus": 200,
+  "cacheControl": "no-store\nno-store",
+  "servedSource": {
+    "public/js/panels/confidence-heatbar.js": "0f75c56ca9753be1ec59976a41aea720599868e0c1bf335eb59b340291d68750"
+  },
+  "configurationAndCredentialsPreserved": true,
+  "sourceOverride": false,
+  "fabricatedFrames": false,
+  "frames": 2,
+  "noCandidateRows": 22,
+  "missingReasonRows": 20,
+  "displayJoins": 22,
+  "allDisplayJoinsMatch": true,
+  "pageErrors": [],
+  "limits": "Natural current paper decision reasons joined to the actual served heatbar. Does not establish every strategy condition or real broker fills.",
+  "initialCapture": {
+    "observedAt": "2027-01-01T10:37:02.171Z",
+    "frames": 2,
+    "noCandidateRows": 26,
+    "missingReasonRows": 24,
+    "displayJoins": 26
+  },
+  "scope": {
+    "symbol": "BTC-USD",
+    "timeframe": "1m",
+    "brokerId": "kraken",
+    "assetClass": "crypto",
+    "executionMode": "paper",
+    "accountIdentityRetainedPrivately": true
+  },
+  "missingOwners": [
+    "BreakRetest",
+    "EMATrendRetest",
+    "LiquiditySweep",
+    "NoWickImbalance",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "PropSafeEMAPullback",
+    "RSI",
+    "RSI2MeanReversion",
+    "SmartMoneySweep"
+  ],
+  "rawEvidenceSha256": "37ac5f5d6291110014f644bd55d76a1895d3861d39cd09337f85e871cee745af"
+}

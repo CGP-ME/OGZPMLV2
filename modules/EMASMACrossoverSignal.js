@@ -253,7 +253,7 @@ class EMASMACrossoverSignal {
     }
     this.diagCounters.updates++;
     if (!priceHistory || priceHistory.length < this.warmupBars) {
-      return this._emptySignal();
+      return this._emptySignal(`EMA history requires ${this.warmupBars} candles; received ${priceHistory?.length || 0}`);
     }
 
     const closes = priceHistory.map(candle => c(candle));
@@ -352,7 +352,7 @@ class EMASMACrossoverSignal {
     this.barIndex += 1;
     this.diagCounters.crossesDetected += funnel.crossesDetected;
     this.diagCounters.eventsFresh += funnel.eventsFresh;
-    if (!emitEntries) return this._emptySignal();
+    if (!emitEntries) return this._emptySignal('EMA entries disabled; crossover state observed');
 
     // ═══════════════════════════════════════════════════════════════════
     // Direction and base confidence are config-owned. Restored filters are
@@ -407,6 +407,13 @@ class EMASMACrossoverSignal {
       module: 'EMASMACrossover',
       direction,
       confidence,
+      ...(direction === 'neutral' ? {
+        reason: bullishCount === 0 && bearishCount === 0
+          ? this.entryEventsOnly
+            ? `No directional crossover vote within ${this.confirmBars} confirmation bars`
+            : 'No directional MA alignment vote'
+          : `Bullish and bearish MA vote weights are equal (${bullishCount})`,
+      } : {}),
       stopLoss: null,        // Let ExitContractManager use strategy defaults
       takeProfit: null,      // Let ExitContractManager use strategy defaults
       crossovers,            // new crosses this tick
@@ -630,11 +637,12 @@ class EMASMACrossoverSignal {
 
   // ─── HELPERS ────────────────────────────────────────────────
 
-  _emptySignal() {
+  _emptySignal(reason) {
     return {
       module: 'EMASMACrossover',
       direction: 'neutral',
       confidence: 0,
+      reason,
       stopLoss: null,      // FIX 2026-02-25: Add for consistency
       takeProfit: null,    // FIX 2026-02-25: Add for consistency
       crossovers: [],

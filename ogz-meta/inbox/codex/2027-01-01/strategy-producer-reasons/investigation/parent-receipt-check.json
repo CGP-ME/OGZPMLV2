@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2027-01-01T10:53:12.781755+00:00",
+  "scope": "Read-only reconciliation of parent README and named retained records; no trading execution or independent-review-lane access.",
+  "reviewedSha256": {
+    "README.md": "75e895aa9d9ab5cf9a58cf2b2b692fb14c87da8fc7729c530c9e0d7d4430ea69",
+    "BASELINE.json": "43f0777d74e01f2cbea1ff12afbbd998adf7f1460c515aa3769a836798ddeca9",
+    "SOURCE.json": "dede4efe0faff1e31c31b61f76e35103065bad4aefe21b651b695bdcde3a76a5",
+    "execution/comparison.json": "e60870872b3cf9e0d1645112f4dd42d540b6b431d26784fe6d4af623234a7cc6",
+    "execution/PIPELINE-SUMMARY.json": "589fbd1c05ca458b986b80e9641ae6b90503999571d9b1fe28e58f56be4a1dd3",
+    "investigation/producer-receipt.json": "9713707fc9e139fb7ab4c1c1ed008617893af1b507f66eed689d6047efec8a0f",
+    "investigation/candidate-final-comparison.json": "b1f8a43f2b062a7e8043c36298345744465ec66a83beffdb9c9dfb5538206d06",
+    "investigation/observe-after-comparison.json": "5e17af6ac4f0a854e9c9a5155990da2019b4535c080bc6abe18ae7178a3a9ca8",
+    "investigation/evidence-index.json": "f5f8a852e874712551e0769323c2c9f9697634ced2c01b50959d8449680b091f"
+  },
+  "matches": {
+    "baseCommit": "5144317f310c4d6c482b0d0b5ca2bd25c2ded0b4",
+    "candidateTree": "d4c84f387f1f381e2d8dbc7a3a7595c95f9afe2f",
+    "baselineHashesMatchedPinnedGitObjects": 15,
+    "candidateHashesMatchedPinnedGitObjects": 15,
+    "assignedProducerAndConsumerHashesMatch": true,
+    "registeredOwners": 16,
+    "effectivePaperOwners": 15,
+    "pairedPipelineCases": 49,
+    "pipelineOwners": 16,
+    "savedPaperEntriesPerSummary": 31,
+    "comparedSections": 10,
+    "pipelineComparisonErrors": 0,
+    "pipelineDifferences": 0,
+    "reasonBearingCustomerPayloadRows": 157,
+    "payloadRowsBySurface": {
+      "signal_analysis": 78,
+      "bot_thinking.strategy_stack": 79
+    },
+    "producerEnabledEvaluations": 19240,
+    "producerEnabledComparisons": 57720,
+    "producerEnabledDifferences": 0,
+    "producerMissingReasons": 0,
+    "producerObserveEvaluations": 7680,
+    "producerObserveComparisons": 23040,
+    "producerObserveDifferences": 0,
+    "producerObserveCandidates": 0
+  },
+  "pipelineComparisonExclusions": {
+    "reportFields": [
+      "nonCandidateResults",
+      "nonCandidateStrategies",
+      "reasoning",
+      "reasons"
+    ],
+    "generatedIds": [
+      "brokerOrderId",
+      "clientOrderId",
+      "decisionId",
+      "fillId",
+      "id",
+      "orderId",
+      "tradeId"
+    ]
+  },
+  "producerStateExclusions": [
+    "evaluation reporting records",
+    "LiquiditySweepDetector.state.noEntryReason",
+    "OpeningRangeBreakout.noEntryReason",
+    "reason only on direction:neutral objects; candidate reasons included"
+  ],
+  "archiveVerification": {
+    "file": "producer-execution-evidence.tar.xz",
+    "bytes": 1328380,
+    "sha256": "e7f5142b94666f77d759270a47e63932c38d402bca1ef4352e49a7f98351aaa7",
+    "members": 38,
+    "memberByteCountsAndHashesMatchIndex": true,
+    "extracted": false
+  },
+  "documentaryCorrection": {
+    "original": "RSI rejected=0 counter was ambiguous beside a retained producer status=rejected payload.",
+    "resolution": "Coordinator clarified prior metric counted filteredResults, then updated summary to filteredCandidates=0 and producerRejections=1 with explicit counterDefinitions. Current summary checked.",
+    "productionDiscrepancy": false
+  },
+  "unresolvedMismatches": [],
+  "limits": [
+    "The README accurately distinguishes synthetic producer/isolated pipeline evidence from pending delivery, activation and actual customer-after observation.",
+    "Private module fields are not directly enumerated; named state exclusions are disclosed.",
+    "No fresh check of actual public-page-before receipt, sibling stateless 91/23/68 counts, retained-suite eighteen-failure claims or twelve inline-guard executions: those underlying receipts were outside the named records for this bounded check. Their README claims were not contradicted by the checked records, but are not independently verified here.",
+    "No independent review conclusions were read or supplied. No trading code, tests, providers or runtime operations executed.",
+    "Only this short check receipt was written."
+  ]
+}

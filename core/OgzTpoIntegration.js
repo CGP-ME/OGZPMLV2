@@ -270,7 +270,8 @@ class OgzTpoIntegration extends EventEmitter {
             return { 
                 enabled: this.entriesEnabled,
                 ready: false, 
-                message: `Warming up (${this.candleHistory.closes.length}/${this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')})`
+                message: `Warming up (${this.candleHistory.closes.length}/${this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')})`,
+                evaluation: { status: 'no_signal', reason: `TPO warming up (${this.candleHistory.closes.length}/${this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')} candles)` },
             };
         }
         
@@ -301,7 +302,7 @@ class OgzTpoIntegration extends EventEmitter {
         if (!this.entriesEnabled) {
             this.lastSignal = null;
             this.lastSignalBarIndex = null;
-            return { enabled: false };
+            return { enabled: false, evaluation: { status: 'no_signal', reason: 'TPO entries disabled; oscillator history observed' } };
         }
 
         // Track statistics
@@ -377,6 +378,15 @@ class OgzTpoIntegration extends EventEmitter {
             vol: tpoResult.vol[lastIdx],
             bands: tpoResult.bands,
             signal: finalSignal,
+            ...(!finalSignal ? { evaluation: {
+                status: 'no_signal',
+                reason: !filters.validCrossover ? 'No valid TPO crossover on this candle'
+                    : !filters.meetsStrength ? Number.isFinite(Number(newSignal.strength))
+                        ? `TPO crossover strength ${Number(newSignal.strength)} is below mode minimum ${filters.minStrength}`
+                        : 'TPO crossover strength is not finite'
+                    : !filters.meetsZone ? 'TPO crossover is outside the required high-probability zone'
+                    : 'TPO crossover lacks required oscillator confluence',
+            } } : {}),
             newTpoRaw: newSignal,
             existingTpoRaw: existingSignal,
             confluenceMatch,

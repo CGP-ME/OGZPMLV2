@@ -78,7 +78,9 @@ describe('RSI2MeanReversion', () => {
   test('blocks short signal unless allowShorts is explicit', () => {
     const candles = downTrendWithDeepBounce();
 
-    expect(strategy({ trendPeriod: 200 }).evaluate({ priceHistory: candles, indicators: {} })).toBeNull();
+    expect(strategy({ trendPeriod: 200 }).evaluate({ priceHistory: candles, indicators: {} })).toEqual({
+      evaluation: { status: 'no_signal', reason: expect.any(String) },
+    });
 
     const signal = strategy({ allowShorts: true, trendPeriod: 200 }).evaluate({ priceHistory: candles, indicators: {} });
     expect(signal).toMatchObject({

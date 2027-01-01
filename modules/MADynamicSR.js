@@ -304,7 +304,7 @@ class MADynamicSR {
     // Need enough history for 200 MA + slope lookback to generate signals
     const minBars = Math.max(entryMaPeriod, srMaPeriod) + slopeLookback + ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.historyPadding');
     if (!priceHistory || priceHistory.length < minBars) {
-      return this._emptySignal(conditionFlags);
+      return this._emptySignal(conditionFlags, `MA history requires ${minBars} candles; received ${priceHistory?.length || 0}`);
     }
 
     const closes = priceHistory.map(x => c(x));
@@ -316,7 +316,7 @@ class MADynamicSR {
     const ma20 = this._ema(closes, entryMaPeriod);     // Entry + trend line
     const ma200 = this._ema(closes, srMaPeriod);       // S/R level (NOT trend gate)
     const atr = this._atr(priceHistory, atrPeriod);
-    if (!ma20) return this._emptySignal(conditionFlags);
+    if (!ma20) return this._emptySignal(conditionFlags, `EMA${entryMaPeriod} is unavailable`);
     // ma200 can be null if not enough data — that's okay, we just skip S/R features
 
     const touchingMA = this._isTouchingEMA(price, ma20, touchZonePct);
@@ -347,7 +347,7 @@ class MADynamicSR {
 
     let direction = 'neutral';
     let confidence = 0;
-    let reason = '';
+    let reason = `Price ${price} is outside the ${touchZonePct}% touch zone of EMA${entryMaPeriod} (${ma20})`;
     let confidenceProfile = this._emptyConfidenceProfile(conditionFlags);
     let structural = null;
 
@@ -405,12 +405,12 @@ class MADynamicSR {
       });
       confidence = clamp(confidence * confidenceProfile.composite, 0, maxConfidence);
 
-      if (!emitEntries) return this._emptySignal(conditionFlags);
+      if (!emitEntries) return this._emptySignal(conditionFlags, 'MA entries disabled; level state observed');
       this.diag.signalsEmitted++;
       this.inPullbackTaken = true;
     }
 
-    if (!emitEntries) return this._emptySignal(conditionFlags);
+    if (!emitEntries) return this._emptySignal(conditionFlags, 'MA entries disabled; level state observed');
 
     const signal = {
       module: 'MADynamicSR',

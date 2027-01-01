@@ -65,7 +65,9 @@ describe('TimeSeriesMomentum', () => {
   test('blocks short signal unless allowShorts is explicit', () => {
     const candles = [106, 105, 104, 103, 102, 101, 100].map(candle);
 
-    expect(strategy().evaluate({ priceHistory: candles, indicators: {} })).toBeNull();
+    expect(strategy().evaluate({ priceHistory: candles, indicators: {} })).toEqual({
+      evaluation: { status: 'no_signal', reason: expect.any(String) },
+    });
 
     const signal = strategy({ allowShorts: true }).evaluate({ priceHistory: candles, indicators: {} });
     expect(signal).toMatchObject({

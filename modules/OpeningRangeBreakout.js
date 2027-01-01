@@ -163,6 +163,7 @@ class OpeningRangeBreakout {
    */
   reset() {
     this.state = STATES.WAITING_FOR_OPEN;
+    this.noEntryReason = 'Waiting for the configured opening range';
     this.openingRange = null;
     this.openingRangeCoverage = null;
     this.orWindowStartMs = null;
@@ -179,14 +180,18 @@ class OpeningRangeBreakout {
    *
    * @param {Object} candle - Native entry candle { o, h, l, c, v, t, etime }
    * @param {Object} nativeSnapshot - Same-scope completed native MTF decision capture
-   * @returns {Object|null} Signal if ready, null otherwise
+   * @returns {Object|null} Entry signal or directionless evaluation; observe-only calls retain null
    */
   update(candle, nativeSnapshot) { return this._update(candle, true, nativeSnapshot); }
 
   observe(candle, nativeSnapshot) { return this._update(candle, false, nativeSnapshot); }
 
+  _noEntry(reason, emitEntries) {
+    return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
+  }
+
   _update(candle, emitEntries, nativeSnapshot) {
-    if (!candle || !_t(candle)) return null;
+    if (!candle || !_t(candle)) return this._noEntry('ORB candle timestamp is unavailable', emitEntries);
 
     const timestamp = _t(candle);
     const candleDate = new Date(timestamp);
@@ -226,10 +231,10 @@ class OpeningRangeBreakout {
 
       case STATES.DONE:
         // Wait for next session
-        return null;
+        return this._noEntry(this.noEntryReason, emitEntries);
 
       default:
-        return null;
+        return this._noEntry(`ORB state ${this.state} has no entry handler`, emitEntries);
     }
   }
 
@@ -295,7 +300,7 @@ class OpeningRangeBreakout {
     this.openingRangeCoverage = coverage;
     if (!Number.isFinite(cutoff) || !nativeSnapshot?.candles) {
       coverage.reason = 'native_capture_unavailable';
-      return null;
+      return this._noEntry('Opening range native candle capture is unavailable', emitEntries);
     }
 
     this.state = cutoff <= this.orWindowStartMs ? STATES.WAITING_FOR_OPEN : STATES.COLLECTING_OR;
@@ -325,7 +330,9 @@ class OpeningRangeBreakout {
 
     if (cutoff < this.orWindowEndMs || !selected) {
       coverage.reason = cutoff < this.orWindowEndMs ? 'window_not_closed' : 'native_window_incomplete';
-      return null;
+      return this._noEntry(cutoff < this.orWindowEndMs
+        ? `Opening range is not closed; waiting until ${this.orWindowEndMs}`
+        : 'No single native timeframe completely covers the opening range', emitEntries);
     }
 
     coverage.status = 'ready';
@@ -342,7 +349,8 @@ class OpeningRangeBreakout {
       width: high - low,
     };
     // Preserve width-filter timing: the next entry close must be past the window.
-    if (candle.etime <= this.orWindowEndMs || !this._finalizeOpeningRange()) return null;
+    if (candle.etime <= this.orWindowEndMs) return this._noEntry('Waiting for an entry candle to close after the opening range', emitEntries);
+    if (!this._finalizeOpeningRange()) return this._noEntry(this.noEntryReason, emitEntries);
     return this._handleWatchingForBreak(candle, emitEntries);
   }
 
@@ -352,6 +360,7 @@ class OpeningRangeBreakout {
     this.openingRange.width = this.openingRange.high - this.openingRange.low;
     if (!this._passesOpeningRangeWidthFilter()) {
       this.state = STATES.DONE;
+      this.noEntryReason = `Opening range width ${this.openingRange.width} failed the ${this.orMinWidthAtr}x mean-range filter; session complete`;
       console.log(`[ORB] Opening Range width ${this.openingRange.width.toFixed(2)} failed ${this.orMinWidthAtr}x ATR width filter. Session done.`);
       return false;
     }
@@ -394,7 +403,7 @@ class OpeningRangeBreakout {
    * @private
    */
   _handleWatchingForBreak(candle, emitEntries) {
-    if (!this.openingRange) return null;
+    if (!this.openingRange) return this._noEntry('Opening range is unavailable for breakout evaluation', emitEntries);
 
     const close = _c(candle);
 
@@ -419,7 +428,7 @@ class OpeningRangeBreakout {
       return this._handleWatchingForFVG(candle, emitEntries);
     }
 
-    return null;
+    return this._noEntry(`Close ${close} remains inside opening range ${this.openingRange.low}-${this.openingRange.high}`, emitEntries);
   }
 
   /**
@@ -427,13 +436,13 @@ class OpeningRangeBreakout {
    * @private
    */
   _handleWatchingForFVG(candle, emitEntries) {
-    if (!this.breakoutDirection) return null;
+    if (!this.breakoutDirection) return this._noEntry('No opening-range breakout direction for FVG evaluation', emitEntries);
 
     if (this.fvgScanCandles[this.fvgScanCandles.length - 1] !== candle) {
       this.fvgScanCandles.push(candle);
     }
     this.barsSinceBreakout += 1;
-    if (this.fvgScanCandles.length < 3) return null;
+    if (this.fvgScanCandles.length < 3) return this._noEntry(`FVG scan requires three candles; received ${this.fvgScanCandles.length}`, emitEntries);
 
     // Look for FVG in the direction of breakout
     const fvg = this.fvgDetector.detect(this.fvgScanCandles, this.breakoutDirection);
@@ -444,7 +453,7 @@ class OpeningRangeBreakout {
       if (!signal) {
         this.pendingSignal = null;
         this.state = STATES.DONE;
-        return null;
+        return this._noEntry(this.noEntryReason, emitEntries);
       }
       this.pendingSignal = signal;
       this.state = STATES.SIGNAL_READY;
@@ -456,10 +465,13 @@ class OpeningRangeBreakout {
     if (this.barsSinceBreakout >= this.fvgScanBars) {
       // No FVG found within window - session done
       this.state = STATES.DONE;
+      this.noEntryReason = `FVG scan window expired after ${this.fvgScanBars} bars without an entry signal`;
       console.log(`[ORB] FVG scan window ended after ${this.fvgScanBars} bars without an entry signal. Session done.`);
     }
 
-    return null;
+    return this._noEntry(this.state === STATES.DONE
+      ? this.noEntryReason
+      : `No qualifying ${this.breakoutDirection} FVG after ${this.barsSinceBreakout}/${this.fvgScanBars} scan bars`, emitEntries);
   }
 
   /**
@@ -476,6 +488,7 @@ class OpeningRangeBreakout {
     if (!levels) {
       console.warn(`[ORB] Ignoring ${fvg.direction} FVG with invalid exit geometry`);
       this.state = STATES.DONE;
+      this.noEntryReason = 'FVG entry and exit geometry is invalid; session complete';
       return null;
     }
 
@@ -545,6 +558,7 @@ class OpeningRangeBreakout {
   consumeSignal() {
     this.pendingSignal = null;
     this.state = STATES.DONE;
+    this.noEntryReason = 'Opening-range signal already consumed for this session';
   }
 
   /**

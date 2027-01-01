@@ -102,18 +102,26 @@ class DonchianBreakout {
       this.configure(entryConfig, exitConfig);
     }
     const candles = ctx && ctx.priceHistory;
-    if (!Array.isArray(candles) || candles.length < this.minHistory) return null;
+    if (!Array.isArray(candles) || candles.length < this.minHistory) {
+      return { evaluation: { status: 'no_signal', reason: `Donchian warmup: ${Array.isArray(candles) ? candles.length : 0}/${this.minHistory} candles` } };
+    }
 
     const price = c(candles[candles.length - 1]);
-    if (!Number.isFinite(price) || price <= 0) return null;
+    if (!Number.isFinite(price) || price <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `Donchian requires a positive finite close; received ${price}` } };
+    }
 
     const channel = IndicatorCalculator.calculateDonchian(candles.slice(0, -1), this.entryPeriod);
-    if (!channel) return null;
+    if (!channel) {
+      return { evaluation: { status: 'no_signal', reason: `Prior ${this.entryPeriod}-bar Donchian channel unavailable` } };
+    }
 
     // The shared indicator ATR may use a different period. This strategy's
     // configured period owns both its warmup and its stop calculation.
     const atr = IndicatorCalculator.calculateATR(candles, this.atrPeriod);
-    if (!Number.isFinite(atr) || atr <= 0) return null;
+    if (!Number.isFinite(atr) || atr <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `Donchian requires positive finite ATR(${this.atrPeriod}); received ${atr}` } };
+    }
 
     const stopPct = (this.atrStopMult * atr) / price * 100;
 
@@ -139,7 +147,7 @@ class DonchianBreakout {
       );
     }
 
-    return null;
+    return { evaluation: { status: 'no_signal', reason: `Donchian close ${price} has not exceeded prior ${this.entryPeriod}-bar high ${channel.upper}; ${this.allowShorts ? `short breakout requires close below prior low ${channel.lower}` : 'short entries disabled'}` } };
   }
 
   _signal(direction, confidence, stopPct, channel, reason) {

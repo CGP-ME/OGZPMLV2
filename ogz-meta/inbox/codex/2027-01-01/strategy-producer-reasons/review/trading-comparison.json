@@ -1,0 +1,27 @@
+{
+  "baseline": "5144317f310c4d6c482b0d0b5ca2bd25c2ded0b4",
+  "candidate": "d4c84f387f1f381e2d8dbc7a3a7595c95f9afe2f",
+  "snapshotCount": 9,
+  "replayCount": 400,
+  "tradingDifferences": [],
+  "reasonVariantCounts": {
+    "EMASMACrossover": 1,
+    "MADynamicSR": 340,
+    "LiquiditySweep": 3,
+    "BreakRetest": 33,
+    "RSI": 269,
+    "CandlePattern": 1,
+    "OGZTPO": 39,
+    "OpeningRangeBreakout": 20,
+    "SmartMoneySweep": 5,
+    "NoWickImbalance": 20,
+    "DonchianBreakout": 403,
+    "PropSafeEMAPullback": 374,
+    "EMATrendRetest": 392,
+    "RSI2MeanReversion": 360,
+    "TimeSeriesMomentum": 315
+  },
+  "nonCandidateRowsCheckedAgainstActualCandidatesAndConfluence": 5476,
+  "snapshotInputsEqual": true,
+  "configFingerprintsEqual": true
+}

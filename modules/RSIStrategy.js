@@ -74,24 +74,40 @@ class RSIStrategy {
     diagRSI.evaluated++;
     const candles = ctx.priceHistory;
     const rsiConfig = requiredRsiConfig();
-    if (!Array.isArray(candles) || candles.length < rsiConfig.period + 1) return null;
+    if (!Array.isArray(candles) || candles.length < rsiConfig.period + 1) return { evaluation: {
+      status: 'no_signal', reason: `RSI(${rsiConfig.period}) needs ${rsiConfig.period + 1} candles`,
+    } };
 
     const rsi = IndicatorCalculator.calculateRSI(candles, rsiConfig.period);
-    if (!Number.isFinite(rsi)) return null;
+    if (!Number.isFinite(rsi)) return { evaluation: {
+      status: 'no_signal', reason: `RSI(${rsiConfig.period}) measurement is unavailable`,
+    } };
     diagRSI.moduleNonNull++;
 
-    if (rsi >= rsiConfig.buyBelow) return null;
+    if (rsi >= rsiConfig.buyBelow) return { evaluation: {
+      status: 'no_signal',
+      reason: `RSI(${rsiConfig.period}) ${rsi.toFixed(2)} is not below the configured buy threshold ${rsiConfig.buyBelow}`,
+    } };
     diagRSI.nonNeutral++;
 
     const regimeMa = this._resolveRsiRegimeMa(ctx, rsiConfig.regimeMaFilter);
-    if (!regimeMa.allowed) return null;
+    if (!regimeMa.allowed) return { evaluation: {
+      status: 'no_signal',
+      reason: regimeMa.reason === 'regime_ma_unavailable'
+        ? `RSI regime MA${regimeMa.period} is unavailable on ${regimeMa.timeframe}`
+        : `RSI price ${regimeMa.price} is not above regime MA${regimeMa.period} ${regimeMa.ma} on ${regimeMa.timeframe}`,
+    } };
 
     const strength = Math.min(1.0, (rsiConfig.buyBelow - rsi) / rsiConfig.confidenceDepthRange);
     const confidence = Math.min(
       rsiConfig.maxConfidence,
       rsiConfig.confidenceBase + (strength * rsiConfig.confidenceDepthMultiplier)
     );
-    if (confidence < ConfigLoader.get('confidence.minStrategyConfidence')) return null;
+    if (confidence < ConfigLoader.get('confidence.minStrategyConfidence')) return { evaluation: {
+      status: 'rejected', direction: 'buy', confidence,
+      rejectedBy: 'strategy_confidence_threshold',
+      reason: `Base confidence ${(confidence * 100).toFixed(1)}% below configured strategy minimum ${(ConfigLoader.get('confidence.minStrategyConfidence') * 100).toFixed(1)}%`,
+    } };
     diagRSI.passedConf++;
 
     return {

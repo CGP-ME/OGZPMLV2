@@ -109,10 +109,12 @@ describe('DonchianBreakout', () => {
     expect(strategy.evaluate({ priceHistory: candles, indicators: { atr: 0 } })).toBeNull();
   });
 
-  test('returns null instead of emitting a false trade when ATR is missing and cannot warm up', () => {
+  test('reports no signal when ATR is missing and cannot warm up', () => {
     const strategy = new DonchianBreakout(donchianConfig(), donchianExitConfig());
 
-    expect(strategy.evaluate({ priceHistory: rangeCandles(21), indicators: {} })).toBeNull();
+    expect(strategy.evaluate({ priceHistory: rangeCandles(21), indicators: {} })).toEqual({
+      evaluation: { status: 'no_signal', reason: expect.any(String) },
+    });
   });
 
   test('StrategyOrchestrator can register DonchianBreakout in solo mode when enabled', () => {

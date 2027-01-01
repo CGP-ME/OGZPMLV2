@@ -83,14 +83,14 @@ class BreakAndRetest {
   _update(candle, priceHistory, emitEntries) {
     const config = this.configProvider();
     if (!priceHistory || priceHistory.length < config.minimumHistoryBars) {
-      return this._emptySignal();
+      return this._emptySignal(`Break/retest history requires ${config.minimumHistoryBars} candles; received ${priceHistory?.length || 0}`);
     }
 
     // The caller supplies completed candles to a symbol/timeframe-owned instance.
     // Re-evaluation or an older event must not advance or replay its setup.
     const candleTime = t(candle);
     if (this.lastCandleTime !== null && candleTime <= this.lastCandleTime) {
-      return this._emptySignal();
+      return this._emptySignal(`Candle ${candleTime} does not advance the last evaluated candle ${this.lastCandleTime}`);
     }
     this.lastCandleTime = candleTime;
     this.barCount++;
@@ -109,7 +109,7 @@ class BreakAndRetest {
 
     // Calculate ATR
     this.atr = this._calcATR(priceHistory, config.atrPeriod);
-    if (this.atr === 0) return this._emptySignal();
+    if (this.atr === 0) return this._emptySignal('Break/retest ATR is zero; no setup evaluated');
 
     // ─── PHASE 1: Update key levels ───
     this._updateKeyLevels(priceHistory);
@@ -121,21 +121,29 @@ class BreakAndRetest {
     const inNTZ = this._isInNTZ(price);
 
     // ─── PHASE 4: Detect new break ───
+    let noEntryReason;
     if (!this.activeBreak) {
       this._detectBreak(candle, priceHistory);
+      noEntryReason = this.activeBreak
+        ? `Waiting for a later retest of broken level ${this.activeBreak.level}`
+        : 'No qualifying break of a key level';
     } else if (!this.battleZone) {
       // ─── PHASE 5: A later candle can retest an unexpired break ───
       const barsWaiting = this.barCount - this.activeBreak.breakBar;
       if (barsWaiting > config.maxRetestWait) {
         this._logSignal('RETEST_TIMEOUT', `No retest after ${barsWaiting} bars — break expired`);
         this._resetState();
+        noEntryReason = `Retest wait expired after ${barsWaiting} bars`;
       } else {
         this._detectRetest(candle);
+        noEntryReason = `Waiting for a later retest of broken level ${this.activeBreak.level}`;
       }
     }
 
     // ─── PHASE 6: Read Battle Zone price action ───
-    let signal = this._emptySignal();
+    let signal = this._emptySignal(this.battleZone
+      ? `Battle zone requires ${config.minBattleCandles} candles before entry evaluation`
+      : noEntryReason);
 
     if (this.battleZone) {
       this.battleZone.candles.push(candle);
@@ -145,14 +153,14 @@ class BreakAndRetest {
       if (battleCount > config.maxBattleCandles) {
         this._logSignal('BATTLE_EXPIRED', `Battle zone expired after ${battleCount} candles`);
         this._resetState();
-        return this._emptySignal();
+        return this._emptySignal(`Battle zone expired after ${battleCount} candles`);
       }
 
       // Check if level was invalidated (price closed back through decisively)
       if (this._isInvalidated(candle)) {
         this._logSignal('INVALIDATED', `Level ${this.battleZone.level.toFixed(2)} reclaimed — setup dead`);
         this._resetState();
-        return this._emptySignal();
+        return this._emptySignal('Battle-zone level was reclaimed; setup invalidated');
       }
 
       // Need minimum candles before we look for entry
@@ -164,10 +172,12 @@ class BreakAndRetest {
     // ─── NTZ OVERRIDE: suppress if signal would fire inside NTZ ───
     if (inNTZ && signal.direction !== 'neutral') {
       this._logSignal('NTZ_SUPPRESSED', `Signal suppressed — inside No Trade Zone`);
-      return this._emptySignal();
+      return this._emptySignal('Confirmed entry is inside the no-trade zone');
     }
 
-    return signal.direction === 'neutral' ? this._emptySignal() : signal;
+    return signal.direction === 'neutral'
+      ? this._emptySignal(emitEntries ? signal.reason : 'Break/retest entries disabled; setup state observed')
+      : signal;
   }
 
   // ═══════════════════════════════════════════════════════════════
@@ -385,7 +395,7 @@ class BreakAndRetest {
     const config = this.configProvider();
     const exitConfig = this.exitConfigProvider();
     const bz = this.battleZone;
-    if (!bz) return this._emptySignal();
+    if (!bz) return this._emptySignal('No active battle zone');
 
     const price = c(candle);
     const candleOpen = o(candle);
@@ -428,7 +438,7 @@ class BreakAndRetest {
         if (!hasValidExitGeometry('buy', price, stopLoss, takeProfit)) {
           this._logSignal('INVALID_EXIT_GEOMETRY', `Long setup produced invalid exits: entry=${price}, stop=${stopLoss}, target=${takeProfit}`);
           this._resetState();
-          return this._emptySignal();
+          return this._emptySignal('Long break/retest exit geometry is invalid');
         }
 
         // Confidence based on quality
@@ -490,7 +500,7 @@ class BreakAndRetest {
         if (!hasValidExitGeometry('sell', price, stopLoss, takeProfit)) {
           this._logSignal('INVALID_EXIT_GEOMETRY', `Short setup produced invalid exits: entry=${price}, stop=${stopLoss}, target=${takeProfit}`);
           this._resetState();
-          return this._emptySignal();
+          return this._emptySignal('Short break/retest exit geometry is invalid');
         }
 
         let confidence = config.baseConfidence;
@@ -530,7 +540,7 @@ class BreakAndRetest {
       }
     }
 
-    return this._emptySignal();
+    return this._emptySignal(`Battle-zone ${bz.direction} candle lacks entry confirmation or defending-wick/flag-break qualification`);
   }
 
   // ═══════════════════════════════════════════════════════════════
@@ -626,11 +636,11 @@ class BreakAndRetest {
     console.log(`[BreakRetest] Bar ${this.barCount}: ${type} - ${msg}`);
   }
 
-  _emptySignal() {
+  _emptySignal(reason) {
     return {
       direction: 'neutral',
       confidence: 0,
-      reason: '',
+      reason,
       stopLoss: null,
       takeProfit: null,
       entryType: null,

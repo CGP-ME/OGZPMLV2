@@ -94,21 +94,29 @@ class TimeSeriesMomentum {
   evaluate(ctx, entryConfig = this.entryConfigurationInput, exitConfig = this.exitConfigurationInput) {
     if (entryConfig !== this.entryConfigurationInput || exitConfig !== this.exitConfigurationInput) this.configure(entryConfig, exitConfig);
     const candles = ctx && ctx.priceHistory;
-    if (!Array.isArray(candles) || candles.length < this.minHistory) return null;
+    if (!Array.isArray(candles) || candles.length < this.minHistory) {
+      return { evaluation: { status: 'no_signal', reason: `Momentum warmup: ${Array.isArray(candles) ? candles.length : 0}/${this.minHistory} candles` } };
+    }
 
     const latestIndex = candles.length - 1;
     const price = c(candles[latestIndex]);
     const past = c(candles[latestIndex - this.cfg.lookback]);
-    if (!Number.isFinite(price) || !Number.isFinite(past) || price <= 0 || past <= 0) return null;
+    if (!Number.isFinite(price) || !Number.isFinite(past) || price <= 0 || past <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `Momentum requires positive finite closes: latest ${price}, ${this.cfg.lookback}-bar lookback ${past}` } };
+    }
 
     const trendSMA = this.cfg.trendPeriod === 200 && ctx.indicators && Number.isFinite(ctx.indicators.sma200)
       ? ctx.indicators.sma200
       : IndicatorCalculator.calculateSMA(candles, this.cfg.trendPeriod);
-    if (!Number.isFinite(trendSMA) || trendSMA <= 0) return null;
+    if (!Number.isFinite(trendSMA) || trendSMA <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `Momentum requires positive finite SMA${this.cfg.trendPeriod}; received ${trendSMA}` } };
+    }
 
     const trailingReturn = (price - past) / past;
     const atr = IndicatorCalculator.calculateATR(candles, this.cfg.atrPeriod);
-    if (!Number.isFinite(atr) || atr <= 0) return null;
+    if (!Number.isFinite(atr) || atr <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `Momentum requires positive finite ATR(${this.cfg.atrPeriod}); received ${atr}` } };
+    }
 
     if (price > trendSMA && trailingReturn > this.cfg.minReturn) {
       return this._signal('buy', trailingReturn, trendSMA, atr, price, this._confidence(trailingReturn));
@@ -118,7 +126,14 @@ class TimeSeriesMomentum {
       return this._signal('sell', trailingReturn, trendSMA, atr, price, this._confidence(Math.abs(trailingReturn)));
     }
 
-    return null;
+    const reason = price > trendSMA
+      ? `Return(${this.cfg.lookback}) ${trailingReturn} has not exceeded long threshold ${this.cfg.minReturn}; close ${price} is above SMA${this.cfg.trendPeriod} ${trendSMA}`
+      : price < trendSMA
+        ? this.cfg.allowShorts
+          ? `Return(${this.cfg.lookback}) ${trailingReturn} is not below short threshold ${-this.cfg.minReturn}; close ${price} is below SMA${this.cfg.trendPeriod} ${trendSMA}`
+          : `Close ${price} is below SMA${this.cfg.trendPeriod} ${trendSMA}; short entries disabled`
+        : `Close ${price} equals SMA${this.cfg.trendPeriod} ${trendSMA}; momentum requires a directional trend`;
+    return { evaluation: { status: 'no_signal', reason } };
   }
 
   _confidence(absReturn) {

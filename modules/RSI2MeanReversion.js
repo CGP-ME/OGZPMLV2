@@ -113,18 +113,26 @@ class RSI2MeanReversion {
       this.configure(entryConfig, exitConfig);
     }
     const candles = ctx && ctx.priceHistory;
-    if (!Array.isArray(candles) || candles.length < this.minHistory) return null;
+    if (!Array.isArray(candles) || candles.length < this.minHistory) {
+      return { evaluation: { status: 'no_signal', reason: `RSI mean-reversion warmup: ${Array.isArray(candles) ? candles.length : 0}/${this.minHistory} candles` } };
+    }
 
     const price = c(candles[candles.length - 1]);
-    if (!Number.isFinite(price) || price <= 0) return null;
+    if (!Number.isFinite(price) || price <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `RSI mean reversion requires a positive finite close; received ${price}` } };
+    }
 
     const trendSMA = this.cfg.trendPeriod === 200 && ctx.indicators && Number.isFinite(ctx.indicators.sma200)
       ? ctx.indicators.sma200
       : IndicatorCalculator.calculateSMA(candles, this.cfg.trendPeriod);
-    if (!Number.isFinite(trendSMA) || trendSMA <= 0) return null;
+    if (!Number.isFinite(trendSMA) || trendSMA <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `RSI mean reversion requires positive finite SMA${this.cfg.trendPeriod}; received ${trendSMA}` } };
+    }
 
     const rsi = IndicatorCalculator.calculateRSI(candles, this.cfg.rsiPeriod);
-    if (!Number.isFinite(rsi)) return null;
+    if (!Number.isFinite(rsi)) {
+      return { evaluation: { status: 'no_signal', reason: `RSI(${this.cfg.rsiPeriod}) unavailable for mean-reversion evaluation; received ${rsi}` } };
+    }
 
     if (price > trendSMA && rsi < this.cfg.rsiEntry) {
       const depth = (this.cfg.rsiEntry - rsi) / this.cfg.rsiEntry;
@@ -136,7 +144,14 @@ class RSI2MeanReversion {
       return this._signal('sell', rsi, trendSMA, this._confidence(depth));
     }
 
-    return null;
+    const reason = price > trendSMA
+      ? `RSI(${this.cfg.rsiPeriod}) ${rsi} is not below long entry threshold ${this.cfg.rsiEntry}; close ${price} is above SMA${this.cfg.trendPeriod} ${trendSMA}`
+      : price < trendSMA
+        ? this.cfg.allowShorts
+          ? `RSI(${this.cfg.rsiPeriod}) ${rsi} is not above short entry threshold ${this.cfg.rsiEntryOB}; close ${price} is below SMA${this.cfg.trendPeriod} ${trendSMA}`
+          : `Close ${price} is below SMA${this.cfg.trendPeriod} ${trendSMA}; short entries disabled`
+        : `Close ${price} equals SMA${this.cfg.trendPeriod} ${trendSMA}; mean reversion requires a directional trend`;
+    return { evaluation: { status: 'no_signal', reason } };
   }
 
   _confidence(depth) {

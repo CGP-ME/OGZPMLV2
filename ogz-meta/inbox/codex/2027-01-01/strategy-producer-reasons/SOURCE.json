@@ -1,0 +1,28 @@
+{
+  "base": "5144317f310c4d6c482b0d0b5ca2bd25c2ded0b4",
+  "candidateTree": "d4c84f387f1f381e2d8dbc7a3a7595c95f9afe2f",
+  "candidateFiles": {
+    "core/StrategyOrchestrator.js": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+    "core/OgzTpoIntegration.js": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a",
+    "modules/RSIStrategy.js": "3bbb3c439d4da44e906db9afc022ae46864474cff6abd5e2b6bd9e1047fea13c",
+    "modules/EMASMACrossoverSignal.js": "f8ed8c265a9cee70c7fdcfdaf5714a579c9561804eeab2aaa17485b865155a12",
+    "modules/MADynamicSR.js": "af7e6082e98f28af937bf698e57e37b47821cf2986975f11393941fdd720a23a",
+    "modules/LiquiditySweepDetector.js": "ba2225b37a1c05140f6503d9a545528fb946535e5f60a278ef3f185a3d3f1d30",
+    "modules/BreakAndRetest.js": "4497d620866885aed36f6c8293de373d0b0fa41ec918c8b5bcb5aa2f88013d19",
+    "modules/OpeningRangeBreakout.js": "59e4ba7a88d8bc13edfb2a9781495a0e17cffb48ef074509d127c0225db6470e",
+    "modules/SmartMoneySweep.js": "000ab4ccc3a41af6691837ead4cd7cd5e95425fdd8434d9085bf1f79e2d9c43a",
+    "modules/NoWickImbalance.js": "87a11c0767ecbeea6c212dcbb046b3907e088bcc3dc1f7be0c4d5a9b91b8bd1c",
+    "modules/DonchianBreakout.js": "a71583700b9ece4e25ed65dae0066062b6b9a7610c14af07582784adcb53daee",
+    "modules/PropSafeEMAPullback.js": "6175583a92a17129b7d433dca0a56a318ec5ed61f19f48300d15ea45fa2c201b",
+    "modules/EMATrendRetest.js": "50203f2e332f035451f51d8390fd3b09d62dbcb73f3c7f585b5df6b69adb9df1",
+    "modules/RSI2MeanReversion.js": "26ddb09bf1485428bbd773ab57d26b18283cc3d242847368cea44155120829a7",
+    "modules/TimeSeriesMomentum.js": "97777fc1e6815104dbbe938405a60d3ce8722d7d137c355aacf6b0a078dd1e57"
+  },
+  "retainedTestFiles": {
+    "test/donchian-breakout.test.js": "1d11ac994f86f924f990802188b84336f95eee4a0b0102d0c4e35a5f36f90c2b",
+    "test/propsafe-ema-pullback.test.js": "5e049b4e09f6ecdf48fbde8061b8f22edce13a72e6e6054b5c248544518a2596",
+    "test/ema-trend-retest.test.js": "6cd6629201156587e16de83c66940abeca69539f685aea3838b82558e933ab7f",
+    "test/rsi2-mean-reversion.test.js": "59d878cf3510477bd9204809b56c25349ce6f785d8861cfd5c7f75bc2bc80cf3",
+    "test/time-series-momentum.test.js": "57ba9d3d9ab9e2adc1b8d9337c3cab618291a1c803e0d0fd52aba0fcc3be0a27"
+  }
+}

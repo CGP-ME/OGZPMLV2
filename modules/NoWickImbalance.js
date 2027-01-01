@@ -234,20 +234,25 @@ class NoWickImbalance {
 
   observe(ctx) { return this._evaluate(ctx, false); }
 
+  _noEntry(reason, emitEntries) {
+    return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
+  }
+
   _evaluate(ctx, emitEntries) {
     const candles = ctx.priceHistory;
     const indicators = ctx.indicators;
     const detectionConfig = this.detectionConfigProvider();
-    if (!candles || candles.length < detectionConfig.swingLookback) return null;
+    if (!candles || candles.length < detectionConfig.swingLookback) return this._noEntry(`NoWick history requires ${detectionConfig.swingLookback} candles; received ${candles?.length || 0}`, emitEntries);
 
     const currentCandle = candles[candles.length - 1];
     const scopeKey = this._resolveScopeKey(ctx, currentCandle);
     const state = this._getScopeState(scopeKey);
     const currentPrice = currentCandle.c;
     const atr = indicators?.atr;
-    if (!Number.isFinite(currentPrice) || currentPrice <= 0) return null;
+    if (!Number.isFinite(currentPrice) || currentPrice <= 0) return this._noEntry('NoWick candle close is not a finite positive price', emitEntries);
 
     state.candleCount++;
+    const noEntryReasons = [];
     this._expireState(state);
 
     // ─── Phase 1: Detect new NoWick candle formations ───
@@ -279,24 +284,37 @@ class NoWickImbalance {
         if (this.DEBUG) {
           console.log(`[NoWick] NEW ${nowick.type} imbalance @ ${nowick.level.toFixed(2)} | trend=${trend} | age=0`);
         }
+      } else {
+        noEntryReasons.push(aligned
+          ? 'Current NoWick formation is at a swing extreme'
+          : `Current ${nowick.type} NoWick formation does not align with ${trend} trend`);
       }
+    } else {
+      noEntryReasons.push('No qualifying NoWick formation on the current candle');
     }
 
     // ─── Phase 2: Check if current price taps any pending level ───
     for (let i = state.pendingLevels.length - 1; i >= 0; i--) {
       const level = state.pendingLevels[i];
       const age = state.candleCount - level.formationCount;
-      if (age <= 0) continue;
+      if (age <= 0) {
+        noEntryReasons.push(`New ${level.type} level ${level.level} must wait for a later candle`);
+        continue;
+      }
 
       const touch = this._getTouchState(level, currentCandle);
       if (!touch.touched) {
         if (this._isAlmostTouch(level, currentCandle)) {
           this._invalidatePendingLevel(state, i, 'almost_touch_reversal', currentCandle);
+          noEntryReasons.push(`${level.type} level ${level.level} invalidated by an almost-touch reversal`);
+        } else {
+          noEntryReasons.push(`Price has not touched pending ${level.type} level ${level.level}`);
         }
         continue;
       }
       if (this.detectionConfigProvider().entryMode === 'rejection' && !touch.rejected) {
         this._invalidatePendingLevel(state, i, 'touch_without_rejection', currentCandle);
+        noEntryReasons.push(`${level.type} level ${level.level} touched without the configured rejection`);
         continue;
       }
 
@@ -307,20 +325,26 @@ class NoWickImbalance {
       if (level.type === 'bullish' && currentTrend !== 'uptrend') {
         // Trend changed — invalidate this level
           state.pendingLevels.splice(i, 1);
+          noEntryReasons.push(`Bullish level ${level.level} invalidated by ${currentTrend} trend`);
           if (this.DEBUG) console.log(`[NoWick] INVALIDATED bullish @ ${level.level.toFixed(2)} — trend shifted to ${currentTrend}`);
           continue;
         }
       if (level.type === 'bearish' && currentTrend !== 'downtrend') {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`Bearish level ${level.level} invalidated by ${currentTrend} trend`);
         if (this.DEBUG) console.log(`[NoWick] INVALIDATED bearish @ ${level.level.toFixed(2)} — trend shifted to ${currentTrend}`);
         continue;
       }
 
-      if (!emitEntries) continue;
+      if (!emitEntries) {
+        noEntryReasons.push('NoWick entries disabled; touched level observed');
+        continue;
+      }
 
       const exit = this._computeStructuralExit(level.type, currentPrice, candles, atr);
       if (!exit) {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`${level.type} level ${level.level} has no valid structural exit`);
         if (this.DEBUG) console.log(`[NoWick] INVALIDATED ${level.type} @ ${level.level.toFixed(2)} — structural exit geometry invalid`);
         continue;
       }
@@ -329,18 +353,22 @@ class NoWickImbalance {
       // Sanity: SL must be a reasonable distance
       if (!Number.isFinite(takeProfit) || stopLoss <= 0 || takeProfit <= 0) {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`${level.type} level ${level.level} has invalid exit prices`);
         continue;
       }
       if (direction === 'buy' && !(stopLoss < currentPrice && takeProfit > currentPrice)) {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`Buy exit prices do not bracket entry ${currentPrice}`);
         continue;
       }
       if (direction === 'sell' && !(stopLoss > currentPrice && takeProfit < currentPrice)) {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`Sell exit prices do not bracket entry ${currentPrice}`);
         continue;
       }
       if (Math.abs(currentPrice - stopLoss) <= 0) {
         state.pendingLevels.splice(i, 1);
+        noEntryReasons.push(`NoWick entry ${currentPrice} equals its stop price`);
         continue;
       }
 
@@ -375,7 +403,7 @@ class NoWickImbalance {
       };
     }
 
-    return null;
+    return this._noEntry(noEntryReasons.join('; '), emitEntries);
   }
 
   _expireState(state) {

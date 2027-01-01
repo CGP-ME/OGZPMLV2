@@ -123,7 +123,7 @@ describe('PropSafeEMAPullback', () => {
       expect(instance.evaluate({
         priceHistory: laterCandles.slice(0, length),
         indicators: { atr: 0.8 },
-      })).toBeNull();
+      })).toEqual({ evaluation: { status: 'no_signal', reason: expect.any(String) } });
     }
   });
 
@@ -133,14 +133,16 @@ describe('PropSafeEMAPullback', () => {
       t: Date.UTC(2026, 5, 15, 8, 0 + index),
     }));
 
-    expect(strategy().evaluate({ priceHistory: candles, indicators: { atr: 0.8 } })).toBeNull();
+    expect(strategy().evaluate({ priceHistory: candles, indicators: { atr: 0.8 } })).toEqual({
+      evaluation: { status: 'no_signal', reason: expect.any(String) },
+    });
   });
 
-  test('returns null when pullback distance is outside the configured ATR band', () => {
+  test('reports no signal when pullback distance is outside the configured ATR band', () => {
     expect(strategy({ pullbackMinAtr: 5, pullbackMaxAtr: 6 }).evaluate({
       priceHistory: buildTrendCandles(),
       indicators: { atr: 0.8 },
-    })).toBeNull();
+    })).toEqual({ evaluation: { status: 'no_signal', reason: expect.any(String) } });
   });
 
   test('finds a valid pullback inside the configured lookback window even when the latest candle is outside the band', () => {

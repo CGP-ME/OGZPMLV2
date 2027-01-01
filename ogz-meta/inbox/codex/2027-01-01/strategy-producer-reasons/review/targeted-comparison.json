@@ -1,0 +1,19 @@
+{
+  "orbEntryAndStateEquality": true,
+  "orbCalls": 7,
+  "configuredShortEntryEquality": true,
+  "shortContrasts": [
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "regimeDirectionalEquality": true,
+  "uiRows": {
+    "signal_analysis": 15,
+    "bot_thinking": 15,
+    "legacy": 15
+  },
+  "autopsyRows": 15
+}

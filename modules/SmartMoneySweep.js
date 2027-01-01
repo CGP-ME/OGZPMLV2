@@ -192,19 +192,23 @@ class SmartMoneySweep {
 
   observe(candle, priceHistory, history, nativeSnapshot) { return this._update(candle, priceHistory, false, history, nativeSnapshot); }
 
+  _noEntry(reason, emitEntries) {
+    return emitEntries ? { evaluation: { status: 'no_signal', reason } } : null;
+  }
+
   _update(candle, priceHistory, emitEntries, history, nativeSnapshot) {
     this._applyConfig(this.configProvider());
     this.historyStatus = this.describeHistory(candle, history);
-    if (this.historyStatus.status !== 'ready') return null;
-    if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return null;
+    if (this.historyStatus.status !== 'ready') return this._noEntry(this.historyStatus.reason, emitEntries);
+    if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return this._noEntry(`Sweep history requires ${this.minimumHistoryBars} candles; received ${priceHistory?.length || 0}`, emitEntries);
 
     const tfMinutes = this._timeframeMinutes(candle.timeframe);
-    if (tfMinutes == null || tfMinutes <= 0) return null;
+    if (tfMinutes == null || tfMinutes <= 0) return this._noEntry(`Sweep timeframe ${candle.timeframe} has no valid duration`, emitEntries);
 
     // ─── Step 1: Volume Profile ───
     const vpSlice = this._buildVpSlice(history.candles, this.historyStatus.required);
     const vp = this._computeVolumeProfile(vpSlice);
-    if (!vp) return null;
+    if (!vp) return this._noEntry('Native history did not produce a usable volume profile', emitEntries);
 
     // ─── Step 2: IVB ───
     this._updateIVB(candle, nativeSnapshot);
@@ -219,7 +223,7 @@ class SmartMoneySweep {
     const inValid = this.useSessionFilter ? this._inValidSession(candleTime) : true;
 
     // ─── Step 3: Classify the current candle and configured sweep history ───
-    if (priceHistory.length < 5) return null;
+    if (priceHistory.length < 5) return this._noEntry('Sweep candle classification requires five candles', emitEntries);
     const cc = []; // index 0 = current; other indices are prior-candle offsets
     for (let i = 0; i <= this.sweepMaxOffset && i < priceHistory.length; i++) {
       const idx = priceHistory.length - 1 - i;
@@ -302,11 +306,16 @@ class SmartMoneySweep {
       winner = 'short';
     }
 
-    if (!winner) return null;
+    if (!winner) return this._noEntry(!inCash
+      ? 'Current candle is outside the configured cash session'
+      : !inValid ? 'Current candle is outside the configured entry session'
+      : !sweepLongAny && !sweepShortAny ? 'No qualifying sweep of a profile or session level'
+      : !longFresh && !shortFresh ? 'Qualifying sweeps have already been consumed'
+      : 'Fresh sweep has no qualifying directional score', emitEntries);
 
     const result = winner === 'long' ? longResult : shortResult;
     const direction = winner === 'long' ? 'buy' : 'sell';
-    if (result.conditionsMet < this.minConditionsGate) return null;
+    if (result.conditionsMet < this.minConditionsGate) return this._noEntry(`Sweep meets ${result.conditionsMet} conditions; configured minimum is ${this.minConditionsGate}`, emitEntries);
 
     // ─── Step 7: Compute SL/TP BEFORE consuming sweep ───
     // _computeExitLevels returns null when ATR is unusable (warmup or bad data).
@@ -314,7 +323,7 @@ class SmartMoneySweep {
     // we burn the sweep without emitting a signal and lose it on the next candle.
     const price = c(candle);
     const levels = this._computeExitLevels(direction, price, priceHistory, atrVal, vp, result.conditionsMet);
-    if (!levels) return null;
+    if (!levels) return this._noEntry(`Sweep ${direction} entry has no valid ATR/profile exit geometry`, emitEntries);
 
     if (!emitEntries) return null;
 

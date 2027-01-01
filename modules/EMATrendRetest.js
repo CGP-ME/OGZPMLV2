@@ -198,24 +198,34 @@ class EMATrendRetest {
       this.configure(entryConfig, exitConfig);
     }
     const candles = ctx && ctx.priceHistory;
-    if (!Array.isArray(candles) || candles.length < this.minHistory) return null;
+    if (!Array.isArray(candles) || candles.length < this.minHistory) {
+      return { evaluation: { status: 'no_signal', reason: `EMA retest warmup: ${Array.isArray(candles) ? candles.length : 0}/${this.minHistory} candles` } };
+    }
 
     const latest = candles[candles.length - 1];
     const price = c(latest);
-    if (!Number.isFinite(price) || price <= 0) return null;
-
-    if (this.cfg.requireRth && !this._isRth(latest)) return null;
-
-    const atr = IndicatorCalculator.calculateATR(candles, this.cfg.atrPeriod);
-    if (!Number.isFinite(atr) || atr <= 0) return null;
-
-    const candidates = [];
-    for (const period of this.cfg.emaPeriods) {
-      const candidate = this._evaluatePeriod(candles, latest, price, atr, period);
-      if (candidate) candidates.push(candidate);
+    if (!Number.isFinite(price) || price <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `EMA retest requires a positive finite close; received ${price}` } };
     }
 
-    if (candidates.length === 0) return null;
+    if (this.cfg.requireRth && !this._isRth(latest)) {
+      return { evaluation: { status: 'no_signal', reason: `EMA retest requires candle time within ${this.cfg.rthStartET}-${this.cfg.rthEndET} ${this.cfg.sessionTimeZone}; received ${latest.t ?? latest.timestamp ?? latest.time}` } };
+    }
+
+    const atr = IndicatorCalculator.calculateATR(candles, this.cfg.atrPeriod);
+    if (!Number.isFinite(atr) || atr <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `EMA retest requires positive finite ATR(${this.cfg.atrPeriod}); received ${atr}` } };
+    }
+
+    const candidates = [];
+    const reasons = [];
+    for (const period of this.cfg.emaPeriods) {
+      const candidate = this._evaluatePeriod(candles, latest, price, atr, period);
+      if (candidate.direction) candidates.push(candidate);
+      else reasons.push(candidate.evaluation.reason);
+    }
+
+    if (candidates.length === 0) return { evaluation: { status: 'no_signal', reason: reasons.join('; ') } };
     candidates.sort((a, b) => b.confidence - a.confidence || a.signalData.retestBarsAgo - b.signalData.retestBarsAgo);
     return candidates[0];
   }
@@ -232,14 +242,20 @@ class EMATrendRetest {
     const ema = IndicatorCalculator.calculateEMA(candles, period);
     const olderCandles = candles.slice(0, candles.length - this.cfg.slopeLookbackBars);
     const olderEma = IndicatorCalculator.calculateEMA(olderCandles, period);
-    if (![ema, olderEma].every(value => Number.isFinite(value) && value > 0)) return null;
+    if (![ema, olderEma].every(value => Number.isFinite(value) && value > 0)) {
+      return { evaluation: { status: 'no_signal', reason: `EMA${period} retest requires positive finite EMA values: current ${ema}, ${this.cfg.slopeLookbackBars} bars earlier ${olderEma}` } };
+    }
 
     const slopePct = ((ema - olderEma) / olderEma) * 100;
     const extensionAtr = Math.abs(price - ema) / atr;
-    if (extensionAtr > this.cfg.maxExtensionAtr) return null;
+    if (extensionAtr > this.cfg.maxExtensionAtr) {
+      return { evaluation: { status: 'no_signal', reason: `EMA${period} extension ${extensionAtr} ATR exceeds maximum ${this.cfg.maxExtensionAtr}` } };
+    }
 
     const retest = this._findRetest(candles, period, atr);
-    if (!retest) return null;
+    if (!retest) {
+      return { evaluation: { status: 'no_signal', reason: `EMA${period} has no retest within ${this.cfg.touchZoneAtr} ATR in last ${this.cfg.retestLookbackBars} candles` } };
+    }
 
     const longSignal = slopePct >= this.cfg.minSlopePct && this._confirmsLong(latest, price, ema, atr);
     if (longSignal) {
@@ -251,7 +267,15 @@ class EMATrendRetest {
       return this._signal('sell', { price, atr, period, ema, slopePct, extensionAtr, retest });
     }
 
-    return null;
+    const longReason = slopePct < this.cfg.minSlopePct
+      ? `long slope ${slopePct}% below minimum ${this.cfg.minSlopePct}%`
+      : `long confirmation unmet: close ${price} must exceed EMA ${ema} by ${this.cfg.closeAwayAtr} ATR (${atr}) and exceed open ${o(latest)}`;
+    const shortReason = !this.cfg.allowShorts
+      ? 'short entries disabled'
+      : slopePct > -this.cfg.minSlopePct
+        ? `short slope ${slopePct}% above maximum ${-this.cfg.minSlopePct}%`
+        : `short confirmation unmet: close ${price} must be below EMA ${ema} by ${this.cfg.closeAwayAtr} ATR (${atr}) and below open ${o(latest)}`;
+    return { evaluation: { status: 'no_signal', reason: `EMA${period}: ${longReason}; ${shortReason}` } };
   }
 
   _findRetest(candles, period, atr) {

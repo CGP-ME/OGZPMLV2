@@ -1,0 +1,450 @@
+{
+  "created": "2027-01-01T10:47:23.386064+00:00",
+  "baseCommit": "5144317f310c4d6c482b0d0b5ca2bd25c2ded0b4",
+  "scope": [
+    "modules/EMASMACrossoverSignal.js",
+    "modules/MADynamicSR.js",
+    "modules/LiquiditySweepDetector.js",
+    "modules/BreakAndRetest.js",
+    "core/OgzTpoIntegration.js",
+    "modules/OpeningRangeBreakout.js",
+    "modules/SmartMoneySweep.js",
+    "modules/NoWickImbalance.js"
+  ],
+  "sourceSha256": {
+    "modules/EMASMACrossoverSignal.js": {
+      "baseline": "bf2ba0cc762afac756e1902e9753d1291f23023d0dfb4b4082a1343d51758f20",
+      "candidate": "f8ed8c265a9cee70c7fdcfdaf5714a579c9561804eeab2aaa17485b865155a12"
+    },
+    "modules/MADynamicSR.js": {
+      "baseline": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "candidate": "af7e6082e98f28af937bf698e57e37b47821cf2986975f11393941fdd720a23a"
+    },
+    "modules/LiquiditySweepDetector.js": {
+      "baseline": "53fe3284e15771ffbc3136c1dbd294c03ca44a6e2ac81f1fe7f2145122648657",
+      "candidate": "ba2225b37a1c05140f6503d9a545528fb946535e5f60a278ef3f185a3d3f1d30"
+    },
+    "modules/BreakAndRetest.js": {
+      "baseline": "9b59360ccc6aaa17b70e134ffee82906d698ecfc603325d9a21ec79da27644de",
+      "candidate": "4497d620866885aed36f6c8293de373d0b0fa41ec918c8b5bcb5aa2f88013d19"
+    },
+    "core/OgzTpoIntegration.js": {
+      "baseline": "dabb9afcf466916ad88fdcd98de44adc7e41c99174a9387c39ba22635947f93a",
+      "candidate": "810f5af59567686dca734d494b14fc51da965aba33026fb2fc27152796b5c17a"
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "baseline": "fbff92c799bd42691b817c0517a7b37c33da02df1797bcfde3cc434caee99e85",
+      "candidate": "59e4ba7a88d8bc13edfb2a9781495a0e17cffb48ef074509d127c0225db6470e"
+    },
+    "modules/SmartMoneySweep.js": {
+      "baseline": "fce6986aec77a883a4fbd04dec77894a5539dcd1557138d21b342bdeda49f537",
+      "candidate": "000ab4ccc3a41af6691837ead4cd7cd5e95425fdd8434d9085bf1f79e2d9c43a"
+    },
+    "modules/NoWickImbalance.js": {
+      "baseline": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "candidate": "87a11c0767ecbeea6c212dcbb046b3907e088bcc3dc1f7be0c4d5a9b91b8bd1c"
+    }
+  },
+  "consumerSha256": "930c52bd12d7dc5cc81f731d7dc4feb1116f7b8459e0bfeee765a319b19bef5b",
+  "fixtureSha256": "63dfbcdffd90f096d376925414c8a5210fe5906e8365390ebf337b1e1058d53d",
+  "diffSha256": "4dc8e31e81f5d28c24c155b35916bb18c943529a9e26f9263fd9191144ebbd70",
+  "registeredOwnerCount": 16,
+  "canonicallyEnabledOwnerCount": 15,
+  "enabledComparison": {
+    "before": "before-author.json",
+    "after": "candidate-final.json",
+    "summary": "candidate-final-comparison.json",
+    "evaluations": 19240,
+    "hashComparisons": 57720,
+    "differences": 0,
+    "missingReasons": 0,
+    "fixtureFailures": 0
+  },
+  "observeComparison": {
+    "before": "observe-before.json",
+    "after": "observe-after.json",
+    "summary": "observe-after-comparison.json",
+    "evaluations": 7680,
+    "hashComparisons": 23040,
+    "differences": 0,
+    "candidates": 0,
+    "fixtureFailures": 0,
+    "nullReturns": "Expected observation-only registration/module returns retained; these are not enabled missing-reason claims."
+  },
+  "stateExclusions": [
+    "evaluation reporting records",
+    "LiquiditySweepDetector.state.noEntryReason",
+    "OpeningRangeBreakout.noEntryReason",
+    "reason properties only on direction:neutral objects; candidate reasons stay compared"
+  ],
+  "stateComparisonMethod": "Recursively serialize enumerable module instance fields, arrays, Map and Set contents; omit functions/undefined and represent cycles as shared references. Private fields are not directly enumerable; candidate output effects remain compared.",
+  "candidateComparison": "Complete registered and native candidate DTOs hashed without reason normalization, preserving direction, identity, scores, instructions, order/exit geometry, timestamps and metadata.",
+  "owners": {
+    "EMASMACrossover": {
+      "previousMissingRegisteredReasons": 181,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 2029,
+      "contrasts": [
+        {
+          "shape": "flat",
+          "index": 200,
+          "direction": "sell",
+          "confidence": 0.548360655737705
+        },
+        {
+          "shape": "rise",
+          "index": 19,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "battle",
+          "index": 19,
+          "direction": "sell",
+          "confidence": 0.8
+        },
+        {
+          "shape": "sweep-limit",
+          "index": 19,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "sms",
+          "index": 19,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "nowick",
+          "index": 19,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "tpo",
+          "index": 19,
+          "direction": "sell",
+          "confidence": 0.8
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 19,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "sweep-limit-mirror",
+          "index": 19,
+          "direction": "sell",
+          "confidence": 0.8
+        },
+        {
+          "shape": "nowick-mirror",
+          "index": 19,
+          "direction": "sell",
+          "confidence": 0.8
+        }
+      ]
+    },
+    "MADynamicSR": {
+      "previousMissingRegisteredReasons": 97,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 19,
+      "contrasts": [
+        {
+          "shape": "battle",
+          "index": 226,
+          "direction": "buy",
+          "confidence": 0.4024115454161099
+        },
+        {
+          "shape": "sweep-limit",
+          "index": 235,
+          "direction": "buy",
+          "confidence": 0.4289776941291419
+        },
+        {
+          "shape": "sms",
+          "index": 239,
+          "direction": "buy",
+          "confidence": 0.6205088081339325
+        },
+        {
+          "shape": "nowick",
+          "index": 227,
+          "direction": "buy",
+          "confidence": 0.7360217985426005
+        },
+        {
+          "shape": "tpo",
+          "index": 226,
+          "direction": "sell",
+          "confidence": 0.38217379682660985
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 224,
+          "direction": "sell",
+          "confidence": 0.5319209884993471
+        },
+        {
+          "shape": "sweep-limit-mirror",
+          "index": 235,
+          "direction": "sell",
+          "confidence": 0.4198364234356122
+        },
+        {
+          "shape": "nowick-mirror",
+          "index": 227,
+          "direction": "sell",
+          "confidence": 0.7336982068065411
+        }
+      ]
+    },
+    "LiquiditySweep": {
+      "previousMissingRegisteredReasons": 2208,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 2,
+      "contrasts": [
+        {
+          "shape": "sweep-limit",
+          "index": 236,
+          "direction": "buy",
+          "confidence": 0.8
+        },
+        {
+          "shape": "sweep-limit-mirror",
+          "index": 236,
+          "direction": "sell",
+          "confidence": 0.8
+        }
+      ]
+    },
+    "BreakRetest": {
+      "previousMissingRegisteredReasons": 2403,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 2,
+      "contrasts": [
+        {
+          "shape": "battle",
+          "index": 239,
+          "direction": "buy",
+          "confidence": 0.78
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 239,
+          "direction": "sell",
+          "confidence": 0.78
+        }
+      ]
+    },
+    "OGZTPO": {
+      "previousMissingRegisteredReasons": 2049,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 61,
+      "contrasts": [
+        {
+          "shape": "rise",
+          "index": 90,
+          "direction": "buy",
+          "confidence": 0.22525629708484818
+        },
+        {
+          "shape": "battle",
+          "index": 73,
+          "direction": "sell",
+          "confidence": 0.3305926464393746
+        },
+        {
+          "shape": "sweep-limit",
+          "index": 90,
+          "direction": "buy",
+          "confidence": 0.22525629708484818
+        },
+        {
+          "shape": "tpo",
+          "index": 59,
+          "direction": "buy",
+          "confidence": 0.6584848400501075
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 73,
+          "direction": "buy",
+          "confidence": 0.3305926464393911
+        },
+        {
+          "shape": "sweep-limit-mirror",
+          "index": 114,
+          "direction": "sell",
+          "confidence": 0.2704372881810525
+        }
+      ]
+    },
+    "OpeningRangeBreakout": {
+      "previousMissingRegisteredReasons": 2369,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 36,
+      "contrasts": [
+        {
+          "shape": "battle",
+          "index": 30,
+          "direction": "sell",
+          "confidence": 0.5
+        },
+        {
+          "shape": "nowick",
+          "index": 5,
+          "direction": "buy",
+          "confidence": 0.6
+        },
+        {
+          "shape": "tpo",
+          "index": 3,
+          "direction": "buy",
+          "confidence": 0.65
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 30,
+          "direction": "buy",
+          "confidence": 0.5
+        },
+        {
+          "shape": "nowick-mirror",
+          "index": 5,
+          "direction": "sell",
+          "confidence": 0.65
+        }
+      ]
+    },
+    "SmartMoneySweep": {
+      "previousMissingRegisteredReasons": 369,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 741,
+      "contrasts": [
+        {
+          "shape": "flat",
+          "index": 131,
+          "direction": "buy",
+          "confidence": 0.625
+        },
+        {
+          "shape": "rise",
+          "index": 131,
+          "direction": "sell",
+          "confidence": 0.625
+        },
+        {
+          "shape": "battle",
+          "index": 133,
+          "direction": "buy",
+          "confidence": 0.775
+        },
+        {
+          "shape": "sweep-limit",
+          "index": 131,
+          "direction": "sell",
+          "confidence": 0.625
+        },
+        {
+          "shape": "sms",
+          "index": 131,
+          "direction": "buy",
+          "confidence": 0.775
+        },
+        {
+          "shape": "nowick",
+          "index": 131,
+          "direction": "sell",
+          "confidence": 0.625
+        },
+        {
+          "shape": "tpo",
+          "index": 132,
+          "direction": "buy",
+          "confidence": 0.775
+        },
+        {
+          "shape": "battle-mirror",
+          "index": 133,
+          "direction": "sell",
+          "confidence": 0.775
+        },
+        {
+          "shape": "sweep-limit-mirror",
+          "index": 131,
+          "direction": "sell",
+          "confidence": 0.625
+        },
+        {
+          "shape": "nowick-mirror",
+          "index": 131,
+          "direction": "buy",
+          "confidence": 0.625
+        }
+      ]
+    },
+    "NoWickImbalance": {
+      "previousMissingRegisteredReasons": 2403,
+      "finalMissingRegisteredReasons": 0,
+      "finalCandidates": 2,
+      "contrasts": [
+        {
+          "shape": "nowick",
+          "index": 239,
+          "direction": "buy",
+          "confidence": 0.7
+        },
+        {
+          "shape": "nowick-mirror",
+          "index": 239,
+          "direction": "sell",
+          "confidence": 0.7
+        }
+      ]
+    }
+  },
+  "callerRequirements": [
+    "EMA/MASR/Liquidity/BreakRetest retain native neutral DTOs; registration must preserve existing owner reason.",
+    "ORB and SMS directionless evaluation records must return before consume/wrap candidate logic.",
+    "NoWick registration already returns the producer result directly.",
+    "TPO caller now passes producer evaluation before prior no-signal return; candidate-1 retained the earlier snapshot with TPO reasons dropped."
+  ],
+  "truthSelection": [
+    "SMS no-winner reason first identifies actual cash/entry-session predicates, then absence of either qualified sweep, then whether neither direction has a fresh qualified sweep, then missing directional score; a consumed direction does not mask a fresh opposite-direction candidate.",
+    "NoWick formation rejection names its actual trend or swing-extreme predicate; pending-level reasons are accumulated per level and successful candidate early return remains unchanged.",
+    "Liquidity reason state is refreshed when a reversal pattern is absent after disabled observation."
+  ],
+  "preservedAttempts": [
+    "candidate-1.* and candidate-1-comparison.json retain exact pre-TPO-consumer-update run: 57,720 unchanged behavior hashes but TPO explanation loss.",
+    "One NoWick apply_patch context mismatch made no production mutation; corrected context applied."
+  ],
+  "stderr": "Enabled runs each emitted identical 800 expected synthetic SMS profile-history-incomplete warnings plus isolation banner; observation runs each emitted identical 320 such warnings plus banner. No fixture exceptions.",
+  "limits": [
+    "Synthetic native candle inputs under scripts/test-isolated.py; no claim of ordinary live prevalence.",
+    "Real IndicatorEngine, MTF ingestion, captureDecisionInput, profile, regime, pattern detector, registrations and eight module methods executed.",
+    "Direct registration calls; selector, order executor, journal, PM2, provider, broker and browser path not executed by this assigned subtask.",
+    "Observed ordinary/mirrored long/short cases and disabled observations are not exhaustive branch coverage.",
+    "No thresholds/configuration or trading-rule changes; no provisional values introduced.",
+    "No staging, commits, push, runtime activation or source edits outside assigned eight. Parent owns integration, independent review and final delivery/runtime verification."
+  ],
+  "diffBase": "5144317f310c4d6c482b0d0b5ca2bd25c2ded0b4",
+  "diffCommand": [
+    "git",
+    "diff",
+    "HEAD",
+    "--",
+    "modules/EMASMACrossoverSignal.js",
+    "modules/MADynamicSR.js",
+    "modules/LiquiditySweepDetector.js",
+    "modules/BreakAndRetest.js",
+    "core/OgzTpoIntegration.js",
+    "modules/OpeningRangeBreakout.js",
+    "modules/SmartMoneySweep.js",
+    "modules/NoWickImbalance.js"
+  ],
+  "diffCaptureNote": "Parent staged the frozen source files for independent review. Initial unstaged-only git diff was empty; corrected read-only capture compares current source to HEAD and does not mutate the index."
+}

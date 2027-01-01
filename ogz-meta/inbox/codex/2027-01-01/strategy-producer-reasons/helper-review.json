@@ -1,0 +1,76 @@
+{
+  "reviewedAt": "2027-01-01T11:01:51.231105+00:00",
+  "reviewer": "stateless_reasons",
+  "scope": "Source-only follow-up on the four requested verification-helper corrections. No runtime dispatch, trading execution, production/test edits, independent-review inspection, or expanded custody audit.",
+  "result": "four_scoped_findings_resolved_in_source",
+  "runtimeHelpersExecuted": false,
+  "helperSha256": {
+    "capture-runtime.py": "2a63436e1889de487496769448509d6c2f8c102c8bd748d0706f446ce703b551",
+    "activate.py": "ba34652fe5afca0b880755ba3048a47ab8d5b358101b300575cca3eb9a8bc904",
+    "verify-runtime.py": "f5b01a2bfe63fd07fe690584a2b6b66ea0e41cc7908c9557f27a42d904b7ef4c",
+    "browser-reasons.cjs": "7f7c1f0a0ab7729d0ecf2007a61d82e8e38300a190da9135d556dc3687049195"
+  },
+  "checks": [
+    {
+      "finding": 1,
+      "result": "resolved_in_source",
+      "evidence": [
+        "fixtures/activate.py:9",
+        "fixtures/activate.py:43",
+        "fixtures/activate.py:45",
+        "fixtures/activate.py:46"
+      ],
+      "observation": "Activation attempt with dispatched_or_incomplete status is written before the PM2 restart call; an exception leaves the attempt in place, and the existing-receipt check prevents an automatic repeat."
+    },
+    {
+      "finding": 2,
+      "result": "resolved_in_source",
+      "evidence": [
+        "fixtures/verify-runtime.py:55",
+        "fixtures/verify-runtime.py:56",
+        "fixtures/verify-runtime.py:57",
+        "fixtures/verify-runtime.py:59",
+        "fixtures/verify-runtime.py:62"
+      ],
+      "observation": "The verifier requires the after-browser start and every observed/frame timestamp after activation completion, plus a nonempty intersection of before-missing and after-explained owner/scope keys."
+    },
+    {
+      "finding": 3,
+      "result": "resolved_in_source",
+      "evidence": [
+        "fixtures/browser-reasons.cjs:44",
+        "fixtures/browser-reasons.cjs:50",
+        "fixtures/browser-reasons.cjs:61",
+        "fixtures/browser-reasons.cjs:62",
+        "fixtures/verify-runtime.py:58",
+        "fixtures/verify-runtime.py:63"
+      ],
+      "observation": "Received owner, symbol, timeframe, broker, account hash, asset class and execution mode identify the repair join. Account ID is removed after hashing. Matching keys must be complete and paper mode. Existing actual-served DOM matching remains required."
+    },
+    {
+      "finding": 4,
+      "result": "resolved_in_source",
+      "evidence": [
+        "fixtures/capture-runtime.py:57",
+        "fixtures/capture-runtime.py:58",
+        "fixtures/activate.py:35",
+        "fixtures/activate.py:36",
+        "fixtures/activate.py:38",
+        "fixtures/verify-runtime.py:17"
+      ],
+      "observation": "Capture and verification require exactly four unique expected roles. Immediately before dispatch, activation requires a capture less than 120 seconds old and an exact current name/PID match to the captured process set."
+    }
+  ],
+  "existingBeforeReceipt": {
+    "path": "runtime/browser-before.json",
+    "sha256": "37ac5f5d6291110014f644bd55d76a1895d3861d39cd09337f85e871cee745af",
+    "completed": true,
+    "phase": "before",
+    "frameCount": 2,
+    "missingReasonRows": 20,
+    "allFramesCarryReceivedScopeAndTimestamps": true,
+    "rawAccountIdsAbsent": true
+  },
+  "retainedLimit": "Finding 5 remains the agreed bounded proof limit: selected position/contract/sizing fields and prior completed records, not broader mutable-exit, pending-order, or SessionRouter/pause/halt reconciliation. No expansion performed.",
+  "acceptanceLimit": "This receipt reviews helper source and the retained before-capture shape. It does not establish that activation or after-observation has occurred or passed."
+}

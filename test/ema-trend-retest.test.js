@@ -83,14 +83,14 @@ describe('EMATrendRetest', () => {
     expect(strategy().evaluate({
       priceHistory: buildFlatTouchCandles(),
       indicators: { atr: 1 },
-    })).toBeNull();
+    })).toEqual({ evaluation: { status: 'no_signal', reason: expect.any(String) } });
   });
 
   test('blocks retests without confirmation candle', () => {
     expect(strategy().evaluate({
       priceHistory: buildLongRetestCandles({ bearishConfirm: true }),
       indicators: { atr: 1 },
-    })).toBeNull();
+    })).toEqual({ evaluation: { status: 'no_signal', reason: expect.any(String) } });
   });
 
   test('fails loudly on invalid EMA period bank', () => {

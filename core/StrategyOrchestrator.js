@@ -1482,7 +1482,7 @@ class StrategyOrchestrator {
    * Register the built-in strategies that map to existing modules.
    * Each strategy has:
    *   - name: identifier (matches ExitContractManager DEFAULT_CONTRACTS keys)
-   *   - evaluate(ctx): returns { direction, confidence, reason } or null
+   *   - evaluate(ctx): returns an entry candidate or a directionless evaluation record
    */
   _registerBuiltinStrategies() {
     // Helper: check if strategy should be registered (respects strategies.soloFilter)
@@ -1500,7 +1500,9 @@ class StrategyOrchestrator {
         diagEMA.evaluated++;
         // Self-contained: compute signal from raw candle data
         const candles = ctx.priceHistory;
-        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesEMA')) return null;
+        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesEMA')) return { evaluation: {
+          status: 'no_signal', reason: `EMA crossover needs ${ConfigLoader.get('orchestrator.minCandlesEMA')} candles`,
+        } };
 
         const latestCandle = candles[candles.length - 1];
         const scopedEmaCrossover = this._getSymbolStrategyModule(
@@ -1576,7 +1578,9 @@ class StrategyOrchestrator {
         diagMASR.evaluated++;
         // Self-contained: compute signal from raw candle data
         const candles = ctx.priceHistory;
-        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesMASR')) return null;
+        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesMASR')) return { evaluation: {
+          status: 'no_signal', reason: `MA Dynamic S/R needs ${ConfigLoader.get('orchestrator.minCandlesMASR')} candles`,
+        } };
 
         const latestCandle = candles[candles.length - 1];
         const scopedMaDynamicSR = this._getSymbolStrategyModule(
@@ -1646,7 +1650,9 @@ class StrategyOrchestrator {
         const candles = ctx.priceHistory;
         if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSweep')) {
           if (this.strategyDiagnostics) console.log(`[DIAG] LiquiditySweep: NOT ENOUGH CANDLES (${candles?.length || 0} < ${ConfigLoader.get('orchestrator.minCandlesSweep')})`);
-          return null;
+          return { evaluation: {
+            status: 'no_signal', reason: `Liquidity sweep needs ${ConfigLoader.get('orchestrator.minCandlesSweep')} candles`,
+          } };
         }
 
         const latestCandle = candles[candles.length - 1];
@@ -1714,7 +1720,9 @@ class StrategyOrchestrator {
         name: 'BreakRetest',
         evaluate: (ctx) => {
           const candles = ctx.priceHistory;
-          if (!candles || candles.length === 0) return null;
+          if (!candles || candles.length === 0) return { evaluation: {
+            status: 'no_signal', reason: 'Break and retest has no entry candle to evaluate',
+          } };
           const latestCandle = candles[candles.length - 1];
           const scopedBreakAndRetest = this._getSymbolStrategyModule(
             'BreakRetest',
@@ -1773,7 +1781,9 @@ class StrategyOrchestrator {
         const patterns = (ctx.patterns || []).filter(pattern =>
           pattern.direction === 'buy' || pattern.direction === 'sell'
           || pattern.direction === 'bullish' || pattern.direction === 'bearish');
-        if (patterns.length === 0) return null;
+        if (patterns.length === 0) return { evaluation: {
+          status: 'no_signal', reason: 'No bullish or bearish candle pattern detected',
+        } };
 
         // Use the highest-confidence pattern
         const best = patterns.reduce((a, b) =>
@@ -1810,7 +1820,9 @@ class StrategyOrchestrator {
         }
 
         // Structural: no regime data at all → can't vote
-        if (!regime || !regime.currentRegime) return null;
+        if (!regime || !regime.currentRegime) return { evaluation: {
+          status: 'no_signal', reason: 'Directional regime measurement is unavailable',
+        } };
 
         const regimeConf = regime.confidence || 0;
         const regimeName = regime.currentRegime.toLowerCase();
@@ -1819,7 +1831,9 @@ class StrategyOrchestrator {
         const isBearRegime = regimeName === 'trending_down' || regimeName.includes('bear') || regimeName.includes('downtrend') || regimeName.includes('distribution');
 
         // Structural: no directional regime (ranging/volatile/unknown) → no directional vote
-        if (!isBullRegime && !isBearRegime) return null;
+        if (!isBullRegime && !isBearRegime) return { evaluation: {
+          status: 'no_signal', reason: `Regime ${regime.currentRegime} has no directional entry`,
+        } };
 
         // IndicatorEngine SuperTrend reaches this strategy as 'up' or 'down'.
         const isBullTrend = trend === 'up' || trend === 'bullish' || trend === 'uptrend';
@@ -1856,7 +1870,9 @@ class StrategyOrchestrator {
       evaluate: (ctx) => {
         // Self-contained: compute TPO signal from raw candle data
         const candles = ctx.priceHistory;
-        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesTPO')) return null;
+        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesTPO')) return { evaluation: {
+          status: 'no_signal', reason: `TPO needs ${ConfigLoader.get('orchestrator.minCandlesTPO')} candles`,
+        } };
 
         const latestCandle = candles[candles.length - 1];
         const scopedTpoIntegration = this._getSymbolStrategyModule(
@@ -1876,13 +1892,16 @@ class StrategyOrchestrator {
           t: tpoBarTimestamp,
         }, ctx.entriesEnabled);
 
+        if (tpo?.evaluation) return { evaluation: tpo.evaluation };
         if (!tpo || !tpo.signal) return null;
 
         const action = tpo.signal.action;
         const strength = tpo.signal.strength || 0;
 
         const direction = action === 'BUY' ? 'buy' : action === 'SELL' ? 'sell' : null;
-        if (!direction) return null;
+        if (!direction) return { evaluation: {
+          status: 'no_signal', reason: `TPO action ${action} is not a buy or sell entry`,
+        } };
 
         // DIAGNOSTIC: Log TPO signal computation
         if (this.strategyDiagnostics) {
@@ -1911,7 +1930,9 @@ class StrategyOrchestrator {
       evaluate: (ctx) => {
         // ORB needs the latest candle from priceHistory
         const candles = ctx.priceHistory;
-        if (!candles || candles.length === 0) return null;
+        if (!candles || candles.length === 0) return { evaluation: {
+          status: 'no_signal', reason: 'Opening range breakout has no entry candle to evaluate',
+        } };
 
         const latestCandle = candles[candles.length - 1];
         const orbSymbol = this._resolveStrategyStateSymbol(ctx, latestCandle);
@@ -1936,6 +1957,7 @@ class StrategyOrchestrator {
           console.log(`[DIAG] OpeningRangeBreakout: signal=${signal ? JSON.stringify({dir: signal.direction, conf: signal.confidence}) : 'null'} candle_time=${latestCandle?.time || 'unknown'}`);
         }
 
+        if (signal?.evaluation) return signal;
         if (!signal) return null;
 
         // Consume the signal so it doesn't fire again
@@ -1964,7 +1986,9 @@ class StrategyOrchestrator {
         const smartMoneyFib = ConfigLoader.get('internals.orchestrator.smartMoneyFib');
         diagSMS.evaluated++;
         const candles = ctx.priceHistory;
-        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep')) return null;
+        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep')) return { evaluation: {
+          status: 'no_signal', reason: `Smart Money Sweep needs ${ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep')} candles`,
+        } };
 
         const latestCandle = candles[candles.length - 1];
         const scopedSmartMoneySweep = this._getSymbolStrategyModule(
@@ -1985,6 +2009,7 @@ class StrategyOrchestrator {
           reason: readiness.reason, ctx, history: readiness,
         });
 
+        if (sig?.evaluation) return sig;
         if (sig) diagSMS.moduleNonNull++;
 
         if (this.strategyDiagnostics && sig) {

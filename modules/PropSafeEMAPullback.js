@@ -181,29 +181,39 @@ class PropSafeEMAPullback {
       this.configure(entryConfig, exitConfig);
     }
     const candles = ctx && ctx.priceHistory;
-    if (!Array.isArray(candles) || candles.length < this.minHistory) return null;
+    if (!Array.isArray(candles) || candles.length < this.minHistory) {
+      return { evaluation: { status: 'no_signal', reason: `EMA pullback warmup: ${Array.isArray(candles) ? candles.length : 0}/${this.minHistory} candles` } };
+    }
 
     const latest = candles[candles.length - 1];
     const price = c(latest);
-    if (!Number.isFinite(price) || price <= 0) return null;
+    if (!Number.isFinite(price) || price <= 0) {
+      return { evaluation: { status: 'no_signal', reason: `EMA pullback requires a positive finite close; received ${price}` } };
+    }
 
-    if (this.cfg.requireRth && !this._isRth(latest)) return null;
+    if (this.cfg.requireRth && !this._isRth(latest)) {
+      return { evaluation: { status: 'no_signal', reason: `EMA pullback requires candle time within ${this.cfg.rthStartET}-${this.cfg.rthEndET} ${this.cfg.sessionTimeZone}; received ${latest.t ?? latest.timestamp ?? latest.time}` } };
+    }
 
     const fast = IndicatorCalculator.calculateEMA(candles, this.cfg.fastEmaPeriod);
     const pullback = IndicatorCalculator.calculateEMA(candles, this.cfg.pullbackEmaPeriod);
     const trend = IndicatorCalculator.calculateEMA(candles, this.cfg.trendEmaPeriod);
     const atr = IndicatorCalculator.calculateATR(candles, this.cfg.atrPeriod);
 
-    if (![fast, pullback, trend, atr].every(value => Number.isFinite(value) && value > 0)) return null;
-
-    const longSignal = this._longSignal({ candles, latest, price, fast, pullback, trend, atr });
-    if (longSignal) return longSignal;
-
-    if (this.cfg.allowShorts) {
-      return this._shortSignal({ candles, latest, price, fast, pullback, trend, atr });
+    if (![fast, pullback, trend, atr].every(value => Number.isFinite(value) && value > 0)) {
+      return { evaluation: { status: 'no_signal', reason: `EMA pullback requires positive finite indicators: EMA${this.cfg.fastEmaPeriod}=${fast}, EMA${this.cfg.pullbackEmaPeriod}=${pullback}, EMA${this.cfg.trendEmaPeriod}=${trend}, ATR(${this.cfg.atrPeriod})=${atr}` } };
     }
 
-    return null;
+    const longSignal = this._longSignal({ candles, latest, price, fast, pullback, trend, atr });
+    if (longSignal.direction) return longSignal;
+
+    if (this.cfg.allowShorts) {
+      const shortSignal = this._shortSignal({ candles, latest, price, fast, pullback, trend, atr });
+      if (shortSignal.direction) return shortSignal;
+      return { evaluation: { status: 'no_signal', reason: `${longSignal.evaluation.reason}; ${shortSignal.evaluation.reason}` } };
+    }
+
+    return { evaluation: { status: 'no_signal', reason: `${longSignal.evaluation.reason}; short entries disabled` } };
   }
 
   _isRth(candle) {
@@ -265,18 +275,28 @@ class PropSafeEMAPullback {
   }
 
   _longSignal({ candles, latest, price, fast, pullback, trend, atr }) {
-    if (!(price > trend && fast > pullback)) return null;
-    if (!this._emaSlope('buy', candles, this.cfg.pullbackEmaPeriod)) return null;
-    if (!this._emaSlope('buy', candles, this.cfg.trendEmaPeriod)) return null;
+    if (!(price > trend && fast > pullback)) {
+      return { evaluation: { status: 'no_signal', reason: `Long EMA trend requirements unmet: close ${price} must exceed EMA${this.cfg.trendEmaPeriod} ${trend}, and EMA${this.cfg.fastEmaPeriod} ${fast} must exceed EMA${this.cfg.pullbackEmaPeriod} ${pullback}` } };
+    }
+    if (!this._emaSlope('buy', candles, this.cfg.pullbackEmaPeriod)) {
+      return { evaluation: { status: 'no_signal', reason: `Long requires rising EMA${this.cfg.pullbackEmaPeriod} over ${this.cfg.pullbackLookbackBars} bars; slope requirement unmet` } };
+    }
+    if (!this._emaSlope('buy', candles, this.cfg.trendEmaPeriod)) {
+      return { evaluation: { status: 'no_signal', reason: `Long requires rising EMA${this.cfg.trendEmaPeriod} over ${this.cfg.pullbackLookbackBars} bars; slope requirement unmet` } };
+    }
     const pullbackDistance = this._pullbackDistance(candles, pullback, atr);
     if (
       pullbackDistance === null ||
       pullbackDistance < this.cfg.pullbackMinAtr ||
       pullbackDistance > this.cfg.pullbackMaxAtr
     ) {
-      return null;
+      return { evaluation: { status: 'no_signal', reason: pullbackDistance === null
+        ? `Long pullback distance unavailable in last ${this.cfg.pullbackLookbackBars} candles`
+        : `Long pullback distance ${pullbackDistance} ATR outside [${this.cfg.pullbackMinAtr}, ${this.cfg.pullbackMaxAtr}]` } };
     }
-    if (!(price > pullback && c(latest) > o(latest))) return null;
+    if (!(price > pullback && c(latest) > o(latest))) {
+      return { evaluation: { status: 'no_signal', reason: `Long confirmation unmet: close ${price} must exceed EMA${this.cfg.pullbackEmaPeriod} ${pullback} and candle open ${o(latest)}` } };
+    }
     const crossBarsAgo = this._crossed('buy', candles);
 
     return this._signal('buy', {
@@ -289,18 +309,28 @@ class PropSafeEMAPullback {
   }
 
   _shortSignal({ candles, latest, price, fast, pullback, trend, atr }) {
-    if (!(price < trend && fast < pullback)) return null;
-    if (!this._emaSlope('sell', candles, this.cfg.pullbackEmaPeriod)) return null;
-    if (!this._emaSlope('sell', candles, this.cfg.trendEmaPeriod)) return null;
+    if (!(price < trend && fast < pullback)) {
+      return { evaluation: { status: 'no_signal', reason: `Short EMA trend requirements unmet: close ${price} must be below EMA${this.cfg.trendEmaPeriod} ${trend}, and EMA${this.cfg.fastEmaPeriod} ${fast} must be below EMA${this.cfg.pullbackEmaPeriod} ${pullback}` } };
+    }
+    if (!this._emaSlope('sell', candles, this.cfg.pullbackEmaPeriod)) {
+      return { evaluation: { status: 'no_signal', reason: `Short requires falling EMA${this.cfg.pullbackEmaPeriod} over ${this.cfg.pullbackLookbackBars} bars; slope requirement unmet` } };
+    }
+    if (!this._emaSlope('sell', candles, this.cfg.trendEmaPeriod)) {
+      return { evaluation: { status: 'no_signal', reason: `Short requires falling EMA${this.cfg.trendEmaPeriod} over ${this.cfg.pullbackLookbackBars} bars; slope requirement unmet` } };
+    }
     const pullbackDistance = this._pullbackDistance(candles, pullback, atr);
     if (
       pullbackDistance === null ||
       pullbackDistance < this.cfg.pullbackMinAtr ||
       pullbackDistance > this.cfg.pullbackMaxAtr
     ) {
-      return null;
+      return { evaluation: { status: 'no_signal', reason: pullbackDistance === null
+        ? `Short pullback distance unavailable in last ${this.cfg.pullbackLookbackBars} candles`
+        : `Short pullback distance ${pullbackDistance} ATR outside [${this.cfg.pullbackMinAtr}, ${this.cfg.pullbackMaxAtr}]` } };
     }
-    if (!(price < pullback && c(latest) < o(latest))) return null;
+    if (!(price < pullback && c(latest) < o(latest))) {
+      return { evaluation: { status: 'no_signal', reason: `Short confirmation unmet: close ${price} must be below EMA${this.cfg.pullbackEmaPeriod} ${pullback} and candle open ${o(latest)}` } };
+    }
     const crossBarsAgo = this._crossed('sell', candles);
 
     return this._signal('sell', {
