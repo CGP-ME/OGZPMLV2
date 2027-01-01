@@ -1,0 +1,30 @@
+{
+  "archive": "ma-evidence.tar.gz",
+  "sha256": "1922ebfcbfe1f5ce1414267569202863aaf1b999919aaafd1f68680b7d0d8fb2",
+  "bytes": 317940,
+  "memberSha256": {
+    "strategies/fixtures/baseline-sources.json": "c08f32ecadf16c58767b5eb66ca0c41eba4daaf9515d4ae276d87065a795359b",
+    "strategies/repair/MADynamicSR-final-HANDOFF.md": "985dcca6f1d14ed2fd3fc2e11dba1c55973b83024520fcdd7e13fb301088f44d",
+    "strategies/repair/MADynamicSR-final-frozen.json": "4c42f47c136444078237ba7d631c56f6051b4bb262caf57e378aaec6c4e61b1e",
+    "strategies/repair/MADynamicSR-final.diff": "a0363eff0fdb7297d14bb650bbe28c4fcc1238cf575c1ff263785e69ff6ea9cd",
+    "strategies/repair/MADynamicSR-frozen.json": "efe4a7d7e691cf489e650049a7cfaaa83966ae8a7233484dce0bdf70ba00e46c",
+    "strategies/repair/MADynamicSR.diff": "9b5d3c795278e6cf121eb26463ea8bd6f39a13dbd022faa5978cf9c55b1d4783",
+    "strategies/repair/direct-reference.json": "736b30aab16a83066646a89b258d13ffadf3f11f31f75a3ec395176bb0a8f60a",
+    "strategies/repair/fixtures/cases.json": "8af21b6db6a9e2e5fa7abcb6f67a714f3e1e824b58adfb028974f2a8e1d39e79",
+    "strategies/repair/fixtures/interior-before-sources.json": "6c63cfd071b1fa4bd77f4749316de266be8f9b771a2b0aee0f3bb2de80e27890",
+    "strategies/repair/fixtures/ma-direct-frozen-probe.cjs": "a1a159f596bac01337c3a1c9cdb97356ee658e94820952f9f922fd299455ed2c",
+    "strategies/repair/fixtures/ma-interior-final-probe.cjs": "58ca8797725e1ba9e1b3a6a830cf7fd1607fb0861df37b05647b299da7ef6c2f",
+    "strategies/repair/fixtures/ma-ordinary-frozen-probe.cjs": "37456b7c1b6541262bd34187344a0455357306b5e7331d5f14b302abb04d376e",
+    "strategies/repair/interior-before-paper.json": "9a4ead98f1a0ccf05bce4e79e90737ecab4c614dbf53012dea5f27097a6b304c",
+    "strategies/repair/ma-current-paper.json": "263039350f8e1126d3d781008b733e4d93917c5217559ad500ae309c43533193",
+    "strategies/repair/ma-current-paper.log": "484ed92f306995cae2d676763552bac5466e7ac3f21ba3ace416e8bf54d44e6c",
+    "strategies/repair/ma-direct-current.json": "e4007c172ee2f3cd2ef4ff6567bc994e57aa0d5973939aeaaeb6c89f43be5deb",
+    "strategies/repair/ma-direct-current.log": "4818d2c4e6367c292951b90d51d4cdab0a13e8ace54818a5bc6341d5440b4e8f",
+    "strategies/repair/ma-interior-final-current.json": "eccdffea4d3032540a233fc6d340fc268fcfeee96c1910d7363a48ec85806998",
+    "strategies/repair/ma-interior-final-current.log": "7aece0d43b0876396787e3a0248ccf307f15601aedff5b5fe4513eed94e3f19c",
+    "strategies/repair/ma-interior-final-reference.json": "300b46070f97a7f32b36b63e1578e425e3c2418669a13d1c0fd9a5431c9dfc61",
+    "strategies/repair/ma-interior-final-reference.log": "45c0eaf506a8a848eb875e868e90a3a9898a383bdb6e77f3761e8314abfcd277",
+    "strategies/repair/reference-paper.json": "b076f4a2cb29efd5a891b593644350273f9a7d3b2cbe7961721967b160fa3fef"
+  },
+  "qualification": "Author synthetic native evidence; exact final unique fixtures and prior failure; no private runtime data."
+}

@@ -1,0 +1,47 @@
+{
+  "archive": "evidence.tar.gz",
+  "bytes": 1131026,
+  "sha256": "1a1ca5253d3372ac6282a5c4127d302ff365785dbe5661c6b925926b21e03ba9",
+  "memberSha256": {
+    "review-ma/lifecycle-candidate2.stdout": "ce38a1b46eb2951f73edc30398b0e3a7fb68ff700ecaed170ce3cec4cb5285e4",
+    "review-ma/candidate1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-ma/lifecycle-candidate2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-ma/lifecycle-candidate1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-ma/candidate1.stdout": "6232a7e9d13e00dbb00eb81ba0dcd7a9eedb6be234547f7491c403b6552c177c",
+    "review-ma/lifecycle-candidate2.json": "2f9ced6f5215c1694f6bf0c2e03728ba5aeca21e3fe90645ee47c5173a1a5cbc",
+    "review-ma/base1.stdout": "bf73b12aa84200275ebb22ca095ce03bf662ead21604306f38e972481b454b44",
+    "review-ma/SOURCE.json": "02ee20c1ef4c310b73ddd6ac21202b83712fb5248bb137110f54aa66f8525636",
+    "review-ma/REVIEW.md": "d27cafbf813c5c4ed3feb8b91f1593f9d8dd49ca45df1a2552d8c9d685d9da0f",
+    "review-ma/lifecycle-base2.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-ma/base1.json": "e45727882a1c8293fe1766c91da1631b3653bdce40fe1a105db2406462e68de0",
+    "review-ma/base1.stderr": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "review-ma/candidate1.json": "8ec459e74708d14df1475d51fa6868c1dfb1b2e8cc3c2553511c8e4d0b97b4ff",
+    "review-ma/lifecycle-base2.stdout": "e33cc2156fb5d6569016e8a61ea4f6ec471bd495be3d0e85d599f58f9fb50916",
+    "review-ma/lifecycle-candidate1.stdout": "0b45901a6b8ca0da60593c6afd323d835f65cf2372f3347ae42879ccb916b774",
+    "review-ma/lifecycle-base2.json": "0485c9317c102a7126ee0d474b4f84f98c86ba2d194b57fc454f0d796903a447",
+    "review-ma/lifecycle-candidate1.json": "1d0c90729d3012606b9e2af0807f83e744fe6892c2441478aecf1fafce5502aa",
+    "review-ma/fixtures/lifecycle-review-attempt1.cjs": "c2c156dcc2bfa674e80f2e3376c73ab2490f17901d4a7f717d45926b51d05923",
+    "review-ma/fixtures/owner-review.cjs": "f0a152d71218a4ffcea5839d3fe1f95d7c338cff174df25042cba2ca68e175f4",
+    "review-ma/fixtures/source-pin.json": "5dcd180e5b414e80aa4c2efbb4339b733dd63e8046cd94238f3d297a11713376",
+    "review-ma/fixtures/review-library.cjs": "f21b18a105b85a209487ef73d501d6f967114e1189cb7489ee722741c816e113",
+    "review-ma/fixtures/lifecycle-review.cjs": "a305efe4fcdca17aba1d71142ec63cb079aeb03536991196e5651b54a7d47b4d"
+  },
+  "parentVerifiedLoadedSources": [
+    [
+      "candidate1",
+      155
+    ],
+    [
+      "base1",
+      155
+    ],
+    [
+      "lifecycle-candidate2",
+      155
+    ],
+    [
+      "lifecycle-base2",
+      155
+    ]
+  ]
+}

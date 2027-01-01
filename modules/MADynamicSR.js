@@ -25,7 +25,7 @@
 
 const ConfigLoader = require('../foundation/ConfigLoader');
 
-const { c, o, h, l } = require('../core/CandleHelper');
+const { c, o, h, l, t } = require('../core/CandleHelper');
 
 const REQUIRED_NUMBER_KEYS = [
   'entryMaPeriod',
@@ -212,6 +212,11 @@ class MADynamicSR {
     this.patternDetectedBar = 0;
     this.lastSignal = null;
     this.barCount = 0;
+    this.historyObservedThrough = null;
+    this.historyCandles = new Map();
+    this.historyGaps = new Map();
+    this.historySeed = null;
+    this.lastPullbackSelectionTime = null;
 
     // Structure-based cooldown: one trade per pullback
     this.inPullbackTaken = false;
@@ -270,11 +275,11 @@ class MADynamicSR {
    * Main update - call on each candle
    * REWRITTEN 2026-03-09: Corrected Trader DNA implementation
    */
-  update(candle, priceHistory) { return this._update(candle, priceHistory, true); }
+  update(candle, priceHistory, observationStartBars = 1) { return this._update(candle, priceHistory, true, observationStartBars); }
 
-  observe(candle, priceHistory) { return this._update(candle, priceHistory, false); }
+  observe(candle, priceHistory, observationStartBars = 1) { return this._update(candle, priceHistory, false, observationStartBars); }
 
-  _update(candle, priceHistory, emitEntries) {
+  _update(candle, priceHistory, emitEntries, observationStartBars, observeHistory = true) {
     const currentConfig = this.configProvider();
     const baseConfidence = Number(currentConfig.baseConfidence);
     const touchQualityWeight = Number(currentConfig.touchQualityWeight);
@@ -293,6 +298,74 @@ class MADynamicSR {
     const structuralConfig = currentConfig.structural;
     const conditionFlags = currentConfig.conditionFlags;
     const approachRules = currentConfig.approachRules;
+    const candleTime = t(candle);
+    if (observeHistory && priceHistory?.length) {
+      if (this.historyObservedThrough === null) {
+        this.historySeed = {
+          beforeTime: null,
+          nextTime: t(priceHistory[Math.min(observationStartBars - 1, priceHistory.length - 1)]),
+          historyStart: t(priceHistory[0]), historyLength: priceHistory.length,
+          state: this._historyObservationState(),
+        };
+      }
+      const restored = priceHistory.find(prior => t(prior) < this.historyObservedThrough
+        && !this.historyCandles.has(t(prior)));
+      for (const prior of priceHistory) this.historyCandles.set(t(prior), prior);
+      let observationHistory = priceHistory;
+      let historyLimit = priceHistory.length;
+      let restoring = false;
+      const emitted = this.diag.signalsEmitted;
+      if (restored) {
+        const checkpoint = [this.historySeed, ...this.historyGaps.values()]
+          .filter(point => point && (point.beforeTime === null || point.beforeTime < t(restored)))
+          .sort((left, right) => (right.beforeTime ?? -Infinity) - (left.beforeTime ?? -Infinity))[0];
+        if (checkpoint) {
+          // Restore only observations after the native gap. Older S/R and the
+          // genuine pullback selection remain owned by this same instance.
+          this._restoreHistoryObservationState(checkpoint.state);
+          historyLimit = Math.max(historyLimit, checkpoint.historyLength);
+          observationHistory = [...this.historyCandles.values()]
+            .filter(prior => t(prior) >= Math.min(checkpoint.historyStart, t(priceHistory[0])) && t(prior) <= candleTime)
+            .sort((left, right) => t(left) - t(right));
+          for (const [time] of this.historyGaps) {
+            if (checkpoint.beforeTime === null || time > checkpoint.beforeTime) this.historyGaps.delete(time);
+          }
+          restoring = true;
+        }
+      }
+      // Registered entry evaluation and direct indicator observation keep their
+      // existing first-observation boundaries. Historical calls cannot enter.
+      for (let index = observationStartBars - 1; index < observationHistory.length - 1; index++) {
+        const prior = observationHistory[index];
+        const priorTime = t(prior);
+        if (priorTime < candleTime && (this.historyObservedThrough === null || priorTime > this.historyObservedThrough)) {
+          this._update(prior, observationHistory.slice(Math.max(0, index + 1 - historyLimit), index + 1), false, observationStartBars, false);
+          if (restoring && priorTime === this.lastPullbackSelectionTime) this.inPullbackTaken = true;
+        }
+      }
+      if (restoring) this.diag.signalsEmitted = emitted;
+      const firstTime = t(priceHistory[0]);
+      if (this.historySeed && this.historySeed.nextTime < firstTime) this.historySeed = null;
+      for (const [time] of this.historyGaps) {
+        if (time < firstTime) this.historyGaps.delete(time);
+      }
+      const retainedStart = Math.min(firstTime,
+        ...[this.historySeed, ...this.historyGaps.values()].filter(Boolean).map(point => point.historyStart));
+      for (const time of this.historyCandles.keys()) {
+        if (time < retainedStart) this.historyCandles.delete(time);
+      }
+    }
+    const previous = priceHistory?.[priceHistory.length - 2];
+    if (previous && previous.etime < candleTime && !this.historyGaps.has(candleTime)) {
+      // One bounded observation checkpoint per gap in the supplied native
+      // window, not a snapshot on every candle or a historical order ledger.
+      this.historyGaps.set(candleTime, {
+        beforeTime: this.historyObservedThrough, nextTime: candleTime,
+        historyStart: t(priceHistory[0]), historyLength: priceHistory.length,
+        state: this._historyObservationState(),
+      });
+    }
+    if (priceHistory?.length && (this.historyObservedThrough === null || candleTime > this.historyObservedThrough)) this.historyObservedThrough = candleTime;
     this.barCount++;
 
     // Detect swings early (only needs swingLookback * 2 + 1 = 7 candles)
@@ -408,6 +481,7 @@ class MADynamicSR {
       if (!emitEntries) return this._emptySignal(conditionFlags, 'MA entries disabled; level state observed');
       this.diag.signalsEmitted++;
       this.inPullbackTaken = true;
+      this.lastPullbackSelectionTime = candleTime;
     }
 
     if (!emitEntries) return this._emptySignal(conditionFlags, 'MA entries disabled; level state observed');
@@ -436,6 +510,28 @@ class MADynamicSR {
 
     this.lastSignal = signal;
     return signal;
+  }
+
+  _historyObservationState() {
+    return {
+      swings: this.swings.map(swing => ({ ...swing })),
+      srLevels: this.srLevels.map(level => ({ ...level })),
+      barCount: this.barCount, historyObservedThrough: this.historyObservedThrough,
+      inPullbackTaken: this.inPullbackTaken,
+      wasExtended: this._wasExtended, firstTouch: this._firstTouchAfterExtension,
+      diag: { ...this.diag },
+    };
+  }
+
+  _restoreHistoryObservationState(state) {
+    this.swings = state.swings.map(swing => ({ ...swing }));
+    this.srLevels = state.srLevels.map(level => ({ ...level }));
+    this.barCount = state.barCount;
+    this.historyObservedThrough = state.historyObservedThrough;
+    this.inPullbackTaken = state.inPullbackTaken;
+    this._wasExtended = state.wasExtended;
+    this._firstTouchAfterExtension = state.firstTouch;
+    this.diag = { ...state.diag };
   }
 
   /**
@@ -1165,6 +1261,10 @@ class MADynamicSR {
     this.swings = [];
     this.srLevels = [];
     this.lastSignal = null;
+    this.historyCandles.clear();
+    this.historyGaps.clear();
+    this.historySeed = null;
+    this.lastPullbackSelectionTime = null;
   }
 }
 

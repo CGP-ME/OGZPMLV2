@@ -1594,10 +1594,10 @@ class StrategyOrchestrator {
           )
         );
         if (ctx.entriesEnabled === false) {
-          scopedMaDynamicSR.observe(latestCandle, candles);
+          scopedMaDynamicSR.observe(latestCandle, candles, ConfigLoader.get('orchestrator.minCandlesMASR'));
           return null;
         }
-        const sig = scopedMaDynamicSR.update(latestCandle, candles);
+        const sig = scopedMaDynamicSR.update(latestCandle, candles, ConfigLoader.get('orchestrator.minCandlesMASR'));
         if (sig && sig.direction) diagMASR.moduleNonNull++;
 
         // DIAGNOSTIC: Log signal computation

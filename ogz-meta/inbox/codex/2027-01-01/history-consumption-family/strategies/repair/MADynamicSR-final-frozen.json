@@ -1,0 +1,593 @@
+{
+  "date": "2027-01-01T13:46:04.303825+00:00",
+  "owner": "modules/MADynamicSR.js",
+  "sha256": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+  "sourceHead": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "status": "frozen for independent review; author evidence is not independent approval",
+  "commands": [
+    "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ma-interior-final-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/interior-before-sources.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ma-interior-final-probe.cjs reference paper MADynamicSR > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ma-interior-final-reference.log 2>&1",
+    "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ma-interior-final-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/interior-before-sources.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/ma-interior-final-probe.cjs current paper MADynamicSR > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ma-interior-final-current.log 2>&1",
+    "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/repair-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/repair-probe.cjs current paper MADynamicSR > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ma-current-paper.log 2>&1",
+    "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/direct-caller-probe.cjs --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/cases.json --fixture ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/fixtures/baseline-sources.json -- node ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/fixtures/direct-caller-probe.cjs current paper MADynamicSR > ogz-meta/inbox/codex/2027-01-01/history-consumption-family/strategies/repair/ma-direct-current.log 2>&1"
+  ],
+  "sourceClosures": {
+    "ma-interior-final-current.json": {
+      "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+      "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+      "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+      "modules/EMASMACrossoverSignal.js": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+    },
+    "ma-current-paper.json": {
+      "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+      "modules/BreakAndRetest.js": "170422775c742b39d5880134cf9ab8d6657a7d2f345944b020f0091c81e22b77",
+      "modules/NoWickImbalance.js": "d68f1a21b4fcdf60adc1e0b10c6e54665b6475ceb7f8e50d54d4c2df8af58da0",
+      "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+      "modules/EMASMACrossoverSignal.js": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+    },
+    "ma-direct-current.json": {
+      "core/CandleProcessor.js": "853cf4fee9d310653012efcc3218b68390448b517c014adc4851f370a0ef052c",
+      "core/SymbolTradingContext.js": "011bc1cbf60a63b609ef526349b4b25e2a3c5384fca1f258109a0ccb217279a2",
+      "core/StrategyOrchestrator.js": "447f46398acac61c63ef9dc70a325ca103e807884ff8a87ad16259ed49931454",
+      "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+      "modules/EMASMACrossoverSignal.js": "f035e99c34e1cdb9efd87e7c4a0796c69decaddc2c5831c6ca1ef8e7dc6cbfce"
+    }
+  },
+  "exactStageComparisons": 48,
+  "comparisons": [
+    {
+      "receipt": "ma-interior-final-current.json",
+      "reference": "ma-interior-final-reference.json",
+      "contract": "registered restoration",
+      "id": "ordinary_flat",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [
+        {
+          "historyCandles": 50,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 50,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        {
+          "historyCandles": 53,
+          "gaps": 1,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 53,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      ],
+      "custody": {
+        "restoredCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "repeat": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "revisedCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "incremental": {
+          "historyCandles": 252,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 252,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      }
+    },
+    {
+      "receipt": "ma-interior-final-current.json",
+      "reference": "ma-interior-final-reference.json",
+      "contract": "registered restoration",
+      "id": "historical_swings_current_ma_touch",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [
+        {
+          "historyCandles": 50,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 50,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        {
+          "historyCandles": 52,
+          "gaps": 1,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 52,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      ],
+      "custody": {
+        "restoredCurrent": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "repeat": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "revisedCurrent": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "incremental": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      }
+    },
+    {
+      "receipt": "ma-interior-final-current.json",
+      "reference": "ma-interior-final-reference.json",
+      "contract": "registered restoration",
+      "id": "mirrored_historical_swings_current_ma_touch",
+      "kind": "restored",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [
+        {
+          "historyCandles": 50,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 50,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        {
+          "historyCandles": 52,
+          "gaps": 1,
+          "seed": true,
+          "lastSelection": null,
+          "provided": 52,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      ],
+      "custody": {
+        "restoredCurrent": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "repeat": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "revisedCurrent": {
+          "historyCandles": 250,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 250,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "incremental": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      }
+    },
+    {
+      "receipt": "ma-interior-final-current.json",
+      "reference": "ma-interior-final-reference.json",
+      "contract": "registered restoration",
+      "id": "historical_swings_current_ma_touch",
+      "kind": "consumed",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental",
+        "outsideTouch",
+        "returnedTouch"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": true,
+      "priorCustody": [
+        {
+          "historyCandles": 249,
+          "gaps": 1,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 249,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      ],
+      "custody": {
+        "restoredCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "repeat": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "revisedCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "incremental": {
+          "historyCandles": 252,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798470000000,
+          "provided": 252,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "outsideTouch": {
+          "historyCandles": 253,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798470000000,
+          "provided": 253,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "returnedTouch": {
+          "historyCandles": 254,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798471800000,
+          "provided": 254,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      }
+    },
+    {
+      "receipt": "ma-interior-final-current.json",
+      "reference": "ma-interior-final-reference.json",
+      "contract": "registered restoration",
+      "id": "mirrored_historical_swings_current_ma_touch",
+      "kind": "consumed",
+      "stages": [
+        "restoredCurrent",
+        "repeat",
+        "revisedCurrent",
+        "incremental",
+        "outsideTouch",
+        "returnedTouch"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": true,
+      "priorCustody": [
+        {
+          "historyCandles": 249,
+          "gaps": 1,
+          "seed": true,
+          "lastSelection": 1798468200000,
+          "provided": 249,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      ],
+      "custody": {
+        "restoredCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "repeat": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "revisedCurrent": {
+          "historyCandles": 251,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798469100000,
+          "provided": 251,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "incremental": {
+          "historyCandles": 252,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798470000000,
+          "provided": 252,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "outsideTouch": {
+          "historyCandles": 253,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798470000000,
+          "provided": 253,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        },
+        "returnedTouch": {
+          "historyCandles": 254,
+          "gaps": 0,
+          "seed": true,
+          "lastSelection": 1798471800000,
+          "provided": 254,
+          "checkpointMaxSwings": 0,
+          "checkpointMaxLevels": 0
+        }
+      }
+    },
+    {
+      "receipt": "ma-current-paper.json",
+      "reference": "reference-paper.json",
+      "contract": "registered startup",
+      "id": "ordinary_flat",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    },
+    {
+      "receipt": "ma-current-paper.json",
+      "reference": "reference-paper.json",
+      "contract": "registered startup",
+      "id": "historical_swings_current_ma_touch",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    },
+    {
+      "receipt": "ma-current-paper.json",
+      "reference": "reference-paper.json",
+      "contract": "registered startup",
+      "id": "mirrored_historical_swings_current_ma_touch",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    },
+    {
+      "receipt": "ma-direct-current.json",
+      "reference": "direct-reference.json",
+      "contract": "direct two-argument latest-current",
+      "id": "ordinary_flat",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    },
+    {
+      "receipt": "ma-direct-current.json",
+      "reference": "direct-reference.json",
+      "contract": "direct two-argument latest-current",
+      "id": "historical_swings_current_ma_touch",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    },
+    {
+      "receipt": "ma-direct-current.json",
+      "reference": "direct-reference.json",
+      "contract": "direct two-argument latest-current",
+      "id": "mirrored_historical_swings_current_ma_touch",
+      "kind": "ordinary",
+      "stages": [
+        "current",
+        "repeat",
+        "revisedCurrent",
+        "incremental"
+      ],
+      "exactOutputAndSemanticState": true,
+      "priorCandidates": 0,
+      "genuinePriorCandidate": false,
+      "priorCustody": [],
+      "custody": null
+    }
+  ],
+  "fixtureCustody": {
+    "ma-interior-final-probe.cjs": "Unique final fixture freshly executed in reference and current modes, asserts exact current owner before imports.",
+    "ma-ordinary-frozen-probe.cjs": "Byte-identical copy of repair-probe.cjs as executed for ma-current-paper.json; preserved without claiming new execution.",
+    "ma-direct-frozen-probe.cjs": "Byte-identical copy of direct-caller-probe.cjs as executed for ma-direct-current.json; preserved without claiming new execution."
+  },
+  "memoryBounds": {
+    "existingState": "At most configured 50 swings and 20 S/R levels; scalar extension, pullback and observation counters.",
+    "checkpoints": "One initial seed; one bounded checkpoint per detected native gap while its right-hand candle remains in supplied history. No snapshot on ordinary contiguous candles. Each checkpoint copies only the existing bounded swings/SR and scalar state/diag.",
+    "nativeReferences": "One reference per native timestamp from earliest still-needed checkpoint history prefix to current supplied window. Pruned when seed/gap checkpoints leave that window. For fixed-capacity advancing native windows this spans at most current plus one earlier window; fixtures assert <=2*provided. No per-call event ledger or deep-copied candles.",
+    "selection": "One timestamp for latest genuine existing producer selection. Replay restores that latch after its observation; original non-touch reset remains authoritative.",
+    "executedCustody": "Existing delayed cases reach one gap checkpoint, then zero after restoration; all bounds are asserted. Config values unchanged."
+  },
+  "sourceEvidence": {
+    "observationAndRecovery": "modules/MADynamicSR.js:301-368",
+    "originalNonTouchReset": "modules/MADynamicSR.js:410-412",
+    "actualSelection": "modules/MADynamicSR.js:481-484",
+    "boundedCheckpointState": "modules/MADynamicSR.js:515-534",
+    "existingSwingsAndLevelBounds": "modules/MADynamicSR.js:602-604,649-652",
+    "unchangedCooldownMultiplier": "modules/MADynamicSR.js:916-923",
+    "registeredArguments": "core/StrategyOrchestrator.js:1596-1600",
+    "directArguments": "core/CandleProcessor.js:539-545",
+    "directOlderBackfillCaller": "core/CandleProcessor.js:622-644,1007-1031"
+  },
+  "behaviorNotes": [
+    "Original missing-interior current confidence differs: reference buy 0.48579212255775445 / sell 0.48677234437522815 versus initial cursor-only buy 0.5768781455373333 / sell 0.5780421589455833. Corrected current output and later tested stages exactly match original complete-history observations.",
+    "Consumed means a genuine producer selection occurred. Existing pullbackCooldown is a confidence multiplier, not a universal signal prohibition. Later repeated/revised signals that the original producer emits remain emitted with the same confidence and state.",
+    "Both consumed cases leave touch zone (existing latch resets false), then return to a current touch (existing latch selects true, cooldown fired false); registered buy/sell 0.42336 matches reference."
+  ],
+  "limits": [
+    "Isolated synthetic production-method execution, not runtime or broker incident/activation proof. Full native admission is established separately in family review receipts.",
+    "Direct two-argument proof covers latest-current startup, repeat, revised current and incremental calls. CandleProcessor also calls direct owners for individual older REST insertions; that full callback sequence has not been executed here. Registered strategy closure always evaluates latest supplied candle.",
+    "Old-reference semantic-state comparison excludes new history custody fields; bounds are checked separately. Cumulative diagnostic counters are not asserted equal across different actual history/entry schedules; actual signalsEmitted is preserved during restoration.",
+    "Configuration and policy unchanged; source repair remains subject to separate independent review and delivery."
+  ],
+  "evidenceHashes": {
+    "ma-interior-final-current.json": "eccdffea4d3032540a233fc6d340fc268fcfeee96c1910d7363a48ec85806998",
+    "ma-interior-final-reference.json": "300b46070f97a7f32b36b63e1578e425e3c2418669a13d1c0fd9a5431c9dfc61",
+    "ma-interior-final-current.log": "7aece0d43b0876396787e3a0248ccf307f15601aedff5b5fe4513eed94e3f19c",
+    "ma-interior-final-reference.log": "45c0eaf506a8a848eb875e868e90a3a9898a383bdb6e77f3761e8314abfcd277",
+    "ma-current-paper.json": "263039350f8e1126d3d781008b733e4d93917c5217559ad500ae309c43533193",
+    "ma-current-paper.log": "484ed92f306995cae2d676763552bac5466e7ac3f21ba3ace416e8bf54d44e6c",
+    "ma-direct-current.json": "e4007c172ee2f3cd2ef4ff6567bc994e57aa0d5973939aeaaeb6c89f43be5deb",
+    "ma-direct-current.log": "4818d2c4e6367c292951b90d51d4cdab0a13e8ace54818a5bc6341d5440b4e8f",
+    "reference-paper.json": "b076f4a2cb29efd5a891b593644350273f9a7d3b2cbe7961721967b160fa3fef",
+    "direct-reference.json": "736b30aab16a83066646a89b258d13ffadf3f11f31f75a3ec395176bb0a8f60a",
+    "interior-before-paper.json": "9a4ead98f1a0ccf05bce4e79e90737ecab4c614dbf53012dea5f27097a6b304c",
+    "fixtures/ma-interior-final-probe.cjs": "58ca8797725e1ba9e1b3a6a830cf7fd1607fb0861df37b05647b299da7ef6c2f",
+    "fixtures/ma-ordinary-frozen-probe.cjs": "37456b7c1b6541262bd34187344a0455357306b5e7331d5f14b302abb04d376e",
+    "fixtures/ma-direct-frozen-probe.cjs": "a1a159f596bac01337c3a1c9cdb97356ee658e94820952f9f922fd299455ed2c",
+    "fixtures/cases.json": "8af21b6db6a9e2e5fa7abcb6f67a714f3e1e824b58adfb028974f2a8e1d39e79",
+    "fixtures/interior-before-sources.json": "6c63cfd071b1fa4bd77f4749316de266be8f9b771a2b0aee0f3bb2de80e27890",
+    "MADynamicSR-final.diff": "a0363eff0fdb7297d14bb650bbe28c4fcc1238cf575c1ff263785e69ff6ea9cd"
+  },
+  "baselineSourceSha256": "c08f32ecadf16c58767b5eb66ca0c41eba4daaf9515d4ae276d87065a795359b",
+  "diffCheck": "git diff --check -- modules/MADynamicSR.js returned 0"
+}

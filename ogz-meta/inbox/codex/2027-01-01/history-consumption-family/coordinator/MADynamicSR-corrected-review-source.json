@@ -1,0 +1,9 @@
+{
+  "base": "cb2ecffe1091479c5150a609bec41c9939731785",
+  "tree": "d7a4b4e1c371937f5cd9c6febc2d424c5403dade",
+  "owner": "MADynamicSR",
+  "files": {
+    "modules/MADynamicSR.js": "c2acc6ccff263e4986cf408f3dd09e025d889a8a21df1d9b04286dcbfa946cc6",
+    "core/StrategyOrchestrator.js": "26296d09a88cd6616dc3c6260851793b8593eb7ce8f9058c7b4d7aa2cf2db13f"
+  }
+}
