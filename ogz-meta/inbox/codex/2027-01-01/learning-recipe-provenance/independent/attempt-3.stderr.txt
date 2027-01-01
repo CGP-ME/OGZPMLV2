@@ -1,0 +1,6 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=SmartMoneySweep source=native_profile_history reason=native_history_unavailable
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=SmartMoneySweep source=native_profile_history reason=native_history_unavailable
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=SmartMoneySweep source=native_profile_history reason=native_history_unavailable

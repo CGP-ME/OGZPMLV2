@@ -1,0 +1,107 @@
+{
+  "sourceHead": "28eeef674b2e6e6c8f18f72102f5355b40179eab",
+  "frozenAt": "2027-01-01T19:56:16.867394+00:00",
+  "controllingAttempt": 3,
+  "originalFixtureMapping": {
+    "attempt-1": "fixtures/hot-setting-review-attempt-1.cjs",
+    "attempt-2": "fixtures/hot-setting-review-attempt-2.cjs",
+    "attempt-3": "fixtures/hot-setting-review.cjs"
+  },
+  "files": [
+    {
+      "path": "REVIEW.md",
+      "bytes": 10295,
+      "sha256": "291900950c7e566c19d8d19415e289ab0b826fe85a5267f780470ad369491e95"
+    },
+    {
+      "path": "attempt-1.command.json",
+      "bytes": 684,
+      "sha256": "b054745faf2d54d8313789a70e5d2b6688af875cde28d7694fd630c85581cbfb"
+    },
+    {
+      "path": "attempt-1.result.json",
+      "bytes": 237058,
+      "sha256": "607049c8f143cd2d207a988a2ff5c89308ae953beb95fe9e53677c55b79d520b"
+    },
+    {
+      "path": "attempt-1.stderr.txt",
+      "bytes": 1286,
+      "sha256": "93631d8c064a797d443e4c558594aa9a89279bc7851835d0cffa6c51252749c5"
+    },
+    {
+      "path": "attempt-1.stdout.txt",
+      "bytes": 229451,
+      "sha256": "81a20c8066c582f4f2e704021b9901306f6df6149e571c64b0d9e9d051fc857a"
+    },
+    {
+      "path": "attempt-2.command.json",
+      "bytes": 684,
+      "sha256": "7fdbb2cfebcb3054ddc8695cd4fc76795757632b7893ba4228c79b3f4f9586e7"
+    },
+    {
+      "path": "attempt-2.result.json",
+      "bytes": 242642,
+      "sha256": "9379867b6ce9d3ccb1a2ef9b811b6c6cb039e3dd2d221a3a74da057b497308ec"
+    },
+    {
+      "path": "attempt-2.stderr.txt",
+      "bytes": 1286,
+      "sha256": "93631d8c064a797d443e4c558594aa9a89279bc7851835d0cffa6c51252749c5"
+    },
+    {
+      "path": "attempt-2.stdout.txt",
+      "bytes": 233243,
+      "sha256": "3933ea1a0ed5d5562a543fc8a177bb149b7e6d3e1b26a3d5edac707c19b7c5fe"
+    },
+    {
+      "path": "attempt-3.command.json",
+      "bytes": 684,
+      "sha256": "71c45c4260b93173861f0bde6136479608593e015fcf4c6859ac6598bc30f4fa"
+    },
+    {
+      "path": "attempt-3.result.json",
+      "bytes": 247610,
+      "sha256": "2dffb660cc506585e0394a50e0070113128049a308ccf3b5e9da6021313d7446"
+    },
+    {
+      "path": "attempt-3.stderr.txt",
+      "bytes": 755,
+      "sha256": "dbcea6d27680ef8f0426d6ce705a3012562130695d8183451a7c00ece16ec9b3"
+    },
+    {
+      "path": "attempt-3.stdout.txt",
+      "bytes": 236467,
+      "sha256": "e12bd3bb38066779868536d528e83f0e61268f29a5e91092a4661cbdd0d75127"
+    },
+    {
+      "path": "evidence-check.json",
+      "bytes": 45926,
+      "sha256": "73638cd5de0b8e86719bad4b6701a558a60dd45308f4a1d3fe23e369d897a140"
+    },
+    {
+      "path": "fixtures/hot-setting-review-attempt-1.cjs",
+      "bytes": 9532,
+      "sha256": "4c4ffd7a010593551447123d018ffeb99381089240926883e45e0aba3cefc50c"
+    },
+    {
+      "path": "fixtures/hot-setting-review-attempt-2.cjs",
+      "bytes": 9524,
+      "sha256": "f0f93b47f54dca0dae35df5eba5ec93aeaf2f618c6d3d9f347f10fafe77427fc"
+    },
+    {
+      "path": "fixtures/hot-setting-review.cjs",
+      "bytes": 9550,
+      "sha256": "72ae460ea8811ffa82dadf22e4787c27247b1a49a1cb8cde535b94c34220eb29"
+    },
+    {
+      "path": "fixtures/public-host.cjs",
+      "bytes": 5775,
+      "sha256": "ff90c9d138656108de0bae299cc6f28b33c60907417f19a3304eea22b898a5aa"
+    },
+    {
+      "path": "fixtures/source-pin.json",
+      "bytes": 1592,
+      "sha256": "fc3938684adcc4fb93e538888567770257b4d0d7ac0f17dae518cc6c1df787d1"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "head": "28eeef674b2e6e6c8f18f72102f5355b40179eab",
+  "exitCode": 0,
+  "summary": {
+    "completed": true,
+    "checks": 8,
+    "failed": 0
+  },
+  "sourceDrift": [],
+  "loadedSourceCount": 155,
+  "loadedSourceDrift": [],
+  "cases": {
+    "before": {
+      "rsi": 65.6914052137991,
+      "winner": "EMASMACrossover",
+      "direction": "buy",
+      "confidence": 85.00000000000001,
+      "combinedMultiplier": 1.5,
+      "learningMultiplier": 1,
+      "learningReason": "disabled_by_customer_setting"
+    },
+    "unchanged": {
+      "rsi": 65.6914052137991,
+      "winner": "EMASMACrossover",
+      "direction": "buy",
+      "confidence": 85.00000000000001,
+      "combinedMultiplier": 1.5,
+      "learningMultiplier": 1,
+      "learningReason": "disabled_by_customer_setting"
+    },
+    "hot": {
+      "rsi": 80.04571036350801,
+      "winner": "EMASMACrossover",
+      "direction": "buy",
+      "confidence": 85.00000000000001,
+      "combinedMultiplier": 1.5,
+      "learningMultiplier": 1,
+      "learningReason": "disabled_by_customer_setting"
+    }
+  }
+}

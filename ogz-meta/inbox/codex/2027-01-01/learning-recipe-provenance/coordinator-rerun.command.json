@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-recipe-provenance/independent/fixtures/hot-setting-review.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-recipe-provenance/independent/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-01/learning-recipe-provenance/independent/fixtures/public-host.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-01/learning-recipe-provenance/independent/fixtures/hot-setting-review.cjs"
+  ],
+  "started": "2027-01-01T19:56:02.276972+00:00",
+  "finished": "2027-01-01T19:56:06.007489+00:00",
+  "exitCode": 0
+}
