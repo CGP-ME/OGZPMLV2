@@ -1,0 +1,113 @@
+{
+  "capturedAt": "2027-01-02T00:50:36.757580+00:00",
+  "head": "1e3779913a49e0ea3a85569e9e13eb845bd45d0b",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 3946497,
+      "status": "online",
+      "startedAtMs": 1798830981834,
+      "restartCount": 4,
+      "processStartTicks": 834009484,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 3946487,
+      "status": "online",
+      "startedAtMs": 1798830981634,
+      "restartCount": 5,
+      "processStartTicks": 834009463,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 3946495,
+      "status": "online",
+      "startedAtMs": 1798830981795,
+      "restartCount": 4,
+      "processStartTicks": 834009480,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 4008787,
+      "status": "online",
+      "startedAtMs": 1798851021952,
+      "restartCount": 19,
+      "processStartTicks": 836013495,
+      "canonicalLaunchEnvironmentMatches": true,
+      "alternateOverrideKeys": []
+    }
+  ],
+  "osBootId": "f7f973dd-1f6c-4eeb-9121-c9fdbe153fe0",
+  "sourceCount": 679,
+  "relaySocketPair": {
+    "bot": {
+      "pid": 4008787,
+      "fd": 23,
+      "inode": 243913028,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 59580
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 3010
+      }
+    },
+    "relay": {
+      "pid": 3946487,
+      "fd": 22,
+      "inode": 243915815,
+      "local": {
+        "address": "127.0.0.1",
+        "port": 3010
+      },
+      "peer": {
+        "address": "127.0.0.1",
+        "port": 59580
+      }
+    }
+  },
+  "relaySocketCommand": [
+    "ss",
+    "-Htnpe",
+    "( sport = :3010 or dport = :3010 )"
+  ],
+  "sourceManifestSha256": "f9cdbab02fe4c71b919e25781a32d3e6b5ca9b57a42eacdec075ce6cd44e2255",
+  "configHashes": {
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16"
+  },
+  "credentialFileSha256": "4e20778eebb023e7256bfc959d9fa11f0c0a56e99a534207db80e7d1e55a01ec",
+  "stateSha256": "8964afb70f123ea56549609bcd04415be762ed1fc619a165b767298fedb8f1b7",
+  "transitionSha256": "3e9201e731fa72abc351e26986835490b384a33af2813dd12111a1badca517e6",
+  "positions": [
+    {
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "remainingQuantity": 0.0032578421381768896
+    }
+  ],
+  "closedPositions": 2502,
+  "pauseReason": null,
+  "symbolHaltCount": 0,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto",
+    "runtimeScope": {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "brokerId": "kraken",
+      "assetClass": "crypto",
+      "executionMode": "paper",
+      "accountHash": "db3c17aa14cc46b064d8361fe6279ac78c65400a8ff0a1a9167c6755a24cc79a"
+    }
+  }
+}

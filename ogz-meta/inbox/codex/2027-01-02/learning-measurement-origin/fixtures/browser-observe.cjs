@@ -151,7 +151,7 @@ const redact = message => (token ? String(message).split(token).join('[redacted]
   } catch (error) { receipt.failure = redact(error.stack); process.exitCode = 1; }
   finally {
     receipt.finishedAt = new Date().toISOString();
-    receipt.limits = ['Natural current measurement origins and rendered old-history disclosure are observed; actual settings are preserved. Historical settings changes, retained outcome mixtures and closure/reload custody are executed separately in isolation.',
+    receipt.limits = ['Natural current measurement origins are observed; actual settings are preserved. Determine matched-history coverage from the captured matchedMeasurementOrigins fields, not from this generic limits text. Historical settings changes, retained outcome mixtures and closure/reload custody are executed separately in isolation.',
       'No settings Save, synthetic browser frames, forced trade/close or learned sizing enablement. Natural completed outcomes with new metadata may not occur in this window; old positions legitimately have unknown origin.'];
     await Promise.allSettled(pending);
     fs.writeFileSync(output, JSON.stringify(receipt, null, 2) + '\n', { flag: 'wx', mode: 0o600 });

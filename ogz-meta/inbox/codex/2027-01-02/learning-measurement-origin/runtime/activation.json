@@ -1,0 +1,33 @@
+{
+  "argv": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "startedAt": "2027-01-02T00:50:20.390900+00:00",
+  "completedAt": "2027-01-02T00:50:21.996388+00:00",
+  "sourceCommit": "1e3779913a49e0ea3a85569e9e13eb845bd45d0b",
+  "remoteCommit": "1e3779913a49e0ea3a85569e9e13eb845bd45d0b",
+  "exitCode": 0,
+  "reviewedSourceHashes": {
+    "core/EnhancedPatternRecognition.js": "5ec78af762b7da248002270ca0736a0d2882e719e929ae6522dd9cdf2b045a6e",
+    "core/FeatureExtractor.js": "aa99ac2e02dd42616701c588079465372bb32d4333b64f31f59e91dcf8788f0d",
+    "core/OrderExecutor.js": "b9183710af20197fffdc187028ae199d37065633417d9d28e86c0e64f1945149",
+    "core/StrategyOrchestrator.js": "724fbb7d1afebbbc1bc3f82ebf3b8212deb843c051bf828d4ae79f07224e9bfe",
+    "core/TradeJournal.js": "17ffd1d4dfdb46022dc6cde8bfcf5b4c9e6eb96c4df096fbc6a2fa18a169de1b",
+    "core/TradingLoop.js": "46e691e209d834ee6fdd37e3d6c0ef8cbb7a20caac99637d543d6eaa2eab1268",
+    "core/UnifiedPatternMemory.js": "4ec3c59147d1b08d474b79fa7449967c7da29936da20756b1deeade9d332bbdd",
+    "core/dto/IndicatorSnapshotDTO.js": "433b4f1f958db4c49e800d3edebef1c562bfcabe6439739098dec48574a2dd9e",
+    "core/indicators/IndicatorEngine.js": "86e986810ecabbca55f3fb9592a9d56f0ea4b2aa2883db629b0017597cf9da98",
+    "public/js/panels/pattern-card.js": "1abc450fb75c6233b0e58659db9336b787ce821cbd4ead26ce133b3940121177",
+    "run-empire-v2.js": "436686065ee88ba8b757a3382c346ed3968552dab5584c3ffd83765879d31fca"
+  },
+  "stateBeforeSha256": "da4d94e10972f7d642cc62de6a6fc10f5b69bfc974486249863d7304c7ad19cb",
+  "sourceManifestSha256": "f9cdbab02fe4c71b919e25781a32d3e6b5ca9b57a42eacdec075ce6cd44e2255",
+  "stdoutAndStderrSha256": "2ec7150e74ce36ef3f87292355ab0dc58845eb966d4aedb977839e89e794b48a",
+  "purpose": "Load reviewed measurement-origin disclosure in the paper bot, preserve configuration/positions/journals and observe actual customer origins from natural pattern frames",
+  "authorization": "Trey standing necessary paper restart and observed-verification approval"
+}

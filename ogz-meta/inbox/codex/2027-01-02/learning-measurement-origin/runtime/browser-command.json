@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "node",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/browser-observe.cjs"
+  ],
+  "startedAt": "2027-01-02T00:50:45.017923+00:00",
+  "purpose": "Authorized read-only actual-browser observation; no trading module imports",
+  "helperSha256": "8d69d14d9eb4c3e3b52fd1244c5f629d78a6fab5269050154064cc7119c3d99f",
+  "exitCode": 0,
+  "finishedAt": "2027-01-02T00:55:05.523088+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2027-01-02T00:56:53.672022+00:00",
+  "sourceCommit": "1e3779913a49e0ea3a85569e9e13eb845bd45d0b",
+  "stdoutContinuityGaps": [
+    "ogz-websocket",
+    "ogz-prime-v2"
+  ],
+  "retainedStderr": "TRAI initialization/events repeatedly report HTTP 401 invalid_api_key. Already recorded before this repair; no provider restoration performed.",
+  "untimestampedConnectionLines": [
+    "StateManager dashboard WebSocket closed; state_update broadcasts stopped",
+    "Status WARNING: No trading bot connections detected"
+  ],
+  "connectionAttribution": "Lines are within captured new stderr bytes but do not identify exact time/process ownership. They are not asserted to be shutdown-only. Later bot/relay socket identity, actual fresh state/settings/pattern browser joins and stable PIDs provide bounded working-path evidence.",
+  "uncaughtOrUnhandledMarkersInRetainedContinuousStreams": 0,
+  "errorFreeRuntimeClaimed": false,
+  "logMutationPerformed": false
+}

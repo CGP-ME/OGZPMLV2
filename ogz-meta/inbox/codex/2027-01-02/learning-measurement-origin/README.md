@@ -41,7 +41,7 @@ The origin is disclosure, not a complete tick-by-tick replay archive or a finger
 
 [Independent executable Astra review](independent/REVIEW.md) completed under Trey's Mercury replacement, with no reachable defect reproduced in the scoped behavior. Its own final fixture completed eighteen checks, including native state/journal/bank reload, outcome custody, retained-window/legacy contrasts, native strategy evaluation and the public card consumer. All eleven candidate source hashes match before, during and after execution. Its baseline comparison preserves numeric behavior; incomplete fixture attempts and the full entry/fill and real-browser limits are retained. The coordinator read the full review and independently checked the source hashes and selected baseline comparisons.
 
-Delivery and actual paper/browser verification remain pending at this source checkpoint; passing isolated checks is not runtime completion. No provider restoration is part of this repair.
+Source `1e377991` is committed, pushed and activated in the paper bot. [Actual runtime and browser receipts](runtime/README.md) establish six fresh current-origin reports across initial load and page refresh, unchanged canonical settings and preserved saved-state custody. No matched-origin report or new completed trade occurred in that window; mixed/unknown historical origins and entry/outcome reload retain isolated proof. The bounded disclosure repair is delivered; Stop 3 remains open. No provider restoration is part of this repair.
 
 ## Limits and original requirement custody
 

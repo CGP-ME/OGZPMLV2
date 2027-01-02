@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2027-01-02T00:56:53.672022+00:00",
+  "browserReceiptSha256": "65585457ebb04526cc2fc5f4827c5790117b008a870cbc5a33f940b4290c225b",
+  "sourceCommit": "1e3779913a49e0ea3a85569e9e13eb845bd45d0b",
+  "completed": true,
+  "freshNaturalReports": 6,
+  "phases": [
+    {
+      "phase": "initial",
+      "reports": 3,
+      "disconnects": 0
+    },
+    {
+      "phase": "refresh",
+      "reports": 3,
+      "disconnects": 0
+    }
+  ],
+  "allCurrentIndicatorSettingsMatchCanonicalConfig": true,
+  "currentSettings": {
+    "producer": "IndicatorEngine",
+    "rsi": {
+      "period": 14
+    },
+    "superTrend": {
+      "warmupPeriod": 10,
+      "atrPeriod": 14,
+      "multiplier": 3
+    },
+    "atr": {
+      "period": 14
+    },
+    "bollingerBands": {
+      "period": 20,
+      "standardDeviations": 2
+    },
+    "macd": {
+      "fastPeriod": 12,
+      "slowPeriod": 26,
+      "signalPeriod": 9
+    }
+  },
+  "renderedOriginMatchesWireOrigin": true,
+  "matchedOriginReports": 0,
+  "noMatchedOriginInformationReports": 6,
+  "historicalUnknownOrMixedOriginNaturalReports": 0,
+  "newCompletedPositionsDuringObservation": 0,
+  "servedResponses": 14,
+  "uniqueServedFiles": 7,
+  "pageErrors": [],
+  "screenshots": [
+    {
+      "file": "private/threshold-control.png",
+      "sha256": "7a95f0f96e892949570aefd26e86dd327f7c35c9f1fc646cda9bdb3fdf25092b",
+      "visuallyInspected": true,
+      "observation": "Read-only existing editable threshold 0.62."
+    },
+    {
+      "file": "private/pattern-initial.png",
+      "sha256": "29eda40c50dc3df8ce274c441585778410143f7ff7803af59d17b958048a6537",
+      "visuallyInspected": true,
+      "observation": "Expanded Measurement origins is readable, shows current RSI/ATR/Bollinger/MACD/SuperTrend settings and no matched origin information. Historical score and no-direction wording remain."
+    },
+    {
+      "file": "private/pattern-refresh.png",
+      "sha256": "b2017fb9aec62bcdfd0cee3deb403cbc3721db99ff870684812c1e00f16d771a",
+      "visuallyInspected": true,
+      "observation": "Expanded Measurement origins is readable, shows current RSI/ATR/Bollinger/MACD/SuperTrend settings and no matched origin information. Historical score and no-direction wording remain."
+    }
+  ],
+  "correctionToRawHelperWording": "The raw browser receipt's generic limits sentence says rendered old-history disclosure was observed. Its captured frames actually show current origins and 'No matched origin information available.' Known historical/mixed/unknown-record origin branches have isolated proof only; this reconciliation supersedes that sentence without altering the raw receipt.",
+  "limits": [
+    "No settings Save, forced order or injected browser frame.",
+    "No natural matched origin, new completed-position outcome, cold-reloaded bank with new origins or full-session/broker-fill acceptance in this window.",
+    "The local snapshot remained not attempted for this process during the browser window; saved-origin custody is isolated evidence, not a claim of a new natural bank write.",
+    "Screenshots and raw host state/logs are private and not committed."
+  ]
+}
