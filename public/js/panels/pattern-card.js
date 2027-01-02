@@ -641,6 +641,8 @@
             confidence: Math.min(1, Math.max(0, confidence)),
             confidenceMeaning: pattern.confidenceMeaning ?? null,
             directionAuthority: pattern.directionAuthority ?? null,
+            featureOrigin: pattern.featureOrigin ?? null,
+            matchedMeasurementOrigins: pattern.matchedMeasurementOrigins ?? null,
             bias: event.bias || null,
             neckline: event.neckline,
             geometry,
@@ -999,6 +1001,30 @@
         </div>`;
     }
 
+    function renderMeasurementOrigins(pattern) {
+        const escape = value => String(value).replace(/[&<>"']/g, character =>
+            ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character]));
+        const settings = origin => {
+            const values = origin?.indicatorSettings;
+            if (values == null) return 'Origin unknown — indicator settings were not recorded.';
+            const value = number => Number.isFinite(number) ? escape(number) : 'unknown';
+            return `RSI: ${value(values.rsi?.period)} periods; ATR: ${value(values.atr?.period)} periods; `
+                + `Bollinger Bands: ${value(values.bollingerBands?.period)} periods, ${value(values.bollingerBands?.standardDeviations)} standard deviations; `
+                + `MACD: ${value(values.macd?.fastPeriod)} fast / ${value(values.macd?.slowPeriod)} slow / ${value(values.macd?.signalPeriod)} signal; `
+                + `SuperTrend: ${value(values.superTrend?.warmupPeriod)} warmup periods, ATR ${value(values.superTrend?.atrPeriod)}, multiplier ${value(values.superTrend?.multiplier)}.`;
+        };
+        const matched = pattern.matchedMeasurementOrigins;
+        return `<details class="pc-measurement-origins">
+            <summary>Measurement origins</summary>
+            <div>Current observation</div><p>${settings(pattern.featureOrigin)}</p>
+            ${matched ? `<div>Matched stored measurement</div><p>${settings(matched.representative)}</p>
+                <div>Origins of ${escape(matched.retainedCount)} retained outcomes (limit ${escape(matched.retainedLimit)}; not the entire outcome history):</div>
+                ${matched.outcomeSettings.map(group => `<div>${escape(group.count)} outcome(s)</div><p>${settings(group)}</p>`).join('')}`
+                : '<div>No matched origin information available.</div>'}
+            <div>Origin disclosure does not change matching or trade sizing.</div>
+        </details>`;
+    }
+
     function renderDetected() {
         const root = document.getElementById(ROOT_ID);
         if (!root || !state.currentPattern) return;
@@ -1055,6 +1081,7 @@
                 </div>
                 ${historical ? '<div class="pc-evidence-meaning">Historical evidence; not a calibrated win probability.</div>' : ''}
                 ${p.directionAuthority === 'none' ? '<div class="pc-direction-authority">This evidence does not choose buy or sell.</div>' : ''}
+                ${renderMeasurementOrigins(p)}
                 ${historyHTML}
                 ${renderMemorySummary()}
             </div>

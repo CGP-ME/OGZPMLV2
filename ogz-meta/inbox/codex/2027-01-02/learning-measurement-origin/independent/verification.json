@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2027-01-02T00:44:46.715431+00:00",
+  "base": "e0ff8f04a7e60361cede81f918be8ef699163c2c",
+  "candidateTree": "66596ee6f45f7abbb719a929153a9098409e414a",
+  "head": "e0ff8f04a7e60361cede81f918be8ef699163c2c",
+  "branch": "codex/archive-legacy-env",
+  "sourceAfter": {
+    "core/EnhancedPatternRecognition.js": "5ec78af762b7da248002270ca0736a0d2882e719e929ae6522dd9cdf2b045a6e",
+    "core/FeatureExtractor.js": "aa99ac2e02dd42616701c588079465372bb32d4333b64f31f59e91dcf8788f0d",
+    "core/OrderExecutor.js": "b9183710af20197fffdc187028ae199d37065633417d9d28e86c0e64f1945149",
+    "core/StrategyOrchestrator.js": "724fbb7d1afebbbc1bc3f82ebf3b8212deb843c051bf828d4ae79f07224e9bfe",
+    "core/TradeJournal.js": "17ffd1d4dfdb46022dc6cde8bfcf5b4c9e6eb96c4df096fbc6a2fa18a169de1b",
+    "core/TradingLoop.js": "46e691e209d834ee6fdd37e3d6c0ef8cbb7a20caac99637d543d6eaa2eab1268",
+    "core/UnifiedPatternMemory.js": "4ec3c59147d1b08d474b79fa7449967c7da29936da20756b1deeade9d332bbdd",
+    "core/dto/IndicatorSnapshotDTO.js": "433b4f1f958db4c49e800d3edebef1c562bfcabe6439739098dec48574a2dd9e",
+    "core/indicators/IndicatorEngine.js": "86e986810ecabbca55f3fb9592a9d56f0ea4b2aa2883db629b0017597cf9da98",
+    "public/js/panels/pattern-card.js": "1abc450fb75c6233b0e58659db9336b787ce821cbd4ead26ce133b3940121177",
+    "run-empire-v2.js": "436686065ee88ba8b757a3382c346ed3968552dab5584c3ffd83765879d31fca"
+  },
+  "worktreeEqualsIndex": false,
+  "candidateCases": 18,
+  "baselineCompleted": true,
+  "baselineContrastsIdentical": [
+    "numeric",
+    "before",
+    "strategy_without_origins",
+    "runner_frame_without_origins_and_wallclock_write_times"
+  ],
+  "excludedWallclockWriteTimes": [
+    {
+      "path": "patternMemory.persistence.lastAttempt.at",
+      "candidate": "2027-01-02T00:43:22.043Z",
+      "baseline": "2027-01-02T00:43:43.748Z"
+    },
+    {
+      "path": "patternMemory.persistence.lastSuccessfulWrite.at",
+      "candidate": "2027-01-02T00:43:22.044Z",
+      "baseline": "2027-01-02T00:43:43.748Z"
+    }
+  ],
+  "fixtures": {
+    "fixtures/base-sources.json": "8955814e82643bfbd1e42cc7ea30ee2b3324f3b13ce51b421befb0667d6133ef",
+    "fixtures/review.cjs": "563aff513583f345bffc5453fb979903df03c1a2027a42c917d9dba4776851fa",
+    "fixtures/source-pin.json": "986801997cf320166f376dd48611e213129828e02121593c4c2df8b08d372832"
+  },
+  "unstagedPaths": [
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-08/bot-observability-catalog/README.md",
+    "ogz-meta/inbox/codex/2026-12-10/provisional-values-register/README.md",
+    "ogz-meta/inbox/codex/2026-12-23/stop3-final-batch-runtime/BATCH-DISPOSITION.md"
+  ],
+  "sourceWorktreeEqualsIndex": true
+}

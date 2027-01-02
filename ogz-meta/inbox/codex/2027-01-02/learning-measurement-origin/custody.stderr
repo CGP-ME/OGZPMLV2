@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json

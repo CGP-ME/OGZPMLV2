@@ -1,0 +1,173 @@
+{
+  "priorSource": "28eeef674b2e6e6c8f18f72102f5355b40179eab",
+  "candidate": "66596ee6f45f7abbb719a929153a9098409e414a",
+  "currentResult": "flow-final-result.json",
+  "checks": [
+    {
+      "case": "before",
+      "field": "action",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "direction",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "confidence",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "winnerStrategy",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "sizingMultiplier",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "sizingContributors",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "filteredResults",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "unavailableStrategies",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "features",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "featureSchema",
+      "equal": true
+    },
+    {
+      "case": "before",
+      "field": "featureDefinition",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "action",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "direction",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "confidence",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "winnerStrategy",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "sizingMultiplier",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "sizingContributors",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "filteredResults",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "unavailableStrategies",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "features",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "featureSchema",
+      "equal": true
+    },
+    {
+      "case": "unchanged",
+      "field": "featureDefinition",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "action",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "direction",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "confidence",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "winnerStrategy",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "sizingMultiplier",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "sizingContributors",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "filteredResults",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "unavailableStrategies",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "features",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "featureSchema",
+      "equal": true
+    },
+    {
+      "case": "hot",
+      "field": "featureDefinition",
+      "equal": true
+    }
+  ],
+  "allEqual": true
+}

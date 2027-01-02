@@ -1,0 +1,40 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const req=f=>require(path.resolve(f));req('test/helpers/require-isolation.cjs')();
+fs.writeFileSync('.env','WEBSOCKET_AUTH_TOKEN=isolated-not-real\nALPACA_API_KEY=isolated\nALPACA_API_SECRET=isolated\nKRAKEN_API_KEY=isolated\nKRAKEN_API_SECRET=aXNvbGF0ZWQ=\n');process.env.PROFILE='paper';
+const Config=req('foundation/ConfigLoader');Config.load({silent:true});
+const Engine=req('core/indicators/IndicatorEngine'),Extractor=req('core/FeatureExtractor'),Executor=req('core/OrderExecutor'),Journal=req('core/TradeJournal');
+const {EnhancedPatternChecker}=req('core/EnhancedPatternRecognition'),{UnifiedPatternMemory}=req('core/UnifiedPatternMemory');
+const checker=new EnhancedPatternChecker(),memory=checker.memory;clearInterval(memory._saveTimer);
+const scope={symbol:'BTC-USD',timeframe:'15m',brokerId:'kraken',accountId:'origin-fixture',accountIdSource:'fixture',assetClass:'crypto',executionMode:'paper'};
+const candles=Array.from({length:220},(_,i)=>{const c=100+i*.02+.7*Math.sin(i/5),o=100+(i-1)*.02+.7*Math.sin((i-1)/5),t=1798500000000+i*900000;return {o,h:Math.max(o,c)+.3,l:Math.min(o,c)-.3,c,v:100+10*Math.sin(i/7),t,etime:t+900000,symbol:scope.symbol,timeframe:scope.timeframe,tf:scope.timeframe};});
+const engine=new Engine({...Config.get('indicators.engine'),...Config.get('internals.indicators.engine'),symbol:scope.symbol,tf:scope.timeframe});
+const initial=Extractor.extract({indicators:engine.computeBatch(candles).indicators,candles});
+const patterns=checker.analyzePatterns({...scope,featureRecord:initial});
+const trade={...scope,orderId:'origin-long',patterns:structuredClone(patterns),entryStrategy:'RSI'};
+const original=structuredClone(trade.patterns[0].featureOrigin);
+const journalConfig={...scope,dataDir:'/tmp/origin-journal',startingBalance:1000,maxInMemoryTrades:100,maxEquityPoints:100};
+const journal=new Journal(journalConfig);
+assert(journal.recordEntry({...trade,direction:'BUY',entryPrice:100,size:100,usdValue:100,confidence:70,fees:0,timestamp:candles.at(-1).t}));
+const view=Config.getSettingsView();assert(Config.saveSettings({requestId:'origin-7',expectedRevision:view.configuration.settings,expectedSettingsHash:view.configuration.settingsHash,changes:{'indicators.engine.rsiPeriod':7}}).success);
+const changed=Extractor.extract({indicators:engine.updateCandle(candles.at(-1)).indicators,candles});
+assert.equal(changed.featureOrigin.indicatorSettings.rsi.period,7);assert.equal(original.indicatorSettings.rsi.period,14);
+assert.equal(initial.featureSchema,changed.featureSchema);
+const executor=new Executor({config:{tradingMode:'PAPER'},patternChecker:checker});
+for(const direction of ['long','short']){const id='origin-'+direction;assert(executor._recordClosedTradePatternOutcome({...trade,orderId:id},{tradeId:id,outcomeStatus:'complete',direction,closedAt:candles.at(-1).etime,netPnlDollars:10,netPnlPercent:10,holdMs:900000,exitReason:'fixture_close',strategy:'RSI'}));}
+assert.deepEqual(executor._entryPatternRecordForTrai(trade).featureOrigin,original);
+const tagged={...scope,featureSchema:initial.featureSchema,featureDefinition:initial.featureDefinition};
+// A quantized bucket can contain multiple measurement origins. The existing
+// signature and trade populations remain unchanged; origin belongs to each row.
+const outcome={...tagged,outcomeStatus:'complete',tradeId:'same-bucket-new-settings',direction:'long',timestamp:candles.at(-1).etime,netPnlDollars:10,pnl:10,pnlPercent:10,holdTimeMs:900000,exitReason:'fixture_close',strategy:'RSI'};
+assert(memory.recordOutcome(initial.features,{...outcome,featureOrigin:changed.featureOrigin}));
+assert(memory.recordOutcome(initial.features,{...outcome,tradeId:'old-unknown'}));
+const match=memory.getConfidence(initial.features,tagged);
+assert.equal(match.stats.measurementOrigins.representative.indicatorSettings.rsi.period,14);
+assert.deepEqual(match.stats.measurementOrigins.outcomeSettings.map(x=>[x.indicatorSettings?.rsi?.period??null,x.count]),[[14,2],[7,1],[null,1]]);
+const before=structuredClone(memory.patterns);memory.saveOrThrow();const reloaded=new UnifiedPatternMemory();clearInterval(reloaded._saveTimer);assert.deepEqual(reloaded.patterns,before);
+const restoredJournal=new Journal(journalConfig);assert.deepEqual(restoredJournal.openTrades.get(trade.orderId).patterns[0].featureOrigin,original);
+const exit=restoredJournal.recordExit({orderId:trade.orderId,exitPrice:110,exitSize:100,pnl:10,fees:0,reason:'fixture_close',exitTimestamp:candles.at(-1).etime});assert(exit);assert.deepEqual(exit.patterns[0].featureOrigin,original);
+const legacyFeatures=initial.features.map(()=>.01);assert(memory.recordObservation(legacyFeatures,tagged));assert(memory.recordObservation(legacyFeatures,{...tagged,featureOrigin:changed.featureOrigin}));assert.equal(memory.getConfidence(legacyFeatures,tagged).stats.measurementOrigins.representative,null);
+console.log('CUSTODY_RESULT='+JSON.stringify({completed:true,original,changed:changed.featureOrigin,matchOrigins:match.stats.measurementOrigins,journalEntryOrigin:restoredJournal.openTrades.get(trade.orderId)?.patterns?.[0]?.featureOrigin??original,journalExitOrigin:exit.patterns[0].featureOrigin,checks:['engine snapshot survives DTO','supported Save changes future origin only','schema identity unchanged','long and short close retain entry origin','TRAI entry evidence retains origin','one bucket retains distinct per-outcome origins','memory save/reload retains exact records','journal save/reload/exit retains entry origin','missing historical origin remains unknown'],limits:['Synthetic outcomes supplied to actual executor close method; not broker fills or whole runner acceptance.','Same-bucket contrast supplies distinct recipes deliberately; not claiming these particular candle vectors quantize equally.'],source:Object.fromEntries(Object.keys(require.cache).filter(f=>f.startsWith(process.cwd()+'/')&&!f.includes('/node_modules/')&&!f.includes('/fixtures/')).map(f=>[path.relative(process.cwd(),f),crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')]))}));
+process.exit(0);

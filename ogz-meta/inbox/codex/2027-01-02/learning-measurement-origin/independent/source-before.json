@@ -1,0 +1,31 @@
+{
+  "time": "2027-01-02T00:35:20.255314+00:00",
+  "head": "e0ff8f04a7e60361cede81f918be8ef699163c2c",
+  "branch": "codex/archive-legacy-env",
+  "paths": {
+    "core/EnhancedPatternRecognition.js": "8c44a79d93e9c57ddf50047df1a251434a5786de0187f549fae28da7d28a1c4c",
+    "core/FeatureExtractor.js": "aa99ac2e02dd42616701c588079465372bb32d4333b64f31f59e91dcf8788f0d",
+    "core/OrderExecutor.js": "b9183710af20197fffdc187028ae199d37065633417d9d28e86c0e64f1945149",
+    "core/StrategyOrchestrator.js": "724fbb7d1afebbbc1bc3f82ebf3b8212deb843c051bf828d4ae79f07224e9bfe",
+    "core/TradeJournal.js": "17ffd1d4dfdb46022dc6cde8bfcf5b4c9e6eb96c4df096fbc6a2fa18a169de1b",
+    "core/TradingLoop.js": "46e691e209d834ee6fdd37e3d6c0ef8cbb7a20caac99637d543d6eaa2eab1268",
+    "core/UnifiedPatternMemory.js": "4ec3c59147d1b08d474b79fa7449967c7da29936da20756b1deeade9d332bbdd",
+    "core/dto/IndicatorSnapshotDTO.js": "433b4f1f958db4c49e800d3edebef1c562bfcabe6439739098dec48574a2dd9e",
+    "core/indicators/IndicatorEngine.js": "86e986810ecabbca55f3fb9592a9d56f0ea4b2aa2883db629b0017597cf9da98",
+    "public/js/panels/pattern-card.js": "2e0afbb227110764b12da6e5226c8f3d6fc0b5392a248f3ad2e5934bb1fe6ba9",
+    "run-empire-v2.js": "436686065ee88ba8b757a3382c346ed3968552dab5584c3ffd83765879d31fca"
+  },
+  "baselineBlobs": {
+    "core/EnhancedPatternRecognition.js": "9c50e2c3e06f22ef3b84750ad0b06535156cfc85",
+    "core/FeatureExtractor.js": "c218a8743ab9246a9cdbd0db8a08d2ed01159590",
+    "core/OrderExecutor.js": "5c4c177932e49de5f94366d5dc618be8f3535d2f",
+    "core/StrategyOrchestrator.js": "d27c51c73df0978448057ff5fde343658e30d53c",
+    "core/TradeJournal.js": "e1f7319a4672870a28cdeac7152181ddd042938d",
+    "core/TradingLoop.js": "9108da5cf8e0fc628085965c5d779476f1180b5b",
+    "core/UnifiedPatternMemory.js": "56c01af70b3bfb0e31b7ca387e5762f9972827e6",
+    "core/dto/IndicatorSnapshotDTO.js": "c44cc00bf18a1a9216d1d6f58396dd5d8f0d6756",
+    "core/indicators/IndicatorEngine.js": "c88840772eaada3abb03c0dfb56902e4bc407871",
+    "public/js/panels/pattern-card.js": "21a3e1ef7146156fbebd3471cd2c7106a3be921a",
+    "run-empire-v2.js": "35345e9e67405735a1b0bc75d6e87a39909f054e"
+  }
+}

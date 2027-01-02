@@ -9,6 +9,8 @@ const { z } = require('zod');
 const IndicatorSnapshotSchema = z.object({
   timestamp: z.number(),
   indicators: z.object({
+    // Disclosure metadata; it does not change indicator validity or eligibility.
+    measurementOrigin: z.unknown().optional(),
     // RSI - zod 4 syntax: use union for nullable with constraints
     rsi: z.union([z.number().min(0).max(100), z.null()]),  // Null during warmup
     // Moving averages — nullable during warmup

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/custody.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/custody.cjs"
+  ],
+  "startedAt": "2027-01-02T00:36:22.941018+00:00"
+}

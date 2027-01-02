@@ -1,0 +1,22 @@
+{
+  "head": "28eeef674b2e6e6c8f18f72102f5355b40179eab",
+  "files": {
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "core/indicators/IndicatorEngine.js": "86e986810ecabbca55f3fb9592a9d56f0ea4b2aa2883db629b0017597cf9da98",
+    "core/FeatureExtractor.js": "aa99ac2e02dd42616701c588079465372bb32d4333b64f31f59e91dcf8788f0d",
+    "core/UnifiedPatternMemory.js": "4ec3c59147d1b08d474b79fa7449967c7da29936da20756b1deeade9d332bbdd",
+    "core/EnhancedPatternRecognition.js": "5ec78af762b7da248002270ca0736a0d2882e719e929ae6522dd9cdf2b045a6e",
+    "core/StrategyOrchestrator.js": "724fbb7d1afebbbc1bc3f82ebf3b8212deb843c051bf828d4ae79f07224e9bfe",
+    "core/TradingLoop.js": "46e691e209d834ee6fdd37e3d6c0ef8cbb7a20caac99637d543d6eaa2eab1268",
+    "core/OrderExecutor.js": "b9183710af20197fffdc187028ae199d37065633417d9d28e86c0e64f1945149",
+    "run-empire-v2.js": "436686065ee88ba8b757a3382c346ed3968552dab5584c3ffd83765879d31fca",
+    "public/js/panels/pattern-card.js": "1abc450fb75c6233b0e58659db9336b787ce821cbd4ead26ce133b3940121177",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "public/js/panels/live-readouts.js": "b0dea0653c65325c6382f74ee88cceb22295e179dca784520d13cac30c589e5d",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "core/dto/IndicatorSnapshotDTO.js": "433b4f1f958db4c49e800d3edebef1c562bfcabe6439739098dec48574a2dd9e",
+    "core/TradeJournal.js": "17ffd1d4dfdb46022dc6cde8bfcf5b4c9e6eb96c4df096fbc6a2fa18a169de1b"
+  }
+}

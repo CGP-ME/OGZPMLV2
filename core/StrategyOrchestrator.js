@@ -433,19 +433,19 @@ function firstFiniteNumber(...values) {
 
 function firstFeatureVector(result, ctx) {
   const candidates = [
-    { source: 'signalData.features', value: result?.signalData?.features, featureSchema: result?.signalData?.featureSchema },
-    { source: 'result.features', value: result?.features, featureSchema: result?.featureSchema },
+    { source: 'signalData.features', value: result?.signalData?.features, featureSchema: result?.signalData?.featureSchema, featureOrigin: result?.signalData?.featureOrigin },
+    { source: 'result.features', value: result?.features, featureSchema: result?.featureSchema, featureOrigin: result?.featureOrigin },
   ];
 
   if (Array.isArray(ctx?.patterns)) {
     ctx.patterns.forEach((pattern, index) => {
-      candidates.push({ source: `patterns[${index}].features`, value: pattern?.features, featureSchema: pattern?.featureSchema });
+      candidates.push({ source: `patterns[${index}].features`, value: pattern?.features, featureSchema: pattern?.featureSchema, featureOrigin: pattern?.featureOrigin });
     });
   }
 
   for (const candidate of candidates) {
     if (Array.isArray(candidate.value) && candidate.value.length > 0) {
-      return { source: candidate.source, features: candidate.value, featureSchema: candidate.featureSchema };
+      return { source: candidate.source, features: candidate.value, featureSchema: candidate.featureSchema, featureOrigin: candidate.featureOrigin };
     }
   }
 
@@ -524,6 +524,8 @@ function buildLearningSnapshot(result, ctx) {
       decisionImpact: 'none_shadow_only',
       featureSource: featureVector.source,
       featureSchema: featureVector.featureSchema ?? null,
+      featureOrigin: featureVector.featureOrigin == null ? null : structuredClone(featureVector.featureOrigin),
+      matchedMeasurementOrigins: stats?.measurementOrigins ?? null,
       source: learned?.source || 'unknown',
       sizingQualification: qualifyLearnedSizing(learned, sizingConfiguration),
       status: learned?.status || stats?.status || 'unknown',

@@ -628,3 +628,8 @@ January 1 activation follow-through: source `204b2956` is loaded through all fou
 ### January 1 — L-06 setting mechanism check, no calibration
 
 The [recipe-provenance check](../../2027-01-01/learning-recipe-provenance/README.md) preserves canonical `indicators.engine.rsiPeriod=14`. Its synthetic supported Save to **7 candles** occurs only inside the disposable verification environment and is not a new baseline, provisional recommendation or customer-setting change. The existing engine recalculates and equals a fresh period7 engine. Learned-sizing enablement, tiers, thresholds and selection policy remain unchanged. Missing per-pattern origin information stays explicit; this result calibrates no value and authorizes no history partition/migration.
+
+
+### January 2 — Measurement-origin custody, no value change
+
+[The L-06 disclosure repair](../../2027-01-02/learning-measurement-origin/README.md) records indicator settings at measurement time and preserves entry-origin evidence through outcomes. There is no new provisional control or calibration decision. Both canonical configuration files remain byte-identical. RSI14 -> 7 occurs only in disposable verification; it is not a customer recommendation or production setting change. Existing learning-sizing controls remain disabled and otherwise unchanged. Runtime/customer proof is pending at the source checkpoint and will be recorded separately.

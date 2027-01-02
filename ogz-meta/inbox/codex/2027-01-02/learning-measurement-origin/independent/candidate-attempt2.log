@@ -1,0 +1,61 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[IndicatorEngine] OGZ TPO module loaded successfully
+[Narrator] Enabled mode=USER seed=ogzprime…
+[FeatureFlagManager] Initialized: mode=paper, tier=ml
+[FeatureFlagManager] Enabled features: [ 'PATTERN_EXIT_MODEL', 'TRAI_INFERENCE', 'OGZ_TPO' ]
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=paper, persist=true
+[TradingLoop] Initialized (clean rewrite - direction agnostic)
+[PATTERN][OBSERVE] recorded=1 total=1 price=140.93
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+Pattern RECORDED: features[9], pnl=1.00%, total=1
+[PATTERN][OUTCOME] tradeId=origin-before direction=long netUsd=1 netPercent=1 closedAt=1798848000000
+[StateManager] Opening LONG position:
+   Size: $100.00 USD
+   Price: $140.93
+   USD Cost: $100.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade saved-origin to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - LONG, conviction Low, Standard/Standard risk frame.
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeJournal] ENTRY logged: BUY size=100.000000 @ $140.93 | Conf: 85% | Regime: null
+TradeJournal: Rebuilt from ledger — 0 completed trades, 1 open positions
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+Pattern RECORDED: features[9], pnl=-1.00%, total=2
+[PATTERN][OUTCOME] tradeId=saved-origin direction=long netUsd=-1 netPercent=-1 closedAt=1798848000000
+Pattern RECORDED: features[9], pnl=1.00%, total=3
+[PATTERN][OUTCOME] tradeId=origin-after direction=long netUsd=1 netPercent=1 closedAt=1798848000000
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","fastPeriod":9,"slowPeriod":20,"entryEventsOnly":false,"confirmBars":0,"warmupBars":20,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+[MADynamicSR] initialized (Trader DNA CORRECTED)
+[OGZTPO] OgzTpoIntegration initialized
+   Mode: standard
+   Dynamic SL: YES
+   Confluence: DISABLED
+[PIPELINE] Disabled 1 strategies: MarketRegime
+[PIPELINE] Active strategies: EMASMACrossover, MADynamicSR, LiquiditySweep, BreakRetest, RSI, CandlePattern, OGZTPO, OpeningRangeBreakout, SmartMoneySweep, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum (15/16)
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=MultiTimeframe source=mtf_confluence.latestCandle reason=mtf_missing_candle_timeframe error=latest candle missing timeframe
+[USER] Spotted LEARNED_PATTERN - conviction Medium.
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","fastPeriod":9,"slowPeriod":20,"entryEventsOnly":false,"confirmBars":0,"warmupBars":20,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=EMASMACrossover source=strategy.evaluate reason=strategy_exception error=Cannot read properties of undefined (reading 'indicators')
+[MADynamicSR] initialized (Trader DNA CORRECTED)
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=LiquiditySweep source=strategy.evaluate reason=strategy_exception error=Cannot read properties of undefined (reading 'candles')
+[OGZTPO] OgzTpoIntegration initialized
+   Mode: standard
+   Dynamic SL: YES
+   Confluence: DISABLED
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=SmartMoneySweep source=native_profile_history reason=native_history_unavailable
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=TimeSeriesMomentum source=strategy.evaluate reason=strategy_exception error=Cannot read properties of undefined (reading 'indicators')
+[ORCH] 0 candidates reached selection (0 rejected before selection; 5 strategy/service unavailable; 12 without a signal)
+[ORCH][NO_SIGNAL] eval=1 candles=240 patterns=1 rsi=100.0 trend=up regime=trending_up minStrategy=35% returnedNull=12/15 nullStrategies=MADynamicSR,BreakRetest,RSI,CandlePattern,OGZTPO,OpeningRangeBreakout,SmartMoneySweep:unavailable:native_history_unavailable,NoWickImbalance,DonchianBreakout,PropSafeEMAPullback,EMATrendRetest,RSI2MeanReversion thrown=EMASMACrossover:strategy_exception:Cannot read properties of undefined (reading 'indicators'),LiquiditySweep:strategy_exception:Cannot read properties of undefined (reading 'candles'),TimeSeriesMomentum:strategy_exception:Cannot read properties of undefined (reading 'indicators')
+INDEPENDENT_FAILURE={"mode":"candidate","message":"native strategies must produce a learning receipt","stack":"AssertionError [ERR_ASSERTION]: native strategies must produce a learning receipt\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/independent/fixtures/review.cjs:127:10\n    at check (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/independent/fixtures/review.cjs:38:39)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/independent/fixtures/review.cjs:126:2\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)","cases":[{"name":"ordinary production gather retains observation","pass":true},{"name":"origin includes actual producer settings","pass":true},{"name":"ordinary completed result recorded","pass":true},{"name":"unchanged Save preserves revision behavior","pass":true},{"name":"period Save updates actual measurement without changing schema","pass":true},{"name":"saved trade and journal retain earlier entry settings","pass":true},{"name":"entry TRAI receipt retains original origin","pass":true},{"name":"closing an older entry uses entry origin after Save","pass":true},{"name":"new entry result records new settings","pass":true},{"name":"representative and mixed outcome origins remain distinct","pass":true},{"name":"normal and fast match consumers carry origin disclosure","pass":true}],"facts":{"before":{"features":[1,0.85,0.1561058681615,0.9118772355239542,0.421455938697318,0.2727272727272774,0.5120772946859915,0.5000000000102736,0.5],"schema":"b60af8e95731b0526f2765859da4c3f7da01edf15aef1342e33b9c2c9d33ff1f","confidence":0.5,"source":"insufficient_data"}}}

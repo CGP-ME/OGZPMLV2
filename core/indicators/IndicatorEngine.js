@@ -426,6 +426,18 @@ class IndicatorEngine {
     const dto = {
       timestamp: Date.now(),
       indicators: {
+        // Measurement-time settings travel with the values. Reading live config
+        // at trade close would misattribute an entry captured before a Save.
+        measurementOrigin: {
+          producer: 'IndicatorEngine',
+          rsi: { period: this.config.rsiPeriod },
+          superTrend: { warmupPeriod: this.config.superTrendPeriod,
+            atrPeriod: this.config.atrPeriod, multiplier: this.config.superTrendMultiplier },
+          atr: { period: this.config.atrPeriod },
+          bollingerBands: { period: this.config.bbPeriod, standardDeviations: this.config.bbStdDev },
+          macd: { fastPeriod: this.config.macdFast, slowPeriod: this.config.macdSlow,
+            signalPeriod: this.config.macdSignal },
+        },
         rsi: s.rsi,
         ema9: s.ema?.[9] ?? null,
         ema20: s.ema?.[20] ?? null,

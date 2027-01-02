@@ -2054,6 +2054,7 @@ class TradingLoop {
         features: featureRecord.features,
         featureSchema: featureRecord.featureSchema,
         featureDefinition: featureRecord.featureDefinition,
+        featureOrigin: featureRecord.featureOrigin,
       }));
     const patterns = [...candlePatterns, ...memoryPatterns];
 
@@ -2091,6 +2092,7 @@ class TradingLoop {
             ...patternScope,
             featureSchema: pattern.featureSchema,
             featureDefinition: pattern.featureDefinition,
+            featureOrigin: pattern.featureOrigin,
           });
           if (observed) recordedObservations++;
         }

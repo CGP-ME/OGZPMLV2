@@ -761,7 +761,10 @@ class TradeJournal extends JournalReport {
       regime: nonEmptyStringOrNull(entry.regime),
       patterns: Array.isArray(entry.patterns) ? entry.patterns.map(p => ({
         name: nonEmptyStringOrNull(p?.name) ?? nonEmptyStringOrNull(p?.type),
-        confidence: finiteNumberOrNull(p?.confidence)
+        confidence: finiteNumberOrNull(p?.confidence),
+        featureSchema: nonEmptyStringOrNull(p?.featureSchema),
+        featureDefinition: jsonCloneOrNull(p?.featureDefinition),
+        featureOrigin: jsonCloneOrNull(p?.featureOrigin)
       })).filter(p => p.name !== null) : [],
       indicators: {
         rsi: finiteNumberOrNull(entry.indicators?.rsi),

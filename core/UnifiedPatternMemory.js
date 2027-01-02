@@ -357,6 +357,7 @@ class UnifiedPatternMemory {
     // Retain the configured completed-outcome window for learned confidence.
     p.outcomes.push({
       timestamp: outcomeTimestamp,
+      featureOrigin: outcome.featureOrigin == null ? null : structuredClone(outcome.featureOrigin),
       ...(completedPosition ? { outcomeStatus: 'complete', tradeId: outcome.tradeId,
         direction: outcome.direction, netPnlDollars: outcome.netPnlDollars } : {}),
       pnl: outcome.pnl,
@@ -952,6 +953,7 @@ class UnifiedPatternMemory {
       featureSchema: typeof input.featureSchema === 'string' && input.featureSchema.length > 0
         ? input.featureSchema : null,
       featureDefinition: input.featureDefinition ?? null,
+      featureOrigin: input.featureOrigin ?? null,
     } : null;
   }
 
@@ -980,6 +982,9 @@ class UnifiedPatternMemory {
       features: [...features],
       featureSchema: scope.featureSchema,
       featureDefinition: scope.featureDefinition == null ? null : structuredClone(scope.featureDefinition),
+      // This belongs to the stored representative vector, not every later
+      // observation with the same quantized signature. Outcomes own their origin.
+      featureOrigin: scope.featureOrigin == null ? null : structuredClone(scope.featureOrigin),
       symbol: scope.symbol,
       brokerId: scope.brokerId,
       accountId: scope.accountId,
@@ -1013,6 +1018,24 @@ class UnifiedPatternMemory {
     return true;
   }
 
+  _measurementOrigins(pattern) {
+    const groups = new Map();
+    for (const outcome of pattern.outcomes) {
+      const settings = outcome.featureOrigin?.indicatorSettings ?? null;
+      const key = JSON.stringify(settings);
+      const group = groups.get(key) || { indicatorSettings: structuredClone(settings), count: 0 };
+      group.count++;
+      groups.set(key, group);
+    }
+    return {
+      representative: pattern.featureOrigin == null ? null : structuredClone(pattern.featureOrigin),
+      population: 'retained_outcomes_only',
+      retainedCount: pattern.outcomes.length,
+      retainedLimit: this.config.recentResultCount,
+      outcomeSettings: [...groups.values()],
+    };
+  }
+
   _getPatternStats(pattern, completedSelection = null) {
     let completedEvidence;
     if (completedSelection) {
@@ -1039,6 +1062,7 @@ class UnifiedPatternMemory {
     return {
       ...(completedEvidence ? { completedEvidence } : {}),
       featureSchema: pattern.featureSchema ?? null,
+      measurementOrigins: this._measurementOrigins(pattern),
       symbol: pattern.symbol || null,
       brokerId: pattern.brokerId || null,
       accountId: pattern.accountId || null,
@@ -1135,6 +1159,7 @@ class UnifiedPatternMemory {
       return this.recordOutcome(features, {
         featureSchema: result.featureSchema,
         featureDefinition: result.featureDefinition,
+        featureOrigin: result.featureOrigin,
         outcomeStatus: result.outcomeStatus,
         tradeId: result.tradeId,
         direction: result.direction,
@@ -1159,6 +1184,7 @@ class UnifiedPatternMemory {
       return Boolean(this.recordObservation(features, {
         featureSchema: result.featureSchema,
         featureDefinition: result.featureDefinition,
+        featureOrigin: result.featureOrigin,
         timestamp: result.timestamp || Date.now(),
         strategy: result.strategy,
         symbol: result.symbol,
@@ -1188,6 +1214,7 @@ class UnifiedPatternMemory {
     if (!p) return null;
     return {
       featureSchema: p.featureSchema,
+      measurementOrigins: this._measurementOrigins(p),
       timesSeen: p.timesSeen,
       wins: p.wins,
       losses: p.losses,

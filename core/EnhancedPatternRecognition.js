@@ -190,7 +190,7 @@ class EnhancedPatternChecker {
       });
       return [];
     }
-    const { features, featureSchema, featureDefinition } = featureRecord;
+    const { features, featureSchema, featureDefinition, featureOrigin } = featureRecord;
 
     // Evaluate the pattern
     const result = this.evaluatePattern(features, { ...marketData, featureSchema, featureDefinition });
@@ -210,6 +210,8 @@ class EnhancedPatternChecker {
       features,
       featureSchema,
       featureDefinition,
+      featureOrigin,
+      matchedMeasurementOrigins: result?.bestMatch?.measurementOrigins ?? result?.measurementOrigins ?? null,
       quality: result?.quality ?? this.options.defaultPatternQuality,
       isNew: true,  // Always flag as new for learning
       reason: result?.reason || 'New pattern being learned'
@@ -417,6 +419,7 @@ class EnhancedPatternChecker {
         directionAuthority: 'none',
         confidenceMeaning: 'historical_outcome_score',
         exactMatch: true,
+        measurementOrigins: exactStats.measurementOrigins,
         timesSeen: exactStats.timesSeen,
         winRate,
         avgPnL,

@@ -3492,7 +3492,9 @@ class OGZPrimeV14Bot {
             confidence: pattern.confidence,
             confidenceMeaning: pattern.confidenceMeaning,
             direction: pattern.direction,
-            directionAuthority: pattern.directionAuthority
+            directionAuthority: pattern.directionAuthority,
+            featureOrigin: pattern.featureOrigin,
+            matchedMeasurementOrigins: pattern.matchedMeasurementOrigins
           };
           if (pattern.maturity) {
             item.maturity = pattern.maturity;
@@ -3623,6 +3625,8 @@ class OGZPrimeV14Bot {
       name: dashboardName,
       confidence,
       confidenceMeaning: pattern.confidenceMeaning ?? null,
+      featureOrigin: pattern.featureOrigin ?? null,
+      matchedMeasurementOrigins: pattern.matchedMeasurementOrigins ?? null,
       directionAuthority: pattern.directionAuthority ?? null,
       sampleCount: maturity.sampleCount,
       maturity: maturity.maturity,

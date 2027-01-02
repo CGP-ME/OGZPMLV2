@@ -806,6 +806,7 @@ class OrderExecutor {
       features: pattern ? [...pattern.features] : null,
       featureSchema: pattern?.featureSchema ?? null,
       featureDefinition: pattern?.featureDefinition ?? null,
+      featureOrigin: pattern?.featureOrigin == null ? null : structuredClone(pattern.featureOrigin),
     };
   }
 
@@ -2429,6 +2430,7 @@ class OrderExecutor {
     const recorded = this.ctx.patternChecker.recordPatternResult(pattern.features, {
       featureSchema: pattern.featureSchema,
       featureDefinition: pattern.featureDefinition,
+      featureOrigin: pattern.featureOrigin,
       outcomeStatus: 'complete',
       tradeId: completedTrade.tradeId,
       direction: completedTrade.direction,
@@ -4476,6 +4478,7 @@ class OrderExecutor {
             confidence: p.confidence || 0,
             featureSchema: p.featureSchema,
             featureDefinition: p.featureDefinition,
+            featureOrigin: p.featureOrigin == null ? null : structuredClone(p.featureOrigin),
             features: this._normalizePatternFeatureVector(p.features) || []  // CRITICAL: Required for pattern learning!
           })) || [],
           indicators: {

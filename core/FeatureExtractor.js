@@ -209,6 +209,16 @@ class FeatureExtractor {
       features: clampedFeatures,
       featureSchema,
       featureDefinition,
+      // Kept outside featureDefinition/schema: origin disclosure must not
+      // repartition existing history or change coordinate matching.
+      featureOrigin: {
+        version: 'ogz-feature-origin-v1',
+        indicatorSettings: indicators.measurementOrigin == null
+          ? null : structuredClone(indicators.measurementOrigin),
+        candleSample: { count: candles.length, firstTimestamp: candles[0].t ?? candles[0].timestamp ?? null,
+          lastTimestamp: latestCandle.t ?? latestCandle.timestamp ?? null },
+        directionInput: lastTrade?.direction ?? null,
+      },
       labels: featureDefinition.labels,
       raw: {
         rsi: indicators.rsi,

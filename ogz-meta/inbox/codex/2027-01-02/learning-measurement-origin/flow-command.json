@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/flow.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/source-pin.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/public-host.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2027-01-02/learning-measurement-origin/fixtures/flow.cjs"
+  ],
+  "startedAt": "2027-01-02T00:35:18.663193+00:00"
+}

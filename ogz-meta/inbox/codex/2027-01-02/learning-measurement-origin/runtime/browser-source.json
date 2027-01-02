@@ -1,0 +1,25 @@
+{
+  "base": "e0ff8f04a7e60361cede81f918be8ef699163c2c",
+  "at": "2027-01-02T00:39:11.632104+00:00",
+  "scope": "L-06 measurement-origin disclosure: actual customer observer; no settings writes",
+  "files": {
+    "core/UnifiedPatternMemory.js": "4ec3c59147d1b08d474b79fa7449967c7da29936da20756b1deeade9d332bbdd",
+    "core/FeatureExtractor.js": "aa99ac2e02dd42616701c588079465372bb32d4333b64f31f59e91dcf8788f0d",
+    "core/EnhancedPatternRecognition.js": "5ec78af762b7da248002270ca0736a0d2882e719e929ae6522dd9cdf2b045a6e",
+    "core/StrategyOrchestrator.js": "724fbb7d1afebbbc1bc3f82ebf3b8212deb843c051bf828d4ae79f07224e9bfe",
+    "core/TradingLoop.js": "46e691e209d834ee6fdd37e3d6c0ef8cbb7a20caac99637d543d6eaa2eab1268",
+    "core/DynamicPositionSizer.js": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "core/TRAIDecisionModule.js": "64625f271d606f9834c4b2cb6bf4ccbb1c6f7ddedc72ff0bb8e64fc109f4278b",
+    "foundation/ConfigLoader.js": "83c88aa2ef3c1327c66a22006bd4786db674cc2c934d84575550bbebe1b6b9cc",
+    "config/settings.json": "c17e76cd9688589df057f7fc9338986254eb1bdfee80bbdd2fd91c006c64dc86",
+    "config/internals.json": "763f1ae25d0327ccb488e502c74fb3e814ab5ab99fce42b691556b7e72e5aa16",
+    "public/unified-dashboard-v2.html": "3399e56f8dfd549372ede480dca2f45f4011986ef55f5fe0b3f9b327b3c7c544",
+    "public/control-panel.html": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+    "public/js/panels/configuration-settings.js": "11ac23938315a81693ab16b7eb2723f73d153c266a46d170d98d9b6d656983d6",
+    "public/js/panels/pattern-card.js": "1abc450fb75c6233b0e58659db9336b787ce821cbd4ead26ce133b3940121177",
+    "public/js/websocket.js": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "public/js/core.js": "5894d09a5d9d7181639a06b276528f473ace42aa3e35769eecc29505a36ea3c0",
+    "public/js/run-frontend-empire-v2.js": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+  },
+  "tree": "66596ee6f45f7abbb719a929153a9098409e414a"
+}
